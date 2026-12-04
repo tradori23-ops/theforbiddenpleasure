@@ -1257,6 +1257,34 @@ Object.assign(STR.hi, {"promo.scanPatreon": "स्कैन करें और
 Object.assign(STR.bn, {"promo.scanPatreon": "স্ক্যান করে Patreon-এ আমাকে ফলো করুন", "promo.onPatreon": "Patreon-এ"});
 Object.assign(STR.ar, {"promo.scanPatreon": "امسح الرمز وتابعني على Patreon", "promo.onPatreon": "على Patreon"});
 Object.assign(STR.pnb, {"promo.scanPatreon": "سکین کرو تے Patreon اُتے مینوں فالو کرو", "promo.onPatreon": "Patreon اُتے"});
+// v271: la Radio
+Object.assign(STR.it, {"radio.nav": "Radio", "radio.title": "Radio", "radio.world": "Tutto il mondo", "radio.count": "{n} radio", "radio.country": "Paese", "radio.search": "Cerca una radio", "radio.top": "Le più ascoltate", "radio.found": "Radio trovate", "radio.recent": "Ascoltate di recente", "radio.more": "Altre radio", "radio.loading": "Cerco le radio…", "radio.empty": "Nessuna radio con questo nome.", "radio.none": "Nessuna radio per questo paese.", "radio.searchAll": "Cerca in tutto il mondo", "radio.error": "Non riesco a caricare le radio. Controlla la connessione e riprova.", "radio.retry": "Riprova", "radio.play": "Ascolta {name}", "radio.pauseName": "Metti in pausa {name}", "radio.pause": "Pausa", "radio.resume": "Riprendi", "radio.stop": "Spegni la radio", "radio.connecting": "Mi collego…", "radio.live": "In diretta", "radio.onAir": "In onda", "radio.paused": "In pausa", "radio.cantPlay": "Questa radio ora non si sente qui. Provane un’altra.", "radio.close": "Chiudi", "radio.source": "Elenco delle radio: Radio Browser", "radio.homeTitle": "Radio · {country}", "radio.homeAll": "Tutte", "radio.here": "sei qui"});
+Object.assign(STR.en, {"radio.nav": "Radio", "radio.title": "Radio", "radio.world": "Worldwide", "radio.count": "{n} stations", "radio.country": "Country", "radio.search": "Search for a station", "radio.top": "Most listened", "radio.found": "Stations found", "radio.recent": "Recently played", "radio.more": "More stations", "radio.loading": "Finding stations…", "radio.empty": "No station with this name.", "radio.none": "No stations for this country.", "radio.searchAll": "Search worldwide", "radio.error": "Couldn’t load the stations. Check your connection and try again.", "radio.retry": "Try again", "radio.play": "Listen to {name}", "radio.pauseName": "Pause {name}", "radio.pause": "Pause", "radio.resume": "Resume", "radio.stop": "Turn off the radio", "radio.connecting": "Connecting…", "radio.live": "Live", "radio.onAir": "On air", "radio.paused": "Paused", "radio.cantPlay": "This station can’t be played here right now. Try another one.", "radio.close": "Close", "radio.source": "Station list: Radio Browser", "radio.homeTitle": "Radio · {country}", "radio.homeAll": "All", "radio.here": "you’re here"});
+Object.assign(STR.es, {"radio.nav": "Radio", "radio.title": "Radio", "radio.world": "Todo el mundo", "radio.count": "{n} emisoras", "radio.country": "País", "radio.search": "Busca una radio", "radio.top": "Las más escuchadas", "radio.found": "Radios encontradas", "radio.recent": "Escuchadas hace poco", "radio.more": "Más radios", "radio.loading": "Buscando radios…", "radio.empty": "Ninguna radio con este nombre.", "radio.none": "No hay radios de este país.", "radio.searchAll": "Buscar en todo el mundo", "radio.error": "No puedo cargar las radios. Comprueba la conexión e inténtalo de nuevo.", "radio.retry": "Reintentar", "radio.play": "Escuchar {name}", "radio.pauseName": "Pausar {name}", "radio.pause": "Pausa", "radio.resume": "Seguir", "radio.stop": "Apagar la radio", "radio.connecting": "Conectando…", "radio.live": "En directo", "radio.onAir": "Suena", "radio.paused": "En pausa", "radio.cantPlay": "Esta radio no se puede escuchar aquí ahora. Prueba otra.", "radio.close": "Cerrar", "radio.source": "Lista de radios: Radio Browser", "radio.homeTitle": "Radio · {country}", "radio.homeAll": "Todas", "radio.here": "estás aquí"});
+Object.assign(STR.fr, {"radio.nav": "Radio", "radio.title": "Radio", "radio.world": "Le monde entier", "radio.count": "{n} radios", "radio.country": "Pays", "radio.search": "Rechercher une radio", "radio.top": "Les plus écoutées", "radio.found": "Radios trouvées", "radio.recent": "Écoutées récemment", "radio.more": "Plus de radios", "radio.loading": "Recherche des radios…", "radio.empty": "Aucune radio avec ce nom.", "radio.none": "Aucune radio pour ce pays.", "radio.searchAll": "Chercher dans le monde entier", "radio.error": "Impossible de charger les radios. Vérifiez votre connexion et réessayez.", "radio.retry": "Réessayer", "radio.play": "Écouter {name}", "radio.pauseName": "Mettre {name} en pause", "radio.pause": "Pause", "radio.resume": "Reprendre", "radio.stop": "Éteindre la radio", "radio.connecting": "Connexion…", "radio.live": "En direct", "radio.onAir": "À l’antenne", "radio.paused": "En pause", "radio.cantPlay": "Impossible d’écouter cette radio ici pour le moment. Essayez-en une autre.", "radio.close": "Fermer", "radio.source": "Liste des radios : Radio Browser", "radio.homeTitle": "Radio · {country}", "radio.homeAll": "Toutes", "radio.here": "vous êtes ici"});
+Object.assign(STR.de, {"radio.nav": "Radio", "radio.title": "Radio", "radio.world": "Weltweit", "radio.count": "{n} Sender", "radio.country": "Land", "radio.search": "Sender suchen", "radio.top": "Am meisten gehört", "radio.found": "Gefundene Sender", "radio.recent": "Zuletzt gehört", "radio.more": "Weitere Sender", "radio.loading": "Sender werden gesucht…", "radio.empty": "Kein Sender mit diesem Namen.", "radio.none": "Keine Sender für dieses Land.", "radio.searchAll": "Weltweit suchen", "radio.error": "Die Sender lassen sich nicht laden. Prüfe deine Verbindung und versuche es noch einmal.", "radio.retry": "Erneut versuchen", "radio.play": "{name} hören", "radio.pauseName": "{name} pausieren", "radio.pause": "Pause", "radio.resume": "Weiter", "radio.stop": "Radio ausschalten", "radio.connecting": "Verbinde…", "radio.live": "Live", "radio.onAir": "Läuft gerade", "radio.paused": "Pausiert", "radio.cantPlay": "Dieser Sender lässt sich hier gerade nicht abspielen. Probier einen anderen.", "radio.close": "Schließen", "radio.source": "Senderliste: Radio Browser", "radio.homeTitle": "Radio · {country}", "radio.homeAll": "Alle", "radio.here": "du bist hier"});
+Object.assign(STR.pt, {"radio.nav": "Rádio", "radio.title": "Rádio", "radio.world": "Mundo todo", "radio.count": "{n} rádios", "radio.country": "País", "radio.search": "Buscar uma rádio", "radio.top": "As mais ouvidas", "radio.found": "Rádios encontradas", "radio.recent": "Ouvidas recentemente", "radio.more": "Mais rádios", "radio.loading": "Procurando rádios…", "radio.empty": "Nenhuma rádio com esse nome.", "radio.none": "Nenhuma rádio deste país.", "radio.searchAll": "Buscar no mundo todo", "radio.error": "Não consigo carregar as rádios. Verifique a conexão e tente de novo.", "radio.retry": "Tentar de novo", "radio.play": "Ouvir {name}", "radio.pauseName": "Pausar {name}", "radio.pause": "Pausar", "radio.resume": "Continuar", "radio.stop": "Desligar o rádio", "radio.connecting": "Conectando…", "radio.live": "Ao vivo", "radio.onAir": "Tocando", "radio.paused": "Pausado", "radio.cantPlay": "Não dá para ouvir esta rádio aqui agora. Tente outra.", "radio.close": "Fechar", "radio.source": "Lista de rádios: Radio Browser", "radio.homeTitle": "Rádio · {country}", "radio.homeAll": "Todas", "radio.here": "você está aqui"});
+Object.assign(STR.ru, {"radio.nav": "Радио", "radio.title": "Радио", "radio.world": "Весь мир", "radio.count": "Станций: {n}", "radio.country": "Страна", "radio.search": "Найти радиостанцию", "radio.top": "Самые популярные", "radio.found": "Найденные станции", "radio.recent": "Недавно слушали", "radio.more": "Ещё станции", "radio.loading": "Поиск станций…", "radio.empty": "Нет станций с таким названием.", "radio.none": "Для этой страны станций нет.", "radio.searchAll": "Искать по всему миру", "radio.error": "Не удаётся загрузить станции. Проверьте подключение и попробуйте ещё раз.", "radio.retry": "Повторить", "radio.play": "Слушать {name}", "radio.pauseName": "Пауза: {name}", "radio.pause": "Пауза", "radio.resume": "Продолжить", "radio.stop": "Выключить радио", "radio.connecting": "Подключение…", "radio.live": "В эфире", "radio.onAir": "Сейчас звучит", "radio.paused": "На паузе", "radio.cantPlay": "Эту станцию сейчас здесь не послушать. Попробуйте другую.", "radio.close": "Закрыть", "radio.source": "Список станций: Radio Browser", "radio.homeTitle": "Радио · {country}", "radio.homeAll": "Все", "radio.here": "вы здесь"});
+Object.assign(STR.zh, {"radio.nav": "电台", "radio.title": "电台", "radio.world": "全世界", "radio.count": "{n} 个电台", "radio.country": "国家/地区", "radio.search": "搜索电台", "radio.top": "最受欢迎", "radio.found": "找到的电台", "radio.recent": "最近收听", "radio.more": "更多电台", "radio.loading": "正在查找电台…", "radio.empty": "没有这个名字的电台。", "radio.none": "这个国家/地区没有电台。", "radio.searchAll": "在全世界搜索", "radio.error": "无法加载电台。请检查网络连接后重试。", "radio.retry": "重试", "radio.play": "收听{name}", "radio.pauseName": "暂停{name}", "radio.pause": "暂停", "radio.resume": "继续", "radio.stop": "关闭电台", "radio.connecting": "正在连接…", "radio.live": "直播中", "radio.onAir": "正在播放", "radio.paused": "已暂停", "radio.cantPlay": "这个电台现在无法在这里收听。换一个试试吧。", "radio.close": "关闭", "radio.source": "电台列表：Radio Browser", "radio.homeTitle": "电台 · {country}", "radio.homeAll": "全部", "radio.here": "你在这里"});
+Object.assign(STR.ja, {"radio.nav": "ラジオ", "radio.title": "ラジオ", "radio.world": "世界中", "radio.count": "{n} 局", "radio.country": "国・地域", "radio.search": "ラジオ局を検索", "radio.top": "よく聴かれている局", "radio.found": "見つかったラジオ局", "radio.recent": "最近聴いた局", "radio.more": "もっと見る", "radio.loading": "ラジオ局を探しています…", "radio.empty": "この名前のラジオ局はありません。", "radio.none": "この国のラジオ局はありません。", "radio.searchAll": "世界中で検索", "radio.error": "ラジオ局を読み込めません。接続を確認して、もう一度お試しください。", "radio.retry": "再試行", "radio.play": "{name}を聴く", "radio.pauseName": "{name}を一時停止", "radio.pause": "一時停止", "radio.resume": "再開", "radio.stop": "ラジオを止める", "radio.connecting": "接続中…", "radio.live": "ライブ", "radio.onAir": "放送中", "radio.paused": "一時停止中", "radio.cantPlay": "このラジオ局は今ここでは聴けません。別の局をお試しください。", "radio.close": "閉じる", "radio.source": "ラジオ局リスト：Radio Browser", "radio.homeTitle": "ラジオ · {country}", "radio.homeAll": "すべて", "radio.here": "現在地"});
+Object.assign(STR.hi, {"radio.nav": "रेडियो", "radio.title": "रेडियो", "radio.world": "पूरी दुनिया", "radio.count": "{n} स्टेशन", "radio.country": "देश", "radio.search": "रेडियो स्टेशन खोजें", "radio.top": "सबसे ज़्यादा सुने गए", "radio.found": "मिले स्टेशन", "radio.recent": "हाल में सुने गए", "radio.more": "और स्टेशन", "radio.loading": "स्टेशन खोजे जा रहे हैं…", "radio.empty": "इस नाम का कोई स्टेशन नहीं है।", "radio.none": "इस देश के लिए कोई स्टेशन नहीं है।", "radio.searchAll": "पूरी दुनिया में खोजें", "radio.error": "स्टेशन लोड नहीं हो रहे। अपना कनेक्शन जाँचें और फिर कोशिश करें।", "radio.retry": "फिर कोशिश करें", "radio.play": "{name} सुनें", "radio.pauseName": "{name} रोकें", "radio.pause": "रोकें", "radio.resume": "फिर चलाएँ", "radio.stop": "रेडियो बंद करें", "radio.connecting": "जुड़ रहे हैं…", "radio.live": "लाइव", "radio.onAir": "अभी बज रहा है", "radio.paused": "रुका हुआ", "radio.cantPlay": "यह स्टेशन अभी यहाँ नहीं चल पा रहा। कोई और आज़माएँ।", "radio.close": "बंद करें", "radio.source": "स्टेशनों की सूची: Radio Browser", "radio.homeTitle": "रेडियो · {country}", "radio.homeAll": "सभी", "radio.here": "आप यहाँ हैं"});
+Object.assign(STR.bn, {"radio.nav": "রেডিও", "radio.title": "রেডিও", "radio.world": "সারা বিশ্ব", "radio.count": "{n}টি স্টেশন", "radio.country": "দেশ", "radio.search": "রেডিও স্টেশন খুঁজুন", "radio.top": "সবচেয়ে বেশি শোনা", "radio.found": "পাওয়া স্টেশন", "radio.recent": "সম্প্রতি শোনা", "radio.more": "আরও স্টেশন", "radio.loading": "স্টেশন খোঁজা হচ্ছে…", "radio.empty": "এই নামে কোনো স্টেশন নেই।", "radio.none": "এই দেশের কোনো স্টেশন নেই।", "radio.searchAll": "সারা বিশ্বে খুঁজুন", "radio.error": "স্টেশনগুলো লোড করা যাচ্ছে না। সংযোগ দেখে আবার চেষ্টা করুন।", "radio.retry": "আবার চেষ্টা করুন", "radio.play": "{name} শুনুন", "radio.pauseName": "{name} থামান", "radio.pause": "থামান", "radio.resume": "আবার চালান", "radio.stop": "রেডিও বন্ধ করুন", "radio.connecting": "সংযোগ হচ্ছে…", "radio.live": "সরাসরি", "radio.onAir": "এখন বাজছে", "radio.paused": "থেমে আছে", "radio.cantPlay": "এই স্টেশনটি এখন এখানে শোনা যাচ্ছে না। অন্য একটি চেষ্টা করুন।", "radio.close": "বন্ধ করুন", "radio.source": "স্টেশনের তালিকা: Radio Browser", "radio.homeTitle": "রেডিও · {country}", "radio.homeAll": "সব", "radio.here": "আপনি এখানে"});
+Object.assign(STR.ar, {"radio.nav": "راديو", "radio.title": "الراديو", "radio.world": "العالم كله", "radio.count": "عدد المحطات: {n}", "radio.country": "البلد", "radio.search": "ابحث عن محطة", "radio.top": "الأكثر استماعًا", "radio.found": "المحطات التي وُجدت", "radio.recent": "استمعت إليها مؤخرًا", "radio.more": "محطات أخرى", "radio.loading": "جارٍ البحث عن المحطات…", "radio.empty": "لا توجد محطة بهذا الاسم.", "radio.none": "لا توجد محطات لهذا البلد.", "radio.searchAll": "ابحث في العالم كله", "radio.error": "تعذّر تحميل المحطات. تحقّق من الاتصال وحاول مرة أخرى.", "radio.retry": "إعادة المحاولة", "radio.play": "استمع إلى {name}", "radio.pauseName": "إيقاف {name} مؤقتًا", "radio.pause": "إيقاف مؤقت", "radio.resume": "متابعة", "radio.stop": "أطفئ الراديو", "radio.connecting": "جارٍ الاتصال…", "radio.live": "بث مباشر", "radio.onAir": "يُذاع الآن", "radio.paused": "متوقف مؤقتًا", "radio.cantPlay": "لا يمكن الاستماع إلى هذه المحطة هنا الآن. جرّب محطة أخرى.", "radio.close": "إغلاق", "radio.source": "قائمة المحطات: Radio Browser", "radio.homeTitle": "الراديو · {country}", "radio.homeAll": "الكل", "radio.here": "أنت هنا"});
+Object.assign(STR.pnb, {"radio.nav": "ریڈیو", "radio.title": "ریڈیو", "radio.world": "ساری دنیا", "radio.count": "{n} سٹیشن", "radio.country": "ملک", "radio.search": "ریڈیو سٹیشن لبھو", "radio.top": "سب توں ودھ سنے گئے", "radio.found": "لبھے سٹیشن", "radio.recent": "ہنے ہنے سنے", "radio.more": "ہور سٹیشن", "radio.loading": "سٹیشن لبھ رہے آں…", "radio.empty": "ایس ناں دا کوئی سٹیشن نہیں۔", "radio.none": "ایس ملک لئی کوئی سٹیشن نہیں۔", "radio.searchAll": "ساری دنیا وچ لبھو", "radio.error": "سٹیشن لوڈ نہیں ہو رہے۔ کنکشن ویکھو تے فیر کوشش کرو۔", "radio.retry": "فیر کوشش کرو", "radio.play": "{name} سنو", "radio.pauseName": "{name} روکو", "radio.pause": "روکو", "radio.resume": "فیر چلاؤ", "radio.stop": "ریڈیو بند کرو", "radio.connecting": "جڑ رہے آں…", "radio.live": "لائیو", "radio.onAir": "ہن وج رہیا اے", "radio.paused": "رکیا ہویا", "radio.cantPlay": "ایہ سٹیشن ہن ایتھے نہیں سنیا جا سکدا۔ کوئی ہور ازماؤ۔", "radio.close": "بند کرو", "radio.source": "سٹیشناں دی لسٹ: Radio Browser", "radio.homeTitle": "ریڈیو · {country}", "radio.homeAll": "سارے", "radio.here": "تسیں ایتھے او"});
+// v272: i Messaggi
+Object.assign(STR.it, {"msg.title": "Messaggi", "msg.newChat": "Nuovo messaggio", "msg.searchPh": "Cerca una chat o un amico", "msg.searchClear": "Cancella la ricerca", "msg.fAll": "Tutte", "msg.fUnread": "Non lette", "msg.fFav": "Preferite", "msg.noUnread": "Hai letto tutto ✓", "msg.noFav": "Nessuna chat preferita: tocca ⋯ su una chat e scegli «Aggiungi alle preferite».", "msg.noMatch": "Nessuna chat trovata.", "msg.startWith": "Scrivi a un amico", "msg.pick": "Scegli una chat, oppure scrivi a un amico.", "msg.today": "Oggi", "msg.yesterday": "Ieri", "msg.unread1": "1 messaggio non letto", "msg.unreadN": "{n} messaggi non letti", "msg.toBottom": "Vai all’ultimo messaggio", "msg.reply": "Rispondi", "msg.replyCancel": "Annulla la risposta", "msg.copy": "Copia il testo", "msg.copied": "Testo copiato ✓", "msg.cancel": "Annulla", "msg.more": "Altre azioni", "msg.msgActions": "Azioni sul messaggio", "msg.favAdd": "Aggiungi alle preferite", "msg.favRemove": "Togli dalle preferite", "msg.favOn": "Aggiunta alle preferite ★", "msg.favOff": "Tolta dalle preferite", "msg.archived": "Chat archiviata", "msg.unarchived": "Chat ripristinata", "msg.markRead": "Segna come letta", "msg.deleteChat": "Elimina chat", "msg.chatDeleted": "Chat eliminata", "msg.deleted": "Messaggio eliminato", "msg.groupInfo": "Info gruppo", "msg.seenToday": "ultimo accesso oggi alle {t}", "msg.seenYesterday": "ultimo accesso ieri alle {t}", "msg.seenOn": "ultimo accesso il {d}", "msg.attach": "Allega una foto o un file", "msg.back": "Indietro", "msg.earlier": "Messaggi precedenti", "msg.failed": "Non inviato · tocca per riprovare", "msg.quoteGo": "Vai al messaggio", "msg.read2": "Letto", "msg.sent": "Inviato"});
+Object.assign(STR.en, {"msg.title": "Messages", "msg.newChat": "New message", "msg.searchPh": "Search chats or friends", "msg.searchClear": "Clear search", "msg.fAll": "All", "msg.fUnread": "Unread", "msg.fFav": "Favorites", "msg.noUnread": "You’re all caught up ✓", "msg.noFav": "No favorite chats yet: tap ⋯ on a chat and choose “Add to favorites”.", "msg.noMatch": "No chats found.", "msg.startWith": "Message a friend", "msg.pick": "Pick a chat, or message a friend.", "msg.today": "Today", "msg.yesterday": "Yesterday", "msg.unread1": "1 unread message", "msg.unreadN": "{n} unread messages", "msg.toBottom": "Go to the latest message", "msg.reply": "Reply", "msg.replyCancel": "Cancel reply", "msg.copy": "Copy text", "msg.copied": "Text copied ✓", "msg.cancel": "Cancel", "msg.more": "More actions", "msg.msgActions": "Message actions", "msg.favAdd": "Add to favorites", "msg.favRemove": "Remove from favorites", "msg.favOn": "Added to favorites ★", "msg.favOff": "Removed from favorites", "msg.archived": "Chat archived", "msg.unarchived": "Chat restored", "msg.markRead": "Mark as read", "msg.deleteChat": "Delete chat", "msg.chatDeleted": "Chat deleted", "msg.deleted": "Message deleted", "msg.groupInfo": "Group info", "msg.seenToday": "last seen today at {t}", "msg.seenYesterday": "last seen yesterday at {t}", "msg.seenOn": "last seen {d}", "msg.attach": "Attach a photo or file", "msg.back": "Back", "msg.earlier": "Earlier messages", "msg.failed": "Not sent · tap to retry", "msg.quoteGo": "Go to message", "msg.read2": "Read", "msg.sent": "Sent"});
+Object.assign(STR.es, {"msg.title": "Mensajes", "msg.newChat": "Nuevo mensaje", "msg.searchPh": "Busca un chat o un amigo", "msg.searchClear": "Borrar la búsqueda", "msg.fAll": "Todos", "msg.fUnread": "No leídos", "msg.fFav": "Favoritos", "msg.noUnread": "Lo has leído todo ✓", "msg.noFav": "Aún no hay chats favoritos: toca ⋯ en un chat y elige «Añadir a favoritos».", "msg.noMatch": "No se encontró ningún chat.", "msg.startWith": "Escribe a un amigo", "msg.pick": "Elige un chat o escribe a un amigo.", "msg.today": "Hoy", "msg.yesterday": "Ayer", "msg.unread1": "1 mensaje sin leer", "msg.unreadN": "{n} mensajes sin leer", "msg.toBottom": "Ir al último mensaje", "msg.reply": "Responder", "msg.replyCancel": "Cancelar la respuesta", "msg.copy": "Copiar el texto", "msg.copied": "Texto copiado ✓", "msg.cancel": "Cancelar", "msg.more": "Más opciones", "msg.msgActions": "Opciones del mensaje", "msg.favAdd": "Añadir a favoritos", "msg.favRemove": "Quitar de favoritos", "msg.favOn": "Añadido a favoritos ★", "msg.favOff": "Quitado de favoritos", "msg.archived": "Chat archivado", "msg.unarchived": "Chat restaurado", "msg.markRead": "Marcar como leído", "msg.deleteChat": "Eliminar chat", "msg.chatDeleted": "Chat eliminado", "msg.deleted": "Mensaje eliminado", "msg.groupInfo": "Info del grupo", "msg.seenToday": "última conexión hoy a las {t}", "msg.seenYesterday": "última conexión ayer a las {t}", "msg.seenOn": "última conexión el {d}", "msg.attach": "Adjuntar una foto o un archivo", "msg.back": "Atrás", "msg.earlier": "Mensajes anteriores", "msg.failed": "No enviado · toca para reintentar", "msg.quoteGo": "Ir al mensaje", "msg.read2": "Leído", "msg.sent": "Enviado"});
+Object.assign(STR.fr, {"msg.title": "Messages", "msg.newChat": "Nouveau message", "msg.searchPh": "Rechercher une discussion ou un ami", "msg.searchClear": "Effacer la recherche", "msg.fAll": "Toutes", "msg.fUnread": "Non lues", "msg.fFav": "Favorites", "msg.noUnread": "Vous avez tout lu ✓", "msg.noFav": "Aucune discussion favorite : touchez ⋯ sur une discussion et choisissez « Ajouter aux favorites ».", "msg.noMatch": "Aucune discussion trouvée.", "msg.startWith": "Écrire à un ami", "msg.pick": "Choisissez une discussion ou écrivez à un ami.", "msg.today": "Aujourd’hui", "msg.yesterday": "Hier", "msg.unread1": "1 message non lu", "msg.unreadN": "{n} messages non lus", "msg.toBottom": "Aller au dernier message", "msg.reply": "Répondre", "msg.replyCancel": "Annuler la réponse", "msg.copy": "Copier le texte", "msg.copied": "Texte copié ✓", "msg.cancel": "Annuler", "msg.more": "Plus d’actions", "msg.msgActions": "Actions sur le message", "msg.favAdd": "Ajouter aux favorites", "msg.favRemove": "Retirer des favorites", "msg.favOn": "Ajoutée aux favorites ★", "msg.favOff": "Retirée des favorites", "msg.archived": "Discussion archivée", "msg.unarchived": "Discussion restaurée", "msg.markRead": "Marquer comme lue", "msg.deleteChat": "Supprimer la discussion", "msg.chatDeleted": "Discussion supprimée", "msg.deleted": "Message supprimé", "msg.groupInfo": "Infos du groupe", "msg.seenToday": "dernière connexion aujourd’hui à {t}", "msg.seenYesterday": "dernière connexion hier à {t}", "msg.seenOn": "dernière connexion le {d}", "msg.attach": "Joindre une photo ou un fichier", "msg.back": "Retour", "msg.earlier": "Messages précédents", "msg.failed": "Non envoyé · touchez pour réessayer", "msg.quoteGo": "Aller au message", "msg.read2": "Lu", "msg.sent": "Envoyé"});
+Object.assign(STR.de, {"msg.title": "Nachrichten", "msg.newChat": "Neue Nachricht", "msg.searchPh": "Chats oder Freunde suchen", "msg.searchClear": "Suche löschen", "msg.fAll": "Alle", "msg.fUnread": "Ungelesen", "msg.fFav": "Favoriten", "msg.noUnread": "Alles gelesen ✓", "msg.noFav": "Noch keine Favoriten: Tippe bei einem Chat auf ⋯ und wähle „Zu Favoriten hinzufügen“.", "msg.noMatch": "Keine Chats gefunden.", "msg.startWith": "Einem Freund schreiben", "msg.pick": "Wähle einen Chat oder schreib einem Freund.", "msg.today": "Heute", "msg.yesterday": "Gestern", "msg.unread1": "1 ungelesene Nachricht", "msg.unreadN": "{n} ungelesene Nachrichten", "msg.toBottom": "Zur neuesten Nachricht", "msg.reply": "Antworten", "msg.replyCancel": "Antwort abbrechen", "msg.copy": "Text kopieren", "msg.copied": "Text kopiert ✓", "msg.cancel": "Abbrechen", "msg.more": "Weitere Aktionen", "msg.msgActions": "Aktionen für die Nachricht", "msg.favAdd": "Zu Favoriten hinzufügen", "msg.favRemove": "Aus Favoriten entfernen", "msg.favOn": "Zu Favoriten hinzugefügt ★", "msg.favOff": "Aus Favoriten entfernt", "msg.archived": "Chat archiviert", "msg.unarchived": "Chat wiederhergestellt", "msg.markRead": "Als gelesen markieren", "msg.deleteChat": "Chat löschen", "msg.chatDeleted": "Chat gelöscht", "msg.deleted": "Nachricht gelöscht", "msg.groupInfo": "Gruppeninfo", "msg.seenToday": "zuletzt online heute um {t}", "msg.seenYesterday": "zuletzt online gestern um {t}", "msg.seenOn": "zuletzt online am {d}", "msg.attach": "Foto oder Datei anhängen", "msg.back": "Zurück", "msg.earlier": "Frühere Nachrichten", "msg.failed": "Nicht gesendet · tippen zum Wiederholen", "msg.quoteGo": "Zur Nachricht", "msg.read2": "Gelesen", "msg.sent": "Gesendet"});
+Object.assign(STR.pt, {"msg.title": "Mensagens", "msg.newChat": "Nova mensagem", "msg.searchPh": "Procure uma conversa ou um amigo", "msg.searchClear": "Limpar a busca", "msg.fAll": "Todas", "msg.fUnread": "Não lidas", "msg.fFav": "Favoritas", "msg.noUnread": "Você leu tudo ✓", "msg.noFav": "Nenhuma conversa favorita: toque em ⋯ numa conversa e escolha “Adicionar às favoritas”.", "msg.noMatch": "Nenhuma conversa encontrada.", "msg.startWith": "Escreva para um amigo", "msg.pick": "Escolha uma conversa ou escreva para um amigo.", "msg.today": "Hoje", "msg.yesterday": "Ontem", "msg.unread1": "1 mensagem não lida", "msg.unreadN": "{n} mensagens não lidas", "msg.toBottom": "Ir para a última mensagem", "msg.reply": "Responder", "msg.replyCancel": "Cancelar a resposta", "msg.copy": "Copiar o texto", "msg.copied": "Texto copiado ✓", "msg.cancel": "Cancelar", "msg.more": "Mais ações", "msg.msgActions": "Ações da mensagem", "msg.favAdd": "Adicionar às favoritas", "msg.favRemove": "Remover das favoritas", "msg.favOn": "Adicionada às favoritas ★", "msg.favOff": "Removida das favoritas", "msg.archived": "Conversa arquivada", "msg.unarchived": "Conversa desarquivada", "msg.markRead": "Marcar como lida", "msg.deleteChat": "Excluir conversa", "msg.chatDeleted": "Conversa excluída", "msg.deleted": "Mensagem excluída", "msg.groupInfo": "Dados do grupo", "msg.seenToday": "visto por último hoje às {t}", "msg.seenYesterday": "visto por último ontem às {t}", "msg.seenOn": "visto por último em {d}", "msg.attach": "Anexar uma foto ou um arquivo", "msg.back": "Voltar", "msg.earlier": "Mensagens anteriores", "msg.failed": "Não enviada · toque para tentar de novo", "msg.quoteGo": "Ir para a mensagem", "msg.read2": "Lida", "msg.sent": "Enviada"});
+Object.assign(STR.ru, {"msg.title": "Сообщения", "msg.newChat": "Новое сообщение", "msg.searchPh": "Поиск чатов и друзей", "msg.searchClear": "Очистить поиск", "msg.fAll": "Все", "msg.fUnread": "Непрочитанные", "msg.fFav": "Избранные", "msg.noUnread": "Всё прочитано ✓", "msg.noFav": "Избранных чатов пока нет: нажмите ⋯ у чата и выберите «Добавить в избранные».", "msg.noMatch": "Чаты не найдены.", "msg.startWith": "Написать другу", "msg.pick": "Выберите чат или напишите другу.", "msg.today": "Сегодня", "msg.yesterday": "Вчера", "msg.unread1": "1 непрочитанное сообщение", "msg.unreadN": "Непрочитанных сообщений: {n}", "msg.toBottom": "К последнему сообщению", "msg.reply": "Ответить", "msg.replyCancel": "Отменить ответ", "msg.copy": "Копировать текст", "msg.copied": "Текст скопирован ✓", "msg.cancel": "Отмена", "msg.more": "Другие действия", "msg.msgActions": "Действия с сообщением", "msg.favAdd": "Добавить в избранные", "msg.favRemove": "Убрать из избранных", "msg.favOn": "Добавлено в избранные ★", "msg.favOff": "Убрано из избранных", "msg.archived": "Чат перенесён в архив", "msg.unarchived": "Чат восстановлен", "msg.markRead": "Отметить прочитанным", "msg.deleteChat": "Удалить чат", "msg.chatDeleted": "Чат удалён", "msg.deleted": "Сообщение удалено", "msg.groupInfo": "О группе", "msg.seenToday": "был(а) в сети сегодня в {t}", "msg.seenYesterday": "был(а) в сети вчера в {t}", "msg.seenOn": "был(а) в сети {d}", "msg.attach": "Прикрепить фото или файл", "msg.back": "Назад", "msg.earlier": "Предыдущие сообщения", "msg.failed": "Не отправлено · нажмите, чтобы повторить", "msg.quoteGo": "К сообщению", "msg.read2": "Прочитано", "msg.sent": "Отправлено"});
+Object.assign(STR.zh, {"msg.title": "消息", "msg.newChat": "新消息", "msg.searchPh": "搜索聊天或朋友", "msg.searchClear": "清除搜索", "msg.fAll": "全部", "msg.fUnread": "未读", "msg.fFav": "收藏", "msg.noUnread": "全部已读 ✓", "msg.noFav": "还没有收藏的聊天：在聊天上点 ⋯，选择“加入收藏”。", "msg.noMatch": "没有找到聊天。", "msg.startWith": "给朋友发消息", "msg.pick": "选择一个聊天，或给朋友发消息。", "msg.today": "今天", "msg.yesterday": "昨天", "msg.unread1": "1 条未读消息", "msg.unreadN": "{n} 条未读消息", "msg.toBottom": "转到最新消息", "msg.reply": "回复", "msg.replyCancel": "取消回复", "msg.copy": "复制文字", "msg.copied": "已复制 ✓", "msg.cancel": "取消", "msg.more": "更多操作", "msg.msgActions": "消息操作", "msg.favAdd": "加入收藏", "msg.favRemove": "取消收藏", "msg.favOn": "已加入收藏 ★", "msg.favOff": "已取消收藏", "msg.archived": "聊天已归档", "msg.unarchived": "聊天已恢复", "msg.markRead": "标为已读", "msg.deleteChat": "删除聊天", "msg.chatDeleted": "聊天已删除", "msg.deleted": "消息已删除", "msg.groupInfo": "群组信息", "msg.seenToday": "最后上线：今天 {t}", "msg.seenYesterday": "最后上线：昨天 {t}", "msg.seenOn": "最后上线：{d}", "msg.attach": "附加照片或文件", "msg.back": "返回", "msg.earlier": "更早的消息", "msg.failed": "未发送 · 点按重试", "msg.quoteGo": "转到该消息", "msg.read2": "已读", "msg.sent": "已发送"});
+Object.assign(STR.ja, {"msg.title": "メッセージ", "msg.newChat": "新しいメッセージ", "msg.searchPh": "チャットや友達を検索", "msg.searchClear": "検索をクリア", "msg.fAll": "すべて", "msg.fUnread": "未読", "msg.fFav": "お気に入り", "msg.noUnread": "すべて既読です ✓", "msg.noFav": "お気に入りのチャットはまだありません。チャットの ⋯ から「お気に入りに追加」を選んでください。", "msg.noMatch": "チャットが見つかりません。", "msg.startWith": "友達にメッセージ", "msg.pick": "チャットを選ぶか、友達にメッセージを送りましょう。", "msg.today": "今日", "msg.yesterday": "昨日", "msg.unread1": "未読メッセージ 1 件", "msg.unreadN": "未読メッセージ {n} 件", "msg.toBottom": "最新のメッセージへ", "msg.reply": "返信", "msg.replyCancel": "返信をやめる", "msg.copy": "テキストをコピー", "msg.copied": "コピーしました ✓", "msg.cancel": "キャンセル", "msg.more": "その他の操作", "msg.msgActions": "メッセージの操作", "msg.favAdd": "お気に入りに追加", "msg.favRemove": "お気に入りから外す", "msg.favOn": "お気に入りに追加しました ★", "msg.favOff": "お気に入りから外しました", "msg.archived": "チャットをアーカイブしました", "msg.unarchived": "チャットを元に戻しました", "msg.markRead": "既読にする", "msg.deleteChat": "チャットを削除", "msg.chatDeleted": "チャットを削除しました", "msg.deleted": "メッセージを削除しました", "msg.groupInfo": "グループ情報", "msg.seenToday": "最終アクセス：今日 {t}", "msg.seenYesterday": "最終アクセス：昨日 {t}", "msg.seenOn": "最終アクセス：{d}", "msg.attach": "写真やファイルを添付", "msg.back": "戻る", "msg.earlier": "以前のメッセージ", "msg.failed": "未送信 · タップして再送信", "msg.quoteGo": "メッセージへ移動", "msg.read2": "既読", "msg.sent": "送信済み"});
+Object.assign(STR.hi, {"msg.title": "मैसेज", "msg.newChat": "नया मैसेज", "msg.searchPh": "चैट या दोस्त खोजें", "msg.searchClear": "खोज साफ़ करें", "msg.fAll": "सभी", "msg.fUnread": "अनपढ़े", "msg.fFav": "पसंदीदा", "msg.noUnread": "सब पढ़ लिया ✓", "msg.noFav": "अभी कोई पसंदीदा चैट नहीं है: किसी चैट पर ⋯ टैप करें और “पसंदीदा में जोड़ें” चुनें।", "msg.noMatch": "कोई चैट नहीं मिली।", "msg.startWith": "किसी दोस्त को लिखें", "msg.pick": "कोई चैट चुनें या किसी दोस्त को लिखें।", "msg.today": "आज", "msg.yesterday": "कल", "msg.unread1": "1 अनपढ़ा मैसेज", "msg.unreadN": "{n} अनपढ़े मैसेज", "msg.toBottom": "आख़िरी मैसेज पर जाएँ", "msg.reply": "जवाब दें", "msg.replyCancel": "जवाब रद्द करें", "msg.copy": "टेक्स्ट कॉपी करें", "msg.copied": "टेक्स्ट कॉपी हो गया ✓", "msg.cancel": "रद्द करें", "msg.more": "और विकल्प", "msg.msgActions": "मैसेज के विकल्प", "msg.favAdd": "पसंदीदा में जोड़ें", "msg.favRemove": "पसंदीदा से हटाएँ", "msg.favOn": "पसंदीदा में जोड़ा गया ★", "msg.favOff": "पसंदीदा से हटाया गया", "msg.archived": "चैट आर्काइव हो गई", "msg.unarchived": "चैट रीस्टोर हो गई", "msg.markRead": "पढ़ा हुआ मार्क करें", "msg.deleteChat": "चैट डिलीट करें", "msg.chatDeleted": "चैट डिलीट हो गई", "msg.deleted": "मैसेज डिलीट हो गया", "msg.groupInfo": "ग्रुप की जानकारी", "msg.seenToday": "आख़िरी बार आज {t} बजे देखा गया", "msg.seenYesterday": "आख़िरी बार कल {t} बजे देखा गया", "msg.seenOn": "आख़िरी बार {d} को देखा गया", "msg.attach": "फ़ोटो या फ़ाइल अटैच करें", "msg.back": "वापस", "msg.earlier": "पिछले मैसेज", "msg.failed": "नहीं भेजा गया · दोबारा कोशिश के लिए टैप करें", "msg.quoteGo": "मैसेज पर जाएँ", "msg.read2": "पढ़ा गया", "msg.sent": "भेजा गया"});
+Object.assign(STR.bn, {"msg.title": "বার্তা", "msg.newChat": "নতুন বার্তা", "msg.searchPh": "চ্যাট বা বন্ধু খুঁজুন", "msg.searchClear": "খোঁজা মুছুন", "msg.fAll": "সব", "msg.fUnread": "অপঠিত", "msg.fFav": "প্রিয়", "msg.noUnread": "সব পড়া হয়ে গেছে ✓", "msg.noFav": "এখনও কোনো প্রিয় চ্যাট নেই: কোনো চ্যাটে ⋯ ট্যাপ করে “প্রিয়তে যোগ করুন” বেছে নিন।", "msg.noMatch": "কোনো চ্যাট পাওয়া যায়নি।", "msg.startWith": "কোনো বন্ধুকে লিখুন", "msg.pick": "একটি চ্যাট বেছে নিন, অথবা কোনো বন্ধুকে লিখুন।", "msg.today": "আজ", "msg.yesterday": "গতকাল", "msg.unread1": "1টি অপঠিত বার্তা", "msg.unreadN": "{n}টি অপঠিত বার্তা", "msg.toBottom": "সর্বশেষ বার্তায় যান", "msg.reply": "উত্তর দিন", "msg.replyCancel": "উত্তর বাতিল করুন", "msg.copy": "লেখা কপি করুন", "msg.copied": "লেখা কপি হয়েছে ✓", "msg.cancel": "বাতিল", "msg.more": "আরও বিকল্প", "msg.msgActions": "বার্তার বিকল্প", "msg.favAdd": "প্রিয়তে যোগ করুন", "msg.favRemove": "প্রিয় থেকে সরান", "msg.favOn": "প্রিয়তে যোগ হয়েছে ★", "msg.favOff": "প্রিয় থেকে সরানো হয়েছে", "msg.archived": "চ্যাট আর্কাইভ হয়েছে", "msg.unarchived": "চ্যাট ফিরিয়ে আনা হয়েছে", "msg.markRead": "পড়া হয়েছে চিহ্নিত করুন", "msg.deleteChat": "চ্যাট মুছে ফেলুন", "msg.chatDeleted": "চ্যাট মুছে ফেলা হয়েছে", "msg.deleted": "বার্তা মুছে ফেলা হয়েছে", "msg.groupInfo": "গ্রুপের তথ্য", "msg.seenToday": "সর্বশেষ দেখা গেছে আজ {t}-এ", "msg.seenYesterday": "সর্বশেষ দেখা গেছে গতকাল {t}-এ", "msg.seenOn": "সর্বশেষ দেখা গেছে {d}", "msg.attach": "ছবি বা ফাইল সংযুক্ত করুন", "msg.back": "পিছনে", "msg.earlier": "আগের বার্তা", "msg.failed": "পাঠানো যায়নি · আবার চেষ্টা করতে ট্যাপ করুন", "msg.quoteGo": "বার্তায় যান", "msg.read2": "পড়া হয়েছে", "msg.sent": "পাঠানো হয়েছে"});
+Object.assign(STR.ar, {"msg.title": "الرسائل", "msg.newChat": "رسالة جديدة", "msg.searchPh": "ابحث عن دردشة أو صديق", "msg.searchClear": "مسح البحث", "msg.fAll": "الكل", "msg.fUnread": "غير المقروءة", "msg.fFav": "المفضّلة", "msg.noUnread": "قرأت كل شيء ✓", "msg.noFav": "لا توجد دردشات مفضّلة بعد: اضغط على ⋯ في أي دردشة واختر «إضافة إلى المفضّلة».", "msg.noMatch": "لم يتم العثور على دردشات.", "msg.startWith": "راسل صديقًا", "msg.pick": "اختر دردشة، أو راسل صديقًا.", "msg.today": "اليوم", "msg.yesterday": "أمس", "msg.unread1": "رسالة واحدة غير مقروءة", "msg.unreadN": "رسائل غير مقروءة: {n}", "msg.toBottom": "الانتقال إلى آخر رسالة", "msg.reply": "ردّ", "msg.replyCancel": "إلغاء الرد", "msg.copy": "نسخ النص", "msg.copied": "تم نسخ النص ✓", "msg.cancel": "إلغاء", "msg.more": "إجراءات أخرى", "msg.msgActions": "إجراءات الرسالة", "msg.favAdd": "إضافة إلى المفضّلة", "msg.favRemove": "إزالة من المفضّلة", "msg.favOn": "أُضيفت إلى المفضّلة ★", "msg.favOff": "أُزيلت من المفضّلة", "msg.archived": "تمت أرشفة الدردشة", "msg.unarchived": "تمت استعادة الدردشة", "msg.markRead": "تعليم كمقروءة", "msg.deleteChat": "حذف الدردشة", "msg.chatDeleted": "تم حذف الدردشة", "msg.deleted": "تم حذف الرسالة", "msg.groupInfo": "معلومات المجموعة", "msg.seenToday": "آخر ظهور اليوم في {t}", "msg.seenYesterday": "آخر ظهور أمس في {t}", "msg.seenOn": "آخر ظهور {d}", "msg.attach": "إرفاق صورة أو ملف", "msg.back": "رجوع", "msg.earlier": "الرسائل السابقة", "msg.failed": "لم تُرسل · اضغط لإعادة المحاولة", "msg.quoteGo": "الانتقال إلى الرسالة", "msg.read2": "مقروءة", "msg.sent": "مُرسلة"});
+Object.assign(STR.pnb, {"msg.title": "پیغام", "msg.newChat": "نواں پیغام", "msg.searchPh": "چیٹ یا دوست لبھو", "msg.searchClear": "لبھنا صاف کرو", "msg.fAll": "سارے", "msg.fUnread": "اݨ پڑھے", "msg.fFav": "پسندیدہ", "msg.noUnread": "سب کجھ پڑھ لیا ✓", "msg.noFav": "ہالے کوئی پسندیدہ چیٹ نہیں: کسے چیٹ تے ⋯ دباؤ تے «پسندیدہ وچ پاؤ» چݨو۔", "msg.noMatch": "کوئی چیٹ نہیں لبھی۔", "msg.startWith": "کسے دوست نوں لکھو", "msg.pick": "کوئی چیٹ چݨو، یا کسے دوست نوں لکھو۔", "msg.today": "اج", "msg.yesterday": "کل", "msg.unread1": "1 اݨ پڑھیا پیغام", "msg.unreadN": "اݨ پڑھے پیغام: {n}", "msg.toBottom": "آخری پیغام تے جاؤ", "msg.reply": "جواب دیو", "msg.replyCancel": "جواب رہن دیو", "msg.copy": "لکھت کاپی کرو", "msg.copied": "لکھت کاپی ہو گئی ✓", "msg.cancel": "رہن دیو", "msg.more": "ہور کم", "msg.msgActions": "پیغام دے کم", "msg.favAdd": "پسندیدہ وچ پاؤ", "msg.favRemove": "پسندیدہ وچوں کڈھو", "msg.favOn": "پسندیدہ وچ پا دتی ★", "msg.favOff": "پسندیدہ وچوں کڈھ دتی", "msg.archived": "چیٹ آرکائیو ہو گئی", "msg.unarchived": "چیٹ بحال ہو گئی", "msg.markRead": "پڑھی ہوئی کرو", "msg.deleteChat": "چیٹ مٹاؤ", "msg.chatDeleted": "چیٹ مٹ گئی", "msg.deleted": "پیغام مٹ گیا", "msg.groupInfo": "گروپ دی معلومات", "msg.seenToday": "آخری وار اج {t} وجے آن لائن", "msg.seenYesterday": "آخری وار کل {t} وجے آن لائن", "msg.seenOn": "آخری وار {d} نوں آن لائن", "msg.attach": "فوٹو یا فائل لاؤ", "msg.back": "پچھے", "msg.earlier": "پچھلے پیغام", "msg.failed": "نہیں گیا · فیر کوشش لئی دباؤ", "msg.quoteGo": "پیغام تے جاؤ", "msg.read2": "پڑھ لیا", "msg.sent": "بھیج دتا"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1340,6 +1368,7 @@ function setLang(lang){
   renderFaqPage();
   renderGuidePage(); // rifà anche l'indice e la sezione aperta, nella lingua nuova
   refreshHomeRailLang(); // v220
+  try { luxMxRenderInbox(); } catch(e){} // v272
   try { luxSearchButtonTexts(); } catch(e){} // v250
   // v227: anche eventi, novità e la scheda del fumetto aperta passano alla lingua nuova
   try { renderHomeEvents(); } catch(e){}
@@ -3814,12 +3843,14 @@ function refreshCommunityDot(){
   var luxGrp = luxGroupUnreadCount(); // v255: anche i gruppi
   Promise.all([pendingReq, threads, luxGrp]).then(function(res){
     if(res[0] === null && res[1] === null) return; // entrambe fallite: non cambiamo quello che si vede
-    var hasReq = !!(res[0] && res[0].length);
-    var hasUnread = !!(res[1] && res[1].some(function(th){
-      var s = dmThreadState(th, uid);
-      return !s.read && !s.archived;
-    }));
-    setCommunityDot(hasReq || hasUnread || res[2] > 0);
+    return luxDmUnreadCounts(res[1] || [], uid).then(function(){ // v272: contano solo i messaggi degli altri
+      var hasReq = !!(res[0] && res[0].length);
+      var hasUnread = !!(res[1] && res[1].some(function(th){
+        var s = dmThreadState(th, uid);
+        return !s.read && !s.archived;
+      }));
+      setCommunityDot(hasReq || hasUnread || res[2] > 0);
+    });
   });
 }
 
@@ -12593,6 +12624,7 @@ function loadNotifications(){
   })
     .then(function(r){ if(!r.ok) throw new Error('notifications read failed'); return r.json(); })
     .then(function(rows){
+      rows = luxNotifSkipOwn(rows); // v272: mai un avviso per un messaggio scritto da me
       notifCache = rows;
       luxLockNotifSeen(rows); // v257: arrivato uno sblocco: si vede subito
       var unread = rows.filter(function(n){ return !n.read; }).length;
@@ -14947,542 +14979,28 @@ function handleChatBgUpload(file){
   });
 }
 
-function initChatPage(){
-  var section = document.getElementById('chatSection');
-  if(!section){ return; } // non siamo su chat.html
-  if(!isSignedIn()){ openAuth('login'); return; }
-  loadChatSidebar();
-  var params = new URLSearchParams(window.location.search);
-  var luxGroupId = params.get('group'); // v255: un gruppo (dall'elenco, da un avviso o dal telefono)
-  if(luxGroupId){ luxGroupOpen(luxGroupId, false); return; }
-  try { luxGroupLeave(); } catch(e){}
-  var otherUserId = params.get('user');
-  if(!otherUserId){
-    document.getElementById('chatBox').classList.remove('hidden');
-    setChatMobileView('list');
-    return;
-  }
-  openChatWithUser(otherUserId, false);
-}
 
-function setChatMobileView(mode){
-  // su schermi stretti mostriamo un pannello alla volta (lista o conversazione),
-  // su schermi larghi restano sempre affiancati — questa funzione controlla solo
-  // quale dei due è visibile quando lo spazio non basta per entrambi
-  var box = document.getElementById('chatBox');
-  if(!box) return;
-  if(mode === 'list') try { luxGroupLeave(); } catch(e){} // v255: tornando all'elenco il gruppo si chiude (non si segna letto da solo)
-  box.classList.toggle('showing-list', mode === 'list');
-  box.classList.toggle('showing-conversation', mode === 'conversation');
-}
 
-function openChatWithUser(otherUserId, updateHistory){
-  try { luxGroupLeave(); luxGroupWireHeader(); } catch(e){} // v255: (era aperto un gruppo); il nome in alto porta al profilo
-  var uid = currentUserId();
-  chatInfoPhotoList = []; // v223: le foto sono della conversazione che si apre
-  if(otherUserId === uid){ document.getElementById('chatNotFound').classList.remove('hidden'); return; }
-  currentChatOtherId = otherUserId;
-  var userA = uid < otherUserId ? uid : otherUserId;
-  var userB = uid < otherUserId ? otherUserId : uid;
-  var session = getSession();
-
-  if(updateHistory !== false){
-    var url = new URL(window.location.href);
-    url.searchParams.delete('group'); // v255
-    url.searchParams.set('user', otherUserId);
-    window.history.pushState({}, '', url);
-  }
-  setChatMobileView('conversation');
-  document.querySelectorAll('.chat-sidebar-row').forEach(function(row){
-    row.classList.toggle('active', row.dataset.otherId === otherUserId);
-  });
-
-  fetch(SUPABASE_URL + '/rest/v1/dm_threads?user_a=eq.' + encodeURIComponent(userA) + '&user_b=eq.' + encodeURIComponent(userB) + '&select=id', { headers: communityHeaders() })
-    .then(function(r){ return r.ok ? r.json() : []; })
-    .then(function(rows){
-      if(rows.length > 0) return rows[0].id;
-      return fetch(SUPABASE_URL + '/rest/v1/dm_threads', {
-        method:'POST',
-        headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token, 'Content-Type':'application/json', 'Prefer':'return=representation' },
-        body: JSON.stringify({ user_a: userA, user_b: userB })
-      }).then(function(r2){ if(!r2.ok) throw new Error('dm thread create failed'); return r2.json(); })
-        .then(function(rows2){ return rows2[0].id; });
-    })
-    .then(function(threadId){
-      currentChatThreadId = threadId;
-      document.getElementById('chatBox').classList.remove('hidden');
-      document.body.classList.add('chat-fullscreen'); // nasconde l'intestazione del sito: la chat occupa tutto lo schermo, come un'app di messaggistica
-      renderChatInfo(otherUserId); // v223: da computer la scheda del contatto
-
-      getDisplayName(otherUserId).then(function(name){
-        document.getElementById('chatOtherName').textContent = name;
-      });
-      var avatarEl = document.getElementById('chatOtherAvatar');
-      avatarEl.classList.add('avatar-clickable');
-      avatarEl.onclick = function(){ openAvatarInfo(otherUserId); };
-      fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(otherUserId) + '&select=avatar_url,last_seen', { headers: communityHeaders() })
-        .then(function(r){ return r.ok ? r.json() : []; })
-        .then(function(rows){
-          var p = rows[0];
-          if(!p) return;
-          if(p.avatar_url) avatarEl.src = p.avatar_url;
-          else getDisplayName(otherUserId).then(function(n){ avatarEl.src = avatarInitialsDataUri(n, otherUserId); });
-          var online = isOnlineSince(p.last_seen);
-          document.getElementById('chatOtherDot').className = 'chat-header-dot ' + (online ? 'online' : 'offline');
-          document.getElementById('chatOtherStatus').textContent = online ? t('userDir.online') : (p.last_seen ? notifTimeAgo(p.last_seen) : t('userDir.offline'));
-        });
-
-      loadChatMessages();
-      startChatPolling();
-      applyChatBackground();
-
-      var mine = userA === uid;
-      var field = mine ? 'last_read_at_a' : 'last_read_at_b';
-      var patch = {}; patch[field] = new Date().toISOString();
-      fetch(SUPABASE_URL + '/rest/v1/dm_threads?id=eq.' + encodeURIComponent(threadId), {
-        method:'PATCH',
-        headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token, 'Content-Type':'application/json' },
-        body: JSON.stringify(patch)
-      }).then(function(){
-        // niente reload completo della sidebar: basta togliere il puntino
-        // "non letto" dalla riga già a schermo, senza rifare 3 chiamate di rete
-        var row = document.querySelector('.chat-sidebar-row[data-other-id="' + CSS.escape(otherUserId) + '"]');
-        if(row){
-          row.classList.remove('unread');
-          var dot = row.querySelector('.chat-sidebar-unread-dot');
-          if(dot) dot.remove();
-        }
-        loadUnreadDmCount(); // il numeretto sull'icona in alto deve scendere subito, non al prossimo giro di polling
-      }).catch(function(){});
-    })
-    .catch(function(e){
-      console.warn('Chat init failed:', e);
-      var errBox = document.getElementById('chatOpenError');
-      if(!errBox) return;
-      var errMsg = errBox.querySelector('[data-i18n="chat.openError"]');
-      if(errMsg) errMsg.textContent = navigator.onLine === false ? t('del.offline') : t('chat.openError');
-      errBox.classList.remove('hidden');
-      var retry = document.getElementById('chatOpenRetry');
-      if(retry && !retry.dataset.wired){
-        retry.dataset.wired = '1';
-        retry.addEventListener('click', function(){ errBox.classList.add('hidden'); openChatWithUser(otherUserId, false); });
-      }
-    });
-}
 
 /* ============ LISTA CONVERSAZIONI FISSA (chat.html, stile WhatsApp) ============
    Su schermi larghi resta sempre visibile a fianco della conversazione aperta;
    su schermi stretti è l'unica cosa mostrata finché non tocchi un contatto. */
 var allFriendsForNewMessage = null; // cache in-pagina: gli amici cambiano raramente durante una sessione
-function loadFriendsForNewMessage(){
-  if(allFriendsForNewMessage) return Promise.resolve(allFriendsForNewMessage);
-  var uid = currentUserId();
-  return fetch(SUPABASE_URL + '/rest/v1/friendships?select=requester_id,addressee_id&status=eq.accepted&or=(requester_id.eq.' + encodeURIComponent(uid) + ',addressee_id.eq.' + encodeURIComponent(uid) + ')', { headers: communityHeaders() })
-    .then(function(r){ return r.ok ? r.json() : []; })
-    .then(function(friendships){
-      var otherIds = friendships.map(function(f){ return f.requester_id === uid ? f.addressee_id : f.requester_id; });
-      if(otherIds.length === 0) return [];
-      return fetch(SUPABASE_URL + '/rest/v1/profiles?id=in.(' + otherIds.map(encodeURIComponent).join(',') + ')&select=id,display_name', { headers: communityHeaders() })
-        .then(function(r){ return r.ok ? r.json() : []; });
-    })
-    .then(function(list){
-      allFriendsForNewMessage = list;
-      return list;
-    });
-}
-function renderNewMessageList(query){
-  var listEl = document.getElementById('newMessageList');
-  if(!listEl || !allFriendsForNewMessage) return;
-  var q = (query || '').trim().toLowerCase();
-  var filtered = q
-    ? allFriendsForNewMessage.filter(function(p){ return (p.display_name || '').toLowerCase().indexOf(q) !== -1; })
-    : allFriendsForNewMessage;
-  listEl.innerHTML = '';
-  if(filtered.length === 0){
-    listEl.innerHTML = '<div class="form-note">' + t('community.noResults') + '</div>';
-    return;
-  }
-  filtered.forEach(function(p){
-    var row = document.createElement('button');
-    row.type = 'button';
-    row.className = 'chat-new-message-row';
-    row.textContent = p.display_name || t('notif.someone');
-    row.addEventListener('click', function(){
-      document.getElementById('newMessagePanel').classList.add('hidden');
-      document.getElementById('newMessageSearch').value = '';
-      openChatWithUser(p.id);
-    });
-    listEl.appendChild(row);
-  });
-}
 
-function loadChatSidebar(){
-  var list = document.getElementById('chatSidebarList');
-  if(!list || !isSignedIn()) return;
-  try { luxGroupsLoad(); } catch(e){ console.warn('[gruppi]', e); } // v255: i gruppi, sopra
-  var uid = currentUserId();
-
-  var threadsStep = fetch(SUPABASE_URL + '/rest/v1/dm_threads?select=*&or=(user_a.eq.' + encodeURIComponent(uid) + ',user_b.eq.' + encodeURIComponent(uid) + ')', { headers: communityHeaders() })
-    .then(function(r){ return r.ok ? r.json() : []; });
-  threadsStep.catch(function(){}); // senza rete: l'errore lo gestisce il ramo qui sotto, non resta "in sospeso"
-
-  fetch(SUPABASE_URL + '/rest/v1/friendships?select=requester_id,addressee_id&status=eq.accepted&or=(requester_id.eq.' + encodeURIComponent(uid) + ',addressee_id.eq.' + encodeURIComponent(uid) + ')', { headers: communityHeaders() })
-    .then(function(r){ return r.ok ? r.json() : []; })
-    .then(function(friendships){
-      var otherIds = friendships.map(function(f){ return f.requester_id === uid ? f.addressee_id : f.requester_id; });
-      // la richiesta profili parte SUBITO, appena sappiamo chi sono gli amici —
-      // non aspetta che arrivino anche le conversazioni: le due chiamate corrono
-      // in parallelo invece che una dopo l'altra, dimezzando l'attesa percepita
-      var profilesStep = otherIds.length === 0
-        ? Promise.resolve([])
-        : fetch(SUPABASE_URL + '/rest/v1/profiles?id=in.(' + otherIds.map(encodeURIComponent).join(',') + ')&select=id,display_name,avatar_url,last_seen', { headers: communityHeaders() })
-            .then(function(r){ return r.ok ? r.json() : []; });
-
-      return Promise.all([profilesStep, threadsStep]).then(function(results){
-        var profiles = results[0], threads = results[1];
-        var threadByOtherId = {}, archivedByOtherId = {};
-        threads.forEach(function(th){
-          var st = dmThreadState(th, uid);
-          if(!st.archived) threadByOtherId[st.otherId] = th;
-          else archivedByOtherId[st.otherId] = th; // prima sparivano per sempre: ora si possono ripristinare
-        });
-        var archivedProfiles = profiles.filter(function(p){ return archivedByOtherId[p.id] && !threadByOtherId[p.id]; });
-        // solo conversazioni davvero iniziate — chi cancelli sparisce per
-        // davvero da qui; per scriverne una nuova c'è il bottone "Nuovo messaggio"
-        profiles = profiles.filter(function(p){ return threadByOtherId[p.id]; });
-        profiles.sort(function(a,b){
-          return (a.display_name || '').localeCompare(b.display_name || '', 'it', { sensitivity:'base' });
-        });
-        renderChatSidebar(profiles, threadByOtherId, archivedProfiles, archivedByOtherId);
-      });
-    })
-    .catch(function(err){
-      console.warn('Chat sidebar load failed:', err);
-      if(list.querySelector('.chat-sidebar-row')) return; // c'è già una lista: resta quella, riprova il prossimo aggiornamento
-      list.innerHTML = '<p class="form-note">' + t('community.loadError') + ' <button type="button" class="retry-link">' + t('community.retry') + '</button></p>';
-      list.querySelector('.retry-link').addEventListener('click', loadChatSidebar);
-    });
-}
 
 /* Rubrica amici in stile WhatsApp: TUTTI gli amici accettati, in ordine
    alfabetico, con pallino online/offline — non più solo le conversazioni
    già iniziate. Se un amico ha già una conversazione, mostriamo comunque
    l'anteprima dell'ultimo messaggio e i pulsanti Archivia/Elimina. */
 var chatSidebarArchivedOpen = false;
-function renderChatSidebar(profiles, threadByOtherId, archivedProfiles, archivedByOtherId){
-  var list = document.getElementById('chatSidebarList');
-  if(!list) return;
-  var uid = currentUserId();
-  archivedProfiles = archivedProfiles || [];
-  list.innerHTML = '';
-  if(profiles.length === 0 && archivedProfiles.length === 0){
-    list.innerHTML = '<p class="form-note">' + t('community.noDms') + '</p>';
-    return;
-  }
-  if(profiles.length === 0) list.innerHTML = '<p class="form-note">' + t('community.noDms') + '</p>';
-
-  var rowsByThreadId = {}; // per aggiornare l'anteprima dell'ultimo messaggio
-
-  profiles.forEach(function(p){
-    var th = threadByOtherId[p.id];
-    var st = th ? dmThreadState(th, uid) : null;
-    var unread = st ? !st.read : false;
-    var online = isOnlineSince(p.last_seen);
-    var name = p.display_name || t('userDir.title');
-
-    var row = document.createElement('div');
-    row.className = 'chat-sidebar-row' + (unread ? ' unread' : '') + (th && th.id === currentChatThreadId ? ' active' : '');
-    row.dataset.otherId = p.id;
-
-    var main = document.createElement('div');
-    main.className = 'chat-sidebar-row-main';
-    main.innerHTML =
-      '<span class="chat-sidebar-avatar-wrap">' +
-        avatarHtml(p.avatar_url, name, p.id, 'chat-sidebar-avatar') +
-        '<span class="chat-sidebar-dot ' + (online ? 'online' : 'offline') + '"></span>' +
-      '</span>' +
-      '<span class="chat-sidebar-info">' +
-        '<span class="chat-sidebar-name">' + escapeHtml(name) + '</span>' +
-        '<span class="chat-sidebar-preview">' + (th ? '…' : '') + '</span>' +
-      '</span>' +
-      '<span class="chat-sidebar-meta">' +
-        (th && th.last_message_at ? '<span class="chat-sidebar-time">' + notifTimeAgo(th.last_message_at) + '</span>' : '') +
-        (unread ? '<span class="chat-sidebar-unread-dot"></span>' : '') +
-      '</span>';
-    main.addEventListener('click', function(){
-      // tre casi possibili: dentro chat.html si apre sul posto con tutto il resto
-      // dell'interfaccia già presente; dentro il cassetto del segnalibro si apre lì
-      // dentro (ha la sua vista conversazione, con gli stessi id ma un contesto suo);
-      // da qualunque altra pagina (es. la scheda Chat di Contatti) si naviga per davvero
-      if(document.getElementById('chatBox')) openChatWithUser(p.id, true);
-      else if(main.closest('#bookmarkDrawer')) openBookmarkChat(p.id);
-      else window.location.href = 'chat.html?user=' + encodeURIComponent(p.id);
-    });
-    row.appendChild(main);
-
-    if(th){
-      var actions = document.createElement('div');
-      actions.className = 'chat-sidebar-actions';
-
-      var archBtn = document.createElement('button');
-      archBtn.type = 'button';
-      archBtn.className = 'chat-sidebar-action';
-      var archLabel = t('community.archive') || 'Archivia';
-      archBtn.textContent = archLabel;
-      archBtn.setAttribute('aria-label', archLabel);
-      archBtn.addEventListener('click', function(e){
-        e.stopPropagation();
-        var mine = th.user_a === uid;
-        var field = mine ? 'archived_a' : 'archived_b';
-        setDmFlag(th.id, field, true).then(function(){ loadChatSidebar(); });
-      });
-      actions.appendChild(archBtn);
-
-      var delBtn = document.createElement('button');
-      delBtn.type = 'button';
-      delBtn.className = 'chat-sidebar-action danger';
-      var delLabel = t('chat.delete') || 'Elimina';
-      delBtn.textContent = delLabel;
-      delBtn.setAttribute('aria-label', delLabel);
-      delBtn.addEventListener('click', function(e){
-        e.stopPropagation();
-        if(!window.confirm(t('chat.deleteConfirm'))) return;
-        deleteDmThread(th.id);
-      });
-      actions.appendChild(delBtn);
-
-      row.appendChild(actions);
-      rowsByThreadId[th.id] = row;
-    }
-
-    list.appendChild(row);
-  });
-
-  // ---- conversazioni archiviate: in fondo, chiuse finché non le apri ----
-  if(archivedProfiles.length){
-    var archToggle = document.createElement('button');
-    archToggle.type = 'button';
-    archToggle.className = 'chat-sidebar-archived-toggle';
-    archToggle.setAttribute('aria-expanded', chatSidebarArchivedOpen ? 'true' : 'false');
-    archToggle.textContent = t('chat.archivedToggle').replace('{n}', archivedProfiles.length) + (chatSidebarArchivedOpen ? '  ▴' : '  ▾');
-    archToggle.addEventListener('click', function(){
-      chatSidebarArchivedOpen = !chatSidebarArchivedOpen;
-      renderChatSidebar(profiles, threadByOtherId, archivedProfiles, archivedByOtherId);
-    });
-    list.appendChild(archToggle);
-    if(chatSidebarArchivedOpen){
-      archivedProfiles.forEach(function(p){
-        var th = archivedByOtherId[p.id];
-        var name = p.display_name || t('userDir.title');
-        var row = document.createElement('div');
-        row.className = 'chat-sidebar-row is-archived';
-        var main = document.createElement('div');
-        main.className = 'chat-sidebar-row-main';
-        main.innerHTML =
-          '<span class="chat-sidebar-avatar-wrap">' + avatarHtml(p.avatar_url, name, p.id, 'chat-sidebar-avatar') + '</span>' +
-          '<span class="chat-sidebar-info"><span class="chat-sidebar-name">' + escapeHtml(name) + '</span>' +
-          '<span class="chat-sidebar-preview">' + escapeHtml(t('chat.archivedNote')) + '</span></span>';
-        main.addEventListener('click', function(){
-          if(document.getElementById('chatBox')) openChatWithUser(p.id, true);
-          else if(main.closest('#bookmarkDrawer')) openBookmarkChat(p.id);
-          else window.location.href = 'chat.html?user=' + encodeURIComponent(p.id);
-        });
-        row.appendChild(main);
-        var actions = document.createElement('div');
-        actions.className = 'chat-sidebar-actions';
-        var back = document.createElement('button');
-        back.type = 'button';
-        back.className = 'chat-sidebar-action restore';
-        back.textContent = t('chat.unarchive');
-        back.setAttribute('aria-label', t('chat.unarchive'));
-        back.addEventListener('click', function(e){
-          e.stopPropagation();
-          var field = th.user_a === uid ? 'archived_a' : 'archived_b';
-          setDmFlag(th.id, field, false).then(function(){ loadChatSidebar(); });
-        });
-        actions.appendChild(back);
-        var del = document.createElement('button');
-        del.type = 'button';
-        del.className = 'chat-sidebar-action danger';
-        del.textContent = t('chat.delete') || 'Elimina';
-        del.setAttribute('aria-label', t('chat.delete') || 'Elimina');
-        del.addEventListener('click', function(e){
-          e.stopPropagation();
-          if(!window.confirm(t('chat.deleteConfirm'))) return;
-          deleteDmThread(th.id);
-        });
-        actions.appendChild(del);
-        row.appendChild(actions);
-        list.appendChild(row);
-      });
-    }
-  }
-
-  // un'unica richiesta per tutte le anteprime, invece di una per contatto:
-  // prendiamo più messaggi recenti del necessario (ordinati dal più nuovo)
-  // e teniamo solo il primo che troviamo per ciascuna conversazione
-  var threadIds = Object.keys(rowsByThreadId);
-  if(threadIds.length > 0){
-    fetch(SUPABASE_URL + '/rest/v1/dm_messages?thread_id=in.(' + threadIds.map(encodeURIComponent).join(',') + ')&select=thread_id,body,attachment_type&order=created_at.desc&limit=' + (threadIds.length * 6), { headers: communityHeaders() })
-      .then(function(r){ return r.ok ? r.json() : []; })
-      .then(function(rows){
-        var seen = {};
-        rows.forEach(function(last){
-          if(seen[last.thread_id]) return;
-          seen[last.thread_id] = true;
-          var row = rowsByThreadId[last.thread_id];
-          if(!row) return;
-          var preview = '…';
-          if(last.attachment_type === 'image') preview = '📷 ' + t('chat.photo');
-          else if(last.attachment_type) preview = '📎 ' + t('chat.file');
-          else if(last.body && isGifUrl(last.body)) preview = 'GIF';
-          else preview = last.body || '';
-          row.querySelector('.chat-sidebar-preview').textContent = preview;
-        });
-      })
-      .catch(function(){});
-  }
-}
 
 /* Elimina definitivamente una conversazione: prima tutti i suoi messaggi,
    poi il thread stesso. Richiede che il database permetta la cancellazione
    ai due partecipanti (vedi migrazione-elimina-chat.sql) — se quel permesso
    non è stato ancora concesso, il tentativo fallisce e lo segnaliamo. */
-function deleteDmThread(threadId){
-  var session = getSession();
-  if(!session) return;
-  // prima i messaggi (possono essere zero), poi la conversazione: deve sparire davvero
-  luxDelete('dm_messages?thread_id=eq.' + encodeURIComponent(threadId), { allowEmpty: true })
-    .then(function(){ return luxDelete('dm_threads?id=eq.' + encodeURIComponent(threadId)); })
-    .then(function(){
-      if(currentChatThreadId === threadId){
-        currentChatThreadId = null;
-        var wrap = document.getElementById('chatMessages');
-        if(wrap) wrap.innerHTML = '';
-        setChatMobileView('list');
-        var url = new URL(window.location.href);
-        url.searchParams.delete('user');
-        window.history.pushState({}, '', url);
-      }
-      loadChatSidebar();
-    })
-    .catch(function(e){
-      console.warn('Delete thread failed:', e);
-      window.alert(e && e.kind && e.kind !== 'http' && e.kind !== 'network' ? luxDeleteMsg(e) : t('chat.deleteError'));
-    });
-}
 
 var chatTranslations = {}; // id messaggio -> traduzione già fatta (sopravvive al ridisegno della chat)
-function loadChatMessages(){
-  var wrap = document.getElementById('chatMessages');
-  if(!wrap || !currentChatThreadId) return;
-  wrap.innerHTML = '<p class="form-note">…</p>';
-  var threadId = currentChatThreadId;
-  var messagesStep = fetch(SUPABASE_URL + '/rest/v1/dm_messages?thread_id=eq.' + encodeURIComponent(threadId) + '&select=*&order=created_at.asc', { headers: communityHeaders() })
-    .then(function(r){ if(!r.ok) throw new Error('chat messages read failed'); return r.json(); });
-  // parte subito insieme ai messaggi, invece di aspettare che i messaggi
-  // siano arrivati prima di chiedere anche lo stato di lettura
-  var threadStep = fetch(SUPABASE_URL + '/rest/v1/dm_threads?id=eq.' + encodeURIComponent(threadId) + '&select=user_a,last_read_at_a,last_read_at_b', { headers: communityHeaders() })
-    .then(function(r){ return r.ok ? r.json() : []; });
 
-  Promise.all([messagesStep, threadStep])
-    .then(function(results){
-      var rows = results[0], thRows = results[1];
-      updateChatInfoPhotos(rows); // v223
-      wrap.innerHTML = '';
-      if(rows.length > 0) currentChatLastMessageAt = rows[rows.length - 1].created_at;
-      if(rows.length === 0){ wrap.innerHTML = '<p class="form-note">' + t('community.noMessages') + '</p>'; return; }
-      var uid = currentUserId();
-      var th = thRows[0];
-      var otherLastRead = null;
-      if(th){
-        var mineSide = th.user_a === uid;
-        otherLastRead = mineSide ? th.last_read_at_b : th.last_read_at_a;
-      }
-      rows.forEach(function(m){
-            var div = document.createElement('div');
-            div.className = 'chat-bubble ' + (m.sender_id === uid ? 'mine' : 'theirs');
-            var readByOther = otherLastRead && new Date(m.created_at) <= new Date(otherLastRead);
-            var tickHtml = (m.sender_id === uid)
-              ? '<span class="chat-tick ' + (readByOther ? 'read">✓✓' : 'sent">✓') + '</span>'
-              : '';
-            var attachHtml = '';
-            if(m.attachment_url){
-              if(m.attachment_type === 'image'){
-                attachHtml = '<img class="chat-attachment-img" src="' + coverThumbUrl(escapeHtml(m.attachment_url), 500) + '" alt="" loading="lazy">';
-              } else {
-                attachHtml = '<a class="chat-attachment-file" href="' + escapeHtml(m.attachment_url) + '" target="_blank" rel="noopener">📎 ' + escapeHtml(m.attachment_name || t('chat.file')) + '</a>';
-              }
-            }
-            var bodyHtml = m.body ? '<div class="body">' + renderBodyHtml(m.body) + '</div>' : '';
-            var showTranslate = (m.sender_id !== uid) && m.body && !isGifUrl(m.body);
-            div.innerHTML = attachHtml + bodyHtml + '<div class="chat-bubble-meta">' + notifTimeAgo(m.created_at) + tickHtml + '</div>';
-            if(showTranslate){
-              var trBtn = luxMsgTranslateBtn('dm:' + m.id, m.body); // v234: lo stesso «Traduci» dei canali
-              div.appendChild(trBtn);
-              trBtn._luxRestore(); // la chat si ridisegna a ogni messaggio nuovo: la traduzione resta
-            }
-            if(m.sender_id === uid && m.id){
-              // i propri messaggi si possono eliminare (tocca il messaggio per vedere "Elimina")
-              var delBtn = document.createElement('button');
-              delBtn.type = 'button';
-              delBtn.className = 'lux-del-btn chat-del-btn';
-              delBtn.textContent = t('common.delete');
-              delBtn.addEventListener('click', function(e){
-                e.stopPropagation();
-                if(!window.confirm(t('del.confirmMessage'))) return;
-                delBtn.disabled = true;
-                luxDelete('dm_messages?id=eq.' + encodeURIComponent(m.id)).then(function(){
-                  div.remove();
-                  loadChatMessages();
-                }).catch(function(err){ delBtn.disabled = false; luxDeleteFail(err); });
-              });
-              var metaEl = div.querySelector('.chat-bubble-meta');
-              (metaEl || div).appendChild(delBtn);
-              div.addEventListener('click', function(e){
-                if(e.target.closest('a, button')) return;
-                div.classList.toggle('show-actions');
-              });
-            }
-            wrap.appendChild(div);
-          });
-          wrap.scrollTop = wrap.scrollHeight;
-    })
-    .catch(function(e){ wrap.innerHTML = '<p class="form-note">' + t('community.loadError') + '</p>'; console.warn('Chat messages load failed:', e); });
-}
-
-function startChatPolling(otherUserIdParam){
-  if(chatPollTimer) clearInterval(chatPollTimer);
-  chatPollTimer = setInterval(function(){
-    if(!currentChatThreadId) return;
-    var query = SUPABASE_URL + '/rest/v1/dm_messages?thread_id=eq.' + encodeURIComponent(currentChatThreadId) + '&select=sender_id,created_at&order=created_at.asc';
-    if(currentChatLastMessageAt) query += '&created_at=gt.' + encodeURIComponent(currentChatLastMessageAt);
-    fetch(query, { headers: communityHeaders() })
-      .then(function(r){ return r.ok ? r.json() : []; })
-      .then(function(rows){
-        if(rows.length === 0) return;
-        var uid = currentUserId();
-        var hasIncoming = rows.some(function(m){ return m.sender_id !== uid; });
-        if(hasIncoming) playChatSound('received');
-        loadChatMessages();
-        // segna come letti anche i messaggi arrivati mentre la chat è aperta
-        var session = getSession();
-        // fuori da chat.html non c'è ?user= nell'indirizzo: usa quello passato da chi ha aperto la conversazione
-        var otherUserId = otherUserIdParam || new URLSearchParams(window.location.search).get('user');
-        if(session && otherUserId){
-          var userA = uid < otherUserId ? uid : otherUserId;
-          var field = (userA === uid) ? 'last_read_at_a' : 'last_read_at_b';
-          var patch = {}; patch[field] = new Date().toISOString();
-          fetch(SUPABASE_URL + '/rest/v1/dm_threads?id=eq.' + encodeURIComponent(currentChatThreadId), {
-            method:'PATCH',
-            headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token, 'Content-Type':'application/json' },
-            body: JSON.stringify(patch)
-          }).catch(function(){});
-        }
-      })
-      .catch(function(){});
-  }, 6000);
-}
 
 /* ============ v225: IL CAMPO DEI MESSAGGI VA A CAPO ============
    Il campo si allunga mentre scrivi, fino a 6 righe (poi scorre dentro).
@@ -15524,47 +15042,6 @@ document.addEventListener('input', function(e){
   if(el && (el.id === 'fChatMessage' || el.id === 'bmChatInput' || el.id === 'fChannelMessage')) luxAutoGrow(el);
 });
 
-function sendChatMessage(){
-  if(luxGroupCur){ luxGroupSend(); return; } // v255: nel gruppo aperto
-  var box = document.getElementById('fChatMessage');
-  var fileInput = document.getElementById('fChatAttachment');
-  var err = document.getElementById('chatMessageError');
-  var body = box.value.trim();
-  var file = fileInput.files[0];
-  err.textContent = '';
-  if(!body && !file){ err.textContent = t('err.required'); return; }
-  if(!isSignedIn()){ openAuth('login'); return; }
-  var session = getSession();
-  var sendBtn = document.getElementById('btnSendChat');
-  sendBtn.disabled = true;
-
-  var attachStep = file
-    ? uploadChatAttachment(file).then(function(url){
-        return { attachment_url: url, attachment_type: (file.type && file.type.indexOf('image/') === 0) ? 'image' : 'file', attachment_name: file.name };
-      })
-    : Promise.resolve({});
-
-  attachStep.then(function(attach){
-    var payload = { thread_id: currentChatThreadId, sender_id: currentUserId(), body: body || null };
-    for(var k in attach) payload[k] = attach[k];
-    return fetch(SUPABASE_URL + '/rest/v1/dm_messages', {
-      method:'POST',
-      headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token, 'Content-Type':'application/json' },
-      body: JSON.stringify(payload)
-    });
-  }).then(function(r){
-    if(!r.ok) throw new Error('chat message insert failed');
-    box.value = '';
-    luxAutoGrow(box); // v225: il campo torna a una riga
-    fileInput.value = '';
-    document.getElementById('chatAttachPreview').classList.add('hidden');
-    playChatSound('sent');
-    loadChatMessages();
-  }).catch(function(e){
-    err.textContent = t('chat.sendError');
-    console.warn('Chat message send failed:', e);
-  }).then(function(){ sendBtn.disabled = false; });
-}
 
 function loadChannels(){
   if(!isSignedIn()) return;
@@ -16207,41 +15684,7 @@ function sendChannelMessage(){
 var dmActiveTab = 'all'; // all | unread | important | archived
 var dmThreadsCache = [];
 
-function loadUnreadDmCount(){
-  var session = getSession();
-  var badge = document.getElementById('chatHeaderBadge');
-  var btn = document.getElementById('btnChatHeader');
-  var bookmarkDot = document.getElementById('bookmarkDot');
-  if(!isSignedIn()){ if(btn) btn.classList.add('hidden'); if(dmCountPollTimer){ clearInterval(dmCountPollTimer); dmCountPollTimer = null; } return Promise.resolve(); }
-  if(btn) btn.classList.remove('hidden');
-  var uid = currentUserId();
-  return Promise.all([fetchMyDmThreads(uid), luxGroupUnreadCount()]) // v255: anche i gruppi
-    .then(function(res){
-      var rows = res[0];
-      if(rows === null) return; // richiesta fallita: il contatore resta com'era
-      var unread = rows.filter(function(th){ return !dmThreadState(th, uid).read; }).length + (res[1] || 0);
-      if(badge){
-        if(unread > 0){ badge.textContent = unread > 99 ? '99+' : String(unread); badge.classList.remove('hidden'); }
-        else { badge.classList.add('hidden'); }
-      }
-      if(bookmarkDot) bookmarkDot.classList.toggle('hidden', unread === 0);
-      if(!dmCountPollTimer){ dmCountPollTimer = setInterval(loadUnreadDmCount, 45000); } // stesso ritmo leggero delle notifiche, non realtime
-    })
-    .catch(function(err){ console.warn('Unread DM count failed:', err); });
-}
 
-function dmThreadState(th, uid){
-  var mine = th.user_a === uid;
-  var myLastRead = mine ? th.last_read_at_a : th.last_read_at_b;
-  var unread = !!th.last_message_at && (!myLastRead || new Date(th.last_message_at) > new Date(myLastRead));
-  return {
-    read: !unread,
-    important: mine ? th.important_a : th.important_b,
-    archived: mine ? th.archived_a : th.archived_b,
-    otherId: mine ? th.user_b : th.user_a,
-    otherLastRead: mine ? th.last_read_at_b : th.last_read_at_a
-  };
-}
 
 function switchDmTab(tab){
   dmActiveTab = tab;
@@ -18610,6 +18053,2542 @@ function renderMusicLibraryTab(tab){
   }
 }
 
+/* ============ v271: LA RADIO — le radio del paese in cui sei ============
+   L'elenco delle radio viene da Radio Browser (radio-browser.info): un elenco libero e gratuito, curato da chi
+   ascolta, con decine di migliaia di radio di tutto il mondo. Il paese si capisce dal fuso orario del telefono
+   (quando viaggi cambia da solo); se ne può scegliere un altro, o «Tutto il mondo», e cercare una radio per nome.
+   La musica arriva direttamente dalla radio al telefono di chi ascolta: il sito non registra e non ritrasmette niente.
+   «In onda: artista — canzone» lo dice la funzione radio-now su Supabase (legge il titolo che molte radio mandano
+   insieme alla musica); se la funzione non c'è o la radio non lo manda, si vede solo il nome della radio. */
+var LUX_RADIO_TZ = 'Africa/Abidjan:CI,Accra:GH,Addis_Ababa:ET,Algiers:DZ,Asmara:ER,Asmera:ER,Bamako:ML,Bangui:CF,Banjul:GM,Bissau:GW,Blantyre:MW,Brazzaville:CG,Bujumbura:BI,Cairo:EG,Casablanca:MA,Ceuta:ES,Conakry:GN,Dakar:SN,Dar_es_Salaam:TZ,Djibouti:DJ,Douala:CM,El_Aaiun:EH,Freetown:SL,Gaborone:BW,Harare:ZW,Johannesburg:ZA,Juba:SS,Kampala:UG,Khartoum:SD,Kigali:RW,Kinshasa:CD,Lagos:NG,Libreville:GA,Lome:TG,Luanda:AO,Lubumbashi:CD,Lusaka:ZM,Malabo:GQ,Maputo:MZ,Maseru:LS,Mbabane:SZ,Mogadishu:SO,Monrovia:LR,Nairobi:KE,Ndjamena:TD,Niamey:NE,Nouakchott:MR,Ouagadougou:BF,Porto-Novo:BJ,Sao_Tome:ST,Timbuktu:ML,Tripoli:LY,Tunis:TN,Windhoek:NA;America/Adak:US,Anchorage:US,Anguilla:AI,Antigua:AG,Araguaina:BR,Argentina/Buenos_Aires:AR,Argentina/Catamarca:AR,Argentina/Cordoba:AR,Argentina/Jujuy:AR,Argentina/La_Rioja:AR,Argentina/Mendoza:AR,Argentina/Rio_Gallegos:AR,Argentina/Salta:AR,Argentina/San_Juan:AR,Argentina/San_Luis:AR,Argentina/Tucuman:AR,Argentina/Ushuaia:AR,Aruba:AW,Asuncion:PY,Atikokan:CA,Atka:US,Bahia:BR,Bahia_Banderas:MX,Barbados:BB,Belem:BR,Belize:BZ,Blanc-Sablon:CA,Boa_Vista:BR,Bogota:CO,Boise:US,Buenos_Aires:AR,Cambridge_Bay:CA,Campo_Grande:BR,Cancun:MX,Caracas:VE,Catamarca:AR,Cayenne:GF,Cayman:KY,Chicago:US,Chihuahua:MX,Ciudad_Juarez:MX,ComodRivadavia:AR,Coral_Harbour:CA,Cordoba:AR,Costa_Rica:CR,Coyhaique:CL,Creston:CA,Cuiaba:BR,Curacao:CW,Danmarkshavn:GL,Dawson:CA,Dawson_Creek:CA,Denver:US,Detroit:US,Dominica:DM,Edmonton:CA,Eirunepe:BR,El_Salvador:SV,Ensenada:MX,Fort_Nelson:CA,Fort_Wayne:US,Fortaleza:BR,Glace_Bay:CA,Godthab:GL,Goose_Bay:CA,Grand_Turk:TC,Grenada:GD,Guadeloupe:GP,Guatemala:GT,Guayaquil:EC,Guyana:GY,Halifax:CA,Havana:CU,Hermosillo:MX,Indiana/Indianapolis:US,Indiana/Knox:US,Indiana/Marengo:US,Indiana/Petersburg:US,Indiana/Tell_City:US,Indiana/Vevay:US,Indiana/Vincennes:US,Indiana/Winamac:US,Indianapolis:US,Inuvik:CA,Iqaluit:CA,Jamaica:JM,Jujuy:AR,Juneau:US,Kentucky/Louisville:US,Kentucky/Monticello:US,Knox_IN:US,Kralendijk:BQ,La_Paz:BO,Lima:PE,Los_Angeles:US,Louisville:US,Lower_Princes:SX,Maceio:BR,Managua:NI,Manaus:BR,Marigot:MF,Martinique:MQ,Matamoros:MX,Mazatlan:MX,Mendoza:AR,Menominee:US,Merida:MX,Metlakatla:US,Mexico_City:MX,Miquelon:PM,Moncton:CA,Monterrey:MX,Montevideo:UY,Montreal:CA,Montserrat:MS,Nassau:BS,New_York:US,Nipigon:CA,Nome:US,Noronha:BR,North_Dakota/Beulah:US,North_Dakota/Center:US,North_Dakota/New_Salem:US,Nuuk:GL,Ojinaga:MX,Panama:PA,Pangnirtung:CA,Paramaribo:SR,Phoenix:US,Port-au-Prince:HT,Port_of_Spain:TT,Porto_Acre:BR,Porto_Velho:BR,Puerto_Rico:PR,Punta_Arenas:CL,Rainy_River:CA,Rankin_Inlet:CA,Recife:BR,Regina:CA,Resolute:CA,Rio_Branco:BR,Rosario:AR,Santa_Isabel:MX,Santarem:BR,Santiago:CL,Santo_Domingo:DO,Sao_Paulo:BR,Scoresbysund:GL,Shiprock:US,Sitka:US,St_Barthelemy:BL,St_Johns:CA,St_Kitts:KN,St_Lucia:LC,St_Thomas:VI,St_Vincent:VC,Swift_Current:CA,Tegucigalpa:HN,Thule:GL,Thunder_Bay:CA,Tijuana:MX,Toronto:CA,Tortola:VG,Vancouver:CA,Virgin:VI,Whitehorse:CA,Winnipeg:CA,Yakutat:US,Yellowknife:CA;Antarctica/Casey:AQ,Davis:AQ,DumontDUrville:AQ,Macquarie:AU,Mawson:AQ,McMurdo:AQ,Palmer:AQ,Rothera:AQ,South_Pole:AQ,Syowa:AQ,Troll:AQ,Vostok:AQ;Arctic/Longyearbyen:SJ;Asia/Aden:YE,Almaty:KZ,Amman:JO,Anadyr:RU,Aqtau:KZ,Aqtobe:KZ,Ashgabat:TM,Ashkhabad:TM,Atyrau:KZ,Baghdad:IQ,Bahrain:BH,Baku:AZ,Bangkok:TH,Barnaul:RU,Beirut:LB,Bishkek:KG,Brunei:BN,Calcutta:IN,Chita:RU,Choibalsan:MN,Chongqing:CN,Chungking:CN,Colombo:LK,Dacca:BD,Damascus:SY,Dhaka:BD,Dili:TL,Dubai:AE,Dushanbe:TJ,Famagusta:CY,Gaza:PS,Harbin:CN,Hebron:PS,Ho_Chi_Minh:VN,Hong_Kong:HK,Hovd:MN,Irkutsk:RU,Istanbul:TR,Jakarta:ID,Jayapura:ID,Jerusalem:IL,Kabul:AF,Kamchatka:RU,Karachi:PK,Kashgar:CN,Kathmandu:NP,Katmandu:NP,Khandyga:RU,Kolkata:IN,Krasnoyarsk:RU,Kuala_Lumpur:MY,Kuching:MY,Kuwait:KW,Macao:MO,Macau:MO,Magadan:RU,Makassar:ID,Manila:PH,Muscat:OM,Nicosia:CY,Novokuznetsk:RU,Novosibirsk:RU,Omsk:RU,Oral:KZ,Phnom_Penh:KH,Pontianak:ID,Pyongyang:KP,Qatar:QA,Qostanay:KZ,Qyzylorda:KZ,Rangoon:MM,Riyadh:SA,Saigon:VN,Sakhalin:RU,Samarkand:UZ,Seoul:KR,Shanghai:CN,Singapore:SG,Srednekolymsk:RU,Taipei:TW,Tashkent:UZ,Tbilisi:GE,Tehran:IR,Tel_Aviv:IL,Thimbu:BT,Thimphu:BT,Tokyo:JP,Tomsk:RU,Ujung_Pandang:ID,Ulaanbaatar:MN,Ulan_Bator:MN,Urumqi:CN,Ust-Nera:RU,Vientiane:LA,Vladivostok:RU,Yakutsk:RU,Yangon:MM,Yekaterinburg:RU,Yerevan:AM;Atlantic/Azores:PT,Bermuda:BM,Canary:ES,Cape_Verde:CV,Faeroe:FO,Faroe:FO,Jan_Mayen:SJ,Madeira:PT,Reykjavik:IS,South_Georgia:GS,St_Helena:SH,Stanley:FK;Australia/ACT:AU,Adelaide:AU,Brisbane:AU,Broken_Hill:AU,Canberra:AU,Currie:AU,Darwin:AU,Eucla:AU,Hobart:AU,LHI:AU,Lindeman:AU,Lord_Howe:AU,Melbourne:AU,NSW:AU,North:AU,Perth:AU,Queensland:AU,South:AU,Sydney:AU,Tasmania:AU,Victoria:AU,West:AU,Yancowinna:AU;Brazil/Acre:BR,DeNoronha:BR,East:BR,West:BR;Canada/Atlantic:CA,Central:CA,Eastern:CA,Mountain:CA,Newfoundland:CA,Pacific:CA,Saskatchewan:CA,Yukon:CA;Chile/Continental:CL,EasterIsland:CL;Europe/Amsterdam:NL,Andorra:AD,Astrakhan:RU,Athens:GR,Belfast:GB,Belgrade:RS,Berlin:DE,Bratislava:SK,Brussels:BE,Bucharest:RO,Budapest:HU,Busingen:DE,Chisinau:MD,Copenhagen:DK,Dublin:IE,Gibraltar:GI,Guernsey:GG,Helsinki:FI,Isle_of_Man:IM,Istanbul:TR,Jersey:JE,Kaliningrad:RU,Kiev:UA,Kirov:RU,Kyiv:UA,Lisbon:PT,Ljubljana:SI,London:GB,Luxembourg:LU,Madrid:ES,Malta:MT,Mariehamn:AX,Minsk:BY,Monaco:MC,Moscow:RU,Nicosia:CY,Oslo:NO,Paris:FR,Podgorica:ME,Prague:CZ,Riga:LV,Rome:IT,Samara:RU,San_Marino:SM,Sarajevo:BA,Saratov:RU,Simferopol:UA,Skopje:MK,Sofia:BG,Stockholm:SE,Tallinn:EE,Tirane:AL,Tiraspol:MD,Ulyanovsk:RU,Uzhgorod:UA,Vaduz:LI,Vatican:VA,Vienna:AT,Vilnius:LT,Volgograd:RU,Warsaw:PL,Zagreb:HR,Zaporozhye:UA,Zurich:CH;Indian/Antananarivo:MG,Chagos:IO,Christmas:CX,Cocos:CC,Comoro:KM,Kerguelen:TF,Mahe:SC,Maldives:MV,Mauritius:MU,Mayotte:YT,Reunion:RE;Mexico/BajaNorte:MX,BajaSur:MX,General:MX;Pacific/Apia:WS,Auckland:NZ,Bougainville:PG,Chatham:NZ,Chuuk:FM,Easter:CL,Efate:VU,Enderbury:KI,Fakaofo:TK,Fiji:FJ,Funafuti:TV,Galapagos:EC,Gambier:PF,Guadalcanal:SB,Guam:GU,Honolulu:US,Johnston:UM,Kanton:KI,Kiritimati:KI,Kosrae:FM,Kwajalein:MH,Majuro:MH,Marquesas:PF,Midway:UM,Nauru:NR,Niue:NU,Norfolk:NF,Noumea:NC,Pago_Pago:AS,Palau:PW,Pitcairn:PN,Pohnpei:FM,Ponape:FM,Port_Moresby:PG,Rarotonga:CK,Saipan:MP,Samoa:AS,Tahiti:PF,Tarawa:KI,Tongatapu:TO,Truk:FM,Wake:UM,Wallis:WF,Yap:FM;US/Alaska:US,Aleutian:US,Arizona:US,Central:US,East-Indiana:US,Eastern:US,Hawaii:US,Indiana-Starke:US,Michigan:US,Mountain:US,Pacific:US,Samoa:AS;_/Cuba:CU,Egypt:EG,Eire:IE,GB:GB,GB-Eire:GB,Hongkong:HK,Iceland:IS,Iran:IR,Israel:IL,Jamaica:JM,Japan:JP,Kwajalein:MH,Libya:LY,NZ:NZ,NZ-CHAT:NZ,Navajo:US,PRC:CN,Poland:PL,Portugal:PT,ROC:TW,ROK:KR,Singapore:SG,Turkey:TR,W-SU:RU';
+var LUX_RADIO_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi (de1 è stato spento nel 2025); poi le riserve
+var LUX_RADIO_PAGE = 40;
+var LR = { st: null, playId: '', alt: -1, state: 'idle', now: '', nowArtist: '', nowSong: '', nowTimer: null, nowEmpty: 0, nowFails: 0, nowOff: false, loadTimer: null, audio: null, switching: false, retries: 0, okAt: 0 };
+var LRV = { cc: '', q: '', all: false, list: [], offset: 0, more: false, loading: false, err: false, seq: 0, countries: null, byId: {}, home: [], rz: null, returnFocus: null, qTimer: null };
+var LR_ICON = {
+  radio: '<path d="M4 9h16v11H4z"/><path d="M7.5 9 17 4.5"/><circle cx="9" cy="14.5" r="2.6"/><path d="M14.5 13h3M14.5 16h3"/>',
+  x: '<path d="M6 6l12 12M18 6 6 18"/>',
+  search: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
+  chev: '<path d="M6 9l6 6 6-6"/>',
+  globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.6 5.3 3.6 8.5s-1 6.1-3.6 8.5c-2.6-2.4-3.6-5.3-3.6-8.5s1-6.1 3.6-8.5z"/>',
+  play: '<path d="M8 5.5v13l11-6.5z"/>',
+  pause: '<path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.4z"/>'
+};
+function lrIco(name, fill){ return '<svg class="rd-ico' + (fill ? ' f' : '') + '" viewBox="0 0 24 24" aria-hidden="true">' + LR_ICON[name] + '</svg>'; }
+
+/* ---- il paese: dal fuso orario del telefono ---- */
+function luxRadioTzMap(){
+  if(luxRadioTzMap.m) return luxRadioTzMap.m;
+  var m = {};
+  LUX_RADIO_TZ.split(';').forEach(function(g){
+    var i = g.indexOf('/'), p = g.slice(0, i);
+    g.slice(i + 1).split(',').forEach(function(e){ var j = e.lastIndexOf(':'); m[(p === '_' ? '' : p + '/') + e.slice(0, j)] = e.slice(j + 1); });
+  });
+  return (luxRadioTzMap.m = m);
+}
+function luxRadioDetectCc(){
+  var cc = null;
+  try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone; if(tz) cc = luxRadioTzMap()[tz] || null; } catch(e){}
+  if(!cc){
+    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+    for(var i = 0; i < langs.length && !cc; i++){ var m = /[-_]([A-Za-z]{2})(?=$|[-_])/.exec(String(langs[i] || '')); if(m) cc = m[1].toUpperCase(); }
+  }
+  return cc || ({ it: 'IT', en: 'GB', es: 'ES', fr: 'FR', de: 'DE', pt: 'BR', ru: 'RU', zh: 'CN', ja: 'JP', hi: 'IN', bn: 'BD', ar: 'EG', pnb: 'PK' })[currentLang] || 'IT';
+}
+// un paese scelto a mano resta finché sei nello stesso posto; se viaggi, si torna al paese in cui sei
+function luxRadioCc(){
+  var auto = luxRadioDetectCc(), saved = null;
+  try { saved = JSON.parse(localStorage.getItem('lux_radio_cc') || 'null'); } catch(e){}
+  if(saved && saved.cc && saved.auto === auto) return saved.cc;
+  return auto;
+}
+function luxRadioSaveCc(cc){ try { localStorage.setItem('lux_radio_cc', JSON.stringify({ cc: cc, auto: luxRadioDetectCc() })); } catch(e){} }
+function luxRadioLocale(){ return ({ pnb: 'pa-Arab-PK', zh: 'zh-CN' })[currentLang] || currentLang || 'it'; }
+function luxRadioCountryName(cc, fallback){
+  if(cc === '*') return t('radio.world');
+  try {
+    if(typeof Intl !== 'undefined' && Intl.DisplayNames){
+      if(!luxRadioCountryName.dn) luxRadioCountryName.dn = new Intl.DisplayNames([luxRadioLocale(), 'en'], { type: 'region' });
+      var n = luxRadioCountryName.dn.of(cc);
+      if(n && n !== cc) return n;
+    }
+  } catch(e){}
+  return fallback || cc;
+}
+function luxRadioFlag(cc){
+  if(!/^[A-Z]{2}$/.test(cc || '')) return '';
+  try { return String.fromCodePoint(0x1F1E6 + cc.charCodeAt(0) - 65, 0x1F1E6 + cc.charCodeAt(1) - 65); } catch(e){ return ''; }
+}
+function luxRadioNum(n){ try { return Number(n).toLocaleString(luxRadioLocale()); } catch(e){ return String(n); } }
+
+/* ---- Radio Browser: più server, se uno non risponde si prova il successivo ---- */
+function luxRadioApi(path){
+  var list = LUX_RADIO_SERVERS.slice();
+  if(Math.random() < 0.5){ var x = list[0]; list[0] = list[1]; list[1] = x; } // il carico diviso fra i due server principali
+  var ok = null; try { ok = sessionStorage.getItem('lux_radio_srv'); } catch(e){}
+  if(ok && list.indexOf(ok) !== -1){ list.splice(list.indexOf(ok), 1); list.unshift(ok); }
+  var k = 0;
+  function attempt(){
+    if(k >= list.length) return Promise.reject(new Error('radio: nessun server risponde'));
+    var srv = list[k++];
+    var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    var timer = setTimeout(function(){ if(ctrl) ctrl.abort(); }, 6000);
+    return fetch('https://' + srv + '.api.radio-browser.info' + path, ctrl ? { signal: ctrl.signal } : undefined).then(function(r){
+      clearTimeout(timer);
+      if(!r.ok) throw new Error('radio ' + r.status);
+      return r.json();
+    }).then(function(j){
+      try { sessionStorage.setItem('lux_radio_srv', srv); } catch(e){}
+      return j;
+    }, function(){ clearTimeout(timer); return attempt(); });
+  }
+  return attempt();
+}
+function luxRadioCountries(){
+  if(LRV.countries) return Promise.resolve(LRV.countries);
+  var cached = null;
+  try { cached = JSON.parse(sessionStorage.getItem('lux_radio_countries') || 'null'); } catch(e){}
+  if(cached && cached.length){ LRV.countries = cached; return Promise.resolve(cached); }
+  return luxRadioApi('/json/countries?hidebroken=true').then(function(rows){
+    var seen = {}, list = [];
+    (Array.isArray(rows) ? rows : []).forEach(function(r){
+      var cc = String((r && r.iso_3166_1) || '').toUpperCase(), n = Number(r && r.stationcount) || 0;
+      if(!/^[A-Z]{2}$/.test(cc) || n <= 0) return;
+      if(seen[cc]){ seen[cc].n += n; return; }
+      seen[cc] = { cc: cc, n: n, en: String(r.name || cc) };
+      list.push(seen[cc]);
+    });
+    LRV.countries = list;
+    try { sessionStorage.setItem('lux_radio_countries', JSON.stringify(list)); } catch(e){}
+    return list;
+  });
+}
+
+/* ---- le stazioni ---- */
+function luxRadioClean(r){
+  var url = String((r && (r.url_resolved || r.url)) || '').trim();
+  if(!r || !r.stationuuid || !/^https?:\/\//i.test(url)) return null;
+  var logo = String(r.favicon || '').trim();
+  return {
+    id: String(r.stationuuid), url: url,
+    name: (String(r.name || '').replace(/\s+/g, ' ').trim() || '—').slice(0, 80),
+    logo: /^https?:\/\/[^\s"'<>]+$/i.test(logo) ? logo.replace(/^http:/i, 'https:') : '',
+    tags: String(r.tags || '').split(',').map(function(x){ return x.trim(); }).filter(function(x){ return x && x.length <= 20; }).slice(0, 2),
+    place: String(r.state || '').replace(/\s+/g, ' ').trim().slice(0, 40),
+    cc: String(r.countrycode || '').toUpperCase(), alts: []
+  };
+}
+function luxRadioNameKey(name){ return String(name || '').toLowerCase().replace(/[\s\-_.,·|:;()\[\]'"!¡?¿+*\/\\]+/g, ''); }
+// la stessa radio compare a volte più volte (con indirizzi diversi): una riga sola, gli altri indirizzi di riserva
+function luxRadioMerge(list, rows){
+  var byKey = {};
+  list.forEach(function(s){ byKey[luxRadioNameKey(s.name)] = s; });
+  (Array.isArray(rows) ? rows : []).forEach(function(r){
+    var s = luxRadioClean(r);
+    if(!s) return;
+    var key = luxRadioNameKey(s.name), have = byKey[key];
+    if(!have){ byKey[key] = s; list.push(s); return; }
+    if(have.id === s.id || have.url === s.url || have.alts.some(function(a){ return a.url === s.url; })) return;
+    if(!have.logo && s.logo) have.logo = s.logo;
+    if(/^http:/i.test(have.url) && /^https:/i.test(s.url) && LR.st !== have){
+      have.alts.unshift({ id: have.id, url: have.url }); have.id = s.id; have.url = s.url; // prima l'indirizzo sicuro (https)
+    } else have.alts.push({ id: s.id, url: s.url });
+    if(have.alts.length > 4) have.alts.length = 4;
+  });
+  return list;
+}
+function luxRadioIndex(list){ (list || []).forEach(function(s){ LRV.byId[s.id] = s; }); }
+function luxRadioFind(id){ return LRV.byId[id] || null; }
+
+function luxRadioFetch(reset){
+  var seq = ++LRV.seq;
+  if(reset){ LRV.offset = 0; LRV.list = []; LRV.more = false; }
+  LRV.loading = true; LRV.err = false;
+  luxRadioRenderList();
+  var p = ['hidebroken=true', 'order=clickcount', 'reverse=true', 'limit=' + LUX_RADIO_PAGE, 'offset=' + LRV.offset];
+  if(!LRV.all) p.push('countrycode=' + encodeURIComponent(LRV.cc));
+  if(LRV.q) p.push('name=' + encodeURIComponent(LRV.q));
+  return luxRadioApi('/json/stations/search?' + p.join('&')).then(function(rows){
+    if(seq !== LRV.seq) return;
+    rows = Array.isArray(rows) ? rows : [];
+    LRV.more = rows.length >= LUX_RADIO_PAGE;
+    LRV.offset += rows.length;
+    luxRadioMerge(LRV.list, rows);
+    luxRadioIndex(LRV.list);
+    LRV.loading = false;
+    luxRadioRenderList();
+  }, function(){
+    if(seq !== LRV.seq) return;
+    LRV.loading = false; LRV.err = true;
+    luxRadioRenderList();
+  });
+}
+
+/* ---- ascoltare ---- */
+function luxRadioAudio(){
+  if(LR.audio) return LR.audio;
+  var a = document.createElement('audio');
+  a.id = 'luxRadioAudio';
+  a.preload = 'none';
+  a.setAttribute('playsinline', '');
+  a.hidden = true;
+  document.body.appendChild(a);
+  a.addEventListener('playing', function(){
+    clearTimeout(LR.loadTimer);
+    if(!LR.st) return;
+    if(Date.now() - LR.okAt > 60000) LR.retries = 0; // suona da un po': si torna a poter riattaccare
+    LR.okAt = Date.now();
+    LR.state = 'playing';
+    luxRadioUi();
+    luxRadioMediaMeta();
+    if(!LR.nowTimer && !LR.nowOff) luxRadioPollNow(1200);
+  });
+  a.addEventListener('waiting', function(){ if(LR.st && LR.state === 'playing'){ LR.state = 'loading'; luxRadioUi(); } });
+  a.addEventListener('pause', function(){
+    // solo una pausa decisa dal telefono mentre suonava (cuffie staccate, una chiamata…); le altre le ha già sistemate il sito
+    if(!LR.st || LR.switching || LR.state !== 'playing' || !a.paused) return;
+    LR.state = 'paused'; luxRadioUi(); luxRadioMediaMeta();
+  });
+  a.addEventListener('error', function(){
+    if(!a.error || !LR.st || LR.switching || !a.getAttribute('src')) return; // un errore di un indirizzo di prima: niente
+    if(LR.state === 'loading' || LR.state === 'playing') luxRadioFail();
+  });
+  a.addEventListener('ended', function(){ if(LR.st && LR.state === 'playing') luxRadioResume(); }); // la diretta si è interrotta: si riattacca
+  LR.audio = a;
+  return a;
+}
+// sul sito (https) si ascolta solo l'indirizzo sicuro: per le radio con «http://» si prova la loro versione https
+function luxRadioSrc(url){ return String(url || '').replace(/^http:/i, 'https:'); }
+function luxRadioStopSongs(){
+  try {
+    var m = document.getElementById('musicPlayerMedia');
+    if(m) m.pause();
+    if(document.getElementById('musicPlayerOverlay') && typeof destroyMusicPlayerOverlay === 'function') destroyMusicPlayerOverlay();
+  } catch(e){}
+}
+function luxRadioStart(id, url){
+  var a = luxRadioAudio();
+  LR.playId = id; LR.state = 'loading';
+  LR.switching = true;
+  try { a.pause(); } catch(e){}
+  a.src = luxRadioSrc(url);
+  LR.switching = false;
+  var p = null;
+  try { p = a.play(); } catch(e){}
+  if(p && p.catch) p.catch(function(err){
+    if(LR.playId !== id) return;
+    if(err && err.name === 'NotAllowedError'){ LR.state = 'paused'; luxRadioUi(); return; } // il telefono vuole un tocco: basta premere ▶
+    if(err && err.name === 'AbortError') return;
+    luxRadioFail();
+  });
+  clearTimeout(LR.loadTimer);
+  LR.loadTimer = setTimeout(function(){ if(LR.playId === id && LR.state === 'loading') luxRadioFail(); }, 15000);
+}
+function luxRadioPlay(s){
+  if(!s) return;
+  if(LR.st && (LR.st.id === s.id || luxRadioNameKey(LR.st.name) === luxRadioNameKey(s.name))){
+    if(LR.state === 'playing' || LR.state === 'loading'){ luxRadioPause(); return; }
+    if(LR.state === 'paused'){ luxRadioResume(); return; }
+  }
+  luxRadioStopSongs();
+  clearTimeout(LR.nowTimer); LR.nowTimer = null;
+  LR.st = s; LR.alt = -1; LR.now = ''; LR.nowArtist = ''; LR.nowSong = ''; LR.nowEmpty = 0; LR.nowFails = 0; LR.retries = 0; LR.okAt = 0;
+  luxRadioStart(s.id, s.url);
+  luxRadioApi('/json/url/' + encodeURIComponent(s.id)).catch(function(){}); // conta l'ascolto nell'elenco, come chiede Radio Browser
+  luxRadioRemember(s);
+  luxRadioUi();
+  luxRadioMediaMeta();
+}
+function luxRadioFail(){
+  if(!LR.st) return;
+  clearTimeout(LR.loadTimer);
+  var s = LR.st;
+  if(LR.state === 'playing' && LR.retries < 3){
+    LR.retries++;
+    LR.state = 'loading';
+    luxRadioUi();
+    var pid = LR.playId;
+    setTimeout(function(){ if(LR.st === s && LR.playId === pid && LR.state === 'loading') luxRadioResume(); }, 1500);
+    return;
+  }
+  if(s.alts && LR.alt + 1 < s.alts.length){ LR.alt++; luxRadioStart(s.alts[LR.alt].id, s.alts[LR.alt].url); luxRadioUi(); return; } // un altro indirizzo della stessa radio
+  LR.state = 'error';
+  clearTimeout(LR.nowTimer); LR.nowTimer = null;
+  LR.switching = true;
+  try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){}
+  LR.switching = false;
+  luxRadioUi();
+  luxRadioMediaMeta();
+}
+function luxRadioPause(){
+  if(!LR.st) return;
+  LR.state = 'paused';
+  clearTimeout(LR.loadTimer);
+  clearTimeout(LR.nowTimer); LR.nowTimer = null;
+  LR.switching = true;
+  try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){} // in pausa non scarica niente: alla ripresa si torna in diretta
+  LR.switching = false;
+  luxRadioUi();
+  luxRadioMediaMeta();
+}
+function luxRadioResume(){
+  if(!LR.st) return;
+  luxRadioStopSongs();
+  var s = LR.st, alt = LR.alt >= 0 ? s.alts[LR.alt] : null;
+  luxRadioStart(alt ? alt.id : s.id, alt ? alt.url : s.url);
+  luxRadioUi();
+  luxRadioMediaMeta();
+}
+function luxRadioStop(quiet){
+  if(!LR.st && LR.state === 'idle') return;
+  clearTimeout(LR.loadTimer);
+  clearTimeout(LR.nowTimer); LR.nowTimer = null;
+  LR.st = null; LR.playId = ''; LR.state = 'idle'; LR.now = ''; LR.nowArtist = ''; LR.nowSong = '';
+  if(LR.audio){
+    LR.switching = true;
+    try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){}
+    LR.switching = false;
+  }
+  if(!quiet && 'mediaSession' in navigator){
+    try { navigator.mediaSession.metadata = null; navigator.mediaSession.playbackState = 'none'; } catch(e){}
+    ['play', 'pause', 'stop'].forEach(function(k){ try { navigator.mediaSession.setActionHandler(k, null); } catch(e){} });
+  }
+  luxRadioUi();
+}
+
+/* ---- «In onda»: chi sta cantando (funzione radio-now su Supabase) ---- */
+function luxRadioPollNow(delay){
+  clearTimeout(LR.nowTimer);
+  LR.nowTimer = setTimeout(luxRadioNowTick, delay || 0);
+}
+function luxRadioNowTick(){
+  LR.nowTimer = null;
+  if(LR.nowOff || !LR.st || LR.state !== 'playing') return;
+  var id = LR.playId;
+  fetch(SUPABASE_URL + '/functions/v1/radio-now?id=' + encodeURIComponent(id)).then(function(r){
+    if(!r.ok){
+      LR.nowFails++;
+      if(r.status === 401 || r.status === 403 || r.status === 404 || LR.nowFails >= 3) LR.nowOff = true; // la funzione non c'è (ancora): basta il nome della radio
+      throw new Error('radio-now ' + r.status);
+    }
+    return r.json();
+  }).then(function(d){
+    LR.nowFails = 0;
+    if(!LR.st || LR.playId !== id) return;
+    var title = (d && d.ok !== false) ? String(d.title || '').slice(0, 160) : '';
+    LR.nowEmpty = title ? 0 : LR.nowEmpty + 1;
+    if(title !== LR.now){
+      LR.now = title; LR.nowArtist = String((d && d.artist) || ''); LR.nowSong = String((d && d.song) || '');
+      luxRadioUi(); luxRadioMediaMeta();
+    }
+  }).catch(function(){}).then(function(){
+    if(LR.nowOff || !LR.st || LR.state !== 'playing' || LR.playId !== id || LR.nowTimer) return;
+    luxRadioPollNow(LR.nowEmpty >= 4 ? 180000 : (document.visibilityState === 'hidden' ? 90000 : 30000)); // una radio che non manda titoli: si chiede di rado
+  });
+}
+document.addEventListener('visibilitychange', function(){
+  if(document.visibilityState === 'visible' && LR.st && LR.state === 'playing' && !LR.nowOff) luxRadioPollNow(400);
+});
+// lo schermo bloccato e le cuffie: il nome della radio, il brano, i tasti pausa e ferma
+function luxRadioMediaMeta(){
+  if(!('mediaSession' in navigator)) return;
+  try {
+    if(!LR.st) return;
+    var s = LR.st;
+    if(typeof MediaMetadata !== 'undefined'){
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: LR.now ? (LR.nowSong || LR.now) : s.name,
+        artist: LR.now ? ((LR.nowArtist ? LR.nowArtist + ' · ' : '') + s.name) : t('radio.live'),
+        album: t('radio.title') + ' · ' + s.name,
+        artwork: s.logo ? [{ src: s.logo, sizes: '256x256' }] : [{ src: 'luxtify-icon-512.png', sizes: '512x512', type: 'image/png' }]
+      });
+    }
+    navigator.mediaSession.playbackState = (LR.state === 'playing' || LR.state === 'loading') ? 'playing' : 'paused';
+    navigator.mediaSession.setActionHandler('play', function(){ luxRadioResume(); });
+    navigator.mediaSession.setActionHandler('pause', function(){ luxRadioPause(); });
+    try { navigator.mediaSession.setActionHandler('stop', function(){ luxRadioStop(); }); } catch(e){}
+    ['previoustrack', 'nexttrack', 'seekto', 'seekbackward', 'seekforward'].forEach(function(k){ try { navigator.mediaSession.setActionHandler(k, null); } catch(e){} });
+  } catch(e){}
+}
+
+/* ---- ascoltate di recente (solo su questo telefono) ---- */
+function luxRadioRecent(){
+  try {
+    var a = JSON.parse(localStorage.getItem('lux_radio_recent') || '[]');
+    return Array.isArray(a) ? a.filter(function(s){ return s && s.id && s.url && s.name; }).map(function(s){
+      return { id: String(s.id), url: String(s.url), name: String(s.name).slice(0, 80), logo: /^https:\/\//.test(s.logo || '') ? s.logo : '', tags: Array.isArray(s.tags) ? s.tags.slice(0, 2).map(String) : [],
+        place: String(s.place || '').slice(0, 40), cc: String(s.cc || ''), alts: Array.isArray(s.alts) ? s.alts.filter(function(a){ return a && a.id && a.url; }).slice(0, 2) : [] };
+    }).slice(0, 8) : [];
+  } catch(e){ return []; }
+}
+function luxRadioRemember(s){
+  var k = luxRadioNameKey(s.name);
+  var a = luxRadioRecent().filter(function(x){ return x.id !== s.id && luxRadioNameKey(x.name) !== k; });
+  a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, alts: (s.alts || []).slice(0, 2) });
+  try { localStorage.setItem('lux_radio_recent', JSON.stringify(a.slice(0, 8))); } catch(e){}
+}
+
+/* ---- disegno ---- */
+function luxRadioHue(name){ var h = 0, s = String(name || ''); for(var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360; return h; }
+function luxRadioInitials(name){
+  var w = String(name || '').replace(/[^\p{L}\p{N}\s]/gu, ' ').trim().split(/\s+/).filter(Boolean);
+  var x = w.length > 1 ? w[0].charAt(0) + w[1].charAt(0) : (w[0] || '?').slice(0, 2);
+  return x.toUpperCase();
+}
+function luxRadioLogo(s, cls){
+  return '<span class="rd-logo' + (cls ? ' ' + cls : '') + '" style="--rd-h:' + luxRadioHue(s.name) + '"><b>' + escapeHtml(luxRadioInitials(s.name)) + '</b>' +
+    (s.logo ? '<img src="' + escapeHtml(s.logo) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' : '') + '</span>';
+}
+function luxRadioRowHtml(s){
+  var sub = s.tags.concat(s.place ? [s.place] : []).join(' · ');
+  return '<button type="button" class="rd-row" data-rd-id="' + escapeHtml(s.id) + '">' + luxRadioLogo(s) +
+    '<span class="rd-tx"><span class="rd-nm" dir="auto">' + escapeHtml(s.name) + '</span>' +
+    (sub ? '<span class="rd-sub" dir="auto">' + escapeHtml(sub) + '</span>' : '') +
+    '<span class="rd-st" dir="auto"></span></span><span class="rd-act" aria-hidden="true"></span></button>';
+}
+function luxRadioCardHtml(s){
+  return '<button type="button" class="rd-card" data-rd-id="' + escapeHtml(s.id) + '">' + luxRadioLogo(s, 'big') +
+    '<span class="rd-card-nm" dir="auto">' + escapeHtml(s.name) + '</span><span class="rd-card-st" dir="auto"></span></button>';
+}
+function luxRadioStatusText(){
+  if(!LR.st) return '';
+  if(LR.state === 'loading') return t('radio.connecting');
+  if(LR.state === 'paused') return t('radio.paused');
+  if(LR.state === 'error') return t('radio.cantPlay');
+  return LR.now ? t('radio.onAir') + ': ' + LR.now : t('radio.live');
+}
+function luxRadioSkeleton(){
+  var h = '';
+  for(var i = 0; i < 7; i++) h += '<div class="rd-skel" aria-hidden="true"><span></span><i></i></div>';
+  return '<p class="rd-note">' + escapeHtml(t('radio.loading')) + '</p>' + h;
+}
+function luxRadioRenderList(){
+  var box = document.getElementById('rdList');
+  if(!box) return;
+  var label = LRV.q ? t('radio.found') : t('radio.top');
+  if(LRV.err && !LRV.list.length){
+    box.innerHTML = '<div class="rd-empty"><p>' + escapeHtml(t('radio.error')) + '</p><button type="button" class="rd-pillbtn" data-rd-retry>' + escapeHtml(t('radio.retry')) + '</button></div>';
+    return;
+  }
+  if(LRV.loading && !LRV.list.length){ box.innerHTML = luxRadioSkeleton(); return; }
+  if(!LRV.list.length){
+    box.innerHTML = '<div class="rd-empty"><p>' + escapeHtml(LRV.q ? t('radio.empty') : t('radio.none')) + '</p>' +
+      (LRV.all ? '' : '<button type="button" class="rd-pillbtn" data-rd-world>' + lrIco('globe') + escapeHtml(t('radio.searchAll')) + '</button>') + '</div>';
+    return;
+  }
+  box.innerHTML = '<h3 class="rd-label">' + escapeHtml(label) + '</h3><div class="rd-rows">' + LRV.list.map(luxRadioRowHtml).join('') + '</div>' +
+    (LRV.more ? '<div class="rd-morebox"><button type="button" class="rd-pillbtn" data-rd-more' + (LRV.loading ? ' disabled' : '') + '>' + escapeHtml(LRV.loading ? t('radio.loading') : t('radio.more')) + '</button></div>' : '') +
+    (LRV.err ? '<p class="rd-note rd-warn">' + escapeHtml(t('radio.error')) + '</p>' : '') +
+    '<p class="rd-src">' + escapeHtml(t('radio.source')) + ' · <a href="https://www.radio-browser.info" target="_blank" rel="noopener">radio-browser.info</a></p>';
+  luxRadioPaint();
+}
+function luxRadioRenderRecent(){
+  var box = document.getElementById('rdRecent');
+  if(!box) return;
+  var rec = (LRV.q || LRV.all) ? [] : luxRadioRecent();
+  rec = rec.map(function(s){ return LRV.byId[s.id] && LRV.byId[s.id].name === s.name ? LRV.byId[s.id] : s; });
+  luxRadioIndex(rec.filter(function(s){ return !LRV.byId[s.id]; }));
+  box.innerHTML = rec.length ? '<h3 class="rd-label">' + escapeHtml(t('radio.recent')) + '</h3><div class="rd-cards">' + rec.map(luxRadioCardHtml).join('') + '</div>' : '';
+  luxRadioPaint();
+}
+function luxRadioWhere(){
+  var el = document.getElementById('rdWhere');
+  if(!el) return;
+  if(LRV.all){ el.innerHTML = lrIco('globe') + '<span>' + escapeHtml(t('radio.world')) + '</span>'; return; }
+  var c = (LRV.countries || []).filter(function(x){ return x.cc === LRV.cc; })[0];
+  el.innerHTML = '<span class="rd-flag" aria-hidden="true">' + luxRadioFlag(LRV.cc) + '</span><span>' + escapeHtml(luxRadioCountryName(LRV.cc, c && c.en)) +
+    (c ? ' · ' + escapeHtml(t('radio.count').replace('{n}', luxRadioNum(c.n))) : '') + '</span>';
+}
+function luxRadioFillCountries(){
+  var sel = document.getElementById('rdCountry');
+  if(!sel) return;
+  var here = luxRadioDetectCc();
+  var build = function(list){
+    var byCc = {};
+    (list || []).forEach(function(c){ byCc[c.cc] = c; });
+    [here, LRV.cc].forEach(function(cc){ if(cc && cc !== '*' && !byCc[cc]) byCc[cc] = { cc: cc, n: 0, en: cc }; });
+    var arr = Object.keys(byCc).map(function(cc){ return { cc: cc, name: luxRadioCountryName(cc, byCc[cc].en) }; });
+    var coll = null; try { coll = new Intl.Collator(luxRadioLocale()); } catch(e){}
+    arr.sort(function(a, b){ return coll ? coll.compare(a.name, b.name) : (a.name < b.name ? -1 : 1); });
+    sel.innerHTML = '<option value="*">' + escapeHtml(t('radio.world')) + '</option>' + arr.map(function(c){
+      return '<option value="' + c.cc + '">' + escapeHtml(c.name + (c.cc === here ? ' · ' + t('radio.here') : '')) + '</option>';
+    }).join('');
+    sel.value = LRV.all ? '*' : LRV.cc;
+    luxRadioWhere();
+  };
+  build([]);
+  luxRadioCountries().then(build, function(){});
+}
+// lo stato di ogni riga e scheda, senza ridisegnarle (le immagini non si ricaricano)
+function luxRadioPaint(){
+  var on = LR.st ? LR.st.id : '', onKey = LR.st ? luxRadioNameKey(LR.st.name) : '';
+  Array.prototype.forEach.call(document.querySelectorAll('.rd-row[data-rd-id], .rd-card[data-rd-id]'), function(el){
+    var s = luxRadioFind(el.getAttribute('data-rd-id'));
+    var me = !!(LR.st && s && (s.id === on || s === LR.st || luxRadioNameKey(s.name) === onKey));
+    el.classList.toggle('is-on', me);
+    el.classList.toggle('is-loading', me && LR.state === 'loading');
+    el.classList.toggle('is-playing', me && LR.state === 'playing');
+    el.classList.toggle('is-paused', me && LR.state === 'paused');
+    el.classList.toggle('is-err', me && LR.state === 'error');
+    var name = s ? s.name : '';
+    el.setAttribute('aria-label', (me && (LR.state === 'playing' || LR.state === 'loading') ? t('radio.pauseName') : t('radio.play')).replace('{name}', name));
+    var st = el.querySelector('.rd-st, .rd-card-st');
+    if(st) st.textContent = me ? luxRadioStatusText() : '';
+    var act = el.querySelector('.rd-act');
+    if(act){
+      var want = !me ? 'play' : LR.state === 'loading' ? 'spin' : LR.state === 'playing' ? 'eq' : LR.state === 'error' ? 'err' : 'play';
+      if(act.getAttribute('data-k') !== want){
+        act.setAttribute('data-k', want);
+        act.innerHTML = want === 'spin' ? '<span class="rd-spin"></span>' : want === 'eq' ? '<span class="rd-eq"><i></i><i></i><i></i></span>' : want === 'err' ? '<span class="rd-errmark">!</span>' : lrIco('play', true);
+      }
+    }
+  });
+}
+function luxRadioBarHtml(kind){
+  var s = LR.st;
+  if(!s) return '';
+  var playing = LR.state === 'playing' || LR.state === 'loading';
+  var main = luxRadioLogo(s, 'sm') + '<span class="rd-bar-tx"><span class="rd-bar-nm" dir="auto">' + escapeHtml(s.name) + '</span><span class="rd-bar-now" dir="auto">' + escapeHtml(luxRadioStatusText()) + '</span></span>';
+  return (kind === 'pill' ? '<button type="button" class="rd-bar-main" data-rd-open aria-label="' + escapeHtml(t('radio.title') + ': ' + s.name) + '">' + main + '</button>' : '<div class="rd-bar-main">' + main + '</div>') +
+    '<button type="button" class="rd-bbtn' + (LR.state === 'error' ? ' is-err' : '') + '" data-rd-toggle aria-label="' + escapeHtml(playing ? t('radio.pause') : t('radio.resume')) + '">' + (LR.state === 'loading' ? '<span class="rd-spin"></span>' : lrIco(playing ? 'pause' : 'play', true)) + '</button>' +
+    '<button type="button" class="rd-bbtn ghost" data-rd-stop aria-label="' + escapeHtml(t('radio.stop')) + '">' + lrIco('x') + '</button>';
+}
+function luxRadioUi(){
+  luxRadioPaint();
+  var bar = document.getElementById('rdBar');
+  if(bar){ bar.hidden = !LR.st; bar.innerHTML = luxRadioBarHtml('bar'); }
+  luxRadioPill();
+  // Luxtify da computer: il riquadro «In riproduzione»
+  var np = document.getElementById('luxtifyNow');
+  if(np && typeof updateLuxtifyNowPanel === 'function'){
+    try {
+      if(LR.st){
+        if(np.getAttribute('data-rd-prev') === null) np.setAttribute('data-rd-prev', np.innerHTML);
+        updateLuxtifyNowPanel(LR.now ? (LR.nowSong || LR.now) : LR.st.name, LR.now ? (LR.nowArtist || LR.st.name) : t('radio.live'), LR.st.logo || '');
+      } else if(np.getAttribute('data-rd-prev') !== null){
+        if(!document.getElementById('musicPlayerMedia')) np.innerHTML = np.getAttribute('data-rd-prev');
+        np.removeAttribute('data-rd-prev');
+      }
+    } catch(e){}
+  }
+}
+// la radio continua mentre giri per la pagina: una barretta in basso, sopra la barra delle sezioni
+function luxRadioPill(){
+  var pill = document.getElementById('luxRadioPill');
+  var show = !!LR.st && !document.getElementById('luxRadio');
+  if(!show){ if(pill) pill.remove(); return; }
+  if(!pill){
+    pill = document.createElement('div');
+    pill.id = 'luxRadioPill';
+    pill.className = 'rd-pill';
+    pill.setAttribute('role', 'region');
+    pill.setAttribute('aria-label', t('radio.title'));
+    if(luxIsRtl()) pill.setAttribute('dir', 'rtl');
+    pill.addEventListener('click', luxRadioBarClick);
+    pill.innerHTML = luxRadioBarHtml('pill');
+    document.body.appendChild(pill);
+    luxRadioPillPos();
+    return;
+  }
+  pill.innerHTML = luxRadioBarHtml('pill');
+}
+function luxRadioPillPos(){
+  var pill = document.getElementById('luxRadioPill');
+  if(!pill) return;
+  var vh = window.innerHeight, vw = document.documentElement.clientWidth, top = vh;
+  var all = document.body.getElementsByTagName('*');
+  for(var i = 0; i < all.length; i++){
+    var el = all[i];
+    if(el === pill || pill.contains(el)) continue;
+    var cs = getComputedStyle(el);
+    if(cs.position !== 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') continue;
+    var r = el.getBoundingClientRect();
+    if(r.height < 24 || r.width < vw * 0.5 || r.bottom < vh - 4 || r.top < vh * 0.55) continue; // solo le barre fisse in fondo allo schermo
+    if(r.top < top) top = r.top;
+  }
+  pill.style.bottom = Math.max(12, Math.round(vh - top + 10)) + 'px';
+}
+function luxRadioBarClick(e){
+  var b = e.target.closest('[data-rd-toggle], [data-rd-stop], [data-rd-open]');
+  if(!b) return;
+  if(b.hasAttribute('data-rd-open')){ openLuxRadio(); return; }
+  if(b.hasAttribute('data-rd-stop')){ luxRadioStop(); return; }
+  if(LR.state === 'playing' || LR.state === 'loading') luxRadioPause(); else luxRadioResume();
+}
+
+/* ---- la finestra della radio ---- */
+function openLuxRadio(){
+  var ov = document.getElementById('luxRadio');
+  if(ov){ var x0 = ov.querySelector('[data-rd-close]'); if(x0) x0.focus(); return; }
+  LRV.returnFocus = document.activeElement;
+  if(!LRV.cc) LRV.cc = luxRadioCc();
+  ov = document.createElement('div');
+  ov.id = 'luxRadio';
+  ov.className = 'rd-overlay';
+  ov.setAttribute('role', 'dialog');
+  ov.setAttribute('aria-modal', 'true');
+  ov.setAttribute('aria-label', t('radio.title'));
+  if(luxIsRtl()) ov.setAttribute('dir', 'rtl');
+  ov.innerHTML =
+    '<header class="rd-head">' +
+      '<button type="button" class="rd-x" data-rd-close aria-label="' + escapeHtml(t('radio.close')) + '">' + lrIco('x') + '</button>' +
+      '<div class="rd-head-tx"><h2 class="rd-title">' + lrIco('radio') + '<span>' + escapeHtml(t('radio.title')) + '</span></h2><p class="rd-where" id="rdWhere"></p></div>' +
+    '</header>' +
+    '<div class="rd-tools">' +
+      '<label class="rd-country"><span class="rd-sr">' + escapeHtml(t('radio.country')) + '</span><select id="rdCountry"></select>' + lrIco('chev') + '</label>' +
+      '<label class="rd-search">' + lrIco('search') + '<span class="rd-sr">' + escapeHtml(t('radio.search')) + '</span><input type="search" id="rdSearch" placeholder="' + escapeHtml(t('radio.search')) + '" autocomplete="off" enterkeyhint="search" maxlength="60"></label>' +
+    '</div>' +
+    '<div class="rd-body" id="rdBody"><div id="rdRecent"></div><div id="rdList"></div></div>' +
+    '<div class="rd-bar" id="rdBar" hidden></div>';
+  document.body.appendChild(ov);
+  document.documentElement.classList.add('rd-open');
+  var search = ov.querySelector('#rdSearch');
+  search.value = LRV.q;
+  ov.addEventListener('click', function(e){
+    var el = e.target.closest('[data-rd-close], [data-rd-id], [data-rd-retry], [data-rd-more], [data-rd-world], [data-rd-toggle], [data-rd-stop]');
+    if(!el) return;
+    if(el.hasAttribute('data-rd-close')){ closeLuxRadio(); return; }
+    if(el.hasAttribute('data-rd-id')){ luxRadioPlay(luxRadioFind(el.getAttribute('data-rd-id'))); return; }
+    if(el.hasAttribute('data-rd-retry')){ luxRadioFetch(true); return; }
+    if(el.hasAttribute('data-rd-more')){ luxRadioFetch(false); return; }
+    if(el.hasAttribute('data-rd-world')){ LRV.all = true; var sw = document.getElementById('rdCountry'); if(sw) sw.value = '*'; luxRadioWhere(); luxRadioRenderRecent(); luxRadioFetch(true); return; }
+    luxRadioBarClick(e);
+  });
+  ov.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true); // un logo che non si apre: restano le iniziali
+  ov.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ e.stopPropagation(); closeLuxRadio(); } });
+  ov.querySelector('#rdCountry').addEventListener('change', function(e){
+    var v = e.target.value;
+    if(v === '*'){ LRV.all = true; }
+    else { LRV.all = false; LRV.cc = v; luxRadioSaveCc(v); }
+    luxRadioWhere(); luxRadioRenderRecent(); luxRadioFetch(true);
+  });
+  search.addEventListener('input', function(){
+    clearTimeout(LRV.qTimer);
+    LRV.qTimer = setTimeout(function(){
+      var q = search.value.replace(/\s+/g, ' ').trim();
+      if(q.length === 1) return;
+      if(q === LRV.q) return;
+      LRV.q = q; luxRadioRenderRecent(); luxRadioFetch(true);
+    }, 380);
+  });
+  search.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); search.blur(); } });
+  luxRadioFillCountries();
+  luxRadioRenderRecent();
+  if(LRV.list.length && !LRV.err) luxRadioRenderList(); else luxRadioFetch(true);
+  luxRadioUi();
+  var x = ov.querySelector('[data-rd-close]');
+  if(x) x.focus();
+}
+function closeLuxRadio(){
+  var ov = document.getElementById('luxRadio');
+  if(ov) ov.remove();
+  document.documentElement.classList.remove('rd-open');
+  luxRadioUi();
+  try { if(LRV.returnFocus && LRV.returnFocus.focus && document.body.contains(LRV.returnFocus)) LRV.returnFocus.focus(); } catch(e){}
+}
+
+/* ---- Luxtify: «Radio · il tuo paese» nella home ---- */
+function luxRadioHome(){
+  var sec = document.getElementById('luxtifyRadioSection'), row = document.getElementById('luxtifyRadioRow');
+  if(!sec || !row) return;
+  var cc = luxRadioCc();
+  var title = document.getElementById('luxtifyRadioTitle');
+  if(title) title.textContent = t('radio.homeTitle').replace('{country}', luxRadioCountryName(cc));
+  luxRadioApi('/json/stations/search?hidebroken=true&order=clickcount&reverse=true&limit=24&countrycode=' + encodeURIComponent(cc)).then(function(rows){
+    var list = luxRadioMerge([], rows).slice(0, 12);
+    if(!list.length) return;
+    LRV.home = list;
+    luxRadioIndex(list);
+    row.innerHTML = list.map(luxRadioCardHtml).join('');
+    sec.classList.remove('hidden');
+    luxRadioPaint();
+  }, function(){});
+  if(!row.dataset.rdBound){
+    row.dataset.rdBound = '1';
+    row.addEventListener('click', function(e){
+      var c = e.target.closest('[data-rd-id]');
+      if(!c) return;
+      var s = luxRadioFind(c.getAttribute('data-rd-id'));
+      if(s) luxRadioPlay(s);
+    });
+    row.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true);
+  }
+  var all = document.getElementById('luxtifyRadioAll');
+  if(all && !all.dataset.rdBound){ all.dataset.rdBound = '1'; all.addEventListener('click', function(){ openLuxRadio(); }); }
+}
+function luxRadioCloseMenus(){
+  try {
+    var nav = document.getElementById('mainNavDropdown'), trig = document.getElementById('btnMainMenu');
+    if(nav && nav.classList.contains('open')){ nav.classList.remove('open'); if(trig){ trig.classList.remove('open'); trig.setAttribute('aria-expanded', 'false'); } }
+    var sh = document.getElementById('appTuSheet');
+    if(sh && sh.classList.contains('open')){ var c = document.getElementById('appTuClose') || document.getElementById('appTuBackdrop'); if(c) c.click(); }
+  } catch(e){}
+}
+function luxRadioInit(){
+  if(luxRadioInit.done) return;
+  luxRadioInit.done = true;
+  // «Radio» nel menu, in «Tu» e a sinistra da computer: si apre qui, senza cambiare pagina
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('[data-rd-link]') : null;
+    if(!a) return;
+    e.preventDefault();
+    luxRadioCloseMenus();
+    openLuxRadio();
+  });
+  var nav = document.getElementById('luxtifyNavRadio');
+  if(nav) nav.addEventListener('click', function(){ openLuxRadio(); });
+  luxRadioHome();
+  window.addEventListener('resize', function(){ clearTimeout(LRV.rz); LRV.rz = setTimeout(luxRadioPillPos, 200); });
+  if(/[?&]radio=1(?:&|$)/.test(window.location.search || '')) setTimeout(openLuxRadio, 0);
+}
+
+/* ============ v272: MESSAGGI — elenco e conversazione nuovi; niente avviso per i propri messaggi ============
+   - «Da leggere» conta solo i messaggi dell'ALTRA persona arrivati dopo l'ultima lettura. Prima bastava
+     l'ora dell'ultimo messaggio: appena scrivevi tu, la tua chat tornava «da leggere» (il numero su
+     «Messaggi», il pallino nell'elenco). Scrivere, o avere la chat aperta, la segna come letta con
+     l'ora del server (non quella del telefono, che può essere indietro).
+   - Elenco: cerca (chat e amici), filtri Tutte / Non lette / Gruppi / Preferite, chat e gruppi insieme
+     in ordine di tempo, «Tu:» e le spunte nell'anteprima, quanti messaggi da leggere, ⋯ per segnare come
+     letta, preferite, archivia, elimina. Compaiono anche le chat con chi non è (ancora) tra gli amici.
+   - Conversazione: i giorni («Oggi», «Ieri»…), l'ora su ogni messaggio, le bolle raggruppate, la riga
+     «N messaggi non letti», ↓ per tornare in fondo, il menu del messaggio (Rispondi, Copia, Traduci,
+     Elimina), la risposta con la citazione, il messaggio che compare subito mentre parte (e «tocca per
+     riprovare» se non parte), i link che si aprono, i messaggi precedenti a richiesta.
+   - Il campo di scrittura su una riga sola, con «Invia» tondo. */
+
+var LUX_MX_IC = {
+  back: '<path d="M15 5l-7 7 7 7"/>',
+  search: '<circle cx="11" cy="11" r="6.3"/><path d="M15.8 15.8L20 20"/>',
+  x: '<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>',
+  compose: '<path d="M4.5 19.5h4.2L19.2 9a2.2 2.2 0 0 0-3.1-3.1L5.6 16.4z"/><path d="M14.4 7.6l3.1 3.1"/>',
+  group: '<circle cx="9" cy="8.5" r="3.2"/><path d="M3.2 19c.6-3.3 2.9-5.1 5.8-5.1 1.5 0 2.8.5 3.8 1.4"/><path d="M18 13.5v6M15 16.5h6"/><circle cx="16.6" cy="8.8" r="2.5"/>',
+  dots: '<path d="M12 5.2h.01M12 12h.01M12 18.8h.01" stroke-width="3.2"/>',
+  reply: '<path d="M9.5 7.5L4.5 12l5 4.5"/><path d="M5 12h9a5.5 5.5 0 0 1 5.5 5.5v1"/>',
+  copy: '<rect x="8.5" y="8.5" width="11" height="11" rx="2.2"/><path d="M15.5 8.5V6.6a2.1 2.1 0 0 0-2.1-2.1H6.6a2.1 2.1 0 0 0-2.1 2.1v6.8a2.1 2.1 0 0 0 2.1 2.1h1.9"/>',
+  translate: '<path d="M4 6.5h9M8.5 4.5v2M6.2 6.5c.8 2.9 2.6 5.1 5.3 6.4M10.8 6.5c-.8 3.3-2.9 5.8-6.3 7.2"/><path d="M12.8 20l3.6-8.5L20 20M14 17.2h4.8"/>',
+  trash: '<path d="M4.5 7h15M9.5 7V4.6h5V7M6.6 7l.9 12.6h9l.9-12.6"/><path d="M10.2 10.8v5.4M13.8 10.8v5.4"/>',
+  star: '<path d="M12 4l2.4 5 5.5.7-4 3.8 1 5.4L12 16.3l-4.9 2.6 1-5.4-4-3.8 5.5-.7z"/>',
+  archive: '<path d="M3.8 5.5h16.4v4H3.8zM5.3 9.5v9h13.4v-9M10 13h4"/>',
+  unarchive: '<path d="M3.8 5.5h16.4v4H3.8zM5.3 9.5v9h13.4v-9"/><path d="M12 17v-4.6M9.9 14.3L12 12.2l2.1 2.1"/>',
+  read: '<path d="M4.5 12.5l4.4 4.4L19.5 6.5"/>',
+  info: '<circle cx="12" cy="12" r="8.6"/><path d="M12 11v5.4M12 7.7h.01"/>',
+  image: '<rect x="3.6" y="5" width="16.8" height="14" rx="2.2"/><circle cx="9" cy="10" r="1.6"/><path d="M20.4 15.6l-4.8-4.8-8 8.2"/>',
+  mute: '<path d="M9.6 5.7A4.7 4.7 0 0 1 16.7 9.8v3.6l1.5 2.6H9.4"/><path d="M6.9 9.3v4.1L5.4 16h2.5M10 19a2 2 0 0 0 4 0M4.5 4.5l15 15"/>',
+  bell: '<path d="M6.6 15.4V11a5.4 5.4 0 0 1 10.8 0v4.4l1.6 2.6H5z"/><path d="M10 20.2a2 2 0 0 0 4 0"/>',
+  chev: '<path d="M7.5 10l4.5 4.5 4.5-4.5"/>',
+  down: '<path d="M12 5.5v12.5M6.5 12.8L12 18.3l5.5-5.5"/>',
+  send: '<path d="M5 12.2L19.6 5.1l-4.3 14.1-3.6-5.5z"/><path d="M11.7 13.7l7.9-8.6"/>',
+  attach: '<path d="M19.6 11.6l-7.4 7.4a4.8 4.8 0 0 1-6.8-6.8l7.9-7.9a3.2 3.2 0 0 1 4.6 4.6l-7.9 7.9a1.6 1.6 0 0 1-2.3-2.3l7.2-7.2"/>',
+  clock: '<circle cx="12" cy="12" r="7.6"/><path d="M12 7.8V12l2.8 1.8"/>',
+  alert: '<circle cx="12" cy="12" r="8.6"/><path d="M12 7.6v5.6M12 16.5h.01"/>',
+  tick: '<path d="M4.6 12.6l4 4 9.6-10"/>',
+  ticks: '<path d="M2.2 12.8l3.8 3.8 9.4-9.8"/><path d="M10.6 16l.6.6 9.4-9.8"/>',
+  people: '<circle cx="9" cy="8.5" r="3.2"/><path d="M3.2 19c.6-3.3 2.9-5.1 5.8-5.1s5.2 1.8 5.8 5.1"/><circle cx="16.8" cy="9.4" r="2.6"/><path d="M15.9 14.2c2.6-.2 4.4 1.3 4.9 4.8"/>'
+};
+function luxMxIcon(id, cls){ return '<svg class="lux-mx-ic' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (LUX_MX_IC[id] || '') + '</svg>'; }
+function luxMxEsc(s){ return escapeHtml(s == null ? '' : String(s)); }
+function luxMxT(key, fb){ var v = t(key); return (v && v !== key) ? v : (fb || key); }
+
+/* ---------- le ore e i giorni ---------- */
+function luxMxDate(iso){ if(!iso) return null; var d = new Date(iso); return isNaN(d) ? null : d; }
+function luxMxMs(iso){ var d = luxMxDate(iso); return d ? d.getTime() : 0; }
+function luxMxDayKey(d){ return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+function luxMxDaysAgo(d){
+  var n = new Date();
+  return Math.round((new Date(n.getFullYear(), n.getMonth(), n.getDate()) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 86400000);
+}
+function luxMxFmt(d, o){ try { return d.toLocaleString(luxLocale(), o); } catch(e){ try { return d.toLocaleString(undefined, o); } catch(e2){ return ''; } } }
+function luxMxCap(s){ s = String(s || ''); if(!s) return s; try { return s.charAt(0).toLocaleUpperCase(luxLocale()) + s.slice(1); } catch(e){ return s.charAt(0).toUpperCase() + s.slice(1); } }
+function luxMxTime(iso){ var d = luxMxDate(iso); return d ? luxMxFmt(d, { hour: '2-digit', minute: '2-digit' }) : ''; }
+function luxMxDayLabel(iso){
+  var d = luxMxDate(iso);
+  if(!d) return '';
+  var n = luxMxDaysAgo(d);
+  if(n <= 0) return luxMxT('msg.today', 'Oggi');
+  if(n === 1) return luxMxT('msg.yesterday', 'Ieri');
+  if(n < 7) return luxMxCap(luxMxFmt(d, { weekday: 'long' }));
+  if(d.getFullYear() === new Date().getFullYear()) return luxMxCap(luxMxFmt(d, { weekday: 'short', day: 'numeric', month: 'long' }));
+  return luxMxFmt(d, { day: 'numeric', month: 'long', year: 'numeric' });
+}
+function luxMxListTime(iso){
+  var d = luxMxDate(iso);
+  if(!d) return '';
+  var n = luxMxDaysAgo(d);
+  if(n <= 0) return luxMxTime(iso);
+  if(n === 1) return luxMxT('msg.yesterday', 'Ieri');
+  if(n < 7) return luxMxCap(luxMxFmt(d, { weekday: 'long' }));
+  return luxMxFmt(d, { day: '2-digit', month: '2-digit', year: '2-digit' });
+}
+// «Online», «ultimo accesso oggi alle 14:02», «… ieri alle 9:10», «… il 3 dic»
+function luxMxSeen(iso){
+  var d = luxMxDate(iso);
+  if(!d) return t('userDir.offline');
+  if(isOnlineSince(iso)) return t('userDir.online');
+  var n = luxMxDaysAgo(d), tm = luxMxTime(iso);
+  if(n <= 0) return luxMxT('msg.seenToday', 'ultimo accesso oggi alle {t}').replace('{t}', tm);
+  if(n === 1) return luxMxT('msg.seenYesterday', 'ultimo accesso ieri alle {t}').replace('{t}', tm);
+  return luxMxT('msg.seenOn', 'ultimo accesso il {d}').replace('{d}', luxMxFmt(d, n < 300 ? { day: 'numeric', month: 'short' } : { day: 'numeric', month: 'short', year: 'numeric' }));
+}
+
+/* ---------- il testo dei messaggi ---------- */
+// la risposta: la prima riga è «> Nome: «testo citato»» (chi ha una pagina vecchia la legge così, ed è chiaro lo stesso)
+var LUX_MX_QUOTE = /^> ([^\n«»]{1,60}?): «([^\n«»]*)»\n/;
+function luxMxSplit(body){
+  var s = String(body == null ? '' : body);
+  var m = LUX_MX_QUOTE.exec(s);
+  if(!m) return { quote: null, text: s };
+  return { quote: { name: m[1], text: m[2] }, text: s.slice(m[0].length) };
+}
+// nelle anteprime dei gruppi le righe sono già unite: la citazione si toglie lo stesso
+function luxMxStripQuote(s){ return String(s || '').replace(/^> [^\n«»]{1,60}?: «[^«»]*»\s*/, ''); }
+function luxMxCut(s, max){
+  s = String(s || '');
+  if(s.length <= max) return s;
+  var c = s.slice(0, max - 1), sp = c.lastIndexOf(' ');
+  return (sp > max * 0.6 ? c.slice(0, sp) : c).replace(/[\s,.;:]+$/, '') + '…';
+}
+function luxMxSnippet(m, max){
+  var tx = luxMxSplit(m && m.body).text.replace(/\s+/g, ' ').trim();
+  if(tx && isGifUrl(tx)) tx = 'GIF';
+  var img = m && m.attachment_type === 'image', file = m && m.attachment_url && !img;
+  if(img) tx = '📷 ' + (tx || t('chat.photo'));
+  else if(file && !tx) tx = '📎 ' + (m.attachment_name || t('chat.file'));
+  return luxMxCut(tx, max || 90);
+}
+var LUX_MX_URL = /(^|[\s(\[«“])((?:https?:\/\/|www\.)[^\s<>"']*[^\s<>"'.,;:!?)\]»”])/gi;
+function luxMxLinks(html){
+  return String(html).split(/(<[^>]*>)/).map(function(seg, i){
+    if(i % 2) return seg;
+    return seg.replace(LUX_MX_URL, function(all, lead, url){
+      var href = /^www\./i.test(url) ? 'https://' + url : url;
+      return lead + '<a class="lux-mx-link" href="' + href + '" target="_blank" rel="noopener nofollow ugc">' + url + '</a>';
+    });
+  }).join('');
+}
+var LUX_MX_EMO = null, LUX_MX_EMO_N = null;
+try {
+  LUX_MX_EMO = new RegExp('^(?:\\p{Extended_Pictographic}|\\p{Emoji_Modifier}|\\u200d|\\ufe0f|\\s)+$', 'u');
+  LUX_MX_EMO_N = new RegExp('\\p{Extended_Pictographic}', 'gu');
+} catch(e){ LUX_MX_EMO = null; }
+function luxMxEmojiOnly(s){
+  s = String(s || '').trim();
+  if(!LUX_MX_EMO || !s || s.length > 40 || !LUX_MX_EMO.test(s)) return 0;
+  var n = (s.match(LUX_MX_EMO_N) || []).length;
+  return n >= 1 && n <= 3 ? n : 0;
+}
+function luxMxBodyHtml(text){
+  var s = String(text || '');
+  if(isGifUrl(s)) return renderBodyHtml(s);
+  return luxMxLinks(renderBodyHtml(s));
+}
+
+/* ---------- il menu (sul telefono un foglio dal basso, da computer accanto al pulsante) ---------- */
+var luxMxPop = null;
+function luxMxIsSheet(){
+  try { return window.matchMedia('(max-width: 640px)').matches || window.matchMedia('(pointer: coarse)').matches; } catch(e){ return false; }
+}
+function luxMxMenuClose(back){
+  var p = luxMxPop;
+  if(!p) return;
+  luxMxPop = null;
+  if(p.root.parentNode) p.root.parentNode.removeChild(p.root);
+  document.removeEventListener('keydown', p.onKey, true);
+  window.removeEventListener('resize', p.onWin);
+  document.removeEventListener('scroll', p.onWin, true);
+  if(p.anchor && p.anchor.classList) p.anchor.classList.remove('lux-mx-anchor-on');
+  if(back !== false && p.anchor && p.anchor.isConnected && p.anchor.focus){ try { p.anchor.focus({ preventScroll: true }); } catch(e){} }
+}
+// items: [{ ic, label, act, danger }]; opts: { title, note, confirm: { text, ok, act } }
+function luxMxMenu(anchor, items, opts){
+  luxMxMenuClose(false);
+  opts = opts || {};
+  var sheet = luxMxIsSheet() || !anchor || anchor === document.body || anchor === document.documentElement || !anchor.isConnected || !anchor.getClientRects().length;
+  var root = document.createElement('div');
+  root.className = 'lux-mx-pop' + (sheet ? ' is-sheet' : '');
+  var h = '';
+  if(opts.title) h += '<div class="lux-mx-pop-title">' + luxMxEsc(opts.title) + '</div>';
+  if(opts.confirm){
+    h += '<p class="lux-mx-pop-q">' + luxMxEsc(opts.confirm.text) + '</p><div class="lux-mx-pop-yn">' +
+      '<button type="button" class="lux-mx-pop-no" data-pop-close>' + luxMxEsc(luxMxT('msg.cancel', 'Annulla')) + '</button>' +
+      '<button type="button" class="lux-mx-pop-yes" data-pop-yes>' + luxMxEsc(opts.confirm.ok) + '</button></div>';
+  } else {
+    h += items.map(function(it, i){
+      return '<button type="button" role="menuitem" class="lux-mx-pop-item' + (it.danger ? ' is-danger' : '') + '" data-pop-i="' + i + '">' + luxMxIcon(it.ic) + '<span>' + luxMxEsc(it.label) + '</span></button>';
+    }).join('');
+  }
+  root.innerHTML = '<div class="lux-mx-pop-bg" data-pop-close></div><div class="lux-mx-pop-card" role="' + (opts.confirm ? 'alertdialog' : 'menu') + '" aria-label="' + luxMxEsc(opts.label || opts.title || luxMxT('msg.more', 'Altre azioni')) + '">' + h + '</div>';
+  document.body.appendChild(root);
+  var card = root.querySelector('.lux-mx-pop-card');
+  if(!sheet && anchor && anchor.getBoundingClientRect){
+    var r = anchor.getBoundingClientRect(), w = card.offsetWidth, ht = card.offsetHeight, vw = window.innerWidth, vh = window.innerHeight;
+    var left = opts.alignLeft ? r.left : r.right - w;
+    left = Math.max(8, Math.min(left, vw - w - 8));
+    var top = r.bottom + 6;
+    if(top + ht > vh - 8) top = Math.max(8, r.top - ht - 6);
+    card.style.left = left + 'px';
+    card.style.top = top + 'px';
+  }
+  var p = luxMxPop = { root: root, anchor: anchor };
+  if(anchor && anchor.classList) anchor.classList.add('lux-mx-anchor-on');
+  root.addEventListener('click', function(e){
+    if(e.target.closest('[data-pop-close]')){ luxMxMenuClose(); return; }
+    if(e.target.closest('[data-pop-yes]')){ var fn = opts.confirm && opts.confirm.act; luxMxMenuClose(); if(fn) fn(); return; }
+    var b = e.target.closest('[data-pop-i]');
+    if(!b) return;
+    var it = items[+b.getAttribute('data-pop-i')];
+    luxMxMenuClose(!it.keepFocus ? true : false);
+    if(it && it.act) it.act();
+  });
+  p.onKey = function(e){
+    if(luxMxPop !== p) return;
+    if(e.key === 'Escape'){ e.preventDefault(); e.stopPropagation(); luxMxMenuClose(); return; }
+    if(e.key === 'ArrowDown' || e.key === 'ArrowUp'){
+      var all = Array.prototype.slice.call(card.querySelectorAll('button'));
+      var i = all.indexOf(document.activeElement);
+      i = e.key === 'ArrowDown' ? (i + 1) % all.length : (i <= 0 ? all.length - 1 : i - 1);
+      if(all[i]){ e.preventDefault(); all[i].focus(); }
+    }
+  };
+  document.addEventListener('keydown', p.onKey, true);
+  if(!sheet){
+    p.onWin = function(e){ if(luxMxPop === p && !(e && e.target && e.target.nodeType === 1 && root.contains(e.target))) luxMxMenuClose(false); };
+    window.addEventListener('resize', p.onWin);
+    document.addEventListener('scroll', p.onWin, true);
+  } else p.onWin = function(){};
+  setTimeout(function(){ var f = card.querySelector(opts.confirm ? '[data-pop-yes]' : 'button'); if(f && luxMxPop === p) try { f.focus({ preventScroll: true }); } catch(e){} }, 30);
+}
+function luxMxConfirm(anchor, text, ok, act){ luxMxMenu(anchor, [], { confirm: { text: text, ok: ok, act: act } }); }
+function luxMxCopy(text){
+  var done = function(){ luxToast(luxMxT('msg.copied', 'Testo copiato ✓')); };
+  var fallback = function(){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0'; ta.style.top = '0';
+      document.body.appendChild(ta); ta.select(); var ok = document.execCommand('copy'); ta.remove();
+      if(ok) done(); else luxToast(t('net.actionFailed'));
+    } catch(e){ luxToast(t('net.actionFailed')); }
+  };
+  try {
+    if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+    else fallback();
+  } catch(e){ fallback(); }
+}
+
+// la campanella: un avviso per un messaggio scritto da me non serve a niente (si toglie anche dal server)
+function luxNotifSkipOwn(rows){
+  var uid = currentUserId(), session = getSession();
+  if(!uid || !Array.isArray(rows)) return rows || [];
+  return rows.filter(function(n){
+    var own = !!(n && (n.type === 'dm_message' || n.type === 'group_message') && n.source_id && n.source_id === uid);
+    if(own && session && n.id != null && SUPABASE_URL){
+      fetch(SUPABASE_URL + '/rest/v1/notifications?id=eq.' + encodeURIComponent(n.id), { method: 'DELETE', headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + session.access_token } }).catch(function(){});
+    }
+    return !own;
+  });
+}
+
+/* ---------- «da leggere» (solo i messaggi dell'altra persona) ---------- */
+var luxDmUnreadCache = {}; // id conversazione -> { at, r, n }
+var luxMxReadAt = {};      // id conversazione -> l'ora con cui l'ho segnata letta (anche se il server non ha ancora risposto)
+function luxDmMyField(th, uid){ return th.user_a === uid ? 'last_read_at_a' : 'last_read_at_b'; }
+function luxDmMyRead(th, uid){
+  var r = th[luxDmMyField(th, uid)] || null, mine = luxMxReadAt[th.id];
+  if(mine && (!r || luxMxMs(mine) > luxMxMs(r))) r = mine;
+  return r;
+}
+function luxDmMaybeUnread(th, uid){
+  var r = luxDmMyRead(th, uid);
+  return !!th.last_message_at && (!r || luxMxMs(th.last_message_at) > luxMxMs(r));
+}
+function dmThreadState(th, uid){
+  var mine = th.user_a === uid;
+  var unread = luxDmMaybeUnread(th, uid), n = unread ? 1 : 0;
+  var c = luxDmUnreadCache[th.id];
+  if(unread && c && c.at === th.last_message_at && c.r === (luxDmMyRead(th, uid) || '')){ n = c.n; unread = c.n > 0; }
+  return {
+    read: !unread,
+    unreadCount: n,
+    important: !!(mine ? th.important_a : th.important_b),
+    archived: !!(mine ? th.archived_a : th.archived_b),
+    otherId: mine ? th.user_b : th.user_a,
+    otherLastRead: mine ? th.last_read_at_b : th.last_read_at_a
+  };
+}
+// conta, per le chat che POTREBBERO avere messaggi da leggere, quelli scritti dall'altra persona dopo la mia lettura
+function luxDmUnreadCounts(threads, uid){
+  var need = (threads || []).filter(function(th){
+    if(!luxDmMaybeUnread(th, uid)) return false;
+    var c = luxDmUnreadCache[th.id];
+    return !(c && c.at === th.last_message_at && c.r === (luxDmMyRead(th, uid) || ''));
+  }).slice(0, 60);
+  if(!need.length || !SUPABASE_URL) return Promise.resolve();
+  var reads = need.map(function(th){ return luxDmMyRead(th, uid); });
+  var min = reads.every(Boolean) ? reads.reduce(function(a, b){ return luxMxMs(a) <= luxMxMs(b) ? a : b; }) : null;
+  var q = SUPABASE_URL + '/rest/v1/dm_messages?thread_id=in.(' + need.map(function(th){ return encodeURIComponent(th.id); }).join(',') + ')' +
+    '&sender_id=neq.' + encodeURIComponent(uid) + (min ? '&created_at=gt.' + encodeURIComponent(min) : '') + '&select=thread_id,created_at&order=created_at.desc&limit=400';
+  return fetch(q, { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(rows){
+      if(!rows) return;
+      need.forEach(function(th){
+        var rd = luxDmMyRead(th, uid), from = rd ? luxMxMs(rd) : 0;
+        var n = rows.filter(function(m){ return m.thread_id === th.id && luxMxMs(m.created_at) > from; }).length;
+        luxDmUnreadCache[th.id] = { at: th.last_message_at, r: rd || '', n: n };
+      });
+    })
+    .catch(function(){});
+}
+// segna letta una chat privata, con un'ora del server (l'ultimo messaggio), mai all'indietro
+function luxDmMarkRead(tid, iso, otherId){
+  if(!tid || !isSignedIn() || !SUPABASE_URL) return Promise.resolve(false);
+  var uid = currentUserId();
+  var th = luxMxThread(tid);
+  var other = otherId || (th ? (th.user_a === uid ? th.user_b : th.user_a) : null) || (currentChatThreadId === tid ? currentChatOtherId : null);
+  if(!other) return Promise.resolve(false);
+  var field = (uid < other ? uid : other) === uid ? 'last_read_at_a' : 'last_read_at_b';
+  var stamp = luxMxDate(iso) ? iso : new Date().toISOString();
+  var known = luxMxReadAt[tid] || (th && th[field]) || null;
+  if(known && luxMxMs(known) >= luxMxMs(stamp)) return Promise.resolve(true);
+  luxMxReadAt[tid] = stamp;
+  if(th){ th[field] = stamp; luxDmUnreadCache[tid] = { at: th.last_message_at, r: stamp, n: 0 }; }
+  var session = getSession();
+  luxMxRenderSoon();
+  var patch = {}; patch[field] = stamp;
+  return fetch(SUPABASE_URL + '/rest/v1/dm_threads?id=eq.' + encodeURIComponent(tid), {
+    method: 'PATCH',
+    headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + session.access_token, 'Content-Type': 'application/json' },
+    body: JSON.stringify(patch)
+  }).then(function(r){
+    _dmThreadsShared.at = 0; // il prossimo conteggio rilegge le conversazioni
+    loadUnreadDmCount();
+    return r.ok;
+  }).catch(function(){ return false; });
+}
+
+function loadUnreadDmCount(){
+  var badge = document.getElementById('chatHeaderBadge');
+  var btn = document.getElementById('btnChatHeader');
+  var bookmarkDot = document.getElementById('bookmarkDot');
+  if(!isSignedIn()){ if(btn) btn.classList.add('hidden'); if(dmCountPollTimer){ clearInterval(dmCountPollTimer); dmCountPollTimer = null; } return Promise.resolve(); }
+  if(btn) btn.classList.remove('hidden');
+  var uid = currentUserId();
+  return Promise.all([fetchMyDmThreads(uid), luxGroupUnreadCount()]) // v255: anche i gruppi
+    .then(function(res){
+      var rows = res[0];
+      if(rows === null) return; // richiesta fallita: il contatore resta com'era
+      return luxDmUnreadCounts(rows, uid).then(function(){
+        if(currentUserId() !== uid) return;
+        luxMxSyncThreads(rows);
+        var unread = rows.filter(function(th){ return !dmThreadState(th, uid).read; }).length + (res[1] || 0);
+        if(badge){
+          if(unread > 0){ badge.textContent = unread > 99 ? '99+' : String(unread); badge.classList.remove('hidden'); }
+          else { badge.classList.add('hidden'); }
+        }
+        if(bookmarkDot) bookmarkDot.classList.toggle('hidden', unread === 0);
+      });
+    })
+    .then(function(){ if(!dmCountPollTimer && isSignedIn()){ dmCountPollTimer = setInterval(loadUnreadDmCount, 45000); } }) // stesso ritmo leggero delle notifiche, non realtime
+    .catch(function(err){ console.warn('Unread DM count failed:', err); });
+}
+
+/* ============ L'ELENCO DELLE CHAT ============ */
+var luxMx = { threads: null, prof: {}, prev: {}, friends: null, filter: 'all', q: '', archOpen: false, loaded: false, cur: null, gCount: {}, unarch: {} };
+function luxMxThread(tid){
+  if(luxMx.cur && luxMx.cur.th && luxMx.cur.th.id === tid) return luxMx.cur.th;
+  var list = luxMx.threads || [];
+  for(var i = 0; i < list.length; i++) if(list[i].id === tid) return list[i];
+  return null;
+}
+// le conversazioni lette di nuovo dal server: si tengono le ore di lettura più recenti già note qui
+function luxMxSyncThreads(rows){
+  if(!rows || !luxMx.threads) return;
+  var byId = {};
+  luxMx.threads.forEach(function(th){ byId[th.id] = th; });
+  var changed = false, uid = currentUserId(), who = [];
+  rows.forEach(function(fresh){
+    var old = byId[fresh.id];
+    if(!old){ luxMx.threads.push(fresh); changed = true; who.push(fresh.user_a === uid ? fresh.user_b : fresh.user_a); return; }
+    if(old.last_message_at !== fresh.last_message_at) changed = true;
+    ['last_read_at_a', 'last_read_at_b', 'last_message_at'].forEach(function(k){
+      if(luxMxMs(fresh[k]) >= luxMxMs(old[k])) old[k] = fresh[k];
+    });
+    ['important_a', 'important_b', 'archived_a', 'archived_b'].forEach(function(k){ if(k in fresh) old[k] = fresh[k]; });
+  });
+  if(changed && document.getElementById('chatSidebarList')) Promise.all([luxMxPreviews(luxMx.threads), luxMxProfiles(who)]).then(luxMxRenderInbox);
+  else luxMxRenderSoon();
+}
+var luxMxRenderT = null;
+function luxMxRenderSoon(){
+  if(luxMxRenderT) return;
+  luxMxRenderT = setTimeout(function(){ luxMxRenderT = null; luxMxRenderInbox(); }, 40);
+}
+function luxMxFriendIds(){
+  var uid = currentUserId();
+  return fetch(SUPABASE_URL + '/rest/v1/friendships?select=requester_id,addressee_id&status=eq.accepted&or=(requester_id.eq.' + encodeURIComponent(uid) + ',addressee_id.eq.' + encodeURIComponent(uid) + ')', { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(rows){ return rows.map(function(f){ return f.requester_id === uid ? f.addressee_id : f.requester_id; }); })
+    .catch(function(){ return []; });
+}
+function luxMxProfiles(ids){
+  ids = ids.filter(function(id, i){ return id && ids.indexOf(id) === i && !luxMx.prof[id]; });
+  if(!ids.length) return Promise.resolve();
+  var chunks = [];
+  for(var i = 0; i < ids.length; i += 80) chunks.push(ids.slice(i, i + 80));
+  return Promise.all(chunks.map(function(c){
+    return fetch(SUPABASE_URL + '/rest/v1/profiles?id=in.(' + c.map(encodeURIComponent).join(',') + ')&select=id,display_name,avatar_url,last_seen', { headers: communityHeaders() })
+      .then(function(r){ return r.ok ? r.json() : []; })
+      .then(function(rows){ rows.forEach(function(p){ luxMx.prof[p.id] = p; if(p.display_name) displayNameCache[p.id] = p.display_name; }); })
+      .catch(function(){});
+  }));
+}
+// l'ultimo messaggio di ogni chat (una richiesta per tutte; per le chat rimaste fuori, una ciascuna)
+function luxMxPreviews(threads){
+  var need = (threads || []).filter(function(th){ var p = luxMx.prev[th.id]; return !p || p.at !== (th.last_message_at || ''); });
+  if(!need.length) return Promise.resolve();
+  var cols = '&select=id,thread_id,sender_id,body,attachment_type,attachment_name,attachment_url,created_at';
+  var put = function(rows){
+    rows.forEach(function(m){
+      var p = luxMx.prev[m.thread_id];
+      var th = need.filter(function(x){ return x.id === m.thread_id; })[0];
+      if(!th) return;
+      if(!p || p.at !== (th.last_message_at || '') || luxMxMs(m.created_at) > luxMxMs(p.m && p.m.created_at)) luxMx.prev[m.thread_id] = { at: th.last_message_at || '', m: m };
+    });
+  };
+  return fetch(SUPABASE_URL + '/rest/v1/dm_messages?thread_id=in.(' + need.map(function(th){ return encodeURIComponent(th.id); }).join(',') + ')' + cols +
+      '&order=created_at.desc&limit=' + Math.min(400, need.length * 8), { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(rows){
+      var seen = {};
+      put(rows.filter(function(m){ if(seen[m.thread_id]) return false; seen[m.thread_id] = 1; return true; }));
+      var miss = need.filter(function(th){ return !seen[th.id]; }).slice(0, 12);
+      return Promise.all(miss.map(function(th){
+        return fetch(SUPABASE_URL + '/rest/v1/dm_messages?thread_id=eq.' + encodeURIComponent(th.id) + cols + '&order=created_at.desc&limit=1', { headers: communityHeaders() })
+          .then(function(r){ return r.ok ? r.json() : []; })
+          .then(function(rows2){ if(rows2.length) put(rows2); else luxMx.prev[th.id] = { at: th.last_message_at || '', m: null }; })
+          .catch(function(){});
+      }));
+    })
+    .catch(function(){});
+}
+// quanti messaggi da leggere in ogni gruppo
+function luxMxGroupCounts(){
+  var uid = currentUserId();
+  var need = (luxGroupsCache || []).filter(function(g){
+    if(!luxGroupUnread(g)) return false;
+    var c = luxMx.gCount[g.id];
+    return !(c && c.at === g.last_message_at && c.r === (g.last_read_at || ''));
+  });
+  if(!need.length || !SUPABASE_URL) return Promise.resolve();
+  var min = need.every(function(g){ return g.last_read_at; }) ? need.map(function(g){ return g.last_read_at; }).reduce(function(a, b){ return luxMxMs(a) <= luxMxMs(b) ? a : b; }) : null;
+  return fetch(SUPABASE_URL + '/rest/v1/chat_group_messages?group_id=in.(' + need.map(function(g){ return encodeURIComponent(g.id); }).join(',') + ')&sender_id=neq.' + encodeURIComponent(uid) +
+      (min ? '&created_at=gt.' + encodeURIComponent(min) : '') + '&select=group_id,created_at&order=created_at.desc&limit=400', { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(rows){
+      if(!rows) return;
+      need.forEach(function(g){
+        var from = luxMxMs(g.last_read_at);
+        luxMx.gCount[g.id] = { at: g.last_message_at, r: g.last_read_at || '', n: rows.filter(function(m){ return m.group_id === g.id && luxMxMs(m.created_at) > from; }).length };
+      });
+    })
+    .catch(function(){});
+}
+
+function loadChatSidebar(){
+  var list = document.getElementById('chatSidebarList');
+  if(!list || !isSignedIn() || !SUPABASE_URL) return;
+  luxMxWireList();
+  var uid = currentUserId();
+  if(luxMx.uid !== uid){ luxMx.threads = null; luxMx.prof = {}; luxMx.prev = {}; luxMx.friends = null; luxMx.loaded = false; luxMx.uid = uid; }
+  if(!luxMx.loaded && !list.querySelector('.lux-mx-row')) list.innerHTML = luxMxSkeleton();
+  try { luxGroupsLoad(); } catch(e){ console.warn('[gruppi]', e); } // v255: i gruppi (insieme alle chat)
+  var threadsStep = fetch(SUPABASE_URL + '/rest/v1/dm_threads?select=*&or=(user_a.eq.' + encodeURIComponent(uid) + ',user_b.eq.' + encodeURIComponent(uid) + ')', { headers: communityHeaders() })
+    .then(function(r){ if(!r.ok) throw new Error('dm threads ' + r.status); return r.json(); });
+  Promise.all([threadsStep, luxMxFriendIds()]).then(function(res){
+    var threads = res[0], friends = res[1];
+    if(luxMx.threads){ luxMxSyncThreads(threads); threads = luxMx.threads; } else luxMx.threads = threads;
+    luxMx.friends = friends;
+    var ids = threads.map(function(th){ return th.user_a === uid ? th.user_b : th.user_a; }).concat(friends);
+    return Promise.all([luxMxProfiles(ids), luxMxPreviews(threads), luxDmUnreadCounts(threads, uid)]);
+  }).then(function(){
+    if(currentUserId() !== uid) return;
+    luxMx.loaded = true;
+    luxMxRenderInbox();
+  }).catch(function(err){
+    console.warn('Chat sidebar load failed:', err);
+    if(list.querySelector('.lux-mx-row')) return; // c'è già un elenco: resta quello, riprova il prossimo aggiornamento
+    list.innerHTML = '<p class="form-note lux-mx-note">' + t('community.loadError') + ' <button type="button" class="retry-link">' + t('community.retry') + '</button></p>';
+    list.querySelector('.retry-link').addEventListener('click', loadChatSidebar);
+  });
+}
+function luxMxSkeleton(){
+  var row = '<div class="lux-mx-skel" aria-hidden="true"><i></i><span><b></b><em></em></span></div>';
+  return '<div class="lux-mx-skels">' + row + row + row + row + '</div>';
+}
+function luxMxNorm(s){
+  s = String(s || '').toLowerCase();
+  try { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch(e){}
+  return s;
+}
+// le righe: le chat private e i gruppi, dal più recente
+function luxMxItems(){
+  var uid = currentUserId(), items = [];
+  (luxMx.threads || []).forEach(function(th){
+    var st = dmThreadState(th, uid);
+    var p = luxMx.prof[st.otherId] || {};
+    var pv = luxMx.prev[th.id], m = pv && pv.m;
+    var open = luxMx.cur && luxMx.cur.kind === 'dm' && luxMx.cur.tid === th.id;
+    if(!m && !th.last_message_at && !open) return; // chat aperte ma senza messaggi: non si elencano
+    var at = [th.last_message_at, m && m.created_at, th.created_at].reduce(function(a, b){ return luxMxMs(b) > luxMxMs(a) ? b : a; }, null);
+    items.push({ kind: 'dm', id: th.id, th: th, st: st, other: st.otherId, name: p.display_name || displayNameCache[st.otherId] || t('notif.someone'), p: p, m: m, at: at,
+      unread: st.unreadCount, fav: st.important, archived: st.archived, online: isOnlineSince(p.last_seen), mine: !!(m && m.sender_id === uid) });
+  });
+  if(luxGroupsOk !== false) (luxGroupsCache || []).forEach(function(g){
+    var c = luxMx.gCount[g.id], unread = luxGroupUnread(g) ? ((c && c.at === g.last_message_at && c.r === (g.last_read_at || '')) ? c.n : 1) : 0;
+    if(c && unread === 0 && luxGroupUnread(g)) unread = 0;
+    items.push({ kind: 'group', id: g.id, g: g, name: g.name || '', at: g.last_message_at || g.created_at, unread: unread, muted: !!g.muted, mine: !!(g.last_sender_id && g.last_sender_id === uid) });
+  });
+  items.sort(function(a, b){ return luxMxMs(b.at) - luxMxMs(a.at); });
+  return items;
+}
+function luxMxPreviewHtml(it){
+  var uid = currentUserId();
+  if(it.kind === 'group'){
+    var g = it.g, pv = luxGroupPreview(g);
+    if(!pv) return '<span class="lux-mx-pv-empty">' + luxMxEsc(t('group.noMsgs')) + '</span>';
+    pv = luxMxStripQuote(pv) || pv;
+    var who = '';
+    if(it.mine) who = t('community.you') + ': ';
+    else if(g.last_sender_id){ var n = displayNameCache[g.last_sender_id]; if(n) who = String(n).split(' ')[0] + ': '; else getDisplayName(g.last_sender_id).then(luxMxRenderSoon); }
+    return (who ? '<span class="lux-mx-who">' + luxMxEsc(who) + '</span>' : '') + luxMxEsc(pv);
+  }
+  var m = it.m;
+  if(!m) return '<span class="lux-mx-pv-empty">' + luxMxEsc(t('community.noMessages')) + '</span>';
+  var h = '';
+  if(m.sender_id === uid){
+    var readBy = it.st.otherLastRead && luxMxMs(m.created_at) <= luxMxMs(it.st.otherLastRead);
+    h += '<span class="lux-mx-who">' + luxMxEsc(t('community.you')) + ': </span><span class="lux-tick' + (readBy ? ' is-read' : '') + '" title="' + luxMxEsc(readBy ? luxMxT('msg.read2', 'Letto') : luxMxT('msg.sent', 'Inviato')) + '">' + luxMxIcon(readBy ? 'ticks' : 'tick') + '</span>';
+  }
+  return h + luxMxEsc(luxMxSnippet(m, 120));
+}
+function luxMxRowHtml(it){
+  var active = luxMx.cur && luxMx.cur.kind === it.kind && (it.kind === 'dm' ? luxMx.cur.tid === it.id : luxMx.cur.gid === it.id);
+  var av, attrs;
+  if(it.kind === 'group'){
+    var g = it.g;
+    av = '<img class="chat-sidebar-avatar" src="' + luxMxEsc(luxGroupAvatar(g.name, g.id, g.photo_url)) + '" data-fallback="' + luxMxEsc(luxGroupAvatar(g.name, g.id)) + '" alt=""><span class="lux-group-badge">' + LUX_GROUP_ICON + '</span>';
+    attrs = ' data-kind="group" data-group-id="' + luxMxEsc(g.id) + '"';
+  } else {
+    av = avatarHtml(it.p.avatar_url, it.name, it.other, 'chat-sidebar-avatar', 96) + (it.online ? '<span class="chat-sidebar-dot online" title="' + luxMxEsc(t('userDir.online')) + '"></span>' : '');
+    attrs = ' data-kind="dm" data-thread-id="' + luxMxEsc(it.id) + '" data-other-id="' + luxMxEsc(it.other) + '"';
+  }
+  var flags = '';
+  if(it.fav) flags += '<span class="lux-mx-flag is-fav" title="' + luxMxEsc(luxMxT('msg.fFav', 'Preferite')) + '">' + luxMxIcon('star') + '</span>';
+  if(it.muted) flags += '<span class="lux-mx-flag" title="' + luxMxEsc(t('group.mutedTag')) + '">' + luxMxIcon('mute') + '</span>';
+  if(it.unread) flags += '<b class="lux-mx-count' + (it.muted ? ' is-muted' : '') + '">' + (it.unread > 99 ? '99+' : it.unread) + '</b>';
+  var label = it.name + (it.unread ? ' · ' + (it.unread === 1 ? luxMxT('msg.unread1', '1 messaggio non letto') : luxMxT('msg.unreadN', '{n} messaggi non letti').replace('{n}', it.unread)) : '');
+  return '<div class="chat-sidebar-row lux-mx-row' + (it.kind === 'group' ? ' lux-group-row' : '') + (it.unread ? ' unread' : '') + (active ? ' active' : '') + (it.muted ? ' is-muted' : '') + (it.archived ? ' is-archived' : '') + '"' + attrs + '>' +
+    '<div class="chat-sidebar-row-main" role="button" tabindex="0" aria-label="' + luxMxEsc(label) + '"' + (active ? ' aria-current="true"' : '') + '>' +
+      '<span class="chat-sidebar-avatar-wrap">' + av + '</span>' +
+      '<span class="chat-sidebar-info">' +
+        '<span class="lux-mx-l1"><span class="chat-sidebar-name">' + luxMxEsc(it.name) + '</span><span class="chat-sidebar-time">' + luxMxEsc(luxMxListTime(it.at)) + '</span></span>' +
+        '<span class="lux-mx-l2"><span class="chat-sidebar-preview">' + luxMxPreviewHtml(it) + '</span>' + (flags ? '<span class="lux-mx-flags">' + flags + '</span>' : '') + '</span>' +
+      '</span>' +
+    '</div>' +
+    '<button type="button" class="lux-mx-rowmore" aria-label="' + luxMxEsc(luxMxT('msg.more', 'Altre azioni') + ': ' + it.name) + '" aria-haspopup="menu">' + luxMxIcon('dots') + '</button>' +
+  '</div>';
+}
+function luxMxRenderInbox(){
+  var list = document.getElementById('chatSidebarList');
+  if(!list || !isSignedIn()) return;
+  if(!luxMx.loaded && !luxMx.threads) return; // (prima arriva l'elenco intero: niente righe a metà)
+  luxMxWireList();
+  var focusId = null, ae = document.activeElement;
+  if(ae && list.contains(ae)){ var fr = ae.closest('.lux-mx-row'); if(fr) focusId = (fr.dataset.threadId || fr.dataset.groupId || '') + (ae.classList.contains('lux-mx-rowmore') ? '|m' : ''); }
+  var all = luxMxItems(), q = luxMxNorm(luxMx.q).trim(), f = luxMx.filter, inDrawer = !!list.closest('#bookmarkDrawer');
+  var unreadN = all.filter(function(it){ return it.unread && !it.archived; }).length;
+  var chips = document.getElementById('luxMxChips');
+  if(chips){
+    var gc = chips.querySelector('[data-mx-f="groups"]');
+    if(gc) gc.hidden = luxGroupsOk === false; // (senza il file SQL dei gruppi il filtro non serve)
+    if(gc && gc.hidden && f === 'groups') luxMx.filter = f = 'all';
+    Array.prototype.forEach.call(chips.querySelectorAll('[data-mx-f]'), function(b){
+      var on = b.getAttribute('data-mx-f') === f;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    var cn = chips.querySelector('[data-mx-f="unread"] .lux-mx-chip-n');
+    if(cn){ cn.textContent = unreadN ? String(unreadN) : ''; cn.hidden = !unreadN; }
+  }
+  var h = '';
+  if(q){
+    var hits = all.filter(function(it){ return luxMxNorm(it.name).indexOf(q) !== -1 || (it.m && luxMxNorm(luxMxSnippet(it.m, 400)).indexOf(q) !== -1) || (it.g && luxMxNorm(luxGroupPreview(it.g)).indexOf(q) !== -1); });
+    h += hits.map(luxMxRowHtml).join('');
+    var shown = {};
+    hits.forEach(function(it){ if(it.kind === 'dm') shown[it.other] = 1; });
+    var friends = (luxMx.friends || []).filter(function(id){ var p = luxMx.prof[id]; return !shown[id] && p && luxMxNorm(p.display_name).indexOf(q) !== -1; });
+    if(friends.length){
+      h += '<div class="lux-mx-sec">' + luxMxEsc(luxMxT('msg.startWith', 'Scrivi a un amico')) + '</div>' + friends.slice(0, 20).map(function(id){
+        var p = luxMx.prof[id];
+        return '<div class="chat-sidebar-row lux-mx-row lux-mx-friend" data-kind="friend" data-other-id="' + luxMxEsc(id) + '"><div class="chat-sidebar-row-main" role="button" tabindex="0">' +
+          '<span class="chat-sidebar-avatar-wrap">' + avatarHtml(p.avatar_url, p.display_name, id, 'chat-sidebar-avatar', 96) + '</span>' +
+          '<span class="chat-sidebar-info"><span class="lux-mx-l1"><span class="chat-sidebar-name">' + luxMxEsc(p.display_name) + '</span></span>' +
+          '<span class="lux-mx-l2"><span class="chat-sidebar-preview">' + luxMxEsc(isOnlineSince(p.last_seen) ? t('userDir.online') : luxMxT('msg.newChat', 'Nuovo messaggio')) + '</span></span></span></div></div>';
+      }).join('');
+    }
+    if(!hits.length && !friends.length) h = '<div class="lux-mx-empty"><p>' + luxMxEsc(luxMxT('msg.noMatch', 'Nessuna chat trovata.')) + '</p></div>';
+  } else {
+    var main = all.filter(function(it){
+      if(it.archived) return false;
+      if(f === 'unread') return it.unread > 0;
+      if(f === 'groups') return it.kind === 'group';
+      if(f === 'fav') return it.fav;
+      return true;
+    });
+    var arch = all.filter(function(it){ return it.archived; });
+    h += main.map(luxMxRowHtml).join('');
+    if(!main.length){
+      var msgKey = f === 'unread' ? ['msg.noUnread', 'Hai letto tutto ✓'] : f === 'groups' ? ['group.empty', ''] : f === 'fav' ? ['msg.noFav', ''] : ['community.noDms', ''];
+      var act = (f === 'all' || f === 'groups') && !inDrawer ? '<button type="button" class="lux-mx-empty-btn" data-mx-act="' + (f === 'groups' ? 'group' : 'compose') + '">' + luxMxIcon(f === 'groups' ? 'group' : 'compose') + '<span>' + luxMxEsc(f === 'groups' ? t('group.new') : luxMxT('msg.startWith', 'Scrivi a un amico')) + '</span></button>' : '';
+      h += '<div class="lux-mx-empty"><p>' + luxMxEsc(luxMxT(msgKey[0], msgKey[1])) + '</p>' + act + '</div>';
+    }
+    if(arch.length && f === 'all'){
+      var archUnread = arch.filter(function(it){ return it.unread; }).length; // (le archiviate restano archiviate: qui si vede se c'è da leggere)
+      h += '<button type="button" class="chat-sidebar-archived-toggle lux-mx-archt" aria-expanded="' + (luxMx.archOpen ? 'true' : 'false') + '">' + luxMxIcon('archive') + '<span>' + luxMxEsc(t('chat.archivedToggle').replace('{n}', arch.length)) + '</span>' +
+        (archUnread ? '<b class="lux-mx-count" title="' + luxMxEsc(luxMxT('msg.fUnread', 'Non lette')) + '">' + archUnread + '</b>' : '') + luxMxIcon('chev', 'lux-mx-archt-chev') + '</button>';
+      if(luxMx.archOpen) h += '<div class="lux-mx-arch">' + arch.map(luxMxRowHtml).join('') + '</div>';
+    }
+  }
+  list.innerHTML = h;
+  if(focusId){
+    var parts = focusId.split('|'), row = list.querySelector('.lux-mx-row[data-thread-id="' + parts[0].replace(/"/g, '') + '"], .lux-mx-row[data-group-id="' + parts[0].replace(/"/g, '') + '"]');
+    var fe = row && row.querySelector(parts[1] ? '.lux-mx-rowmore' : '.chat-sidebar-row-main');
+    if(fe) try { fe.focus({ preventScroll: true }); } catch(e){}
+  }
+}
+function luxMxRowOpen(row){
+  var kind = row.dataset.kind, inDrawer = !!row.closest('#bookmarkDrawer');
+  if(kind === 'group'){ luxGroupGo(row.dataset.groupId); return; }
+  var other = row.dataset.otherId;
+  if(!other) return;
+  // tre casi: dentro chat.html si apre sul posto; nel cassetto del segnalibro si apre lì dentro; altrove si va a chat.html
+  if(document.getElementById('chatBox')) openChatWithUser(other, true);
+  else if(inDrawer) openBookmarkChat(other);
+  else window.location.href = 'chat.html?user=' + encodeURIComponent(other);
+  if(luxMx.q && document.getElementById('luxMxSearch')){ /* la ricerca resta: tornando all'elenco si ritrova */ }
+}
+function luxMxRowMenu(row, btn){
+  var uid = currentUserId(), items = [];
+  if(row.dataset.kind === 'group'){
+    var gid = row.dataset.groupId, g = (luxGroupsCache || []).filter(function(x){ return x.id === gid; })[0];
+    if(!g) return;
+    if(luxGroupUnread(g)) items.push({ ic: 'read', label: luxMxT('msg.markRead', 'Segna come letta'), act: function(){ luxMxGroupRead(g); } });
+    items.push({ ic: g.muted ? 'bell' : 'mute', label: t(g.muted ? 'group.unmute' : 'group.mute'), act: function(){
+      luxRpc('lux_gruppo_silenzia', { p_gruppo: g.id, p_muto: !g.muted }).then(function(){
+        g.muted = !g.muted;
+        if(luxGroupCur && luxGroupCur.id === g.id){ luxGroupCur.muted = g.muted; luxGroupHeader(luxGroupCur.name, luxGroupStatus(luxGroupCur)); }
+        luxToast(g.muted ? t('group.mutedOn') : t('group.mutedOff'));
+        luxGroupsShared.at = 0; luxMxRenderInbox(); loadUnreadDmCount();
+      }).catch(function(e){ luxToast(t(luxGroupErrKey(e))); });
+    } });
+    luxMxMenu(btn, items, { title: g.name });
+    return;
+  }
+  var th = luxMxThread(row.dataset.threadId);
+  if(!th) return;
+  var st = dmThreadState(th, uid), mine = th.user_a === uid, name = (luxMx.prof[st.otherId] || {}).display_name || displayNameCache[st.otherId] || '';
+  if(!st.read) items.push({ ic: 'read', label: luxMxT('msg.markRead', 'Segna come letta'), act: function(){ luxDmMarkRead(th.id, th.last_message_at, st.otherId); } });
+  items.push({ ic: 'star', label: st.important ? luxMxT('msg.favRemove', 'Togli dalle preferite') : luxMxT('msg.favAdd', 'Aggiungi alle preferite'), act: function(){ luxMxSetFav(th, !st.important); } });
+  items.push({ ic: st.archived ? 'unarchive' : 'archive', label: st.archived ? t('chat.unarchive') : t('community.archive'), act: function(){ luxMxSetArchived(th, !st.archived); } });
+  items.push({ ic: 'trash', label: luxMxT('msg.deleteChat', 'Elimina chat'), danger: true, act: function(){
+    luxMxConfirm(btn, t('chat.deleteConfirm'), t('common.delete'), function(){ deleteDmThread(th.id); });
+  } });
+  luxMxMenu(btn, items, { title: name });
+}
+function luxMxSetFav(th, on){
+  var uid = currentUserId(), field = th.user_a === uid ? 'important_a' : 'important_b';
+  th[field] = on;
+  luxMxRenderInbox();
+  setDmFlag(th.id, field, on).then(function(){ luxToast(on ? luxMxT('msg.favOn', 'Aggiunta alle preferite ★') : luxMxT('msg.favOff', 'Tolta dalle preferite')); });
+}
+function luxMxSetArchived(th, on){
+  var uid = currentUserId(), field = th.user_a === uid ? 'archived_a' : 'archived_b';
+  th[field] = on;
+  luxMxRenderInbox();
+  setDmFlag(th.id, field, on).then(function(){ luxToast(on ? luxMxT('msg.archived', 'Chat archiviata') : luxMxT('msg.unarchived', 'Chat ripristinata')); });
+}
+function luxMxGroupRead(g){
+  luxRpc('lux_gruppo_letto', { p_gruppo: g.id }).then(function(){
+    var now = new Date().toISOString();
+    g.last_read_at = luxMxMs(g.last_message_at) > luxMxMs(now) ? g.last_message_at : now;
+    luxMx.gCount[g.id] = { at: g.last_message_at, r: g.last_read_at, n: 0 };
+    luxGroupsShared.at = 0;
+    luxMxRenderInbox();
+    loadUnreadDmCount();
+  }).catch(function(e){ luxToast(t(luxGroupErrKey(e))); });
+}
+// i comandi dell'elenco (una volta sola per pagina)
+function luxMxWireList(){
+  var list = document.getElementById('chatSidebarList');
+  if(!list || list.dataset.luxMx) return;
+  list.dataset.luxMx = '1';
+  list.addEventListener('click', function(e){
+    var more = e.target.closest('.lux-mx-rowmore');
+    if(more){ e.preventDefault(); luxMxRowMenu(more.closest('.lux-mx-row'), more); return; }
+    var act = e.target.closest('[data-mx-act]');
+    if(act){ var a = act.getAttribute('data-mx-act'); if(a === 'group') luxGroupNewSheet(); else luxMxCompose(); return; }
+    if(e.target.closest('.lux-mx-archt')){ luxMx.archOpen = !luxMx.archOpen; luxMxRenderInbox(); return; }
+    var row = e.target.closest('.lux-mx-row');
+    if(row && e.target.closest('.chat-sidebar-row-main')) luxMxRowOpen(row);
+  });
+  list.addEventListener('keydown', function(e){
+    if(e.key !== 'Enter' && e.key !== ' ') return;
+    var main = e.target.closest('.chat-sidebar-row-main');
+    if(!main) return;
+    e.preventDefault();
+    luxMxRowOpen(main.closest('.lux-mx-row'));
+  });
+  list.addEventListener('contextmenu', function(e){
+    var row = e.target.closest('.lux-mx-row');
+    if(!row || row.dataset.kind === 'friend' || e.target.closest('a')) return;
+    var b = row.querySelector('.lux-mx-rowmore');
+    if(!b) return;
+    e.preventDefault();
+    luxMxRowMenu(row, b);
+  });
+}
+function luxMxCompose(){
+  var b = document.getElementById('btnNewMessage');
+  var panel = document.getElementById('newMessagePanel');
+  if(b && panel && panel.classList.contains('hidden')) b.click();
+  else if(panel){ var s = document.getElementById('newMessageSearch'); if(s) s.focus(); }
+}
+// gli amici, per «Nuovo messaggio» (con la foto)
+function loadFriendsForNewMessage(){
+  if(allFriendsForNewMessage) return Promise.resolve(allFriendsForNewMessage);
+  return (luxMx.friends ? Promise.resolve(luxMx.friends) : luxMxFriendIds()).then(function(ids){
+    luxMx.friends = ids;
+    return luxMxProfiles(ids).then(function(){
+      allFriendsForNewMessage = ids.map(function(id){ return luxMx.prof[id]; }).filter(Boolean)
+        .sort(function(a, b){ return (a.display_name || '').localeCompare(b.display_name || '', luxLocale(), { sensitivity: 'base' }); });
+      return allFriendsForNewMessage;
+    });
+  });
+}
+function renderNewMessageList(query){
+  var listEl = document.getElementById('newMessageList');
+  if(!listEl || !allFriendsForNewMessage) return;
+  var q = luxMxNorm(query).trim();
+  var filtered = q ? allFriendsForNewMessage.filter(function(p){ return luxMxNorm(p.display_name).indexOf(q) !== -1; }) : allFriendsForNewMessage;
+  listEl.innerHTML = '';
+  if(!allFriendsForNewMessage.length){ listEl.innerHTML = '<div class="form-note">' + luxMxEsc(t('group.noFriends')) + '</div>'; return; }
+  if(filtered.length === 0){ listEl.innerHTML = '<div class="form-note">' + t('community.noResults') + '</div>'; return; }
+  filtered.forEach(function(p){
+    var row = document.createElement('button');
+    row.type = 'button';
+    row.className = 'chat-new-message-row';
+    row.innerHTML = avatarHtml(p.avatar_url, p.display_name, p.id, 'lux-mx-nm-av', 72) + '<span>' + luxMxEsc(p.display_name || t('notif.someone')) + '</span>' +
+      (isOnlineSince(p.last_seen) ? '<i class="lux-mx-nm-on" title="' + luxMxEsc(t('userDir.online')) + '"></i>' : '');
+    row.addEventListener('click', function(){
+      document.getElementById('newMessagePanel').classList.add('hidden');
+      document.getElementById('newMessageSearch').value = '';
+      var nb = document.getElementById('btnNewMessage'); if(nb) nb.setAttribute('aria-expanded', 'false');
+      openChatWithUser(p.id);
+    });
+    listEl.appendChild(row);
+  });
+}
+
+/* ---- i gruppi, dentro lo stesso elenco ---- */
+function luxGroupsBlock(){ return document.getElementById('chatSidebarList'); }
+function luxGroupsRender(){ luxMxRenderSoon(); }
+function luxGroupsLoad(){
+  var list = document.getElementById('chatSidebarList');
+  if(!list || !isSignedIn()) return;
+  var old = document.getElementById('luxGroups'); if(old) old.hidden = true;
+  luxGroupsFetch(true).then(function(l){ return (l ? luxMxGroupCounts() : null); }).then(luxMxRenderSoon);
+  if(!luxGroupsTimer && document.getElementById('chatBox')){
+    luxGroupsTimer = setInterval(function(){
+      if(document.hidden || !isSignedIn()) return;
+      luxGroupsFetch(true).then(function(l){ return (l ? luxMxGroupCounts() : null); }).then(luxMxRenderSoon);
+      loadUnreadDmCount(); // (anche le chat private: anteprime e «da leggere» si aggiornano)
+    }, 30000);
+  }
+}
+
+/* ============ LA CONVERSAZIONE ============ */
+var luxMxReply = null; // { name, text } mentre si risponde a un messaggio
+function luxMxWrap(){ return document.getElementById('chatMessages'); }
+function luxMxCtx(){
+  var g = luxGroupCur;
+  return g ? { group: true, table: 'chat_group_messages', tr: 'grp:', canDel: function(m){ return m.sender_id === currentUserId() || g.role === 'admin'; } }
+           : { group: false, table: 'dm_messages', tr: 'dm:', canDel: function(m){ return m.sender_id === currentUserId(); } };
+}
+function luxMxSame(a, b){
+  if(!a || !b || a.sender_id !== b.sender_id) return false;
+  var x = luxMxDate(a.created_at), y = luxMxDate(b.created_at);
+  return !!(x && y && luxMxDayKey(x) === luxMxDayKey(y) && Math.abs(y - x) < 5 * 60000);
+}
+function luxMxBubbleOf(el){ return el && el.classList && el.classList.contains('lux-b') ? el : null; }
+function luxMxDaySep(iso){
+  var d = document.createElement('div');
+  d.className = 'lux-mx-day';
+  d.setAttribute('role', 'separator');
+  d.dataset.day = luxMxDayKey(luxMxDate(iso) || new Date());
+  d.innerHTML = '<span>' + luxMxEsc(luxMxDayLabel(iso)) + '</span>';
+  return d;
+}
+function luxMxNameOf(uid){
+  if(uid === currentUserId()) return (currentProfile && currentProfile.display_name) || displayNameCache[uid] || t('community.you');
+  var mem = luxGroupCur ? luxGroupMember(uid) : null;
+  return (mem && mem.name) || (luxMx.prof[uid] && luxMx.prof[uid].display_name) || displayNameCache[uid] || t('notif.someone');
+}
+function luxMxBubble(m, ctx){
+  var uid = currentUserId(), mine = m.sender_id === uid;
+  var div = document.createElement('div');
+  div.className = 'chat-bubble lux-b ' + (mine ? 'mine' : 'theirs') + (ctx.group ? ' lux-gbubble' : '') + (m._pending ? ' lux-pending' : '');
+  if(m.id) div.dataset.msgId = m.id;
+  div._luxMsg = m;
+  var parts = luxMxSplit(m.body), text = parts.text, html = '';
+  if(ctx.group && !mine){
+    var mem = luxGroupMember(m.sender_id);
+    var name = mem ? mem.name : (displayNameCache[m.sender_id] || t('notif.someone'));
+    html += '<a class="lux-gsender lux-person" href="' + luxMxEsc(luxProfileHref(m.sender_id || '')) + '" style="--h:' + luxNameHue(m.sender_id) + '">' + luxMxEsc(name) + '</a>';
+    html += '<img class="lux-gav" src="' + luxMxEsc(avatarSrc(mem && mem.avatar_url, name, m.sender_id, 64)) + '" alt="" loading="lazy">';
+    if(!mem && m.sender_id) getDisplayName(m.sender_id).then(function(n){ var a = div.querySelector('.lux-gsender'); if(a) a.textContent = n; });
+  }
+  if(parts.quote){
+    var qn = parts.quote.name, myName = luxMxNameOf(uid);
+    html += '<button type="button" class="lux-quote" title="' + luxMxEsc(luxMxT('msg.quoteGo', 'Vai al messaggio')) + '"><b>' + luxMxEsc(qn === myName ? t('community.you') : qn) + '</b><span>' + luxMxEsc(parts.quote.text) + '</span></button>';
+  }
+  var img = m.attachment_url && m.attachment_type === 'image';
+  if(img){
+    var src = /^blob:/.test(m.attachment_url) ? m.attachment_url : coverThumbUrl(m.attachment_url, 500);
+    html += '<img class="chat-attachment-img lux-gimg" src="' + luxMxEsc(src) + '" data-full="' + luxMxEsc(m.attachment_url) + '" alt="' + luxMxEsc(t('chat.photo')) + '" loading="lazy">';
+  } else if(m.attachment_url || (m._pending && m.attachment_name)){
+    html += '<a class="chat-attachment-file" ' + (m.attachment_url ? 'href="' + luxMxEsc(m.attachment_url) + '" target="_blank" rel="noopener"' : 'aria-disabled="true"') + '>' + luxMxIcon('attach') + '<span>' + luxMxEsc(m.attachment_name || t('chat.file')) + '</span></a>';
+  }
+  var hasText = !!(text && text.trim()), gif = hasText && isGifUrl(text), emo = hasText && !gif ? luxMxEmojiOnly(text) : 0;
+  var tm = luxMxTime(m.created_at), ticks = mine && !ctx.group;
+  var spacer = '<span class="lux-sp" aria-hidden="true" style="width:' + (tm.length * 0.52 + (ticks || m._pending ? 1.5 : 0) + 0.9).toFixed(2) + 'em"></span>';
+  if(hasText) html += '<div class="body' + (emo ? ' lux-emoji lux-emoji-' + emo : '') + (gif ? ' lux-gifbody' : '') + '">' + luxMxBodyHtml(text) + (gif ? '' : spacer) + '</div>';
+  if(!hasText && !img && (m.attachment_url || m.attachment_name)) html += spacer;
+  if(img && !hasText || gif) div.classList.add('lux-media-only');
+  var state = m._failed ? '<span class="lux-tick is-failed">' + luxMxIcon('alert') + '</span>' : m._pending ? '<span class="lux-tick is-pending">' + luxMxIcon('clock') + '</span>' : ticks ? '<span class="lux-tick" data-tick>' + luxMxIcon('tick') + '</span>' : '';
+  html += '<span class="lux-meta"><time datetime="' + luxMxEsc(m.created_at) + '">' + luxMxEsc(tm) + '</time>' + state + '</span>';
+  if(m._failed) html += '<span class="lux-mx-failed">' + luxMxEsc(luxMxT('msg.failed', 'Non inviato · tocca per riprovare')) + '</span>';
+  div.innerHTML = html;
+  if(!mine && hasText && !gif && m.id && !m._pending){
+    var trBtn = luxMsgTranslateBtn(ctx.tr + m.id, text); // v234: lo stesso «Traduci» dei canali (v272: si sceglie dal menu del messaggio)
+    trBtn.classList.add('lux-tr');
+    div.appendChild(trBtn);
+    trBtn._luxRestore(); // la traduzione già fatta resta quando la chat si ridisegna
+  }
+  if(!m._pending && !m._failed){
+    var mb = document.createElement('button');
+    mb.type = 'button';
+    mb.className = 'lux-bmenu';
+    mb.setAttribute('aria-label', luxMxT('msg.msgActions', 'Azioni sul messaggio'));
+    mb.setAttribute('aria-haspopup', 'menu');
+    mb.innerHTML = luxMxIcon('chev');
+    div.appendChild(mb);
+  }
+  return div;
+}
+// le spunte dei miei messaggi: ✓✓ quando l'altra persona ha letto
+function luxMxTicks(wrap, otherRead){
+  if(!wrap) return;
+  var lim = luxMxMs(otherRead);
+  Array.prototype.forEach.call(wrap.querySelectorAll('.lux-b.mine [data-tick]'), function(el){
+    var b = el.closest('.lux-b'), m = b && b._luxMsg;
+    var read = !!(lim && m && luxMxMs(m.created_at) <= lim);
+    if(el.classList.contains('is-read') === read) return;
+    el.classList.toggle('is-read', read);
+    el.innerHTML = luxMxIcon(read ? 'ticks' : 'tick');
+    el.setAttribute('title', read ? luxMxT('msg.read2', 'Letto') : luxMxT('msg.sent', 'Inviato'));
+  });
+}
+// i gruppi di bolle (prima e ultima), i giorni senza più messaggi
+function luxMxRegroup(wrap){
+  var kids = Array.prototype.slice.call(wrap.children);
+  for(var i = 0; i < kids.length; i++){
+    var el = kids[i];
+    if(el.classList.contains('lux-mx-day')){
+      var nx = kids[i + 1];
+      if(!nx || nx.classList.contains('lux-mx-day') || (nx.classList.contains('lux-mx-unread') && (!kids[i + 2] || !luxMxBubbleOf(kids[i + 2])))){ el.remove(); }
+      continue;
+    }
+    var b = luxMxBubbleOf(el);
+    if(!b) continue;
+    var pb = luxMxBubbleOf(kids[i - 1]), nb = luxMxBubbleOf(kids[i + 1]);
+    b.classList.toggle('lux-first', !(pb && luxMxSame(pb._luxMsg, b._luxMsg)));
+    b.classList.toggle('lux-last', !(nb && luxMxSame(b._luxMsg, nb._luxMsg)));
+  }
+}
+function luxMxClearNotes(wrap){
+  Array.prototype.forEach.call(wrap.querySelectorAll(':scope > .form-note, :scope > .lux-mx-empty-chat'), function(n){ n.remove(); });
+}
+function luxMxLastBubble(wrap){
+  for(var el = wrap.lastElementChild; el; el = el.previousElementSibling){ var b = luxMxBubbleOf(el); if(b) return b; }
+  return null;
+}
+function luxMxAtBottom(wrap){ return wrap.scrollHeight - wrap.scrollTop - wrap.clientHeight < 120; }
+// mentre arrivano le foto la chat si allunga: per qualche secondo resta ferma in fondo (o sulla riga «non letti»),
+// finché chi legge non scorre da sé
+function luxMxAnchor(wrap, el){
+  var a = wrap._luxAnch = { el: el || null, until: Date.now() + 5000 };
+  a.go = function(){
+    if(wrap._luxAnch !== a || Date.now() > a.until) return;
+    if(a.el && a.el.isConnected){
+      var dy = a.el.getBoundingClientRect().top - wrap.getBoundingClientRect().top - 14;
+      wrap.scrollTop = Math.max(0, wrap.scrollTop + dy);
+    } else wrap.scrollTop = wrap.scrollHeight;
+  };
+  a.go();
+  if(!wrap.dataset.luxAnch){
+    wrap.dataset.luxAnch = '1';
+    wrap.addEventListener('load', function(e){ var x = wrap._luxAnch; if(x && e.target && e.target.tagName === 'IMG') x.go(); }, true);
+    var stop = function(){ wrap._luxAnch = null; };
+    ['wheel', 'touchmove', 'keydown', 'mousedown'].forEach(function(ev){ wrap.addEventListener(ev, stop, { passive: true }); });
+  }
+}
+// i messaggi arrivati con l'aggiornamento che non sono già a schermo (né in partenza da qui)
+function luxMxFresh(wrap, rows){
+  var uid = currentUserId();
+  var sending = Array.prototype.map.call(wrap.querySelectorAll('.lux-b.lux-pending'), function(b){ return b._luxMsg && b._luxMsg.body; });
+  return rows.filter(function(m){
+    if(wrap.querySelector('[data-msg-id="' + String(m.id).replace(/"/g, '') + '"]')) return false;
+    if(m.sender_id === uid && sending.indexOf(m.body) !== -1) return false; // (arriva con la risposta dell'invio)
+    return true;
+  });
+}
+// aggiunge in fondo (con il giorno nuovo, se cambia)
+function luxMxAppend(wrap, rows, ctx){
+  if(!wrap || !rows.length) return [];
+  luxMxClearNotes(wrap);
+  var out = [];
+  rows.forEach(function(m){
+    var last = luxMxLastBubble(wrap), lm = last && last._luxMsg, d = luxMxDate(m.created_at);
+    if(!lm || (d && luxMxDayKey(luxMxDate(lm.created_at) || d) !== luxMxDayKey(d))) wrap.appendChild(luxMxDaySep(m.created_at));
+    var b = luxMxBubble(m, ctx);
+    wrap.appendChild(b);
+    out.push(b);
+  });
+  luxMxRegroup(wrap);
+  return out;
+}
+// tutta la conversazione, da capo (prevRead: dove mettere «N messaggi non letti»)
+function luxMxRenderAll(wrap, rows, ctx, prevRead, more){
+  wrap.innerHTML = '';
+  var uid = currentUserId(), frag = document.createDocumentFragment(), lastDay = null, divider = null, unread = 0, firstUnread = -1;
+  if(prevRead != null){
+    var from = luxMxMs(prevRead);
+    rows.forEach(function(m, i){ if(m.sender_id !== uid && luxMxMs(m.created_at) > from){ unread++; if(firstUnread < 0) firstUnread = i; } });
+  }
+  if(more){
+    var eb = document.createElement('button');
+    eb.type = 'button';
+    eb.className = 'lux-mx-earlier';
+    eb.textContent = luxMxT('msg.earlier', 'Messaggi precedenti');
+    frag.appendChild(eb);
+  }
+  rows.forEach(function(m, i){
+    var d = luxMxDate(m.created_at), key = d ? luxMxDayKey(d) : lastDay;
+    if(key !== lastDay){ frag.appendChild(luxMxDaySep(m.created_at)); lastDay = key; }
+    if(i === firstUnread && unread){
+      divider = document.createElement('div');
+      divider.className = 'lux-mx-unread';
+      divider.setAttribute('role', 'separator');
+      divider.innerHTML = '<span>' + luxMxEsc(unread === 1 ? luxMxT('msg.unread1', '1 messaggio non letto') : luxMxT('msg.unreadN', '{n} messaggi non letti').replace('{n}', unread)) + '</span>';
+      frag.appendChild(divider);
+    }
+    frag.appendChild(luxMxBubble(m, ctx));
+  });
+  wrap.appendChild(frag);
+  luxMxRegroup(wrap);
+  luxMxWireWrap(wrap);
+  luxMxAnchor(wrap, divider); // la riga «non letti» in alto (se i messaggi nuovi non stanno tutti nello schermo), altrimenti in fondo
+  luxMxFab(wrap, 0);
+}
+// i messaggi più vecchi, sopra (lo schermo resta fermo dov'era)
+function luxMxPrepend(wrap, rows, ctx, more){
+  var eb = wrap.querySelector('.lux-mx-earlier');
+  var h0 = wrap.scrollHeight, t0 = wrap.scrollTop;
+  var first = wrap.querySelector('.lux-b');
+  var frag = document.createDocumentFragment(), lastDay = null;
+  rows.forEach(function(m){
+    var d = luxMxDate(m.created_at), key = d ? luxMxDayKey(d) : lastDay;
+    if(key !== lastDay){ frag.appendChild(luxMxDaySep(m.created_at)); lastDay = key; }
+    frag.appendChild(luxMxBubble(m, ctx));
+  });
+  // il giorno del primo messaggio già a schermo: se è lo stesso, la sua etichetta non serve più
+  var firstDay = first && first.previousElementSibling && first.previousElementSibling.classList.contains('lux-mx-day') ? first.previousElementSibling : null;
+  if(firstDay && lastDay && firstDay.dataset.day === lastDay) firstDay.remove();
+  var anchor = eb ? eb.nextSibling : wrap.firstChild;
+  wrap.insertBefore(frag, anchor);
+  if(eb){ if(more) eb.disabled = false; else eb.remove(); }
+  luxMxRegroup(wrap);
+  wrap.scrollTop = t0 + (wrap.scrollHeight - h0);
+}
+
+/* ---- ↓ (tornare in fondo) ---- */
+function luxMxFab(wrap, add){
+  var host = wrap && (wrap.closest('.chat-conversation') || wrap.closest('#bookmarkChatView'));
+  if(!host) return;
+  var fab = host.querySelector(':scope > .lux-mx-fab');
+  if(!fab){
+    fab = document.createElement('button');
+    fab.type = 'button';
+    fab.className = 'lux-mx-fab';
+    fab.hidden = true;
+    fab.setAttribute('aria-label', luxMxT('msg.toBottom', 'Vai all’ultimo messaggio'));
+    fab.innerHTML = luxMxIcon('down') + '<b class="lux-mx-fab-n" hidden></b>';
+    fab.addEventListener('click', function(){
+      var w = luxMxWrap();
+      if(!w) return;
+      try { w.scrollTo({ top: w.scrollHeight, behavior: 'smooth' }); } catch(e){ w.scrollTop = w.scrollHeight; }
+      fab._n = 0;
+    });
+    host.appendChild(fab);
+  }
+  if(add === 0) fab._n = 0;
+  else if(add > 0) fab._n = (fab._n || 0) + add;
+  var away = !luxMxAtBottom(wrap) && wrap.scrollHeight - wrap.scrollTop - wrap.clientHeight > 260;
+  if(!away && !luxMxAtBottom(wrap)) away = !!fab._n;
+  if(luxMxAtBottom(wrap)) fab._n = 0;
+  var comp = host.querySelector('.chat-page-composer');
+  fab.style.bottom = ((comp && !comp.hidden ? comp.offsetHeight : 0) + 14) + 'px';
+  fab.hidden = !away;
+  var n = fab.querySelector('.lux-mx-fab-n');
+  n.hidden = !fab._n;
+  n.textContent = fab._n > 99 ? '99+' : String(fab._n || '');
+}
+
+/* ---- il menu del messaggio ---- */
+function luxMxWireWrap(wrap){
+  if(!wrap || wrap.dataset.luxMx) return;
+  wrap.dataset.luxMx = '1';
+  var lastPtr = 'mouse';
+  wrap._atBottom = true;
+  wrap.addEventListener('pointerdown', function(e){ lastPtr = e.pointerType || 'mouse'; }, { passive: true });
+  wrap.addEventListener('scroll', function(){ wrap._atBottom = luxMxAtBottom(wrap); luxMxFab(wrap); }, { passive: true });
+  // il campo di scrittura che cresce (una risposta, più righe, un allegato) non deve coprire l'ultimo messaggio
+  if(window.ResizeObserver) try { new ResizeObserver(function(){ if(wrap._atBottom && wrap.clientHeight) wrap.scrollTop = wrap.scrollHeight; }).observe(wrap); } catch(e){}
+  wrap.addEventListener('click', function(e){
+    var eb = e.target.closest('.lux-mx-earlier');
+    if(eb){ eb.disabled = true; luxMxEarlier(wrap); return; }
+    var b = e.target.closest('.lux-b');
+    if(!b) return;
+    if(b.classList.contains('lux-failed')){ luxMxRetry(b); return; }
+    var q = e.target.closest('.lux-quote');
+    if(q){ luxMxGoQuote(wrap, b); return; }
+    var im = e.target.closest('.chat-attachment-img');
+    if(im){ if(!b.classList.contains('lux-pending')) openImageLightbox(im.getAttribute('data-full') || im.src); return; }
+    var mb = e.target.closest('.lux-bmenu');
+    if(mb){ luxMxMsgMenu(b, mb); return; }
+    if(e.target.closest('a, button, input, textarea')) return;
+    if(lastPtr === 'touch' || lastPtr === 'pen'){
+      var sel = window.getSelection && String(window.getSelection());
+      if(sel) return; // (stava selezionando del testo)
+      luxMxMsgMenu(b, b.querySelector('.lux-bmenu') || b);
+    }
+  });
+  wrap.addEventListener('contextmenu', function(e){
+    var b = e.target.closest('.lux-b');
+    if(!b || b.classList.contains('lux-pending') || b.classList.contains('lux-failed') || e.target.closest('a')) return;
+    e.preventDefault();
+    luxMxMsgMenu(b, b.querySelector('.lux-bmenu') || b);
+  });
+}
+function luxMxMsgMenu(b, anchor){
+  var m = b._luxMsg;
+  if(!m || b.classList.contains('lux-pending')) return;
+  var ctx = luxMxCtx(), uid = currentUserId(), parts = luxMxSplit(m.body), text = parts.text.trim(), items = [];
+  var comp = document.querySelector('#chatBox .chat-page-composer');
+  var inDrawer = !!b.closest('#bookmarkDrawer');
+  var canReply = inDrawer ? true : !!(comp && !comp.hidden);
+  if(canReply) items.push({ ic: 'reply', label: luxMxT('msg.reply', 'Rispondi'), act: function(){ luxMxReplyTo(m, inDrawer); } });
+  if(text && !isGifUrl(text)) items.push({ ic: 'copy', label: luxMxT('msg.copy', 'Copia il testo'), act: function(){ luxMxCopy(text); } });
+  var tr = b.querySelector('.chat-translate-btn');
+  if(tr) items.push({ ic: 'translate', label: tr.dataset.done === '1' ? t('chat.translateUndo') : t('chat.translate'), act: function(){ tr.classList.add('lux-tr-on'); tr.click(); } });
+  if(m.id && ctx.canDel(m)) items.push({ ic: 'trash', label: t('common.delete'), danger: true, act: function(){
+    luxMxConfirm(anchor, t('del.confirmMessage'), t('common.delete'), function(){ luxMxDeleteMsg(b, ctx); });
+  } });
+  if(!items.length) return;
+  luxMxMenu(anchor, items, { title: luxMxSnippet(m, 70), label: luxMxT('msg.msgActions', 'Azioni sul messaggio') });
+}
+function luxMxDeleteMsg(b, ctx){
+  var m = b._luxMsg;
+  b.classList.add('lux-deleting');
+  luxDelete(ctx.table + '?id=eq.' + encodeURIComponent(m.id)).then(function(){
+    var wrap = b.parentNode;
+    b.remove();
+    if(wrap){ luxMxRegroup(wrap); if(!wrap.querySelector('.lux-b')) wrap.innerHTML = '<p class="form-note">' + t('community.noMessages') + '</p>'; }
+    if(!ctx.group && luxMx.prev[m.thread_id] && luxMx.prev[m.thread_id].m && luxMx.prev[m.thread_id].m.id === m.id) delete luxMx.prev[m.thread_id];
+    luxToast(luxMxT('msg.deleted', 'Messaggio eliminato'));
+  }).catch(function(err){ b.classList.remove('lux-deleting'); luxDeleteFail(err); });
+}
+function luxMxGoQuote(wrap, b){
+  var q = luxMxSplit(b._luxMsg && b._luxMsg.body).quote;
+  if(!q) return;
+  var want = q.text.replace(/…$/, '').trim();
+  var all = wrap.querySelectorAll('.lux-b');
+  for(var i = all.length - 1; i >= 0; i--){
+    var m = all[i]._luxMsg;
+    if(!m || all[i] === b) continue;
+    var s = luxMxSnippet(m, 400).replace(/[«»]/g, '"');
+    if(want && s.indexOf(want) === 0){
+      var el = all[i];
+      try { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch(e){ el.scrollIntoView(); }
+      el.classList.remove('lux-flash'); void el.offsetWidth; el.classList.add('lux-flash');
+      setTimeout(function(){ el.classList.remove('lux-flash'); }, 1600);
+      return;
+    }
+  }
+}
+
+/* ---- rispondere a un messaggio ---- */
+function luxMxReplyTo(m, inDrawer){
+  var name = luxMxNameOf(m.sender_id);
+  luxMxReply = { name: String(name).replace(/[«»\n]/g, '').slice(0, 60), text: luxMxSnippet(m, 80).replace(/[«»]/g, '"') };
+  luxMxReplyShow(inDrawer);
+}
+function luxMxReplyHost(inDrawer){
+  return inDrawer ? document.querySelector('#bookmarkChatView .chat-page-composer') : document.querySelector('#chatBox .chat-page-composer');
+}
+function luxMxReplyShow(inDrawer){
+  Array.prototype.forEach.call(document.querySelectorAll('.lux-mx-reply'), function(n){ n.remove(); });
+  var host = luxMxReplyHost(inDrawer);
+  if(!host || !luxMxReply) return;
+  var bar = document.createElement('div');
+  bar.className = 'lux-mx-reply';
+  var me = luxMxNameOf(currentUserId());
+  bar.innerHTML = '<span class="lux-mx-reply-ic">' + luxMxIcon('reply') + '</span><div class="lux-mx-reply-txt"><b>' + luxMxEsc(luxMxReply.name === me ? t('community.you') : luxMxReply.name) + '</b><span>' + luxMxEsc(luxMxReply.text) + '</span></div>' +
+    '<button type="button" class="lux-mx-reply-x" aria-label="' + luxMxEsc(luxMxT('msg.replyCancel', 'Annulla la risposta')) + '">' + luxMxIcon('x') + '</button>';
+  bar.querySelector('.lux-mx-reply-x').addEventListener('click', function(){ luxMxReplyClear(); var f = document.getElementById(inDrawer ? 'bmChatInput' : 'fChatMessage'); if(f) f.focus(); });
+  var row = host.querySelector('.chat-composer-row');
+  var w0 = luxMxWrap(), atEnd = !!(w0 && luxMxAtBottom(w0));
+  host.insertBefore(bar, row);
+  if(atEnd && w0) w0.scrollTop = w0.scrollHeight;
+  var field = document.getElementById(inDrawer ? 'bmChatInput' : 'fChatMessage');
+  if(field) try { field.focus(); } catch(e){}
+  var w = luxMxWrap(); if(w) luxMxFab(w);
+}
+function luxMxReplyClear(){
+  luxMxReply = null;
+  Array.prototype.forEach.call(document.querySelectorAll('.lux-mx-reply'), function(n){ n.remove(); });
+}
+function luxMxWithReply(text){
+  if(!luxMxReply) return text;
+  return '> ' + luxMxReply.name + ': «' + luxMxReply.text + '»\n' + (text || '');
+}
+
+/* ---- scrivere: il messaggio compare subito, poi parte ---- */
+function luxMxSendReady(){
+  [['fChatMessage', 'btnSendChat', 'fChatAttachment'], ['bmChatInput', 'bmSendChat', null]].forEach(function(x){
+    var f = document.getElementById(x[0]), b = document.getElementById(x[1]);
+    if(!f || !b) return;
+    var file = x[2] && document.getElementById(x[2]);
+    b.classList.toggle('is-ready', !!(f.value.trim() || (file && file.files && file.files.length)));
+  });
+}
+function luxMxSend(opts){
+  // opts: { field, fileInput, err, btn, group, tid, other, inDrawer }
+  var box = opts.field, fileInput = opts.fileInput, err = opts.err;
+  var text = box ? box.value.trim() : '';
+  var file = fileInput && fileInput.files && fileInput.files[0];
+  if(err) err.textContent = '';
+  if(!text && !file){ if(err) err.textContent = t('err.required'); return; }
+  if(!isSignedIn()){ openAuth('login'); return; }
+  var g = opts.group, tid = opts.tid;
+  if(!g && !tid) return;
+  var uid = currentUserId();
+  var body = luxMxWithReply(text);
+  var tmp = { id: 'tmp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6), sender_id: uid, body: body || null, created_at: new Date().toISOString(), _pending: true };
+  if(g) tmp.group_id = g.id; else tmp.thread_id = tid;
+  if(file){
+    var isImg = !!(file.type && file.type.indexOf('image/') === 0);
+    tmp.attachment_type = isImg ? 'image' : 'file';
+    tmp.attachment_name = file.name;
+    if(isImg) try { tmp.attachment_url = URL.createObjectURL(file); } catch(e){}
+  }
+  if(box){ box.value = ''; luxAutoGrow(box); }
+  if(fileInput) fileInput.value = '';
+  var pv = !opts.inDrawer && document.getElementById('chatAttachPreview'); if(pv) pv.classList.add('hidden');
+  luxMxReplyClear();
+  luxMxSendReady();
+  var wrap = luxMxWrap(), ctx = luxMxCtx();
+  var el = luxMxAppend(wrap, [tmp], ctx)[0];
+  if(wrap){ luxMxWireWrap(wrap); luxMxAnchor(wrap, null); luxMxFab(wrap, 0); }
+  if(el) el._luxSend = { body: body, file: file, opts: opts };
+  luxMxPost(el, tmp, body, file, opts);
+}
+function luxMxPost(el, tmp, body, file, opts){
+  var g = opts.group, tid = opts.tid, err = opts.err;
+  var attachStep = file
+    ? uploadChatAttachment(file).then(function(url){
+        return { attachment_url: url, attachment_type: (file.type && file.type.indexOf('image/') === 0) ? 'image' : 'file', attachment_name: file.name };
+      })
+    : Promise.resolve({});
+  attachStep.then(function(attach){
+    var payload = Object.assign(g ? { group_id: g.id } : { thread_id: tid }, { sender_id: currentUserId(), body: body || null }, attach);
+    var s = getSession();
+    return fetch(SUPABASE_URL + '/rest/v1/' + (g ? 'chat_group_messages' : 'dm_messages'), {
+      method: 'POST',
+      headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json', 'Prefer': 'return=representation' },
+      body: JSON.stringify(payload)
+    });
+  }).then(function(r){
+    if(!r.ok) return r.text().then(function(tx){ throw new Error('invio ' + r.status + ' ' + tx); });
+    return r.json().catch(function(){ return []; });
+  }).then(function(rows){
+    var m = rows && rows[0];
+    playChatSound('sent');
+    if(tmp.attachment_url && /^blob:/.test(tmp.attachment_url)) setTimeout(function(){ try { URL.revokeObjectURL(tmp.attachment_url); } catch(e){} }, 30000);
+    var wrap = el && el.parentNode;
+    if(m && wrap){
+      if(wrap.querySelector('[data-msg-id="' + String(m.id).replace(/"/g, '') + '"]')) el.remove(); // (l'aggiornamento l'ha già portato)
+      else wrap.replaceChild(luxMxBubble(m, luxMxCtx()), el);
+      luxMxRegroup(wrap);
+      luxMxTicks(wrap, luxMx.cur && luxMx.cur.otherRead);
+    } else if(el){ el.classList.remove('lux-pending'); var pt = el.querySelector('.lux-tick.is-pending'); if(pt) pt.remove(); }
+    var at = m ? m.created_at : new Date().toISOString();
+    if(g){
+      if(!luxGroupLastAt || luxMxMs(at) > luxMxMs(luxGroupLastAt)) luxGroupLastAt = at;
+      if(m && m.attachment_type === 'image' && m.attachment_url) chatInfoPhotoList.push(m.attachment_url);
+      var cached = (luxGroupsCache || []).filter(function(x){ return x.id === g.id; })[0];
+      if(cached && m){
+        cached.last_message_at = m.created_at; cached.last_sender_id = m.sender_id;
+        cached.last_message_preview = m.body ? String(m.body).replace(/\s+/g, ' ').slice(0, 140) : (m.attachment_type === 'image' ? '📷 Foto' : '📎 File');
+        cached.last_read_at = m.created_at;
+        luxMxRenderSoon();
+      }
+    } else {
+      if(m) currentChatLastMessageAt = luxMxMs(m.created_at) > luxMxMs(currentChatLastMessageAt) ? m.created_at : currentChatLastMessageAt;
+      if(m && m.attachment_type === 'image' && m.attachment_url) chatInfoPhotoList.push(m.attachment_url);
+      var th = luxMxThread(tid);
+      if(th && m){
+        if(luxMxMs(m.created_at) > luxMxMs(th.last_message_at)) th.last_message_at = m.created_at;
+        luxMx.prev[tid] = { at: th.last_message_at, m: m };
+      }
+      // scrivere vuol dire averla letta: la propria chat non torna «da leggere»
+      luxDmMarkRead(tid, th && luxMxMs(th.last_message_at) > luxMxMs(at) ? th.last_message_at : at, opts.other);
+    }
+  }).catch(function(e){
+    console.warn('Invio non riuscito:', e);
+    if(err) err.textContent = t('chat.sendError');
+    if(!el || !el.parentNode) return;
+    var m = el._luxMsg; m._pending = false; m._failed = true;
+    var fb = luxMxBubble(m, luxMxCtx());
+    fb.classList.add('lux-failed');
+    fb._luxSend = el._luxSend;
+    el.parentNode.replaceChild(fb, el);
+    luxMxRegroup(fb.parentNode);
+    if(g && luxGroupCur === g) luxGroupRefresh();
+  });
+}
+function luxMxRetry(b){
+  var s = b._luxSend, m = b._luxMsg;
+  if(!s || !m) return;
+  if(s.opts.group && luxGroupCur !== s.opts.group) return;
+  if(!s.opts.group && currentChatThreadId !== s.opts.tid) return;
+  m._failed = false; m._pending = true;
+  var nb = luxMxBubble(m, luxMxCtx());
+  nb._luxSend = s;
+  b.parentNode.replaceChild(nb, b);
+  luxMxRegroup(nb.parentNode);
+  if(s.opts.err) s.opts.err.textContent = '';
+  luxMxPost(nb, m, s.body, s.file, s.opts);
+}
+function sendChatMessage(){
+  if(luxGroupCur){ luxGroupSend(); return; } // v255: nel gruppo aperto
+  luxMxSend({ field: document.getElementById('fChatMessage'), fileInput: document.getElementById('fChatAttachment'), err: document.getElementById('chatMessageError'),
+    tid: currentChatThreadId, other: currentChatOtherId });
+}
+function luxGroupSend(){
+  var g = luxGroupCur;
+  if(!g) return;
+  luxMxSend({ field: document.getElementById('fChatMessage'), fileInput: document.getElementById('fChatAttachment'), err: document.getElementById('chatMessageError'), group: g });
+}
+function sendBookmarkChatMessage(){
+  if(!currentChatThreadId) return;
+  luxMxSend({ field: document.getElementById('bmChatInput'), err: document.getElementById('bmChatError'), tid: currentChatThreadId, other: currentChatOtherId, inDrawer: true });
+}
+
+/* ---- la chat privata: caricare, aggiornare ---- */
+var LUX_MX_PAGE = 150;
+function loadChatMessages(){
+  var wrap = luxMxWrap();
+  if(!wrap || !currentChatThreadId) return;
+  var tid = currentChatThreadId, cur = luxMx.cur && luxMx.cur.tid === tid ? luxMx.cur : null;
+  if(wrap.dataset.mxFor !== tid){ wrap.innerHTML = '<p class="form-note lux-mx-loading">…</p>'; wrap.dataset.mxFor = tid; }
+  var messagesStep = fetch(SUPABASE_URL + '/rest/v1/dm_messages?thread_id=eq.' + encodeURIComponent(tid) + '&select=*&order=created_at.desc&limit=' + LUX_MX_PAGE, { headers: communityHeaders() })
+    .then(function(r){ if(!r.ok) throw new Error('chat messages read failed'); return r.json(); });
+  var threadStep = fetch(SUPABASE_URL + '/rest/v1/dm_threads?id=eq.' + encodeURIComponent(tid) + '&select=user_a,last_read_at_a,last_read_at_b,last_message_at', { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; });
+  Promise.all([messagesStep, threadStep]).then(function(res){
+    if(currentChatThreadId !== tid) return;
+    var rows = res[0].slice().reverse(), th = res[1][0];
+    updateChatInfoPhotos(rows); // v223
+    currentChatLastMessageAt = rows.length ? rows[rows.length - 1].created_at : null;
+    var uid = currentUserId();
+    var otherRead = th ? (th.user_a === uid ? th.last_read_at_b : th.last_read_at_a) : null;
+    if(cur) cur.otherRead = otherRead;
+    if(!rows.length){
+      wrap.innerHTML = '<div class="lux-mx-empty-chat"><p>' + luxMxEsc(t('community.noMessages')) + '</p></div>';
+      luxMxWireWrap(wrap);
+      return;
+    }
+    luxMxRenderAll(wrap, rows, luxMxCtx(), cur ? cur.prevRead : null, res[0].length >= LUX_MX_PAGE);
+    luxMxTicks(wrap, otherRead);
+    if(cur) cur.prevRead = null; // la riga «non letti» resta finché la chat è aperta, ma non si ricalcola
+  }).catch(function(e){
+    if(currentChatThreadId !== tid) return;
+    wrap.innerHTML = '<p class="form-note">' + t('community.loadError') + ' <button type="button" class="retry-link">' + t('community.retry') + '</button></p>';
+    var rl = wrap.querySelector('.retry-link'); if(rl) rl.addEventListener('click', loadChatMessages);
+    console.warn('Chat messages load failed:', e);
+  });
+}
+function luxMxEarlier(wrap){
+  var first = wrap.querySelector('.lux-b'), fm = first && first._luxMsg;
+  if(!fm){ var e0 = wrap.querySelector('.lux-mx-earlier'); if(e0) e0.remove(); return; }
+  var g = luxGroupCur, tid = currentChatThreadId;
+  var url = g ? SUPABASE_URL + '/rest/v1/chat_group_messages?group_id=eq.' + encodeURIComponent(g.id)
+              : SUPABASE_URL + '/rest/v1/dm_messages?thread_id=eq.' + encodeURIComponent(tid);
+  fetch(url + '&created_at=lt.' + encodeURIComponent(fm.created_at) + '&select=*&order=created_at.desc&limit=' + LUX_MX_PAGE, { headers: communityHeaders() })
+    .then(function(r){ if(!r.ok) throw new Error('precedenti ' + r.status); return r.json(); })
+    .then(function(rows){
+      if(g ? luxGroupCur !== g : currentChatThreadId !== tid) return;
+      luxMxPrepend(wrap, rows.slice().reverse(), luxMxCtx(), rows.length >= LUX_MX_PAGE);
+      if(!g){ var cur = luxMx.cur; if(cur && cur.otherRead) luxMxTicks(wrap, cur.otherRead); }
+    })
+    .catch(function(e){ console.warn('Messaggi precedenti:', e); var eb = wrap.querySelector('.lux-mx-earlier'); if(eb) eb.disabled = false; luxToast(t('net.actionFailed')); });
+}
+// ogni 6 secondi (con la pagina in vista): i messaggi nuovi, le spunte, e ogni tanto quelli eliminati
+function startChatPolling(otherUserIdParam){
+  if(chatPollTimer) clearInterval(chatPollTimer);
+  var n = 0;
+  chatPollTimer = setInterval(function(){
+    if(!currentChatThreadId || document.hidden) return;
+    luxDmPoll(otherUserIdParam, ++n % 10 === 0);
+  }, 6000);
+}
+function luxDmPoll(otherUserIdParam, full){
+  var tid = currentChatThreadId, wrap = luxMxWrap();
+  if(!tid || !wrap) return;
+  var other = otherUserIdParam || currentChatOtherId || new URLSearchParams(window.location.search).get('user');
+  var q = SUPABASE_URL + '/rest/v1/dm_messages?thread_id=eq.' + encodeURIComponent(tid) + '&select=*&order=created_at.asc&limit=100';
+  // (un margine di 15 secondi: un messaggio scritto nello stesso istante non si perde; i doppioni si saltano)
+  if(currentChatLastMessageAt) q += '&created_at=gt.' + encodeURIComponent(new Date(luxMxMs(currentChatLastMessageAt) - 15000).toISOString());
+  var firstShown = full && wrap.querySelector('.lux-b:not(.lux-pending):not(.lux-failed)');
+  var checkStep = firstShown && firstShown._luxMsg ? fetch(SUPABASE_URL + '/rest/v1/dm_messages?thread_id=eq.' + encodeURIComponent(tid) + '&created_at=gte.' + encodeURIComponent(firstShown._luxMsg.created_at) + '&select=id&limit=1000', { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }) : Promise.resolve(null);
+  Promise.all([
+    fetch(q, { headers: communityHeaders() }).then(function(r){ return r.ok ? r.json() : null; }),
+    fetch(SUPABASE_URL + '/rest/v1/dm_threads?id=eq.' + encodeURIComponent(tid) + '&select=id,user_a,user_b,last_read_at_a,last_read_at_b,last_message_at', { headers: communityHeaders() }).then(function(r){ return r.ok ? r.json() : null; }),
+    checkStep
+  ]).then(function(res){
+    if(currentChatThreadId !== tid || !wrap.isConnected) return;
+    var rows = res[0], th = res[1] && res[1][0], ids = res[2], uid = currentUserId();
+    if(ids){ // eliminati da chi li ha scritti
+      var keep = {}; ids.forEach(function(x){ keep[x.id] = 1; });
+      var gone = Array.prototype.filter.call(wrap.querySelectorAll('.lux-b:not(.lux-pending):not(.lux-failed)'), function(b){ return b._luxMsg && b._luxMsg.id && !keep[b._luxMsg.id] && luxMxMs(b._luxMsg.created_at) >= luxMxMs(firstShown._luxMsg.created_at); });
+      if(gone.length && gone.length < ids.length + 50){ gone.forEach(function(b){ b.remove(); }); luxMxRegroup(wrap); }
+    }
+    if(rows){
+      rows = luxMxFresh(wrap, rows);
+      if(rows.length){
+        var bottom = luxMxAtBottom(wrap);
+        var incoming = rows.filter(function(m){ return m.sender_id !== uid; }).length;
+        luxMxAppend(wrap, rows, luxMxCtx());
+        rows.forEach(function(m){ if(luxMxMs(m.created_at) > luxMxMs(currentChatLastMessageAt)) currentChatLastMessageAt = m.created_at; if(m.attachment_type === 'image' && m.attachment_url) chatInfoPhotoList.push(m.attachment_url); });
+        if(bottom || !incoming) luxMxAnchor(wrap, null);
+        luxMxFab(wrap, bottom ? 0 : incoming);
+        if(incoming) playChatSound('received');
+        var last = rows[rows.length - 1], thr = luxMxThread(tid);
+        if(thr){ if(luxMxMs(last.created_at) > luxMxMs(thr.last_message_at)) thr.last_message_at = last.created_at; luxMx.prev[tid] = { at: thr.last_message_at, m: last }; luxMxRenderSoon(); }
+      }
+    }
+    if(th){
+      var otherRead = th.user_a === uid ? th.last_read_at_b : th.last_read_at_a;
+      if(luxMx.cur && luxMx.cur.tid === tid) luxMx.cur.otherRead = otherRead;
+      luxMxTicks(wrap, otherRead);
+      var thr2 = luxMxThread(tid);
+      if(thr2){ thr2[th.user_a === uid ? 'last_read_at_b' : 'last_read_at_a'] = otherRead; }
+      // segna come letti anche i messaggi arrivati mentre la chat è aperta (con l'ora del server)
+      if(th.last_message_at && luxDmMaybeUnread(Object.assign({}, th, { id: tid }), uid)) luxDmMarkRead(tid, th.last_message_at, other);
+    }
+  }).catch(function(){});
+}
+document.addEventListener('visibilitychange', function(){
+  if(document.hidden || luxGroupCur || !currentChatThreadId) return;
+  luxDmPoll(null, false); // tornando alla pagina: subito i messaggi nuovi (e «letto»)
+});
+
+/* ---- il gruppo: caricare, aggiornare ---- */
+function luxGroupLoadMessages(){
+  var g = luxGroupCur;
+  var wrap = luxMxWrap();
+  if(!g || !wrap) return;
+  fetch(SUPABASE_URL + '/rest/v1/chat_group_messages?group_id=eq.' + encodeURIComponent(g.id) + '&select=*&order=created_at.desc&limit=' + LUX_MX_PAGE, { headers: communityHeaders() })
+    .then(function(r){ if(!r.ok) throw new Error('messaggi ' + r.status); return r.json(); })
+    .then(function(rows){
+      if(luxGroupCur !== g) return;
+      var more = rows.length >= LUX_MX_PAGE;
+      rows = rows.slice().reverse();
+      updateChatInfoPhotos(rows);
+      wrap.dataset.mxFor = 'g:' + g.id;
+      if(!rows.length){
+        luxGroupLastAt = null;
+        wrap.innerHTML = '<p class="form-note lux-group-hello">' + escapeHtml(t('group.hello')) + '</p>';
+        luxMxWireWrap(wrap);
+        return;
+      }
+      luxMxRenderAll(wrap, rows, luxMxCtx(), g.prevRead, more);
+      g.prevRead = null; g._prevDone = true;
+      luxGroupLastAt = rows[rows.length - 1].created_at;
+    })
+    .catch(function(e){
+      if(luxGroupCur !== g) return;
+      wrap.innerHTML = '<p class="form-note">' + escapeHtml(t('community.loadError')) + '</p>';
+      console.warn('[gruppi] messaggi', e);
+    });
+}
+function luxGroupBubble(m){ return luxMxBubble(m, { group: true, table: 'chat_group_messages', tr: 'grp:', canDel: function(){ return false; } }); }
+function luxGroupStartPoll(){
+  if(luxGroupPoll) clearInterval(luxGroupPoll);
+  luxGroupPoll = setInterval(function(){
+    var g = luxGroupCur;
+    if(!g || document.hidden) return;
+    var q = SUPABASE_URL + '/rest/v1/chat_group_messages?group_id=eq.' + encodeURIComponent(g.id) + '&select=*&order=created_at.asc&limit=80';
+    // (un margine di 15 secondi: un messaggio scritto nello stesso istante di un altro non si perde; i doppioni si saltano)
+    if(luxGroupLastAt) q += '&created_at=gt.' + encodeURIComponent(new Date(luxMxMs(luxGroupLastAt) - 15000).toISOString());
+    fetch(q, { headers: communityHeaders() })
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(rows){
+        if(luxGroupCur !== g || !rows) return;
+        var wrap = luxMxWrap();
+        if(!wrap) return;
+        rows = luxMxFresh(wrap, rows);
+        if(!rows.length){
+          // ogni tanto: ci sono ancora? (se mi hanno tolto dal gruppo lo si vede qui)
+          if(Math.random() < 0.15) luxGroupRefresh();
+          return;
+        }
+        var hello = wrap.querySelector('.lux-group-hello'); if(hello) hello.remove();
+        var bottom = luxMxAtBottom(wrap);
+        var incoming = rows.filter(function(m){ return m.sender_id !== currentUserId(); }).length;
+        luxMxAppend(wrap, rows, luxMxCtx());
+        luxMxWireWrap(wrap);
+        rows.forEach(function(m){ if(m.attachment_type === 'image' && m.attachment_url) chatInfoPhotoList.push(m.attachment_url); });
+        if(!luxGroupLastAt || luxMxMs(rows[rows.length - 1].created_at) > luxMxMs(luxGroupLastAt)) luxGroupLastAt = rows[rows.length - 1].created_at;
+        if(bottom || !incoming) luxMxAnchor(wrap, null);
+        luxMxFab(wrap, bottom ? 0 : incoming);
+        if(incoming){ playChatSound('received'); luxGroupMarkRead(); }
+      })
+      .catch(function(){});
+  }, 5000);
+}
+// letto: niente più «da leggere» e niente avvisi di questo gruppo nella campanella
+function luxGroupMarkRead(){
+  var g = luxGroupCur;
+  if(!g || document.hidden) return;
+  luxRpc('lux_gruppo_letto', { p_gruppo: g.id }).then(function(){
+    var cached = (luxGroupsCache || []).filter(function(x){ return x.id === g.id; })[0];
+    if(cached){
+      var now = new Date().toISOString();
+      cached.last_read_at = luxMxMs(cached.last_message_at) > luxMxMs(now) ? cached.last_message_at : now;
+      luxMx.gCount[g.id] = { at: cached.last_message_at, r: cached.last_read_at, n: 0 };
+    }
+    luxGroupsShared.at = 0;
+    luxMxRenderSoon();
+    try { loadUnreadDmCount(); } catch(e){}
+    try { if(notifCache.some(function(n){ return n.type === 'group_message' && n.link === 'chat.html?group=' + g.id; })) loadNotifications(); } catch(e){}
+  }).catch(function(){});
+}
+function luxGroupLeave(){
+  if(luxGroupPoll){ clearInterval(luxGroupPoll); luxGroupPoll = null; }
+  if(!luxGroupCur) return;
+  luxGroupCur = null;
+  luxGroupLastAt = null;
+  luxMxReplyClear();
+  luxGroupComposer(true);
+  var box = document.getElementById('chatBox');
+  if(box) box.classList.remove('lux-group-on');
+  if(luxMx.cur && luxMx.cur.kind === 'group') luxMx.cur = null;
+  document.querySelectorAll('.lux-group-row.active').forEach(function(r){ r.classList.remove('active'); });
+  var info = document.getElementById('chatInfo');
+  if(info && /^g:/.test(info.getAttribute('data-user') || '')){ info.innerHTML = ''; info.removeAttribute('data-user'); }
+}
+// (chiamata da luxGroupOpen) un gruppo si sta aprendo
+function luxMxGroupOpened(g){
+  luxMxReplyClear();
+  luxMxMenuClose(false);
+  luxMx.cur = { kind: 'group', gid: g.id };
+  var box = document.getElementById('chatBox');
+  if(box) box.classList.remove('lux-mx-idle');
+  var wrap = luxMxWrap(); if(wrap) wrap.dataset.mxFor = 'g:' + g.id;
+  luxMxRenderSoon();
+}
+
+/* ---- aprire una chat privata ---- */
+function openChatWithUser(otherUserId, updateHistory){
+  try { luxGroupLeave(); luxGroupWireHeader(); } catch(e){} // v255: (era aperto un gruppo); il nome in alto porta al profilo
+  var uid = currentUserId();
+  chatInfoPhotoList = []; // v223: le foto sono della conversazione che si apre
+  if(!otherUserId || otherUserId === uid){ document.getElementById('chatNotFound').classList.remove('hidden'); return; }
+  luxMxReplyClear();
+  luxMxMenuClose(false);
+  if(chatPollTimer){ clearInterval(chatPollTimer); chatPollTimer = null; }
+  currentChatOtherId = otherUserId;
+  currentChatThreadId = null;
+  currentChatLastMessageAt = null;
+  var userA = uid < otherUserId ? uid : otherUserId;
+  var userB = uid < otherUserId ? otherUserId : uid;
+  var session = getSession();
+
+  if(updateHistory !== false){
+    var url = new URL(window.location.href);
+    url.searchParams.delete('group'); // v255
+    url.searchParams.set('user', otherUserId);
+    window.history.pushState({}, '', url);
+  }
+  var box = document.getElementById('chatBox');
+  if(box) box.classList.remove('lux-mx-idle');
+  setChatMobileView('conversation');
+  // subito il nome e la foto che già si conoscono (niente nome della chat di prima mentre carica)
+  var known = luxMx.prof[otherUserId] || {};
+  var nameEl = document.getElementById('chatOtherName'), avatarEl = document.getElementById('chatOtherAvatar'), stEl = document.getElementById('chatOtherStatus');
+  if(nameEl) nameEl.textContent = known.display_name || displayNameCache[otherUserId] || '…';
+  if(avatarEl) avatarEl.src = avatarSrc(known.avatar_url, known.display_name || displayNameCache[otherUserId] || '?', otherUserId, 96);
+  if(stEl) stEl.textContent = known.last_seen ? luxMxSeen(known.last_seen) : '';
+  var dot0 = document.getElementById('chatOtherDot'); if(dot0) dot0.className = 'chat-header-dot ' + (isOnlineSince(known.last_seen) ? 'online' : 'offline');
+  var wrap = luxMxWrap();
+  if(wrap){ wrap.innerHTML = '<p class="form-note lux-mx-loading">…</p>'; wrap.dataset.mxFor = ''; }
+  luxMx.cur = { kind: 'dm', tid: null, other: otherUserId };
+  luxMxRenderSoon();
+
+  fetch(SUPABASE_URL + '/rest/v1/dm_threads?user_a=eq.' + encodeURIComponent(userA) + '&user_b=eq.' + encodeURIComponent(userB) + '&select=*', { headers: communityHeaders() })
+    .then(function(r){ if(!r.ok) throw new Error('dm thread read ' + r.status); return r.json(); })
+    .then(function(rows){
+      if(rows.length > 0) return rows[0];
+      return fetch(SUPABASE_URL + '/rest/v1/dm_threads', {
+        method:'POST',
+        headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token, 'Content-Type':'application/json', 'Prefer':'return=representation' },
+        body: JSON.stringify({ user_a: userA, user_b: userB })
+      }).then(function(r2){ if(!r2.ok) throw new Error('dm thread create failed'); return r2.json(); })
+        .then(function(rows2){ return rows2[0]; });
+    })
+    .then(function(th){
+      if(currentChatOtherId !== otherUserId) return; // nel frattempo se n'è aperta un'altra
+      var threadId = th.id;
+      currentChatThreadId = threadId;
+      var local = luxMxThread(threadId);
+      if(local){ luxMxSyncThreads([th]); th = local; } else if(luxMx.threads) luxMx.threads.push(th);
+      var prevRead = luxDmMyRead(th, uid);
+      luxMx.cur = { kind: 'dm', tid: threadId, other: otherUserId, th: th, prevRead: luxDmMaybeUnread(th, uid) ? (prevRead || '') : null };
+      document.getElementById('chatBox').classList.remove('hidden');
+      document.body.classList.add('chat-fullscreen'); // nasconde l'intestazione del sito: la chat occupa tutto lo schermo, come un'app di messaggistica
+      renderChatInfo(otherUserId); // v223: da computer la scheda del contatto
+
+      getDisplayName(otherUserId).then(function(name){
+        if(currentChatOtherId !== otherUserId) return;
+        document.getElementById('chatOtherName').textContent = name;
+      });
+      avatarEl.classList.add('avatar-clickable');
+      avatarEl.onclick = function(){ openAvatarInfo(otherUserId); };
+      fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(otherUserId) + '&select=id,display_name,avatar_url,last_seen', { headers: communityHeaders() })
+        .then(function(r){ return r.ok ? r.json() : []; })
+        .then(function(rows){
+          var p = rows[0];
+          if(!p || currentChatOtherId !== otherUserId) return;
+          luxMx.prof[p.id] = Object.assign(luxMx.prof[p.id] || {}, p);
+          if(p.avatar_url) avatarEl.src = p.avatar_url;
+          else avatarEl.src = avatarInitialsDataUri(p.display_name || '?', otherUserId);
+          var online = isOnlineSince(p.last_seen);
+          document.getElementById('chatOtherDot').className = 'chat-header-dot ' + (online ? 'online' : 'offline');
+          document.getElementById('chatOtherStatus').textContent = luxMxSeen(p.last_seen);
+        }).catch(function(){});
+
+      loadChatMessages();
+      startChatPolling();
+      applyChatBackground();
+      luxMxRenderSoon();
+      // letta: con l'ora dell'ultimo messaggio (del server), così il numero su «Messaggi» scende subito
+      luxDmMarkRead(threadId, th.last_message_at || null, otherUserId);
+    })
+    .catch(function(e){
+      console.warn('Chat init failed:', e);
+      var errBox = document.getElementById('chatOpenError');
+      if(!errBox) return;
+      var errMsg = errBox.querySelector('[data-i18n="chat.openError"]');
+      if(errMsg) errMsg.textContent = navigator.onLine === false ? t('del.offline') : t('chat.openError');
+      errBox.classList.remove('hidden');
+      var retry = document.getElementById('chatOpenRetry');
+      if(retry && !retry.dataset.wired){
+        retry.dataset.wired = '1';
+        retry.addEventListener('click', function(){ errBox.classList.add('hidden'); openChatWithUser(otherUserId, false); });
+      }
+    });
+}
+
+/* ---- il cassetto «Chat» del segnalibro (Luxtify): una risposta veloce, con la stessa logica ---- */
+function openBookmarkChat(otherUserId){
+  var uid = currentUserId();
+  if(!otherUserId || otherUserId === uid) return;
+  luxMxReplyClear();
+  luxMxMenuClose(false);
+  if(chatPollTimer){ clearInterval(chatPollTimer); chatPollTimer = null; }
+  currentChatOtherId = otherUserId;
+  currentChatThreadId = null;
+  currentChatLastMessageAt = null;
+  var userA = uid < otherUserId ? uid : otherUserId;
+  var userB = uid < otherUserId ? otherUserId : uid;
+  var session = getSession();
+  document.getElementById('bookmarkListView').classList.add('hidden');
+  document.getElementById('bookmarkChatView').classList.remove('hidden');
+  var wrap = luxMxWrap();
+  wrap.innerHTML = '<p class="form-note lux-mx-loading">…</p>';
+  wrap.dataset.mxFor = '';
+  var known = luxMx.prof[otherUserId] || {};
+  var nameEl = document.getElementById('chatOtherName'), avatarEl = document.getElementById('chatOtherAvatar');
+  nameEl.textContent = known.display_name || displayNameCache[otherUserId] || '…';
+  avatarEl.src = avatarSrc(known.avatar_url, known.display_name || '?', otherUserId, 96);
+  document.getElementById('chatOtherStatus').textContent = known.last_seen ? luxMxSeen(known.last_seen) : '';
+  luxMx.cur = { kind: 'dm', tid: null, other: otherUserId };
+  fetch(SUPABASE_URL + '/rest/v1/dm_threads?user_a=eq.' + encodeURIComponent(userA) + '&user_b=eq.' + encodeURIComponent(userB) + '&select=*', { headers: communityHeaders() })
+    .then(function(r){ if(!r.ok) throw new Error('dm thread read ' + r.status); return r.json(); })
+    .then(function(rows){
+      if(rows.length > 0) return rows[0];
+      return fetch(SUPABASE_URL + '/rest/v1/dm_threads', {
+        method:'POST',
+        headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token, 'Content-Type':'application/json', 'Prefer':'return=representation' },
+        body: JSON.stringify({ user_a: userA, user_b: userB })
+      }).then(function(r2){ if(!r2.ok) throw new Error('dm thread create failed'); return r2.json(); })
+        .then(function(rows2){ return rows2[0]; });
+    })
+    .then(function(th){
+      if(currentChatOtherId !== otherUserId) return;
+      currentChatThreadId = th.id;
+      var local = luxMxThread(th.id);
+      if(local){ luxMxSyncThreads([th]); th = local; } else if(luxMx.threads) luxMx.threads.push(th);
+      luxMx.cur = { kind: 'dm', tid: th.id, other: otherUserId, th: th, prevRead: luxDmMaybeUnread(th, uid) ? (luxDmMyRead(th, uid) || '') : null };
+      getDisplayName(otherUserId).then(function(name){ if(currentChatOtherId === otherUserId) nameEl.textContent = name; });
+      fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(otherUserId) + '&select=id,display_name,avatar_url,last_seen', { headers: communityHeaders() })
+        .then(function(r){ return r.ok ? r.json() : []; })
+        .then(function(rows){
+          var p = rows[0];
+          if(!p || currentChatOtherId !== otherUserId) return;
+          luxMx.prof[p.id] = Object.assign(luxMx.prof[p.id] || {}, p);
+          avatarEl.src = p.avatar_url || avatarInitialsDataUri(p.display_name || '?', otherUserId);
+          document.getElementById('chatOtherDot').className = 'chat-header-dot ' + (isOnlineSince(p.last_seen) ? 'online' : 'offline');
+          document.getElementById('chatOtherStatus').textContent = luxMxSeen(p.last_seen);
+        }).catch(function(){});
+      loadChatMessages();
+      startChatPolling(otherUserId);
+      // letta subito, con l'ora dell'ultimo messaggio (del server), come sulla pagina dei Messaggi
+      luxDmMarkRead(th.id, th.last_message_at || null, otherUserId);
+    })
+    .catch(function(e){ console.warn('Bookmark chat open failed:', e); wrap.innerHTML = '<p class="form-note">' + t('community.loadError') + '</p>'; });
+}
+
+/* ---- telefono: una vista alla volta; da computer, senza chat aperta, l'invito a sceglierne una ---- */
+function setChatMobileView(mode){
+  // su schermi stretti mostriamo un pannello alla volta (lista o conversazione),
+  // su schermi larghi restano sempre affiancati — questa funzione controlla solo
+  // quale dei due è visibile quando lo spazio non basta per entrambi
+  var box = document.getElementById('chatBox');
+  if(!box) return;
+  if(mode === 'list'){
+    try { luxGroupLeave(); } catch(e){} // v255: tornando all'elenco il gruppo si chiude (non si segna letto da solo)
+    luxMxMenuClose(false);
+    var narrow = false; try { narrow = window.matchMedia('(max-width: 860px)').matches; } catch(e){}
+    if(narrow){
+      // v272: sul telefono l'elenco ha di nuovo la barra in basso; la chat aperta si chiude (niente «letto» di nascosto)
+      document.body.classList.remove('chat-fullscreen');
+      if(chatPollTimer){ clearInterval(chatPollTimer); chatPollTimer = null; }
+      currentChatThreadId = null; currentChatOtherId = null;
+      if(luxMx.cur && luxMx.cur.kind === 'dm') luxMx.cur = null;
+      luxMxReplyClear();
+      luxMxIdle();
+      luxMxRenderSoon();
+      if(document.getElementById('chatSidebarList')) loadUnreadDmCount();
+    }
+  }
+  box.classList.toggle('showing-list', mode === 'list');
+  box.classList.toggle('showing-conversation', mode === 'conversation');
+}
+function luxMxIdle(){
+  var box = document.getElementById('chatBox'), wrap = luxMxWrap();
+  if(!box || !wrap) return;
+  box.classList.add('lux-mx-idle');
+  wrap.dataset.mxFor = '';
+  wrap.innerHTML = '<div class="lux-mx-idle-card"><img src="logo-lm-seal.webp" alt="" width="96" height="96" loading="lazy">' +
+    '<p>' + luxMxEsc(luxMxT('msg.pick', 'Scegli una chat, oppure scrivi a un amico.')) + '</p>' +
+    '<button type="button" class="lux-mx-empty-btn" data-mx-idle="compose">' + luxMxIcon('compose') + '<span>' + luxMxEsc(luxMxT('msg.newChat', 'Nuovo messaggio')) + '</span></button></div>';
+  var nameEl = document.getElementById('chatOtherName'); if(nameEl) nameEl.textContent = '';
+  var stEl = document.getElementById('chatOtherStatus'); if(stEl) stEl.textContent = '';
+  var b = wrap.querySelector('[data-mx-idle]');
+  if(b) b.addEventListener('click', luxMxCompose);
+  luxMxFab(wrap, 0);
+}
+function initChatPage(){
+  var section = document.getElementById('chatSection');
+  if(!section){ return; } // non siamo su chat.html
+  if(!isSignedIn()){ openAuth('login'); return; }
+  loadChatSidebar();
+  var params = new URLSearchParams(window.location.search);
+  var luxGroupId = params.get('group'); // v255: un gruppo (dall'elenco, da un avviso o dal telefono)
+  if(luxGroupId){ luxGroupOpen(luxGroupId, false); return; }
+  try { luxGroupLeave(); } catch(e){}
+  var otherUserId = params.get('user');
+  if(!otherUserId){
+    document.getElementById('chatBox').classList.remove('hidden');
+    if(chatPollTimer){ clearInterval(chatPollTimer); chatPollTimer = null; }
+    currentChatThreadId = null; currentChatOtherId = null; luxMx.cur = null;
+    setChatMobileView('list');
+    var wideNow = false; try { wideNow = window.matchMedia('(min-width: 861px)').matches; } catch(e){}
+    if(wideNow) document.body.classList.add('chat-fullscreen'); // v272: da computer elenco e «scegli una chat» a tutta altezza
+    luxMxIdle();
+    return;
+  }
+  openChatWithUser(otherUserId, false);
+}
+function deleteDmThread(threadId){
+  var session = getSession();
+  if(!session) return;
+  // prima i messaggi (possono essere zero), poi la conversazione: deve sparire davvero
+  luxDelete('dm_messages?thread_id=eq.' + encodeURIComponent(threadId), { allowEmpty: true })
+    .then(function(){ return luxDelete('dm_threads?id=eq.' + encodeURIComponent(threadId)); })
+    .then(function(){
+      if(luxMx.threads) luxMx.threads = luxMx.threads.filter(function(th){ return th.id !== threadId; });
+      delete luxMx.prev[threadId];
+      if(currentChatThreadId === threadId){
+        if(chatPollTimer){ clearInterval(chatPollTimer); chatPollTimer = null; }
+        currentChatThreadId = null; currentChatOtherId = null; luxMx.cur = null;
+        var url = new URL(window.location.href);
+        url.searchParams.delete('user');
+        window.history.pushState({}, '', url);
+        setChatMobileView('list');
+        luxMxIdle();
+      }
+      luxToast(luxMxT('msg.chatDeleted', 'Chat eliminata'));
+      luxMxRenderInbox();
+      loadChatSidebar();
+      loadUnreadDmCount();
+    })
+    .catch(function(e){
+      console.warn('Delete thread failed:', e);
+      luxToast(e && e.kind && e.kind !== 'http' && e.kind !== 'network' ? luxDeleteMsg(e) : t('chat.deleteError'));
+    });
+}
+
+/* ---- i gruppi: uscire, togliere qualcuno (la conferma nella pagina, come per eliminare) ---- */
+function luxGroupExit(){
+  var g = luxGroupCur;
+  if(!g) return;
+  luxMxConfirm(document.activeElement, t('group.leaveConfirm').replace('{name}', g.name), t('group.leave'), function(){
+    luxRpc('lux_gruppo_esci', { p_gruppo: g.id }).then(function(){
+      closeLuxSheet();
+      toggleChatInfo(false);
+      luxToast(t('group.left'));
+      luxGroupLeave();
+      luxGroupsShared.at = 0;
+      luxGroupsLoad();
+      luxAppSetUrl('chat.html');
+      setChatMobileView('list');
+      luxMxIdle();
+      try { loadNotifications(); loadUnreadDmCount(); } catch(e){}
+    }).catch(function(e){ luxToast(t(luxGroupErrKey(e))); });
+  });
+}
+function luxGroupRemove(userId){
+  var g = luxGroupCur;
+  if(!g || !userId) return;
+  var m = luxGroupMember(userId);
+  var name = m ? m.name : t('notif.someone');
+  luxMxConfirm(document.activeElement, t('group.removeConfirm').replace('{name}', name), t('group.remove'), function(){
+    luxRpc('lux_gruppo_togli', { p_gruppo: g.id, p_utente: userId }).then(function(){
+      luxGroupAfterChange(t('group.removed').replace('{name}', name));
+    }).catch(function(e){ luxToast(t(luxGroupErrKey(e))); });
+  });
+}
+
+/* ---- il ⋯ in alto nella conversazione ---- */
+function luxMxHeadMenu(btn){
+  var items = [], g = luxGroupCur;
+  var wide = chatInfoMode() && chatInfoWide();
+  if(g){
+    items.push({ ic: 'info', label: luxMxT('msg.groupInfo', 'Info gruppo'), act: luxGroupInfoOpen });
+    items.push({ ic: 'image', label: t('chatInfo.background'), act: function(){ toggleChatBgPanel(); } });
+    items.push({ ic: g.muted ? 'bell' : 'mute', label: t(g.muted ? 'group.unmute' : 'group.mute'), act: function(){ luxGroupMute(!g.muted); } });
+    luxMxMenu(btn, items, { title: g.name });
+    return;
+  }
+  var tid = currentChatThreadId, other = currentChatOtherId;
+  if(!tid || !other) return;
+  items.push({ ic: 'info', label: t('chatInfo.label'), act: function(){ if(wide) toggleChatInfo(true); else window.location.href = luxProfileHref(other); } });
+  items.push({ ic: 'image', label: t('chatInfo.background'), act: function(){ toggleChatBgPanel(); } });
+  var th = luxMxThread(tid);
+  if(th){
+    var st = dmThreadState(th, currentUserId());
+    items.push({ ic: 'star', label: st.important ? luxMxT('msg.favRemove', 'Togli dalle preferite') : luxMxT('msg.favAdd', 'Aggiungi alle preferite'), act: function(){ luxMxSetFav(th, !st.important); } });
+    items.push({ ic: st.archived ? 'unarchive' : 'archive', label: st.archived ? t('chat.unarchive') : t('community.archive'), act: function(){ luxMxSetArchived(th, !st.archived); } });
+    items.push({ ic: 'trash', label: luxMxT('msg.deleteChat', 'Elimina chat'), danger: true, act: function(){
+      luxMxConfirm(btn, t('chat.deleteConfirm'), t('common.delete'), function(){ deleteDmThread(tid); });
+    } });
+  }
+  luxMxMenu(btn, items, { title: (document.getElementById('chatOtherName') || {}).textContent || '' });
+}
+
+/* ---- i comandi della pagina (una volta sola) ---- */
+function luxMxInit(){
+  if(luxMxInit.done) return;
+  luxMxInit.done = true;
+  var more = document.getElementById('btnChatMore');
+  if(more) more.addEventListener('click', function(){ luxMxHeadMenu(more); });
+  var ng = document.getElementById('btnNewGroup');
+  if(ng) ng.addEventListener('click', function(){ luxGroupNewSheet(); });
+  var nm = document.getElementById('btnNewMessage');
+  if(nm) nm.addEventListener('click', function(){
+    var panel = document.getElementById('newMessagePanel');
+    setTimeout(function(){ nm.setAttribute('aria-expanded', panel && !panel.classList.contains('hidden') ? 'true' : 'false'); }, 0);
+  });
+  var s = document.getElementById('luxMxSearch');
+  if(s){
+    var deb = null;
+    var clear = document.getElementById('luxMxSearchClear');
+    var sync = function(){ if(clear) clear.hidden = !s.value; };
+    s.addEventListener('input', function(){
+      sync();
+      clearTimeout(deb);
+      deb = setTimeout(function(){ luxMx.q = s.value; luxMxRenderInbox(); }, 120);
+    });
+    s.addEventListener('keydown', function(e){ if(e.key === 'Escape' && s.value){ e.preventDefault(); s.value = ''; sync(); luxMx.q = ''; luxMxRenderInbox(); } });
+    if(clear) clear.addEventListener('click', function(){ s.value = ''; sync(); luxMx.q = ''; luxMxRenderInbox(); s.focus(); });
+  }
+  var chips = document.getElementById('luxMxChips');
+  if(chips) chips.addEventListener('click', function(e){
+    var b = e.target.closest('[data-mx-f]');
+    if(!b) return;
+    luxMx.filter = b.getAttribute('data-mx-f');
+    luxMxRenderInbox();
+    var list = document.getElementById('chatSidebarList'); if(list) list.scrollTop = 0;
+  });
+  document.addEventListener('input', function(e){
+    var id = e.target && e.target.id;
+    if(id === 'fChatMessage' || id === 'bmChatInput'){ luxMxSendReady(); var w = luxMxWrap(); if(w && w.isConnected) luxMxFab(w); }
+  });
+  var fa = document.getElementById('fChatAttachment');
+  if(fa) fa.addEventListener('change', luxMxSendReady);
+  var al = document.querySelector('.lux-mx-attach');
+  if(al && fa) al.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); fa.click(); } }); // (anche dalla tastiera)
+  var fr = document.getElementById('btnChatAttachRemove');
+  if(fr) fr.addEventListener('click', function(){ setTimeout(luxMxSendReady, 0); });
+  window.addEventListener('resize', function(){ var w = luxMxWrap(); if(w && w.isConnected && w.offsetParent) luxMxFab(w); });
+  luxMxSendReady();
+}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', luxMxInit); else luxMxInit();
+
 /* ============ LUXTIFY — home dedicata (luxtify.html) ============ */
 function renderLuxtifyHome(){
   var section = document.getElementById('luxtifySection');
@@ -19785,6 +21764,7 @@ function openMusicPlayer(songs, contextLabel, options, startIdx){
   ensureMusicPlayerStyle();
   destroyMusicPlayerOverlay();
   closeMusicLibrary();
+  luxRadioStop(true); // v271: parte un brano, la radio si spegne
 
   var multi = songs.length > 1;
   var social = !options.hideSocial;
@@ -26762,73 +28742,6 @@ function luxGroupAvatar(name, id, photo){ return photo || avatarInitialsDataUri(
 var LUX_GROUP_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.2 19c.6-3.3 2.9-5.1 5.8-5.1s5.2 1.8 5.8 5.1"/><circle cx="16.8" cy="9.4" r="2.6"/><path d="M15.9 14.2c2.6-.2 4.4 1.3 4.9 4.8"/></svg>';
 
 /* ---- il blocco «Gruppi» sopra l'elenco delle chat ---- */
-function luxGroupsBlock(){
-  var list = document.getElementById('chatSidebarList');
-  if(!list || !list.parentNode) return null;
-  var box = document.getElementById('luxGroups');
-  if(!box){
-    box = document.createElement('div');
-    box.id = 'luxGroups';
-    box.className = 'lux-groups';
-    box.hidden = true;
-    list.parentNode.insertBefore(box, list);
-  }
-  return box;
-}
-function luxGroupsLoad(){
-  var box = luxGroupsBlock();
-  if(!box) return;
-  if(!isSignedIn()){ box.hidden = true; return; }
-  luxGroupsFetch(true).then(function(list){
-    if(list === null){ if(luxGroupsOk === false) box.hidden = true; return; }
-    luxGroupsRender();
-  });
-  if(!luxGroupsTimer && document.getElementById('chatBox')){
-    luxGroupsTimer = setInterval(function(){ if(!document.hidden && isSignedIn()) luxGroupsFetch(true).then(function(l){ if(l) luxGroupsRender(); }); }, 30000);
-  }
-}
-function luxGroupsRender(){
-  var box = luxGroupsBlock();
-  if(!box) return;
-  var groups = luxGroupsCache || [];
-  var uid = currentUserId();
-  box.hidden = false;
-  box.innerHTML = '<div class="lux-groups-head"><span class="lux-groups-title">' + escapeHtml(t('group.title')) + '</span>' +
-      '<button type="button" class="lux-groups-new" data-g-new>' + LUX_GROUP_ICON + '<span>' + escapeHtml(t('group.new')) + '</span></button></div>' +
-    (groups.length ? '' : '<p class="lux-groups-empty">' + escapeHtml(t('group.empty')) + '</p>') +
-    groups.map(function(g){
-      var unread = luxGroupUnread(g);
-      var mine = g.last_sender_id && g.last_sender_id === uid;
-      var prev = luxGroupPreview(g);
-      return '<div class="chat-sidebar-row lux-group-row' + (unread ? ' unread' : '') + (g.muted ? ' is-muted' : '') + (luxGroupCur && luxGroupCur.id === g.id ? ' active' : '') + '" data-group-id="' + escapeHtml(g.id) + '">' +
-        '<div class="chat-sidebar-row-main" role="button" tabindex="0">' +
-          '<span class="chat-sidebar-avatar-wrap"><img class="chat-sidebar-avatar" src="' + escapeHtml(luxGroupAvatar(g.name, g.id, g.photo_url)) + '" data-fallback="' + escapeHtml(luxGroupAvatar(g.name, g.id)) + '" alt=""><span class="lux-group-badge">' + LUX_GROUP_ICON + '</span></span>' +
-          '<span class="chat-sidebar-info"><span class="chat-sidebar-name">' + escapeHtml(g.name) + '</span>' +
-            '<span class="chat-sidebar-preview">' + (prev ? '<span class="lux-gprev-who" data-who="' + escapeHtml(mine ? '' : (g.last_sender_id || '')) + '">' + (mine ? escapeHtml(t('community.you')) + ': ' : '') + '</span>' + escapeHtml(prev) : escapeHtml(t('group.noMsgs'))) + '</span></span>' +
-          '<span class="chat-sidebar-meta">' + (g.last_message_at ? '<span class="chat-sidebar-time">' + escapeHtml(notifTimeAgo(g.last_message_at)) + '</span>' : '') +
-            (g.muted ? '<span class="lux-group-muted" title="' + escapeHtml(t('group.mutedTag')) + '" aria-label="' + escapeHtml(t('group.mutedTag')) + '">🔕</span>' : '') +
-            (unread ? '<span class="chat-sidebar-unread-dot"></span>' : '') + '</span>' +
-        '</div></div>';
-    }).join('');
-  // chi ha scritto l'ultimo messaggio (il nome davanti all'anteprima)
-  Array.prototype.forEach.call(box.querySelectorAll('.lux-gprev-who[data-who]'), function(el){
-    var who = el.getAttribute('data-who');
-    if(who) getDisplayName(who).then(function(n){ el.textContent = String(n).split(' ')[0] + ': '; });
-  });
-  if(!box.dataset.wired){
-    box.dataset.wired = '1';
-    box.addEventListener('click', function(e){
-      if(e.target.closest('[data-g-new]')){ luxGroupNewSheet(); return; }
-      var row = e.target.closest('.lux-group-row');
-      if(row) luxGroupGo(row.dataset.groupId);
-    });
-    box.addEventListener('keydown', function(e){
-      if(e.key !== 'Enter' && e.key !== ' ') return;
-      var row = e.target.closest('.lux-group-row');
-      if(row){ e.preventDefault(); luxGroupGo(row.dataset.groupId); }
-    });
-  }
-}
 function luxGroupGo(id){
   if(!id) return;
   if(document.getElementById('chatBox')) luxGroupOpen(id, true);
@@ -26933,18 +28846,6 @@ function luxGroupNewSheet(){
 }
 
 /* ---- la conversazione di gruppo (nella stessa pagina dei Messaggi) ---- */
-function luxGroupLeave(){
-  if(luxGroupPoll){ clearInterval(luxGroupPoll); luxGroupPoll = null; }
-  if(!luxGroupCur) return;
-  luxGroupCur = null;
-  luxGroupLastAt = null;
-  luxGroupComposer(true);
-  var box = document.getElementById('chatBox');
-  if(box) box.classList.remove('lux-group-on');
-  document.querySelectorAll('.lux-group-row.active').forEach(function(r){ r.classList.remove('active'); });
-  var info = document.getElementById('chatInfo');
-  if(info && /^g:/.test(info.getAttribute('data-user') || '')){ info.innerHTML = ''; info.removeAttribute('data-user'); }
-}
 function luxGroupMember(uid){
   var g = luxGroupCur;
   if(!g || !g.members) return null;
@@ -26983,6 +28884,8 @@ function luxGroupOpen(id, updateHistory){
   document.querySelectorAll('.chat-sidebar-row').forEach(function(row){ row.classList.toggle('active', row.dataset.groupId === id); });
   var cached = (luxGroupsCache || []).filter(function(x){ return x.id === id; })[0];
   if(cached) g.photo_url = cached.photo_url || null; // v256
+  g.prevRead = cached ? (cached.last_read_at || '') : null; // v272: la riga «N messaggi non letti»
+  luxMxGroupOpened(g);
   luxGroupHeader(cached ? cached.name : '…', '');
   var wrap = document.getElementById('chatMessages');
   if(wrap) wrap.innerHTML = '<p class="form-note">…</p>';
@@ -27033,11 +28936,12 @@ function luxGroupRefresh(){
   if(!g) return Promise.resolve(false);
   var enc = encodeURIComponent(g.id);
   var groupStep = fetch(SUPABASE_URL + '/rest/v1/chat_groups?id=eq.' + enc + '&select=*', { headers: communityHeaders() }).then(function(r){ return r.ok ? r.json() : null; });
-  var memStep = fetch(SUPABASE_URL + '/rest/v1/chat_group_members?group_id=eq.' + enc + '&select=user_id,role,muted,joined_at', { headers: communityHeaders() }).then(function(r){ return r.ok ? r.json() : null; });
+  var memStep = fetch(SUPABASE_URL + '/rest/v1/chat_group_members?group_id=eq.' + enc + '&select=user_id,role,muted,joined_at,last_read_at', { headers: communityHeaders() }).then(function(r){ return r.ok ? r.json() : null; });
   return Promise.all([groupStep, memStep]).then(function(res){
     if(luxGroupCur !== g) return false;
     var row = res[0] && res[0][0], mem = res[1] || [];
     var me = mem.filter(function(m){ return m.user_id === currentUserId(); })[0];
+    if(me && g.prevRead === null && !g._prevDone) g.prevRead = me.last_read_at || ''; // v272: (senza l'elenco già caricato)
     if(!row || !me){ luxGroupGone(res[0] === null || res[1] === null); return false; }
     g.name = row.name;
     g.photo_url = row.photo_url || null; // v256
@@ -27092,196 +28996,10 @@ function luxGroupGone(failed){
   if(luxGroupPoll){ clearInterval(luxGroupPoll); luxGroupPoll = null; }
   if(!failed){ luxGroupsShared.at = 0; luxGroupsLoad(); }
 }
-function luxGroupLoadMessages(){
-  var g = luxGroupCur;
-  var wrap = document.getElementById('chatMessages');
-  if(!g || !wrap) return;
-  fetch(SUPABASE_URL + '/rest/v1/chat_group_messages?group_id=eq.' + encodeURIComponent(g.id) + '&select=*&order=created_at.desc&limit=120', { headers: communityHeaders() })
-    .then(function(r){ if(!r.ok) throw new Error('messaggi ' + r.status); return r.json(); })
-    .then(function(rows){
-      if(luxGroupCur !== g) return;
-      rows.reverse();
-      updateChatInfoPhotos(rows);
-      wrap.innerHTML = '';
-      if(!rows.length){
-        luxGroupLastAt = null;
-        wrap.innerHTML = '<p class="form-note lux-group-hello">' + escapeHtml(t('group.hello')) + '</p>';
-        return;
-      }
-      var prev = null;
-      rows.forEach(function(m){ var b = luxGroupBubble(m, prev); b._luxMsg = m; wrap.appendChild(b); prev = m; });
-      luxGroupLastAt = rows[rows.length - 1].created_at;
-      wrap.scrollTop = wrap.scrollHeight;
-    })
-    .catch(function(e){
-      if(luxGroupCur !== g) return;
-      wrap.innerHTML = '<p class="form-note">' + escapeHtml(t('community.loadError')) + '</p>';
-      console.warn('[gruppi] messaggi', e);
-    });
-}
-function luxGroupBubble(m, prev){
-  var uid = currentUserId(), mine = m.sender_id === uid;
-  var div = document.createElement('div');
-  div.className = 'chat-bubble lux-gbubble ' + (mine ? 'mine' : 'theirs');
-  if(m.id) div.dataset.msgId = m.id;
-  var same = prev && prev.sender_id === m.sender_id && (new Date(m.created_at) - new Date(prev.created_at)) < 5 * 60000;
-  var who = luxGroupMember(m.sender_id);
-  var name = who ? who.name : (displayNameCache[m.sender_id] || t('notif.someone'));
-  var head = (mine || same) ? '' : '<a class="lux-gsender lux-person" href="' + escapeHtml(luxProfileHref(m.sender_id || '')) + '" style="--h:' + luxNameHue(m.sender_id) + '">' + escapeHtml(name) + '</a>';
-  if(same) div.classList.add('lux-gcont');
-  var attachHtml = '';
-  if(m.attachment_url){
-    if(m.attachment_type === 'image') attachHtml = '<img class="chat-attachment-img lux-gimg" src="' + escapeHtml(coverThumbUrl(m.attachment_url, 500)) + '" data-full="' + escapeHtml(m.attachment_url) + '" alt="" loading="lazy">';
-    else attachHtml = '<a class="chat-attachment-file" href="' + escapeHtml(m.attachment_url) + '" target="_blank" rel="noopener">📎 ' + escapeHtml(m.attachment_name || t('chat.file')) + '</a>';
-  }
-  var bodyHtml = m.body ? '<div class="body">' + renderBodyHtml(m.body) + '</div>' : '';
-  div.innerHTML = head + attachHtml + bodyHtml + '<div class="chat-bubble-meta">' + escapeHtml(notifTimeAgo(m.created_at)) + '</div>';
-  if(!who && !mine && !same && m.sender_id){
-    getDisplayName(m.sender_id).then(function(n){ var a = div.querySelector('.lux-gsender'); if(a) a.textContent = n; });
-  }
-  var img = div.querySelector('.lux-gimg');
-  if(img) img.addEventListener('click', function(){ openImageLightbox(img.getAttribute('data-full')); });
-  if(!mine && m.body && m.id && !isGifUrl(m.body)){
-    var trBtn = luxMsgTranslateBtn('grp:' + m.id, m.body);
-    div.appendChild(trBtn);
-    trBtn._luxRestore();
-  }
-  var canDel = m.id && (mine || (luxGroupCur && luxGroupCur.role === 'admin'));
-  if(canDel){
-    var delBtn = document.createElement('button');
-    delBtn.type = 'button';
-    delBtn.className = 'lux-del-btn chat-del-btn';
-    delBtn.textContent = t('common.delete');
-    delBtn.addEventListener('click', function(e){
-      e.stopPropagation();
-      if(!window.confirm(t('del.confirmMessage'))) return;
-      delBtn.disabled = true;
-      luxDelete('chat_group_messages?id=eq.' + encodeURIComponent(m.id)).then(function(){ div.remove(); })
-        .catch(function(err){ delBtn.disabled = false; luxDeleteFail(err); });
-    });
-    var metaEl = div.querySelector('.chat-bubble-meta');
-    (metaEl || div).appendChild(delBtn);
-    div.addEventListener('click', function(e){
-      if(e.target.closest('a, button, img')) return;
-      div.classList.toggle('show-actions');
-    });
-  }
-  return div;
-}
-function luxGroupStartPoll(){
-  if(luxGroupPoll) clearInterval(luxGroupPoll);
-  luxGroupPoll = setInterval(function(){
-    var g = luxGroupCur;
-    if(!g || document.hidden) return;
-    var q = SUPABASE_URL + '/rest/v1/chat_group_messages?group_id=eq.' + encodeURIComponent(g.id) + '&select=*&order=created_at.asc&limit=80';
-    // (un margine di 15 secondi: un messaggio scritto nello stesso istante di un altro non si perde; i doppioni si saltano)
-    if(luxGroupLastAt) q += '&created_at=gt.' + encodeURIComponent(new Date(new Date(luxGroupLastAt).getTime() - 15000).toISOString());
-    fetch(q, { headers: communityHeaders() })
-      .then(function(r){
-        if(r.ok) return r.json();
-        return null;
-      })
-      .then(function(rows){
-        if(luxGroupCur !== g || !rows) return;
-        var wrap = document.getElementById('chatMessages');
-        if(!wrap) return;
-        rows = rows.filter(function(m){ return !wrap.querySelector('[data-msg-id="' + String(m.id).replace(/"/g, '') + '"]'); });
-        if(!rows.length){
-          // ogni tanto: ci sono ancora? (se mi hanno tolto dal gruppo lo si vede qui)
-          if(Math.random() < 0.15) luxGroupRefresh();
-          return;
-        }
-        var hello = wrap.querySelector('.lux-group-hello'); if(hello) hello.remove();
-        var nearBottom = wrap.scrollHeight - wrap.scrollTop - wrap.clientHeight < 140;
-        var last = wrap.lastElementChild && wrap.lastElementChild._luxMsg;
-        var incoming = false;
-        rows.forEach(function(m){
-          var b = luxGroupBubble(m, last);
-          b._luxMsg = m;
-          wrap.appendChild(b);
-          last = m;
-          if(m.sender_id !== currentUserId()) incoming = true;
-          if(m.attachment_type === 'image' && m.attachment_url) chatInfoPhotoList.push(m.attachment_url);
-        });
-        if(!luxGroupLastAt || rows[rows.length - 1].created_at > luxGroupLastAt) luxGroupLastAt = rows[rows.length - 1].created_at;
-        if(nearBottom || !incoming) wrap.scrollTop = wrap.scrollHeight;
-        if(incoming){ playChatSound('received'); luxGroupMarkRead(); }
-      })
-      .catch(function(){});
-  }, 5000);
-}
 // letto: niente più «da leggere» e niente avvisi di questo gruppo nella campanella
-function luxGroupMarkRead(){
-  var g = luxGroupCur;
-  if(!g || document.hidden) return;
-  luxRpc('lux_gruppo_letto', { p_gruppo: g.id }).then(function(){
-    var cached = (luxGroupsCache || []).filter(function(x){ return x.id === g.id; })[0];
-    if(cached){ cached.last_read_at = new Date().toISOString(); }
-    var row = document.querySelector('.lux-group-row[data-group-id="' + String(g.id).replace(/"/g, '') + '"]');
-    if(row){ row.classList.remove('unread'); var dot = row.querySelector('.chat-sidebar-unread-dot'); if(dot) dot.remove(); }
-    luxGroupsShared.at = 0;
-    try { loadUnreadDmCount(); } catch(e){}
-    try { if(notifCache.some(function(n){ return n.type === 'group_message' && n.link === 'chat.html?group=' + g.id; })) loadNotifications(); } catch(e){}
-  }).catch(function(){});
-}
 document.addEventListener('visibilitychange', function(){ if(!document.hidden && luxGroupCur) luxGroupMarkRead(); });
 
 // mandare un messaggio nel gruppo (stesso campo e stesso allegato delle chat private)
-function luxGroupSend(){
-  var g = luxGroupCur;
-  var box = document.getElementById('fChatMessage');
-  var fileInput = document.getElementById('fChatAttachment');
-  var err = document.getElementById('chatMessageError');
-  var sendBtn = document.getElementById('btnSendChat');
-  if(!g || !box) return;
-  var body = box.value.trim();
-  var file = fileInput && fileInput.files[0];
-  if(err) err.textContent = '';
-  if(!body && !file){ if(err) err.textContent = t('err.required'); return; }
-  if(!isSignedIn()){ openAuth('login'); return; }
-  if(sendBtn) sendBtn.disabled = true;
-  var attachStep = file
-    ? uploadChatAttachment(file).then(function(url){
-        return { attachment_url: url, attachment_type: (file.type && file.type.indexOf('image/') === 0) ? 'image' : 'file', attachment_name: file.name };
-      })
-    : Promise.resolve({});
-  attachStep.then(function(attach){
-    var payload = Object.assign({ group_id: g.id, sender_id: currentUserId(), body: body || null }, attach);
-    var s = getSession();
-    return fetch(SUPABASE_URL + '/rest/v1/chat_group_messages', {
-      method: 'POST',
-      headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json', 'Prefer': 'return=representation' },
-      body: JSON.stringify(payload)
-    });
-  }).then(function(r){
-    if(!r.ok) return r.text().then(function(tx){ throw new Error('invio ' + r.status + ' ' + tx); });
-    return r.json().catch(function(){ return []; });
-  }).then(function(rows){
-    box.value = '';
-    luxAutoGrow(box);
-    if(fileInput) fileInput.value = '';
-    var pv = document.getElementById('chatAttachPreview'); if(pv) pv.classList.add('hidden');
-    playChatSound('sent');
-    var m = rows && rows[0];
-    var wrap = document.getElementById('chatMessages');
-    if(m && wrap && luxGroupCur === g){
-      var hello = wrap.querySelector('.lux-group-hello'); if(hello) hello.remove();
-      var lastEl = wrap.lastElementChild;
-      var b = luxGroupBubble(m, lastEl && lastEl._luxMsg);
-      b._luxMsg = m;
-      wrap.appendChild(b);
-      if(!luxGroupLastAt || m.created_at > luxGroupLastAt) luxGroupLastAt = m.created_at;
-      wrap.scrollTop = wrap.scrollHeight;
-      if(m.attachment_type === 'image' && m.attachment_url) chatInfoPhotoList.push(m.attachment_url);
-    } else if(luxGroupCur === g) luxGroupLoadMessages();
-    var cached = (luxGroupsCache || []).filter(function(x){ return x.id === g.id; })[0];
-    if(cached && m){ cached.last_message_at = m.created_at; cached.last_sender_id = m.sender_id; cached.last_message_preview = m.body || (m.attachment_type === 'image' ? '📷 Foto' : '📎 File'); cached.last_read_at = m.created_at; luxGroupsCache.sort(function(a, b){ return String(b.last_message_at || b.created_at || '').localeCompare(String(a.last_message_at || a.created_at || '')); }); luxGroupsRender(); }
-  }).catch(function(e){
-    if(err) err.textContent = t('chat.sendError');
-    console.warn('[gruppi] invio', e);
-    if(luxGroupCur === g) luxGroupRefresh();
-  }).then(function(){ if(sendBtn) sendBtn.disabled = false; });
-}
 
 /* ---- le informazioni del gruppo: partecipanti, aggiungi, togli, nome, «Silenzia», esci ---- */
 function luxGroupInfoHtml(g, panel){
@@ -27431,35 +29149,6 @@ function luxGroupMute(on){
   luxRpc('lux_gruppo_silenzia', { p_gruppo: g.id, p_muto: !!on }).then(function(){
     g.muted = !!on;
     luxGroupAfterChange(on ? t('group.mutedOn') : t('group.mutedOff'));
-  }).catch(function(e){ luxToast(t(luxGroupErrKey(e))); });
-}
-function luxGroupRemove(userId){
-  var g = luxGroupCur;
-  if(!g || !userId) return;
-  var m = luxGroupMember(userId);
-  var name = m ? m.name : t('notif.someone');
-  if(!window.confirm(t('group.removeConfirm').replace('{name}', name))) return;
-  luxRpc('lux_gruppo_togli', { p_gruppo: g.id, p_utente: userId }).then(function(){
-    luxGroupAfterChange(t('group.removed').replace('{name}', name));
-  }).catch(function(e){ luxToast(t(luxGroupErrKey(e))); });
-}
-function luxGroupExit(){
-  var g = luxGroupCur;
-  if(!g) return;
-  if(!window.confirm(t('group.leaveConfirm').replace('{name}', g.name))) return;
-  luxRpc('lux_gruppo_esci', { p_gruppo: g.id }).then(function(){
-    closeLuxSheet();
-    toggleChatInfo(false);
-    luxToast(t('group.left'));
-    luxGroupLeave();
-    luxGroupsShared.at = 0;
-    luxGroupsLoad();
-    luxAppSetUrl('chat.html');
-    var wrap = document.getElementById('chatMessages'); if(wrap) wrap.innerHTML = '';
-    var nameEl = document.getElementById('chatOtherName'); if(nameEl) nameEl.textContent = '—';
-    var stEl = document.getElementById('chatOtherStatus'); if(stEl) stEl.textContent = '';
-    setChatMobileView('list');
-    try { loadNotifications(); loadUnreadDmCount(); } catch(e){}
   }).catch(function(e){ luxToast(t(luxGroupErrKey(e))); });
 }
 
@@ -32261,6 +33950,7 @@ function __appInit(){
     cart = []; saveCart(); cartOrderCode = null; renderCartModal(); luxCartSyncOpenTitle();
   });
 
+  try { luxRadioInit(); } catch(e){ console.warn('radio', e); } // v271: la Radio
   updateSyncStatus();
   checkDeepLinkOnLoad(); // try immediately in case the title is already in local cache
   luxCatalogLoad = fetchCatalogFromSupabase().then(function(items){
@@ -32918,86 +34608,12 @@ function snoClose(){
    startChatPolling), solo con un aggancio più leggero: niente sfondo a schermo
    intero, niente allegati, niente indirizzo che cambia — è pensata per una
    risposta rapida, non per sostituire la pagina chat vera e propria. */
-function openBookmarkChat(otherUserId){
-  var uid = currentUserId();
-  if(otherUserId === uid) return;
-  currentChatOtherId = otherUserId;
-  var userA = uid < otherUserId ? uid : otherUserId;
-  var userB = uid < otherUserId ? otherUserId : uid;
-  var session = getSession();
-
-  document.getElementById('bookmarkListView').classList.add('hidden');
-  document.getElementById('bookmarkChatView').classList.remove('hidden');
-  document.getElementById('chatMessages').innerHTML = '<p class="form-note">…</p>';
-
-  fetch(SUPABASE_URL + '/rest/v1/dm_threads?user_a=eq.' + encodeURIComponent(userA) + '&user_b=eq.' + encodeURIComponent(userB) + '&select=id', { headers: communityHeaders() })
-    .then(function(r){ return r.ok ? r.json() : []; })
-    .then(function(rows){
-      if(rows.length > 0) return rows[0].id;
-      return fetch(SUPABASE_URL + '/rest/v1/dm_threads', {
-        method:'POST',
-        headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token, 'Content-Type':'application/json', 'Prefer':'return=representation' },
-        body: JSON.stringify({ user_a: userA, user_b: userB })
-      }).then(function(r2){ if(!r2.ok) throw new Error('dm thread create failed'); return r2.json(); })
-        .then(function(rows2){ return rows2[0].id; });
-    })
-    .then(function(threadId){
-      currentChatThreadId = threadId;
-      getDisplayName(otherUserId).then(function(name){ document.getElementById('chatOtherName').textContent = name; });
-      var avatarEl = document.getElementById('chatOtherAvatar');
-      fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(otherUserId) + '&select=avatar_url,last_seen', { headers: communityHeaders() })
-        .then(function(r){ return r.ok ? r.json() : []; })
-        .then(function(rows){
-          var p = rows[0];
-          if(!p) return;
-          if(p.avatar_url) avatarEl.src = p.avatar_url;
-          else getDisplayName(otherUserId).then(function(n){ avatarEl.src = avatarInitialsDataUri(n, otherUserId); });
-          var online = isOnlineSince(p.last_seen);
-          document.getElementById('chatOtherDot').className = 'chat-header-dot ' + (online ? 'online' : 'offline');
-          document.getElementById('chatOtherStatus').textContent = online ? t('userDir.online') : (p.last_seen ? notifTimeAgo(p.last_seen) : t('userDir.offline'));
-        }).catch(function(){});
-      loadChatMessages();
-      startChatPolling(otherUserId);
-      // segna subito come letto, come già fa openChatWithUser su chat.html
-      var field = userA === uid ? 'last_read_at_a' : 'last_read_at_b';
-      var patch = {}; patch[field] = new Date().toISOString();
-      fetch(SUPABASE_URL + '/rest/v1/dm_threads?id=eq.' + encodeURIComponent(threadId), {
-        method:'PATCH',
-        headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token, 'Content-Type':'application/json' },
-        body: JSON.stringify(patch)
-      }).then(function(){ loadUnreadDmCount(); }).catch(function(){});
-    })
-    .catch(function(e){ console.warn('Bookmark chat open failed:', e); document.getElementById('chatMessages').innerHTML = '<p class="form-note">' + t('community.loadError') + '</p>'; });
-}
 function closeBookmarkChat(){
   if(chatPollTimer){ clearInterval(chatPollTimer); chatPollTimer = null; }
+  luxMxReplyClear(); luxMxMenuClose(false); luxMx.cur = null; // v272
   currentChatThreadId = null; currentChatOtherId = null;
   document.getElementById('bookmarkChatView').classList.add('hidden');
   document.getElementById('bookmarkListView').classList.remove('hidden');
-}
-function sendBookmarkChatMessage(){
-  var box = document.getElementById('bmChatInput');
-  var err = document.getElementById('bmChatError');
-  var body = box.value.trim();
-  err.textContent = '';
-  if(!body || !currentChatThreadId) return;
-  var session = getSession();
-  var sendBtn = document.getElementById('bmSendChat');
-  sendBtn.disabled = true;
-  fetch(SUPABASE_URL + '/rest/v1/dm_messages', {
-    method:'POST',
-    headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token, 'Content-Type':'application/json' },
-    body: JSON.stringify({ thread_id: currentChatThreadId, sender_id: currentUserId(), body: body })
-  }).then(function(r){
-    if(!r.ok) throw new Error('bookmark chat message insert failed');
-    box.value = '';
-    luxAutoGrow(box); // v225
-    playChatSound('sent');
-    loadChatMessages();
-  }).catch(function(e){
-    err.textContent = t('chat.sendError');
-    console.warn('Bookmark chat send failed:', e);
-  }).then(function(){ sendBtn.disabled = false; });
 }
 
 /* Il segnalibro non compare su chat.html e su contatti.html: lì la stessa identica

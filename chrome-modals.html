@@ -328,7 +328,7 @@
   </div>
   <div id="bookmarkChatView" class="hidden">
     <div class="chat-page-header">
-      <button type="button" class="chat-back" id="bookmarkChatBack" aria-label="Indietro">←</button>
+      <button type="button" class="chat-back" id="bookmarkChatBack" aria-label="Indietro" data-i18n-aria="msg.back"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
       <span class="chat-header-avatar-wrap">
         <img id="chatOtherAvatar" class="chat-header-avatar" src="" alt="">
         <span id="chatOtherDot" class="chat-header-dot offline"></span>
@@ -341,10 +341,10 @@
     </div>
     <div id="chatMessages" class="chat-page-messages"></div>
     <div class="chat-page-composer">
-      <div class="form-error" id="bmChatError"></div>
+      <div class="form-error" id="bmChatError" aria-live="polite"></div>
       <div class="chat-composer-row">
-        <textarea id="bmChatInput" class="chat-text-input" rows="1" data-i18n-placeholder="chat.messagePlaceholder" placeholder="Scrivi un messaggio…"></textarea>
-        <button type="button" class="btn btn-primary btn-sm" id="bmSendChat" data-i18n="community.send">Invia</button>
+        <div class="lux-mx-pill"><textarea id="bmChatInput" class="chat-text-input" rows="1" data-i18n-placeholder="chat.messagePlaceholder" placeholder="Scrivi un messaggio…" aria-label="Scrivi un messaggio…" data-i18n-aria="chat.messagePlaceholder"></textarea></div>
+        <button type="button" class="lux-mx-send" id="bmSendChat" aria-label="Invia" data-i18n-aria="community.send"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.2L19.6 5.1l-4.3 14.1-3.6-5.5z"/><path d="M11.7 13.7l7.9-8.6"/></svg></button>
       </div>
     </div>
   </div>

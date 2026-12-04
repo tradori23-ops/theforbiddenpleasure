@@ -32,21 +32,35 @@
 
     <div id="chatBox" class="chat-page hidden">
       <div class="chat-sidebar" id="chatSidebar">
-        <div class="chat-sidebar-header">
-          <a href="index.html" class="chat-sidebar-home" aria-label="Torna al sito" title="Torna al sito">←</a>
-          <span data-i18n="community.tabDms">Messaggi privati</span>
-          <button type="button" class="chat-new-message-btn" id="btnNewMessage" data-i18n="chat.newMessage">+ Nuovo</button>
+        <div class="chat-sidebar-header lux-mx-head">
+          <a href="index.html" class="chat-sidebar-home" aria-label="Torna al sito" title="Torna al sito"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a>
+          <h1 class="lux-mx-title" data-i18n="msg.title">Messaggi</h1>
+          <button type="button" class="lux-mx-hbtn" id="btnNewMessage" aria-label="Nuovo messaggio" data-i18n-aria="msg.newChat" aria-expanded="false" aria-controls="newMessagePanel"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5h4.2L19.2 9a2.2 2.2 0 0 0-3.1-3.1L5.6 16.4z"/><path d="M14.4 7.6l3.1 3.1"/></svg></button>
+          <button type="button" class="lux-mx-hbtn" id="btnNewGroup" aria-label="Nuovo gruppo" data-i18n-aria="group.new"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.2 19c.6-3.3 2.9-5.1 5.8-5.1 1.5 0 2.8.5 3.8 1.4"/><path d="M18 13.5v6M15 16.5h6"/><circle cx="16.6" cy="8.8" r="2.5"/></svg></button>
         </div>
         <div class="chat-new-message-panel hidden" id="newMessagePanel">
-          <input type="text" id="newMessageSearch" data-i18n-placeholder="community.searchFriendsPh" placeholder="Nome utente…">
+          <input type="search" id="newMessageSearch" data-i18n-placeholder="community.searchFriendsPh" placeholder="Nome utente…" autocomplete="off" enterkeyhint="search">
           <div class="chat-new-message-list" id="newMessageList"></div>
+        </div>
+        <div class="lux-mx-tools">
+          <div class="lux-mx-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.3"/><path d="M15.8 15.8L20 20"/></svg>
+            <input type="search" id="luxMxSearch" data-i18n-placeholder="msg.searchPh" placeholder="Cerca una chat o un amico" aria-label="Cerca una chat o un amico" data-i18n-aria="msg.searchPh" autocomplete="off" enterkeyhint="search">
+            <button type="button" class="lux-mx-search-x" id="luxMxSearchClear" aria-label="Cancella la ricerca" data-i18n-aria="msg.searchClear" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>
+          </div>
+          <div class="lux-mx-chips" id="luxMxChips" role="group" aria-label="Messaggi" data-i18n-aria="msg.title">
+            <button type="button" class="lux-mx-chip is-on" data-mx-f="all" aria-pressed="true" data-i18n="msg.fAll">Tutte</button>
+            <button type="button" class="lux-mx-chip" data-mx-f="unread" aria-pressed="false"><span data-i18n="msg.fUnread">Non lette</span><b class="lux-mx-chip-n" hidden></b></button>
+            <button type="button" class="lux-mx-chip" data-mx-f="groups" aria-pressed="false" data-i18n="group.title">Gruppi</button>
+            <button type="button" class="lux-mx-chip" data-mx-f="fav" aria-pressed="false" data-i18n="msg.fFav">Preferite</button>
+          </div>
         </div>
         <div class="chat-sidebar-list" id="chatSidebarList"></div>
       </div>
 
       <div class="chat-conversation">
         <div class="chat-page-header">
-          <button type="button" class="chat-back" id="btnChatBack" aria-label="Indietro">←</button>
+          <button type="button" class="chat-back" id="btnChatBack" aria-label="Indietro" data-i18n-aria="msg.back"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
           <span class="chat-header-avatar-wrap">
             <img id="chatOtherAvatar" class="chat-header-avatar" src="" alt="">
             <span id="chatOtherDot" class="chat-header-dot offline"></span>
@@ -55,7 +69,8 @@
             <div id="chatOtherName" class="chat-header-name">—</div>
             <div id="chatOtherStatus" class="chat-header-status"></div>
           </div>
-          <button type="button" class="chat-icon-btn chat-header-action" id="btnChatBg" aria-label="Sfondo chat" title="Sfondo chat">🖼️</button>
+          <button type="button" class="chat-icon-btn chat-header-action" id="btnChatBg" aria-label="Sfondo chat" data-i18n-aria="chatInfo.background" hidden>🖼️</button>
+          <button type="button" class="chat-icon-btn chat-header-action lux-mx-more" id="btnChatMore" aria-label="Altre azioni" data-i18n-aria="msg.more" aria-haspopup="menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.2h.01M12 12h.01M12 18.8h.01"/></svg></button>
         </div>
 
         <div id="chatBgPanel" class="chat-bg-panel hidden">
@@ -72,12 +87,14 @@
             <span id="chatAttachName"></span>
             <button type="button" id="btnChatAttachRemove" aria-label="Rimuovi allegato">×</button>
           </div>
-          <div class="form-error" id="chatMessageError"></div>
+          <div class="form-error" id="chatMessageError" aria-live="polite"></div>
           <div class="chat-composer-row">
-            <label class="chat-icon-btn" for="fChatAttachment" aria-label="Allega file o immagine">📎</label>
+            <div class="lux-mx-pill">
+              <textarea id="fChatMessage" class="chat-text-input" rows="1" data-i18n-placeholder="chat.messagePlaceholder" placeholder="Scrivi un messaggio…" aria-label="Scrivi un messaggio…" data-i18n-aria="chat.messagePlaceholder"></textarea>
+              <label class="chat-icon-btn lux-mx-attach" for="fChatAttachment" aria-label="Allega una foto o un file" data-i18n-aria="msg.attach" role="button" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19.6 11.6l-7.4 7.4a4.8 4.8 0 0 1-6.8-6.8l7.9-7.9a3.2 3.2 0 0 1 4.6 4.6l-7.9 7.9a1.6 1.6 0 0 1-2.3-2.3l7.2-7.2"/></svg></label>
+            </div>
             <input type="file" id="fChatAttachment" accept="image/*,.pdf,.doc,.docx" class="hidden">
-            <textarea id="fChatMessage" class="chat-text-input" rows="1" data-i18n-placeholder="chat.messagePlaceholder" placeholder="Scrivi un messaggio…"></textarea>
-            <button type="button" class="btn btn-primary btn-sm" id="btnSendChat" data-i18n="community.send">Invia</button>
+            <button type="button" class="lux-mx-send" id="btnSendChat" aria-label="Invia" data-i18n-aria="community.send"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.2L19.6 5.1l-4.3 14.1-3.6-5.5z"/><path d="M11.7 13.7l7.9-8.6"/></svg></button>
           </div>
         </div>
       </div>
