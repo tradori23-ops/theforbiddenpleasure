@@ -1,4 +1,4 @@
-// Edge Function: radio-now  (v277, la Radio)
+// Edge Function: radio-now  (v279, la Radio)
 // Dice che cosa sta suonando adesso una radio: «In onda: Artista — Canzone»,
 // con la copertina del disco quando si trova. La chiama il sito ogni mezzo
 // minuto, solo mentre qualcuno ascolta quella radio.
@@ -21,6 +21,15 @@
 // ha il logo, o ha solo un'iconcina minuscola, la funzione lo cerca nella
 // pagina principale del sito della radio (l'icona per l'iPhone, quella delle
 // app, l'immagine del sito) e sceglie la più grande e quadrata.
+// v279 · più loghi, e più grandi: prima di aprire il sito della radio la
+// funzione chiede l'icona più grande che conosce il servizio delle icone di
+// Google (gli manda solo l'indirizzo del sito della radio, niente di chi
+// ascolta); ai siti delle radio si presenta come un browser (alcuni rifiutano
+// i programmi sconosciuti); apre il sito della radio anche quando il logo
+// trovato è solo medio (sulla copertina grande verrebbe sfocato); tiene anche
+// i loghi piccoli (il sito li mette al centro della copertina). Le risposte
+// dicono la versione («v»: 279): così il sito può avvisare chi amministra se
+// la funzione su Supabase è vecchia.
 // v277 · i titoli più puliti: certe radio mandano anche la canzone dopo
 // («Artista - Canzone - seguirà: Altro - Altra») o una scritta davanti
 // («In onda: …», «Now playing: …»): resta solo la canzone di adesso, e così
@@ -40,6 +49,9 @@
 // anche i visitatori senza account. Nessun secret da aggiungere.
 
 const UA = 'LuxComicsRadio/1.1 (+https://noxmorningstar.com)';
+const VERSION = 279; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
+// v279: per i siti delle radio e le icone, come un browser (alcuni siti rifiutano i programmi che non conoscono)
+const WEB_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 LuxComicsRadio/1.2';
 const RB_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi; poi le riserve
 
 const CORS: Record<string, string> = {
@@ -56,7 +68,8 @@ type Now = {
 type Station = { url: string; name: string; favicon: string; home: string; cc: string; t: number };
 
 function json(body: unknown, status = 200): Response {
-  return new Response(JSON.stringify(body), {
+  const b = body && typeof body === 'object' && !Array.isArray(body) ? { ...(body as Record<string, unknown>), v: VERSION } : body; // (v279)
+  return new Response(JSON.stringify(b), {
     status,
     headers: { ...CORS, 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
   });
@@ -530,7 +543,7 @@ async function fetchCapped(startUrl: string, max: number, accept: string, ms: nu
       if (url.username || url.password) return null;
       if (url.port && !LOGO_PORTS.includes(url.port)) return null;
       if (!(await hostAllowed(url.hostname))) return null;
-      const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept }, redirect: 'manual', signal: ctrl.signal });
+      const r = await fetch(url, { headers: { 'User-Agent': WEB_UA, Accept: accept, 'Accept-Language': 'it-IT,it;q=0.9,en;q=0.8' }, redirect: 'manual', signal: ctrl.signal });
       if (r.status >= 300 && r.status < 400) {
         const loc = r.headers.get('location');
         try { await r.body?.cancel(); } catch (_) { /* niente */ }
@@ -674,6 +687,17 @@ function rank(im: Img): number {
   return a <= 2.4 ? s : s / 2;
 }
 function goodLogo(im: Img): boolean { return Math.min(im.w, im.h) >= 120 && aspect(im) <= 1.35; }
+function greatLogo(im: Img): boolean { return Math.min(im.w, im.h) >= 250 && aspect(im) <= 1.35; } // (v279: abbastanza grande per una copertina)
+// v279: il servizio delle icone di Google: l'icona più grande che conosce di quel sito (fino a 256 px); gli si manda solo
+// l'indirizzo del sito della radio
+function googleIcon(site: string): string {
+  try {
+    const u = new URL(site);
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return '';
+    const base = Deno.env.get('RADIO_ICON_BASE') || 'https://www.google.com'; // (l'altro indirizzo solo per le prove)
+    return base + '/s2/favicons?sz=256&domain_url=' + encodeURIComponent(u.protocol + '//' + u.host + '/');
+  } catch (_) { return ''; }
+}
 
 async function findLogo(st: Station): Promise<Img | null> {
   const end = Date.now() + 11000; // in tutto al massimo 11 secondi (poi resta la migliore trovata)
@@ -683,10 +707,15 @@ async function findLogo(st: Station): Promise<Img | null> {
     if (im && (!best || rank(im) > rank(best))) best = im;
     return !!(im && goodLogo(im));
   };
-  // 1) il logo dell'elenco Radio Browser (se è buono, basta questo)
-  if (st.favicon && take(await fetchImage(st.favicon, left()))) return best;
-  // 2) il sito della radio
-  if (st.home && left() > 2000) {
+  // 1) il logo dell'elenco Radio Browser (se è grande, basta questo)
+  if (st.favicon) { take(await fetchImage(st.favicon, left())); if (best && greatLogo(best)) return best; }
+  // 2) v279: l'icona più grande che conosce Google del sito della radio (o del sito del logo dell'elenco)
+  const site = st.home || st.favicon;
+  const gi = site ? googleIcon(site) : '';
+  if (gi && left() > 1500) { take(await fetchImage(gi, Math.min(left() - 1000, 4000))); if (best && greatLogo(best)) return best; }
+  // 3) il sito della radio, se ancora non c'è un logo abbastanza grande per una copertina (v279: prima bastava un logo
+  //    «buono», da 120 px, che sulla copertina grande veniva sfocato)
+  if (st.home && left() > 2000 && !(best && greatLogo(best))) {
     const page = await fetchCapped(st.home, PAGE_MAX, 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5', Math.min(left() - 1500, 6000), true);
     let cands: Cand[] = [];
     let origin: URL | null = null;
@@ -712,13 +741,15 @@ async function findLogo(st: Station): Promise<Img | null> {
     let tries = 0;
     for (const c of cands) {
       if (tries >= 6 || left() < 600) break;
+      if (best && greatLogo(best)) break;
+      if (best && goodLogo(best) && c.score < 70) break; // (v279: un logo buono c'è già; le immagini «da condividere» possono essere foto)
       if (c.url === st.favicon) continue;
       tries++;
-      if (take(await fetchImage(c.url, left()))) break;
+      take(await fetchImage(c.url, left()));
     }
   }
   const b = best as Img | null;
-  return b && Math.max(b.w, b.h) >= 64 ? b : null; // un'iconcina minuscola non serve: il sito disegna le iniziali (come per i loghi sotto i 64 px)
+  return b && Math.max(b.w, b.h) >= 16 ? b : null; // v279: anche un logo piccolo (il sito lo mette al centro della copertina)
 }
 
 async function logoResponse(id: string): Promise<Response> {
@@ -758,6 +789,8 @@ async function logoResponse(id: string): Promise<Response> {
       'X-Content-Type-Options': 'nosniff',
       'Content-Security-Policy': "default-src 'none'; sandbox",
       'Cross-Origin-Resource-Policy': 'cross-origin',
+      'X-Radio-Now': String(VERSION), // (v279)
+      'Access-Control-Expose-Headers': 'X-Radio-Now',
     },
   });
 }
