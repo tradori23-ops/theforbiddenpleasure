@@ -6795,3 +6795,116 @@ body.theme-light .lux-mx-pop-yes{background:#a3281a;}
 #bookmarkDrawer .bookmark-drawer-head{border-bottom:1px solid var(--mx-line);}
 #bookmarkDrawer .chat-page-messages{padding:6px 10px 12px;}
 #bookmarkDrawer .lux-b{max-width:86%;}
+/* ============ v273: LA RADIO — la copertina, la canzone in primo piano, il riquadro «In ascolto» nella Home ============
+   Il riquadro sta sotto la copertina d'apertura della Home mentre una radio suona (o aspetta un tocco per ripartire):
+   la copertina del disco come una busta da cui esce il vinile (gira mentre suona), lo sfondo preso dai colori della
+   copertina, la canzone, chi la canta, la radio, ▶/⏸ e ✕. Mentre si vede, la barretta in basso si fa da parte. */
+.rd-home-sec{
+  --rd-bg:#0b0607;--rd-card:#150c0d;--rd-card2:#1d1112;--rd-ink:#f0e4cd;--rd-dim:#a89a7c;
+  --rd-line:rgba(201,162,77,0.25);--rd-gold:#c9a24d;--rd-goldb:#e3c273;--rd-wine:#6e1423;--rd-err:#e8836f;--rd-onbtn:#150d0e;
+  --rd-veil1:rgba(16,9,10,0.5);--rd-veil2:rgba(16,9,10,0.88);--rd-tint:0.5;
+}
+body.theme-light .rd-home-sec{
+  --rd-bg:#f4efe2;--rd-card:#fffdf8;--rd-card2:#efe7d3;--rd-ink:#2a1d12;--rd-dim:#6a5b44;
+  --rd-line:rgba(138,106,31,0.32);--rd-gold:#8a6a1f;--rd-goldb:#6b5015;--rd-wine:#8a1a2c;--rd-err:#a3281a;--rd-onbtn:#ffffff;
+  --rd-veil1:rgba(255,252,244,0.62);--rd-veil2:rgba(255,252,244,0.93);--rd-tint:0.32;
+}
+.rd-home-sec *{box-sizing:border-box;}
+.rd-home-sec [hidden],.rd-overlay .rd-admin[hidden]{display:none!important;}
+body.has-app-tabbar #luxRadioHome{padding-top:28px;padding-bottom:0;}
+.rd-home-change{display:inline-flex;align-items:center;gap:6px;flex:none;border:0;background:none;padding:6px 2px;cursor:pointer;
+  color:var(--gold-bright,#e3c273);font:600 16px 'Crimson Pro',Georgia,serif;}
+.rd-home-change .rd-ico{width:17px;height:17px;}
+.rd-home-change:hover span{text-decoration:underline;text-underline-offset:3px;}
+.rd-home{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;gap:16px;
+  padding:16px;border-radius:20px;border:1px solid var(--rd-line);color:var(--rd-ink);font-family:'Crimson Pro',Georgia,serif;
+  background:radial-gradient(ellipse 110% 120% at 0% 0%,hsl(var(--rd-h,10) 42% 30% / var(--rd-tint)),transparent 70%),var(--rd-card);}
+body.theme-light .rd-home{background:radial-gradient(ellipse 110% 120% at 0% 0%,hsl(var(--rd-h,10) 50% 78% / var(--rd-tint)),transparent 70%),var(--rd-card);}
+/* lo sfondo: la copertina stessa, sfocata, sotto un velo */
+.rd-home-bg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;}
+.rd-home-bg img{position:absolute;inset:-30%;width:160%;height:160%;object-fit:cover;filter:blur(36px) saturate(1.4);opacity:.85;}
+.rd-home-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,var(--rd-veil1) 0%,var(--rd-veil2) 58%);}
+/* la busta e il vinile */
+.rd-home-art{position:relative;flex:none;width:116px;height:116px;margin-inline-end:26px;padding:0;border:0;border-radius:10px;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.rd-home-art:focus-visible,.rd-home-change:focus-visible{outline:2px solid var(--rd-goldb);outline-offset:3px;}
+.rd-home-sleeve{position:absolute;inset:0;z-index:1;border-radius:10px;overflow:hidden;background:hsl(var(--rd-h,10) 34% 26%);
+  box-shadow:0 12px 26px rgba(0,0,0,.45),0 0 0 1px rgba(227,194,115,.3);}
+.rd-home-sleeve>img{display:block;width:100%;height:100%;object-fit:cover;}
+.rd-home-sleeve .rd-logo.big{width:100%;height:100%;border-radius:0;aspect-ratio:auto;}
+.rd-home-disc{position:absolute;top:5%;bottom:5%;inset-inline-start:10%;aspect-ratio:1/1;z-index:0;transition:transform .7s cubic-bezier(.2,.8,.2,1);}
+.rd-home-disc::after{content:'';position:absolute;inset:0;border-radius:50%;pointer-events:none; /* la luce sul vinile resta ferma mentre il disco gira */
+  background:conic-gradient(from 20deg,transparent 0 9%,rgba(255,255,255,.13) 14%,transparent 21% 57%,rgba(255,255,255,.09) 63%,transparent 70%);}
+.rd-home-vinyl{position:absolute;inset:0;border-radius:50%;overflow:hidden;
+  background:radial-gradient(circle,#0d0a0b 0 3%,transparent 3.5%),repeating-radial-gradient(circle,#151113 0 1.3px,#231c1f 1.3px 2.7px);
+  box-shadow:0 8px 20px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.07);}
+.rd-home-vinyl img{position:absolute;left:32%;top:32%;width:36%;height:36%;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #0d0a0b;}
+.rd-home-vinyl::after{content:'';position:absolute;left:48.5%;top:48.5%;width:3%;height:3%;border-radius:50%;background:#0d0a0b;}
+.rd-home.is-playing .rd-home-disc,.rd-home.is-loading .rd-home-disc{transform:translateX(40%);}
+[dir="rtl"] .rd-home.is-playing .rd-home-disc,[dir="rtl"] .rd-home.is-loading .rd-home-disc{transform:translateX(-40%);}
+.rd-home.is-playing .rd-home-vinyl{animation:rd-spin 4.8s linear infinite;}
+/* le parole */
+.rd-home-tx{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:2px;}
+.rd-home-state{display:flex;align-items:center;gap:7px;margin:0 0 3px;font-size:14.5px;font-weight:600;line-height:1.25;color:var(--rd-goldb);}
+.rd-home-ind{flex:none;display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;}
+.rd-home-ind[data-k="dot"]::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.7;}
+.rd-home-ind[data-k="err"]::before{content:'!';font:700 14px 'Space Mono',monospace;}
+.rd-home-ind .rd-eq{height:13px;}
+.rd-home-ind .rd-spin{width:13px;height:13px;}
+.rd-home.is-error .rd-home-state{color:var(--rd-err);}
+.rd-home.is-tap .rd-home-state{color:var(--rd-ink);}
+.rd-home-song{margin:0;font-size:21px;font-weight:700;line-height:1.18;color:var(--rd-ink);overflow-wrap:anywhere;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:balance;}
+.rd-home-artist{margin:0;font-size:17px;font-style:italic;line-height:1.3;color:var(--rd-goldb);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.rd-home-station{display:flex;align-items:center;gap:7px;min-width:0;margin:5px 0 0;font-size:14px;line-height:1.2;color:var(--rd-dim);}
+.rd-home-station>span:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.rd-home-mini{display:inline-flex;flex:none;}
+.rd-logo.xs{width:20px;height:20px;border-radius:5px;}
+.rd-logo.xs b{font-size:8.5px;}
+.rd-home-ctl{display:flex;align-items:center;gap:10px;margin-top:10px;}
+.rd-home .rd-bbtn{width:46px;height:46px;}
+.rd-home .rd-bbtn .rd-ico{width:19px;height:19px;}
+.rd-home .rd-bbtn.ghost{width:38px;height:38px;background:color-mix(in srgb,var(--rd-card) 55%,transparent);}
+.rd-home .rd-bbtn:focus-visible{outline:2px solid var(--rd-goldb);outline-offset:2px;}
+.rd-admin{flex:1 0 100%;margin:0;padding:9px 12px;border:1px dashed var(--rd-err);border-radius:12px;font-size:14px;line-height:1.35;color:var(--rd-ink);
+  background:color-mix(in srgb,var(--rd-card) 70%,transparent);}
+.rd-overlay .rd-admin{flex:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px));}
+@media (min-width:900px){ .rd-overlay .rd-admin{width:calc(100% - 32px);max-width:860px;margin-inline:auto;} }
+/* «tocca ▶ per riprendere»: il tasto si fa notare */
+.rd-bbtn.is-tap{animation:rd-tap 1.9s ease-out infinite;}
+@keyframes rd-tap{0%{box-shadow:0 0 0 0 rgba(227,194,115,.55);}75%,100%{box-shadow:0 0 0 13px rgba(227,194,115,0);}}
+.rd-bar-now.is-tap{color:var(--rd-ink);font-weight:600;}
+/* la copertina della canzone nella barretta e nella barra della Radio */
+.rd-logo.rd-art img{object-fit:cover;background:none;}
+/* nella Home, col riquadro in vista, la barretta si fa da parte */
+.rd-pill{transition:opacity .22s ease,transform .22s ease,visibility .22s;}
+.rd-pill.is-away{opacity:0;transform:translate(-50%,16px);pointer-events:none;}
+/* con la barretta in basso, in fondo alle pagine un po' di spazio: l'ultima riga (e l'ultima chat) si porta sopra la barretta */
+html.rd-pill-on #app:not(:has(#chatBox))::after{content:'';display:block;height:76px;}
+html.rd-pill-on #chatSection .chat-sidebar-list::after{content:'';display:block;height:70px;}
+/* dentro una conversazione dei Messaggi la barretta non copre i messaggi: si fa da parte (la radio continua) */
+body.chat-fullscreen #luxRadioPill{visibility:hidden;opacity:0;pointer-events:none;}
+@media (max-width:380px){
+  .rd-home{gap:12px;padding:14px;}
+  .rd-home-art{width:92px;height:92px;margin-inline-end:20px;}
+  .rd-home-song{font-size:18.5px;}
+  .rd-home-artist{font-size:15.5px;}
+  .rd-home-state{font-size:13.5px;}
+  .rd-home .rd-bbtn{width:42px;height:42px;}
+  .rd-home .rd-bbtn.ghost{width:36px;height:36px;}
+}
+@media (min-width:700px){
+  .rd-home{gap:22px;padding:20px 24px;}
+  .rd-home-art{width:164px;height:164px;margin-inline-end:42px;}
+  .rd-home-song{font-size:27px;}
+  .rd-home-artist{font-size:19px;}
+  .rd-home-state{font-size:15px;}
+  .rd-home .rd-bbtn{width:50px;height:50px;}
+  /* da tablet e computer: i tasti a destra, come in un lettore */
+  .rd-home-tx{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:28px;row-gap:2px;align-items:center;}
+  .rd-home-tx>p{grid-column:1;}
+  .rd-home-ctl{grid-column:2;grid-row:1 / span 4;margin-top:0;}
+}
+@media (prefers-reduced-motion:reduce){
+  .rd-home.is-playing .rd-home-vinyl,.rd-bbtn.is-tap{animation:none;}
+  .rd-home-disc,.rd-pill{transition:none;}
+}
