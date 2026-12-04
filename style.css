@@ -7005,27 +7005,7 @@ html.rd-np-on,html.rd-np-on body{overflow:hidden;}
 .rd-np .rd-card-nm{color:var(--rd-ink);}
 .rd-np .rd-card-st{color:var(--rd-goldb);}
 .rd-np .rd-admin{margin-top:16px;background:rgba(11,6,7,0.5);color:var(--rd-ink);}
-@media (min-width:900px) and (min-height:560px){
-  .rd-np{--rd-art:min(56vh,440px,34vw);}
-  .rd-np-in{padding-left:max(48px,env(safe-area-inset-left,0px));padding-right:max(48px,env(safe-area-inset-right,0px));}
-  .rd-np-main{flex-direction:row;align-items:center;justify-content:center;gap:clamp(48px,6vw,110px);min-height:calc(100% - 56px);padding:16px 0;}
-  .rd-np-art{margin:0;margin-inline-end:calc(var(--rd-art) * 0.22);}
-  .rd-np-disc{display:block;position:absolute;top:4%;bottom:4%;inset-inline-start:22%;width:92%;z-index:0;transition:transform .8s cubic-bezier(.2,.8,.2,1);}
-  .rd-np.is-playing .rd-np-disc,.rd-np.is-loading .rd-np-disc{transform:translateX(26%);}
-  [dir="rtl"].rd-np.is-playing .rd-np-disc,[dir="rtl"].rd-np.is-loading .rd-np-disc{transform:translateX(-26%);}
-  .rd-np-vinyl{position:absolute;inset:0;overflow:hidden;border-radius:50%;
-    background:radial-gradient(circle,#0d0a0b 0 2%,transparent 2.5%),repeating-radial-gradient(circle,#141012 0 1.4px,#221b1e 1.4px 3px);box-shadow:0 26px 60px rgba(0,0,0,0.55);}
-  .rd-np-vinyl img{position:absolute;left:32%;top:32%;width:36%;height:36%;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #0d0a0b;}
-  .rd-np.is-playing .rd-np-vinyl{animation:rd-spin 5s linear infinite;}
-  .rd-np-side{flex:0 1 560px;}
-  .rd-np-head{margin-top:0;}
-  .rd-np-song{font-size:clamp(34px,3.6vw,56px);line-height:1.06;-webkit-line-clamp:3;}
-  .rd-np-artist{font-size:clamp(20px,1.8vw,26px);}
-  .rd-np-ctl{justify-content:flex-start;gap:18px;}
-  [dir="rtl"] .rd-np-ctl{justify-content:flex-end;}
-  .rd-np-more{display:flex;flex-wrap:wrap;align-items:flex-start;} /* (una scatola sola: tutta la larghezza; due: affiancate, se c'è posto) */
-  .rd-np-box{flex:1 1 240px;}
-}
+/* (v276: le due colonne da computer ora sono più giù, nella parte v276: per ogni forma di schermo) */
 @media (prefers-reduced-motion:reduce){
   .rd-np.is-in,.rd-np.is-out,.rd-np.is-in .rd-np-art,.rd-np.is-in .rd-np-side,.rd-np-pic.is-new,.rd-np.is-playing .rd-np-dot,.rd-np.is-playing .rd-np-vinyl,.rd-np-play.is-tap{animation:none;}
   .rd-np-disc{transition:none;}
@@ -7081,7 +7061,6 @@ html.rd-np-on,html.rd-np-on body{overflow:hidden;}
 .rd-np-dev span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .rd-np-dev:hover{color:var(--rd-ink);}
 .rd-np-dev.is-remote{color:var(--rd-goldb);font-weight:600;background:rgba(227,194,115,0.12);}
-@media (min-width:900px) and (min-height:560px){ .rd-np-dev{margin-inline-start:0;} }
 /* «Ascolta su»: l'elenco dei dispositivi */
 .rd-dev{--rd-ink:#f4ead6;--rd-dim:rgba(244,234,214,0.72);--rd-gold:#c9a24d;--rd-goldb:#e3c273;--rd-line:rgba(227,194,115,0.26);--rd-err:#f0918a;--rd-onbtn:#150d0e;--rd-card:#1a1012;
   position:fixed;inset:0;z-index:320;display:flex;align-items:flex-end;justify-content:center;color:var(--rd-ink);font-family:'Crimson Pro',Georgia,serif;}
@@ -7121,3 +7100,150 @@ html.rd-np-on,html.rd-np-on body{overflow:hidden;}
 .rd-dev-hint.is-looking::before{content:'';display:inline-block;width:13px;height:13px;margin-inline-end:8px;vertical-align:-1px;border-radius:50%;border:2px solid var(--rd-goldb);border-right-color:transparent;animation:rd-spin .8s linear infinite;}
 .rd-dev .rd-admin{margin-top:12px;background:rgba(11,6,7,0.5);}
 @media (prefers-reduced-motion:reduce){ .rd-dev-scrim,.rd-dev-card{animation:none;} .rd-dev-hint.is-looking::before{animation:none;} }
+/* ============ v276: LA RADIO A TUTTO SCHERMO SU OGNI SCHERMO ============
+   Schermi in verticale (telefono, tablet, schermo del computer girato): una colonna; più lo schermo è grande, più sono
+   grandi la copertina, i titoli e i tasti, e tutto sta in mezzo allo schermo (non in alto con il vuoto sotto).
+   Schermi in orizzontale (computer, tablet, telefono girato): due colonne, la copertina con il disco a sinistra; sul
+   telefono girato tutto più compatto. Niente esce mai dallo schermo: quello che non ci sta si scorre in giù. */
+.rd-np-in{display:flex;flex-direction:column;}
+.rd-np-top{flex:none;width:100%;max-width:1400px;}
+.rd-np-main{flex:none;width:100%;max-width:1400px;margin:auto;} /* (in mezzo allo schermo quando c'è posto) */
+.rd-np-side,.rd-np-more,.rd-np-cards{min-width:0;}
+.rd-np-cards{max-width:100%;}
+.rd-np-dev{max-width:100%;}
+/* telefoni stretti (anche quelli che si piegano) */
+@media (max-width:340px){
+  .rd-np{--rd-art:min(calc(100vw - 28px),46vh,420px);}
+  .rd-np-in{padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px));}
+  .rd-np-ib{width:40px;height:40px;}
+  .rd-np-step{width:44px;height:44px;}
+  .rd-np-step .rd-ico{width:28px;height:28px;}
+  .rd-np-play{width:60px;height:60px;}
+  .rd-np-play .rd-ico{width:26px;height:26px;}
+}
+/* tablet in verticale e schermi del computer girati in verticale: una colonna, grande */
+@media (orientation:portrait) and (min-width:600px) and (min-height:700px){
+  .rd-np{--rd-art:min(calc(100vw - 128px),50vh,760px);}
+  .rd-np-in{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px));padding-bottom:calc(40px + env(safe-area-inset-bottom,0px));}
+  .rd-np-art{margin-top:clamp(16px,2.5vh,44px);}
+  .rd-np-side{max-width:max(560px,var(--rd-art));}
+  .rd-np-cap{font-size:12px;}
+  .rd-np-st{font-size:19px;}
+  .rd-np-head{margin-top:clamp(20px,3vh,44px);}
+  .rd-np-song{font-size:clamp(28px,4.4vmin,54px);}
+  .rd-np-artist{font-size:clamp(19px,2.6vmin,30px);}
+  .rd-np-meta{font-size:12.5px;}
+  .rd-np-ib{width:52px;height:52px;}
+  .rd-np-ib .rd-ico{width:28px;height:28px;}
+  .rd-np-ctl{margin-top:clamp(16px,2.6vh,34px);}
+  .rd-np-step{width:64px;height:64px;}
+  .rd-np-step .rd-ico{width:38px;height:38px;}
+  .rd-np-play{width:clamp(76px,9.5vmin,100px);height:clamp(76px,9.5vmin,100px);}
+  .rd-np-play .rd-ico{width:38px;height:38px;}
+  .rd-np-sleepmsg,.rd-np-dev{font-size:17px;}
+  .rd-np-more{display:flex;flex-wrap:wrap;align-items:flex-start;}
+  .rd-np-box{flex:1 1 280px;}
+  .rd-np .rd-card{width:100px;}
+}
+/* schermi in verticale molto grandi (uno schermo da 27 pollici girato, un 4K girato): tutto cresce insieme, nelle stesse
+   proporzioni di uno schermo girato normale (--u è 1 su uno schermo largo 1200 e alto 1800, e cresce con lo schermo) */
+@media (orientation:portrait) and (min-width:1280px) and (min-height:1800px){
+  .rd-np{--u:min(calc(100vw / 1200),calc(100vh / 1800));--rd-art:min(calc(var(--u) * 760),44vh);}
+  .rd-np-in{padding-left:calc(var(--u) * 40);padding-right:calc(var(--u) * 40);padding-bottom:calc(var(--u) * 40 + env(safe-area-inset-bottom,0px));}
+  .rd-np-ib{width:calc(var(--u) * 52);height:calc(var(--u) * 52);}
+  .rd-np-ib .rd-ico{width:calc(var(--u) * 28);height:calc(var(--u) * 28);}
+  .rd-np-x .rd-ico{width:calc(var(--u) * 34);height:calc(var(--u) * 34);}
+  .rd-np-cap{font-size:calc(var(--u) * 12);}
+  .rd-np-st{font-size:calc(var(--u) * 19);}
+  .rd-np-art{margin-top:calc(var(--u) * 40);}
+  .rd-np-pic .rd-logo.big b{font-size:calc(var(--u) * 96);}
+  .rd-np-side{max-width:var(--rd-art);}
+  .rd-np-head{margin-top:calc(var(--u) * 40);gap:calc(var(--u) * 10);}
+  .rd-np-song{font-size:calc(var(--u) * 56);}
+  .rd-np-artist{font-size:calc(var(--u) * 30);}
+  .rd-np-fav .rd-ico{width:calc(var(--u) * 30);height:calc(var(--u) * 30);}
+  .rd-np-live{margin-top:calc(var(--u) * 22);}
+  .rd-np-line{height:calc(var(--u) * 4);}
+  .rd-np-meta{margin-top:calc(var(--u) * 10);font-size:calc(var(--u) * 13);}
+  .rd-np-dot{width:calc(var(--u) * 8);height:calc(var(--u) * 8);}
+  .rd-np-ctl{margin-top:calc(var(--u) * 30);}
+  .rd-np-step{width:calc(var(--u) * 64);height:calc(var(--u) * 64);}
+  .rd-np-step .rd-ico{width:calc(var(--u) * 38);height:calc(var(--u) * 38);}
+  .rd-np-sleep .rd-ico{width:calc(var(--u) * 26);height:calc(var(--u) * 26);}
+  .rd-np-sleep small{min-height:calc(var(--u) * 12);font-size:calc(var(--u) * 11);}
+  .rd-np-play{width:calc(var(--u) * 100);height:calc(var(--u) * 100);}
+  .rd-np-play .rd-ico{width:calc(var(--u) * 38);height:calc(var(--u) * 38);}
+  .rd-np-play .rd-spin{width:calc(var(--u) * 32);height:calc(var(--u) * 32);}
+  .rd-np-sleepmsg{margin-top:calc(var(--u) * 12);font-size:calc(var(--u) * 17);}
+  .rd-np-dev{margin-top:calc(var(--u) * 16);padding:calc(var(--u) * 8) calc(var(--u) * 16);gap:calc(var(--u) * 8);border-radius:calc(var(--u) * 22);font-size:calc(var(--u) * 17);}
+  .rd-np-dev .rd-ico{width:calc(var(--u) * 21);height:calc(var(--u) * 21);}
+  .rd-np-more{gap:calc(var(--u) * 16);margin-top:calc(var(--u) * 28);}
+  .rd-np-box{flex:1 1 calc(var(--u) * 280);padding:calc(var(--u) * 16) calc(var(--u) * 16) calc(var(--u) * 10);border-radius:calc(var(--u) * 18);}
+  .rd-np-box h3{margin-bottom:calc(var(--u) * 8);font-size:calc(var(--u) * 17);}
+  .rd-np-row{gap:calc(var(--u) * 12);padding:calc(var(--u) * 7) 0;}
+  .rd-np-row .rd-logo.sm{width:calc(var(--u) * 46);height:calc(var(--u) * 46);border-radius:calc(var(--u) * 11);}
+  .rd-np-row .rd-logo.sm b{font-size:calc(var(--u) * 15);}
+  .rd-np-rs{font-size:calc(var(--u) * 17);}
+  .rd-np-ra{font-size:calc(var(--u) * 15.5);}
+  .rd-np-rt{font-size:calc(var(--u) * 12);}
+  .rd-np-cards{gap:calc(var(--u) * 12);}
+  .rd-np .rd-card{width:calc(var(--u) * 100);gap:calc(var(--u) * 6);}
+  .rd-np .rd-card .rd-logo.big{border-radius:calc(var(--u) * 16);}
+  .rd-np .rd-card .rd-logo.big b{font-size:calc(var(--u) * 28);}
+  .rd-np .rd-card-nm{font-size:calc(var(--u) * 14.5);}
+  .rd-np .rd-card-st{font-size:calc(var(--u) * 12.5);}
+}
+/* schermi in orizzontale: due colonne, la copertina con il disco a sinistra */
+@media (orientation:landscape) and (min-width:560px){
+  .rd-np{--rd-art:min(calc(100vh - 150px),36vw,680px);}
+  .rd-np-in{padding-left:max(28px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px));}
+  /* sugli schermi larghi: la colonna a destra non resta stretta, e la X in alto sta sopra il bordo della copertina */
+  .rd-np-top,.rd-np-main{max-width:calc(var(--rd-art) * 1.38 + clamp(24px,4.5vw,110px) + 700px);}
+  .rd-np-main{flex-direction:row;align-items:center;justify-content:center;gap:clamp(24px,4.5vw,110px);padding:8px 0;}
+  .rd-np-art{margin:0;margin-inline-end:calc(var(--rd-art) * 0.38);align-self:flex-start;position:sticky;top:8px;} /* (la copertina resta in alto, in vista, mentre a destra si scorre) */
+  .rd-np-disc{display:block;position:absolute;top:4%;bottom:4%;inset-inline-start:22%;width:92%;z-index:0;transition:transform .8s cubic-bezier(.2,.8,.2,1);}
+  .rd-np.is-playing .rd-np-disc,.rd-np.is-loading .rd-np-disc{transform:translateX(26%);}
+  [dir="rtl"].rd-np.is-playing .rd-np-disc,[dir="rtl"].rd-np.is-loading .rd-np-disc{transform:translateX(-26%);}
+  .rd-np-vinyl{position:absolute;inset:0;overflow:hidden;border-radius:50%;
+    background:radial-gradient(circle,#0d0a0b 0 2%,transparent 2.5%),repeating-radial-gradient(circle,#141012 0 1.4px,#221b1e 1.4px 3px);box-shadow:0 26px 60px rgba(0,0,0,0.55);}
+  .rd-np-vinyl img{position:absolute;left:32%;top:32%;width:36%;height:36%;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #0d0a0b;}
+  .rd-np.is-playing .rd-np-vinyl{animation:rd-spin 5s linear infinite;}
+  .rd-np-side{flex:1 1 0;max-width:700px;}
+  .rd-np-head{margin-top:0;}
+  .rd-np-song{font-size:clamp(24px,min(3.8vw,6.4vh),60px);line-height:1.08;-webkit-line-clamp:3;}
+  .rd-np-artist{font-size:clamp(17px,min(1.9vw,3.4vh),28px);}
+  .rd-np-live{margin-top:clamp(10px,2.4vh,18px);}
+  .rd-np-ctl{justify-content:flex-start;gap:clamp(6px,1.4vw,22px);margin-top:clamp(8px,2vh,16px);}
+  [dir="rtl"] .rd-np-ctl{justify-content:flex-end;}
+  .rd-np-dev{margin-inline-start:0;}
+  .rd-np-more{display:flex;flex-wrap:wrap;align-items:flex-start;}
+  .rd-np-box{flex:1 1 220px;}
+}
+/* telefono girato (poco alto): tutto più compatto, i tasti sempre in vista */
+@media (orientation:landscape) and (min-width:560px) and (max-height:500px){
+  .rd-np{--rd-art:min(calc(100vh - 96px),36vw,600px);}
+  .rd-np-in{padding-top:calc(2px + env(safe-area-inset-top,0px));padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));}
+  .rd-np-ib{width:40px;height:40px;}
+  .rd-np-x .rd-ico{width:26px;height:26px;}
+  .rd-np-song{font-size:clamp(19px,6.4vh,30px);-webkit-line-clamp:2;}
+  .rd-np-artist{font-size:clamp(15px,4.2vh,19px);}
+  .rd-np-live{margin-top:8px;}
+  .rd-np-meta{margin-top:5px;}
+  .rd-np-ctl{gap:6px;margin-top:6px;}
+  .rd-np-step{width:44px;height:44px;}
+  .rd-np-step .rd-ico{width:28px;height:28px;}
+  .rd-np-play{width:56px;height:56px;}
+  .rd-np-play .rd-ico{width:24px;height:24px;}
+  .rd-np-sleepmsg{margin-top:6px;font-size:15px;}
+  .rd-np-dev{margin-top:6px;padding:6px 10px;font-size:14px;}
+}
+/* telefono piccolo girato: niente disco (lo spazio serve ai tasti) */
+@media (orientation:landscape) and (min-width:560px) and (max-width:699px){
+  .rd-np-disc{display:none;}
+  .rd-np-art{margin-inline-end:0;}
+}
+/* la barretta in basso: dentro lo schermo anche sui telefoni stretti (prima sporgeva di 2 px per parte), lontana dalla
+   tacca dei telefoni girati */
+.rd-pill{box-sizing:border-box;width:calc(100% - 16px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));}
+/* il tasto «Ascolta su» si nasconde davvero a chi non ha l'account (nella v275 lo stile lo faceva vedere lo stesso) */
+.rd-devbtn[hidden]{display:none;}
