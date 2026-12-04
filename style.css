@@ -7247,3 +7247,8 @@ html.rd-np-on,html.rd-np-on body{overflow:hidden;}
 .rd-pill{box-sizing:border-box;width:calc(100% - 16px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));}
 /* il tasto «Ascolta su» si nasconde davvero a chi non ha l'account (nella v275 lo stile lo faceva vedere lo stesso) */
 .rd-devbtn[hidden]{display:none;}
+/* ============ v278: IL LOGO DELLA RADIO GRANDE COME UNA COPERTINA ============
+   Con le copertine chiare (molti loghi delle radio sono su fondo bianco) il fondo sfocato della Radio a tutto schermo
+   diventa chiaro: in alto un velo più scuro, così «In ascolto da» e il nome della radio si leggono sempre. */
+.rd-np-bg::after{background:linear-gradient(180deg,rgba(11,6,7,0.5) 0%,rgba(11,6,7,0.64) 45%,rgba(11,6,7,0.93) 100%);}
+.rd-np-cap,.rd-np-st,.rd-np-song,.rd-np-artist{text-shadow:0 1px 10px rgba(0,0,0,0.45);}
