@@ -18983,7 +18983,71 @@ function luxRadioCardText(g, text, max, n){
     return l.replace(/\s+$/, '') + '…';
   });
 }
+/* v278: con il logo, la copertina è il logo stesso, grande come la copertina di un album. Si legge il bordo del logo: il
+   suo colore (per riempire il riquadro), se è di un colore solo o trasparente, e dove sta il disegno vero (così lo spazio
+   vuoto intorno, che molti loghi hanno, si toglie e il logo viene più grande). */
+function luxRadioLogoEdge(img){
+  var n = 64, cv = document.createElement('canvas');
+  cv.width = cv.height = n;
+  var g = cv.getContext('2d');
+  g.drawImage(img, 0, 0, n, n);
+  var d = g.getImageData(0, 0, n, n).data; // (il logo arriva da radio-now con il permesso di leggerlo)
+  var at = function(x, y){ return (y * n + x) * 4; };
+  var lum = function(i){ return (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255; };
+  var edge = [], i, x, y;
+  for(i = 0; i < n; i++) edge.push(at(i, 0), at(i, n - 1), at(0, i), at(n - 1, i));
+  var op = edge.filter(function(k){ return d[k + 3] >= 200; });
+  var out = { color: '#ffffff', flat: false, clear: false, box: null }, avg = [0, 0, 0];
+  if(op.length < edge.length * 0.6){ // bordo trasparente: fondo bianco, o scuro se il logo è chiaro
+    var sum = 0, cnt = 0;
+    for(i = 0; i < d.length; i += 4) if(d[i + 3] >= 200){ sum += lum(i); cnt++; }
+    out.color = cnt && sum / cnt > 0.78 ? '#1b1416' : '#ffffff'; out.flat = true; out.clear = true;
+  } else {
+    op.forEach(function(k){ avg[0] += d[k]; avg[1] += d[k + 1]; avg[2] += d[k + 2]; });
+    avg = avg.map(function(v){ return Math.round(v / op.length); });
+    var dev = op.reduce(function(a, k){ return a + Math.abs(d[k] - avg[0]) + Math.abs(d[k + 1] - avg[1]) + Math.abs(d[k + 2] - avg[2]); }, 0) / op.length;
+    out.color = 'rgb(' + avg.join(',') + ')'; out.flat = dev < 42;
+  }
+  if(out.flat){ // dove sta il disegno (quello che non è del colore del bordo); la fascia più esterna non conta (le cornici sottili)
+    var x0 = n, y0 = n, x1 = -1, y1 = -1, band = 4;
+    for(y = band; y < n - band; y++) for(x = band; x < n - band; x++){
+      var k = at(x, y), ink = out.clear ? d[k + 3] >= 128 : (d[k + 3] >= 128 && Math.abs(d[k] - avg[0]) + Math.abs(d[k + 1] - avg[1]) + Math.abs(d[k + 2] - avg[2]) > 60);
+      if(ink){ if(x < x0) x0 = x; if(x > x1) x1 = x; if(y < y0) y0 = y; if(y > y1) y1 = y; }
+    }
+    if(x1 >= x0){
+      var sx = img.naturalWidth / n, sy = img.naturalHeight / n;
+      out.box = { x: x0 * sx, y: y0 * sy, w: (x1 - x0 + 1) * sx, h: (y1 - y0 + 1) * sy };
+    }
+  }
+  return out;
+}
+function luxRadioDrawLogoCover(img){
+  var N = 512, cv = document.createElement('canvas');
+  cv.width = cv.height = N;
+  var g = cv.getContext('2d');
+  if(!g) return '';
+  var w = img.naturalWidth, h = img.naturalHeight, e;
+  try { e = luxRadioLogoEdge(img); } catch(err){ e = { color: '#ffffff', flat: false, clear: false, box: null }; }
+  g.fillStyle = e.color; g.fillRect(0, 0, N, N);
+  g.imageSmoothingEnabled = true; try { g.imageSmoothingQuality = 'high'; } catch(err){}
+  if(e.flat && e.box){
+    // un logo su un fondo di un colore solo (o trasparente): il disegno, senza lo spazio vuoto intorno, grande quanto il
+    // riquadro (con un filo di margine del colore del fondo); al massimo 4 volte la sua misura, per non diventare sfocato
+    var b = e.box, m = Math.max(b.w, b.h) * 0.09;
+    var bx = Math.max(0, b.x - m), by = Math.max(0, b.y - m), bw = Math.min(w, b.x + b.w + m) - bx, bh = Math.min(h, b.y + b.h + m) - by;
+    var sc = Math.min(N / bw, N / bh, 4);
+    var dw = bw * sc, dh = bh * sc;
+    g.drawImage(img, bx, by, bw, bh, (N - dw) / 2, (N - dh) / 2, dw, dh);
+  } else {
+    // un logo che arriva fino ai bordi, o un'immagine: riempie tutto il riquadro (ritaglia al centro se non è quadrato)
+    var sc2 = Math.max(N / w, N / h), dw2 = w * sc2, dh2 = h * sc2;
+    g.drawImage(img, (N - dw2) / 2, (N - dh2) / 2, dw2, dh2);
+  }
+  LRV.lastCanvas = cv;
+  return cv.toDataURL('image/jpeg', 0.92);
+}
 function luxRadioDrawCard(s, img){
+  if(img && Math.max(img.naturalWidth, img.naturalHeight) >= 64) return luxRadioDrawLogoCover(img); // v278: il logo grande come una copertina
   var N = 512, cv = document.createElement('canvas');
   cv.width = cv.height = N;
   var g = cv.getContext('2d');
@@ -19108,7 +19172,23 @@ function luxRadioCard(s){
         redraw();
       });
     }, function(err){
-      if(tr.proxy && !(err && err.message === 'tempo')) luxRadioLogoNote(s.id, false); // (troppo lento: si riprova la prossima volta)
+      if(tr.proxy && !(err && err.message === 'tempo')) luxRadioLogoNote(s.id, false);
+      if(tr.proxy && err && err.message === 'tempo' && !tr.again){ // v278: troppo lento (la prima volta radio-now cerca sul sito della radio): fra poco si riprova, una volta
+        setTimeout(function(){
+          if(LRV.cards[s.id] !== c || c.logo) return;
+          luxRadioLoadImg(tr.src, 20000).then(function(im){
+            return fontsReady.then(function(){
+              var u = '';
+              try { u = Math.max(im.naturalWidth, im.naturalHeight) >= 64 ? paint(im) : ''; } catch(e2){ u = ''; }
+              if(!u) return;
+              c.logo = true; c.logoSrc = tr.src; c.logoW = im.naturalWidth; c.logoH = im.naturalHeight;
+              if(luxRadioLogoNote(s.id, true)) luxRadioUi();
+              redraw();
+            });
+          }, function(e3){ if(!(e3 && e3.message === 'tempo')) luxRadioLogoNote(s.id, false); });
+        }, 12000);
+        tr.again = true;
+      }
       next(i + 1);
     });
   };
