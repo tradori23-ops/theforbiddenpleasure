@@ -7053,3 +7053,71 @@ html.rd-np-on,html.rd-np-on body{overflow:hidden;}
 .rd-label .rd-ico{width:13px;height:13px;vertical-align:-2px;}
 .rd-label .rd-flag{font-size:13px;}
 @media (min-width:900px){ .rd-genres{width:100%;max-width:892px;margin:0 auto;} }
+/* ============ v275: LA RADIO DA UN ALTRO DISPOSITIVO («Ascolta su») ============
+   Il tasto «Ascolta su» nella finestra Radio e nella radio a tutto schermo; l'avviso «La radio suona su iPad…»; il nome
+   del dispositivo nella barretta; l'elenco dei dispositivi (scuro in tutti e due i temi, come la radio a tutto schermo). */
+.rd-devbtn{flex:none;width:40px;height:40px;margin-inline-start:auto;border-radius:50%;border:1px solid var(--rd-line);background:var(--rd-card);color:var(--rd-dim);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;}
+.rd-devbtn .rd-ico{width:21px;height:21px;}
+.rd-devbtn:hover{border-color:var(--rd-gold);color:var(--rd-goldb);}
+.rd-devbtn.is-remote{border-color:var(--rd-gold);color:var(--rd-goldb);background:var(--rd-card);background:color-mix(in srgb,var(--rd-gold) 16%,var(--rd-card));}
+.rd-devbtn:focus-visible,.rd-np-dev:focus-visible,.rd-dev-row:focus-visible,.rd-dev-x:focus-visible{outline:2px solid var(--rd-goldb,#e3c273);outline-offset:2px;}
+/* l'avviso nella finestra Radio */
+.rd-remote{display:flex;align-items:center;gap:10px;flex-wrap:wrap;flex:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));
+  padding:10px 12px;border-radius:14px;border:1px solid var(--rd-gold);background:var(--rd-card);background:color-mix(in srgb,var(--rd-gold) 12%,var(--rd-card));color:var(--rd-ink);}
+.rd-remote[hidden]{display:none;}
+.rd-remote-ico{flex:none;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--rd-gold);color:var(--rd-onbtn);}
+.rd-remote-ico .rd-ico{width:19px;height:19px;}
+.rd-remote p{flex:1 1 180px;min-width:0;margin:0;font-size:15.5px;line-height:1.3;overflow-wrap:anywhere;}
+.rd-remote .rd-pillbtn{flex:none;padding:8px 14px;font-size:14.5px;}
+/* il nome del dispositivo nella barretta, nella barra della Radio e a tutto schermo */
+.rd-devtag{display:inline-flex;align-items:center;gap:4px;max-width:100%;margin-inline-end:6px;color:var(--rd-goldb);font-weight:600;vertical-align:-2px;}
+.rd-devtag .rd-ico{width:14px;height:14px;}
+.rd-devtag span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.rd-np-dev{display:flex;align-items:center;justify-content:center;gap:8px;max-width:100%;margin:14px auto 0;padding:8px 14px;border:0;border-radius:20px;background:none;
+  color:var(--rd-dim);font:500 15px 'Crimson Pro',Georgia,serif;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.rd-np-dev[hidden]{display:none;}
+.rd-np-dev .rd-ico{width:19px;height:19px;}
+.rd-np-dev span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.rd-np-dev:hover{color:var(--rd-ink);}
+.rd-np-dev.is-remote{color:var(--rd-goldb);font-weight:600;background:rgba(227,194,115,0.12);}
+@media (min-width:900px) and (min-height:560px){ .rd-np-dev{margin-inline-start:0;} }
+/* «Ascolta su»: l'elenco dei dispositivi */
+.rd-dev{--rd-ink:#f4ead6;--rd-dim:rgba(244,234,214,0.72);--rd-gold:#c9a24d;--rd-goldb:#e3c273;--rd-line:rgba(227,194,115,0.26);--rd-err:#f0918a;--rd-onbtn:#150d0e;--rd-card:#1a1012;
+  position:fixed;inset:0;z-index:320;display:flex;align-items:flex-end;justify-content:center;color:var(--rd-ink);font-family:'Crimson Pro',Georgia,serif;}
+.rd-dev *{box-sizing:border-box;}
+.rd-dev-scrim{position:absolute;inset:0;background:rgba(6,3,4,0.62);animation:rd-dev-fade .2s ease-out both;}
+.rd-dev-card{position:relative;width:100%;max-width:520px;max-height:min(80vh,640px);overflow-y:auto;overscroll-behavior:contain;
+  padding:18px max(18px,env(safe-area-inset-right,0px)) calc(18px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));
+  border-radius:22px 22px 0 0;border:1px solid var(--rd-line);border-bottom:0;background:linear-gradient(180deg,#24161a,#120a0c);box-shadow:0 -18px 50px rgba(0,0,0,0.5);
+  animation:rd-dev-up .28s cubic-bezier(.2,.8,.2,1) both;}
+@media (min-width:700px){
+  .rd-dev{align-items:center;padding:24px;}
+  .rd-dev-card{border-radius:22px;border-bottom:1px solid var(--rd-line);}
+}
+@keyframes rd-dev-fade{from{opacity:0;}to{opacity:1;}}
+@keyframes rd-dev-up{from{transform:translateY(40px);opacity:0;}to{transform:none;opacity:1;}}
+.rd-dev-head{display:flex;align-items:center;gap:10px;margin:0 0 12px;}
+.rd-dev-head h2{flex:1;min-width:0;display:flex;align-items:center;gap:9px;margin:0;font-family:'Cinzel',Georgia,serif;font-size:21px;font-weight:700;letter-spacing:.03em;line-height:1.15;color:var(--rd-ink);}
+.rd-dev-head h2 .rd-ico{width:22px;height:22px;color:var(--rd-gold);}
+.rd-dev-x{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--rd-line);background:rgba(255,255,255,0.04);color:var(--rd-dim);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;}
+.rd-dev-list{display:flex;flex-direction:column;gap:6px;}
+.rd-dev-row{display:flex;align-items:center;gap:12px;width:100%;min-width:0;padding:10px 12px;border:1px solid transparent;border-radius:14px;background:none;color:var(--rd-ink);
+  font:inherit;text-align:start;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.rd-dev-row:hover{background:rgba(255,255,255,0.05);}
+.rd-dev-row[disabled]{opacity:.55;cursor:default;}
+.rd-dev-row.is-on{border-color:var(--rd-line);background:rgba(227,194,115,0.1);}
+.rd-dev-ico{flex:none;width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);color:var(--rd-dim);}
+.rd-dev-ico .rd-ico{width:24px;height:24px;}
+.rd-dev-row.is-on .rd-dev-ico,.rd-dev-row.is-playing .rd-dev-ico{color:var(--rd-goldb);}
+.rd-dev-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;}
+.rd-dev-tx b{font-size:17px;font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.rd-dev-row.is-on .rd-dev-tx b{color:var(--rd-goldb);}
+.rd-dev-tx small{font-size:14px;line-height:1.3;color:var(--rd-dim);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.rd-dev-on{flex:none;color:var(--rd-goldb);display:flex;}
+.rd-dev-on .rd-ico{width:22px;height:22px;stroke-width:2.2;}
+.rd-dev-row .rd-eq{flex:none;color:var(--rd-goldb);margin-inline-end:4px;}
+.rd-dev-hint{margin:14px 4px 2px;font-size:15.5px;line-height:1.45;color:var(--rd-dim);}
+.rd-dev-hint.is-looking::before{content:'';display:inline-block;width:13px;height:13px;margin-inline-end:8px;vertical-align:-1px;border-radius:50%;border:2px solid var(--rd-goldb);border-right-color:transparent;animation:rd-spin .8s linear infinite;}
+.rd-dev .rd-admin{margin-top:12px;background:rgba(11,6,7,0.5);}
+@media (prefers-reduced-motion:reduce){ .rd-dev-scrim,.rd-dev-card{animation:none;} .rd-dev-hint.is-looking::before{animation:none;} }

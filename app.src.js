@@ -1313,6 +1313,20 @@ Object.assign(STR.hi, {"radio.npFrom": "अभी सुन रहे हैं"
 Object.assign(STR.bn, {"radio.npFrom": "এখন শুনছেন", "radio.npOpen": "রেডিও পুরো স্ক্রিনে খুলুন", "radio.fav": "আপনার স্টেশনে সংরক্ষণ করুন", "radio.unfav": "আপনার স্টেশন থেকে সরান", "radio.favs": "আপনার স্টেশন", "radio.favAdded": "আপনার স্টেশনে সংরক্ষিত হয়েছে", "radio.favRemoved": "আপনার স্টেশন থেকে সরানো হয়েছে", "radio.since": "{n} মিনিট ধরে বাজছে", "radio.sinceNew": "এইমাত্র শুরু হয়েছে", "radio.prevSt": "আগের স্টেশন", "radio.nextSt": "পরের স্টেশন", "radio.sleep": "কিছুক্ষণ পরে রেডিও বন্ধ করুন", "radio.sleepOn": "রেডিও {n} মিনিটে বন্ধ হবে", "radio.sleepOff": "টাইমার সরানো হয়েছে: রেডিও নিজে বন্ধ হবে না", "radio.sleepDone": "রেডিও বন্ধ: টাইমার শেষ", "radio.share": "শেয়ার করুন", "radio.shareSong": "{radio}-তে এখন: {artist} — “{song}”", "radio.shareSong2": "{radio}-তে এখন: “{song}”", "radio.shareRadio": "{radio} শুনুন", "radio.copied": "কপি হয়েছে: যেখানে খুশি পেস্ট করুন", "radio.history": "আগে বেজেছে", "radio.others": "আরও স্টেশন", "radio.searchPh": "স্টেশন, শহর বা ধরন খুঁজুন", "radio.inWorld": "বাকি বিশ্ব", "radio.countries": "দেশ", "radio.genres": "ধরন", "radio.genreAll": "সব", "radio.noMatch": "কোনো স্টেশন পাওয়া যায়নি। অন্য শব্দ, শহর বা ধরন চেষ্টা করুন।", "radio.g.pop": "পপ", "radio.g.rock": "রক", "radio.g.jazz": "জ্যাজ", "radio.g.classical": "ধ্রুপদী", "radio.g.news": "খবর", "radio.g.dance": "ডান্স", "radio.g.80s": "আশির দশক", "radio.g.chill": "চিল", "radio.g.hiphop": "হিপ হপ", "radio.g.latin": "লাতিন"});
 Object.assign(STR.ar, {"radio.npFrom": "تستمع إلى", "radio.npOpen": "افتح الراديو بملء الشاشة", "radio.fav": "احفظ في محطاتك", "radio.unfav": "أزل من محطاتك", "radio.favs": "محطاتك", "radio.favAdded": "حُفظت في محطاتك", "radio.favRemoved": "أُزيلت من محطاتك", "radio.since": "على الهواء منذ {n} دقيقة", "radio.sinceNew": "بدأت للتو", "radio.prevSt": "المحطة السابقة", "radio.nextSt": "المحطة التالية", "radio.sleep": "أطفئ الراديو بعد قليل", "radio.sleepOn": "سينطفئ الراديو بعد {n} دقيقة", "radio.sleepOff": "أُلغي المؤقت: لن ينطفئ الراديو وحده", "radio.sleepDone": "أُطفئ الراديو: انتهى المؤقت", "radio.share": "مشاركة", "radio.shareSong": "أستمع إلى «{song}» لـ{artist} على {radio}", "radio.shareSong2": "أستمع إلى «{song}» على {radio}", "radio.shareRadio": "أستمع إلى {radio}", "radio.copied": "تم النسخ: الصقه حيث تشاء", "radio.history": "أُذيع من قبل", "radio.others": "محطات أخرى", "radio.searchPh": "ابحث عن محطة أو مدينة أو نوع موسيقي", "radio.inWorld": "بقية العالم", "radio.countries": "البلدان", "radio.genres": "الأنواع", "radio.genreAll": "الكل", "radio.noMatch": "لم يُعثر على أي محطة. جرّب كلمة أخرى أو مدينة أو نوعًا موسيقيًا.", "radio.g.pop": "بوب", "radio.g.rock": "روك", "radio.g.jazz": "جاز", "radio.g.classical": "كلاسيكية", "radio.g.news": "أخبار", "radio.g.dance": "دانس", "radio.g.80s": "الثمانينيات", "radio.g.chill": "هادئة", "radio.g.hiphop": "هيب هوب", "radio.g.latin": "لاتينية"});
 Object.assign(STR.pnb, {"radio.npFrom": "ہن سن رہے او", "radio.npOpen": "ریڈیو پوری سکرین تے کھولو", "radio.fav": "اپنے سٹیشناں وچ رکھو", "radio.unfav": "اپنے سٹیشناں وچوں کڈھو", "radio.favs": "تہاڈے سٹیشن", "radio.favAdded": "تہاڈے سٹیشناں وچ رکھ لیا", "radio.favRemoved": "تہاڈے سٹیشناں وچوں کڈھ دتا", "radio.since": "{n} منٹ توں چل رہیا اے", "radio.sinceNew": "ہنے شروع ہویا", "radio.prevSt": "پچھلا سٹیشن", "radio.nextSt": "اگلا سٹیشن", "radio.sleep": "تھوڑی دیر بعد ریڈیو بند کرو", "radio.sleepOn": "ریڈیو {n} منٹ وچ بند ہو جائے گا", "radio.sleepOff": "ٹائمر ہٹا دتا: ریڈیو آپے بند نہیں ہووے گا", "radio.sleepDone": "ریڈیو بند: ٹائمر مک گیا", "radio.share": "شیئر کرو", "radio.shareSong": "{radio} تے ہن: {artist} — «{song}»", "radio.shareSong2": "{radio} تے ہن: «{song}»", "radio.shareRadio": "{radio} سنو", "radio.copied": "کاپی ہو گیا: جتھے چاہو پیسٹ کرو", "radio.history": "پہلاں وجیا", "radio.others": "ہور سٹیشن", "radio.searchPh": "سٹیشن، شہر یا قسم لبھو", "radio.inWorld": "باقی دنیا", "radio.countries": "ملک", "radio.genres": "قسماں", "radio.genreAll": "سارے", "radio.noMatch": "کوئی سٹیشن نہیں لبھیا۔ کوئی ہور لفظ، شہر یا قسم ازماؤ۔", "radio.g.pop": "پاپ", "radio.g.rock": "راک", "radio.g.jazz": "جاز", "radio.g.classical": "کلاسیکی", "radio.g.news": "خبراں", "radio.g.dance": "ڈانس", "radio.g.80s": "اسی دی دہائی", "radio.g.chill": "چِل", "radio.g.hiphop": "ہپ ہاپ", "radio.g.latin": "لاطینی"});
+// v275: la radio da un altro dispositivo («Ascolta su»)
+Object.assign(STR.it, {"radio.devices": "Ascolta su", "radio.devThis": "Questo dispositivo", "radio.devOn": "In ascolto su {dev}", "radio.devCtl": "La radio suona su {dev}: quella che tocchi parte lì.", "radio.devListenHere": "Ascolta qui", "radio.devPlays": "Suona: {radio}", "radio.devPausedOn": "In pausa: {radio}", "radio.devIdle": "Radio spenta", "radio.devSearch": "Cerco i tuoi dispositivi…", "radio.devHint": "Non vedi l’altro dispositivo? Lì apri il sito, entra con il tuo account e fai partire una radio.", "radio.devLogin": "Per comandare la radio da un altro dispositivo, entra con il tuo account su tutti e due.", "radio.devTap": "Su {dev} serve un tocco sullo schermo per far partire la musica", "radio.devGone": "{dev} non risponde più", "radio.devNoReply": "{dev} non risponde: il sito è aperto lì?", "radio.devMoved": "Ora la radio suona su {dev}", "radio.devBy": "Radio comandata da {dev}", "radio.devOffline": "Collegamento in corso: riprova fra un attimo", "radio.devErr": "Solo per chi amministra: i dispositivi non riescono a collegarsi ({why}). Su Supabase, in Realtime → Settings, «Allow public access» deve essere acceso.", "radio.dev.phone": "Telefono", "radio.dev.tablet": "Tablet", "radio.dev.computer": "Computer"});
+Object.assign(STR.en, {"radio.devices": "Listen on", "radio.devThis": "This device", "radio.devOn": "Listening on {dev}", "radio.devCtl": "The radio is playing on {dev}: the station you tap starts there.", "radio.devListenHere": "Listen here", "radio.devPlays": "Playing: {radio}", "radio.devPausedOn": "Paused: {radio}", "radio.devIdle": "Radio off", "radio.devSearch": "Looking for your devices…", "radio.devHint": "Can’t see your other device? Open the site there, sign in with your account and start a station.", "radio.devLogin": "To control the radio from another device, sign in with your account on both.", "radio.devTap": "Tap the screen of {dev} to start the music", "radio.devGone": "{dev} isn’t responding anymore", "radio.devNoReply": "{dev} isn’t responding: is the site open there?", "radio.devMoved": "The radio is now playing on {dev}", "radio.devBy": "Radio controlled from {dev}", "radio.devOffline": "Connecting: try again in a moment", "radio.devErr": "Admins only: your devices can’t connect ({why}). In Supabase, Realtime → Settings, “Allow public access” must be on.", "radio.dev.phone": "Phone", "radio.dev.tablet": "Tablet", "radio.dev.computer": "Computer"});
+Object.assign(STR.es, {"radio.devices": "Escuchar en", "radio.devThis": "Este dispositivo", "radio.devOn": "Escuchando en {dev}", "radio.devCtl": "La radio suena en {dev}: la que toques empieza allí.", "radio.devListenHere": "Escuchar aquí", "radio.devPlays": "Suena: {radio}", "radio.devPausedOn": "En pausa: {radio}", "radio.devIdle": "Radio apagada", "radio.devSearch": "Buscando tus dispositivos…", "radio.devHint": "¿No ves el otro dispositivo? Abre allí el sitio, entra con tu cuenta y pon una radio.", "radio.devLogin": "Para controlar la radio desde otro dispositivo, entra con tu cuenta en los dos.", "radio.devTap": "Toca la pantalla de {dev} para que empiece la música", "radio.devGone": "{dev} ya no responde", "radio.devNoReply": "{dev} no responde: ¿está abierto el sitio allí?", "radio.devMoved": "Ahora la radio suena en {dev}", "radio.devBy": "Radio controlada desde {dev}", "radio.devOffline": "Conectando: inténtalo de nuevo en un momento", "radio.devErr": "Solo para quien administra: los dispositivos no logran conectarse ({why}). En Supabase, Realtime → Settings, «Allow public access» debe estar activado.", "radio.dev.phone": "Teléfono", "radio.dev.tablet": "Tableta", "radio.dev.computer": "Ordenador"});
+Object.assign(STR.fr, {"radio.devices": "Écouter sur", "radio.devThis": "Cet appareil", "radio.devOn": "En écoute sur {dev}", "radio.devCtl": "La radio joue sur {dev} : celle que vous touchez démarre là-bas.", "radio.devListenHere": "Écouter ici", "radio.devPlays": "En cours : {radio}", "radio.devPausedOn": "En pause : {radio}", "radio.devIdle": "Radio éteinte", "radio.devSearch": "Recherche de vos appareils…", "radio.devHint": "Vous ne voyez pas l’autre appareil ? Ouvrez-y le site, connectez-vous avec votre compte et lancez une radio.", "radio.devLogin": "Pour commander la radio depuis un autre appareil, connectez-vous avec votre compte sur les deux.", "radio.devTap": "Touchez l’écran de {dev} pour lancer la musique", "radio.devGone": "{dev} ne répond plus", "radio.devNoReply": "{dev} ne répond pas : le site est-il ouvert là-bas ?", "radio.devMoved": "La radio joue maintenant sur {dev}", "radio.devBy": "Radio commandée depuis {dev}", "radio.devOffline": "Connexion en cours : réessayez dans un instant", "radio.devErr": "Réservé aux administrateurs : les appareils n’arrivent pas à se connecter ({why}). Dans Supabase, Realtime → Settings, « Allow public access » doit être activé.", "radio.dev.phone": "Téléphone", "radio.dev.tablet": "Tablette", "radio.dev.computer": "Ordinateur"});
+Object.assign(STR.de, {"radio.devices": "Hören auf", "radio.devThis": "Dieses Gerät", "radio.devOn": "Läuft auf {dev}", "radio.devCtl": "Das Radio läuft auf {dev}: Der Sender, den du antippst, startet dort.", "radio.devListenHere": "Hier hören", "radio.devPlays": "Läuft: {radio}", "radio.devPausedOn": "Pausiert: {radio}", "radio.devIdle": "Radio aus", "radio.devSearch": "Suche deine Geräte …", "radio.devHint": "Du siehst dein anderes Gerät nicht? Öffne dort die Seite, melde dich mit deinem Konto an und starte einen Sender.", "radio.devLogin": "Um das Radio von einem anderen Gerät aus zu steuern, melde dich auf beiden mit deinem Konto an.", "radio.devTap": "Tippe auf den Bildschirm von {dev}, damit die Musik startet", "radio.devGone": "{dev} antwortet nicht mehr", "radio.devNoReply": "{dev} antwortet nicht: Ist die Seite dort geöffnet?", "radio.devMoved": "Das Radio läuft jetzt auf {dev}", "radio.devBy": "Radio gesteuert von {dev}", "radio.devOffline": "Verbindung wird hergestellt: Versuch es gleich noch einmal", "radio.devErr": "Nur für Admins: Die Geräte können sich nicht verbinden ({why}). In Supabase muss unter Realtime → Settings „Allow public access“ eingeschaltet sein.", "radio.dev.phone": "Handy", "radio.dev.tablet": "Tablet", "radio.dev.computer": "Computer"});
+Object.assign(STR.pt, {"radio.devices": "Ouvir em", "radio.devThis": "Este dispositivo", "radio.devOn": "Ouvindo em {dev}", "radio.devCtl": "A rádio está tocando em {dev}: a que você tocar começa lá.", "radio.devListenHere": "Ouvir aqui", "radio.devPlays": "Tocando: {radio}", "radio.devPausedOn": "Pausada: {radio}", "radio.devIdle": "Rádio desligado", "radio.devSearch": "Procurando seus dispositivos…", "radio.devHint": "Não vê o outro dispositivo? Abra o site nele, entre com sua conta e coloque uma rádio.", "radio.devLogin": "Para controlar o rádio de outro dispositivo, entre com sua conta nos dois.", "radio.devTap": "Toque na tela de {dev} para a música começar", "radio.devGone": "{dev} não responde mais", "radio.devNoReply": "{dev} não responde: o site está aberto lá?", "radio.devMoved": "Agora a rádio toca em {dev}", "radio.devBy": "Rádio controlado por {dev}", "radio.devOffline": "Conectando: tente de novo em um instante", "radio.devErr": "Só para administradores: os dispositivos não conseguem se conectar ({why}). No Supabase, em Realtime → Settings, “Allow public access” deve estar ativado.", "radio.dev.phone": "Celular", "radio.dev.tablet": "Tablet", "radio.dev.computer": "Computador"});
+Object.assign(STR.ru, {"radio.devices": "Слушать на", "radio.devThis": "Это устройство", "radio.devOn": "Играет на {dev}", "radio.devCtl": "Радио играет на {dev}: станция, которую вы выберете, включится там.", "radio.devListenHere": "Слушать здесь", "radio.devPlays": "Играет: {radio}", "radio.devPausedOn": "На паузе: {radio}", "radio.devIdle": "Радио выключено", "radio.devSearch": "Ищем ваши устройства…", "radio.devHint": "Не видите другое устройство? Откройте там сайт, войдите в свой аккаунт и включите радио.", "radio.devLogin": "Чтобы управлять радио с другого устройства, войдите в свой аккаунт на обоих.", "radio.devTap": "Коснитесь экрана {dev}, чтобы включилась музыка", "radio.devGone": "{dev} больше не отвечает", "radio.devNoReply": "{dev} не отвечает: сайт там открыт?", "radio.devMoved": "Теперь радио играет на {dev}", "radio.devBy": "Радио управляется с {dev}", "radio.devOffline": "Подключение: попробуйте ещё раз через мгновение", "radio.devErr": "Только для администраторов: устройства не могут подключиться ({why}). В Supabase, Realtime → Settings, параметр «Allow public access» должен быть включён.", "radio.dev.phone": "Телефон", "radio.dev.tablet": "Планшет", "radio.dev.computer": "Компьютер"});
+Object.assign(STR.zh, {"radio.devices": "播放设备", "radio.devThis": "此设备", "radio.devOn": "正在 {dev} 上播放", "radio.devCtl": "电台正在 {dev} 上播放：你点的电台会在那里开始播放。", "radio.devListenHere": "在这里听", "radio.devPlays": "正在播放：{radio}", "radio.devPausedOn": "已暂停：{radio}", "radio.devIdle": "电台已关闭", "radio.devSearch": "正在查找你的设备…", "radio.devHint": "看不到另一台设备？在那台设备上打开网站，登录你的账号，然后播放一个电台。", "radio.devLogin": "要从另一台设备控制电台，请在两台设备上都登录你的账号。", "radio.devTap": "请轻点 {dev} 的屏幕，让音乐开始播放", "radio.devGone": "{dev} 已无响应", "radio.devNoReply": "{dev} 没有响应：那台设备上打开网站了吗？", "radio.devMoved": "电台现在在 {dev} 上播放", "radio.devBy": "电台由 {dev} 控制", "radio.devOffline": "正在连接：请稍后再试", "radio.devErr": "仅限管理员：设备无法连接（{why}）。请在 Supabase 的 Realtime → Settings 中打开“Allow public access”。", "radio.dev.phone": "手机", "radio.dev.tablet": "平板", "radio.dev.computer": "电脑"});
+Object.assign(STR.ja, {"radio.devices": "再生するデバイス", "radio.devThis": "このデバイス", "radio.devOn": "{dev}で再生中", "radio.devCtl": "ラジオは{dev}で再生中です。タップした局はそちらで流れます。", "radio.devListenHere": "ここで聴く", "radio.devPlays": "再生中：{radio}", "radio.devPausedOn": "一時停止中：{radio}", "radio.devIdle": "ラジオはオフ", "radio.devSearch": "デバイスを探しています…", "radio.devHint": "もう一台のデバイスが見つかりませんか？ そちらでサイトを開き、アカウントでログインして、ラジオを再生してください。", "radio.devLogin": "別のデバイスからラジオを操作するには、両方のデバイスで同じアカウントにログインしてください。", "radio.devTap": "音楽を始めるには{dev}の画面をタップしてください", "radio.devGone": "{dev}が応答しなくなりました", "radio.devNoReply": "{dev}が応答しません。そちらでサイトは開いていますか？", "radio.devMoved": "ラジオを{dev}に切り替えました", "radio.devBy": "{dev}から操作されました", "radio.devOffline": "接続中です。少ししてからもう一度お試しください", "radio.devErr": "管理者向け：デバイスが接続できません（{why}）。Supabase の Realtime → Settings で「Allow public access」をオンにしてください。", "radio.dev.phone": "スマートフォン", "radio.dev.tablet": "タブレット", "radio.dev.computer": "パソコン"});
+Object.assign(STR.hi, {"radio.devices": "इस पर सुनें", "radio.devThis": "यह डिवाइस", "radio.devOn": "{dev} पर चल रहा है", "radio.devCtl": "रेडियो {dev} पर चल रहा है: आप जिस स्टेशन को टैप करेंगे, वह वहीं शुरू होगा।", "radio.devListenHere": "यहाँ सुनें", "radio.devPlays": "चल रहा है: {radio}", "radio.devPausedOn": "रुका हुआ: {radio}", "radio.devIdle": "रेडियो बंद", "radio.devSearch": "आपके डिवाइस खोजे जा रहे हैं…", "radio.devHint": "दूसरा डिवाइस नहीं दिख रहा? वहाँ साइट खोलें, अपने खाते से साइन इन करें और कोई स्टेशन चलाएँ।", "radio.devLogin": "किसी दूसरे डिवाइस से रेडियो चलाने के लिए, दोनों पर अपने खाते से साइन इन करें।", "radio.devTap": "संगीत शुरू करने के लिए {dev} की स्क्रीन पर टैप करें", "radio.devGone": "{dev} अब जवाब नहीं दे रहा", "radio.devNoReply": "{dev} जवाब नहीं दे रहा: क्या वहाँ साइट खुली है?", "radio.devMoved": "अब रेडियो {dev} पर चल रहा है", "radio.devBy": "{dev} से रेडियो चलाया गया", "radio.devOffline": "कनेक्ट हो रहा है: थोड़ी देर में फिर कोशिश करें", "radio.devErr": "सिर्फ़ एडमिन के लिए: डिवाइस कनेक्ट नहीं हो पा रहे ({why})। Supabase में Realtime → Settings में “Allow public access” चालू होना चाहिए।", "radio.dev.phone": "फ़ोन", "radio.dev.tablet": "टैबलेट", "radio.dev.computer": "कंप्यूटर"});
+Object.assign(STR.bn, {"radio.devices": "যেখানে শুনবেন", "radio.devThis": "এই ডিভাইস", "radio.devOn": "{dev}-এ বাজছে", "radio.devCtl": "রেডিও {dev}-এ বাজছে: আপনি যে স্টেশনে ট্যাপ করবেন, সেটি সেখানেই শুরু হবে।", "radio.devListenHere": "এখানে শুনুন", "radio.devPlays": "বাজছে: {radio}", "radio.devPausedOn": "থামানো: {radio}", "radio.devIdle": "রেডিও বন্ধ", "radio.devSearch": "আপনার ডিভাইসগুলো খোঁজা হচ্ছে…", "radio.devHint": "অন্য ডিভাইসটি দেখছেন না? সেখানে সাইটটি খুলুন, আপনার অ্যাকাউন্টে সাইন ইন করুন এবং একটি স্টেশন চালু করুন।", "radio.devLogin": "অন্য ডিভাইস থেকে রেডিও নিয়ন্ত্রণ করতে, দুটোতেই আপনার অ্যাকাউন্টে সাইন ইন করুন।", "radio.devTap": "গান শুরু করতে {dev}-এর স্ক্রিনে ট্যাপ করুন", "radio.devGone": "{dev} আর সাড়া দিচ্ছে না", "radio.devNoReply": "{dev} সাড়া দিচ্ছে না: সেখানে কি সাইটটি খোলা আছে?", "radio.devMoved": "এখন রেডিও {dev}-এ বাজছে", "radio.devBy": "{dev} থেকে রেডিও নিয়ন্ত্রিত", "radio.devOffline": "সংযোগ হচ্ছে: একটু পরে আবার চেষ্টা করুন", "radio.devErr": "শুধু অ্যাডমিনের জন্য: ডিভাইসগুলো সংযোগ করতে পারছে না ({why})। Supabase-এ Realtime → Settings-এ “Allow public access” চালু থাকতে হবে।", "radio.dev.phone": "ফোন", "radio.dev.tablet": "ট্যাবলেট", "radio.dev.computer": "কম্পিউটার"});
+Object.assign(STR.ar, {"radio.devices": "الاستماع على", "radio.devThis": "هذا الجهاز", "radio.devOn": "يُشغَّل على {dev}", "radio.devCtl": "الراديو يعمل على {dev}: المحطة التي تلمسها تبدأ هناك.", "radio.devListenHere": "استمع هنا", "radio.devPlays": "يعمل: {radio}", "radio.devPausedOn": "متوقف مؤقتًا: {radio}", "radio.devIdle": "الراديو مطفأ", "radio.devSearch": "جارٍ البحث عن أجهزتك…", "radio.devHint": "لا ترى جهازك الآخر؟ افتح الموقع عليه، وسجّل الدخول بحسابك، وشغّل محطة.", "radio.devLogin": "للتحكم في الراديو من جهاز آخر، سجّل الدخول بحسابك على الجهازين.", "radio.devTap": "المس شاشة {dev} لتبدأ الموسيقى", "radio.devGone": "{dev} لم يعد يستجيب", "radio.devNoReply": "{dev} لا يستجيب: هل الموقع مفتوح هناك؟", "radio.devMoved": "الراديو يعمل الآن على {dev}", "radio.devBy": "تم التحكم بالراديو من {dev}", "radio.devOffline": "جارٍ الاتصال: حاول مرة أخرى بعد قليل", "radio.devErr": "للمشرفين فقط: لا تستطيع الأجهزة الاتصال ({why}). في Supabase، ضمن Realtime → Settings، يجب تفعيل «Allow public access».", "radio.dev.phone": "هاتف", "radio.dev.tablet": "جهاز لوحي", "radio.dev.computer": "كمبيوتر"});
+Object.assign(STR.pnb, {"radio.devices": "سنن لئی ڈیوائس", "radio.devThis": "ایہہ ڈیوائس", "radio.devOn": "{dev} تے چل رہیا اے", "radio.devCtl": "ریڈیو {dev} تے چل رہیا اے: جیہڑا سٹیشن تسیں چھوہو گے، اوہ اوتھے شروع ہووے گا۔", "radio.devListenHere": "ایتھے سنو", "radio.devPlays": "چل رہیا: {radio}", "radio.devPausedOn": "رکیا ہویا: {radio}", "radio.devIdle": "ریڈیو بند", "radio.devSearch": "تہاڈیاں ڈیوائساں لبھ رہے آں…", "radio.devHint": "دوجی ڈیوائس نظر نہیں آندی؟ اوتھے سائٹ کھولو، اپنے کھاتے نال سائن ان کرو تے کوئی سٹیشن چلاؤ۔", "radio.devLogin": "کسے دوجی ڈیوائس توں ریڈیو چلان لئی، دوہاں تے اپنے کھاتے نال سائن ان کرو۔", "radio.devTap": "موسیقی شروع کرن لئی {dev} دی سکرین نوں چھوہو", "radio.devGone": "{dev} ہن جواب نہیں دیندی", "radio.devNoReply": "{dev} جواب نہیں دیندی: کیہ اوتھے سائٹ کھلی اے؟", "radio.devMoved": "ہن ریڈیو {dev} تے چل رہیا اے", "radio.devBy": "{dev} توں ریڈیو چلایا گیا", "radio.devOffline": "جڑ رہیا اے: تھوڑی دیر بعد فیر کوشش کرو", "radio.devErr": "صرف ایڈمن لئی: ڈیوائساں جڑ نہیں سکدیاں ({why})۔ Supabase وچ Realtime → Settings وچ «Allow public access» چالو ہونا چاہیدا اے۔", "radio.dev.phone": "فون", "radio.dev.tablet": "ٹیبلٹ", "radio.dev.computer": "کمپیوٹر"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -18096,7 +18110,10 @@ function renderMusicLibraryTab(tab){
    dove il telefono vuole un tocco, al primo tocco sulla pagina o con ▶).
    v274: toccando il riquadro della Home o la barretta, la radio si apre a tutto schermo (come nelle app di musica):
    copertina grande, «Prima in onda», «Le tue radio» (il cuore), la radio prima e dopo, il timer, condividi. La ricerca
-   cerca in tutto il mondo per nome, città o genere (prima il paese scelto), con i paesi e i generi da toccare. */
+   cerca in tutto il mondo per nome, città o genere (prima il paese scelto), con i paesi e i generi da toccare.
+   v275: la radio si comanda da un altro dispositivo dello stesso account (come «Ascolta su» di Spotify): dal telefono si
+   vede cosa suona sull'iPad o sul computer e si cambia radio, pausa, la radio prima e dopo, il timer; «Ascolta su» sposta
+   la musica dove scegli. I dispositivi si parlano con Supabase Realtime; su Supabase non c'è niente da preparare. */
 var LUX_RADIO_TZ = 'Africa/Abidjan:CI,Accra:GH,Addis_Ababa:ET,Algiers:DZ,Asmara:ER,Asmera:ER,Bamako:ML,Bangui:CF,Banjul:GM,Bissau:GW,Blantyre:MW,Brazzaville:CG,Bujumbura:BI,Cairo:EG,Casablanca:MA,Ceuta:ES,Conakry:GN,Dakar:SN,Dar_es_Salaam:TZ,Djibouti:DJ,Douala:CM,El_Aaiun:EH,Freetown:SL,Gaborone:BW,Harare:ZW,Johannesburg:ZA,Juba:SS,Kampala:UG,Khartoum:SD,Kigali:RW,Kinshasa:CD,Lagos:NG,Libreville:GA,Lome:TG,Luanda:AO,Lubumbashi:CD,Lusaka:ZM,Malabo:GQ,Maputo:MZ,Maseru:LS,Mbabane:SZ,Mogadishu:SO,Monrovia:LR,Nairobi:KE,Ndjamena:TD,Niamey:NE,Nouakchott:MR,Ouagadougou:BF,Porto-Novo:BJ,Sao_Tome:ST,Timbuktu:ML,Tripoli:LY,Tunis:TN,Windhoek:NA;America/Adak:US,Anchorage:US,Anguilla:AI,Antigua:AG,Araguaina:BR,Argentina/Buenos_Aires:AR,Argentina/Catamarca:AR,Argentina/Cordoba:AR,Argentina/Jujuy:AR,Argentina/La_Rioja:AR,Argentina/Mendoza:AR,Argentina/Rio_Gallegos:AR,Argentina/Salta:AR,Argentina/San_Juan:AR,Argentina/San_Luis:AR,Argentina/Tucuman:AR,Argentina/Ushuaia:AR,Aruba:AW,Asuncion:PY,Atikokan:CA,Atka:US,Bahia:BR,Bahia_Banderas:MX,Barbados:BB,Belem:BR,Belize:BZ,Blanc-Sablon:CA,Boa_Vista:BR,Bogota:CO,Boise:US,Buenos_Aires:AR,Cambridge_Bay:CA,Campo_Grande:BR,Cancun:MX,Caracas:VE,Catamarca:AR,Cayenne:GF,Cayman:KY,Chicago:US,Chihuahua:MX,Ciudad_Juarez:MX,ComodRivadavia:AR,Coral_Harbour:CA,Cordoba:AR,Costa_Rica:CR,Coyhaique:CL,Creston:CA,Cuiaba:BR,Curacao:CW,Danmarkshavn:GL,Dawson:CA,Dawson_Creek:CA,Denver:US,Detroit:US,Dominica:DM,Edmonton:CA,Eirunepe:BR,El_Salvador:SV,Ensenada:MX,Fort_Nelson:CA,Fort_Wayne:US,Fortaleza:BR,Glace_Bay:CA,Godthab:GL,Goose_Bay:CA,Grand_Turk:TC,Grenada:GD,Guadeloupe:GP,Guatemala:GT,Guayaquil:EC,Guyana:GY,Halifax:CA,Havana:CU,Hermosillo:MX,Indiana/Indianapolis:US,Indiana/Knox:US,Indiana/Marengo:US,Indiana/Petersburg:US,Indiana/Tell_City:US,Indiana/Vevay:US,Indiana/Vincennes:US,Indiana/Winamac:US,Indianapolis:US,Inuvik:CA,Iqaluit:CA,Jamaica:JM,Jujuy:AR,Juneau:US,Kentucky/Louisville:US,Kentucky/Monticello:US,Knox_IN:US,Kralendijk:BQ,La_Paz:BO,Lima:PE,Los_Angeles:US,Louisville:US,Lower_Princes:SX,Maceio:BR,Managua:NI,Manaus:BR,Marigot:MF,Martinique:MQ,Matamoros:MX,Mazatlan:MX,Mendoza:AR,Menominee:US,Merida:MX,Metlakatla:US,Mexico_City:MX,Miquelon:PM,Moncton:CA,Monterrey:MX,Montevideo:UY,Montreal:CA,Montserrat:MS,Nassau:BS,New_York:US,Nipigon:CA,Nome:US,Noronha:BR,North_Dakota/Beulah:US,North_Dakota/Center:US,North_Dakota/New_Salem:US,Nuuk:GL,Ojinaga:MX,Panama:PA,Pangnirtung:CA,Paramaribo:SR,Phoenix:US,Port-au-Prince:HT,Port_of_Spain:TT,Porto_Acre:BR,Porto_Velho:BR,Puerto_Rico:PR,Punta_Arenas:CL,Rainy_River:CA,Rankin_Inlet:CA,Recife:BR,Regina:CA,Resolute:CA,Rio_Branco:BR,Rosario:AR,Santa_Isabel:MX,Santarem:BR,Santiago:CL,Santo_Domingo:DO,Sao_Paulo:BR,Scoresbysund:GL,Shiprock:US,Sitka:US,St_Barthelemy:BL,St_Johns:CA,St_Kitts:KN,St_Lucia:LC,St_Thomas:VI,St_Vincent:VC,Swift_Current:CA,Tegucigalpa:HN,Thule:GL,Thunder_Bay:CA,Tijuana:MX,Toronto:CA,Tortola:VG,Vancouver:CA,Virgin:VI,Whitehorse:CA,Winnipeg:CA,Yakutat:US,Yellowknife:CA;Antarctica/Casey:AQ,Davis:AQ,DumontDUrville:AQ,Macquarie:AU,Mawson:AQ,McMurdo:AQ,Palmer:AQ,Rothera:AQ,South_Pole:AQ,Syowa:AQ,Troll:AQ,Vostok:AQ;Arctic/Longyearbyen:SJ;Asia/Aden:YE,Almaty:KZ,Amman:JO,Anadyr:RU,Aqtau:KZ,Aqtobe:KZ,Ashgabat:TM,Ashkhabad:TM,Atyrau:KZ,Baghdad:IQ,Bahrain:BH,Baku:AZ,Bangkok:TH,Barnaul:RU,Beirut:LB,Bishkek:KG,Brunei:BN,Calcutta:IN,Chita:RU,Choibalsan:MN,Chongqing:CN,Chungking:CN,Colombo:LK,Dacca:BD,Damascus:SY,Dhaka:BD,Dili:TL,Dubai:AE,Dushanbe:TJ,Famagusta:CY,Gaza:PS,Harbin:CN,Hebron:PS,Ho_Chi_Minh:VN,Hong_Kong:HK,Hovd:MN,Irkutsk:RU,Istanbul:TR,Jakarta:ID,Jayapura:ID,Jerusalem:IL,Kabul:AF,Kamchatka:RU,Karachi:PK,Kashgar:CN,Kathmandu:NP,Katmandu:NP,Khandyga:RU,Kolkata:IN,Krasnoyarsk:RU,Kuala_Lumpur:MY,Kuching:MY,Kuwait:KW,Macao:MO,Macau:MO,Magadan:RU,Makassar:ID,Manila:PH,Muscat:OM,Nicosia:CY,Novokuznetsk:RU,Novosibirsk:RU,Omsk:RU,Oral:KZ,Phnom_Penh:KH,Pontianak:ID,Pyongyang:KP,Qatar:QA,Qostanay:KZ,Qyzylorda:KZ,Rangoon:MM,Riyadh:SA,Saigon:VN,Sakhalin:RU,Samarkand:UZ,Seoul:KR,Shanghai:CN,Singapore:SG,Srednekolymsk:RU,Taipei:TW,Tashkent:UZ,Tbilisi:GE,Tehran:IR,Tel_Aviv:IL,Thimbu:BT,Thimphu:BT,Tokyo:JP,Tomsk:RU,Ujung_Pandang:ID,Ulaanbaatar:MN,Ulan_Bator:MN,Urumqi:CN,Ust-Nera:RU,Vientiane:LA,Vladivostok:RU,Yakutsk:RU,Yangon:MM,Yekaterinburg:RU,Yerevan:AM;Atlantic/Azores:PT,Bermuda:BM,Canary:ES,Cape_Verde:CV,Faeroe:FO,Faroe:FO,Jan_Mayen:SJ,Madeira:PT,Reykjavik:IS,South_Georgia:GS,St_Helena:SH,Stanley:FK;Australia/ACT:AU,Adelaide:AU,Brisbane:AU,Broken_Hill:AU,Canberra:AU,Currie:AU,Darwin:AU,Eucla:AU,Hobart:AU,LHI:AU,Lindeman:AU,Lord_Howe:AU,Melbourne:AU,NSW:AU,North:AU,Perth:AU,Queensland:AU,South:AU,Sydney:AU,Tasmania:AU,Victoria:AU,West:AU,Yancowinna:AU;Brazil/Acre:BR,DeNoronha:BR,East:BR,West:BR;Canada/Atlantic:CA,Central:CA,Eastern:CA,Mountain:CA,Newfoundland:CA,Pacific:CA,Saskatchewan:CA,Yukon:CA;Chile/Continental:CL,EasterIsland:CL;Europe/Amsterdam:NL,Andorra:AD,Astrakhan:RU,Athens:GR,Belfast:GB,Belgrade:RS,Berlin:DE,Bratislava:SK,Brussels:BE,Bucharest:RO,Budapest:HU,Busingen:DE,Chisinau:MD,Copenhagen:DK,Dublin:IE,Gibraltar:GI,Guernsey:GG,Helsinki:FI,Isle_of_Man:IM,Istanbul:TR,Jersey:JE,Kaliningrad:RU,Kiev:UA,Kirov:RU,Kyiv:UA,Lisbon:PT,Ljubljana:SI,London:GB,Luxembourg:LU,Madrid:ES,Malta:MT,Mariehamn:AX,Minsk:BY,Monaco:MC,Moscow:RU,Nicosia:CY,Oslo:NO,Paris:FR,Podgorica:ME,Prague:CZ,Riga:LV,Rome:IT,Samara:RU,San_Marino:SM,Sarajevo:BA,Saratov:RU,Simferopol:UA,Skopje:MK,Sofia:BG,Stockholm:SE,Tallinn:EE,Tirane:AL,Tiraspol:MD,Ulyanovsk:RU,Uzhgorod:UA,Vaduz:LI,Vatican:VA,Vienna:AT,Vilnius:LT,Volgograd:RU,Warsaw:PL,Zagreb:HR,Zaporozhye:UA,Zurich:CH;Indian/Antananarivo:MG,Chagos:IO,Christmas:CX,Cocos:CC,Comoro:KM,Kerguelen:TF,Mahe:SC,Maldives:MV,Mauritius:MU,Mayotte:YT,Reunion:RE;Mexico/BajaNorte:MX,BajaSur:MX,General:MX;Pacific/Apia:WS,Auckland:NZ,Bougainville:PG,Chatham:NZ,Chuuk:FM,Easter:CL,Efate:VU,Enderbury:KI,Fakaofo:TK,Fiji:FJ,Funafuti:TV,Galapagos:EC,Gambier:PF,Guadalcanal:SB,Guam:GU,Honolulu:US,Johnston:UM,Kanton:KI,Kiritimati:KI,Kosrae:FM,Kwajalein:MH,Majuro:MH,Marquesas:PF,Midway:UM,Nauru:NR,Niue:NU,Norfolk:NF,Noumea:NC,Pago_Pago:AS,Palau:PW,Pitcairn:PN,Pohnpei:FM,Ponape:FM,Port_Moresby:PG,Rarotonga:CK,Saipan:MP,Samoa:AS,Tahiti:PF,Tarawa:KI,Tongatapu:TO,Truk:FM,Wake:UM,Wallis:WF,Yap:FM;US/Alaska:US,Aleutian:US,Arizona:US,Central:US,East-Indiana:US,Eastern:US,Hawaii:US,Indiana-Starke:US,Michigan:US,Mountain:US,Pacific:US,Samoa:AS;_/Cuba:CU,Egypt:EG,Eire:IE,GB:GB,GB-Eire:GB,Hongkong:HK,Iceland:IS,Iran:IR,Israel:IL,Jamaica:JM,Japan:JP,Kwajalein:MH,Libya:LY,NZ:NZ,NZ-CHAT:NZ,Navajo:US,PRC:CN,Poland:PL,Portugal:PT,ROC:TW,ROK:KR,Singapore:SG,Turkey:TR,W-SU:RU';
 var LUX_RADIO_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi (de1 è stato spento nel 2025); poi le riserve
 var LUX_RADIO_PAGE = 40;
@@ -18112,7 +18129,12 @@ var LR_ICON = {
   chev: '<path d="M6 9l6 6 6-6"/>',
   globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.6 5.3 3.6 8.5s-1 6.1-3.6 8.5c-2.6-2.4-3.6-5.3-3.6-8.5s1-6.1 3.6-8.5z"/>',
   play: '<path d="M8 5.5v13l11-6.5z"/>',
-  pause: '<path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.4z"/>'
+  pause: '<path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.4z"/>',
+  devices: '<rect x="2.5" y="5" width="12.5" height="9.5" rx="1.5"/><path d="M5.5 18.5h6.5M8.75 14.5v4"/><rect x="16.5" y="7.5" width="5" height="12" rx="1.3"/><circle cx="19" cy="15.6" r="1.2"/>', // v275
+  phone: '<rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/>',
+  tablet: '<rect x="4" y="3" width="16" height="18" rx="2.2"/><path d="M11 18h2"/>',
+  computer: '<rect x="3" y="4.5" width="18" height="12" rx="1.6"/><path d="M8.5 20h7M12 16.5V20"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>'
 };
 function lrIco(name, fill){ return '<svg class="rd-ico' + (fill ? ' f' : '') + '" viewBox="0 0 24 24" aria-hidden="true">' + LR_ICON[name] + '</svg>'; }
 
@@ -18325,7 +18347,7 @@ function luxRadioStart(id, url){
       // il telefono vuole un tocco: basta premere ▶ (v273: cambiando pagina, anche al primo tocco sulla pagina)
       clearTimeout(LR.loadTimer);
       LR.state = 'paused';
-      if(LR.auto){ LR.needTap = true; luxRadioArmTap(); }
+      if(LR.auto || (LRR.execId && (LRR.execId === id || LRR.execId === '*'))){ LR.needTap = true; if(!LR.auto) LRV.tapUntil = Math.max(LRV.tapUntil, Date.now() + 10 * 60e3); luxRadioArmTap(); } // (v275: anche se l'ha fatta partire un altro dispositivo)
       luxRadioUi();
       return;
     }
@@ -18413,7 +18435,7 @@ function luxRadioStop(quiet){
     try { navigator.mediaSession.metadata = null; navigator.mediaSession.playbackState = 'none'; } catch(e){}
     ['play', 'pause', 'stop', 'previoustrack', 'nexttrack'].forEach(function(k){ try { navigator.mediaSession.setActionHandler(k, null); } catch(e){} });
   }
-  luxRadioNpClose(); // v274: anche la radio a tutto schermo
+  if(!LRR.moving) luxRadioNpClose(); // v274: anche la radio a tutto schermo (v275: non se la musica si sposta su un altro dispositivo)
   luxRadioForget(); // v273: spenta, non riparte più cambiando pagina
   luxRadioUi();
 }
@@ -18532,7 +18554,7 @@ function luxRadioCardHtml(s){
 function luxRadioStatusText(){
   if(!LR.st) return '';
   if(LR.state === 'loading') return t('radio.connecting');
-  if(LR.needTap) return t('radio.tapResume');
+  if(LR.needTap) return luxRadioTapText();
   if(LR.state === 'paused') return t('radio.paused');
   if(LR.state === 'error') return t('radio.cantPlay');
   return LR.now ? t('radio.onAir') + ': ' + (LR.nowArtist && LR.nowSong ? LR.nowArtist + ' — ' + LR.nowSong : LR.now) : t('radio.live');
@@ -18615,7 +18637,7 @@ function luxRadioFillCountries(){
   luxRadioCountries().then(build, function(){});
 }
 // lo stato di ogni riga e scheda, senza ridisegnarle (le immagini non si ricaricano)
-function luxRadioPaint(){
+function luxRadioPaint0(){
   var on = LR.st ? LR.st.id : '', onKey = LR.st ? luxRadioNameKey(LR.st.name) : '';
   Array.prototype.forEach.call(document.querySelectorAll('.rd-row[data-rd-id], .rd-card[data-rd-id]'), function(el){
     var s = luxRadioFind(el.getAttribute('data-rd-id'));
@@ -18644,7 +18666,7 @@ function luxRadioBarHtml(kind){
   if(!s) return '';
   var playing = LR.state === 'playing' || LR.state === 'loading', L = luxRadioLines();
   var main = luxRadioThumb(s, 'sm') + '<span class="rd-bar-tx"><span class="rd-bar-nm" dir="auto">' + escapeHtml(L.a) + '</span>' +
-    '<span class="rd-bar-now' + (LR.needTap ? ' is-tap' : '') + '" dir="auto">' + escapeHtml(L.b) + '</span></span>';
+    '<span class="rd-bar-now' + (LR.needTap ? ' is-tap' : '') + '" dir="auto">' + (LR.remote ? luxRadioDevTag(LR.remote) : '') + escapeHtml(L.b) + '</span></span>';
   // v274: toccando la barretta (o la barra della Radio) la radio si apre a tutto schermo
   return '<button type="button" class="rd-bar-main" data-rd-np aria-label="' + escapeHtml(t('radio.npOpen') + ': ' + s.name) + '">' + main + '</button>' +
     '<button type="button" class="rd-bbtn' + (LR.state === 'error' ? ' is-err' : '') + (LR.needTap ? ' is-tap' : '') + '" data-rd-toggle aria-label="' + escapeHtml(playing ? t('radio.pause') : t('radio.resume')) + '">' +
@@ -18652,33 +18674,37 @@ function luxRadioBarHtml(kind){
     '<button type="button" class="rd-bbtn ghost" data-rd-stop aria-label="' + escapeHtml(t('radio.stop')) + '">' + lrIco('x') + '</button>';
 }
 function luxRadioUi(){
-  luxRadioPaint();
-  var bar = document.getElementById('rdBar');
-  if(bar){ bar.hidden = !LR.st; luxRadioSetHtml(bar, luxRadioBarHtml('bar')); }
+  luxRadioAsView(function(){
+    luxRadioPaint0();
+    var bar = document.getElementById('rdBar');
+    if(bar){ bar.hidden = !LR.st; luxRadioSetHtml(bar, luxRadioBarHtml('bar')); }
+    luxRadioHomeCard0();
+    luxRadioPill0();
+    luxRadioNpPaint0(); // v274: la radio a tutto schermo, se è aperta
+    // Luxtify da computer: il riquadro «In riproduzione»
+    var np = document.getElementById('luxtifyNow');
+    if(np && typeof updateLuxtifyNowPanel === 'function'){
+      try {
+        if(LR.st){
+          if(np.getAttribute('data-rd-prev') === null) np.setAttribute('data-rd-prev', np.innerHTML);
+          var cover = LR.nowArt || luxRadioCard(LR.st) || LR.st.logo || '';
+          var a = LR.now ? (LR.nowSong || LR.now) : LR.st.name, b = LR.now ? (LR.nowArtist || LR.st.name) : t('radio.live');
+          var key = a + '|' + b + '|' + cover.length + cover.slice(-40);
+          if(np.getAttribute('data-rd-k') !== key){ np.setAttribute('data-rd-k', key); updateLuxtifyNowPanel(a, b, cover); }
+        } else if(np.getAttribute('data-rd-prev') !== null){
+          if(!document.getElementById('musicPlayerMedia')) np.innerHTML = np.getAttribute('data-rd-prev');
+          np.removeAttribute('data-rd-prev'); np.removeAttribute('data-rd-k');
+        }
+      } catch(e){}
+    }
+  });
   luxRadioAdminNote();
-  luxRadioHomeCard();
-  luxRadioPill();
-  luxRadioNpPaint(); // v274: la radio a tutto schermo, se è aperta
-  // Luxtify da computer: il riquadro «In riproduzione»
-  var np = document.getElementById('luxtifyNow');
-  if(np && typeof updateLuxtifyNowPanel === 'function'){
-    try {
-      if(LR.st){
-        if(np.getAttribute('data-rd-prev') === null) np.setAttribute('data-rd-prev', np.innerHTML);
-        var cover = LR.nowArt || luxRadioCard(LR.st) || LR.st.logo || '';
-        var a = LR.now ? (LR.nowSong || LR.now) : LR.st.name, b = LR.now ? (LR.nowArtist || LR.st.name) : t('radio.live');
-        var key = a + '|' + b + '|' + cover.length + cover.slice(-40);
-        if(np.getAttribute('data-rd-k') !== key){ np.setAttribute('data-rd-k', key); updateLuxtifyNowPanel(a, b, cover); }
-      } else if(np.getAttribute('data-rd-prev') !== null){
-        if(!document.getElementById('musicPlayerMedia')) np.innerHTML = np.getAttribute('data-rd-prev');
-        np.removeAttribute('data-rd-prev'); np.removeAttribute('data-rd-k');
-      }
-    } catch(e){}
-  }
+  luxRadioRtPaint(); // v275
   luxRadioSave();
+  luxRadioRtSync(); // v275: collegati quando serve, e si racconta cosa suona
 }
 // la radio continua mentre giri per la pagina: una barretta in basso, sopra la barra delle sezioni
-function luxRadioPill(){
+function luxRadioPill0(){
   var pill = document.getElementById('luxRadioPill');
   var show = !!LR.st && !document.getElementById('luxRadio');
   if(!show){ if(pill) pill.remove(); document.documentElement.classList.remove('rd-pill-on'); return; }
@@ -18722,12 +18748,12 @@ function luxRadioPillPos(){
   pill.style.bottom = Math.max(12, Math.round(vh - top + 10)) + 'px';
 }
 function luxRadioBarClick(e){
-  var b = e.target.closest('[data-rd-toggle], [data-rd-stop], [data-rd-open], [data-rd-np]');
+  var b = e.target.closest('[data-rd-toggle], [data-rd-stop], [data-rd-open], [data-rd-np], [data-rd-dev]');
   if(!b) return;
   if(b.hasAttribute('data-rd-np')){ luxRadioNpOpen(b); return; }
   if(b.hasAttribute('data-rd-open')){ openLuxRadio(); return; }
-  if(b.hasAttribute('data-rd-stop')){ luxRadioStop(); return; }
-  if(LR.state === 'playing' || LR.state === 'loading') luxRadioPause(); else luxRadioResume();
+  if(b.hasAttribute('data-rd-dev')){ luxRadioRtSheet(); return; } // v275
+  luxRadioAct(b.hasAttribute('data-rd-stop') ? 'stop' : 'toggle'); // v275: qui, o sul dispositivo che comandi
 }
 
 /* ---- la finestra della radio ---- */
@@ -18747,12 +18773,14 @@ function openLuxRadio(){
     '<header class="rd-head">' +
       '<button type="button" class="rd-x" data-rd-close aria-label="' + escapeHtml(t('radio.close')) + '">' + lrIco('x') + '</button>' +
       '<div class="rd-head-tx"><h2 class="rd-title">' + lrIco('radio') + '<span>' + escapeHtml(t('radio.title')) + '</span></h2><p class="rd-where" id="rdWhere"></p></div>' +
+      '<button type="button" class="rd-devbtn" data-rd-dev hidden aria-label="' + escapeHtml(t('radio.devices')) + '" title="' + escapeHtml(t('radio.devices')) + '">' + lrIco('devices') + '</button>' + // v275
     '</header>' +
     '<div class="rd-tools">' +
       '<label class="rd-country"><span class="rd-sr">' + escapeHtml(t('radio.country')) + '</span><select id="rdCountry"></select>' + lrIco('chev') + '</label>' +
       '<label class="rd-search">' + lrIco('search') + '<span class="rd-sr">' + escapeHtml(t('radio.searchPh')) + '</span><input type="search" id="rdSearch" placeholder="' + escapeHtml(t('radio.searchPh')) + '" autocomplete="off" enterkeyhint="search" maxlength="60"></label>' +
     '</div>' +
     '<div class="rd-genres" id="rdGenres" role="group" aria-label="' + escapeHtml(t('radio.genres')) + '"></div>' + // v274: i generi
+    '<div class="rd-remote" id="rdRemote" role="status" hidden></div>' + // v275: la radio suona su un altro dispositivo
     '<p class="rd-admin" id="rdAdmin" hidden></p>' + // v273: per chi amministra, perché le canzoni non compaiono
     '<div class="rd-body" id="rdBody"><div id="rdRecent"></div><div id="rdList"></div></div>' +
     '<div class="rd-bar" id="rdBar" hidden></div>';
@@ -18761,10 +18789,11 @@ function openLuxRadio(){
   var search = ov.querySelector('#rdSearch');
   search.value = LRV.q;
   ov.addEventListener('click', function(e){
-    var el = e.target.closest('[data-rd-close], [data-rd-id], [data-rd-retry], [data-rd-more], [data-rd-world], [data-rd-tag], [data-rd-cc], [data-rd-toggle], [data-rd-stop], [data-rd-np]');
+    var el = e.target.closest('[data-rd-close], [data-rd-id], [data-rd-retry], [data-rd-more], [data-rd-world], [data-rd-tag], [data-rd-cc], [data-rd-toggle], [data-rd-stop], [data-rd-np], [data-rd-dev], [data-dev-here]');
     if(!el) return;
     if(el.hasAttribute('data-rd-close')){ closeLuxRadio(); return; }
-    if(el.hasAttribute('data-rd-id')){ luxRadioPlay(luxRadioFind(el.getAttribute('data-rd-id'))); return; }
+    if(el.hasAttribute('data-rd-id')){ luxRadioPick(luxRadioFind(el.getAttribute('data-rd-id'))); return; } // (v275: qui, o sul dispositivo che comandi)
+    if(el.hasAttribute('data-dev-here')){ luxRadioRtChoose(luxRadioDevId()); return; } // v275: «Ascolta qui»
     if(el.hasAttribute('data-rd-retry')){ luxRadioFetch(true); return; }
     if(el.hasAttribute('data-rd-more')){ luxRadioFetch(false); return; }
     if(el.hasAttribute('data-rd-world')){ LRV.all = true; var sw = document.getElementById('rdCountry'); if(sw) sw.value = '*'; luxRadioWhere(); luxRadioRenderRecent(); luxRadioFetch(true); return; }
@@ -18806,6 +18835,7 @@ function openLuxRadio(){
   luxRadioRenderRecent();
   if(LRV.list.length && !LRV.err) luxRadioRenderList(); else luxRadioFetch(true);
   luxRadioUi();
+  luxRadioRtLook(); // v275: la radio suona su un altro dispositivo?
   var x = ov.querySelector('[data-rd-close]');
   if(x) x.focus();
 }
@@ -18942,7 +18972,7 @@ function luxRadioCard(s){
   LRV.cardOrder.push(s.id);
   while(LRV.cardOrder.length > 12){ var old = LRV.cardOrder.shift(); if(!LR.st || old !== LR.st.id) delete LRV.cards[old]; }
   try { c.url = luxRadioDrawCard(s, null); } catch(e){ c.url = ''; }
-  var redraw = function(){ if(LR.st && LR.st.id === s.id){ luxRadioUi(); if(!(LR.now && /^https:/.test(LR.nowArt))) luxRadioMediaMeta(); } };
+  var redraw = function(){ var vs = luxRadioViewSt(); if((LR.st && LR.st.id === s.id) || (vs && vs.id === s.id)){ luxRadioUi(); if(LR.st && LR.st.id === s.id && !(LR.now && /^https:/.test(LR.nowArt))) luxRadioMediaMeta(); } };
   var fontsReady = (document.fonts && document.fonts.load) ? Promise.all([document.fonts.load('700 36px Cinzel'), document.fonts.load('italic 500 24px "Crimson Pro"')]).catch(function(){}) : Promise.resolve();
   var tries = [];
   if(s.logo && !LR.nowOff) tries.push(luxRadioLogoProxy(s));
@@ -18989,7 +19019,7 @@ function luxRadioText(root, sel, txt){
   if(el.textContent !== txt) el.textContent = txt;
   el.hidden = !txt;
 }
-function luxRadioHomeCard(){
+function luxRadioHomeCard0(){
   var hero = luxRadioHomeHero(), sec = document.getElementById('luxRadioHome');
   if(!hero || !LR.st){ if(sec) sec.remove(); luxRadioHomeWatch(null); return; }
   var s = LR.st;
@@ -19003,12 +19033,12 @@ function luxRadioHomeCard(){
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
   if(sec.previousElementSibling !== hero || sec.parentNode !== hero.parentNode) hero.parentNode.insertBefore(sec, hero.nextSibling);
   var c = LRV.cards[s.id], art = LR.nowArt, pic = art || luxRadioCard(s);
-  var key = [s.id, art || ('card' + (c && c.logo ? 'L' : '') + (pic ? pic.length : 0)), currentLang].join('|');
+  var key = [s.id, art || ('card' + (c && c.logo ? 'L' : '') + (pic ? pic.length : 0)), currentLang, LR.remote ? LR.remote.id + luxRadioDevName(LR.remote.d) : ''].join('|');
   if(sec.getAttribute('data-k') !== key){
     sec.setAttribute('data-k', key);
     var img = function(cls){ return '<img class="' + cls + '" src="' + escapeHtml(pic) + '" alt="" decoding="async" referrerpolicy="no-referrer">'; };
     sec.innerHTML =
-      '<div class="section-head"><div><h2>' + escapeHtml(t('radio.listening')) + '</h2></div>' +
+      '<div class="section-head"><div><h2>' + escapeHtml(LR.remote ? t('radio.devOn').replace('{dev}', luxRadioDevName(LR.remote.d)) : t('radio.listening')) + '</h2></div>' + // (v275: «In ascolto su iPad»)
         '<button type="button" class="rd-home-change" data-rd-open>' + lrIco('radio') + '<span>' + escapeHtml(t('radio.change')) + '</span></button></div>' +
       '<div class="rd-home' + (art ? ' has-art' : '') + '" style="--rd-h:' + luxRadioHue(s.name) + '">' +
         (pic ? '<div class="rd-home-bg" aria-hidden="true">' + img('') + '</div>' : '') +
@@ -19040,7 +19070,7 @@ function luxRadioHomePaint(sec){
   var st = LR.state, playing = st === 'playing' || st === 'loading';
   ['playing', 'loading', 'paused', 'error'].forEach(function(k){ box.classList.toggle('is-' + k, st === k); });
   box.classList.toggle('is-tap', !!LR.needTap);
-  var label = st === 'loading' ? t('radio.connecting') : LR.needTap ? t('radio.tapResume') : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : LR.now ? t('radio.onAir') : t('radio.live');
+  var label = st === 'loading' ? t('radio.connecting') : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : LR.now ? t('radio.onAir') : t('radio.live');
   luxRadioText(box, '.rd-home-st', label);
   luxRadioText(box, '.rd-home-song', LR.now ? (LR.nowSong || LR.now) : s.name);
   luxRadioText(box, '.rd-home-artist', LR.now ? LR.nowArtist : s.tags.concat(s.place ? [s.place] : []).join(' · '));
@@ -19159,7 +19189,7 @@ function luxRadioArmTap(){
     if(!LR.needTap || !LR.st || Date.now() > LRV.tapUntil){ luxRadioTapOff(); return; }
     if(LR.state === 'loading') return;
     var el = e.target && e.target.closest ? e.target : (e.target && e.target.parentElement) || null;
-    if(el && el.closest('.rd-pill, .rd-home-sec, .rd-overlay, .rd-np, [data-rd-link], [data-rd-id]')) return; // la radio ha i suoi tasti
+    if(el && el.closest('.rd-pill, .rd-home-sec, .rd-overlay, .rd-np, .rd-dev, [data-rd-link], [data-rd-id]')) return; // la radio ha i suoi tasti
     var a = el && el.closest('a[href]');
     if(a && !/^(?:#|javascript:)/i.test(a.getAttribute('href') || '')) return; // si cambia pagina: là riparte da sola
     luxRadioResume(true);
@@ -19217,6 +19247,7 @@ function luxRadioToggleFav(s){
 /* ---- v274: la radio prima e dopo (frecce nel lettore e sullo schermo bloccato) ----
    Si scorre la lista da cui viene la radio: «Le tue radio», l'elenco aperto, la Radio di Luxtify, le ascoltate di recente. */
 function luxRadioQueue(){
+  if(LR.remote){ var P = LR.remote; return P.st && P.ql > 1 ? [P.st].concat(P.q) : []; } // v275: la radio di un altro dispositivo: la sua lista
   var s = LR.st;
   if(!s) return [];
   var lists = [luxRadioFavs(), LRV.list, LRV.home, luxRadioRecent()];
@@ -19279,7 +19310,7 @@ function luxRadioSleepTick(){
 }
 
 /* ---- v274: condividi cosa stai ascoltando ---- */
-function luxRadioShare(){
+function luxRadioShare0(){
   var s = LR.st;
   if(!s) return;
   var song = LR.now ? (LR.nowSong || LR.now) : '';
@@ -19409,6 +19440,7 @@ function luxRadioNpHtml(){
             b('rd-np-step', 'data-np-next', t('radio.nextSt'), LR_NP.next) +
             b('', 'data-np-share', t('radio.share'), LR_NP.share) +
           '</div>' +
+          '<button type="button" class="rd-np-dev" data-rd-dev hidden></button>' + // v275: «Ascolta su»
           '<p class="rd-np-sleepmsg" hidden></p>' +
           '<div class="rd-np-more">' +
             '<section class="rd-np-box rd-np-hist" hidden><h3>' + escapeHtml(t('radio.history')) + '</h3><div class="rd-np-rows"></div></section>' +
@@ -19431,7 +19463,7 @@ function luxRadioNpPoint(el){
   return p;
 }
 function luxRadioNpOpen(from){
-  if(!LR.st) return;
+  if(!luxRadioViewSt()) return; // (v275: anche la radio di un altro dispositivo)
   var p = luxRadioNpPoint(from);
   if(document.getElementById('luxRadio')) closeLuxRadio(); // (dalla barra della finestra Radio: la finestra si chiude)
   if(LRN.el){ luxRadioNpPaint(); return; }
@@ -19453,6 +19485,7 @@ function luxRadioNpOpen(from){
   LRN.el = el; LRN.closing = false;
   document.documentElement.classList.add('rd-np-on');
   luxRadioNpPaint();
+  luxRadioRtPaint(); luxRadioRtLook(); // v275
   el.classList.add('is-in');
   el.addEventListener('animationend', function(e){ if(e.target === el && e.animationName === 'rd-np-in') el.classList.remove('is-in'); }); // (aperta: niente più cerchio, anche girando il telefono)
   // «indietro» del telefono chiude la radio, non la pagina (non nei Messaggi e nel Blog, che usano già «indietro»)
@@ -19495,17 +19528,18 @@ function luxRadioNpClose(fromPop, how){
   LRN.hist = false;
 }
 function luxRadioNpClick(e){
-  var b = e.target.closest('[data-np-close], [data-rd-open], [data-rd-toggle], [data-np-fav], [data-np-prev], [data-np-next], [data-np-sleep], [data-np-share], [data-rd-id]');
+  var b = e.target.closest('[data-np-close], [data-rd-open], [data-rd-toggle], [data-np-fav], [data-np-prev], [data-np-next], [data-np-sleep], [data-np-share], [data-rd-id], [data-rd-dev]');
   if(!b || b.disabled) return;
   if(b.hasAttribute('data-np-close')){ luxRadioNpClose(); return; }
   if(b.hasAttribute('data-rd-open')){ openLuxRadio(); return; } // (la finestra Radio si apre sopra: chiudendola si torna qui)
-  if(b.hasAttribute('data-rd-toggle')){ if(LR.state === 'playing' || LR.state === 'loading') luxRadioPause(); else luxRadioResume(); return; }
-  if(b.hasAttribute('data-np-fav')){ luxRadioToggleFav(LR.st); return; }
-  if(b.hasAttribute('data-np-prev')){ luxRadioStep(-1); return; }
-  if(b.hasAttribute('data-np-next')){ luxRadioStep(1); return; }
-  if(b.hasAttribute('data-np-sleep')){ luxRadioSleepCycle(); return; }
+  if(b.hasAttribute('data-rd-dev')){ luxRadioRtSheet(); return; } // v275: «Ascolta su»
+  if(b.hasAttribute('data-rd-toggle')){ luxRadioAct('toggle'); return; }
+  if(b.hasAttribute('data-np-fav')){ luxRadioToggleFav(luxRadioViewSt()); return; }
+  if(b.hasAttribute('data-np-prev')){ luxRadioAct('prev'); return; }
+  if(b.hasAttribute('data-np-next')){ luxRadioAct('next'); return; }
+  if(b.hasAttribute('data-np-sleep')){ luxRadioAct('sleep'); return; }
   if(b.hasAttribute('data-np-share')){ luxRadioShare(); return; }
-  if(b.hasAttribute('data-rd-id')){ var s = luxRadioFind(b.getAttribute('data-rd-id')); if(s) luxRadioPlay(s); }
+  if(b.hasAttribute('data-rd-id')){ var s = luxRadioFind(b.getAttribute('data-rd-id')); if(s) luxRadioPick(s); }
 }
 // trascinando verso il basso (dall'alto della pagina) si chiude
 function luxRadioNpDrag(el){
@@ -19539,11 +19573,11 @@ function luxRadioNpDrag(el){
   el.addEventListener('touchend', end);
   el.addEventListener('touchcancel', end);
 }
-function luxRadioNpPaint(){
+function luxRadioNpPaint0(){
   var el = LRN.el;
   if(!el || LRN.closing) return;
   var s = LR.st;
-  if(!s){ luxRadioNpClose(); return; }
+  if(!s){ if(!LRR.moving) luxRadioNpClose(); return; }
   var art = LR.nowArt, pic = art || luxRadioCard(s), key = s.id + '|' + (art || ('card' + (pic ? pic.length : 0)));
   if(el.getAttribute('data-k') !== key){
     var first = !el.getAttribute('data-k');
@@ -19563,7 +19597,7 @@ function luxRadioNpPaint(){
   luxRadioText(el, '.rd-np-st', s.name);
   luxRadioText(el, '.rd-np-song', LR.now ? (LR.nowSong || LR.now) : s.name);
   luxRadioText(el, '.rd-np-artist', LR.now ? LR.nowArtist : [s.cc ? luxRadioFlag(s.cc) + ' ' + luxRadioCountryName(s.cc) : '', s.place].filter(Boolean).join(' · '));
-  luxRadioText(el, '.rd-np-state', st === 'loading' ? t('radio.connecting') : LR.needTap ? t('radio.tapResume') : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : t('radio.live'));
+  luxRadioText(el, '.rd-np-state', st === 'loading' ? t('radio.connecting') : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : t('radio.live'));
   luxRadioText(el, '.rd-np-since', st === 'playing' ? luxRadioSince() : '');
   var b = el.querySelector('.rd-np-play'), k = st === 'loading' ? 'spin' : playing ? 'pause' : 'play';
   if(b.getAttribute('data-k') !== k){ b.setAttribute('data-k', k); b.innerHTML = k === 'spin' ? '<span class="rd-spin"></span>' : lrIco(k, true); }
@@ -19608,6 +19642,548 @@ function luxRadioNpPaint(){
   luxRadioText(el, '.rd-admin', luxRadioAdminText());
 }
 
+/* ---- v275: la radio da un altro dispositivo, come «Ascolta su» di Spotify ----
+   I dispositivi dello stesso account si parlano con Supabase Realtime (Broadcast): un canale tutto loro, il cui nome
+   contiene una chiave segreta che resta nei dati dell'account (user_metadata.lux_radio_key), che conoscono solo i suoi
+   dispositivi. Su Supabase non c'è niente da preparare. Chi suona racconta cosa suona («st»); chi comanda manda i comandi
+   («cmd»): una radio, pausa, riprendi, spegni, la radio prima e dopo, il timer. «Ascolta su» sceglie dove suona la radio:
+   la musica si sposta lì. Aprendo il sito, se la radio suona già su un altro dispositivo, qui si vede e si comanda.
+   Collegati solo quando serve: mentre qui la radio è accesa (anche a schermo spento), mentre la Radio è aperta, mentre
+   comandi un altro dispositivo, e per qualche secondo all'apertura del sito. */
+var LRR = { ws: null, joined: false, joinedAt: 0, connecting: false, topic: '', ref: 0, joinRef: '', hb: null, hbRef: '', retry: 0, retryT: null,
+  keepUntil: 0, discoverUntil: 0, linger: 0, uid: '', me: '', info: null, peers: {}, target: '', manual: false, heardAt: 0,
+  sentKey: '', sentAt: 0, sendT: null, sendForce: false, pend: null, pendT: null, err: '', sheet: null, sheetAt: 0, sheetBack: null, ttl: 75000, execId: '', timer: null, moving: false };
+function luxRadioRand(n){
+  var a = new Uint8Array(n), s = '';
+  try { crypto.getRandomValues(a); } catch(e){ for(var i = 0; i < n; i++) a[i] = Math.floor(Math.random() * 256); }
+  for(var j = 0; j < n; j++) s += ('0' + a[j].toString(16)).slice(-2);
+  return s;
+}
+// questo dispositivo (resta, in questo browser) e questa scheda (resta cambiando pagina)
+function luxRadioDevId(){
+  if(LRR.me) return LRR.me;
+  var d = '', s = '';
+  try { d = localStorage.getItem('lux_radio_dev') || ''; } catch(e){}
+  if(!/^[a-f0-9]{12}$/.test(d)){ d = luxRadioRand(6); try { localStorage.setItem('lux_radio_dev', d); } catch(e){} }
+  try { s = sessionStorage.getItem('lux_radio_tab') || ''; } catch(e){}
+  if(!/^[a-f0-9]{6}$/.test(s)){ s = luxRadioRand(3); try { sessionStorage.setItem('lux_radio_tab', s); } catch(e){} }
+  return (LRR.me = d + '.' + s);
+}
+// che dispositivo è: telefono, tablet o computer, e la marca (iPhone, iPad, Android, Mac, Windows…)
+function luxRadioDevInfo(){
+  if(LRR.info) return LRR.info;
+  var ua = navigator.userAgent || '', touch = navigator.maxTouchPoints || 0, k = 'computer', b = '';
+  if(/iPad/.test(ua) || (/Macintosh/.test(ua) && touch > 1)){ k = 'tablet'; b = 'iPad'; }
+  else if(/iPhone|iPod/.test(ua)){ k = 'phone'; b = 'iPhone'; }
+  else if(/Android/.test(ua)){ k = /Mobile/.test(ua) ? 'phone' : 'tablet'; b = 'Android'; }
+  else if(/CrOS/.test(ua)) b = 'Chromebook';
+  else if(/Macintosh|Mac OS X/.test(ua)) b = 'Mac';
+  else if(/Windows/.test(ua)) b = 'Windows';
+  else if(/Mobi/.test(ua)) k = 'phone';
+  var br = /Edg\//.test(ua) ? 'Edge' : /OPR\//.test(ua) ? 'Opera' : /Firefox\//.test(ua) ? 'Firefox' : /Chrome\//.test(ua) ? 'Chrome' : /Safari\//.test(ua) ? 'Safari' : '';
+  return (LRR.info = { k: k, b: b, br: k === 'computer' ? br : '' });
+}
+// il nome di un dispositivo, nella lingua di chi guarda: «iPad», «iPhone», «Telefono Android», «Mac · Safari»…
+function luxRadioDevName(d){
+  d = d || {};
+  if(d.nm) return String(d.nm).slice(0, 40);
+  var kind = d.k === 'phone' || d.k === 'tablet' ? d.k : 'computer', b = String(d.b || '');
+  var n = b === 'Android' || b === 'Windows' ? t('radio.dev.' + kind) + ' ' + b : /^(iPad|iPhone|Mac|Chromebook)$/.test(b) ? b : t('radio.dev.' + kind);
+  return /^(Edge|Opera|Firefox|Chrome|Safari)$/.test(d.br || '') ? n + ' · ' + d.br : n;
+}
+function luxRadioDevIco(d){ return lrIco(d && (d.k === 'phone' || d.k === 'tablet') ? d.k : 'computer'); }
+function luxRadioDevTag(p){ return '<span class="rd-devtag">' + lrIco('devices') + '<span dir="auto">' + escapeHtml(luxRadioDevName(p.d)) + '</span></span>'; }
+function luxRadioRtUser(){
+  try { var s = typeof getSession === 'function' ? getSession() : null; return s && s.access_token && s.user && s.user.id ? s : null; } catch(e){ return null; }
+}
+
+/* ---- la chiave del canale: nei dati dell'account (la crea il primo dispositivo che si collega) ---- */
+function luxRadioRtAuth(method, body){
+  var s = luxRadioRtUser();
+  if(!s) return Promise.reject(new Error('no session'));
+  return fetch(SUPABASE_URL + '/auth/v1/user', { method: method, headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' },
+    body: body ? JSON.stringify(body) : undefined }).then(function(r){ if(!r.ok) throw new Error('auth ' + r.status); return r.json(); });
+}
+// create: la chiave si crea solo se serve davvero (la radio accesa qui, la Radio aperta…), non solo per guardare
+function luxRadioRtKey(fresh, create){
+  var s = luxRadioRtUser();
+  if(!s) return Promise.resolve('');
+  var uid = s.user.id, c = null, ok = function(k){ return /^[a-f0-9]{32}$/.test(String(k || '')); };
+  try { c = JSON.parse(localStorage.getItem('lux_radio_rk') || 'null'); } catch(e){}
+  if(!c || c.u !== uid || (c.k !== '' && !ok(c.k))) c = null;
+  var age = c ? Date.now() - (Number(c.at) || 0) : Infinity;
+  var keep = function(k){ try { localStorage.setItem('lux_radio_rk', JSON.stringify({ u: uid, k: k, at: Date.now() })); } catch(e){} return k; };
+  if(c && c.k && age < (fresh ? 5 * 60e3 : 6 * 3600e3)) return Promise.resolve(c.k);
+  var sm = s.user.user_metadata && s.user.user_metadata.lux_radio_key;
+  if(!fresh && !c && ok(sm)) return Promise.resolve(keep(sm));
+  if(c && !c.k && !create && age < 3600e3) return Promise.resolve(''); // (nessuna chiave ancora: si riguarda fra un'ora)
+  var meta = function(u){ var k = u && u.user_metadata && u.user_metadata.lux_radio_key; return ok(k) ? k : ''; };
+  return (typeof refreshSessionIfNeeded === 'function' ? refreshSessionIfNeeded() : Promise.resolve(true)).then(function(){ return luxRadioRtAuth('GET'); }).then(function(u){
+    var k = meta(u);
+    if(k || !create) return keep(k);
+    var nk = luxRadioRand(16);
+    return luxRadioRtAuth('PUT', { data: { lux_radio_key: nk } }).then(function(){ return luxRadioRtAuth('GET'); }).then(function(u2){ return keep(meta(u2) || nk); });
+  }).catch(function(){ return c && c.k ? c.k : ''; });
+}
+
+/* ---- il collegamento (Supabase Realtime, protocollo 1.0.0) ---- */
+function luxRadioRtUrl(){
+  var base = window.__luxRadioRt || (String(SUPABASE_URL).replace(/^http/i, 'ws') + '/realtime/v1/websocket');
+  return base + '?apikey=' + encodeURIComponent(SUPABASE_ANON_KEY) + '&vsn=1.0.0';
+}
+function luxRadioRtSend(m){ try { if(LRR.ws && LRR.ws.readyState === 1){ LRR.ws.send(JSON.stringify(m)); return true; } } catch(e){} return false; }
+function luxRadioRtPush(event, payload, ref){ return luxRadioRtSend({ topic: LRR.topic, event: event, payload: payload, ref: ref || String(++LRR.ref), join_ref: LRR.joinRef }); }
+function luxRadioRtCast(m){ return LRR.joined && luxRadioRtPush('broadcast', { type: 'broadcast', event: 'lr', payload: m }); }
+// serve essere collegati adesso?
+function luxRadioRtNeed(){
+  if(!luxRadioRtUser()) return false;
+  if(LR.st || Date.now() < LRR.linger) return true; // la radio è accesa qui (o l'ha spenta un altro dispositivo da poco): si deve poter comandare
+  if(document.visibilityState === 'hidden') return false; // (il telefono in tasca)
+  return !!(LRR.target || document.getElementById('luxRadio') || LRN.el || LRR.sheet || Date.now() < LRR.discoverUntil);
+}
+function luxRadioRtSync(){
+  var s = luxRadioRtUser(), now = Date.now();
+  if(LRR.uid && (!s || s.user.id !== LRR.uid)){ luxRadioRtClose(); LRR.uid = ''; LRR.peers = {}; LRR.target = ''; LRR.manual = false; luxRadioRtSave(); setTimeout(luxRadioUi, 0); } // un altro account (o nessuno)
+  if(luxRadioRtNeed()) LRR.keepUntil = now + 60000; // (un minuto di margine: cambiare pagina, chiudere e riaprire…)
+  var want = !!s && now < LRR.keepUntil;
+  if(want && !LRR.ws && !LRR.connecting && !LRR.retryT) luxRadioRtConnect();
+  else if(!want && (LRR.ws || LRR.retryT)) luxRadioRtClose();
+  if(LRR.joined) luxRadioRtReport();
+}
+function luxRadioRtConnect(){
+  LRR.connecting = true;
+  var create = !!(LR.st || LRR.target || document.getElementById('luxRadio') || LRN.el || LRR.sheet || Date.now() < LRR.linger);
+  luxRadioRtKey(false, create).then(function(k){
+    LRR.connecting = false;
+    var s = luxRadioRtUser();
+    if(LRR.ws || !s || Date.now() >= LRR.keepUntil) return;
+    if(!k){ if(create) luxRadioRtRetry(); return; } // (solo per guardare e senza chiave: nessun dispositivo l'ha ancora usata)
+    LRR.uid = s.user.id;
+    LRR.topic = 'realtime:lux-radio-' + k;
+    var ws;
+    try { ws = new WebSocket(luxRadioRtUrl()); } catch(e){ luxRadioRtRetry(); return; }
+    LRR.ws = ws; LRR.joined = false;
+    ws.onopen = function(){
+      if(LRR.ws !== ws) return;
+      LRR.joinRef = String(++LRR.ref);
+      luxRadioRtPush('phx_join', { config: { broadcast: { ack: false, self: false }, presence: { key: '', enabled: false }, postgres_changes: [], private: false } }, LRR.joinRef);
+      clearInterval(LRR.hb); LRR.hbRef = '';
+      LRR.hb = setInterval(function(){
+        if(LRR.ws !== ws) return;
+        if(LRR.hbRef){ try { ws.close(); } catch(e){} return; } // nessuna risposta al battito di prima: ci si ricollega
+        LRR.hbRef = String(++LRR.ref);
+        luxRadioRtSend({ topic: 'phoenix', event: 'heartbeat', payload: {}, ref: LRR.hbRef });
+      }, 25000);
+    };
+    ws.onmessage = function(e){ if(LRR.ws === ws) luxRadioRtOnMsg(e.data); };
+    ws.onclose = function(){
+      if(LRR.ws !== ws) return;
+      clearInterval(LRR.hb); LRR.hb = null; LRR.hbRef = '';
+      LRR.ws = null; LRR.joined = false;
+      luxRadioRtRetry();
+      luxRadioRtPaint();
+    };
+    ws.onerror = function(){};
+  });
+}
+function luxRadioRtRetry(){
+  clearTimeout(LRR.retryT); LRR.retryT = null;
+  if(!luxRadioRtUser() || Date.now() >= LRR.keepUntil) return;
+  var waits = [800, 2000, 5000, 10000, 20000, 30000, 60000];
+  var w = waits[Math.min(LRR.retry, waits.length - 1)] + Math.floor(Math.random() * 500);
+  if(LRR.err) w = Math.max(w, 60000); // (rifiutato: si riprova di rado)
+  LRR.retry++;
+  LRR.retryT = setTimeout(function(){ LRR.retryT = null; luxRadioRtSync(); }, w);
+}
+function luxRadioRtClose(){
+  clearTimeout(LRR.retryT); LRR.retryT = null;
+  clearInterval(LRR.hb); LRR.hb = null; LRR.hbRef = '';
+  var ws = LRR.ws;
+  LRR.ws = null; LRR.joined = false;
+  if(ws) try { ws.close(); } catch(e){}
+}
+function luxRadioRtOnMsg(raw){
+  var m = null;
+  try { m = JSON.parse(raw); } catch(e){}
+  if(!m || typeof m !== 'object') return;
+  var p = m.payload && typeof m.payload === 'object' ? m.payload : {};
+  if(m.topic === 'phoenix'){ if(m.event === 'phx_reply' && m.ref === LRR.hbRef) LRR.hbRef = ''; return; }
+  if(m.topic !== LRR.topic) return;
+  if(m.event === 'phx_reply' && m.ref === LRR.joinRef){
+    if(p.status === 'ok'){ LRR.joined = true; LRR.joinedAt = Date.now(); LRR.retry = 0; LRR.err = ''; luxRadioRtHello(); }
+    else { LRR.err = String((p.response && p.response.reason) || 'error').slice(0, 140); try { LRR.ws.close(); } catch(e){} }
+    luxRadioRtPaint();
+    return;
+  }
+  if(m.event === 'phx_close' || m.event === 'phx_error'){ try { LRR.ws.close(); } catch(e){} return; }
+  if(m.event === 'system'){ if(p.status === 'error') LRR.err = String(p.message || 'error').slice(0, 140); return; }
+  if(m.event === 'broadcast' && p.event === 'lr' && p.payload && typeof p.payload === 'object') luxRadioRtOnLr(p.payload);
+}
+
+/* ---- i messaggi: «hi» (chi c'è?), «st» (cosa suono), «cmd» (un comando), «bye» (cambio pagina o chiudo) ---- */
+function luxRadioRtHello(){
+  luxRadioRtCast({ k: 'hi', from: luxRadioDevId(), d: luxRadioDevInfo() });
+  luxRadioRtReport(true);
+}
+function luxRadioRtClean(x){ return x ? { id: x.id, url: x.url, name: x.name, logo: x.logo || '', tags: (x.tags || []).slice(0, 2), place: x.place || '', cc: x.cc || '', alts: (x.alts || []).slice(0, 2) } : null; }
+function luxRadioRtArt(u){ u = String(u || ''); return /^https:\/\/[^\s"'<>]+$/i.test(u) || (/^data:image\/(?:png|jpeg|webp|svg\+xml)[;,]/i.test(u) && u.length < 40000) ? u : ''; }
+function luxRadioRtState(){
+  var s = LR.st, now = Date.now(), q = s ? luxRadioQueue() : [];
+  return { k: 'st', from: luxRadioDevId(), d: luxRadioDevInfo(), st: luxRadioRtClean(s), s: s ? LR.state : 'idle', tap: !!(s && LR.needTap),
+    now: s && LR.now ? { t: LR.now, a: LR.nowArtist, s: LR.nowSong, art: luxRadioRtArt(LR.nowArt) } : null,
+    na: s && LR.now && LR.nowKnown && LR.nowAt ? Math.max(0, Math.round((now - LR.nowAt) / 1000)) : -1,
+    sl: s ? luxRadioSleepLeft() : 0, slm: s ? LR.sleepMin || 0 : 0,
+    h: s ? luxRadioHistFor(s.id).map(function(x){ return { t: x.t, a: x.a, s: x.s, art: luxRadioRtArt(x.art), ago: Math.max(0, Math.round((now - x.at) / 1000)) }; }) : [],
+    ql: q.length, q: q.filter(function(x){ return !luxRadioSame(x, s); }).slice(0, 8).map(luxRadioRtClean) };
+}
+// si racconta cosa suona qui: quando cambia qualcosa, e ogni mezzo minuto, ma solo se c'è qualcuno che ascolta
+function luxRadioRtReport(force){
+  if(!LRR.joined) return;
+  if(LRR.sendT && LRR.sendForce && !force) return; // (una risposta è già in partenza: non la si cancella)
+  clearTimeout(LRR.sendT);
+  LRR.sendForce = !!force;
+  LRR.sendT = setTimeout(function(){
+    var f = LRR.sendForce;
+    LRR.sendT = null; LRR.sendForce = false;
+    if(!LRR.joined) return;
+    var m = luxRadioRtState(), now = Date.now();
+    var key = JSON.stringify([m.st && m.st.id, m.s, m.tap, m.now && m.now.t, m.now && m.now.art.length, m.sl, m.slm, m.h.length, m.ql]);
+    if(!f && now - LRR.heardAt > LRR.ttl) return;
+    if(!f && key === LRR.sentKey && now - LRR.sentAt < 24000) return;
+    LRR.sentKey = key; LRR.sentAt = now;
+    luxRadioRtCast(m);
+  }, force ? 50 : 250);
+}
+function luxRadioRtOnLr(m){
+  var from = typeof m.from === 'string' ? m.from.slice(0, 40) : '';
+  if(!from || from === luxRadioDevId()) return;
+  LRR.heardAt = Date.now();
+  if(m.k === 'hi'){ if(!LRR.peers[from]) LRR.peers[from] = { id: from, d: luxRadioRtDev(m.d), st: null, s: 'idle', at: Date.now(), hist: [], q: [], ql: 0 }; luxRadioRtReport(true); luxRadioRtPaint(); return; }
+  if(m.k === 'st'){
+    var known = !!LRR.peers[from];
+    luxRadioRtPeer(from, m);
+    if(!known) luxRadioRtReport(true); // (uno nuovo: deve sapere che ci siamo)
+    luxRadioRtAuto(from);
+    if(from === LRR.target){ luxRadioRtDone(); luxRadioUi(); } else luxRadioRtPaint();
+    return;
+  }
+  if(m.k === 'cmd' && m.to === luxRadioDevId()){ luxRadioRtExec(from, m); return; }
+  if(m.k === 'bye' && LRR.peers[from]){ LRR.peers[from].at = Math.min(LRR.peers[from].at, Date.now() - LRR.ttl + 15000); } // (se non torna fra 15 secondi, non c'è più)
+}
+function luxRadioRtDev(d){
+  d = d && typeof d === 'object' ? d : {};
+  return { k: /^(phone|tablet|computer)$/.test(d.k) ? d.k : 'computer', b: String(d.b || '').slice(0, 20), br: String(d.br || '').slice(0, 12), nm: d.nm ? String(d.nm).slice(0, 40) : '' };
+}
+function luxRadioRtPeer(from, m){
+  var p = LRR.peers[from] || (LRR.peers[from] = { id: from });
+  var rec = Date.now(), n = m.now && typeof m.now === 'object' && m.now.t ? m.now : null;
+  p.d = luxRadioRtDev(m.d);
+  p.st = luxRadioCleanSaved(m.st);
+  p.s = p.st && /^(loading|playing|paused|error)$/.test(m.s) ? m.s : 'idle';
+  p.tap = !!(p.st && m.tap);
+  p.now = p.st && n ? { t: String(n.t).slice(0, 160), a: String(n.a || '').slice(0, 100), s: String(n.s || '').slice(0, 120), art: luxRadioRtArt(n.art) } : null;
+  p.nowAt = p.now && Number(m.na) >= 0 ? rec - Number(m.na) * 1000 : 0;
+  p.sleepAt = p.st && Number(m.sl) > 0 ? rec + Number(m.sl) * 60000 : 0;
+  p.slm = p.sleepAt && LUX_RADIO_SLEEP.indexOf(Number(m.slm)) > 0 ? Number(m.slm) : 0;
+  p.hist = p.st && Array.isArray(m.h) ? m.h.filter(function(x){ return x && x.t; }).slice(0, 5).map(function(x){
+    return { t: String(x.t).slice(0, 160), a: String(x.a || '').slice(0, 100), s: String(x.s || '').slice(0, 120), art: luxRadioRtArt(x.art), at: rec - (Number(x.ago) || 0) * 1000 };
+  }) : [];
+  p.ql = p.st ? Math.max(0, Number(m.ql) || 0) : 0;
+  p.q = p.st && Array.isArray(m.q) ? m.q.slice(0, 8).map(luxRadioCleanSaved).filter(Boolean) : [];
+  p.at = rec;
+  return p;
+}
+// i dispositivi che ci sono: quelli che suonano prima; di uno stesso dispositivo (più schede) se ne vede uno solo
+function luxRadioRtPeers(){
+  var now = Date.now(), best = {};
+  Object.keys(LRR.peers).forEach(function(id){
+    var p = LRR.peers[id];
+    if(now - p.at > LRR.ttl) return;
+    var dev = id.split('.')[0], b = best[dev];
+    var score = function(x){ return (x.id === LRR.target ? 4 : 0) + (x.st ? 2 : 0) + (x.s === 'playing' || x.s === 'loading' ? 1 : 0); };
+    if(!b || score(p) > score(b) || (score(p) === score(b) && p.at > b.at)) best[dev] = p;
+  });
+  return Object.keys(best).map(function(k){ return best[k]; }).sort(function(a, b){
+    var pa = a.s === 'playing' || a.s === 'loading' ? 0 : a.st ? 1 : 2, pb = b.s === 'playing' || b.s === 'loading' ? 0 : b.st ? 1 : 2;
+    return pa - pb || luxRadioDevName(a.d).localeCompare(luxRadioDevName(b.d));
+  });
+}
+// aprendo il sito (o la Radio), se qui non suona niente e la radio suona su un altro dispositivo: si comanda quello
+function luxRadioRtAuto(from){
+  if(LRR.target || LR.st || LRR.manual || Date.now() > LRR.discoverUntil) return;
+  var p = LRR.peers[from];
+  if(!p || !p.st || !(p.s === 'playing' || p.s === 'loading' || p.tap)) return;
+  LRR.target = from;
+  luxRadioRtSave();
+}
+function luxRadioRtSave(){ try { sessionStorage.setItem('lux_radio_rt', JSON.stringify({ t: LRR.target, m: LRR.manual, at: Date.now() })); } catch(e){} }
+// ogni dieci secondi: chi non si fa sentire da un po' non c'è più. Si giudica solo da collegati da un po': il telefono
+// che dormiva (o il collegamento caduto) non vuol dire che l'iPad non c'è più
+function luxRadioRtExpire(){
+  var now = Date.now(), gone = '';
+  if(!LRR.joined) return;
+  if(now - LRR.joinedAt > LRR.ttl) Object.keys(LRR.peers).forEach(function(id){
+    if(now - LRR.peers[id].at <= LRR.ttl) return;
+    if(id === LRR.target) gone = luxRadioDevName(LRR.peers[id].d);
+    delete LRR.peers[id];
+  });
+  if(LRR.target && !LRR.peers[LRR.target] && (gone || (LRR.joined && now - LRR.joinedAt > 20000))){ // (sparito, o non si è fatto vivo dopo un cambio di pagina)
+    LRR.target = ''; luxRadioRtSave(); luxRadioRtDone();
+    if(gone && typeof luxToast === 'function') luxToast(t('radio.devGone').replace('{dev}', gone));
+    luxRadioUi();
+  } else if(gone === '' && LRR.sheet) luxRadioRtPaint();
+}
+
+/* ---- chi comanda: i comandi partono subito a schermo, e si aspetta la risposta dell'altro dispositivo ---- */
+function luxRadioRtSendCmd(to, c, extra){
+  var m = { k: 'cmd', from: luxRadioDevId(), to: to, c: c };
+  if(extra) Object.keys(extra).forEach(function(k){ m[k] = extra[k]; });
+  return luxRadioRtCast(m) ? m : null;
+}
+function luxRadioRtCmd(c, extra){
+  var p = LRR.target ? LRR.peers[LRR.target] : null;
+  if(!p) return;
+  var m = luxRadioRtSendCmd(p.id, c, extra);
+  if(!m){ if(typeof luxToast === 'function') luxToast(t('radio.devOffline')); luxRadioRtSync(); return; }
+  if(c === 'play' && m.s){ p.st = luxRadioCleanSaved(m.s) || p.st; p.s = 'loading'; p.now = null; p.nowAt = 0; p.hist = []; p.tap = false; }
+  else if(c === 'pause') p.s = 'paused';
+  else if(c === 'resume'){ p.s = 'loading'; p.tap = false; }
+  else if(c === 'stop'){ p.st = null; p.s = 'idle'; p.now = null; p.tap = false; }
+  else if(c === 'sleep'){ p.slm = m.m || 0; p.sleepAt = m.m ? Date.now() + m.m * 60000 : 0; }
+  clearTimeout(LRR.pendT);
+  LRR.pend = { c: c, at: Date.now() };
+  var name = luxRadioDevName(p.d);
+  LRR.pendT = setTimeout(function(){ if(LRR.pend){ LRR.pend = null; if(typeof luxToast === 'function') luxToast(t('radio.devNoReply').replace('{dev}', name)); } }, 9000);
+  luxRadioUi();
+}
+function luxRadioRtDone(){ LRR.pend = null; clearTimeout(LRR.pendT); LRR.pendT = null; }
+// i tasti della radio (barretta, riquadro, tutto schermo): qui, o sul dispositivo che comandi
+function luxRadioAct(c){
+  var p = LRR.target ? LRR.peers[LRR.target] : null;
+  if(p){
+    if(c === 'toggle') return luxRadioRtCmd(p.s === 'playing' || p.s === 'loading' ? 'pause' : 'resume');
+    if(c === 'sleep'){
+      var i = LUX_RADIO_SLEEP.indexOf(p.slm || 0), nx = LUX_RADIO_SLEEP[(i + 1) % LUX_RADIO_SLEEP.length];
+      if(typeof luxToast === 'function') luxToast(nx ? t('radio.sleepOn').replace('{n}', luxRadioNum(nx)) : t('radio.sleepOff'));
+      return luxRadioRtCmd('sleep', { m: nx });
+    }
+    return luxRadioRtCmd(c);
+  }
+  if(c === 'toggle'){ if(LR.state === 'playing' || LR.state === 'loading') luxRadioPause(); else luxRadioResume(); return; }
+  if(c === 'stop') return luxRadioStop();
+  if(c === 'next') return luxRadioStep(1);
+  if(c === 'prev') return luxRadioStep(-1);
+  if(c === 'sleep') return luxRadioSleepCycle();
+}
+// una radio toccata (elenco, schede, Luxtify): qui, o sul dispositivo che comandi
+function luxRadioPick(s){
+  if(!s) return;
+  var p = LRR.target ? LRR.peers[LRR.target] : null;
+  if(p){
+    if(p.st && luxRadioSame(p.st, s)) return luxRadioAct('toggle');
+    return luxRadioRtCmd('play', { s: luxRadioRtClean(s) });
+  }
+  luxRadioPlay(s);
+}
+
+/* ---- chi suona: esegue i comandi che arrivano dagli altri dispositivi ---- */
+function luxRadioRtExec(from, m){
+  var p = LRR.peers[from], who = p ? luxRadioDevName(p.d) : '', c = m.c, busy = LR.state === 'playing' || LR.state === 'loading';
+  if(c === 'play'){
+    var s = luxRadioCleanSaved(m.s);
+    if(!s) return;
+    var known = luxRadioFind(s.id);
+    if(known && known.name === s.name) s = known;
+    LRR.execId = s.id;
+    if(LR.st && luxRadioSame(LR.st, s)){ if(!busy || LR.needTap) luxRadioResume(); }
+    else luxRadioPlay(s);
+    LRR.execId = LR.playId; // (se il dispositivo vuole un tocco per suonare: «tocca lo schermo»)
+    if(who && typeof luxToast === 'function') luxToast(t('radio.devBy').replace('{dev}', who));
+  } else if(c === 'pause'){ if(LR.st && LR.state !== 'paused') luxRadioPause(); }
+  else if(c === 'resume'){ if(LR.st && (!busy || LR.needTap)){ LRR.execId = LR.st.id; luxRadioResume(); LRR.execId = LR.playId; } }
+  else if(c === 'stop'){ if(LR.st){ luxRadioStop(); LRR.linger = Date.now() + 30 * 60e3; if(who && typeof luxToast === 'function') luxToast(t('radio.devBy').replace('{dev}', who)); } }
+  else if(c === 'next' || c === 'prev'){ if(LR.st){ LRR.execId = '*'; luxRadioStep(c === 'next' ? 1 : -1); LRR.execId = LR.playId; } }
+  else if(c === 'sleep'){
+    var n = Number(m.m);
+    if(LR.st && LUX_RADIO_SLEEP.indexOf(n) >= 0){ LR.sleepMin = n; LR.sleepAt = n ? Date.now() + n * 60000 : 0; luxRadioSleepArm(); luxRadioUi(); luxRadioSave(true); }
+  }
+  luxRadioRtReport(true);
+}
+
+/* ---- «Ascolta su»: dove suona la radio (la musica si sposta dove scegli) ---- */
+function luxRadioRtChoose(id){
+  var me = luxRadioDevId(), from = LRR.target ? LRR.peers[LRR.target] : null, to = id === me ? null : LRR.peers[id];
+  var busy = function(x){ return !!(x && x.st && (x.s === 'playing' || x.s === 'loading' || x.tap)); };
+  if(id !== me && !to) return;
+  LRR.moving = true; // (la radio a tutto schermo resta aperta mentre la musica si sposta)
+  try {
+    luxRadioRtSheetClose();
+    if(id === me){
+      var take = busy(from) ? from.st : null;
+      if(take) luxRadioRtSendCmd(from.id, 'stop');
+      LRR.target = ''; LRR.manual = true; luxRadioRtSave(); luxRadioRtDone();
+      if(take){ var known = luxRadioFind(take.id); luxRadioPlay(known && known.name === take.name ? known : take); } // (dentro il tocco: anche su iPhone e iPad parte subito)
+    } else {
+      var moving = null;
+      if(!from && LR.st && (LR.state === 'playing' || LR.state === 'loading' || LR.needTap)){ moving = LR.st; luxRadioStop(); }
+      else if(from && from.id !== id && busy(from)){ moving = from.st; luxRadioRtSendCmd(from.id, 'stop'); }
+      LRR.target = id; LRR.manual = true; luxRadioRtSave();
+      if(moving && !(to.st && luxRadioSame(to.st, moving) && busy(to))){
+        luxRadioRtCmd('play', { s: luxRadioRtClean(moving) });
+        if(typeof luxToast === 'function') luxToast(t('radio.devMoved').replace('{dev}', luxRadioDevName(to.d)));
+      }
+    }
+  } finally { LRR.moving = false; }
+  luxRadioUi();
+}
+function luxRadioRtSheet(){
+  if(LRR.sheet) return;
+  LRR.sheetBack = document.activeElement; LRR.sheetAt = Date.now();
+  var el = document.createElement('div');
+  el.id = 'luxRadioDev';
+  el.className = 'rd-dev';
+  el.setAttribute('role', 'dialog');
+  el.setAttribute('aria-modal', 'true');
+  el.setAttribute('aria-label', t('radio.devices'));
+  if(luxIsRtl()) el.setAttribute('dir', 'rtl');
+  el.innerHTML = '<div class="rd-dev-scrim" data-dev-close></div><div class="rd-dev-card">' +
+    '<header class="rd-dev-head"><h2>' + lrIco('devices') + '<span>' + escapeHtml(t('radio.devices')) + '</span></h2>' +
+      '<button type="button" class="rd-dev-x" data-dev-close aria-label="' + escapeHtml(t('radio.close')) + '">' + lrIco('x') + '</button></header>' +
+    '<div class="rd-dev-list" id="rdDevList"></div><p class="rd-dev-hint" id="rdDevHint" hidden></p><p class="rd-admin" id="rdDevAdmin" hidden></p></div>';
+  el.addEventListener('click', function(e){
+    var b = e.target.closest('[data-dev-close], [data-dev-id]');
+    if(!b) return;
+    if(b.hasAttribute('data-dev-close')){ luxRadioRtSheetClose(); return; }
+    luxRadioRtChoose(b.getAttribute('data-dev-id'));
+  });
+  el.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ e.stopPropagation(); luxRadioRtSheetClose(); } });
+  document.body.appendChild(el);
+  LRR.sheet = el;
+  if(luxRadioRtUser()){
+    if(LRR.joined) luxRadioRtHello();
+    else { LRR.keepUntil = Math.max(LRR.keepUntil, Date.now() + 60000); clearTimeout(LRR.retryT); LRR.retryT = null; LRR.retry = 0; luxRadioRtSync(); }
+    // (un dispositivo che non si vede da un po': la chiave si ricontrolla, per sicurezza)
+    if(!luxRadioRtPeers().length) luxRadioRtKey(true, true).then(function(k){ if(k && LRR.topic && LRR.topic !== 'realtime:lux-radio-' + k){ luxRadioRtClose(); luxRadioRtSync(); } });
+  }
+  luxRadioRtPaint();
+  setTimeout(luxRadioRtPaint, 4200); // («Cerco i tuoi dispositivi…» per qualche secondo)
+  var f = el.querySelector('.rd-dev-row.is-on') || el.querySelector('[data-dev-close].rd-dev-x');
+  try { f.focus({ preventScroll: true }); } catch(e){}
+}
+function luxRadioRtSheetClose(){
+  var el = LRR.sheet;
+  if(!el) return;
+  LRR.sheet = null;
+  el.remove();
+  try { if(LRR.sheetBack && LRR.sheetBack.focus && document.contains(LRR.sheetBack)) LRR.sheetBack.focus({ preventScroll: true }); } catch(e){}
+}
+function luxRadioRtList(){
+  var box = document.getElementById('rdDevList');
+  if(!box) return;
+  var me = luxRadioDevId(), user = !!luxRadioRtUser(), peers = user ? luxRadioRtPeers() : [];
+  var cur = LRR.target && LRR.peers[LRR.target] ? LRR.target : me;
+  var rows = [{ id: me, mine: true, d: luxRadioDevInfo(), st: LR.st, s: LR.st ? LR.state : 'idle', tap: LR.needTap }].concat(peers);
+  var html = rows.map(function(r){
+    var on = r.id === cur, play = r.st && (r.s === 'playing' || r.s === 'loading');
+    var what = r.st ? ((r.s === 'paused' || r.s === 'error') && !r.tap ? t('radio.devPausedOn') : t('radio.devPlays')).replace('{radio}', r.st.name) : t('radio.devIdle');
+    var name = r.mine ? t('radio.devThis') : luxRadioDevName(r.d), sub = r.mine ? luxRadioDevName(r.d) + (r.st ? ' · ' + what : '') : what;
+    return '<button type="button" class="rd-dev-row' + (on ? ' is-on' : '') + (play ? ' is-playing' : '') + '" data-dev-id="' + escapeHtml(r.id) + '" aria-pressed="' + (on ? 'true' : 'false') + '"' + (user || r.mine ? '' : ' disabled') + '>' +
+      '<span class="rd-dev-ico">' + luxRadioDevIco(r.d) + '</span><span class="rd-dev-tx"><b dir="auto">' + escapeHtml(name) + '</b><small dir="auto">' + escapeHtml(sub) + '</small></span>' +
+      (on ? '<span class="rd-dev-on">' + lrIco('check') + '</span>' : play ? '<span class="rd-eq" aria-hidden="true"><i></i><i></i><i></i></span>' : '') + '</button>';
+  }).join('');
+  luxRadioSetHtml(box, html);
+  var hint = document.getElementById('rdDevHint');
+  if(hint){
+    var looking = user && peers.length === 0 && (Date.now() - LRR.sheetAt < 4000 || LRR.connecting || (LRR.ws && !LRR.joined));
+    var txt = !user ? t('radio.devLogin') : peers.length ? '' : looking ? t('radio.devSearch') : t('radio.devHint');
+    hint.classList.toggle('is-looking', !!looking);
+    luxRadioText(hint.parentNode, '#rdDevHint', txt);
+  }
+  var adm = document.getElementById('rdDevAdmin');
+  if(adm){
+    var a = '';
+    try { if(LRR.err && typeof isAdmin === 'function' && isAdmin()) a = t('radio.devErr').replace('{why}', LRR.err); } catch(e){}
+    luxRadioText(adm.parentNode, '#rdDevAdmin', a);
+  }
+}
+// i pezzi del «telecomando»: la riga «Ascolta su» a tutto schermo, l'avviso nella finestra Radio, l'elenco dei dispositivi
+function luxRadioRtPaint(){
+  var user = !!luxRadioRtUser(), p = LRR.target ? LRR.peers[LRR.target] : null, name = p ? luxRadioDevName(p.d) : '';
+  var np = LRN.el ? LRN.el.querySelector('.rd-np-dev') : null;
+  if(np){
+    np.hidden = !user;
+    var txt = p ? t('radio.devOn').replace('{dev}', name) : t('radio.devices');
+    if(np.getAttribute('data-k') !== txt){ np.setAttribute('data-k', txt); np.innerHTML = lrIco('devices') + '<span dir="auto">' + escapeHtml(txt) + '</span>'; }
+    np.classList.toggle('is-remote', !!p);
+  }
+  var db = document.querySelector('#luxRadio .rd-devbtn');
+  if(db){ db.hidden = !user; db.classList.toggle('is-remote', !!p); }
+  var bn = document.getElementById('rdRemote');
+  if(bn){
+    bn.hidden = !p;
+    var k2 = p ? name + '|' + currentLang : '';
+    if(p && bn.getAttribute('data-k') !== k2){
+      bn.setAttribute('data-k', k2);
+      bn.innerHTML = '<span class="rd-remote-ico">' + lrIco('devices') + '</span><p dir="auto">' + escapeHtml(t('radio.devCtl').replace('{dev}', name)) + '</p>' +
+        '<button type="button" class="rd-pillbtn" data-dev-here>' + escapeHtml(t('radio.devListenHere')) + '</button>';
+    }
+  }
+  if(LRR.sheet) luxRadioRtList();
+}
+// v275: la radio che si vede (e che si comanda) è quella di un altro dispositivo? Allora si disegna la sua
+function luxRadioRtView(){
+  var p = LRR.target ? LRR.peers[LRR.target] : null;
+  if(!p) return null;
+  var n = p.now;
+  return { remote: p, st: p.st, state: p.st ? p.s : 'idle', playId: p.st ? p.st.id : '', alt: -1, needTap: !!p.tap, auto: false, switching: false,
+    now: n ? n.t : '', nowArtist: n ? n.a : '', nowSong: n ? n.s : '', nowArt: n ? n.art : '', nowArtSize: n && n.art ? 600 : 0, nowAlbum: '',
+    nowAt: p.nowAt || 0, nowKnown: !!p.nowAt, nowOff: false, nowWhy: '', nowAuth: false, nowTimer: null, nowEmpty: 0, nowFails: 0,
+    hist: p.st ? p.hist.map(function(x){ return { id: p.st.id, t: x.t, a: x.a, s: x.s, art: x.art, at: x.at }; }) : [],
+    sleepAt: p.sleepAt || 0, sleepMin: p.slm || 0, audio: null, loadTimer: null, retries: 0, okAt: 0 };
+}
+function luxRadioPaint(){ luxRadioAsView(luxRadioPaint0); }
+function luxRadioHomeCard(){ luxRadioAsView(luxRadioHomeCard0); }
+function luxRadioPill(){ luxRadioAsView(luxRadioPill0); }
+function luxRadioNpPaint(){ luxRadioAsView(luxRadioNpPaint0); }
+function luxRadioShare(){ luxRadioAsView(luxRadioShare0); }
+function luxRadioAsView(fn){
+  var v = luxRadioRtView();
+  if(!v) return fn();
+  var real = LR;
+  LR = v;
+  try { return fn(); } finally { LR = real; }
+}
+function luxRadioViewSt(){ var v = luxRadioRtView(); return v ? v.st : LR.st; }
+function luxRadioTapText(){ return LR.remote ? t('radio.devTap').replace('{dev}', luxRadioDevName(LR.remote.d)) : t('radio.tapResume'); }
+function luxRadioRtInit(){
+  try {
+    var r = JSON.parse(sessionStorage.getItem('lux_radio_rt') || 'null');
+    if(r && Date.now() - (Number(r.at) || 0) < 3 * 3600e3){ LRR.target = typeof r.t === 'string' ? r.t.slice(0, 40) : ''; LRR.manual = !!r.m; }
+  } catch(e){}
+  if(LR.st && LRR.target){ LRR.target = ''; luxRadioRtSave(); } // (la radio suona qui: niente telecomando)
+  // aprendo il sito con l'account: la radio suona su un altro dispositivo? Si guarda per qualche secondo
+  if(luxRadioRtUser()) LRR.discoverUntil = Date.now() + 12000;
+  LRR.timer = setInterval(function(){ luxRadioRtExpire(); luxRadioRtSync(); }, 10000);
+  document.addEventListener('visibilitychange', function(){
+    if(document.visibilityState === 'visible'){
+      if(luxRadioRtUser()) LRR.discoverUntil = Math.max(LRR.discoverUntil, Date.now() + 8000); // (riaccendendo lo schermo: la radio suona altrove?)
+      if(LRR.joined) luxRadioRtHello();
+      setTimeout(luxRadioRtSync, 300);
+    }
+    else setTimeout(luxRadioRtSync, 0);
+  });
+  window.addEventListener('pagehide', function(){ if(LRR.joined) luxRadioRtCast({ k: 'bye', from: luxRadioDevId() }); luxRadioRtClose(); });
+  window.addEventListener('pageshow', function(e){ if(e.persisted) setTimeout(luxRadioRtSync, 300); });
+  setTimeout(luxRadioRtSync, 600);
+}
+
+// v275: si apre la Radio o la radio a tutto schermo: si guarda se suona altrove (e la scelta passa da qui)
+function luxRadioRtLook(){
+  if(!luxRadioRtUser()) return;
+  LRR.discoverUntil = Math.max(LRR.discoverUntil, Date.now() + 8000);
+  if(LRR.joined) luxRadioRtHello(); else luxRadioRtSync();
+}
+
 /* ---- Luxtify: «Radio · il tuo paese» nella home ---- */
 function luxRadioHome(){
   var sec = document.getElementById('luxtifyRadioSection'), row = document.getElementById('luxtifyRadioRow');
@@ -19630,7 +20206,7 @@ function luxRadioHome(){
       var c = e.target.closest('[data-rd-id]');
       if(!c) return;
       var s = luxRadioFind(c.getAttribute('data-rd-id'));
-      if(s) luxRadioPlay(s);
+      if(s) luxRadioPick(s); // (v275: qui, o sul dispositivo che comandi)
     });
     row.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true);
   }
@@ -19669,6 +20245,7 @@ function luxRadioInit(){
     if(LRN.el){ LRN.hist = false; luxRadioNpClose(true); }
   });
   luxRadioRestore();
+  luxRadioRtInit(); // v275: la radio da un altro dispositivo
   if(/[?&]radio=1(?:&|$)/.test(window.location.search || '')) setTimeout(openLuxRadio, 0);
 }
 
