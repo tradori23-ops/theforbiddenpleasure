@@ -1327,6 +1327,20 @@ Object.assign(STR.hi, {"radio.devices": "इस पर सुनें", "radio.
 Object.assign(STR.bn, {"radio.devices": "যেখানে শুনবেন", "radio.devThis": "এই ডিভাইস", "radio.devOn": "{dev}-এ বাজছে", "radio.devCtl": "রেডিও {dev}-এ বাজছে: আপনি যে স্টেশনে ট্যাপ করবেন, সেটি সেখানেই শুরু হবে।", "radio.devListenHere": "এখানে শুনুন", "radio.devPlays": "বাজছে: {radio}", "radio.devPausedOn": "থামানো: {radio}", "radio.devIdle": "রেডিও বন্ধ", "radio.devSearch": "আপনার ডিভাইসগুলো খোঁজা হচ্ছে…", "radio.devHint": "অন্য ডিভাইসটি দেখছেন না? সেখানে সাইটটি খুলুন, আপনার অ্যাকাউন্টে সাইন ইন করুন এবং একটি স্টেশন চালু করুন।", "radio.devLogin": "অন্য ডিভাইস থেকে রেডিও নিয়ন্ত্রণ করতে, দুটোতেই আপনার অ্যাকাউন্টে সাইন ইন করুন।", "radio.devTap": "গান শুরু করতে {dev}-এর স্ক্রিনে ট্যাপ করুন", "radio.devGone": "{dev} আর সাড়া দিচ্ছে না", "radio.devNoReply": "{dev} সাড়া দিচ্ছে না: সেখানে কি সাইটটি খোলা আছে?", "radio.devMoved": "এখন রেডিও {dev}-এ বাজছে", "radio.devBy": "{dev} থেকে রেডিও নিয়ন্ত্রিত", "radio.devOffline": "সংযোগ হচ্ছে: একটু পরে আবার চেষ্টা করুন", "radio.devErr": "শুধু অ্যাডমিনের জন্য: ডিভাইসগুলো সংযোগ করতে পারছে না ({why})। Supabase-এ Realtime → Settings-এ “Allow public access” চালু থাকতে হবে।", "radio.dev.phone": "ফোন", "radio.dev.tablet": "ট্যাবলেট", "radio.dev.computer": "কম্পিউটার"});
 Object.assign(STR.ar, {"radio.devices": "الاستماع على", "radio.devThis": "هذا الجهاز", "radio.devOn": "يُشغَّل على {dev}", "radio.devCtl": "الراديو يعمل على {dev}: المحطة التي تلمسها تبدأ هناك.", "radio.devListenHere": "استمع هنا", "radio.devPlays": "يعمل: {radio}", "radio.devPausedOn": "متوقف مؤقتًا: {radio}", "radio.devIdle": "الراديو مطفأ", "radio.devSearch": "جارٍ البحث عن أجهزتك…", "radio.devHint": "لا ترى جهازك الآخر؟ افتح الموقع عليه، وسجّل الدخول بحسابك، وشغّل محطة.", "radio.devLogin": "للتحكم في الراديو من جهاز آخر، سجّل الدخول بحسابك على الجهازين.", "radio.devTap": "المس شاشة {dev} لتبدأ الموسيقى", "radio.devGone": "{dev} لم يعد يستجيب", "radio.devNoReply": "{dev} لا يستجيب: هل الموقع مفتوح هناك؟", "radio.devMoved": "الراديو يعمل الآن على {dev}", "radio.devBy": "تم التحكم بالراديو من {dev}", "radio.devOffline": "جارٍ الاتصال: حاول مرة أخرى بعد قليل", "radio.devErr": "للمشرفين فقط: لا تستطيع الأجهزة الاتصال ({why}). في Supabase، ضمن Realtime → Settings، يجب تفعيل «Allow public access».", "radio.dev.phone": "هاتف", "radio.dev.tablet": "جهاز لوحي", "radio.dev.computer": "كمبيوتر"});
 Object.assign(STR.pnb, {"radio.devices": "سنن لئی ڈیوائس", "radio.devThis": "ایہہ ڈیوائس", "radio.devOn": "{dev} تے چل رہیا اے", "radio.devCtl": "ریڈیو {dev} تے چل رہیا اے: جیہڑا سٹیشن تسیں چھوہو گے، اوہ اوتھے شروع ہووے گا۔", "radio.devListenHere": "ایتھے سنو", "radio.devPlays": "چل رہیا: {radio}", "radio.devPausedOn": "رکیا ہویا: {radio}", "radio.devIdle": "ریڈیو بند", "radio.devSearch": "تہاڈیاں ڈیوائساں لبھ رہے آں…", "radio.devHint": "دوجی ڈیوائس نظر نہیں آندی؟ اوتھے سائٹ کھولو، اپنے کھاتے نال سائن ان کرو تے کوئی سٹیشن چلاؤ۔", "radio.devLogin": "کسے دوجی ڈیوائس توں ریڈیو چلان لئی، دوہاں تے اپنے کھاتے نال سائن ان کرو۔", "radio.devTap": "موسیقی شروع کرن لئی {dev} دی سکرین نوں چھوہو", "radio.devGone": "{dev} ہن جواب نہیں دیندی", "radio.devNoReply": "{dev} جواب نہیں دیندی: کیہ اوتھے سائٹ کھلی اے؟", "radio.devMoved": "ہن ریڈیو {dev} تے چل رہیا اے", "radio.devBy": "{dev} توں ریڈیو چلایا گیا", "radio.devOffline": "جڑ رہیا اے: تھوڑی دیر بعد فیر کوشش کرو", "radio.devErr": "صرف ایڈمن لئی: ڈیوائساں جڑ نہیں سکدیاں ({why})۔ Supabase وچ Realtime → Settings وچ «Allow public access» چالو ہونا چاہیدا اے۔", "radio.dev.phone": "فون", "radio.dev.tablet": "ٹیبلٹ", "radio.dev.computer": "کمپیوٹر"});
+// v279: per chi amministra, radio-now vecchia su Supabase
+Object.assign(STR.it, {"radio.adminOld": "Solo per chi amministra: su Supabase la funzione radio-now è una versione vecchia, per questo mancano molti loghi delle radio. Ripubblicala con il file radio-now.ts (vedi LEGGIMI)."});
+Object.assign(STR.en, {"radio.adminOld": "Admins only: the radio-now function on Supabase is an old version, which is why many station logos are missing. Deploy it again with the radio-now.ts file (see the README)."});
+Object.assign(STR.es, {"radio.adminOld": "Solo para administración: en Supabase la función radio-now es una versión antigua, por eso faltan muchos logotipos de las radios. Vuelve a publicarla con el archivo radio-now.ts (mira el LÉEME)."});
+Object.assign(STR.fr, {"radio.adminOld": "Réservé à l’administration : sur Supabase, la fonction radio-now est une ancienne version, c’est pourquoi beaucoup de logos de radios manquent. Redéployez-la avec le fichier radio-now.ts (voir le LISEZMOI)."});
+Object.assign(STR.de, {"radio.adminOld": "Nur für die Verwaltung: Die Funktion radio-now auf Supabase ist eine alte Version, deshalb fehlen viele Senderlogos. Mit der Datei radio-now.ts erneut veröffentlichen (siehe LIESMICH)."});
+Object.assign(STR.pt, {"radio.adminOld": "Só para quem administra: no Supabase a função radio-now é uma versão antiga, por isso faltam muitos logotipos das rádios. Publique-a de novo com o arquivo radio-now.ts (veja o LEIAME)."});
+Object.assign(STR.ru, {"radio.adminOld": "Только для администратора: функция radio-now на Supabase — старая версия, поэтому у многих радиостанций нет логотипов. Опубликуйте её заново из файла radio-now.ts (см. README)."});
+Object.assign(STR.zh, {"radio.adminOld": "仅管理员可见：Supabase 上的 radio-now 函数是旧版本，所以很多电台缺少标志。请用 radio-now.ts 文件重新部署（见说明文件）。"});
+Object.assign(STR.ja, {"radio.adminOld": "管理者のみ：Supabase の radio-now 関数が古いバージョンのため、多くのラジオ局のロゴが表示されません。radio-now.ts ファイルで再デプロイしてください（説明書を参照）。"});
+Object.assign(STR.hi, {"radio.adminOld": "केवल एडमिन के लिए: Supabase पर radio-now फ़ंक्शन पुराना संस्करण है, इसलिए कई रेडियो स्टेशनों के लोगो नहीं दिखते। radio-now.ts फ़ाइल से इसे फिर से प्रकाशित करें (README देखें)।"});
+Object.assign(STR.bn, {"radio.adminOld": "শুধু অ্যাডমিনের জন্য: Supabase-এ radio-now ফাংশনটি পুরোনো সংস্করণ, তাই অনেক রেডিওর লোগো দেখা যাচ্ছে না। radio-now.ts ফাইল দিয়ে এটি আবার প্রকাশ করুন (README দেখুন)।"});
+Object.assign(STR.ar, {"radio.adminOld": "للمشرفين فقط: الدالة radio-now على Supabase إصدار قديم، لذلك تغيب شعارات كثير من الإذاعات. انشرها من جديد بالملف radio-now.ts (راجع ملف التعليمات)."});
+Object.assign(STR.pnb, {"radio.adminOld": "صرف ایڈمن لئی: Supabase اتے radio-now فنکشن پرانا ورژن اے، ایس لئی کئی ریڈیو اسٹیشناں دے لوگو نئیں دسدے۔ radio-now.ts فائل نال ایہنوں فیر شائع کرو (README ویکھو)۔"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -18120,6 +18134,7 @@ var LUX_RADIO_PAGE = 40;
 var LR = { st: null, playId: '', alt: -1, state: 'idle', now: '', nowArtist: '', nowSong: '', nowArt: '', nowArtSize: 0, nowAlbum: '', nowTimer: null, nowEmpty: 0, nowFails: 0, nowOff: false, nowWhy: '', nowAuth: false,
   loadTimer: null, audio: null, switching: false, retries: 0, okAt: 0, auto: false, needTap: false,
   nowAt: 0, nowKnown: false, hist: [], sleepAt: 0, sleepMin: 0 }; // (v274)
+LR.nowVer = -1; // v279: la versione di radio-now (dalle sue risposte; -1: non si sa ancora)
 var LRV = { cc: '', q: '', all: false, list: [], offset: 0, more: false, loading: false, err: false, seq: 0, countries: null, byId: {}, home: [], rz: null, returnFocus: null, qTimer: null,
   cards: {}, cardOrder: [], homeSeen: false, homeObs: null, homeObsEl: null, tapArmed: false, tapOff: null, tapUntil: 0, leaving: false, savedCore: null, saveAt: 0, tag: '', sleepT: null, logoMap: null, metaKey: '', lastCanvas: null }; // (v273, v274, v277)
 var LR_ICON = {
@@ -18464,6 +18479,8 @@ function luxRadioNowTick(){
     return r.json();
   }).then(function(d){
     LR.nowFails = 0;
+    var ver = Number(d && d.v) || 0; // v279: la versione di radio-now
+    if(ver !== LR.nowVer){ LR.nowVer = ver; luxRadioUi(); } // (l'avviso per chi amministra, se serve)
     if(LR.st !== st || LR.playId !== id) return;
     var ok = !!d && d.ok !== false;
     var title = ok ? String(d.title || '').slice(0, 160) : '';
@@ -18579,7 +18596,7 @@ function luxRadioInitials(name){
 function luxRadioLogoMap(){
   if(LRV.logoMap) return LRV.logoMap;
   var m = null;
-  try { m = JSON.parse(localStorage.getItem('lux_radio_logos') || 'null'); } catch(e){ m = null; }
+  try { m = JSON.parse(localStorage.getItem('lux_radio_logos2') || 'null'); } catch(e){ m = null; }
   LRV.logoMap = (m && typeof m === 'object' && !Array.isArray(m)) ? m : {};
   return LRV.logoMap;
 }
@@ -18599,7 +18616,7 @@ function luxRadioLogoNote(id, ok){
     keys.sort(function(a, b){ return ((m[a] && m[a][1]) || 0) - ((m[b] && m[b][1]) || 0); });
     keys.slice(0, keys.length - 300).forEach(function(k){ delete m[k]; });
   }
-  try { localStorage.setItem('lux_radio_logos', JSON.stringify(m)); } catch(e){}
+  try { localStorage.setItem('lux_radio_logos2', JSON.stringify(m)); } catch(e){}
   return was !== (ok ? 1 : 0);
 }
 // il logo da mostrare negli elenchi: quello scelto da radio-now, se si sa che c'è (il migliore, anche dal sito della
@@ -18954,7 +18971,7 @@ function luxRadioArtUrl(u){
 /* ---- v273: la copertina della radio, disegnata qui (512×512, nitida anche sullo schermo bloccato) ----
    Il logo arriva da radio-now («&logo=1»: con il permesso di disegnarlo) o direttamente dal sito della radio,
    se lo permette; un logo minuscolo o che non arriva: le iniziali, come nell'elenco. */
-function luxRadioLogoProxy(s){ return SUPABASE_URL + '/functions/v1/radio-now?id=' + encodeURIComponent(s.id) + '&logo=1'; }
+function luxRadioLogoProxy(s){ return SUPABASE_URL + '/functions/v1/radio-now?id=' + encodeURIComponent(s.id) + '&logo=1&lv=279'; } // (v279: «lv», niente risposte vecchie ricordate)
 function luxRadioLoadImg(src, ms){
   return new Promise(function(res, rej){
     var im = new Image(), done = false;
@@ -19030,12 +19047,13 @@ function luxRadioDrawLogoCover(img){
   try { e = luxRadioLogoEdge(img); } catch(err){ e = { color: '#ffffff', flat: false, clear: false, box: null }; }
   g.fillStyle = e.color; g.fillRect(0, 0, N, N);
   g.imageSmoothingEnabled = true; try { g.imageSmoothingQuality = 'high'; } catch(err){}
-  if(e.flat && e.box){
+  if((e.flat && e.box) || Math.max(w, h) < 128){
     // un logo su un fondo di un colore solo (o trasparente): il disegno, senza lo spazio vuoto intorno, grande quanto il
-    // riquadro (con un filo di margine del colore del fondo); al massimo 4 volte la sua misura, per non diventare sfocato
-    var b = e.box, m = Math.max(b.w, b.h) * 0.09;
+    // riquadro (con un filo di margine del colore del fondo). v279: un logo piccolo sta al centro, sul colore del suo bordo,
+    // grande almeno 200 px (o 4 volte la sua misura): né minuscolo né troppo sfocato
+    var trim = e.flat && e.box, b = trim ? e.box : { x: 0, y: 0, w: w, h: h }, m = trim ? Math.max(b.w, b.h) * 0.09 : 0;
     var bx = Math.max(0, b.x - m), by = Math.max(0, b.y - m), bw = Math.min(w, b.x + b.w + m) - bx, bh = Math.min(h, b.y + b.h + m) - by;
-    var sc = Math.min(N / bw, N / bh, 4);
+    var sc = Math.min(N / bw, N / bh, Math.max(4, 200 / Math.max(bw, bh)));
     var dw = bw * sc, dh = bh * sc;
     g.drawImage(img, bx, by, bw, bh, (N - dw) / 2, (N - dh) / 2, dw, dh);
   } else {
@@ -19047,7 +19065,7 @@ function luxRadioDrawLogoCover(img){
   return cv.toDataURL('image/jpeg', 0.92);
 }
 function luxRadioDrawCard(s, img){
-  if(img && Math.max(img.naturalWidth, img.naturalHeight) >= 64) return luxRadioDrawLogoCover(img); // v278: il logo grande come una copertina
+  if(img && Math.max(img.naturalWidth, img.naturalHeight) >= 32) return luxRadioDrawLogoCover(img); // v278: il logo grande come una copertina (v279: anche i loghi piccoli, dai 32 px)
   var N = 512, cv = document.createElement('canvas');
   cv.width = cv.height = N;
   var g = cv.getContext('2d');
@@ -19165,7 +19183,7 @@ function luxRadioCard(s){
     luxRadioLoadImg(tr.src, tr.ms).then(function(im){
       return fontsReady.then(function(){
         var u = '';
-        try { u = Math.max(im.naturalWidth, im.naturalHeight) >= 64 ? paint(im) : ''; } catch(e){ u = ''; } // un logo senza permesso o minuscolo: non si usa
+        try { u = Math.max(im.naturalWidth, im.naturalHeight) >= 32 ? paint(im) : ''; } catch(e){ u = ''; } // un logo senza permesso o minuscolo: non si usa
         if(!u){ if(tr.proxy) luxRadioLogoNote(s.id, false); return next(i + 1); }
         c.logo = true; c.logoSrc = tr.src; c.logoW = im.naturalWidth; c.logoH = im.naturalHeight;
         if(tr.proxy && luxRadioLogoNote(s.id, true)) luxRadioUi(); // (v277: il logo nuovo anche negli elenchi)
@@ -19179,7 +19197,7 @@ function luxRadioCard(s){
           luxRadioLoadImg(tr.src, 20000).then(function(im){
             return fontsReady.then(function(){
               var u = '';
-              try { u = Math.max(im.naturalWidth, im.naturalHeight) >= 64 ? paint(im) : ''; } catch(e2){ u = ''; }
+              try { u = Math.max(im.naturalWidth, im.naturalHeight) >= 32 ? paint(im) : ''; } catch(e2){ u = ''; }
               if(!u) return;
               c.logo = true; c.logoSrc = tr.src; c.logoW = im.naturalWidth; c.logoH = im.naturalHeight;
               if(luxRadioLogoNote(s.id, true)) luxRadioUi();
@@ -19307,9 +19325,12 @@ function luxRadioHomeWatch(sec){
 
 /* ---- v273: per chi amministra, perché le canzoni non compaiono ---- */
 function luxRadioAdminText(){
-  if(!LR.nowOff || (LR.nowWhy !== '404' && LR.nowWhy !== '401')) return '';
+  var off = LR.nowOff && (LR.nowWhy === '404' || LR.nowWhy === '401');
+  var old = LR.nowVer === 0 || (LR.nowVer > 0 && LR.nowVer < 279); // v279: su Supabase c'è una versione vecchia di radio-now
+  if(!off && !old) return '';
   try { if(typeof isAdmin !== 'function' || !isAdmin()) return ''; } catch(e){ return ''; }
-  return t(LR.nowWhy === '404' ? 'radio.admin404' : 'radio.admin401');
+  if(off) return t(LR.nowWhy === '404' ? 'radio.admin404' : 'radio.admin401');
+  return t('radio.adminOld');
 }
 function luxRadioAdminNote(){
   var el = document.getElementById('rdAdmin');
