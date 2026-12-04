@@ -1,4 +1,4 @@
-// Edge Function: radio-now  (v273, la Radio)
+// Edge Function: radio-now  (v277, la Radio)
 // Dice che cosa sta suonando adesso una radio: «In onda: Artista — Canzone»,
 // con la copertina del disco quando si trova. La chiama il sito ogni mezzo
 // minuto, solo mentre qualcuno ascolta quella radio.
@@ -17,13 +17,22 @@
 // v273 · il logo: con «&logo=1» risponde con il logo della radio (preso dal
 // suo sito, come dice l'elenco Radio Browser): così il sito può disegnarlo
 // sulla copertina della radio, quando la canzone non ha la sua.
+// v277 · il logo anche dal sito della radio: quando l'elenco Radio Browser non
+// ha il logo, o ha solo un'iconcina minuscola, la funzione lo cerca nella
+// pagina principale del sito della radio (l'icona per l'iPhone, quella delle
+// app, l'immagine del sito) e sceglie la più grande e quadrata.
+// v277 · i titoli più puliti: certe radio mandano anche la canzone dopo
+// («Artista - Canzone - seguirà: Altro - Altra») o una scritta davanti
+// («In onda: …», «Now playing: …»): resta solo la canzone di adesso, e così
+// si trova anche la sua copertina.
 //
 // Sicurezza: non riceve indirizzi dal sito, solo il codice della radio
 // nell'elenco pubblico Radio Browser (radio-browser.info): l'indirizzo lo
 // prende da lì. Non si collega mai a indirizzi interni o privati; risponde
 // solo con il titolo e la copertina (niente audio) e, per il logo, solo con
 // un'immagine vera (PNG, JPEG, GIF, WebP, ICO, AVIF; al massimo 1 MB): non si
-// può usare per altro.
+// può usare per altro. Dal sito della radio legge solo l'inizio della pagina
+// principale (al massimo 400 KB) e il suo elenco delle icone (64 KB).
 //
 // Da creare su Supabase con questo stesso nome: radio-now
 // (Edge Functions → Deploy a new function → Via Editor), poi nelle sue
@@ -44,7 +53,7 @@ type Now = {
   ok: boolean; title: string; artist: string; song: string; station: string;
   art?: string; artSize?: number; album?: string;
 };
-type Station = { url: string; name: string; favicon: string; cc: string; t: number };
+type Station = { url: string; name: string; favicon: string; home: string; cc: string; t: number };
 
 function json(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), {
@@ -85,10 +94,12 @@ async function rbStation(uuid: string): Promise<Station | null> {
       const url = String(st.url_resolved || st.url || '').trim();
       if (!/^https?:\/\//i.test(url)) return null;
       const fav = String(st.favicon || '').trim();
+      const home = String(st.homepage || '').trim(); // v277: il sito della radio (per il logo)
       const v: Station = {
         url,
         name: String(st.name || '').trim(),
         favicon: /^https?:\/\/[^\s"'<>]+$/i.test(fav) ? fav : '',
+        home: /^https?:\/\/[^\s"'<>]+$/i.test(home) ? home : '',
         cc: String(st.countrycode || '').trim().toUpperCase(),
         t: Date.now(),
       };
@@ -139,6 +150,25 @@ function decodeMeta(bytes: Uint8Array): string {
   try { return new TextDecoder('utf-8', { fatal: true }).decode(b); } catch (_) { return new TextDecoder('windows-1252').decode(b); }
 }
 
+// v277: «Artista - Canzone - seguirà: Altro - Altra», «Now playing: Artista - Canzone», «In onda: …»: resta solo la
+// canzone di adesso (se dopo la scritta non resta niente, il titolo resta com'era)
+const NOW_WORDS = String.raw`now\s*playing|np|on\s*air|onair|in\s*onda(?:\s*ora)?|ora\s*in\s*onda|adesso\s*in\s*onda|stai\s*ascoltando|state\s*ascoltando|` +
+  String.raw`you(?:'re|\s+are)\s*listening(?:\s+to)?|currently\s*playing|current\s*track|playing\s*now|ahora\s*suena|sonando\s*ahora|en\s*ce\s*moment|` +
+  String.raw`actuellement|jetzt\s*l[aä]uft|nu\s*speelt|tocando\s*agora|agora\s*tocando`;
+const NEXT_WORDS = String.raw`seguir[aà]|a\s*seguire|segue|subito\s*dopo|dopo|poi|next(?:\s*up)?|up\s*next|coming\s*(?:up|next)|then|later|danach|` +
+  String.raw`als\s*n[aä]chstes|n[aä]chster?\s*(?:titel|song)?|ensuite|[aà]\s*suivre|puis|despu[eé]s|a\s*continuaci[oó]n|siguiente|em\s*seguida|depois|` +
+  String.raw`a\s*seguir|daarna|volgende|prossim[oa](?:\s*brano|\s*canzone)?`;
+const NOW_RE = new RegExp('^\\s*(?:' + NOW_WORDS + ')\\s*[:：»|]\\s*', 'i'); // (solo con «:», non con il trattino: «On Air - Canzone» può essere un artista)
+const NEXT_RE = new RegExp('(?:^|\\s*[-–—|•·\\/(\\[]\\s*|\\s+)(?:' + NEXT_WORDS + ')\\s*[:：»>]\\s*.*$', 'i'); // (la parola da sola: «Napoli:» no)
+function dropExtras(t: string): string {
+  let x = String(t || '');
+  const a = x.replace(NOW_RE, '').trim();
+  if (a) x = a;
+  const b = x.replace(NEXT_RE, '').replace(/[\s\-–—|•·\/>»]+$/, '').trim();
+  if (b) x = b;
+  return x;
+}
+
 function cleanTitle(raw: string, station: string): { title: string; artist: string; song: string } {
   const none = { title: '', artist: '', song: '' };
   // deno-lint-ignore no-control-regex
@@ -147,6 +177,7 @@ function cleanTitle(raw: string, station: string): { title: string; artist: stri
   const ih = t.match(/^(.*?)\s*-\s*text="([^"]*)"/);
   if (ih) t = (ih[1] ? ih[1] + ' - ' : '') + ih[2];
   t = t.replace(/\s+\w+="[^"]*".*$/, '').trim();
+  t = dropExtras(t); // v277
   if (!t || /^[-–—_.|:*\s]+$/.test(t)) return none;
   if (/^(unknown|untitled|n\/?a|null|undefined|none|no title|-)(\s*-\s*(unknown|untitled|n\/?a))?$/i.test(t)) return none;
   if (station && t.toLowerCase() === station.toLowerCase()) return none;
@@ -397,10 +428,18 @@ async function findArt(artist: string, song: string, cc: string, station: string
   return v;
 }
 
-// ---------- v273 · il logo della radio (solo immagini vere, al massimo 1 MB) ----------
+// ---------- il logo della radio (solo immagini vere, al massimo 1 MB) ----------
+// v273: il logo indicato dall'elenco Radio Browser. v277: se manca, non si apre o è un'iconcina minuscola, si cerca
+// nella pagina principale del sito della radio: l'icona per l'iPhone («apple-touch-icon»), quelle delle app (il
+// «manifest»), la tessera di Windows, l'immagine del sito; si prova al massimo una manciata di immagini e si tiene la
+// migliore (grande e quadrata). Il sito della radio non vede chi ascolta: lo legge questa funzione.
 const LOGO_MAX = 1_000_000;
+const PAGE_MAX = 400_000;     // della pagina del sito basta l'inizio (le icone sono in testa)
+const MANIFEST_MAX = 65_536;
 const LOGO_PORTS = (Deno.env.get('RADIO_LOGO_PORTS') || '80,443,8000,8080,8443').split(','); // (altre porte solo per le prove)
+type Img = { body: Uint8Array; type: string; w: number; h: number };
 const logoCache = new Map<string, { body: Uint8Array | null; type: string; t: number }>();
+const logoBusy = new Map<string, Promise<Img | null>>(); // la stessa radio chiesta da più persone insieme: si cerca una volta
 let logoBytes = 0;
 
 function sniff(b: Uint8Array): string | null {
@@ -416,45 +455,110 @@ function sniff(b: Uint8Array): string | null {
   return null; // anche SVG e HTML: no
 }
 
-async function fetchLogo(startUrl: string): Promise<{ body: Uint8Array; type: string } | null> {
+// v277: quanto è grande (larghezza e altezza), letto dall'inizio del file
+function u32be(b: Uint8Array, i: number): number { return ((b[i] << 24) >>> 0) + (b[i + 1] << 16) + (b[i + 2] << 8) + b[i + 3]; }
+function u32le(b: Uint8Array, i: number): number { return (b[i] | (b[i + 1] << 8) | (b[i + 2] << 16)) + ((b[i + 3] << 24) >>> 0); }
+function imgSize(b: Uint8Array, type: string): { w: number; h: number } | null {
+  try {
+    if (type === 'image/png') return b.length >= 24 ? { w: u32be(b, 16), h: u32be(b, 20) } : null;
+    if (type === 'image/gif') return b.length >= 10 ? { w: b[6] | (b[7] << 8), h: b[8] | (b[9] << 8) } : null;
+    if (type === 'image/jpeg') {
+      let i = 2;
+      while (i + 9 < b.length) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const m = b[i + 1];
+        if (m === 0xff) { i++; continue; }
+        if (m === 0xd8 || m === 0x01 || (m >= 0xd0 && m <= 0xd7)) { i += 2; continue; }
+        if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return { h: (b[i + 5] << 8) | b[i + 6], w: (b[i + 7] << 8) | b[i + 8] };
+        const len = (b[i + 2] << 8) | b[i + 3];
+        if (len < 2) return null;
+        i += 2 + len;
+      }
+      return null;
+    }
+    if (type === 'image/webp') {
+      if (b.length < 30) return null;
+      const kind = String.fromCharCode(b[12], b[13], b[14], b[15]);
+      if (kind === 'VP8 ') return { w: (b[26] | (b[27] << 8)) & 0x3fff, h: (b[28] | (b[29] << 8)) & 0x3fff };
+      if (kind === 'VP8L') return { w: 1 + (b[21] | ((b[22] & 0x3f) << 8)), h: 1 + (((b[22] & 0xc0) >> 6) | (b[23] << 2) | ((b[24] & 0x0f) << 10)) };
+      if (kind === 'VP8X') return { w: 1 + (b[24] | (b[25] << 8) | (b[26] << 16)), h: 1 + (b[27] | (b[28] << 8) | (b[29] << 16)) };
+      return null;
+    }
+    if (type === 'image/x-icon') {
+      const n = b[4] | (b[5] << 8);
+      let w = 0, h = 0;
+      for (let k = 0; k < n && 6 + 16 * k + 16 <= b.length; k++) {
+        const e = 6 + 16 * k, ew = b[e] || 256, eh = b[e + 1] || 256;
+        if (ew * eh > w * h) { w = ew; h = eh; }
+      }
+      return w ? { w, h } : null;
+    }
+    if (type === 'image/avif') {
+      for (let i = 4; i + 16 <= Math.min(b.length, 8192); i++) {
+        if (b[i] === 0x69 && b[i + 1] === 0x73 && b[i + 2] === 0x70 && b[i + 3] === 0x65) return { w: u32be(b, i + 8), h: u32be(b, i + 12) }; // «ispe»
+      }
+      return null;
+    }
+  } catch (_) { /* un file strano */ }
+  return null;
+}
+// v277: da un .ico si tiene l'immagine più grande, se è un PNG (i telefoni la disegnano meglio)
+function icoBest(b: Uint8Array): Img | null {
+  const n = b[4] | (b[5] << 8);
+  let best: Img | null = null;
+  for (let k = 0; k < n && 6 + 16 * k + 16 <= b.length; k++) {
+    const e = 6 + 16 * k, size = u32le(b, e + 8), off = u32le(b, e + 12); // (la misura vera si legge dal PNG)
+    if (size < 24 || off + size > b.length) continue;
+    if (!(b[off] === 0x89 && b[off + 1] === 0x50 && b[off + 2] === 0x4e && b[off + 3] === 0x47)) continue;
+    const body = b.slice(off, off + size), d = imgSize(body, 'image/png');
+    if (d && (!best || d.w * d.h > best.w * best.h)) best = { body, type: 'image/png', w: d.w, h: d.h };
+  }
+  return best;
+}
+
+// un file dalla rete, con tutti i controlli: solo http e https, niente indirizzi privati, porte normali, al massimo 4
+// rimandi (ognuno ricontrollato), al massimo «max» byte (la pagina del sito: si tiene solo l'inizio)
+async function fetchCapped(startUrl: string, max: number, accept: string, ms: number, cut = false): Promise<{ body: Uint8Array; url: URL; ctype: string } | null> {
+  if (ms < 300) return null;
   const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 6000);
+  const timer = setTimeout(() => ctrl.abort(), ms);
   let url: URL;
   try { url = new URL(startUrl); } catch (_) { clearTimeout(timer); return null; }
   try {
-    for (let hop = 0; hop < 4; hop++) {
+    for (let hop = 0; hop < 5; hop++) {
       if (url.protocol !== 'http:' && url.protocol !== 'https:') return null;
       if (url.username || url.password) return null;
       if (url.port && !LOGO_PORTS.includes(url.port)) return null;
       if (!(await hostAllowed(url.hostname))) return null;
-      const r = await fetch(url, {
-        headers: { 'User-Agent': UA, Accept: 'image/avif,image/webp,image/png,image/jpeg,image/*;q=0.8' },
-        redirect: 'manual', signal: ctrl.signal,
-      });
+      const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept }, redirect: 'manual', signal: ctrl.signal });
       if (r.status >= 300 && r.status < 400) {
         const loc = r.headers.get('location');
         try { await r.body?.cancel(); } catch (_) { /* niente */ }
-        if (!loc) return null;
+        if (!loc || hop === 4) return null;
         url = new URL(loc, url);
         continue;
       }
       if (r.status !== 200 || !r.body) { try { await r.body?.cancel(); } catch (_) { /* niente */ } return null; }
-      if (Number(r.headers.get('content-length') || 0) > LOGO_MAX) { try { await r.body.cancel(); } catch (_) { /* niente */ } return null; }
+      if (!cut && Number(r.headers.get('content-length') || 0) > max) { try { await r.body.cancel(); } catch (_) { /* niente */ } return null; }
       const reader = r.body.getReader();
       const parts: Uint8Array[] = [];
       let n = 0;
       for (;;) {
         const x = await reader.read();
         if (x.done) break;
+        if (n + x.value.length > max) {
+          try { await reader.cancel(); } catch (_) { /* niente */ }
+          if (!cut) return null;
+          parts.push(x.value.subarray(0, max - n)); n = max;
+          break;
+        }
         n += x.value.length;
-        if (n > LOGO_MAX) { try { await reader.cancel(); } catch (_) { /* niente */ } return null; }
         parts.push(x.value);
       }
       const body = new Uint8Array(n);
       let o = 0;
       for (const p of parts) { body.set(p, o); o += p.length; }
-      const type = sniff(body);
-      return type ? { body, type } : null;
+      return { body, url, ctype: (r.headers.get('content-type') || '').toLowerCase() };
     }
     return null;
   } catch (_) {
@@ -463,16 +567,176 @@ async function fetchLogo(startUrl: string): Promise<{ body: Uint8Array; type: st
     clearTimeout(timer);
   }
 }
+async function fetchImage(u: string, ms: number): Promise<Img | null> {
+  const got = await fetchCapped(u, LOGO_MAX, 'image/avif,image/webp,image/png,image/jpeg,image/*;q=0.8', Math.min(ms, 6000));
+  if (!got) return null;
+  const type = sniff(got.body);
+  if (!type) return null;
+  if (type === 'image/x-icon') { const p = icoBest(got.body); if (p) return p; }
+  const d = imgSize(got.body, type);
+  return d && d.w > 0 && d.h > 0 && d.w <= 20000 && d.h <= 20000 ? { body: got.body, type, w: d.w, h: d.h } : null;
+}
+
+// la pagina principale del sito: dove sono le icone
+function htmlAttrs(tag: string): Record<string, string> {
+  const out: Record<string, string> = {};
+  const re = /([^\s"'<>\/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g;
+  const body = tag.replace(/^<\s*[a-z]+/i, '').replace(/\/?>$/, '');
+  let m;
+  while ((m = re.exec(body))) {
+    const k = m[1].toLowerCase();
+    if (!(k in out)) out[k] = (m[2] ?? m[3] ?? m[4] ?? '').trim();
+  }
+  return out;
+}
+function unescapeHtml(s: string): string {
+  return s.replace(/&amp;|&#0*38;|&#x0*26;/gi, '&').replace(/&quot;|&#0*34;/gi, '"').replace(/&#0*39;|&apos;/gi, "'").replace(/&#x0*2f;|&#0*47;/gi, '/');
+}
+function biggestSize(sizes: string): number {
+  let best = 0;
+  for (const x of String(sizes || '').toLowerCase().split(/\s+/)) {
+    const m = x.match(/^(\d{1,4})x(\d{1,4})$/);
+    if (m) best = Math.max(best, Math.min(Number(m[1]), Number(m[2])));
+    else if (x === 'any') best = Math.max(best, 512);
+  }
+  return best;
+}
+type Cand = { url: string; score: number };
+function pageCandidates(html: string, page: URL): { cands: Cand[]; manifest: string } {
+  const cands: Cand[] = [];
+  let manifest = '', base = page, logos = 0;
+  const bm = html.match(/<base\s[^>]*href\s*=\s*["']?([^"'\s>]+)/i);
+  if (bm) { try { base = new URL(unescapeHtml(bm[1]), page); } catch (_) { /* resta la pagina */ } }
+  const abs = (u: string): string => {
+    try {
+      const x = new URL(unescapeHtml(u.trim()), base);
+      return (x.protocol === 'http:' || x.protocol === 'https:') && !/\.svgz?$/i.test(x.pathname) ? x.href : '';
+    } catch (_) { return ''; }
+  };
+  const add = (u: string, score: number) => {
+    const a = abs(u);
+    if (!a) return;
+    const had = cands.find((c) => c.url === a);
+    if (had) had.score = Math.max(had.score, score); else cands.push({ url: a, score });
+  };
+  for (const m of html.matchAll(/<(link|meta|img)\b[^>]*>/gi)) {
+    const tag = m[1].toLowerCase(), a = htmlAttrs(m[0]);
+    if (tag === 'link') {
+      const rel = (a.rel || '').toLowerCase().split(/\s+/), href = a.href || '';
+      if (!href) continue;
+      if (rel.includes('manifest')) { if (!manifest) manifest = abs(href); continue; }
+      if ((a.type || '').toLowerCase().includes('svg') || rel.includes('mask-icon')) continue;
+      const sz = biggestSize(a.sizes || '');
+      if (rel.includes('apple-touch-icon') || rel.includes('apple-touch-icon-precomposed')) add(href, 86 + Math.min(sz || 180, 512) / 64);
+      else if (rel.includes('icon')) add(href, sz >= 96 ? 72 + Math.min(sz, 512) / 64 : sz ? 10 + sz / 8 : 30); // (32×32: 14; senza misura: 30)
+      else if (rel.includes('image_src')) add(href, 42);
+    } else if (tag === 'meta') {
+      const key = (a.property || a.name || a.itemprop || '').toLowerCase(), c = a.content || '';
+      if (!c) continue;
+      if (key === 'msapplication-tileimage' || key === 'msapplication-square310x310logo') add(c, 80);
+      else if (key === 'msapplication-square150x150logo') add(c, 74);
+      else if (key === 'og:image' || key === 'og:image:url' || key === 'og:image:secure_url') add(c, 50);
+      else if (key === 'twitter:image' || key === 'twitter:image:src') add(c, 48);
+    } else if (logos < 3) {
+      const src = a.src || a['data-src'] || a['data-lazy-src'] || '';
+      const hint = [a.class, a.id, a.alt, src].join(' ').toLowerCase();
+      if (src && !/^data:/i.test(src) && /logo/.test(hint)) { add(src, 56 - logos); logos++; } // il logo in cima alla pagina (spesso largo)
+    }
+  }
+  return { cands, manifest };
+}
+async function manifestCandidates(u: string, ms: number): Promise<Cand[]> {
+  const got = await fetchCapped(u, MANIFEST_MAX, 'application/manifest+json,application/json;q=0.9,*/*;q=0.5', Math.min(ms, 4000));
+  if (!got) return [];
+  try {
+    const j = JSON.parse(new TextDecoder('utf-8').decode(got.body));
+    const out: Cand[] = [];
+    for (const ic of (Array.isArray(j?.icons) ? j.icons.slice(0, 30) : [])) {
+      const src = String(ic?.src || ''), purpose = String(ic?.purpose || 'any').toLowerCase(), type = String(ic?.type || '').toLowerCase();
+      if (!src || type.includes('svg') || /\.svgz?(?:$|[?#])/i.test(src) || (purpose.includes('monochrome') && !purpose.includes('any'))) continue;
+      let x: URL;
+      try { x = new URL(src, got.url); } catch (_) { continue; }
+      if (x.protocol !== 'http:' && x.protocol !== 'https:') continue;
+      const sz = biggestSize(String(ic?.sizes || ''));
+      out.push({ url: x.href, score: (purpose.includes('maskable') && !purpose.includes('any') ? 76 : 88) + Math.min(sz || 192, 512) / 64 });
+    }
+    return out;
+  } catch (_) { return []; }
+}
+
+// quale tenere: prima le immagini quadrate (o quasi) di almeno 96 px, le più grandi; poi le immagini larghe ma grandi
+// (meglio di un'iconcina sfocata); le iconcine (meno di 64 px) per ultime. Buona = quadrata e almeno 120 px: ci si ferma.
+function aspect(im: Img): number { return Math.max(im.w, im.h) / Math.max(1, Math.min(im.w, im.h)); }
+function rank(im: Img): number {
+  const s = Math.min(im.w, im.h, 1024), a = aspect(im);
+  if (Math.max(im.w, im.h) < 64) return s / 100;
+  if (a <= 1.35) return s >= 96 ? 2000 + s : 500 + s;
+  return a <= 2.4 ? s : s / 2;
+}
+function goodLogo(im: Img): boolean { return Math.min(im.w, im.h) >= 120 && aspect(im) <= 1.35; }
+
+async function findLogo(st: Station): Promise<Img | null> {
+  const end = Date.now() + 11000; // in tutto al massimo 11 secondi (poi resta la migliore trovata)
+  const left = () => end - Date.now();
+  let best: Img | null = null;
+  const take = (im: Img | null): boolean => {
+    if (im && (!best || rank(im) > rank(best))) best = im;
+    return !!(im && goodLogo(im));
+  };
+  // 1) il logo dell'elenco Radio Browser (se è buono, basta questo)
+  if (st.favicon && take(await fetchImage(st.favicon, left()))) return best;
+  // 2) il sito della radio
+  if (st.home && left() > 2000) {
+    const page = await fetchCapped(st.home, PAGE_MAX, 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5', Math.min(left() - 1500, 6000), true);
+    let cands: Cand[] = [];
+    let origin: URL | null = null;
+    try { origin = new URL(st.home); } catch (_) { /* niente */ }
+    if (page) {
+      origin = page.url;
+      const head = page.body.subarray(0, 4);
+      const html = /html|xml/.test(page.ctype) || (head[0] === 0x3c || head[0] === 0xef || head[0] === 0x20 || head[0] === 0x0a || head[0] === 0x0d || head[0] === 0x09)
+        ? new TextDecoder('utf-8').decode(page.body) : '';
+      if (html) {
+        const pc = pageCandidates(html, page.url);
+        cands = pc.cands;
+        if (pc.manifest && left() > 2500) cands = cands.concat(await manifestCandidates(pc.manifest, left() - 2000));
+      }
+    }
+    if (origin) {
+      for (const [path, score] of [['/apple-touch-icon.png', 60], ['/apple-touch-icon-precomposed.png', 58], ['/favicon.ico', 12]] as const) {
+        const u = new URL(path, origin).href;
+        if (!cands.some((c) => c.url === u)) cands.push({ url: u, score });
+      }
+    }
+    cands.sort((a, b) => b.score - a.score);
+    let tries = 0;
+    for (const c of cands) {
+      if (tries >= 6 || left() < 600) break;
+      if (c.url === st.favicon) continue;
+      tries++;
+      if (take(await fetchImage(c.url, left()))) break;
+    }
+  }
+  const b = best as Img | null;
+  return b && Math.max(b.w, b.h) >= 64 ? b : null; // un'iconcina minuscola non serve: il sito disegna le iniziali (come per i loghi sotto i 64 px)
+}
 
 async function logoResponse(id: string): Promise<Response> {
   // niente logo: il telefono non lo richiede per un'ora; Radio Browser non risponde: si riprova la prossima volta
   const none = (keep = true) => new Response(null, { status: 404, headers: { ...CORS, 'Cache-Control': keep ? 'public, max-age=3600' : 'no-store' } });
   let hit = logoCache.get(id);
-  if (!hit || Date.now() - hit.t > (hit.body ? 86400e3 : 3600e3)) {
+  if (!hit || Date.now() - hit.t > (hit.body ? 86400e3 : 6 * 3600e3)) {
     let st: Station | null = null;
     try { st = await rbStation(id); } catch (_) { return none(false); }
-    const got = st && st.favicon ? await fetchLogo(st.favicon) : null;
-    if (hit && hit.body) logoBytes -= hit.body.length;
+    let job = logoBusy.get(id);
+    if (!job) {
+      job = st ? findLogo(st).catch(() => null) : Promise.resolve(null);
+      logoBusy.set(id, job);
+      job.finally(() => logoBusy.delete(id));
+    }
+    const got = await job;
+    const old = logoCache.get(id);
+    if (old && old.body) logoBytes -= old.body.length;
     hit = { body: got ? got.body : null, type: got ? got.type : '', t: Date.now() };
     logoCache.delete(id);
     logoCache.set(id, hit);
@@ -480,8 +744,8 @@ async function logoResponse(id: string): Promise<Response> {
     // al massimo 16 MB di loghi in memoria: si tolgono i più vecchi
     while ((logoBytes > 16_000_000 || logoCache.size > 600) && logoCache.size > 1) {
       const k = logoCache.keys().next().value as string;
-      const old = logoCache.get(k);
-      if (old && old.body) logoBytes -= old.body.length;
+      const gone = logoCache.get(k);
+      if (gone && gone.body) logoBytes -= gone.body.length;
       logoCache.delete(k);
     }
   }
