@@ -92,7 +92,7 @@
   // hai visto live sul sito prima di caricare — questo file parte da una
   // copia salvata in sessione e potrebbe non riflettere bump fatti nel
   // frattempo direttamente su GitHub.
-  var V = "284";
+  var V = "285";
 
   // style.css iniettato qui (non più con un <link> scritto a mano in ogni
   // pagina) così la sua versione segue sempre la stessa V di app.js,
@@ -227,7 +227,7 @@
     if (document.getElementById("luxtifySection") || document.getElementById("legalSection") || document.getElementById("statusSection") || document.getElementById("blogSection")) return; // v263: il blog è aperto a tutti
     document.documentElement.classList.add("lux-cover-wait");
     // l'immagine della copertina parte subito (non su 2G: lì ha la precedenza app.js)
-    if (NET !== "slow" && !/[?&]title=/.test(location.search || "")) { // v252: dal link di un capitolo si va dritti alle pagine (la copertina, di solito, non c'è)
+    if (NET !== "slow" && !/[?&](?:title=|radio(?:[=&]|$))/.test(location.search || "")) { // v252: dal link di un capitolo si va dritti alle pagine (la copertina, di solito, non c'è; v285: e dal link della Radio, alla Radio)
       var w = window.innerWidth, h = window.innerHeight;
       var cinema = w >= 1024 && h >= 560 && w >= h * 1.3; // v244: computer in orizzontale: a tutto schermo
       var tall = !cinema && ((w >= 900 && h >= 680) || w < h * 1.3);
@@ -294,10 +294,7 @@
 
   function replaceSlot(id, html) {
     var slot = document.getElementById(id);
-    if (!slot) {
-      console.error("[loader] slot mancante nella pagina:", id);
-      return;
-    }
+    if (!slot) return; // (v285: una pagina senza questo pezzo, come Luxtify: va bene così; prima un errore rosso)
     slot.outerHTML = html;
   }
   // Etichetta visibile con la versione caricata — angolo in basso a
@@ -345,7 +342,7 @@
     document.body.appendChild(ninjaDiv);
   }
 
-  try {
+  if (document.getElementById("chrome-top-slot") || document.getElementById("chrome-footer-slot") || document.getElementById("chrome-modals-slot")) try { // v285: (Luxtify non li usa: niente da scaricare)
     var [topHtml, footerHtml, modalsHtml] = await Promise.all([
       fetch("chrome-top.html?v=" + V).then(function (r) { return r.text(); }),
       fetch("chrome-footer.html?v=" + V).then(function (r) { return r.text(); }),
