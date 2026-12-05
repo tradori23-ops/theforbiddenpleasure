@@ -21369,7 +21369,10 @@ function luxRadioArrive(){
 }
 // il link da condividere: noxmorningstar.com/radio/?<codice>. La pagina radio/ porta alla radio e, nelle chat (WhatsApp,
 // Telegram, Messaggi…), fa vedere l'anteprima della Radio (non quella della Home)
-function luxRadioShareUrl(s){ return 'https://noxmorningstar.com/radio/' + (s && LUX_RADIO_ID_RE.test(String(s.id || '')) ? '?' + String(s.id).toLowerCase() : ''); }
+// v286: la pagina nella lingua del sito (radio/en/, radio/ar/…; l'italiano: radio/): l'anteprima nelle chat è in quella lingua
+var LUX_RADIO_OG_LANGS = ['en', 'es', 'fr', 'de', 'pt', 'ru', 'zh', 'ja', 'hi', 'bn', 'ar', 'pnb', 'ro'];
+function luxRadioOgBase(){ var l = typeof currentLang === 'string' ? currentLang : ''; return 'https://noxmorningstar.com/radio/' + (LUX_RADIO_OG_LANGS.indexOf(l) !== -1 ? l + '/' : ''); }
+function luxRadioShareUrl(s){ return luxRadioOgBase() + (s && LUX_RADIO_ID_RE.test(String(s.id || '')) ? '?' + String(s.id).toLowerCase() : ''); }
 // condividere: il foglio del telefono; se non c'è, copiare; se nemmeno quello riesce, un foglio con il messaggio e il link da copiare
 function luxRadioShareSend(title, txt, url){
   var sheet = function(){ luxRadioShareSheet(txt, url); };
@@ -21506,7 +21509,7 @@ function luxRadioOpenAnime(){
   if(document.getElementById('luxRadio')){ luxRadioRenderRecent(); luxRadioFetch(true); }
   else openLuxRadio();
 }
-function luxRadioShareAnime(){ luxRadioShareSend(t('radio.g.anime'), t('radio.animeShareTx'), 'https://noxmorningstar.com/radio/anime/'); } // (la pagina radio/anime/: l'anteprima con i fiori di ciliegio)
+function luxRadioShareAnime(){ luxRadioShareSend(t('radio.g.anime'), t('radio.animeShareTx'), luxRadioOgBase() + 'anime/'); } // (la pagina radio/anime/: l'anteprima con i fiori di ciliegio; v286: nella lingua del sito)
 // Luxtify: la riga «Radio · Anime e manga», sotto quella del tuo paese
 function luxRadioHomeAnime(){
   var sec0 = document.getElementById('luxtifyRadioSection');
