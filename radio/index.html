@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0b0607">
+<title>Radio · LUX COMICS &amp; MEDUSA COMICS</title>
+<link rel="canonical" href="https://noxmorningstar.com/?radio">
+<meta http-equiv="refresh" content="0; url=/?radio">
+<script>
+/* v283: noxmorningstar.com/radio porta dritto alla Radio del sito (noxmorningstar.com/?radio).
+   Con il codice di una radio dopo il punto di domanda (noxmorningstar.com/radio/?<codice>) porta a quella radio. */
+(function () {
+  try {
+    var m = /(?:^\?|&)(?:radio=|r=)?([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})(?=&|$)/i.exec(location.search || '');
+    location.replace('/?radio' + (m ? '=' + m[1].toLowerCase() : '') + (location.hash || ''));
+  } catch (e) { location.href = '/?radio'; }
+})();
+</script>
+<style>html,body{margin:0;background:#0b0607;color:#e9dcc0;font:16px/1.5 Georgia,serif}p{margin:0;padding:24px}a{color:#d9b65e}</style>
+</head>
+<body>
+<p><a href="/?radio">Radio · LUX COMICS</a></p>
+</body>
+</html>
