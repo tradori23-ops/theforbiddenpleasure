@@ -19042,6 +19042,7 @@ function luxRadioUi(){
   luxRadioSave();
   luxRadioRtSync(); // v275: collegati quando serve, e si racconta cosa suona
   luxFrSync(); // v281: gli amici in ascolto (cosa suona qui, se l'interruttore è acceso)
+  luxRadioUrl(); // v283: la Radio nell'indirizzo
 }
 // la radio continua mentre giri per la pagina: una barretta in basso, sopra la barra delle sezioni
 function luxRadioPill0(){
@@ -19180,6 +19181,7 @@ function openLuxRadio(){
   luxRadioRtLook(); // v275: la radio suona su un altro dispositivo?
   luxFrPaintRadio(); luxFrLoad(true); // v281: gli amici in ascolto
   luxRadioBridgeUse(); // v282: per chi amministra
+  luxRadioUrl(); // v283
   var x = ov.querySelector('[data-rd-close]');
   if(x) x.focus();
 }
@@ -19857,7 +19859,7 @@ function luxRadioShare0(){
   var song = LR.now ? (LR.nowSong || LR.now) : '';
   var txt = !song ? t('radio.shareRadio').replace('{radio}', s.name)
     : (LR.nowArtist ? t('radio.shareSong').replace('{artist}', LR.nowArtist) : t('radio.shareSong2')).replace('{song}', song).replace('{radio}', s.name);
-  var url = 'https://noxmorningstar.com/';
+  var url = luxRadioDeepUrl(s); // v283: il link di questa radio (prima: la Home)
   var copy = function(){
     var done = function(){ if(typeof luxToast === 'function') luxToast(t('radio.copied')); };
     try { if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt + ' ' + url).then(done, function(){}); return; } } catch(e){}
@@ -20037,6 +20039,7 @@ function luxRadioNpOpen(from){
   LRN.hist = !document.getElementById('chatSection') && !document.getElementById('blogSection');
   if(LRN.hist) try { history.pushState({ luxRadioNp: 1 }, ''); } catch(e){ LRN.hist = false; }
   clearInterval(LRN.sinceT); LRN.sinceT = setInterval(luxRadioNpPaint, 30000); // («in onda da 3 min»)
+  luxRadioUrl(); // v283
   try { luxThemeColor(); } catch(e){}
   var x = el.querySelector('[data-np-close]');
   try { x.focus({ preventScroll: true }); } catch(e){}
@@ -20050,6 +20053,7 @@ function luxRadioNpClose(fromPop, how){
   var done = function(){
     if(el.parentNode) el.remove();
     if(LRN.el === el){ LRN.el = null; LRN.closing = false; }
+    luxRadioUrl(); // v283
     document.documentElement.classList.remove('rd-np-on');
     try { luxThemeColor(); } catch(e){}
     try { if(back && back.focus && back !== document.body && document.contains(back)) back.focus({ preventScroll: true }); } catch(e){}
@@ -20771,6 +20775,7 @@ function luxRadioCloseMenus(){
 function luxRadioInit(){
   if(luxRadioInit.done) return;
   luxRadioInit.done = true;
+  LRV.deep = luxRadioDeepParam(); // v283: (letto subito: l'indirizzo si aggiorna solo dopo averlo seguito)
   // «Radio» nel menu, in «Tu» e a sinistra da computer: si apre qui, senza cambiare pagina
   document.addEventListener('click', function(e){
     var a = e.target && e.target.closest ? e.target.closest('[data-rd-link]') : null;
@@ -20788,6 +20793,7 @@ function luxRadioInit(){
   window.addEventListener('pageshow', function(e){ if(!e.persisted) return; LRV.leaving = false; luxRadioNpClose(true); luxRadioReset(); luxRadioRestore(); });
   // v274: «indietro» del telefono chiude la radio a tutto schermo
   window.addEventListener('popstate', function(){
+    setTimeout(luxRadioUrl, 0); // v283: tornando indietro, l'indirizzo di prima segue la Radio
     if(LRN.skipPop){ LRN.skipPop = false; return; }
     if(LRN.el){ LRN.hist = false; luxRadioNpClose(true); }
   });
@@ -20795,7 +20801,7 @@ function luxRadioInit(){
   luxRadioRtInit(); // v275: la radio da un altro dispositivo
   luxFrInit(); // v281: gli amici in ascolto
   luxMeteoInit(); // v282: il meteo nella Home
-  if(/[?&]radio=1(?:&|$)/.test(window.location.search || '')) setTimeout(openLuxRadio, 0);
+  luxRadioDeepLink(); // v283: «?radio» apre la Radio, «?radio=<codice>» anche quella radio (prima solo «?radio=1»)
 }
 
 /* ============ v281: GLI AMICI IN ASCOLTO ============
@@ -21169,11 +21175,11 @@ function luxRadioHlsPlay(a, id, url, n){
 }
 /* ---- v282: le copertine fatte apposta per alcune radio (file del sito: nitide, e si possono sempre disegnare) ---- */
 var LUX_RADIO_OWN = [
-  { re: /^ radio ?manila(?: |$)/, file: 'radio-cover-manila.jpg' },
-  { re: / torino ?international(?: |$)/, file: 'radio-cover-torino-international.jpg' }
+  { re: / (?:radio ?manill?a|manill?a ?radio)(?![\p{L}\p{N}])/u, file: 'radio-cover-manila.jpg' }, // (v283: anche «DZRM Radio Manila», «Radio Manila™», «Radio Manilla»)
+  { re: / torino ?international(?![\p{L}\p{N}])/u, file: 'radio-cover-torino-international.jpg' }
 ];
 function luxRadioOwnLogo(s){
-  var n = luxRadioWords(s && s.name); // (« radio manila fm»: le parole del nome, anche «Radio-Manila»)
+  var n = luxRadioWords(String((s && s.name) || '').replace(/[\u00ad\u200b-\u200f\u2060\ufeff]/g, '')); // (« radio manila fm»: le parole del nome, anche «Radio-Manila»; v283: senza i caratteri invisibili)
   if(!n.trim()) return '';
   for(var i = 0; i < LUX_RADIO_OWN.length; i++){
     if(!LUX_RADIO_OWN[i].re.test(n)) continue;
@@ -21204,6 +21210,62 @@ function luxRadioBridgeUse(){
     var gb = function(n){ try { return Number(n).toLocaleString(luxRadioLocale(), { maximumFractionDigits: n < 10 ? 2 : 1 }); } catch(e){ return String(Math.round(n * 100) / 100); } };
     luxRadioText(el2.parentNode, '#rdBridgeUse', t('radio.adminBridgeUse').replace('{used}', gb(bytes / 1e9)).replace('{gb}', gb(LR.bridgeGb || 2)));
   }).catch(function(){});
+}
+
+/* ============ v283: LA RADIO NELL'INDIRIZZO ============
+   Con la Radio aperta (la finestra o a tutto schermo) l'indirizzo della pagina dice «?radio» e, con una radio scelta,
+   quale: «?radio=<codice della radio>» (il codice di Radio Browser). Chi lo copia o lo condivide arriva dritto alla Radio,
+   e alla stessa radio: a tutto schermo, pronta (dove il browser non la fa partire da sola, basta toccare ▶). Chiusa la
+   Radio, l'indirizzo torna com'era. Il vecchio «?radio=1» apre la Radio come prima. L'indirizzo si cambia senza
+   ricaricare e senza aggiungere passi alla cronologia (come «?title=» dei capitoli). */
+var LUX_RADIO_ID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+function luxRadioDeepParam(){
+  var q = String(window.location.search || '');
+  try { var sp = new URLSearchParams(q); return sp.has('radio') ? String(sp.get('radio') || '').trim() : null; }
+  catch(e){ var m = /[?&]radio(?:=([^&#]*))?(?=&|#|$)/.exec(q); if(!m) return null; try { return decodeURIComponent(m[1] || '').trim(); } catch(e2){ return ''; } }
+}
+// il link di una radio, da condividere
+function luxRadioDeepUrl(s){ return 'https://noxmorningstar.com/?radio' + (s && LUX_RADIO_ID_RE.test(String(s.id || '')) ? '=' + String(s.id).toLowerCase() : ''); }
+// quello che l'indirizzo deve dire: null (la Radio è chiusa), '' (la Radio), oppure il codice della radio scelta
+function luxRadioUrlParam(){
+  if(!document.getElementById('luxRadio') && !(LRN.el && !LRN.closing)) return null;
+  var s = luxRadioViewSt();
+  return s && LUX_RADIO_ID_RE.test(String(s.id || '')) ? String(s.id).toLowerCase() : '';
+}
+function luxRadioUrl(){
+  if(!LRV.urlOn) return; // (prima si segue il link con cui si è arrivati)
+  try {
+    var want = luxRadioUrlParam(), sp = new URLSearchParams(window.location.search || ''), has = sp.has('radio'), cur = has ? String(sp.get('radio') || '') : null;
+    if(want === null){ if(!has) return; sp.delete('radio'); }
+    else {
+      if(has && (cur === want || (!want && !LUX_RADIO_ID_RE.test(cur)))) return; // (già così; «?radio=1» va bene come «?radio»; il codice si riscrive in minuscolo)
+      sp.set('radio', want);
+    }
+    var q = sp.toString().replace(/(^|&)radio=(?=&|$)/, '$1radio'); // «?radio», senza «=»
+    var u = String(window.location.pathname || '/') + (q ? '?' + q : '') + String(window.location.hash || '');
+    if(typeof luxAppSetUrl === 'function') luxAppSetUrl(u); else history.replaceState(history.state, '', u);
+  } catch(e){}
+}
+// aprendo il sito con il link della Radio
+function luxRadioDeepLink(){
+  var v = LRV.deep;
+  LRV.deep = null;
+  var on = function(){ LRV.urlOn = true; luxRadioUrl(); };
+  if(v === null || v === undefined){ on(); return; }
+  if(!LUX_RADIO_ID_RE.test(v)){ setTimeout(function(){ openLuxRadio(); on(); }, 0); return; } // «?radio» (o «?radio=1»): la Radio
+  var go = function(s){
+    if(!s){ openLuxRadio(); on(); return; } // (la radio non c'è più: la Radio, con le altre)
+    luxRadioIndex([s]);
+    var cur = luxRadioViewSt();
+    if(!(cur && luxRadioSame(cur, s))) luxRadioPick(s); // (se è già quella, cambiando pagina, resta com'è)
+    luxRadioNpOpen();
+    on();
+  };
+  var s0 = luxRadioFind(v) || (LR.st && String(LR.st.id).toLowerCase() === v.toLowerCase() ? LR.st : null);
+  if(s0){ setTimeout(function(){ go(s0); }, 0); return; }
+  luxRadioApi('/json/stations/byuuid/' + encodeURIComponent(v.toLowerCase())).then(function(list){
+    go(Array.isArray(list) && list[0] ? luxRadioClean(list[0]) : null);
+  }).catch(function(){ go(null); });
 }
 
 /* ============ v282: IL METEO (nella Home, in stile fumetto) ============
