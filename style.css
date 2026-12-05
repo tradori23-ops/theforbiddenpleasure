@@ -7519,3 +7519,49 @@ body.theme-light .mt-pop-x:hover{background:rgba(42,29,18,.07);}
   .mt-pop-scrim,.mt-pop.is-out .mt-pop-scrim{animation:none;}
   .mt-badge{transition:none;}
 }
+/* ============ v285: LA RADIO — LA SEZIONE ANIME E MANGA, IL FOGLIO PER COPIARE IL LINK ============
+   «Anime e manga» è il primo dei generi, in rosa ciliegio (sakura): così si trova subito. La sezione ha il suo titolo,
+   con il tasto per condividerne il link. Il foglio «Condividi» si apre quando il telefono non sa condividere né copiare:
+   il messaggio, il link (si seleziona tutto toccandolo) e «Copia il link». */
+.rd-chip-anime{border-color:rgba(244,143,177,0.55);background:linear-gradient(135deg,rgba(244,143,177,0.18),rgba(244,143,177,0.04)),var(--rd-card);}
+.rd-chip-anime:hover{border-color:#f48fb1;}
+.rd-chip-anime[aria-pressed="true"]{background:#f48fb1;border-color:#f48fb1;color:#2a0d18;}
+body.theme-light .rd-chip-anime{border-color:rgba(194,24,91,0.42);background:linear-gradient(135deg,rgba(194,24,91,0.1),rgba(194,24,91,0.02)),var(--rd-card);}
+body.theme-light .rd-chip-anime:hover{border-color:#c2185b;}
+body.theme-light .rd-chip-anime[aria-pressed="true"]{background:#c2185b;border-color:#c2185b;color:#ffffff;}
+/* il titolo della sezione */
+.rd-anime-head{display:flex;align-items:center;gap:12px;margin:4px 2px 6px;padding:14px 12px 14px 16px;border-radius:16px;border:1px solid rgba(244,143,177,0.36);
+  background:radial-gradient(120% 150% at 0% 0%,rgba(244,143,177,0.2),rgba(244,143,177,0) 62%),var(--rd-card);}
+[dir="rtl"] .rd-anime-head{padding:14px 16px 14px 12px;background:radial-gradient(120% 150% at 100% 0%,rgba(244,143,177,0.2),rgba(244,143,177,0) 62%),var(--rd-card);}
+.rd-anime-tx{flex:1;min-width:0;}
+.rd-anime-t{margin:0;font-family:'Cinzel',serif;font-size:19px;font-weight:600;letter-spacing:.03em;line-height:1.2;color:var(--rd-ink);overflow-wrap:anywhere;}
+.rd-anime-sub{margin:4px 0 0;font-size:15.5px;line-height:1.35;color:var(--rd-dim);}
+.rd-anime-share{flex:none;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid var(--rd-line);background:none;color:var(--rd-ink);display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.rd-anime-share:hover{border-color:var(--rd-gold);}
+.rd-anime-share:focus-visible{outline:2px solid var(--rd-goldb);outline-offset:2px;}
+.rd-anime-share .rd-ico{width:20px;height:20px;}
+body.theme-light .rd-anime-head{border-color:rgba(194,24,91,0.28);background:radial-gradient(120% 150% at 0% 0%,rgba(194,24,91,0.1),rgba(194,24,91,0) 62%),var(--rd-card);}
+body.theme-light [dir="rtl"] .rd-anime-head{background:radial-gradient(120% 150% at 100% 0%,rgba(194,24,91,0.1),rgba(194,24,91,0) 62%),var(--rd-card);}
+/* Luxtify: la riga «Radio · Anime e manga» (come quella del tuo paese) */
+#luxtifyAnimeRow .rd-card{width:112px;}
+#luxtifyAnimeRow .rd-card-nm{color:var(--lx-ink,#f0e4cd);}
+#luxtifyAnimeRow .rd-card-st{color:var(--lx-goldb,#e3c273);}
+#luxtifyAnimeRow .rd-card.is-on .rd-logo{border-color:var(--lx-gold,#c9a24d);}
+@media (min-width:900px){ #luxtifyAnimeRow .rd-card{width:auto;} }
+/* il foglio «Condividi» (sopra la Radio e la Radio a tutto schermo) */
+.rd-share{display:flex;flex-direction:column;gap:12px;}
+.rd-share-t{margin:0 48px 0 0;font-family:'Cinzel',serif;font-size:21px;font-weight:600;line-height:1.25;color:var(--parchment);}
+.rd-share-tx{margin:0;font-size:16.5px;line-height:1.45;color:var(--parchment);overflow-wrap:anywhere;}
+.rd-share-l{display:block;}
+.rd-share-url{box-sizing:border-box;width:100%;min-height:48px;margin:0;padding:10px 14px;border-radius:12px;border:1px solid rgba(227,194,115,0.35);background:#0f0809;color:var(--parchment);
+  font:14px/1.4 'Space Mono',monospace;text-align:left;-webkit-user-select:all;user-select:all;}
+.rd-share-url:focus{outline:2px solid #e3c273;outline-offset:1px;}
+.rd-share-copy{min-height:48px;padding:0 20px;border:0;border-radius:24px;background:#c9a24d;color:#150d0e;font:700 16.5px 'Crimson Pro',Georgia,serif;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.rd-share-copy.is-done{background:#6fd3c4;}
+.rd-share-copy:focus-visible{outline:2px solid #e3c273;outline-offset:2px;}
+.rd-share-hint{margin:0;font-size:15px;line-height:1.4;color:var(--parchment-dim);}
+body.theme-light .rd-share-url{background:#ffffff;border-color:rgba(138,106,31,0.4);}
+body.theme-light .rd-share-url:focus{outline-color:#8a6a1f;}
+body.theme-light .rd-share-copy{background:#8a6a1f;color:#ffffff;}
+body.theme-light .rd-share-copy.is-done{background:#1f6f63;}
+body.theme-light .rd-share-copy:focus-visible{outline-color:#6b5015;}

@@ -1385,6 +1385,21 @@ Object.assign(STR.bn, {"meteo.open": "আবহাওয়া খুলুন"}
 Object.assign(STR.ar, {"meteo.open": "افتح الطقس"});
 Object.assign(STR.pnb, {"meteo.open": "موسم کھولو"});
 Object.assign(STR.ro, {"meteo.open": "Deschide vremea"});
+// v285: la Radio: Anime e manga, «Tocca ▶ per ascoltare», il foglio per copiare il link
+Object.assign(STR.it, {"radio.g.anime": "Anime e manga", "radio.animeSub": "Sigle e canzoni degli anime, da tutto il mondo", "radio.animeJpop": "J-pop e Giappone", "radio.animeNone": "Adesso non trovo radio di anime: riprova fra poco.", "radio.animeShareTx": "Le radio di anime e manga: sigle e canzoni da tutto il mondo", "radio.tapListen": "Tocca ▶ per ascoltare", "radio.shareCopy": "Copia il link", "radio.shareCopied": "Copiato!", "radio.shareHint": "Incollalo dove vuoi: in un messaggio, su WhatsApp, su Instagram.", "radio.shareHold": "Se non si copia, tieni premuto sul link e scegli «Copia».", "radio.shareLink": "Il link"});
+Object.assign(STR.en, {"radio.g.anime": "Anime & manga", "radio.animeSub": "Anime theme songs and music, from all over the world", "radio.animeJpop": "J-pop & Japan", "radio.animeNone": "I can’t find any anime stations right now: try again in a moment.", "radio.animeShareTx": "Anime & manga radio: theme songs and music from all over the world", "radio.tapListen": "Tap ▶ to listen", "radio.shareCopy": "Copy link", "radio.shareCopied": "Copied!", "radio.shareHint": "Paste it wherever you like: in a message, on WhatsApp, on Instagram.", "radio.shareHold": "If it doesn’t copy, press and hold the link and choose Copy.", "radio.shareLink": "Link"});
+Object.assign(STR.es, {"radio.g.anime": "Anime y manga", "radio.animeSub": "Openings y canciones de anime, de todo el mundo", "radio.animeJpop": "J-pop y Japón", "radio.animeNone": "Ahora no encuentro radios de anime: inténtalo de nuevo en un rato.", "radio.animeShareTx": "Radios de anime y manga: openings y canciones de todo el mundo", "radio.tapListen": "Toca ▶ para escuchar", "radio.shareCopy": "Copiar el enlace", "radio.shareCopied": "¡Copiado!", "radio.shareHint": "Pégalo donde quieras: en un mensaje, en WhatsApp, en Instagram.", "radio.shareHold": "Si no se copia, mantén pulsado el enlace y elige Copiar.", "radio.shareLink": "El enlace"});
+Object.assign(STR.fr, {"radio.g.anime": "Anime et manga", "radio.animeSub": "Génériques et chansons d’anime, du monde entier", "radio.animeJpop": "J-pop et Japon", "radio.animeNone": "Je ne trouve pas de radios d’anime pour le moment : réessayez dans un instant.", "radio.animeShareTx": "Les radios d’anime et de manga : génériques et chansons du monde entier", "radio.tapListen": "Touchez ▶ pour écouter", "radio.shareCopy": "Copier le lien", "radio.shareCopied": "Copié !", "radio.shareHint": "Collez-le où vous voulez : dans un message, sur WhatsApp, sur Instagram.", "radio.shareHold": "Si la copie ne marche pas, appuyez longuement sur le lien et choisissez Copier.", "radio.shareLink": "Le lien"});
+Object.assign(STR.de, {"radio.g.anime": "Anime & Manga", "radio.animeSub": "Anime-Openings und -Songs aus aller Welt", "radio.animeJpop": "J-Pop & Japan", "radio.animeNone": "Gerade finde ich keine Anime-Sender: Versuch es gleich noch einmal.", "radio.animeShareTx": "Anime- & Manga-Radio: Openings und Songs aus aller Welt", "radio.tapListen": "Tippe auf ▶, um zuzuhören", "radio.shareCopy": "Link kopieren", "radio.shareCopied": "Kopiert!", "radio.shareHint": "Füge ihn ein, wo du willst: in einer Nachricht, bei WhatsApp, bei Instagram.", "radio.shareHold": "Falls das Kopieren nicht klappt, halte den Link gedrückt und wähle „Kopieren“.", "radio.shareLink": "Der Link"});
+Object.assign(STR.pt, {"radio.g.anime": "Anime e mangá", "radio.animeSub": "Aberturas e músicas de anime, do mundo todo", "radio.animeJpop": "J-pop e Japão", "radio.animeNone": "Agora não encontro rádios de anime: tente de novo daqui a pouco.", "radio.animeShareTx": "Rádios de anime e mangá: aberturas e músicas do mundo todo", "radio.tapListen": "Toque em ▶ para ouvir", "radio.shareCopy": "Copiar o link", "radio.shareCopied": "Copiado!", "radio.shareHint": "Cole onde quiser: numa mensagem, no WhatsApp, no Instagram.", "radio.shareHold": "Se não copiar, toque e segure no link e escolha Copiar.", "radio.shareLink": "O link"});
+Object.assign(STR.ru, {"radio.g.anime": "Аниме и манга", "radio.animeSub": "Опенинги и песни из аниме со всего мира", "radio.animeJpop": "J-pop и Япония", "radio.animeNone": "Сейчас не удаётся найти аниме-радио: попробуйте чуть позже.", "radio.animeShareTx": "Аниме-радио: опенинги и песни со всего мира", "radio.tapListen": "Нажмите ▶, чтобы слушать", "radio.shareCopy": "Скопировать ссылку", "radio.shareCopied": "Скопировано!", "radio.shareHint": "Вставьте её куда угодно: в сообщение, в WhatsApp, в Instagram.", "radio.shareHold": "Если не копируется, нажмите на ссылку и удерживайте, затем выберите «Копировать».", "radio.shareLink": "Ссылка"});
+Object.assign(STR.zh, {"radio.g.anime": "动漫", "radio.animeSub": "来自世界各地的动漫主题曲和歌曲", "radio.animeJpop": "J-pop 与日本", "radio.animeNone": "现在找不到动漫电台，请稍后再试。", "radio.animeShareTx": "动漫电台：来自世界各地的主题曲和歌曲", "radio.tapListen": "点按 ▶ 开始收听", "radio.shareCopy": "复制链接", "radio.shareCopied": "已复制！", "radio.shareHint": "可以粘贴到任何地方：消息、WhatsApp、Instagram。", "radio.shareHold": "如果无法复制，请长按链接并选择“复制”。", "radio.shareLink": "链接"});
+Object.assign(STR.ja, {"radio.g.anime": "アニメ・マンガ", "radio.animeSub": "世界中のアニソンとアニメの曲", "radio.animeJpop": "J-POP・日本", "radio.animeNone": "今はアニメのラジオ局が見つかりません。少ししてからもう一度お試しください。", "radio.animeShareTx": "アニメ・マンガのラジオ：世界中のアニソン", "radio.tapListen": "▶ をタップして聴く", "radio.shareCopy": "リンクをコピー", "radio.shareCopied": "コピーしました！", "radio.shareHint": "メッセージ、WhatsApp、Instagram など、好きな場所に貼り付けてください。", "radio.shareHold": "コピーできない場合は、リンクを長押しして「コピー」を選んでください。", "radio.shareLink": "リンク"});
+Object.assign(STR.hi, {"radio.g.anime": "एनीमे और मांगा", "radio.animeSub": "दुनिया भर के एनीमे थीम सॉन्ग और गाने", "radio.animeJpop": "J-pop और जापान", "radio.animeNone": "अभी एनीमे स्टेशन नहीं मिल रहे: थोड़ी देर में फिर कोशिश करें।", "radio.animeShareTx": "एनीमे और मांगा रेडियो: दुनिया भर के थीम सॉन्ग और गाने", "radio.tapListen": "सुनने के लिए ▶ दबाएँ", "radio.shareCopy": "लिंक कॉपी करें", "radio.shareCopied": "कॉपी हो गया!", "radio.shareHint": "जहाँ चाहें पेस्ट करें: किसी मैसेज में, WhatsApp पर, Instagram पर।", "radio.shareHold": "अगर कॉपी न हो, तो लिंक को दबाकर रखें और “कॉपी” चुनें।", "radio.shareLink": "लिंक"});
+Object.assign(STR.bn, {"radio.g.anime": "অ্যানিমে ও মাঙ্গা", "radio.animeSub": "সারা বিশ্বের অ্যানিমের থিম সং ও গান", "radio.animeJpop": "জে-পপ ও জাপান", "radio.animeNone": "এখন অ্যানিমের কোনো স্টেশন পাচ্ছি না: একটু পরে আবার চেষ্টা করুন।", "radio.animeShareTx": "অ্যানিমে ও মাঙ্গার রেডিও: সারা বিশ্বের থিম সং ও গান", "radio.tapListen": "শুনতে ▶ চাপুন", "radio.shareCopy": "লিংক কপি করুন", "radio.shareCopied": "কপি হয়েছে!", "radio.shareHint": "যেখানে খুশি পেস্ট করুন: মেসেজে, WhatsApp-এ, Instagram-এ।", "radio.shareHold": "কপি না হলে লিংকটি চেপে ধরে রাখুন এবং “কপি” বেছে নিন।", "radio.shareLink": "লিংক"});
+Object.assign(STR.ar, {"radio.g.anime": "أنمي ومانغا", "radio.animeSub": "شارات وأغاني الأنمي من كل أنحاء العالم", "radio.animeJpop": "J-pop واليابان", "radio.animeNone": "لا أجد محطات أنمي الآن: حاول مرة أخرى بعد قليل.", "radio.animeShareTx": "إذاعات الأنمي والمانغا: شارات وأغانٍ من كل أنحاء العالم", "radio.tapListen": "اضغط ▶ للاستماع", "radio.shareCopy": "نسخ الرابط", "radio.shareCopied": "تم النسخ!", "radio.shareHint": "الصقه حيث تشاء: في رسالة، على WhatsApp، على Instagram.", "radio.shareHold": "إذا لم يُنسخ، اضغط مطولًا على الرابط واختر «نسخ».", "radio.shareLink": "الرابط"});
+Object.assign(STR.pnb, {"radio.g.anime": "اینیمے تے مانگا", "radio.animeSub": "ساری دنیا دے اینیمے تھیم گانے تے گیت", "radio.animeJpop": "J-pop تے جاپان", "radio.animeNone": "ہُنے اینیمے دے سٹیشن نہیں لبھ رہے: تھوڑی دیر بعد فیر کوشش کرو۔", "radio.animeShareTx": "اینیمے تے مانگا ریڈیو: ساری دنیا دے تھیم گانے", "radio.tapListen": "سنن لئی ▶ دباؤ", "radio.shareCopy": "لنک کاپی کرو", "radio.shareCopied": "کاپی ہو گیا!", "radio.shareHint": "جتھے چاہو پیسٹ کرو: میسج وچ، WhatsApp تے، Instagram تے۔", "radio.shareHold": "جے کاپی نہ ہووے تے لنک نوں دبا کے رکھو تے «کاپی» چنو۔", "radio.shareLink": "لنک"});
+Object.assign(STR.ro, {"radio.g.anime": "Anime și manga", "radio.animeSub": "Generice și melodii din anime, din toată lumea", "radio.animeJpop": "J-pop și Japonia", "radio.animeNone": "Acum nu găsesc radiouri de anime: încearcă din nou puțin mai târziu.", "radio.animeShareTx": "Radiouri de anime și manga: generice și melodii din toată lumea", "radio.tapListen": "Atinge ▶ ca să asculți", "radio.shareCopy": "Copiază linkul", "radio.shareCopied": "Copiat!", "radio.shareHint": "Lipește-l unde vrei: într-un mesaj, pe WhatsApp, pe Instagram.", "radio.shareHold": "Dacă nu se copiază, ține apăsat pe link și alege „Copiază”.", "radio.shareLink": "Linkul"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1486,6 +1501,7 @@ function setLang(lang){
   try { var cm = document.getElementById('cartModal'); if(cm && !cm.classList.contains('hidden')) renderCartModal(); } catch(e){} // v246: il carrello aperto
   try { luxBlogRelang(); } catch(e){} // v263: il blog e «Dal blog» in home
   try { luxMeteoRelang(); } catch(e){} // v282: il meteo (v284: il bollino accanto al logo e la sua finestra)
+  try { luxRadioRelang(); } catch(e){} // v285: la Radio aperta, la barretta, le righe della Radio in Luxtify
 }
 var titleModalRelang = false; // v227: la scheda si rifà per la lingua, non è una nuova apertura
 
@@ -5496,6 +5512,7 @@ function luxSheet(html, mount){
     document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && wrap.classList.contains('open')) closeLuxSheet(); });
   }
   wrap.querySelector('.las-body').innerHTML = html;
+  try { wrap.querySelector('.las-close').setAttribute('aria-label', t('share.close')); } catch(e){} // v285: (prima sempre «Chiudi», in italiano)
   wrap.classList.add('open');
   if(mount) mount(wrap.querySelector('.las-body'));
   setTimeout(function(){ var f = wrap.querySelector('.las-body input, .las-body button'); if(f) f.focus(); }, 60);
@@ -18360,6 +18377,7 @@ function luxRadioFind(id){ return LRV.byId[id] || null; }
 
 function luxRadioFetch(reset){
   if(LRV.q) return luxRadioSearch(LRV.q); // v274: la ricerca è in tutto il mondo (prima il paese scelto)
+  if(LRV.tag === 'anime') return luxRadioAnime(); // v285: anime e manga, da tutto il mondo
   var seq = ++LRV.seq;
   if(reset){ LRV.offset = 0; LRV.list = []; LRV.more = false; }
   LRV.loading = true; LRV.err = false;
@@ -18401,6 +18419,7 @@ function luxRadioAudio(){
     LR.okAt = Date.now();
     LR.state = 'playing';
     LR.auto = false; LR.needTap = false; luxRadioTapOff(); // v273: è ripartita
+    LRV.deepTap = ''; // v285
     luxRadioUi();
     luxRadioMediaMeta();
     luxRadioNowStart(); // v280: «in diretta» (se non è già collegata: di solito lo è già, dalla scelta della radio)
@@ -18460,7 +18479,7 @@ function luxRadioPlayErr(id, err){
       // il telefono vuole un tocco: basta premere ▶ (v273: cambiando pagina, anche al primo tocco sulla pagina)
       clearTimeout(LR.loadTimer);
       LR.state = 'paused';
-      if(LR.auto || (LRR.execId && (LRR.execId === id || LRR.execId === '*'))){ LR.needTap = true; if(!LR.auto) LRV.tapUntil = Math.max(LRV.tapUntil, Date.now() + 10 * 60e3); luxRadioArmTap(); } // (v275: anche se l'ha fatta partire un altro dispositivo)
+      if(LR.auto || (LRV.deepTap && LR.st && LRV.deepTap === LR.st.id) || (LRR.execId && (LRR.execId === id || LRR.execId === '*'))){ LR.needTap = true; if(!LR.auto) LRV.tapUntil = Math.max(LRV.tapUntil, Date.now() + 10 * 60e3); luxRadioArmTap(); } // (v275: anche se l'ha fatta partire un altro dispositivo)
       luxRadioUi();
       return;
     }
@@ -18923,20 +18942,23 @@ function luxRadioRenderList(){
   if(!box) return;
   luxRadioGenresPaint();
   luxRadioWhere();
-  var q = LRV.q, chips = q ? luxRadioCountryChips(q) : '';
+  luxRadioUrl(); // v285: (la sezione Anime e manga ha il suo indirizzo)
+  var q = LRV.q, chips = q ? luxRadioCountryChips(q) : LRV.tag === 'anime' ? luxRadioAnimeHead() : ''; // (v285: la sezione Anime e manga, con il suo titolo)
   if(LRV.err && !LRV.list.length){
     box.innerHTML = chips + '<div class="rd-empty"><p>' + escapeHtml(t('radio.error')) + '</p><button type="button" class="rd-pillbtn" data-rd-retry>' + escapeHtml(t('radio.retry')) + '</button></div>';
     return;
   }
   if(LRV.loading && !LRV.list.length){ box.innerHTML = chips + luxRadioSkeleton(); return; }
   if(!LRV.list.length){
-    if(chips){ box.innerHTML = chips; return; } // (hai scritto il nome di un paese: basta il paese da aprire)
+    if(chips && q){ box.innerHTML = chips; return; } // (hai scritto il nome di un paese: basta il paese da aprire)
+    if(!q && LRV.tag === 'anime'){ box.innerHTML = chips + '<div class="rd-empty"><p>' + escapeHtml(t('radio.animeNone')) + '</p><button type="button" class="rd-pillbtn" data-rd-retry>' + escapeHtml(t('radio.retry')) + '</button></div>'; return; } // v285
     box.innerHTML = '<div class="rd-empty"><p>' + escapeHtml(q ? t('radio.noMatch') : t('radio.none')) + '</p>' +
       (q || LRV.all ? '' : '<button type="button" class="rd-pillbtn" data-rd-world>' + lrIco('globe') + escapeHtml(t('radio.searchAll')) + '</button>') + '</div>';
     return;
   }
   var html = chips;
-  if(q){
+  if(!q && LRV.tag === 'anime') html += luxRadioAnimeRows(); // v285: il paese scelto, il mondo, J-pop
+  else if(q){
     var local = LRV.all ? [] : LRV.list.filter(function(s){ return s.cc === LRV.cc; });
     var world = LRV.all ? LRV.list : LRV.list.filter(function(s){ return s.cc !== LRV.cc; });
     if(local.length) html += '<h3 class="rd-label"><span class="rd-flag" aria-hidden="true">' + luxRadioFlag(LRV.cc) + '</span> ' + escapeHtml(luxRadioCountryName(LRV.cc)) + '</h3><div class="rd-rows">' + local.map(luxRadioRowHtml).join('') + '</div>';
@@ -19146,8 +19168,9 @@ function openLuxRadio(){
   var search = ov.querySelector('#rdSearch');
   search.value = LRV.q;
   ov.addEventListener('click', function(e){
-    var el = e.target.closest('[data-rd-close], [data-rd-id], [data-rd-retry], [data-rd-more], [data-rd-world], [data-rd-tag], [data-rd-cc], [data-rd-toggle], [data-rd-stop], [data-rd-np], [data-rd-dev], [data-dev-here]');
+    var el = e.target.closest('[data-rd-close], [data-rd-id], [data-rd-retry], [data-rd-more], [data-rd-world], [data-rd-tag], [data-rd-cc], [data-rd-toggle], [data-rd-stop], [data-rd-np], [data-rd-dev], [data-dev-here], [data-rd-share-anime]');
     if(!el) return;
+    if(el.hasAttribute('data-rd-share-anime')){ luxRadioShareAnime(); return; } // v285: il link della sezione Anime e manga
     if(el.hasAttribute('data-rd-close')){ closeLuxRadio(); return; }
     if(el.hasAttribute('data-rd-id')){ luxRadioPick(luxRadioFind(el.getAttribute('data-rd-id'))); return; } // (v275: qui, o sul dispositivo che comandi)
     if(el.hasAttribute('data-dev-here')){ luxRadioRtChoose(luxRadioDevId()); return; } // v275: «Ascolta qui»
@@ -19874,13 +19897,7 @@ function luxRadioShare0(){
   var song = LR.now ? (LR.nowSong || LR.now) : '';
   var txt = !song ? t('radio.shareRadio').replace('{radio}', s.name)
     : (LR.nowArtist ? t('radio.shareSong').replace('{artist}', LR.nowArtist) : t('radio.shareSong2')).replace('{song}', song).replace('{radio}', s.name);
-  var url = luxRadioDeepUrl(s); // v283: il link di questa radio (prima: la Home)
-  var copy = function(){
-    var done = function(){ if(typeof luxToast === 'function') luxToast(t('radio.copied')); };
-    try { if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt + ' ' + url).then(done, function(){}); return; } } catch(e){}
-  };
-  if(navigator.share){ navigator.share({ title: s.name, text: txt, url: url }).catch(function(err){ if(!err || err.name !== 'AbortError') copy(); }); return; }
-  copy();
+  luxRadioShareSend(s.name, txt, luxRadioShareUrl(s)); // v285: il link noxmorningstar.com/radio/?<codice> (v283: /?radio=<codice>; prima: la Home)
 }
 
 /* ---- v274: la ricerca in tutto il mondo ----
@@ -19888,7 +19905,8 @@ function luxRadioShare0(){
    Radio Browser, poi messe in ordine: prima chi ha nel nome quello che hai scritto). Prima le radio del paese scelto,
    poi «Nel resto del mondo», con la bandiera. Se scrivi il nome di un paese, compare il paese da aprire. I generi si
    toccano sotto la casella. Accenti e maiuscole non contano. */
-var LUX_RADIO_GENRES = [['pop', 'pop'], ['rock', 'rock'], ['jazz', 'jazz'], ['classical', 'classical'], ['news', 'news'], ['dance', 'dance'],
+var LUX_RADIO_GENRES = [['anime', 'anime'], ['pop', 'pop'], ['rock', 'rock'], // (v285: «anime»: la sezione Anime e manga, vedi luxRadioAnime)
+  ['jazz', 'jazz'], ['classical', 'classical'], ['news', 'news'], ['dance', 'dance'],
   ['80s', '80s'], ['chill', 'chill'], ['hiphop', 'hip'], ['latin', 'latin']];
 function luxRadioGenre(key){ for(var i = 0; i < LUX_RADIO_GENRES.length; i++) if(LUX_RADIO_GENRES[i][0] === key) return LUX_RADIO_GENRES[i]; return null; }
 function luxRadioFold(s){ return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim(); }
@@ -19953,7 +19971,7 @@ function luxRadioGenresPaint(){
   if(!box) return;
   if(!box.firstChild){
     box.innerHTML = [['', t('radio.genreAll')]].concat(LUX_RADIO_GENRES.map(function(g){ return [g[0], t('radio.g.' + g[0])]; })).map(function(g){
-      return '<button type="button" class="rd-chip" data-rd-tag="' + g[0] + '" aria-pressed="false">' + escapeHtml(g[1]) + '</button>';
+      return '<button type="button" class="rd-chip' + (g[0] === 'anime' ? ' rd-chip-anime' : '') + '" data-rd-tag="' + g[0] + '" aria-pressed="false">' + (g[0] === 'anime' ? '<span aria-hidden="true">🌸</span> ' : '') + escapeHtml(g[1]) + '</button>'; // (v285: anime e manga, in evidenza)
     }).join('');
   }
   box.hidden = !!LRV.q;
@@ -20734,7 +20752,7 @@ function luxRadioAsView(fn){
   try { return fn(); } finally { LR = real; }
 }
 function luxRadioViewSt(){ var v = luxRadioRtView(); return v ? v.st : LR.st; }
-function luxRadioTapText(){ return LR.remote ? t('radio.devTap').replace('{dev}', luxRadioDevName(LR.remote.d)) : t('radio.tapResume'); }
+function luxRadioTapText(){ return LR.remote ? t('radio.devTap').replace('{dev}', luxRadioDevName(LR.remote.d)) : LRV.deepTap && LR.st && LRV.deepTap === LR.st.id ? t('radio.tapListen') : t('radio.tapResume'); } // (v285: arrivati dal link: «per ascoltare»)
 function luxRadioRtInit(){
   try {
     var r = JSON.parse(sessionStorage.getItem('lux_radio_rt') || 'null');
@@ -20769,8 +20787,8 @@ function luxRadioHome(){
   var sec = document.getElementById('luxtifyRadioSection'), row = document.getElementById('luxtifyRadioRow');
   if(!sec || !row) return;
   var cc = luxRadioCc();
-  var title = document.getElementById('luxtifyRadioTitle');
-  if(title) title.textContent = t('radio.homeTitle').replace('{country}', luxRadioCountryName(cc));
+  luxRadioHomeTitles(); // (v285: anche la riga Anime e manga)
+  luxRadioHomeAnime(); // v285
   luxRadioApi('/json/stations/search?hidebroken=true&order=clickcount&reverse=true&limit=24&countrycode=' + encodeURIComponent(cc)).then(function(rows){
     var list = luxRadioMerge([], rows).slice(0, 12);
     if(!list.length) return;
@@ -20791,7 +20809,7 @@ function luxRadioHome(){
     row.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true);
   }
   var all = document.getElementById('luxtifyRadioAll');
-  if(all && !all.dataset.rdBound){ all.dataset.rdBound = '1'; all.addEventListener('click', function(){ openLuxRadio(); }); }
+  if(all && !all.dataset.rdBound){ all.dataset.rdBound = '1'; all.addEventListener('click', function(){ if(LRV.tag === 'anime'){ LRV.tag = ''; LRV.list = []; LRV.err = false; } openLuxRadio(); }); } // (v285: «Tutte» del tuo paese: non la sezione Anime e manga)
 }
 function luxRadioCloseMenus(){
   try {
@@ -21259,7 +21277,8 @@ function luxRadioDeepUrl(s){ return 'https://noxmorningstar.com/?radio' + (s && 
 function luxRadioUrlParam(){
   if(!document.getElementById('luxRadio') && !(LRN.el && !LRN.closing)) return null;
   var s = luxRadioViewSt();
-  return s && LUX_RADIO_ID_RE.test(String(s.id || '')) ? String(s.id).toLowerCase() : '';
+  if(s && LUX_RADIO_ID_RE.test(String(s.id || ''))) return String(s.id).toLowerCase();
+  return document.getElementById('luxRadio') && LRV.tag === 'anime' && !LRV.q ? 'anime' : ''; // v285: la sezione Anime e manga
 }
 function luxRadioUrl(){
   if(!LRV.urlOn) return; // (prima si segue il link con cui si è arrivati)
@@ -21267,7 +21286,7 @@ function luxRadioUrl(){
     var want = luxRadioUrlParam(), sp = new URLSearchParams(window.location.search || ''), has = sp.has('radio'), cur = has ? String(sp.get('radio') || '') : null;
     if(want === null){ if(!has) return; sp.delete('radio'); }
     else {
-      if(has && (cur === want || (!want && !LUX_RADIO_ID_RE.test(cur)))) return; // (già così; «?radio=1» va bene come «?radio»; il codice si riscrive in minuscolo)
+      if(has && (cur === want || (!want && cur !== 'anime' && !LUX_RADIO_ID_RE.test(cur)))) return; // (già così; «?radio=1» va bene come «?radio»; il codice si riscrive in minuscolo; v285: «anime» no)
       sp.set('radio', want);
     }
     var q = sp.toString().replace(/(^|&)radio=(?=&|$)/, '$1radio'); // «?radio», senza «=»
@@ -21281,12 +21300,13 @@ function luxRadioDeepLink(){
   LRV.deep = null;
   var on = function(){ LRV.urlOn = true; luxRadioUrl(); };
   if(v === null || v === undefined){ on(); return; }
+  if(String(v).toLowerCase() === 'anime'){ LRV.tag = 'anime'; LRV.q = ''; setTimeout(function(){ openLuxRadio(); on(); }, 0); return; } // v285: «?radio=anime»: la sezione Anime e manga
   if(!LUX_RADIO_ID_RE.test(v)){ setTimeout(function(){ openLuxRadio(); on(); }, 0); return; } // «?radio» (o «?radio=1»): la Radio
   var go = function(s){
     if(!s){ openLuxRadio(); on(); return; } // (la radio non c'è più: la Radio, con le altre)
     luxRadioIndex([s]);
     var cur = luxRadioViewSt();
-    if(!(cur && luxRadioSame(cur, s))) luxRadioPick(s); // (se è già quella, cambiando pagina, resta com'è)
+    if(!(cur && luxRadioSame(cur, s))){ LRV.deepTap = s.id; luxRadioPick(s); } // (se è già quella, cambiando pagina, resta com'è; v285: se il telefono vuole un tocco, «Tocca ▶ per ascoltare»)
     luxRadioNpOpen();
     on();
   };
@@ -21334,6 +21354,216 @@ function luxRadioNpFrom(){
     if(r && r.width && r.bottom > 0 && r.top < window.innerHeight) return home;
   } catch(e){}
   return document.querySelector('#luxRadioPill:not(.is-away) .rd-logo') || null;
+}
+
+/* ============ v285: IL LINK DELLA RADIO DA CONDIVIDERE, E LA SEZIONE ANIME E MANGA ============ */
+// chi arriva dal link di una radio (o della Radio) va dritto alla Radio, senza la copertina del sito, come chi arriva dal
+// link di un capitolo (luxArriveDirectInit). Non da ospite con i 45 minuti finiti, né con l'albo richiuso: lì la copertina
+// resta. (Si chiama all'avvio, prima della copertina: luxPromoInit.)
+function luxRadioArrive(){
+  if(luxRadioDeepParam() === null || navigator.onLine === false) return false;
+  try { if(typeof luxCoverBot === 'function' && luxCoverBot()) return false; } catch(e){}
+  try { if(typeof luxGuestExpired === 'function' && luxGuestExpired()) return false; } catch(e){}
+  try { if(sessionStorage.getItem('lux_cover_lock') === '1') return false; sessionStorage.setItem('lux_cover_ok', '1'); } catch(e){ return false; }
+  return true;
+}
+// il link da condividere: noxmorningstar.com/radio/?<codice>. La pagina radio/ porta alla radio e, nelle chat (WhatsApp,
+// Telegram, Messaggi…), fa vedere l'anteprima della Radio (non quella della Home)
+function luxRadioShareUrl(s){ return 'https://noxmorningstar.com/radio/' + (s && LUX_RADIO_ID_RE.test(String(s.id || '')) ? '?' + String(s.id).toLowerCase() : ''); }
+// condividere: il foglio del telefono; se non c'è, copiare; se nemmeno quello riesce, un foglio con il messaggio e il link da copiare
+function luxRadioShareSend(title, txt, url){
+  var sheet = function(){ luxRadioShareSheet(txt, url); };
+  if(navigator.share){
+    try { navigator.share({ title: title, text: txt, url: url }).catch(function(err){ if(!err || err.name !== 'AbortError') sheet(); }); }
+    catch(e){ sheet(); }
+    return;
+  }
+  try {
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt + ' ' + url).then(function(){ if(typeof luxToast === 'function') luxToast(t('radio.copied')); }, sheet);
+      return;
+    }
+  } catch(e){}
+  sheet();
+}
+function luxRadioShareSheet(txt, url){
+  if(typeof luxSheet !== 'function'){ if(typeof luxToast === 'function') luxToast(url); return; }
+  luxSheet('<div class="rd-share"><h3 class="rd-share-t">' + escapeHtml(t('radio.share')) + '</h3>' +
+    '<p class="rd-share-tx" dir="auto">' + escapeHtml(txt) + '</p>' +
+    '<label class="rd-share-l"><span class="rd-sr">' + escapeHtml(t('radio.shareLink')) + '</span><input type="text" class="rd-share-url" readonly dir="ltr" value="' + escapeHtml(url) + '"></label>' +
+    '<button type="button" class="rd-share-copy">' + escapeHtml(t('radio.shareCopy')) + '</button>' +
+    '<p class="rd-share-hint" role="status">' + escapeHtml(t('radio.shareHint')) + '</p></div>', function(body){
+    var inp = body.querySelector('.rd-share-url'), btn = body.querySelector('.rd-share-copy'), hint = body.querySelector('.rd-share-hint');
+    var sel = function(){ try { inp.select(); inp.setSelectionRange(0, inp.value.length); } catch(e){} };
+    inp.addEventListener('focus', sel);
+    inp.addEventListener('click', sel);
+    btn.addEventListener('click', function(){
+      var done = function(){ btn.textContent = t('radio.shareCopied'); btn.classList.add('is-done'); };
+      var old = function(){ // (senza navigator.clipboard: il modo di prima; se non va, si tiene premuto sul link)
+        try { inp.focus(); } catch(e){}
+        sel();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch(e){}
+        if(ok) done(); else hint.textContent = t('radio.shareHold');
+      };
+      try { if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt + ' ' + url).then(done, old); return; } } catch(e){}
+      old();
+    });
+  });
+}
+/* ---- Anime e manga: le radio di sigle e canzoni degli anime di tutto il mondo (prima quelle del paese scelto), poi le
+   radio di J-pop. Da Radio Browser, per genere («anime», «anison», «vocaloid», «otaku», «cartoni») e per nome («anime»,
+   «anison», «animati»): più richieste insieme, poi messe in ordine (prima le più ascoltate). Niente radio per adulti.
+   Ricordate per 30 minuti in questa scheda. ---- */
+var LUX_RADIO_ANIME_TAGS = [['anime', 100], ['anison', 40], ['vocaloid', 30], ['otaku', 30], ['cartoni', 30]];
+var LUX_RADIO_ANIME_NAMES = [['anime', 40], ['anison', 30], ['animati', 20]];
+var LUX_RADIO_JPOP_TAGS = [['j-pop', 40], ['jpop', 40]];
+var LUX_RADIO_ANIME_RE = /(?:^|[^a-z])(?:anime|animes|anison|anisong|animati|otaku|vocaloid|manga|cartoni|cartoon|cartoons|sigle|seiyuu|touhou|nightcore)(?![a-z])|アニメ|アニソン|动漫|动画|애니/i;
+var LUX_RADIO_ADULT_RE = /hentai|ecchi|porn|xxx|nsfw|erotic|\bsexy?\b|18\+/i;
+// 1: anime e manga (trovata cercando anime, o con anime nel nome o nei generi); 2: J-pop e Giappone; 0: niente (per adulti)
+function luxRadioAnimeKind(r, anime){
+  var tx = String((r && r.name) || '') + ' ' + String((r && r.tags) || '');
+  if(LUX_RADIO_ADULT_RE.test(tx)) return 0;
+  return anime || LUX_RADIO_ANIME_RE.test(tx) ? 1 : 2;
+}
+function luxRadioAnimeRevive(x){
+  var s = luxRadioCleanSaved(x);
+  if(!s) return null;
+  s.clicks = Number(x.clicks) || 0; s.anime = x.anime === 1 ? 1 : 2;
+  return s;
+}
+function luxRadioAnimeLoad(){
+  if(LRV.animeP && Date.now() - (LRV.animeAt || 0) < 30 * 60e3) return LRV.animeP;
+  try {
+    var c = JSON.parse(sessionStorage.getItem('lux_radio_anime') || 'null');
+    if(c && Date.now() - (Number(c.t) || 0) < 30 * 60e3 && Array.isArray(c.list) && c.list.length){
+      var l0 = c.list.map(luxRadioAnimeRevive).filter(Boolean);
+      if(l0.length){ LRV.animeAt = Number(c.t) || Date.now(); return (LRV.animeP = Promise.resolve(l0)); }
+    }
+  } catch(e){}
+  LRV.animeAt = Date.now();
+  var base = '/json/stations/search?hidebroken=true&order=clickcount&reverse=true';
+  var urls = [].concat(LUX_RADIO_ANIME_TAGS.map(function(g){ return base + '&limit=' + g[1] + '&tag=' + encodeURIComponent(g[0]); }),
+    LUX_RADIO_ANIME_NAMES.map(function(g){ return base + '&limit=' + g[1] + '&name=' + encodeURIComponent(g[0]); }),
+    LUX_RADIO_JPOP_TAGS.map(function(g){ return base + '&limit=' + g[1] + '&tag=' + encodeURIComponent(g[0]); }));
+  var nA = LUX_RADIO_ANIME_TAGS.length + LUX_RADIO_ANIME_NAMES.length; // (le prime richieste: anime; le altre: J-pop)
+  var p = Promise.all(urls.map(function(u){ return luxRadioApi(u).then(function(r){ return Array.isArray(r) ? r : []; }, function(){ return null; }); })).then(function(res){
+    if(!res.some(Boolean)) throw new Error('anime: nessun server risponde');
+    var kinds = {}, rows = [];
+    res.forEach(function(x, i){ (x || []).forEach(function(r){
+      var k = luxRadioAnimeKind(r, i < nA), s = k ? luxRadioClean(r) : null;
+      if(!s) return;
+      var key = luxRadioNameKey(s.name);
+      if(!kinds[key] || k < kinds[key]) kinds[key] = k;
+      rows.push(r);
+    }); });
+    var list = luxRadioMerge([], rows);
+    list.forEach(function(s){ s.anime = kinds[luxRadioNameKey(s.name)] === 1 ? 1 : 2; });
+    list.sort(function(a, b){ return a.anime - b.anime || b.clicks - a.clicks; });
+    list = list.slice(0, 80);
+    if(!list.length){ LRV.animeP = null; return list; } // (nessuna: «Riprova» richiede davvero)
+    try { sessionStorage.setItem('lux_radio_anime', JSON.stringify({ t: Date.now(), list: list })); } catch(e){}
+    return list;
+  });
+  LRV.animeP = p.catch(function(err){ LRV.animeP = null; throw err; }); // (non è andata: al prossimo tentativo si richiede)
+  return LRV.animeP;
+}
+// la sezione nella finestra della Radio
+function luxRadioAnime(){
+  var seq = ++LRV.seq;
+  LRV.offset = 0; LRV.more = false; LRV.err = false; LRV.list = []; LRV.loading = true;
+  luxRadioRenderList();
+  return luxRadioAnimeLoad().then(function(list){
+    if(seq !== LRV.seq) return;
+    LRV.loading = false;
+    LRV.list = list.slice();
+    luxRadioIndex(LRV.list);
+    luxRadioRenderList();
+  }, function(){
+    if(seq !== LRV.seq) return;
+    LRV.loading = false; LRV.err = true;
+    luxRadioRenderList();
+  });
+}
+function luxRadioAnimeHead(){
+  return '<div class="rd-anime-head"><div class="rd-anime-tx"><h3 class="rd-anime-t"><span aria-hidden="true">🌸</span> ' + escapeHtml(t('radio.g.anime')) + '</h3>' +
+    '<p class="rd-anime-sub">' + escapeHtml(t('radio.animeSub')) + '</p></div>' +
+    '<button type="button" class="rd-anime-share" data-rd-share-anime aria-label="' + escapeHtml(t('radio.share')) + '" title="' + escapeHtml(t('radio.share')) + '">' + LR_NP.share + '</button></div>';
+}
+function luxRadioAnimeRows(){
+  var cc = LRV.all ? '' : LRV.cc, rows = function(l){ return '<div class="rd-rows">' + l.map(luxRadioRowHtml).join('') + '</div>'; };
+  var a = LRV.list.filter(function(s){ return s.anime === 1; }), j = LRV.list.filter(function(s){ return s.anime !== 1; });
+  var mine = cc ? a.filter(function(s){ return s.cc === cc; }) : [], world = a.filter(function(s){ return mine.indexOf(s) === -1; });
+  return (mine.length ? '<h3 class="rd-label"><span class="rd-flag" aria-hidden="true">' + luxRadioFlag(cc) + '</span> ' + escapeHtml(luxRadioCountryName(cc)) + '</h3>' + rows(mine) : '') +
+    (world.length ? '<h3 class="rd-label">' + lrIco('globe') + ' ' + escapeHtml(mine.length ? t('radio.inWorld') : t('radio.world')) + '</h3>' + rows(world) : '') +
+    (j.length ? '<h3 class="rd-label">' + escapeHtml(t('radio.animeJpop')) + '</h3>' + rows(j) : '');
+}
+// aprire la sezione (dalla riga di Luxtify, «Tutte»)
+function luxRadioOpenAnime(){
+  LRV.q = ''; LRV.tag = 'anime'; LRV.list = []; LRV.err = false;
+  var se = document.getElementById('rdSearch');
+  if(se) se.value = '';
+  if(document.getElementById('luxRadio')){ luxRadioRenderRecent(); luxRadioFetch(true); }
+  else openLuxRadio();
+}
+function luxRadioShareAnime(){ luxRadioShareSend(t('radio.g.anime'), t('radio.animeShareTx'), 'https://noxmorningstar.com/radio/anime/'); } // (la pagina radio/anime/: l'anteprima con i fiori di ciliegio)
+// Luxtify: la riga «Radio · Anime e manga», sotto quella del tuo paese
+function luxRadioHomeAnime(){
+  var sec0 = document.getElementById('luxtifyRadioSection');
+  if(!sec0 || !sec0.parentNode) return;
+  var sec = document.getElementById('luxtifyAnimeSection');
+  if(!sec){
+    sec = document.createElement('div');
+    sec.className = 'luxtify-section hidden';
+    sec.id = 'luxtifyAnimeSection';
+    sec.innerHTML = '<div class="luxtify-section-title rd-home-title"><span id="luxtifyAnimeTitle"></span><button type="button" class="rd-home-all" id="luxtifyAnimeAll"></button></div><div class="luxtify-row" id="luxtifyAnimeRow"></div>';
+    sec0.parentNode.insertBefore(sec, sec0.nextSibling);
+    var row0 = sec.querySelector('#luxtifyAnimeRow');
+    row0.addEventListener('click', function(e){
+      var c = e.target.closest('[data-rd-id]');
+      if(!c) return;
+      var s = luxRadioFind(c.getAttribute('data-rd-id'));
+      if(s) luxRadioPick(s);
+    });
+    row0.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true);
+    sec.querySelector('#luxtifyAnimeAll').addEventListener('click', luxRadioOpenAnime);
+  }
+  luxRadioHomeTitles();
+  luxRadioAnimeLoad().then(function(list){
+    var l = list.slice(0, 12), row = document.getElementById('luxtifyAnimeRow');
+    if(!l.length || !row) return;
+    luxRadioIndex(l);
+    row.innerHTML = l.map(luxRadioCardHtml).join('');
+    sec.classList.remove('hidden');
+    luxRadioPaint();
+  }, function(){});
+}
+function luxRadioHomeTitles(){
+  var t1 = document.getElementById('luxtifyRadioTitle'), t2 = document.getElementById('luxtifyAnimeTitle'), a2 = document.getElementById('luxtifyAnimeAll');
+  if(t1) t1.textContent = t('radio.homeTitle').replace('{country}', luxRadioCountryName(luxRadioCc()));
+  if(t2) t2.textContent = t('radio.homeTitle').replace('{country}', t('radio.g.anime'));
+  if(a2) a2.textContent = t('radio.homeAll');
+}
+// cambiando lingua (setLang): la Radio aperta, la barretta, il riquadro della Home, le righe di Luxtify
+function luxRadioRelang(){
+  var ov = document.getElementById('luxRadio');
+  if(ov){
+    ov.setAttribute('aria-label', t('radio.title'));
+    if(luxIsRtl()) ov.setAttribute('dir', 'rtl'); else ov.removeAttribute('dir');
+    var tt = ov.querySelector('.rd-title span'), se = ov.querySelector('#rdSearch'), x = ov.querySelector('[data-rd-close]'), g = document.getElementById('rdGenres');
+    var cl = ov.querySelector('.rd-country .rd-sr'), dv = ov.querySelector('[data-rd-dev]');
+    if(tt) tt.textContent = t('radio.title');
+    if(cl) cl.textContent = t('radio.country');
+    if(dv){ dv.setAttribute('aria-label', t('radio.devices')); dv.setAttribute('title', t('radio.devices')); }
+    if(se){ se.placeholder = t('radio.searchPh'); var sl = se.parentNode && se.parentNode.querySelector('.rd-sr'); if(sl) sl.textContent = t('radio.searchPh'); }
+    if(x) x.setAttribute('aria-label', t('radio.close'));
+    if(g){ g.innerHTML = ''; g.setAttribute('aria-label', t('radio.genres')); }
+    try { luxRadioFillCountries(); } catch(e){}
+    luxRadioRenderRecent();
+    luxRadioRenderList();
+  }
+  luxRadioHomeTitles();
+  luxRadioUi();
 }
 
 /* ============ v282: IL METEO (nella Home, in stile fumetto) ============
@@ -28845,7 +29075,7 @@ function luxPromoInit(){
   luxPromoAdminDevice();
   var p = null, c = '';
   try { p = new URLSearchParams(window.location.search); c = String(p.get('da') || '').trim().toLowerCase(); } catch(e){ return; }
-  if(p.get('title') || c) luxArrive.viaLink = true;
+  if(p.get('title') || c || (p.has('radio') && luxRadioArrive())) luxArrive.viaLink = true; // (v285: anche dal link della Radio, o di una radio: dritti lì, senza la copertina)
   if(!c) return;
   if(luxPromoOk(c)){ luxLSJ(LUX_PROMO_KEY, { c: c, t: Date.now() }); luxPromoCount('open', c); }
   // il codice sparisce dall'indirizzo (resta il capitolo): ricaricando o ricondividendo l'indirizzo non si conta di nuovo
