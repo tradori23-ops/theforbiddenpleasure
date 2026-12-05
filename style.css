@@ -7252,3 +7252,12 @@ html.rd-np-on,html.rd-np-on body{overflow:hidden;}
    diventa chiaro: in alto un velo più scuro, così «In ascolto da» e il nome della radio si leggono sempre. */
 .rd-np-bg::after{background:linear-gradient(180deg,rgba(11,6,7,0.5) 0%,rgba(11,6,7,0.64) 45%,rgba(11,6,7,0.93) 100%);}
 .rd-np-cap,.rd-np-st,.rd-np-song,.rd-np-artist{text-shadow:0 1px 10px rgba(0,0,0,0.45);}
+/* ============ v280: IL LOGO DELLA RADIO ANCHE QUANDO NON SI PUÒ DISEGNARE ============
+   Quando radio-now non riesce a dare il logo per disegnarlo, si usa quello dell'elenco come immagine semplice: invisibile
+   finché non si è aperto; poi, se è quasi quadrato, riempie il riquadro (come la copertina di un album); se è largo sta
+   intero su bianco; se è piccolo sta al centro. */
+.rd-np-pic>img.rd-ext,.rd-home-sleeve>img.rd-ext{background:#fff;opacity:0;transition:opacity .25s ease;}
+.rd-np-pic>img.rd-ext[data-fit],.rd-home-sleeve>img.rd-ext[data-fit]{opacity:1;}
+.rd-np-pic>img.rd-ext[data-fit="contain"],.rd-home-sleeve>img.rd-ext[data-fit="contain"]{object-fit:contain;padding:8%;box-sizing:border-box;}
+.rd-np-pic>img.rd-ext[data-fit="small"],.rd-home-sleeve>img.rd-ext[data-fit="small"]{object-fit:contain;padding:24%;box-sizing:border-box;}
+@media (prefers-reduced-motion: reduce){.rd-np-pic>img.rd-ext,.rd-home-sleeve>img.rd-ext{transition:none;}}
