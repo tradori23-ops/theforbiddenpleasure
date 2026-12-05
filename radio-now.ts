@@ -1,4 +1,4 @@
-// Edge Function: radio-now  (v280, la Radio)
+// Edge Function: radio-now  (v282, la Radio)
 // Dice che cosa sta suonando adesso una radio: «In onda: Artista — Canzone»,
 // con la copertina del disco quando si trova. La usa il sito solo mentre
 // qualcuno ascolta quella radio (v280: «in diretta», vedi sotto).
@@ -38,6 +38,18 @@
 // Deezer. Il logo: tutte le strade insieme (prima una dopo l'altra), i loghi
 // di TuneIn nella versione grande, e anche il sito che la radio indica nella
 // sua diretta («icy-url»), quando quello dell'elenco è vecchio.
+// v282 · più radio che si sentono: il sito è sicuro (https) e i browser (anche
+// iPad e iPhone) bloccano le radio che trasmettono solo con «http://». Con
+// «&find=1» la funzione cerca un indirizzo sicuro della stessa radio: lo stesso
+// con https, quello a cui rimanda, quello dentro un elenco (.pls, .m3u…), o
+// un'altra scheda della stessa radio nell'elenco Radio Browser; ognuno si prova
+// davvero (deve arrivare dell'audio). Se non c'è, con «&stream=1» c'è il ponte:
+// l'audio della radio passa da qui, in https. Il ponte consuma il traffico del
+// piano Supabase: si conta (tabella radio_bridge_usage, file
+// radio_e_rumeno_v282.sql) e si ferma al limite del mese (RADIO_BRIDGE_GB nei
+// Secrets, 2 GB se non c'è). Ogni collegamento dura al massimo 140 secondi
+// (RADIO_BRIDGE_SECONDS: il limite di Supabase è 150 sul piano gratuito, 400
+// su quelli a pagamento): poi il sito si ricollega da solo.
 // v277 · i titoli più puliti: certe radio mandano anche la canzone dopo
 // («Artista - Canzone - seguirà: Altro - Altra») o una scritta davanti
 // («In onda: …», «Now playing: …»): resta solo la canzone di adesso, e così
@@ -46,7 +58,9 @@
 // Sicurezza: non riceve indirizzi dal sito, solo il codice della radio
 // nell'elenco pubblico Radio Browser (radio-browser.info): l'indirizzo lo
 // prende da lì. Non si collega mai a indirizzi interni o privati; risponde
-// solo con il titolo e la copertina (niente audio) e, per il logo, solo con
+// solo con il titolo e la copertina (niente audio, tranne il ponte della v282:
+// solo per le radio dell'elenco che non hanno un indirizzo sicuro, solo per chi
+// ascolta dal sito, a tempo e fino al limite del mese) e, per il logo, solo con
 // un'immagine vera (PNG, JPEG, GIF, WebP, ICO, AVIF; al massimo 2 MB): non si
 // può usare per altro. Dal sito della radio legge solo l'inizio della pagina
 // principale (al massimo 400 KB) e il suo elenco delle icone (64 KB).
@@ -55,9 +69,14 @@
 // (Edge Functions → Deploy a new function → Via Editor), poi nelle sue
 // impostazioni spegni «Enforce JWT verification» (Verify JWT): la usano
 // anche i visitatori senza account. Nessun secret da aggiungere.
+// v282: per il ponte, una volta, il file radio_e_rumeno_v282.sql nell'editor SQL
+// (la funzione usa la chiave di servizio che Supabase le dà già da sola).
+// Facoltativi, nei Secrets delle Edge Functions: RADIO_BRIDGE_GB (il limite del
+// mese in GB, per esempio 5), RADIO_BRIDGE_SECONDS (380 sui piani a pagamento:
+// meno pause), RADIO_BRIDGE=0 (ponte spento).
 
 const UA = 'LuxComicsRadio/1.1 (+https://noxmorningstar.com)';
-const VERSION = 280; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
+const VERSION = 282; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
 // v279: per i siti delle radio e le icone, come un browser (alcuni siti rifiutano i programmi che non conoscono)
 const WEB_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 LuxComicsRadio/1.2';
 const RB_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi; poi le riserve
@@ -73,7 +92,7 @@ type Now = {
   ok: boolean; title: string; artist: string; song: string; station: string;
   art?: string; artSize?: number; album?: string;
 };
-type Station = { url: string; name: string; favicon: string; home: string; cc: string; t: number };
+type Station = { url: string; name: string; favicon: string; home: string; cc: string; t: number; urls: string[]; hls: boolean }; // (v282: urls = gli indirizzi dell'elenco, hls)
 // v280: il sito che la radio indica nella sua diretta («icy-url»), per cercare il logo anche lì
 const icyCache = new Map<string, { url: string; t: number }>();
 
@@ -118,8 +137,9 @@ async function rbStation(uuid: string): Promise<Station | null> {
       if (!/^https?:\/\//i.test(url)) return null;
       const fav = String(st.favicon || '').trim();
       const home = String(st.homepage || '').trim(); // v277: il sito della radio (per il logo)
+      const urls = Array.from(new Set([url, String(st.url || '').trim()].filter((x) => /^https?:\/\/[^\s"'<>]+$/i.test(x) && x.length <= 600))); // (v282)
       const v: Station = {
-        url,
+        url, urls, hls: Number(st.hls) === 1,
         name: String(st.name || '').trim(),
         favicon: /^https?:\/\/[^\s"'<>]+$/i.test(fav) ? fav : '',
         home: /^https?:\/\/[^\s"'<>]+$/i.test(home) ? home : '',
@@ -250,11 +270,11 @@ async function readMeta(next: () => Promise<Uint8Array | null>, metaint: number)
   return null;
 }
 
-type Head = { status: number; headers: Headers };
+type Head = { status: number; headers: Headers; icy?: boolean }; // (v282: icy = la radio risponde «ICY 200 OK»)
 
 // via fetch (la strada normale, anche https)
-async function viaFetch(url: URL, signal: AbortSignal): Promise<{ head: Head; next: () => Promise<Uint8Array | null>; close: () => void }> {
-  const r = await fetch(url, { headers: { 'Icy-MetaData': '1', 'User-Agent': UA, Accept: '*/*' }, redirect: 'manual', signal });
+async function viaFetch(url: URL, signal: AbortSignal, icy = true): Promise<{ head: Head; next: () => Promise<Uint8Array | null>; close: () => void }> {
+  const r = await fetch(url, { headers: icy ? { 'Icy-MetaData': '1', 'User-Agent': UA, Accept: '*/*' } : { 'User-Agent': UA, Accept: '*/*' }, redirect: 'manual', signal }); // (v282: senza titoli, per il ponte)
   const reader = r.body ? r.body.getReader() : null;
   return {
     head: { status: r.status, headers: r.headers },
@@ -264,7 +284,7 @@ async function viaFetch(url: URL, signal: AbortSignal): Promise<{ head: Head; ne
 }
 
 // via una connessione semplice (per le vecchie radio che rispondono «ICY 200 OK», che fetch non capisce)
-async function viaSocket(url: URL, signal: AbortSignal): Promise<{ head: Head; next: () => Promise<Uint8Array | null>; close: () => void }> {
+async function viaSocket(url: URL, signal: AbortSignal, icy = true): Promise<{ head: Head; next: () => Promise<Uint8Array | null>; close: () => void }> {
   const https = url.protocol === 'https:';
   const port = Number(url.port || (https ? 443 : 80));
   const conn: Deno.Conn = https
@@ -272,7 +292,7 @@ async function viaSocket(url: URL, signal: AbortSignal): Promise<{ head: Head; n
     : await Deno.connect({ hostname: url.hostname, port });
   const close = () => { try { conn.close(); } catch (_) { /* già chiusa */ } };
   signal.addEventListener('abort', close, { once: true });
-  const req = `GET ${url.pathname || '/'}${url.search} HTTP/1.0\r\nHost: ${url.host}\r\nIcy-MetaData: 1\r\nUser-Agent: ${UA}\r\nAccept: */*\r\nConnection: close\r\n\r\n`;
+  const req = `GET ${url.pathname || '/'}${url.search} HTTP/1.0\r\nHost: ${url.host}\r\n${icy ? 'Icy-MetaData: 1\r\n' : ''}User-Agent: ${UA}\r\nAccept: */*\r\nConnection: close\r\n\r\n`;
   await conn.write(new TextEncoder().encode(req));
   const chunk = new Uint8Array(16384);
   const read = async (): Promise<Uint8Array | null> => { const n = await conn.read(chunk); return n === null ? null : chunk.slice(0, n); };
@@ -291,7 +311,7 @@ async function viaSocket(url: URL, signal: AbortSignal): Promise<{ head: Head; n
   for (const l of lines.slice(1)) { const k = l.indexOf(':'); if (k > 0) { try { headers.append(l.slice(0, k).trim(), l.slice(k + 1).trim()); } catch (_) { /* riga strana */ } } }
   let first: Uint8Array | null = head.slice(cut);
   return {
-    head: { status, headers },
+    head: { status, headers, icy: /^ICY/i.test(lines[0]) },
     next: async () => { if (first && first.length) { const f = first; first = null; return f; } first = null; return await read(); },
     close,
   };
@@ -313,15 +333,15 @@ function noteIcy(id: string, raw: string | null, stream: URL) {
   trimMap(icyCache, 2000);
 }
 // collegarsi alla radio, seguendo i rimandi (ognuno ricontrollato)
-async function openStream(startUrl: string, signal: AbortSignal, id = ''): Promise<Conn> {
+async function openStream(startUrl: string, signal: AbortSignal, id = '', icy = true): Promise<Conn> {
   let url = new URL(startUrl);
   for (let hop = 0; hop < 5; hop++) {
     if (url.protocol !== 'http:' && url.protocol !== 'https:') throw new Error('indirizzo non valido');
     if (!(await hostAllowed(url.hostname))) throw new Error('indirizzo non permesso');
     let conn: Conn;
-    try { conn = await viaFetch(url, signal); } catch (e) {
+    try { conn = await viaFetch(url, signal, icy); } catch (e) {
       if (signal.aborted) throw e;
-      conn = await viaSocket(url, signal); // per esempio «ICY 200 OK»
+      conn = await viaSocket(url, signal, icy); // per esempio «ICY 200 OK»
     }
     const { head } = conn;
     if (head.status >= 300 && head.status < 400) {
@@ -995,18 +1015,323 @@ function liveResponse(id: string, st: Station, reqSignal: AbortSignal): Response
     },
   });
 }
+
+// ---------- v282 · trovare come ascoltare una radio solo «http» sul sito sicuro ----------
+// «&find=1» → { ok, url, how, bridge, why }: url = un indirizzo sicuro (https) della stessa radio che manda davvero audio;
+// how = «list» (quello dell'elenco), «https» (lo stesso indirizzo con https), «redirect» (quello a cui rimanda),
+// «playlist» (dentro un elenco .pls/.m3u/.xspf/.asx), «copy» (un'altra scheda della stessa radio, stesso nome e paese).
+// bridge = si può ascoltare con il ponte («&stream=1»); why = perché no («dead»: la radio non manda audio; «budget»: il
+// traffico del mese è finito; «nosql»: manca il file radio_e_rumeno_v282.sql; «off»: ponte spento; «nokey»/«db»: Supabase).
+const FIND_MS = Number(Deno.env.get('RADIO_FIND_MS') || 9000);
+type Found = { ok: boolean; url: string; how: string; src: string; t: number };
+const findCache = new Map<string, Found>();
+const findBusy = new Map<string, Promise<Found>>();
+const PLAYLIST_RE = /\.(pls|m3u|xspf|asx|wax|wvx)(?:[?#]|$)/i;
+const PLAYLIST_TYPE = /(scpls|mpegurl|application\/pls|xspf|x-ms-asf|x-ms-wax|x-ms-wvx|vnd\.ms-asf)/i;
+
+function httpsVariants(u: string): string[] {
+  let x: URL;
+  try { x = new URL(u); } catch (_) { return []; }
+  if (x.protocol === 'https:') return [x.href];
+  if (x.protocol !== 'http:') return [];
+  const out: string[] = [];
+  const a = new URL(x.href); a.protocol = 'https:'; out.push(a.href); // la stessa porta (o la 443, se non c'era)
+  if (x.port && x.port !== '443') { const b = new URL(x.href); b.protocol = 'https:'; b.port = ''; out.push(b.href); } // la porta normale
+  return out;
+}
+function concatBytes(a: Uint8Array, b: Uint8Array): Uint8Array { const c = new Uint8Array(a.length + b.length); c.set(a); c.set(b, a.length); return c; }
+// che cosa arriva: «audio» (MP3, AAC, Ogg, FLAC, MPEG-TS), «hls» (una diretta HLS), «list» (un elenco di indirizzi), «» (altro: una pagina…)
+function streamKind(b: Uint8Array, ctype: string): string {
+  const text = new TextDecoder('latin1').decode(b.subarray(0, 2048)).replace(/^﻿/, '');
+  const t0 = text.trimStart().slice(0, 64).toLowerCase();
+  if (/^#extm3u/.test(t0)) return /#EXT-X-/i.test(text) ? 'hls' : 'list';
+  if (/^\[playlist\]/.test(t0) || /^<\?xml[\s\S]*<(playlist|asx)/i.test(text.slice(0, 600)) || /^<asx/.test(t0)) return 'list';
+  if (/^<!doctype|^<html|^<head|^<body|^\{|^</.test(t0) || /text\/html|application\/json|text\/xml/.test(ctype)) return '';
+  if (PLAYLIST_TYPE.test(ctype)) return 'list';
+  if (b.length >= 3 && b[0] === 0x49 && b[1] === 0x44 && b[2] === 0x33) return 'audio'; // ID3
+  if (b.length >= 4 && b[0] === 0x4f && b[1] === 0x67 && b[2] === 0x67 && b[3] === 0x53) return 'audio'; // OggS
+  if (b.length >= 4 && b[0] === 0x66 && b[1] === 0x4c && b[2] === 0x61 && b[3] === 0x43) return 'audio'; // fLaC
+  if (b.length >= 377 && b[0] === 0x47 && b[188] === 0x47 && b[376] === 0x47) return 'audio'; // MPEG-TS
+  let sync = 0;
+  for (let i = 0; i + 1 < b.length && sync < 3; i++) if (b[i] === 0xff && (b[i + 1] & 0xe0) === 0xe0 && (b[i + 1] & 0x06) !== 0x06) sync++; // MP3 e AAC (ADTS)
+  if (/^(audio\/|application\/ogg)/.test(ctype)) return sync || b.length < 64 ? 'audio' : (/mpeg|aac|ogg|flac|opus/.test(ctype) ? 'audio' : '');
+  if (/^(application\/octet-stream|video\/mp2t)/.test(ctype) || !ctype) return sync >= 3 ? 'audio' : '';
+  return '';
+}
+type Probe = { ok: boolean; url: string; kind: string; icy: boolean; text: string };
+// prova un indirizzo: deve rispondere con dell'audio (o una diretta HLS). Sicuro (https) dall'inizio alla fine, tranne
+// con allowHttp (per sapere dove rimanda un indirizzo http e se il ponte lo può usare). Mai indirizzi interni o privati.
+async function probeStream(u: string, ms: number, allowHttp: boolean): Promise<Probe> {
+  const no: Probe = { ok: false, url: u, kind: '', icy: false, text: '' };
+  if (ms < 400) return no;
+  const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), ms);
+  let url: URL;
+  try { url = new URL(u); } catch (_) { clearTimeout(timer); return no; }
+  try {
+    for (let hop = 0; hop < 5; hop++) {
+      if (!(url.protocol === 'https:' || (allowHttp && url.protocol === 'http:'))) return no;
+      if (url.username || url.password || !(await hostAllowed(url.hostname))) return no;
+      let conn: Conn;
+      try { conn = await viaFetch(url, ctrl.signal, false); } catch (e) {
+        if (ctrl.signal.aborted) return no;
+        conn = await viaSocket(url, ctrl.signal, false);
+      }
+      const { head } = conn;
+      if (head.status >= 300 && head.status < 400) {
+        const loc = head.headers.get('location');
+        conn.close();
+        if (!loc) return no;
+        url = new URL(loc, url);
+        continue;
+      }
+      if (head.status !== 200 && head.status !== 206) { conn.close(); return no; }
+      const ctype = (head.headers.get('content-type') || '').toLowerCase();
+      let buf: Uint8Array = new Uint8Array(0);
+      const want = PLAYLIST_TYPE.test(ctype) || PLAYLIST_RE.test(url.pathname) ? 65536 : 4096;
+      while (buf.length < want) { const c = await conn.next(); if (!c) break; buf = concatBytes(buf, c); }
+      conn.close();
+      const kind = streamKind(buf, ctype);
+      if (!kind) return no;
+      return { ok: kind !== 'list', url: url.href, kind, icy: !!head.icy, text: kind === 'list' ? new TextDecoder().decode(buf.subarray(0, 65536)) : '' };
+    }
+    return no;
+  } catch (_) {
+    return no;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+function playlistUrls(text: string): string[] {
+  const out: string[] = [], re = /(?:^|[\s="'>])(https?:\/\/[^\s"'<>]+)/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text)) && out.length < 12) {
+    const u = m[1].replace(/&amp;/g, '&');
+    if (u.length <= 600 && !out.includes(u)) out.push(u);
+  }
+  return out;
+}
+async function rbGet(path: string): Promise<unknown> {
+  const base = Deno.env.get('RADIO_BROWSER_BASE'); // solo per le prove
+  const hosts = base ? [base] : shuffled(RB_SERVERS.slice(0, 2)).concat(RB_SERVERS.slice(2)).map((s) => `https://${s}.api.radio-browser.info`);
+  for (const host of hosts) {
+    try {
+      const r = await fetch(host + path, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: AbortSignal.timeout(5000) });
+      if (!r.ok) { try { await r.body?.cancel(); } catch (_) { /* niente */ } continue; }
+      return await r.json();
+    } catch (_) { /* il prossimo server */ }
+  }
+  throw new Error('radio-browser non risponde');
+}
+// le altre schede della stessa radio (stesso nome, stesso paese): a volte una ha l'indirizzo sicuro
+async function rbSameName(id: string, st: Station): Promise<string[]> {
+  if (!st.name) return [];
+  try {
+    const rows = await rbGet('/json/stations/search?name=' + encodeURIComponent(st.name) + '&nameExact=true&hidebroken=true&limit=25');
+    const me = fold(st.name), out: string[] = [];
+    for (const r of Array.isArray(rows) ? rows as Record<string, unknown>[] : []) {
+      if (!r || String(r.stationuuid || '').toLowerCase() === id || fold(String(r.name || '')) !== me) continue;
+      if (st.cc && r.countrycode && String(r.countrycode).toUpperCase() !== st.cc) continue;
+      for (const u of [String(r.url_resolved || '').trim(), String(r.url || '').trim()]) if (/^https?:\/\//i.test(u) && !out.includes(u)) out.push(u);
+    }
+    return out.slice(0, 8);
+  } catch (_) { return []; }
+}
+async function findPlayable(id: string, st: Station): Promise<Found> {
+  const t0 = Date.now(), left = () => FIND_MS - (Date.now() - t0);
+  const secure: { u: string; how: string }[] = [], plain: string[] = [];
+  const add = (u: string, how: string) => {
+    if (!/^https?:\/\/[^\s"'<>]+$/i.test(u) || u.length > 600) return;
+    if (/^https:/i.test(u)) { if (!secure.some((x) => x.u === u)) secure.push({ u, how }); return; }
+    if (!plain.includes(u)) plain.push(u);
+    for (const v of httpsVariants(u)) if (!secure.some((x) => x.u === v)) secure.push({ u: v, how: how === 'list' ? 'https' : how });
+  };
+  for (const u of st.urls) add(u, 'list');
+  // gli elenchi (.pls, .m3u…) e le altre schede della stessa radio, insieme
+  await Promise.all([
+    Promise.all(st.urls.filter((u) => PLAYLIST_RE.test(u)).map(async (u) => {
+      const p = await probeStream(u, Math.min(4000, left()), true);
+      if (p.kind === 'list') for (const x of playlistUrls(p.text)) add(x, 'playlist');
+    })),
+    rbSameName(id, st).then((list) => { for (const x of list) add(x, 'copy'); }),
+  ]);
+  const S = secure.slice(0, 10), P = plain.slice(0, 5), ms = Math.max(1500, Math.min(4500, left()));
+  const [rs, rp] = await Promise.all([Promise.all(S.map((c) => probeStream(c.u, ms, false))), Promise.all(P.map((u) => probeStream(u, ms, true)))]);
+  // un elenco dentro un elenco (un indirizzo http che risponde con un .pls): ancora un giro, veloce
+  const more: string[] = [];
+  rp.forEach((p) => { if (p.kind === 'list') for (const x of playlistUrls(p.text)) if (!plain.includes(x) && !secure.some((c) => c.u === x)) more.push(x); });
+  let best: { url: string; how: string } | null = null, src = '';
+  for (let i = 0; i < S.length && !best; i++) if (rs[i].ok && !rs[i].icy) best = { url: rs[i].url, how: S[i].how };
+  for (let i = 0; i < P.length && !best; i++) if (rp[i].ok && !rp[i].icy && /^https:/i.test(rp[i].url)) best = { url: rp[i].url, how: 'redirect' };
+  if (!best && more.length && left() > 1500) {
+    const extra: { u: string; how: string }[] = [];
+    for (const x of more.slice(0, 4)) for (const v of httpsVariants(x)) extra.push({ u: v, how: 'playlist' });
+    const re = await Promise.all(extra.slice(0, 6).map((c) => probeStream(c.u, Math.min(3000, left()), false)));
+    for (let i = 0; i < re.length && !best; i++) if (re[i].ok && !re[i].icy) best = { url: re[i].url, how: 'playlist' };
+    if (!best) { const rm = await Promise.all(more.slice(0, 3).map((u) => probeStream(u, Math.min(3000, left()), true))); rm.forEach((p, i) => { if (!src && p.ok && p.kind === 'audio') src = more[i]; }); }
+  }
+  // per il ponte: la prima che manda audio (prima gli indirizzi http, poi quelli sicuri che il browser non sa aprire)
+  for (let i = 0; i < P.length && !src; i++) if (rp[i].ok && rp[i].kind === 'audio') src = P[i];
+  for (let i = 0; i < S.length && !src; i++) if (rs[i].ok && rs[i].kind === 'audio') src = S[i].u;
+  return { ok: !!best, url: best ? best.url : '', how: best ? best.how : '', src, t: Date.now() };
+}
+async function findCached(id: string, st: Station): Promise<Found> {
+  const hit = findCache.get(id);
+  if (hit && Date.now() - hit.t < (hit.ok || hit.src ? 6 * 3600e3 : 1800e3)) return hit;
+  let job = findBusy.get(id);
+  if (!job) {
+    job = findPlayable(id, st).catch(() => ({ ok: false, url: '', how: '', src: '', t: Date.now() }));
+    findBusy.set(id, job);
+    job.finally(() => findBusy.delete(id));
+  }
+  const f = await job;
+  findCache.delete(id);
+  findCache.set(id, f);
+  trimMap(findCache, 3000);
+  return f;
+}
+
+// ---------- v282 · il ponte: l'audio di una radio solo «http», da qui in https ----------
+// Solo dal sito (l'indirizzo da cui arriva la richiesta: RADIO_BRIDGE_SITES), solo per le radio dell'elenco (l'indirizzo
+// lo prende da Radio Browser, mai dal sito), senza i titoli dentro l'audio, al massimo RADIO_BRIDGE_SECONDS per volta (poi il
+// sito si ricollega da solo), fino al limite del mese (RADIO_BRIDGE_GB). Quanto traffico passa si scrive su Supabase ogni
+// minuto e alla fine (tabella radio_bridge_usage, file radio_e_rumeno_v282.sql).
+const BRIDGE_OFF = Deno.env.get('RADIO_BRIDGE') === '0';
+const BRIDGE_MS = Math.max(5, Math.min(3600, Number(Deno.env.get('RADIO_BRIDGE_SECONDS') || 140))) * 1000;
+const BRIDGE_GB = Math.max(0, Number(Deno.env.get('RADIO_BRIDGE_GB') || 2));
+const BRIDGE_MAX = Math.max(1, Number(Deno.env.get('RADIO_BRIDGE_MAX') || 40)); // collegamenti insieme, per ogni copia della funzione
+const BRIDGE_TELL_MS = Number(Deno.env.get('RADIO_BRIDGE_TELL_MS') || 60000);
+const BRIDGE_CHECK_MS = Number(Deno.env.get('RADIO_BRIDGE_CHECK_MS') || 60000); // ogni quanto si rilegge il traffico del mese
+const BRIDGE_SITES = (Deno.env.get('RADIO_BRIDGE_SITES') || 'noxmorningstar.com,www.noxmorningstar.com,tradori23-ops.github.io')
+  .split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
+let bridgeOpen = 0;
+const bridgeMonth = { month: '', bytes: 0, at: 0, why: 'db', okAt: 0 };
+function monthKey(): string { return new Date().toISOString().slice(0, 7); }
+function dbAuth(): { base: string; headers: Record<string, string> } | null {
+  const base = (Deno.env.get('SUPABASE_URL') || '').replace(/\/+$/, ''), key = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') || '';
+  return base && key ? { base, headers: { apikey: key, Authorization: 'Bearer ' + key } } : null;
+}
+async function bridgeState(): Promise<{ ok: boolean; why: string; bytes: number }> {
+  if (BRIDGE_OFF || BRIDGE_GB <= 0) return { ok: false, why: 'off', bytes: 0 };
+  const m = monthKey();
+  if (bridgeMonth.month !== m || Date.now() - bridgeMonth.at > BRIDGE_CHECK_MS) {
+    const db = dbAuth();
+    if (!db) { bridgeMonth.why = 'nokey'; }
+    else {
+      try {
+        const r = await fetch(`${db.base}/rest/v1/radio_bridge_usage?month=eq.${m}&select=bytes`, { headers: db.headers, signal: AbortSignal.timeout(4000) });
+        if (r.ok) {
+          const rows = await r.json();
+          const b = Array.isArray(rows) && rows[0] ? Number(rows[0].bytes) || 0 : 0;
+          bridgeMonth.bytes = b; // (fra una lettura e l'altra si aggiunge quello che passa da questa copia)
+          bridgeMonth.why = ''; bridgeMonth.okAt = Date.now();
+        } else {
+          try { await r.body?.cancel(); } catch (_) { /* niente */ }
+          bridgeMonth.why = r.status === 404 ? 'nosql' : (Date.now() - bridgeMonth.okAt < 600000 ? '' : 'db'); // (Supabase un attimo giù: si va avanti con l'ultimo conto)
+        }
+      } catch (_) { bridgeMonth.why = Date.now() - bridgeMonth.okAt < 600000 ? '' : 'db'; }
+    }
+    if (bridgeMonth.month !== m && bridgeMonth.why) bridgeMonth.bytes = 0;
+    bridgeMonth.month = m; bridgeMonth.at = Date.now();
+  }
+  if (bridgeMonth.why) return { ok: false, why: bridgeMonth.why, bytes: bridgeMonth.bytes };
+  if (bridgeMonth.bytes >= BRIDGE_GB * 1e9) return { ok: false, why: 'budget', bytes: bridgeMonth.bytes };
+  return { ok: true, why: '', bytes: bridgeMonth.bytes };
+}
+async function bridgeAdd(n: number): Promise<void> {
+  if (!(n > 0)) return;
+  if (bridgeMonth.month === monthKey()) bridgeMonth.bytes += n;
+  const db = dbAuth();
+  if (!db) return;
+  try {
+    const r = await fetch(`${db.base}/rest/v1/rpc/lux_bridge_add`, {
+      method: 'POST', headers: { ...db.headers, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_bytes: Math.round(n) }), signal: AbortSignal.timeout(5000),
+    });
+    try { await r.body?.cancel(); } catch (_) { /* niente */ }
+  } catch (_) { /* la prossima volta */ }
+}
+function bridgeSiteOk(req: Request): boolean {
+  const ref = req.headers.get('referer') || req.headers.get('origin') || '';
+  let h = '';
+  try { h = new URL(ref).hostname.toLowerCase(); } catch (_) { return false; }
+  return BRIDGE_SITES.some((s) => s === h || (s.startsWith('*.') && h.endsWith(s.slice(1))));
+}
+function bridgeType(ct: string | null): string {
+  const t = String(ct || '').split(';')[0].trim().toLowerCase();
+  if (t === 'audio/mp3' || t === 'audio/mpeg3' || t === 'audio/x-mpeg') return 'audio/mpeg';
+  if (/^audio\/(mpeg|aac|aacp|x-aac|ogg|opus|flac|x-flac|mp4|x-m4a|webm|wav|x-wav)$/.test(t) || t === 'application/ogg') return t;
+  return 'audio/mpeg';
+}
+async function findResponse(id: string): Promise<Response> {
+  let st: Station | null = null;
+  try { st = await rbStation(id); } catch (_) { return json({ ok: false, url: '', bridge: false, why: 'rb', bl: BRIDGE_GB }); }
+  if (!st) return json({ ok: false, url: '', bridge: false, why: 'none', bl: BRIDGE_GB });
+  const f = await findCached(id, st);
+  let bridge = false, why = f.src ? '' : 'dead';
+  if (f.src) { const b = await bridgeState(); bridge = b.ok; why = b.why; }
+  return json({ ok: f.ok, url: f.url, how: f.how, bridge, why, bl: BRIDGE_GB });
+}
+async function bridgeResponse(id: string, req: Request): Promise<Response> {
+  const deny = (status: number, why: string) => new Response(JSON.stringify({ ok: false, why, v: VERSION }), {
+    status, headers: { ...CORS, 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Radio-Now': String(VERSION), 'Access-Control-Expose-Headers': 'X-Radio-Now' },
+  });
+  if (!bridgeSiteOk(req)) return deny(403, 'site');
+  const b = await bridgeState();
+  if (!b.ok) return deny(503, b.why);
+  if (bridgeOpen >= BRIDGE_MAX) return deny(503, 'busy');
+  let st: Station | null = null;
+  try { st = await rbStation(id); } catch (_) { return deny(502, 'rb'); }
+  if (!st) return deny(404, 'none');
+  const f = await findCached(id, st);
+  if (!f.src) return deny(404, 'dead');
+  const ctrl = new AbortController();
+  let conn: Conn;
+  try { conn = await openStream(f.src, ctrl.signal, '', false); } catch (_) { findCache.delete(id); return deny(502, 'radio'); }
+  const head = { ...CORS, 'Content-Type': bridgeType(conn.head.headers.get('content-type')), 'Cache-Control': 'no-store, no-transform', 'X-Content-Type-Options': 'nosniff',
+    'X-Radio-Now': String(VERSION), 'X-Radio-Bridge': String(Math.round(BRIDGE_MS / 1000)), 'Access-Control-Expose-Headers': 'X-Radio-Now, X-Radio-Bridge' };
+  if (req.method === 'HEAD') { conn.close(); return new Response(null, { headers: head }); }
+  bridgeOpen++;
+  let sent = 0, told = 0, done = false;
+  const tell = () => { const d = sent - told; told = sent; return bridgeAdd(d); };
+  const stopT = setTimeout(() => finish(), BRIDGE_MS);
+  const tellT = setInterval(() => { tell(); }, BRIDGE_TELL_MS);
+  function finish() {
+    if (done) return;
+    done = true;
+    clearTimeout(stopT); clearInterval(tellT);
+    bridgeOpen--;
+    try { ctrl.abort(); } catch (_) { /* già */ }
+    conn.close();
+    tell();
+  }
+  req.signal.addEventListener('abort', finish, { once: true }); // chi ascoltava se n'è andato: ci si stacca anche dalla radio
+  const body = new ReadableStream<Uint8Array>({
+    async pull(c) {
+      if (done) { try { c.close(); } catch (_) { /* già chiuso */ } return; }
+      let x: Uint8Array | null = null;
+      try { x = await conn.next(); } catch (_) { x = null; }
+      if (!x || done) { finish(); try { c.close(); } catch (_) { /* già chiuso */ } return; }
+      sent += x.length;
+      c.enqueue(x);
+    },
+    cancel() { finish(); },
+  });
+  return new Response(body, { headers: head });
+}
 // v280: nessun errore «in sospeso» deve fermare la funzione (per esempio chiudendo una diretta già interrotta)
 globalThis.addEventListener('unhandledrejection', (e) => { e.preventDefault(); });
 
 Deno.serve(async (req: Request) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: CORS });
-  if (req.method !== 'GET' && req.method !== 'POST') return json({ ok: false, error: 'usa GET' }, 405);
+  if (req.method !== 'GET' && req.method !== 'POST' && req.method !== 'HEAD') return json({ ok: false, error: 'usa GET' }, 405);
   const sp = new URL(req.url).searchParams;
+  if (sp.get('info') === '1') return json({ ok: true, bl: BRIDGE_GB, bridge: !BRIDGE_OFF && BRIDGE_GB > 0, s: Math.round(BRIDGE_MS / 1000) }); // v282: com'è il ponte (per chi amministra)
   let id = sp.get('id') || '';
   if (!id && req.method === 'POST') { try { id = String((await req.json()).id || ''); } catch (_) { /* niente corpo */ } }
   id = id.trim().toLowerCase();
   if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(id)) return json({ ok: false, error: 'codice della radio non valido' }, 400);
   if (sp.get('logo') === '1') return await logoResponse(id); // v273: il logo della radio
+  if (sp.get('find') === '1') return await findResponse(id); // v282: l'indirizzo sicuro della radio
+  if (sp.get('stream') === '1') return await bridgeResponse(id, req); // v282: il ponte
 
   if (sp.get('live') === '1') { // v280: in diretta
     try {

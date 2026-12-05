@@ -28,7 +28,7 @@
   // v236: alla prima visita la lingua del telefono o del computer, se il sito la parla
   // (prima si partiva sempre in italiano, anche chi non lo legge). Chi ha già scelto
   // una lingua la ritrova com'era; i motori di ricerca continuano a vedere l'italiano.
-  // Se nessuna lingua del dispositivo è tra le 13 del sito: inglese.
+  // Se nessuna lingua del dispositivo è tra le 14 del sito: inglese. (v282: anche il rumeno)
   (function luxDetectLang() {
     try {
       if (localStorage.getItem("lux_lang")) return;
@@ -41,7 +41,8 @@
         known = true;
         var base = tag.split(/[-_]/)[0], code = null;
         if (base === "pnb" || (base === "pa" && /arab|-pk/.test(tag))) code = "pnb"; // il panjabi del sito è quello del Pakistan
-        else if (/^(it|en|es|fr|de|pt|ru|zh|ja|hi|bn|ar)$/.test(base)) code = base;
+        else if (base === "mo") code = "ro"; // v282: il «moldavo» è il rumeno
+        else if (/^(it|en|es|fr|de|pt|ro|ru|zh|ja|hi|bn|ar)$/.test(base)) code = base;
         if (code) {
           if (code !== "it") localStorage.setItem("lux_lang", code);
           return;
@@ -91,7 +92,7 @@
   // hai visto live sul sito prima di caricare — questo file parte da una
   // copia salvata in sessione e potrebbe non riflettere bump fatti nel
   // frattempo direttamente su GitHub.
-  var V = "281";
+  var V = "282";
 
   // style.css iniettato qui (non più con un <link> scritto a mano in ogni
   // pagina) così la sua versione segue sempre la stessa V di app.js,
@@ -388,7 +389,7 @@
   // app.js parte lo stesso in italiano.
   var luxLang = null;
   try { luxLang = localStorage.getItem("lux_lang"); } catch (e) {}
-  if (luxLang && /^(en|es|fr|de|pt|ru|zh|ja|hi|bn|ar|pnb)$/.test(luxLang)) {
+  if (luxLang && /^(en|es|fr|de|pt|ro|ru|zh|ja|hi|bn|ar|pnb)$/.test(luxLang)) {
     var ls = document.createElement("script");
     ls.src = "lang-" + luxLang + ".js?v=" + V;
     ls.async = false;
