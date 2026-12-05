@@ -1341,6 +1341,20 @@ Object.assign(STR.hi, {"radio.adminOld": "केवल एडमिन के �
 Object.assign(STR.bn, {"radio.adminOld": "শুধু অ্যাডমিনের জন্য: Supabase-এ radio-now ফাংশনটি পুরোনো সংস্করণ, তাই অনেক রেডিওর লোগো দেখা যাচ্ছে না। radio-now.ts ফাইল দিয়ে এটি আবার প্রকাশ করুন (README দেখুন)।"});
 Object.assign(STR.ar, {"radio.adminOld": "للمشرفين فقط: الدالة radio-now على Supabase إصدار قديم، لذلك تغيب شعارات كثير من الإذاعات. انشرها من جديد بالملف radio-now.ts (راجع ملف التعليمات)."});
 Object.assign(STR.pnb, {"radio.adminOld": "صرف ایڈمن لئی: Supabase اتے radio-now فنکشن پرانا ورژن اے، ایس لئی کئی ریڈیو اسٹیشناں دے لوگو نئیں دسدے۔ radio-now.ts فائل نال ایہنوں فیر شائع کرو (README ویکھو)۔"});
+// v281: gli amici in ascolto
+Object.assign(STR.it, {"fr.title": "Gli amici in ascolto", "fr.npTitle": "Amici in ascolto", "fr.homeTitle": "I tuoi amici ascoltano", "fr.share": "Mostra ai miei amici cosa ascolto", "fr.shareMe": "Mostra anche tu ai tuoi amici cosa ascolti", "fr.shareHint": "Lo vedono solo i tuoi amici. Puoi spegnerlo quando vuoi.", "fr.shareOn": "Ora i tuoi amici vedono cosa ascolti.", "fr.shareOff": "I tuoi amici non vedono più cosa ascolti.", "fr.none": "Nessun amico sta ascoltando adesso.", "fr.now": "adesso", "fr.ago": "{n} min fa", "fr.someone": "Un amico", "fr.listenTo": "{name} sta ascoltando {what}: ascolta anche tu", "fr.goneSong": "Questa canzone non è più disponibile.", "fr.goneRadio": "Questa radio non si può ascoltare da qui.", "fr.err": "Non è stato possibile salvare la scelta. Riprova.", "fr.adminNoTable": "Solo per chi amministra: su Supabase manca la tabella degli amici in ascolto. Incolla il file amici_in_ascolto_v281.sql nell’editor SQL (vedi LEGGIMI)."});
+Object.assign(STR.en, {"fr.title": "Friends listening", "fr.npTitle": "Friends listening", "fr.homeTitle": "Your friends are listening", "fr.share": "Show my friends what I’m listening to", "fr.shareMe": "Show your friends what you’re listening to, too", "fr.shareHint": "Only your friends can see it. You can turn it off anytime.", "fr.shareOn": "Your friends can now see what you’re listening to.", "fr.shareOff": "Your friends can no longer see what you’re listening to.", "fr.none": "No friends are listening right now.", "fr.now": "now", "fr.ago": "{n} min ago", "fr.someone": "A friend", "fr.listenTo": "{name} is listening to {what}: listen too", "fr.goneSong": "This song is no longer available.", "fr.goneRadio": "This station can’t be played here.", "fr.err": "Couldn’t save your choice. Please try again.", "fr.adminNoTable": "Admins only: the friends-listening table is missing on Supabase. Paste the file amici_in_ascolto_v281.sql into the SQL editor (see LEGGIMI)."});
+Object.assign(STR.es, {"fr.title": "Amigos escuchando", "fr.npTitle": "Amigos escuchando", "fr.homeTitle": "Tus amigos están escuchando", "fr.share": "Mostrar a mis amigos lo que escucho", "fr.shareMe": "Muestra tú también a tus amigos lo que escuchas", "fr.shareHint": "Solo lo ven tus amigos. Puedes desactivarlo cuando quieras.", "fr.shareOn": "Ahora tus amigos ven lo que escuchas.", "fr.shareOff": "Tus amigos ya no ven lo que escuchas.", "fr.none": "Ningún amigo está escuchando ahora.", "fr.now": "ahora", "fr.ago": "hace {n} min", "fr.someone": "Un amigo", "fr.listenTo": "{name} está escuchando {what}: escucha tú también", "fr.goneSong": "Esta canción ya no está disponible.", "fr.goneRadio": "Esta radio no se puede escuchar desde aquí.", "fr.err": "No se pudo guardar tu elección. Inténtalo de nuevo.", "fr.adminNoTable": "Solo para administradores: en Supabase falta la tabla de amigos escuchando. Pega el archivo amici_in_ascolto_v281.sql en el editor SQL (ver LEGGIMI)."});
+Object.assign(STR.fr, {"fr.title": "Amis à l’écoute", "fr.npTitle": "Amis à l’écoute", "fr.homeTitle": "Vos amis écoutent", "fr.share": "Montrer à mes amis ce que j’écoute", "fr.shareMe": "Montrez vous aussi à vos amis ce que vous écoutez", "fr.shareHint": "Seuls vos amis le voient. Vous pouvez le désactiver quand vous voulez.", "fr.shareOn": "Vos amis voient maintenant ce que vous écoutez.", "fr.shareOff": "Vos amis ne voient plus ce que vous écoutez.", "fr.none": "Aucun ami n’écoute en ce moment.", "fr.now": "maintenant", "fr.ago": "il y a {n} min", "fr.someone": "Un ami", "fr.listenTo": "{name} écoute {what} : écoutez aussi", "fr.goneSong": "Cette chanson n’est plus disponible.", "fr.goneRadio": "Cette radio ne peut pas être écoutée ici.", "fr.err": "Impossible d’enregistrer votre choix. Réessayez.", "fr.adminNoTable": "Administrateurs uniquement : la table des amis à l’écoute manque sur Supabase. Collez le fichier amici_in_ascolto_v281.sql dans l’éditeur SQL (voir LEGGIMI)."});
+Object.assign(STR.de, {"fr.title": "Freunde hören gerade", "fr.npTitle": "Freunde hören gerade", "fr.homeTitle": "Deine Freunde hören gerade", "fr.share": "Meinen Freunden zeigen, was ich höre", "fr.shareMe": "Zeig auch du deinen Freunden, was du hörst", "fr.shareHint": "Nur deine Freunde sehen es. Du kannst es jederzeit ausschalten.", "fr.shareOn": "Deine Freunde sehen jetzt, was du hörst.", "fr.shareOff": "Deine Freunde sehen nicht mehr, was du hörst.", "fr.none": "Gerade hört keiner deiner Freunde.", "fr.now": "jetzt", "fr.ago": "vor {n} Min.", "fr.someone": "Ein Freund", "fr.listenTo": "{name} hört {what}: hör mit", "fr.goneSong": "Dieser Song ist nicht mehr verfügbar.", "fr.goneRadio": "Dieser Sender kann hier nicht abgespielt werden.", "fr.err": "Deine Auswahl konnte nicht gespeichert werden. Bitte versuche es erneut.", "fr.adminNoTable": "Nur für Admins: Auf Supabase fehlt die Tabelle für „Freunde hören gerade“. Füge die Datei amici_in_ascolto_v281.sql im SQL-Editor ein (siehe LEGGIMI)."});
+Object.assign(STR.pt, {"fr.title": "Amigos ouvindo", "fr.npTitle": "Amigos ouvindo", "fr.homeTitle": "Seus amigos estão ouvindo", "fr.share": "Mostrar aos meus amigos o que estou ouvindo", "fr.shareMe": "Mostre também aos seus amigos o que você ouve", "fr.shareHint": "Só seus amigos veem. Você pode desligar quando quiser.", "fr.shareOn": "Agora seus amigos veem o que você ouve.", "fr.shareOff": "Seus amigos não veem mais o que você ouve.", "fr.none": "Nenhum amigo está ouvindo agora.", "fr.now": "agora", "fr.ago": "há {n} min", "fr.someone": "Um amigo", "fr.listenTo": "{name} está ouvindo {what}: ouça também", "fr.goneSong": "Esta música não está mais disponível.", "fr.goneRadio": "Esta rádio não pode ser ouvida aqui.", "fr.err": "Não foi possível salvar sua escolha. Tente de novo.", "fr.adminNoTable": "Só para administradores: no Supabase falta a tabela de amigos ouvindo. Cole o arquivo amici_in_ascolto_v281.sql no editor SQL (veja LEGGIMI)."});
+Object.assign(STR.ru, {"fr.title": "Друзья слушают", "fr.npTitle": "Друзья слушают", "fr.homeTitle": "Ваши друзья слушают", "fr.share": "Показывать друзьям, что я слушаю", "fr.shareMe": "Покажите и вы друзьям, что слушаете", "fr.shareHint": "Это видят только ваши друзья. Можно выключить в любой момент.", "fr.shareOn": "Теперь друзья видят, что вы слушаете.", "fr.shareOff": "Друзья больше не видят, что вы слушаете.", "fr.none": "Сейчас никто из друзей не слушает.", "fr.now": "сейчас", "fr.ago": "{n} мин назад", "fr.someone": "Друг", "fr.listenTo": "{name} слушает {what}: послушайте тоже", "fr.goneSong": "Эта песня больше недоступна.", "fr.goneRadio": "Эту радиостанцию нельзя слушать здесь.", "fr.err": "Не удалось сохранить выбор. Попробуйте ещё раз.", "fr.adminNoTable": "Только для администраторов: в Supabase нет таблицы «друзья слушают». Вставьте файл amici_in_ascolto_v281.sql в SQL-редактор (см. LEGGIMI)."});
+Object.assign(STR.zh, {"fr.title": "好友正在听", "fr.npTitle": "好友正在听", "fr.homeTitle": "你的好友正在听", "fr.share": "让好友看到我在听什么", "fr.shareMe": "你也让好友看到你在听什么吧", "fr.shareHint": "只有你的好友能看到。你可以随时关闭。", "fr.shareOn": "现在你的好友能看到你在听什么了。", "fr.shareOff": "你的好友不再能看到你在听什么。", "fr.none": "现在没有好友在听。", "fr.now": "现在", "fr.ago": "{n} 分钟前", "fr.someone": "一位好友", "fr.listenTo": "{name} 正在听 {what}：一起听", "fr.goneSong": "这首歌已不再提供。", "fr.goneRadio": "这个电台无法在这里收听。", "fr.err": "无法保存你的选择，请重试。", "fr.adminNoTable": "仅限管理员：Supabase 上缺少“好友正在听”的数据表。请将文件 amici_in_ascolto_v281.sql 粘贴到 SQL 编辑器中（见 LEGGIMI）。"});
+Object.assign(STR.ja, {"fr.title": "友だちが聴いているもの", "fr.npTitle": "友だちが聴いているもの", "fr.homeTitle": "友だちが聴いています", "fr.share": "聴いているものを友だちに表示する", "fr.shareMe": "あなたも聴いているものを友だちに表示しましょう", "fr.shareHint": "見られるのは友だちだけです。いつでもオフにできます。", "fr.shareOn": "聴いているものが友だちに表示されるようになりました。", "fr.shareOff": "聴いているものは友だちに表示されなくなりました。", "fr.none": "今聴いている友だちはいません。", "fr.now": "今", "fr.ago": "{n}分前", "fr.someone": "友だち", "fr.listenTo": "{name}さんが{what}を聴いています：一緒に聴く", "fr.goneSong": "この曲はもう利用できません。", "fr.goneRadio": "このラジオはここでは聴けません。", "fr.err": "選択を保存できませんでした。もう一度お試しください。", "fr.adminNoTable": "管理者のみ：Supabaseに「友だちが聴いているもの」のテーブルがありません。ファイル amici_in_ascolto_v281.sql をSQLエディタに貼り付けてください（LEGGIMI参照）。"});
+Object.assign(STR.hi, {"fr.title": "दोस्त सुन रहे हैं", "fr.npTitle": "दोस्त सुन रहे हैं", "fr.homeTitle": "आपके दोस्त सुन रहे हैं", "fr.share": "मैं जो सुनूँ, वह मेरे दोस्तों को दिखे", "fr.shareMe": "आप जो सुनें, वह आपके दोस्तों को भी दिखे", "fr.shareHint": "इसे सिर्फ़ आपके दोस्त देख सकते हैं। आप इसे कभी भी बंद कर सकते हैं।", "fr.shareOn": "अब आपके दोस्त देख सकते हैं कि आप क्या सुनते हैं।", "fr.shareOff": "अब आपके दोस्त नहीं देख सकते कि आप क्या सुनते हैं।", "fr.none": "अभी कोई दोस्त नहीं सुन रहा।", "fr.now": "अभी", "fr.ago": "{n} मिनट पहले", "fr.someone": "एक दोस्त", "fr.listenTo": "{name} {what} सुन रहे हैं: आप भी सुनें", "fr.goneSong": "यह गाना अब उपलब्ध नहीं है।", "fr.goneRadio": "यह रेडियो यहाँ से नहीं सुना जा सकता।", "fr.err": "आपकी पसंद सेव नहीं हो सकी। फिर से कोशिश करें।", "fr.adminNoTable": "सिर्फ़ एडमिन के लिए: Supabase पर “दोस्त सुन रहे हैं” वाली टेबल नहीं है। फ़ाइल amici_in_ascolto_v281.sql को SQL एडिटर में चिपकाएँ (LEGGIMI देखें)।"});
+Object.assign(STR.bn, {"fr.title": "বন্ধুরা শুনছে", "fr.npTitle": "বন্ধুরা শুনছে", "fr.homeTitle": "আপনার বন্ধুরা শুনছে", "fr.share": "আমি কী শুনছি তা আমার বন্ধুদের দেখান", "fr.shareMe": "আপনিও বন্ধুদের দেখান আপনি কী শুনছেন", "fr.shareHint": "শুধু আপনার বন্ধুরা এটি দেখতে পায়। যেকোনো সময় বন্ধ করতে পারেন।", "fr.shareOn": "এখন আপনার বন্ধুরা দেখতে পায় আপনি কী শুনছেন।", "fr.shareOff": "আপনার বন্ধুরা আর দেখতে পায় না আপনি কী শুনছেন।", "fr.none": "এখন কোনো বন্ধু শুনছে না।", "fr.now": "এখন", "fr.ago": "{n} মিনিট আগে", "fr.someone": "একজন বন্ধু", "fr.listenTo": "{name} {what} শুনছে: আপনিও শুনুন", "fr.goneSong": "এই গানটি আর পাওয়া যাচ্ছে না।", "fr.goneRadio": "এই রেডিও এখান থেকে শোনা যায় না।", "fr.err": "আপনার পছন্দ সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।", "fr.adminNoTable": "শুধু অ্যাডমিনদের জন্য: Supabase-এ “বন্ধুরা শুনছে”-এর টেবিল নেই। amici_in_ascolto_v281.sql ফাইলটি SQL এডিটরে পেস্ট করুন (LEGGIMI দেখুন)।"});
+Object.assign(STR.ar, {"fr.title": "الأصدقاء يستمعون", "fr.npTitle": "الأصدقاء يستمعون", "fr.homeTitle": "أصدقاؤك يستمعون", "fr.share": "إظهار ما أستمع إليه لأصدقائي", "fr.shareMe": "إظهار ما تستمع إليه لأصدقائك أيضًا", "fr.shareHint": "لا يراه إلا أصدقاؤك. يمكنك إيقافه في أي وقت.", "fr.shareOn": "أصبح أصدقاؤك يرون ما تستمع إليه.", "fr.shareOff": "لم يعد أصدقاؤك يرون ما تستمع إليه.", "fr.none": "لا يوجد أصدقاء يستمعون الآن.", "fr.now": "الآن", "fr.ago": "منذ {n} د", "fr.someone": "صديق", "fr.listenTo": "{name} يستمع إلى {what}: استمع أنت أيضًا", "fr.goneSong": "هذه الأغنية لم تعد متاحة.", "fr.goneRadio": "لا يمكن الاستماع إلى هذه الإذاعة من هنا.", "fr.err": "تعذّر حفظ اختيارك. حاول مرة أخرى.", "fr.adminNoTable": "للمشرفين فقط: جدول «الأصدقاء يستمعون» غير موجود في Supabase. الصق الملف amici_in_ascolto_v281.sql في محرر SQL (انظر LEGGIMI)."});
+Object.assign(STR.pnb, {"fr.title": "یار سن رہے نیں", "fr.npTitle": "یار سن رہے نیں", "fr.homeTitle": "تہاڈے یار سن رہے نیں", "fr.share": "جو میں سناں، اوہ میرے یاراں نوں دسو", "fr.shareMe": "جو تسیں سنو، اوہ اپنے یاراں نوں وی وکھاؤ", "fr.shareHint": "ایہہ صرف تہاڈے یار ویکھ سکدے نیں۔ تسیں جدوں چاہو بند کر سکدے او۔", "fr.shareOn": "ہُن تہاڈے یار ویکھ سکدے نیں تسیں کی سن رہے او۔", "fr.shareOff": "ہُن تہاڈے یار نہیں ویکھ سکدے تسیں کی سن رہے او۔", "fr.none": "ہُن کوئی یار نہیں سن رہیا۔", "fr.now": "ہُن", "fr.ago": "{n} منٹ پہلاں", "fr.someone": "اک یار", "fr.listenTo": "{name} {what} سن رہے نیں: تسیں وی سنو", "fr.goneSong": "ایہہ گانا ہُن موجود نہیں۔", "fr.goneRadio": "ایہہ ریڈیو ایتھوں نہیں سنیا جا سکدا۔", "fr.err": "تہاڈی چوݨ محفوظ نہیں ہو سکی۔ فیر کوشش کرو۔", "fr.adminNoTable": "صرف ایڈمن لئی: Supabase تے «یار سن رہے نیں» والا ٹیبل نہیں۔ فائل amici_in_ascolto_v281.sql نوں SQL ایڈیٹر وچ پیسٹ کرو (LEGGIMI ویکھو)۔"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -18129,7 +18143,9 @@ function renderMusicLibraryTab(tab){
    vede cosa suona sull'iPad o sul computer e si cambia radio, pausa, la radio prima e dopo, il timer; «Ascolta su» sposta
    la musica dove scegli. I dispositivi si parlano con Supabase Realtime; su Supabase non c'è niente da preparare.
    v280: canzone e copertina cambiano subito, quando la canzone nuova si sente davvero («in diretta» con radio-now); il
-   logo della radio anche quando radio-now non riesce a darlo; le copertine disegnate a 1024 px. */
+   logo della radio anche quando radio-now non riesce a darlo; le copertine disegnate a 1024 px.
+   v281: «Gli amici in ascolto»: cosa stanno ascoltando i tuoi amici (una radio o una canzone di Luxtify), nella Radio,
+   nella Radio a tutto schermo e nella Home; ognuno decide se mostrarlo ai suoi amici (in fondo al modulo). */
 var LUX_RADIO_TZ = 'Africa/Abidjan:CI,Accra:GH,Addis_Ababa:ET,Algiers:DZ,Asmara:ER,Asmera:ER,Bamako:ML,Bangui:CF,Banjul:GM,Bissau:GW,Blantyre:MW,Brazzaville:CG,Bujumbura:BI,Cairo:EG,Casablanca:MA,Ceuta:ES,Conakry:GN,Dakar:SN,Dar_es_Salaam:TZ,Djibouti:DJ,Douala:CM,El_Aaiun:EH,Freetown:SL,Gaborone:BW,Harare:ZW,Johannesburg:ZA,Juba:SS,Kampala:UG,Khartoum:SD,Kigali:RW,Kinshasa:CD,Lagos:NG,Libreville:GA,Lome:TG,Luanda:AO,Lubumbashi:CD,Lusaka:ZM,Malabo:GQ,Maputo:MZ,Maseru:LS,Mbabane:SZ,Mogadishu:SO,Monrovia:LR,Nairobi:KE,Ndjamena:TD,Niamey:NE,Nouakchott:MR,Ouagadougou:BF,Porto-Novo:BJ,Sao_Tome:ST,Timbuktu:ML,Tripoli:LY,Tunis:TN,Windhoek:NA;America/Adak:US,Anchorage:US,Anguilla:AI,Antigua:AG,Araguaina:BR,Argentina/Buenos_Aires:AR,Argentina/Catamarca:AR,Argentina/Cordoba:AR,Argentina/Jujuy:AR,Argentina/La_Rioja:AR,Argentina/Mendoza:AR,Argentina/Rio_Gallegos:AR,Argentina/Salta:AR,Argentina/San_Juan:AR,Argentina/San_Luis:AR,Argentina/Tucuman:AR,Argentina/Ushuaia:AR,Aruba:AW,Asuncion:PY,Atikokan:CA,Atka:US,Bahia:BR,Bahia_Banderas:MX,Barbados:BB,Belem:BR,Belize:BZ,Blanc-Sablon:CA,Boa_Vista:BR,Bogota:CO,Boise:US,Buenos_Aires:AR,Cambridge_Bay:CA,Campo_Grande:BR,Cancun:MX,Caracas:VE,Catamarca:AR,Cayenne:GF,Cayman:KY,Chicago:US,Chihuahua:MX,Ciudad_Juarez:MX,ComodRivadavia:AR,Coral_Harbour:CA,Cordoba:AR,Costa_Rica:CR,Coyhaique:CL,Creston:CA,Cuiaba:BR,Curacao:CW,Danmarkshavn:GL,Dawson:CA,Dawson_Creek:CA,Denver:US,Detroit:US,Dominica:DM,Edmonton:CA,Eirunepe:BR,El_Salvador:SV,Ensenada:MX,Fort_Nelson:CA,Fort_Wayne:US,Fortaleza:BR,Glace_Bay:CA,Godthab:GL,Goose_Bay:CA,Grand_Turk:TC,Grenada:GD,Guadeloupe:GP,Guatemala:GT,Guayaquil:EC,Guyana:GY,Halifax:CA,Havana:CU,Hermosillo:MX,Indiana/Indianapolis:US,Indiana/Knox:US,Indiana/Marengo:US,Indiana/Petersburg:US,Indiana/Tell_City:US,Indiana/Vevay:US,Indiana/Vincennes:US,Indiana/Winamac:US,Indianapolis:US,Inuvik:CA,Iqaluit:CA,Jamaica:JM,Jujuy:AR,Juneau:US,Kentucky/Louisville:US,Kentucky/Monticello:US,Knox_IN:US,Kralendijk:BQ,La_Paz:BO,Lima:PE,Los_Angeles:US,Louisville:US,Lower_Princes:SX,Maceio:BR,Managua:NI,Manaus:BR,Marigot:MF,Martinique:MQ,Matamoros:MX,Mazatlan:MX,Mendoza:AR,Menominee:US,Merida:MX,Metlakatla:US,Mexico_City:MX,Miquelon:PM,Moncton:CA,Monterrey:MX,Montevideo:UY,Montreal:CA,Montserrat:MS,Nassau:BS,New_York:US,Nipigon:CA,Nome:US,Noronha:BR,North_Dakota/Beulah:US,North_Dakota/Center:US,North_Dakota/New_Salem:US,Nuuk:GL,Ojinaga:MX,Panama:PA,Pangnirtung:CA,Paramaribo:SR,Phoenix:US,Port-au-Prince:HT,Port_of_Spain:TT,Porto_Acre:BR,Porto_Velho:BR,Puerto_Rico:PR,Punta_Arenas:CL,Rainy_River:CA,Rankin_Inlet:CA,Recife:BR,Regina:CA,Resolute:CA,Rio_Branco:BR,Rosario:AR,Santa_Isabel:MX,Santarem:BR,Santiago:CL,Santo_Domingo:DO,Sao_Paulo:BR,Scoresbysund:GL,Shiprock:US,Sitka:US,St_Barthelemy:BL,St_Johns:CA,St_Kitts:KN,St_Lucia:LC,St_Thomas:VI,St_Vincent:VC,Swift_Current:CA,Tegucigalpa:HN,Thule:GL,Thunder_Bay:CA,Tijuana:MX,Toronto:CA,Tortola:VG,Vancouver:CA,Virgin:VI,Whitehorse:CA,Winnipeg:CA,Yakutat:US,Yellowknife:CA;Antarctica/Casey:AQ,Davis:AQ,DumontDUrville:AQ,Macquarie:AU,Mawson:AQ,McMurdo:AQ,Palmer:AQ,Rothera:AQ,South_Pole:AQ,Syowa:AQ,Troll:AQ,Vostok:AQ;Arctic/Longyearbyen:SJ;Asia/Aden:YE,Almaty:KZ,Amman:JO,Anadyr:RU,Aqtau:KZ,Aqtobe:KZ,Ashgabat:TM,Ashkhabad:TM,Atyrau:KZ,Baghdad:IQ,Bahrain:BH,Baku:AZ,Bangkok:TH,Barnaul:RU,Beirut:LB,Bishkek:KG,Brunei:BN,Calcutta:IN,Chita:RU,Choibalsan:MN,Chongqing:CN,Chungking:CN,Colombo:LK,Dacca:BD,Damascus:SY,Dhaka:BD,Dili:TL,Dubai:AE,Dushanbe:TJ,Famagusta:CY,Gaza:PS,Harbin:CN,Hebron:PS,Ho_Chi_Minh:VN,Hong_Kong:HK,Hovd:MN,Irkutsk:RU,Istanbul:TR,Jakarta:ID,Jayapura:ID,Jerusalem:IL,Kabul:AF,Kamchatka:RU,Karachi:PK,Kashgar:CN,Kathmandu:NP,Katmandu:NP,Khandyga:RU,Kolkata:IN,Krasnoyarsk:RU,Kuala_Lumpur:MY,Kuching:MY,Kuwait:KW,Macao:MO,Macau:MO,Magadan:RU,Makassar:ID,Manila:PH,Muscat:OM,Nicosia:CY,Novokuznetsk:RU,Novosibirsk:RU,Omsk:RU,Oral:KZ,Phnom_Penh:KH,Pontianak:ID,Pyongyang:KP,Qatar:QA,Qostanay:KZ,Qyzylorda:KZ,Rangoon:MM,Riyadh:SA,Saigon:VN,Sakhalin:RU,Samarkand:UZ,Seoul:KR,Shanghai:CN,Singapore:SG,Srednekolymsk:RU,Taipei:TW,Tashkent:UZ,Tbilisi:GE,Tehran:IR,Tel_Aviv:IL,Thimbu:BT,Thimphu:BT,Tokyo:JP,Tomsk:RU,Ujung_Pandang:ID,Ulaanbaatar:MN,Ulan_Bator:MN,Urumqi:CN,Ust-Nera:RU,Vientiane:LA,Vladivostok:RU,Yakutsk:RU,Yangon:MM,Yekaterinburg:RU,Yerevan:AM;Atlantic/Azores:PT,Bermuda:BM,Canary:ES,Cape_Verde:CV,Faeroe:FO,Faroe:FO,Jan_Mayen:SJ,Madeira:PT,Reykjavik:IS,South_Georgia:GS,St_Helena:SH,Stanley:FK;Australia/ACT:AU,Adelaide:AU,Brisbane:AU,Broken_Hill:AU,Canberra:AU,Currie:AU,Darwin:AU,Eucla:AU,Hobart:AU,LHI:AU,Lindeman:AU,Lord_Howe:AU,Melbourne:AU,NSW:AU,North:AU,Perth:AU,Queensland:AU,South:AU,Sydney:AU,Tasmania:AU,Victoria:AU,West:AU,Yancowinna:AU;Brazil/Acre:BR,DeNoronha:BR,East:BR,West:BR;Canada/Atlantic:CA,Central:CA,Eastern:CA,Mountain:CA,Newfoundland:CA,Pacific:CA,Saskatchewan:CA,Yukon:CA;Chile/Continental:CL,EasterIsland:CL;Europe/Amsterdam:NL,Andorra:AD,Astrakhan:RU,Athens:GR,Belfast:GB,Belgrade:RS,Berlin:DE,Bratislava:SK,Brussels:BE,Bucharest:RO,Budapest:HU,Busingen:DE,Chisinau:MD,Copenhagen:DK,Dublin:IE,Gibraltar:GI,Guernsey:GG,Helsinki:FI,Isle_of_Man:IM,Istanbul:TR,Jersey:JE,Kaliningrad:RU,Kiev:UA,Kirov:RU,Kyiv:UA,Lisbon:PT,Ljubljana:SI,London:GB,Luxembourg:LU,Madrid:ES,Malta:MT,Mariehamn:AX,Minsk:BY,Monaco:MC,Moscow:RU,Nicosia:CY,Oslo:NO,Paris:FR,Podgorica:ME,Prague:CZ,Riga:LV,Rome:IT,Samara:RU,San_Marino:SM,Sarajevo:BA,Saratov:RU,Simferopol:UA,Skopje:MK,Sofia:BG,Stockholm:SE,Tallinn:EE,Tirane:AL,Tiraspol:MD,Ulyanovsk:RU,Uzhgorod:UA,Vaduz:LI,Vatican:VA,Vienna:AT,Vilnius:LT,Volgograd:RU,Warsaw:PL,Zagreb:HR,Zaporozhye:UA,Zurich:CH;Indian/Antananarivo:MG,Chagos:IO,Christmas:CX,Cocos:CC,Comoro:KM,Kerguelen:TF,Mahe:SC,Maldives:MV,Mauritius:MU,Mayotte:YT,Reunion:RE;Mexico/BajaNorte:MX,BajaSur:MX,General:MX;Pacific/Apia:WS,Auckland:NZ,Bougainville:PG,Chatham:NZ,Chuuk:FM,Easter:CL,Efate:VU,Enderbury:KI,Fakaofo:TK,Fiji:FJ,Funafuti:TV,Galapagos:EC,Gambier:PF,Guadalcanal:SB,Guam:GU,Honolulu:US,Johnston:UM,Kanton:KI,Kiritimati:KI,Kosrae:FM,Kwajalein:MH,Majuro:MH,Marquesas:PF,Midway:UM,Nauru:NR,Niue:NU,Norfolk:NF,Noumea:NC,Pago_Pago:AS,Palau:PW,Pitcairn:PN,Pohnpei:FM,Ponape:FM,Port_Moresby:PG,Rarotonga:CK,Saipan:MP,Samoa:AS,Tahiti:PF,Tarawa:KI,Tongatapu:TO,Truk:FM,Wake:UM,Wallis:WF,Yap:FM;US/Alaska:US,Aleutian:US,Arizona:US,Central:US,East-Indiana:US,Eastern:US,Hawaii:US,Indiana-Starke:US,Michigan:US,Mountain:US,Pacific:US,Samoa:AS;_/Cuba:CU,Egypt:EG,Eire:IE,GB:GB,GB-Eire:GB,Hongkong:HK,Iceland:IS,Iran:IR,Israel:IL,Jamaica:JM,Japan:JP,Kwajalein:MH,Libya:LY,NZ:NZ,NZ-CHAT:NZ,Navajo:US,PRC:CN,Poland:PL,Portugal:PT,ROC:TW,ROK:KR,Singapore:SG,Turkey:TR,W-SU:RU';
 var LUX_RADIO_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi (de1 è stato spento nel 2025); poi le riserve
 var LUX_RADIO_PAGE = 40;
@@ -18949,6 +18965,7 @@ function luxRadioUi(){
   luxRadioRtPaint(); // v275
   luxRadioSave();
   luxRadioRtSync(); // v275: collegati quando serve, e si racconta cosa suona
+  luxFrSync(); // v281: gli amici in ascolto (cosa suona qui, se l'interruttore è acceso)
 }
 // la radio continua mentre giri per la pagina: una barretta in basso, sopra la barra delle sezioni
 function luxRadioPill0(){
@@ -19029,7 +19046,7 @@ function openLuxRadio(){
     '<div class="rd-genres" id="rdGenres" role="group" aria-label="' + escapeHtml(t('radio.genres')) + '"></div>' + // v274: i generi
     '<div class="rd-remote" id="rdRemote" role="status" hidden></div>' + // v275: la radio suona su un altro dispositivo
     '<p class="rd-admin" id="rdAdmin" hidden></p>' + // v273: per chi amministra, perché le canzoni non compaiono
-    '<div class="rd-body" id="rdBody"><div id="rdRecent"></div><div id="rdList"></div></div>' +
+    '<div class="rd-body" id="rdBody"><div id="rdFriends" class="fr-sec"></div><div id="rdRecent"></div><div id="rdList"></div></div>' + // (v281: gli amici in ascolto)
     '<div class="rd-bar" id="rdBar" hidden></div>';
   document.body.appendChild(ov);
   document.documentElement.classList.add('rd-open');
@@ -19062,6 +19079,7 @@ function openLuxRadio(){
   });
   ov.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true); // un logo che non si apre: restano le iniziali
   ov.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ e.stopPropagation(); closeLuxRadio(); } });
+  ov.addEventListener('click', luxFrClick); // v281: gli amici in ascolto
   ov.querySelector('#rdCountry').addEventListener('change', function(e){
     var v = e.target.value;
     if(v === '*'){ LRV.all = true; }
@@ -19083,6 +19101,7 @@ function openLuxRadio(){
   if(LRV.list.length && !LRV.err) luxRadioRenderList(); else luxRadioFetch(true);
   luxRadioUi();
   luxRadioRtLook(); // v275: la radio suona su un altro dispositivo?
+  luxFrPaintRadio(); luxFrLoad(true); // v281: gli amici in ascolto
   var x = ov.querySelector('[data-rd-close]');
   if(x) x.focus();
 }
@@ -19463,6 +19482,7 @@ function luxRadioHomeCard0(){
   }
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
   if(sec.previousElementSibling !== hero || sec.parentNode !== hero.parentNode) hero.parentNode.insertBefore(sec, hero.nextSibling);
+  var frh = document.getElementById('luxFriendsHome'); if(frh && sec.nextSibling !== frh) sec.parentNode.insertBefore(frh, sec.nextSibling); // v281: gli amici subito sotto
   var art = LR.nowArt, pic = art || luxRadioCard(s), c = LRV.cards[s.id], ext = art ? '' : luxRadioExtOf(s); // (v280: il logo dell'elenco)
   var key = [s.id, art || ('card' + (c && c.logo ? 'L' : '') + (pic ? pic.length : 0) + (ext ? 'X' : '')), currentLang, LR.remote ? LR.remote.id + luxRadioDevName(LR.remote.d) : ''].join('|');
   if(sec.getAttribute('data-k') !== key){
@@ -19878,6 +19898,7 @@ function luxRadioNpHtml(){
           '<p class="rd-np-sleepmsg" hidden></p>' +
           '<div class="rd-np-more">' +
             '<section class="rd-np-box rd-np-hist" hidden><h3>' + escapeHtml(t('radio.history')) + '</h3><div class="rd-np-rows"></div></section>' +
+            '<section class="rd-np-box rd-np-fr" hidden><h3>' + escapeHtml(t('fr.npTitle')) + '</h3><div class="rd-np-frows"></div></section>' + // v281
             '<section class="rd-np-box rd-np-oth" hidden><h3>' + escapeHtml(t('radio.others')) + '</h3><div class="rd-np-cards"></div></section>' +
           '</div>' +
           '<p class="rd-admin" hidden></p>' +
@@ -19912,6 +19933,7 @@ function luxRadioNpOpen(from){
   el.style.setProperty('--rd-x', p.x + 'px'); el.style.setProperty('--rd-y', p.y + 'px'); el.style.setProperty('--rd-r', p.r + 'px');
   el.innerHTML = luxRadioNpHtml();
   el.addEventListener('click', luxRadioNpClick);
+  el.addEventListener('click', luxFrClick); // v281: gli amici in ascolto
   el.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !document.getElementById('luxRadio')){ e.stopPropagation(); luxRadioNpClose(); } });
   el.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG'){ luxRadioExtFail(e.target); e.target.remove(); } }, true);
   el.addEventListener('load', luxRadioExtFit, true); // (v280)
@@ -19921,6 +19943,7 @@ function luxRadioNpOpen(from){
   document.documentElement.classList.add('rd-np-on');
   luxRadioNpPaint();
   luxRadioRtPaint(); luxRadioRtLook(); // v275
+  luxFrLoad(true); // v281
   el.classList.add('is-in');
   el.addEventListener('animationend', function(e){ if(e.target === el && e.animationName === 'rd-np-in') el.classList.remove('is-in'); }); // (aperta: niente più cerchio, anche girando il telefono)
   // «indietro» del telefono chiude la radio, non la pagina (non nei Messaggi e nel Blog, che usano già «indietro»)
@@ -20076,6 +20099,7 @@ function luxRadioNpPaint0(){
     luxRadioPaint(); // (il nome per chi usa il lettore dello schermo: «Ascolta …»)
   }
   luxRadioText(el, '.rd-admin', luxRadioAdminText());
+  luxFrPaintNp(); // v281
 }
 
 /* ---- v275: la radio da un altro dispositivo, come «Ascolta su» di Spotify ----
@@ -20682,7 +20706,265 @@ function luxRadioInit(){
   });
   luxRadioRestore();
   luxRadioRtInit(); // v275: la radio da un altro dispositivo
+  luxFrInit(); // v281: gli amici in ascolto
   if(/[?&]radio=1(?:&|$)/.test(window.location.search || '')) setTimeout(openLuxRadio, 0);
+}
+
+/* ============ v281: GLI AMICI IN ASCOLTO ============
+   Cosa stanno ascoltando i tuoi amici sul sito (una radio o una canzone di Luxtify): nella Radio, nella Radio a tutto
+   schermo e nella Home. Toccandolo ascolti la stessa cosa. Ognuno decide se mostrarlo («Mostra ai miei amici cosa
+   ascolto»: all'inizio è spento) e lo vedono solo i suoi amici (amicizia accettata). Su Supabase la tabella
+   listening_now (file amici_in_ascolto_v281.sql): la propria riga la scrive ognuno; quelle degli altri le leggono solo
+   gli amici, e solo se l'hanno acceso. Mentre si ascolta la riga si aggiorna quando cambia qualcosa e ogni 2 minuti:
+   chi non la aggiorna da più di 6 minuti non sta più ascoltando (per esempio ha chiuso il sito). Gli amici si guardano
+   ogni 30 secondi, solo mentre si vedono (pagina visibile, con la Radio aperta o nella Home). */
+var LF = { uid: '', share: null, shareAt: 0, off: false, mine: '', pushT: null, hb: null, rows: [], prof: {}, loadAt: 0, loading: false, song: null, songEl: null };
+var LF_ACTIVE = 6 * 60e3; // da quanto tempo al massimo l'ultima notizia di chi sta ascoltando
+function luxFrUid(){ try { var s = typeof getSession === 'function' ? getSession() : null; return s && s.access_token && s.user && s.user.id ? String(s.user.id) : ''; } catch(e){ return ''; } }
+function luxFrReady(){ return Promise.resolve(typeof refreshSessionIfNeeded === 'function' ? refreshSessionIfNeeded() : true).catch(function(){}); }
+function luxFrHeaders(write){
+  var h = typeof communityHeaders === 'function' ? communityHeaders() : { 'apikey': SUPABASE_ANON_KEY };
+  return write ? Object.assign({}, h, { 'Content-Type': 'application/json', 'Prefer': 'resolution=merge-duplicates,return=minimal' }) : h;
+}
+function luxFrUrl(q){ return SUPABASE_URL + '/rest/v1/listening_now' + (q || ''); }
+// la tabella non c'è (ancora) su Supabase: niente amici in ascolto (e, per chi amministra, un avviso nella Radio)
+function luxFrMissing(r){
+  if(r && r.status === 404){ if(!LF.off){ LF.off = true; LF.rows = []; luxFrPaintAll(); } return true; }
+  return false;
+}
+function luxFrKeepShare(v){
+  LF.share = !!v;
+  try { localStorage.setItem('lux_fr_share', JSON.stringify({ u: LF.uid, v: LF.share })); } catch(e){}
+}
+// la mia scelta («mostra ai miei amici»): dalla memoria di questo dispositivo subito, poi dal server (vale su tutti i dispositivi)
+function luxFrShareLoad(force){
+  var uid = luxFrUid();
+  if(uid !== LF.uid){ LF.uid = uid; LF.share = null; LF.shareAt = 0; LF.rows = []; LF.mine = ''; }
+  if(!uid) return Promise.resolve();
+  if(LF.share === null){ try { var c = JSON.parse(localStorage.getItem('lux_fr_share') || 'null'); if(c && c.u === uid) LF.share = !!c.v; } catch(e){} }
+  if(LF.shareAt && !force && Date.now() - LF.shareAt < 10 * 60e3) return Promise.resolve();
+  LF.shareAt = Date.now();
+  return luxFrReady().then(function(){
+    return fetch(luxFrUrl('?user_id=eq.' + encodeURIComponent(uid) + '&select=share'), { headers: luxFrHeaders() });
+  }).then(function(r){
+    if(luxFrMissing(r) || !r.ok) return null;
+    return r.json();
+  }).then(function(rows){
+    if(Array.isArray(rows) && LF.uid === uid) luxFrKeepShare(!!(rows[0] && rows[0].share));
+  }).catch(function(){});
+}
+function luxFrCover(u){ u = String(u || ''); return u.length <= 600 && /^https:\/\/[^\s"'<>]+$/i.test(u) ? u : ''; }
+// cosa sto ascoltando adesso (la radio di questo dispositivo, o una canzone di Luxtify)
+function luxFrNow(){
+  if(LR.st && (LR.state === 'playing' || LR.state === 'loading')){
+    return { playing: true, kind: 'radio', item_id: String(LR.st.id || '').slice(0, 64), title: String(LR.nowSong || LR.now || '').slice(0, 200), artist: String(LR.nowArtist || '').slice(0, 150),
+      station: String(LR.st.name || '').slice(0, 120), cover: luxFrCover(LR.nowArt), mature: false };
+  }
+  var s = LF.song, el = LF.songEl;
+  if(s && s.id && el && document.contains(el) && !el.paused && !el.ended){
+    return { playing: true, kind: 'song', item_id: String(s.id).slice(0, 64), title: String(s.title || '').slice(0, 200), artist: String(s.artist || '').slice(0, 150),
+      station: '', cover: luxFrCover(s.cover_url || (s.catalog && s.catalog.cover_url) || ''), mature: typeof songIsExplicit === 'function' ? !!songIsExplicit(s) : !!s.explicit };
+  }
+  return { playing: false, kind: null, item_id: null, title: '', artist: '', station: '', cover: '', mature: false };
+}
+function luxFrSend(row){
+  return luxFrReady().then(function(){
+    return fetch(luxFrUrl('?on_conflict=user_id'), { method: 'POST', headers: luxFrHeaders(true), body: JSON.stringify(row) });
+  }).then(function(r){
+    if(luxFrMissing(r)) return false;
+    return r.ok;
+  }).catch(function(){ return false; });
+}
+// accesa o spenta, da qui: si salva subito (e, se è accesa, con quello che sto ascoltando)
+function luxFrSetShare(on){
+  var uid = luxFrUid();
+  if(!uid || LF.off) return;
+  if(uid !== LF.uid) luxFrShareLoad(false);
+  var was = LF.share === true, now = luxFrNow();
+  luxFrKeepShare(on);
+  luxFrPaintAll();
+  luxFrSend(on ? Object.assign({ user_id: uid, share: true }, now) : { user_id: uid, share: false }).then(function(ok){
+    if(LF.off) return;
+    if(!ok){ luxFrKeepShare(was); luxFrPaintAll(); if(typeof luxToast === 'function') luxToast(t('fr.err')); return; }
+    LF.mine = on ? JSON.stringify(now) : '';
+    luxFrBeat();
+    if(typeof luxToast === 'function') luxToast(t(on ? 'fr.shareOn' : 'fr.shareOff'));
+  });
+}
+// quando cambia qualcosa (una radio, una canzone, pausa, fine): fra un attimo si dice (i cambi di fila diventano uno)
+function luxFrPushSoon(){ clearTimeout(LF.pushT); LF.pushT = setTimeout(function(){ LF.pushT = null; luxFrPush(false); }, 1500); }
+function luxFrPush(beat){
+  var uid = luxFrUid();
+  if(!uid || LF.off || LF.share !== true || uid !== LF.uid){ luxFrBeat(); return; }
+  var now = luxFrNow(), key = JSON.stringify(now);
+  if(!beat && key === LF.mine) return; // niente di nuovo
+  if(!beat && !LF.mine && !now.playing) return; // (non stavo ascoltando neanche prima)
+  LF.mine = key;
+  luxFrSend(Object.assign({ user_id: uid, share: true }, now)).then(function(ok){ if(!ok && LF.mine === key) LF.mine = ''; });
+  luxFrBeat();
+}
+// mentre si ascolta: ogni 2 minuti la riga si rinnova
+function luxFrBeat(){
+  var on = LF.share === true && !LF.off && luxFrNow().playing;
+  if(on && !LF.hb) LF.hb = setInterval(function(){ luxFrPush(true); }, 120000);
+  if(!on && LF.hb){ clearInterval(LF.hb); LF.hb = null; }
+}
+// gli amici che stanno ascoltando (la tabella dà solo gli amici che l'hanno acceso)
+function luxFrLoad(force){
+  var uid = luxFrUid();
+  if(uid !== LF.uid) luxFrShareLoad(true);
+  if(!uid || LF.off){ if(LF.rows.length){ LF.rows = []; luxFrPaintAll(); } return Promise.resolve(); }
+  if(LF.loading || (!force && Date.now() - LF.loadAt < 15000)) return Promise.resolve();
+  LF.loading = true; LF.loadAt = Date.now();
+  var since = new Date(Date.now() - LF_ACTIVE).toISOString();
+  return luxFrReady().then(function(){
+    return fetch(luxFrUrl('?select=user_id,kind,item_id,title,artist,station,cover,mature,updated_at&user_id=neq.' + encodeURIComponent(uid) +
+      '&playing=is.true&updated_at=gt.' + encodeURIComponent(since) + '&order=updated_at.desc&limit=40'), { headers: luxFrHeaders() });
+  }).then(function(r){
+    if(luxFrMissing(r) || !r.ok) return null;
+    return r.json();
+  }).then(function(rows){
+    if(!Array.isArray(rows) || LF.uid !== uid) return;
+    LF.rows = rows.filter(function(x){ return x && x.user_id && x.item_id && (x.kind === 'radio' || x.kind === 'song'); })
+      .map(function(x){ x.cover = luxFrCover(x.cover); return x; }); // (solo copertine https, come vuole la tabella)
+    return luxFrProfiles(LF.rows.map(function(x){ return x.user_id; }));
+  }).catch(function(){}).then(function(){ LF.loading = false; luxFrPaintAll(); });
+}
+function luxFrProfiles(ids){
+  ids = ids.filter(function(id, i){ return ids.indexOf(id) === i && !LF.prof[id]; });
+  if(!ids.length) return Promise.resolve();
+  return fetch(SUPABASE_URL + '/rest/v1/profiles?id=in.(' + ids.map(encodeURIComponent).join(',') + ')&select=id,display_name,avatar_url', { headers: luxFrHeaders() })
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(rows){ (Array.isArray(rows) ? rows : []).forEach(function(p){ if(p && p.id) LF.prof[p.id] = p; }); })
+    .catch(function(){});
+}
+// si guardano gli amici solo quando si possono vedere: pagina visibile, con la Radio aperta o nella Home
+function luxFrWanted(){ return !!luxFrUid() && !LF.off && document.visibilityState === 'visible' && !!(document.getElementById('luxRadio') || LRN.el || luxRadioHomeHero()); }
+function luxFrTick(){ if(luxFrWanted()) luxFrLoad(false); }
+
+/* ---- come si vedono ---- */
+function luxFrName(id){ var p = LF.prof[id]; return (p && p.display_name) || t('fr.someone'); }
+function luxFrAgo(r){
+  var m = Math.floor((Date.now() - Date.parse(r.updated_at || '')) / 60000);
+  return !(m >= 3) ? t('fr.now') : t('fr.ago').replace('{n}', luxRadioNum(m));
+}
+function luxFrWhat(r){ // la radio e la canzone che suona; oppure la canzone e chi la canta
+  if(r.kind === 'radio') return { a: r.station || t('radio.title'), b: [r.artist, r.title].filter(Boolean).join(' — ') };
+  return { a: r.title || '♪', b: r.artist || '' };
+}
+function luxFrRowHtml(r){
+  var p = LF.prof[r.user_id] || {}, name = luxFrName(r.user_id), w = luxFrWhat(r);
+  var src = typeof avatarSrc === 'function' ? avatarSrc(p.avatar_url || '', name, r.user_id, 80) : (p.avatar_url || '');
+  var av = '<span class="rd-logo sm fr-av" style="--rd-h:' + luxRadioHue(name) + '"><b>' + escapeHtml(luxRadioInitials(name)) + '</b>' +
+    (src ? '<img src="' + escapeHtml(src) + '" alt="" loading="lazy" decoding="async">' : '') + '</span>';
+  var hide = r.mature && typeof matureVisible !== 'undefined' && !matureVisible; // (una canzone 18+ con il 18+ spento: la copertina resta coperta)
+  var cov = r.cover && !hide ? '<span class="fr-cov"><img src="' + escapeHtml(r.cover) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>'
+    : '<span class="fr-cov is-none' + (hide ? ' is-hidden' : '') + '" aria-hidden="true">' + (hide ? '18+' : r.kind === 'radio' ? lrIco('radio') : '♪') + '</span>';
+  var label = t('fr.listenTo').replace('{name}', name).replace('{what}', [w.a, w.b].filter(Boolean).join(', '));
+  return '<button type="button" class="fr-row" data-fr-play="' + escapeHtml(r.user_id) + '" aria-label="' + escapeHtml(label) + '">' + av +
+    '<span class="fr-tx"><span class="fr-nm" dir="auto">' + escapeHtml(name) + '</span>' +
+    '<span class="fr-what">' + (r.kind === 'radio' ? lrIco('radio') : '<span class="fr-note" aria-hidden="true">♪</span>') + '<span dir="auto">' + escapeHtml(w.a) + '</span></span>' +
+    (w.b ? '<span class="fr-sub" dir="auto">' + escapeHtml(w.b) + '</span>' : '') + '</span>' +
+    '<span class="fr-side"><span class="fr-when">' + escapeHtml(luxFrAgo(r)) + '</span>' + cov + '</span></button>';
+}
+function luxFrSwitchHtml(text){
+  var on = LF.share === true;
+  return '<div class="fr-share"><button type="button" class="fr-switch" role="switch" aria-checked="' + on + '" data-fr-share>' +
+    '<span class="fr-knob" aria-hidden="true"></span><span class="fr-sw-tx">' + escapeHtml(text || t('fr.share')) + '</span></button>' +
+    '<p class="fr-hint">' + escapeHtml(t('fr.shareHint')) + '</p></div>';
+}
+// nella Radio, in cima: gli amici che stanno ascoltando, e la mia scelta
+function luxFrPaintRadio(){
+  var box = document.getElementById('rdFriends');
+  if(!box) return;
+  if(!luxFrUid()){ luxRadioSetHtml(box, ''); return; }
+  if(LF.off){ luxRadioSetHtml(box, typeof isAdmin === 'function' && isAdmin() ? '<p class="rd-admin fr-admin">' + escapeHtml(t('fr.adminNoTable')) + '</p>' : ''); return; }
+  var rows = LF.rows.slice(0, 12);
+  luxRadioSetHtml(box, '<h3 class="rd-label">' + escapeHtml(t('fr.title')) + '</h3>' +
+    (rows.length ? '<div class="fr-list">' + rows.map(luxFrRowHtml).join('') + '</div>' : '<p class="fr-none">' + escapeHtml(t('fr.none')) + '</p>') +
+    luxFrSwitchHtml());
+}
+// nella Radio a tutto schermo: un riquadro, solo se qualcuno sta ascoltando
+function luxFrPaintNp(){
+  var el = LRN.el;
+  if(!el) return;
+  var box = el.querySelector('.rd-np-fr');
+  if(!box) return;
+  var rows = luxFrUid() && !LF.off ? LF.rows.slice(0, 4) : [];
+  box.hidden = !rows.length;
+  luxRadioSetHtml(box.querySelector('.rd-np-frows'), rows.map(luxFrRowHtml).join(''));
+}
+// nella Home: «I tuoi amici ascoltano», sotto il riquadro «In ascolto» (solo se qualcuno sta ascoltando)
+function luxFrPaintHome(){
+  var hero = luxRadioHomeHero(), sec = document.getElementById('luxFriendsHome');
+  var rows = luxFrUid() && !LF.off ? LF.rows.slice(0, 6) : [];
+  if(!hero || !rows.length){ if(sec) sec.remove(); return; }
+  if(!sec){
+    sec = document.createElement('section');
+    sec.id = 'luxFriendsHome';
+    sec.className = 'section rd-home-sec fr-home-sec';
+    sec.addEventListener('click', luxFrClick);
+    sec.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true); // (resta l'iniziale)
+  }
+  var after = document.getElementById('luxRadioHome') || hero;
+  if(sec.previousElementSibling !== after || sec.parentNode !== after.parentNode) after.parentNode.insertBefore(sec, after.nextSibling);
+  if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
+  luxRadioSetHtml(sec, '<div class="section-head"><div><h2>' + escapeHtml(t('fr.homeTitle')) + '</h2></div></div>' +
+    '<div class="fr-card"><div class="fr-list">' + rows.map(luxFrRowHtml).join('') + '</div>' + (LF.share !== true ? luxFrSwitchHtml(t('fr.shareMe')) : '') + '</div>');
+}
+function luxFrPaintAll(){ luxFrPaintRadio(); luxFrPaintNp(); luxFrPaintHome(); }
+// la radio è cambiata (luxRadioUi): si dice agli amici (se è acceso) e si ridisegna
+function luxFrSync(){ luxFrPushSoon(); luxFrPaintHome(); luxFrPaintRadio(); }
+function luxFrClick(e){
+  var b = e.target && e.target.closest ? e.target.closest('[data-fr-play], [data-fr-share]') : null;
+  if(!b) return;
+  if(b.hasAttribute('data-fr-share')){ luxFrSetShare(LF.share !== true); return; }
+  luxFrPlay(b.getAttribute('data-fr-play'));
+}
+// toccando un amico: la stessa radio, o la stessa canzone
+function luxFrPlay(uid){
+  var r = LF.rows.filter(function(x){ return x.user_id === uid; })[0];
+  if(!r) return;
+  var toast = function(k){ if(typeof luxToast === 'function') luxToast(t(k)); };
+  if(r.kind === 'radio'){
+    var go = function(s){
+      if(LR.st && luxRadioSame(LR.st, s) && (LR.state === 'playing' || LR.state === 'loading')) return; // (la sto già ascoltando)
+      luxRadioPick(s);
+    };
+    var s0 = luxRadioFind(r.item_id);
+    if(s0){ go(s0); return; }
+    luxRadioApi('/json/stations/byuuid/' + encodeURIComponent(r.item_id)).then(function(list){
+      var s = Array.isArray(list) && list[0] ? luxRadioClean(list[0]) : null;
+      if(!s){ toast('fr.goneRadio'); return; }
+      luxRadioIndex([s]); go(s);
+    }).catch(function(){ toast('fr.goneRadio'); });
+    return;
+  }
+  var name = luxFrName(uid);
+  fetch(SUPABASE_URL + '/rest/v1/songs?id=eq.' + encodeURIComponent(r.item_id) + '&select=*,catalog(title,cover_url,mature)', { headers: { 'apikey': SUPABASE_ANON_KEY } })
+    .then(function(x){ return x.ok ? x.json() : []; })
+    .then(function(rows){
+      if(!Array.isArray(rows) || !rows[0] || typeof openMusicPlayer !== 'function'){ toast('fr.goneSong'); return; }
+      if(LRN.el) luxRadioNpClose();
+      if(document.getElementById('luxRadio')) closeLuxRadio();
+      openMusicPlayer([rows[0]], name); // («In riproduzione da» il nome dell'amico)
+    }).catch(function(){ toast('fr.goneSong'); });
+}
+/* ---- Luxtify: la canzone che suona (dal lettore) ---- */
+function luxFrSong(song, el){
+  LF.song = song || null; LF.songEl = el || null;
+  if(el) ['play', 'playing', 'pause', 'ended'].forEach(function(k){ el.addEventListener(k, luxFrPushSoon); });
+  luxFrPushSoon();
+}
+function luxFrSongEnd(){ LF.song = null; LF.songEl = null; luxFrPushSoon(); }
+function luxFrInit(){
+  if(luxFrInit.done) return;
+  luxFrInit.done = true;
+  luxFrShareLoad(false).then(function(){ luxFrPaintAll(); luxFrPush(false); luxFrBeat(); });
+  setTimeout(luxFrTick, 1200); // (la Home appena pronta)
+  setInterval(luxFrTick, 30000);
+  document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'visible') luxFrTick(); });
+  window.addEventListener('storage', function(e){ if(e && e.key === 'lux_session'){ luxFrShareLoad(true).then(function(){ luxFrPaintAll(); luxFrTick(); }); } }); // (entrato o uscito da un'altra scheda)
 }
 
 /* ============ v272: MESSAGGI — elenco e conversazione nuovi; niente avviso per i propri messaggi ============
@@ -24020,6 +24302,7 @@ function openMusicPlayer(songs, contextLabel, options, startIdx){
       ? '<video class="mp-video" id="musicPlayerMedia" controlsList="nodownload noremoteplayback" disablePictureInPicture oncontextmenu="return false;" playsinline></video>'
       : '<audio id="musicPlayerMedia" controlsList="nodownload noremoteplayback" oncontextmenu="return false;"></audio>';
     mediaEl = $mp('musicPlayerMedia');
+    if(typeof luxFrSong === 'function') luxFrSong(song, mediaEl); // v281: gli amici in ascolto (solo se l'interruttore è acceso)
     eqNodes = mpEqIsCustomized(mpGetEqGains()) ? connectEq(mediaEl) : null; // tocca il grafo audio solo se l'ascoltatore l'ha già usato
     resolveSongAudioUrl(song.audio_url).then(function(realUrl){
       if(!realUrl) return; // link scaduto/introvabile: niente riproduzione invece di un errore confuso
@@ -24551,6 +24834,7 @@ function shareSong(song, contextLabel, kind){
 function destroyMusicPlayerOverlay(){
   var overlay = document.getElementById('musicPlayerOverlay');
   if(overlay) overlay.remove();
+  if(typeof luxFrSongEnd === 'function') luxFrSongEnd(); // v281
   if('mediaSession' in navigator){
     navigator.mediaSession.metadata = null;
     navigator.mediaSession.setActionHandler('play', null);
