@@ -1,7 +1,7 @@
-// Edge Function: radio-now  (v279, la Radio)
+// Edge Function: radio-now  (v280, la Radio)
 // Dice che cosa sta suonando adesso una radio: «In onda: Artista — Canzone»,
-// con la copertina del disco quando si trova. La chiama il sito ogni mezzo
-// minuto, solo mentre qualcuno ascolta quella radio.
+// con la copertina del disco quando si trova. La usa il sito solo mentre
+// qualcuno ascolta quella radio (v280: «in diretta», vedi sotto).
 //
 // Come lo sa: molte radio, insieme alla musica, mandano ogni tanto una riga di
 // testo con il titolo del brano (i «metadati ICY»). Il browser non sa leggerla;
@@ -30,6 +30,14 @@
 // i loghi piccoli (il sito li mette al centro della copertina). Le risposte
 // dicono la versione («v»: 279): così il sito può avvisare chi amministra se
 // la funzione su Supabase è vecchia.
+// v280 · in diretta: con «&live=1» la funzione resta collegata alla radio
+// mentre la si ascolta e manda al sito la canzone nuova appena la radio la
+// annuncia (un flusso di eventi, «text/event-stream»): così canzone e copertina
+// cambiano subito, e il sito la chiama molte meno volte (una ogni 100 secondi,
+// prima una ogni 30). Se iTunes è lento, la copertina si chiede intanto anche a
+// Deezer. Il logo: tutte le strade insieme (prima una dopo l'altra), i loghi
+// di TuneIn nella versione grande, e anche il sito che la radio indica nella
+// sua diretta («icy-url»), quando quello dell'elenco è vecchio.
 // v277 · i titoli più puliti: certe radio mandano anche la canzone dopo
 // («Artista - Canzone - seguirà: Altro - Altra») o una scritta davanti
 // («In onda: …», «Now playing: …»): resta solo la canzone di adesso, e così
@@ -39,7 +47,7 @@
 // nell'elenco pubblico Radio Browser (radio-browser.info): l'indirizzo lo
 // prende da lì. Non si collega mai a indirizzi interni o privati; risponde
 // solo con il titolo e la copertina (niente audio) e, per il logo, solo con
-// un'immagine vera (PNG, JPEG, GIF, WebP, ICO, AVIF; al massimo 1 MB): non si
+// un'immagine vera (PNG, JPEG, GIF, WebP, ICO, AVIF; al massimo 2 MB): non si
 // può usare per altro. Dal sito della radio legge solo l'inizio della pagina
 // principale (al massimo 400 KB) e il suo elenco delle icone (64 KB).
 //
@@ -49,7 +57,7 @@
 // anche i visitatori senza account. Nessun secret da aggiungere.
 
 const UA = 'LuxComicsRadio/1.1 (+https://noxmorningstar.com)';
-const VERSION = 279; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
+const VERSION = 280; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
 // v279: per i siti delle radio e le icone, come un browser (alcuni siti rifiutano i programmi che non conoscono)
 const WEB_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 LuxComicsRadio/1.2';
 const RB_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi; poi le riserve
@@ -66,6 +74,8 @@ type Now = {
   art?: string; artSize?: number; album?: string;
 };
 type Station = { url: string; name: string; favicon: string; home: string; cc: string; t: number };
+// v280: il sito che la radio indica nella sua diretta («icy-url»), per cercare il logo anche lì
+const icyCache = new Map<string, { url: string; t: number }>();
 
 function json(body: unknown, status = 200): Response {
   const b = body && typeof body === 'object' && !Array.isArray(body) ? { ...(body as Record<string, unknown>), v: VERSION } : body; // (v279)
@@ -77,7 +87,7 @@ function json(body: unknown, status = 200): Response {
 
 // ---------- l'elenco Radio Browser: da codice a indirizzo (si ricorda per 6 ore) ----------
 const urlCache = new Map<string, Station>();
-const nowCache = new Map<string, { data: Now; t: number }>();
+const nowCache = new Map<string, { data: Now; t: number }>(); // (v280: per 5 secondi, prima 12)
 
 function shuffled<T>(a: T[]): T[] {
   const b = a.slice();
@@ -249,7 +259,7 @@ async function viaFetch(url: URL, signal: AbortSignal): Promise<{ head: Head; ne
   return {
     head: { status: r.status, headers: r.headers },
     next: async () => { if (!reader) return null; const x = await reader.read(); return x.done ? null : x.value; },
-    close: () => { try { reader ? reader.cancel() : r.body?.cancel(); } catch (_) { /* già chiusa */ } },
+    close: () => { try { (reader ? reader.cancel() : r.body?.cancel())?.catch(() => {}); } catch (_) { /* già chiusa */ } }, // (v280: anche se già interrotta)
   };
 }
 
@@ -287,39 +297,87 @@ async function viaSocket(url: URL, signal: AbortSignal): Promise<{ head: Head; n
   };
 }
 
-async function nowPlaying(startUrl: string, stationName: string): Promise<Now> {
+type Conn = { head: Head; next: () => Promise<Uint8Array | null>; close: () => void };
+// v280: il sito indicato dalla radio nella sua diretta («icy-url»): solo un sito vero, non quello del server della diretta
+// né quello dei servizi che trasmettono per tante radio (avrebbe il loro logo)
+const ICY_SKIP = /(^|\.)(shoutcast\.com|icecast\.org|radionomy\.com|streamtheworld\.com|zeno\.fm|radio\.co|radiojar\.com|radioking\.com|caster\.fm|listen2myradio\.com|spacial\.com|tunein\.com|winamp\.com|live365\.com|securenetsystems\.net|streema\.com|radio\.net|radio-browser\.info|example\.(com|org|net))$/i;
+function noteIcy(id: string, raw: string | null, stream: URL) {
+  if (!id || !raw) return;
+  let u: URL;
+  try { u = new URL(/^https?:\/\//i.test(raw.trim()) ? raw.trim() : 'http://' + raw.trim()); } catch (_) { return; }
+  if ((u.protocol !== 'http:' && u.protocol !== 'https:') || u.username || u.password) return;
+  if (!/\./.test(u.hostname) && Deno.env.get('RADIO_ALLOW_PRIVATE') !== '1') return; // (un nome senza punto non è un sito; nelle prove «localhost» sì)
+  if (u.hostname.toLowerCase() === stream.hostname.toLowerCase() || ICY_SKIP.test(u.hostname)) return;
+  u.hash = '';
+  icyCache.set(id, { url: u.href.slice(0, 300), t: Date.now() });
+  trimMap(icyCache, 2000);
+}
+// collegarsi alla radio, seguendo i rimandi (ognuno ricontrollato)
+async function openStream(startUrl: string, signal: AbortSignal, id = ''): Promise<Conn> {
+  let url = new URL(startUrl);
+  for (let hop = 0; hop < 5; hop++) {
+    if (url.protocol !== 'http:' && url.protocol !== 'https:') throw new Error('indirizzo non valido');
+    if (!(await hostAllowed(url.hostname))) throw new Error('indirizzo non permesso');
+    let conn: Conn;
+    try { conn = await viaFetch(url, signal); } catch (e) {
+      if (signal.aborted) throw e;
+      conn = await viaSocket(url, signal); // per esempio «ICY 200 OK»
+    }
+    const { head } = conn;
+    if (head.status >= 300 && head.status < 400) {
+      const loc = head.headers.get('location');
+      conn.close();
+      if (!loc) throw new Error('rimando senza indirizzo');
+      url = new URL(loc, url);
+      continue;
+    }
+    if (head.status !== 200) { conn.close(); throw new Error('la radio risponde ' + head.status); }
+    noteIcy(id, head.headers.get('icy-url'), url); // v280
+    return conn;
+  }
+  throw new Error('troppi rimandi');
+}
+
+async function nowPlaying(startUrl: string, stationName: string, id = ''): Promise<Now> {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 8000);
-  let url = new URL(startUrl);
   try {
-    for (let hop = 0; hop < 5; hop++) {
-      if (url.protocol !== 'http:' && url.protocol !== 'https:') throw new Error('indirizzo non valido');
-      if (!(await hostAllowed(url.hostname))) throw new Error('indirizzo non permesso');
-      let conn;
-      try { conn = await viaFetch(url, ctrl.signal); } catch (e) {
-        if (ctrl.signal.aborted) throw e;
-        conn = await viaSocket(url, ctrl.signal); // per esempio «ICY 200 OK»
-      }
-      const { head } = conn;
-      if (head.status >= 300 && head.status < 400) {
-        const loc = head.headers.get('location');
-        conn.close();
-        if (!loc) throw new Error('rimando senza indirizzo');
-        url = new URL(loc, url);
-        continue;
-      }
-      if (head.status !== 200) { conn.close(); throw new Error('la radio risponde ' + head.status); }
-      const station = (head.headers.get('icy-name') || stationName || '').trim();
-      const metaint = Number(head.headers.get('icy-metaint') || 0);
-      if (!(metaint > 0 && metaint <= 262144)) { conn.close(); return { ok: true, title: '', artist: '', song: '', station }; }
-      let raw: string | null = null;
-      try { raw = await readMeta(conn.next, metaint); } finally { conn.close(); }
-      const c = cleanTitle(raw || '', station);
-      return { ok: true, title: c.title, artist: c.artist, song: c.song, station };
-    }
-    throw new Error('troppi rimandi');
+    const conn = await openStream(startUrl, ctrl.signal, id);
+    const { head } = conn;
+    const station = (head.headers.get('icy-name') || stationName || '').trim();
+    const metaint = Number(head.headers.get('icy-metaint') || 0);
+    if (!(metaint > 0 && metaint <= 262144)) { conn.close(); return { ok: true, title: '', artist: '', song: '', station }; }
+    let raw: string | null = null;
+    try { raw = await readMeta(conn.next, metaint); } finally { conn.close(); }
+    const c = cleanTitle(raw || '', station);
+    return { ok: true, title: c.title, artist: c.artist, song: c.song, station };
   } finally {
     clearTimeout(timer);
+  }
+}
+
+// v280: legge la diretta di continuo: a ogni riga di metadati chiama onMeta (l'audio si salta, senza tenerlo)
+async function metaLoop(next: () => Promise<Uint8Array | null>, metaint: number, onMeta: (meta: string) => void, signal: AbortSignal): Promise<void> {
+  let audio = metaint, need = -1, meta: Uint8Array | null = null, got = 0; // need: -1 audio, 0 il byte della misura, >0 i byte del testo
+  while (!signal.aborted) {
+    const c = await next();
+    if (!c) return; // la radio ha chiuso
+    let i = 0;
+    while (i < c.length) {
+      if (need < 0) {
+        const k = Math.min(audio, c.length - i);
+        i += k; audio -= k;
+        if (audio === 0) need = 0;
+      } else if (need === 0) {
+        const len = c[i++] * 16;
+        if (len === 0) { audio = metaint; need = -1; } else { meta = new Uint8Array(len); got = 0; need = len; }
+      } else {
+        const k = Math.min(need - got, c.length - i);
+        meta!.set(c.subarray(i, i + k), got);
+        got += k; i += k;
+        if (got === need) { onMeta(decodeMeta(meta!)); meta = null; audio = metaint; need = -1; }
+      }
+    }
   }
 }
 
@@ -432,9 +490,15 @@ async function findArt(artist: string, song: string, cc: string, station: string
   const key = fold(artist) + '|' + fold(song);
   const hit = artCache.get(key);
   if (hit && Date.now() - hit.t < hit.ttl) return hit.v;
-  let v: Art | null = null, failed = false;
-  try { v = await fromItunes(artist, song, cc); } catch (_) { failed = true; }
-  if (!v) { try { v = await fromDeezer(artist, song); } catch (_) { failed = true; } }
+  let failed = false;
+  // v280: iTunes per primo; se non ha risposto in 600 ms si chiede intanto anche a Deezer (prima: uno dopo l'altro)
+  const itP = fromItunes(artist, song, cc).catch(() => { failed = true; return null; });
+  let dzP: Promise<Art | null> | null = null;
+  const deezer = () => dzP || (dzP = fromDeezer(artist, song).catch(() => { failed = true; return null; }));
+  const hedge = setTimeout(deezer, 600);
+  let v: Art | null = await itP;
+  clearTimeout(hedge);
+  if (!v) v = await deezer();
   // trovata: una settimana; non c'è: 12 ore; i cataloghi non rispondevano: si riprova fra 10 minuti
   artCache.set(key, { v, t: Date.now(), ttl: v ? 7 * 86400e3 : failed ? 600e3 : 12 * 3600e3 });
   trimMap(artCache, 4000);
@@ -446,7 +510,7 @@ async function findArt(artist: string, song: string, cc: string, station: string
 // nella pagina principale del sito della radio: l'icona per l'iPhone («apple-touch-icon»), quelle delle app (il
 // «manifest»), la tessera di Windows, l'immagine del sito; si prova al massimo una manciata di immagini e si tiene la
 // migliore (grande e quadrata). Il sito della radio non vede chi ascolta: lo legge questa funzione.
-const LOGO_MAX = 1_000_000;
+const LOGO_MAX = 2_000_000; // (v280: 2 MB, prima 1)
 const PAGE_MAX = 400_000;     // della pagina del sito basta l'inizio (le icone sono in testa)
 const MANIFEST_MAX = 65_536;
 const LOGO_PORTS = (Deno.env.get('RADIO_LOGO_PORTS') || '80,443,8000,8080,8443').split(','); // (altre porte solo per le prove)
@@ -699,27 +763,73 @@ function googleIcon(site: string): string {
   } catch (_) { return ''; }
 }
 
-async function findLogo(st: Station): Promise<Img | null> {
-  const end = Date.now() + 11000; // in tutto al massimo 11 secondi (poi resta la migliore trovata)
+// v280: i loghi di TuneIn (molte radio dell'elenco hanno quelli) esistono anche in una versione grande: «…g.png»
+function biggerLogos(u: string): string[] {
+  let x: URL;
+  try { x = new URL(u); } catch (_) { return []; }
+  const h = x.hostname.toLowerCase(), test = Deno.env.get('RADIO_TUNEIN_HOST') || ''; // (l'altro indirizzo solo per le prove)
+  if (!(h === 'cdn-radiotime-logos.tunein.com' || h === 'cdn-profiles.tunein.com' || (test && x.host === test))) return [];
+  const m = x.pathname.match(/^(.*\/[sp]\d+)([qdtg]?)\.(png|jpe?g)$/i) || x.pathname.match(/^(.*\/images\/logo)([qdtg]?)\.(png|jpe?g)$/i);
+  if (!m || m[2].toLowerCase() === 'g') return [];
+  const y = new URL(x.href);
+  y.pathname = m[1] + 'g.' + m[3];
+  return [y.href];
+}
+// v280: il sito indicato dalla radio nella sua diretta: se non si sa ancora, ci si collega un attimo (solo l'intestazione)
+async function icyOf(st: Station, id: string, ms: number): Promise<string> {
+  const hit = icyCache.get(id);
+  if (hit && Date.now() - hit.t < 6 * 3600e3) return hit.url;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), ms);
+  try { (await openStream(st.url, ctrl.signal, id)).close(); } catch (_) { /* niente */ } finally { clearTimeout(timer); }
+  return icyCache.get(id)?.url || '';
+}
+function sameSite(a: string, b: string): boolean {
+  try { return new URL(a).hostname.replace(/^www\./, '') === new URL(b).hostname.replace(/^www\./, ''); } catch (_) { return false; }
+}
+
+async function findLogo(st: Station, id = ''): Promise<Img | null> {
+  // v280: tutte le strade insieme (prima una dopo l'altra); appena c'è un logo grande si aspetta ancora poco (se ne arriva
+  // uno ancora più grande) e si risponde; in tutto al massimo 9 secondi (poi resta il migliore trovato)
+  const end = Date.now() + 9000;
   const left = () => end - Date.now();
   let best: Img | null = null;
   const take = (im: Img | null): boolean => {
     if (im && (!best || rank(im) > rank(best))) best = im;
     return !!(im && goodLogo(im));
   };
-  // 1) il logo dell'elenco Radio Browser (se è grande, basta questo)
-  if (st.favicon) { take(await fetchImage(st.favicon, left())); if (best && greatLogo(best)) return best; }
-  // 2) v279: l'icona più grande che conosce Google del sito della radio (o del sito del logo dell'elenco)
-  const site = st.home || st.favicon;
-  const gi = site ? googleIcon(site) : '';
-  if (gi && left() > 1500) { take(await fetchImage(gi, Math.min(left() - 1000, 4000))); if (best && greatLogo(best)) return best; }
-  // 3) il sito della radio, se ancora non c'è un logo abbastanza grande per una copertina (v279: prima bastava un logo
-  //    «buono», da 120 px, che sulla copertina grande veniva sfocato)
-  if (st.home && left() > 2000 && !(best && greatLogo(best))) {
-    const page = await fetchCapped(st.home, PAGE_MAX, 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5', Math.min(left() - 1500, 6000), true);
+  const great = () => !!(best && greatLogo(best as Img));
+  const tried = new Set<string>();
+  const image = async (u: string, ms: number): Promise<Img | null> => {
+    if (!u || tried.has(u)) return null;
+    tried.add(u);
+    return await fetchImage(u, ms);
+  };
+  // 1) il logo dell'elenco Radio Browser (di TuneIn: prima la versione grande)
+  const fav = (async () => {
+    for (const u of st.favicon ? biggerLogos(st.favicon).concat([st.favicon]) : []) {
+      const im = await image(u, left());
+      take(im);
+      if (im && greatLogo(im)) return;
+    }
+  })();
+  // 2) l'icona più grande che conosce Google del sito della radio; 3) il sito della radio; 4) il sito indicato dalla
+  //    radio nella sua diretta, se è un altro (quello dell'elenco a volte è vecchio)
+  const sites = (async () => {
+    const home = st.home || '';
+    const jobs: Promise<unknown>[] = [];
+    const google = (site: string) => { const gi = site ? googleIcon(site) : ''; if (gi) jobs.push(image(gi, Math.min(left(), 4000)).then(take)); };
+    google(home || st.favicon);
+    if (home) jobs.push(siteLogos(home));
+    const icy = await icyOf(st, id, Math.min(3000, left()));
+    if (icy && !(home && sameSite(icy, home))) { google(icy); jobs.push(siteLogos(icy)); }
+    await Promise.allSettled(jobs);
+  })();
+  async function siteLogos(home: string) {
+    const page = await fetchCapped(home, PAGE_MAX, 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5', Math.min(left() - 1500, 6000), true);
     let cands: Cand[] = [];
     let origin: URL | null = null;
-    try { origin = new URL(st.home); } catch (_) { /* niente */ }
+    try { origin = new URL(home); } catch (_) { /* niente */ }
     if (page) {
       origin = page.url;
       const head = page.body.subarray(0, 4);
@@ -738,16 +848,26 @@ async function findLogo(st: Station): Promise<Img | null> {
       }
     }
     cands.sort((a, b) => b.score - a.score);
+    // prima si aspetta un attimo il logo dell'elenco (di solito arriva per primo): se basta, le immagini del sito non si scaricano
+    await Promise.race([fav, new Promise((r) => setTimeout(r, 1500))]);
     let tries = 0;
     for (const c of cands) {
       if (tries >= 6 || left() < 600) break;
-      if (best && greatLogo(best)) break;
+      if (great()) break;
       if (best && goodLogo(best) && c.score < 70) break; // (v279: un logo buono c'è già; le immagini «da condividere» possono essere foto)
-      if (c.url === st.favicon) continue;
+      if (c.url === st.favicon || tried.has(c.url)) continue;
       tries++;
-      take(await fetchImage(c.url, left()));
+      take(await image(c.url, left()));
     }
   }
+  // si aspetta: tutte le strade finite, o un logo grande (e ancora 700 ms), o la fine del tempo
+  await new Promise<void>((resolve) => {
+    let grace = 0, done = false;
+    const finish = () => { if (done) return; done = true; clearInterval(tick); clearTimeout(grace); clearTimeout(stop); resolve(); };
+    const tick = setInterval(() => { if (great() && !grace) grace = setTimeout(finish, 700); }, 100);
+    const stop = setTimeout(finish, Math.max(0, left()));
+    Promise.allSettled([fav, sites]).then(finish);
+  });
   const b = best as Img | null;
   return b && Math.max(b.w, b.h) >= 16 ? b : null; // v279: anche un logo piccolo (il sito lo mette al centro della copertina)
 }
@@ -761,7 +881,7 @@ async function logoResponse(id: string): Promise<Response> {
     try { st = await rbStation(id); } catch (_) { return none(false); }
     let job = logoBusy.get(id);
     if (!job) {
-      job = st ? findLogo(st).catch(() => null) : Promise.resolve(null);
+      job = st ? findLogo(st, id).catch(() => null) : Promise.resolve(null);
       logoBusy.set(id, job);
       job.finally(() => logoBusy.delete(id));
     }
@@ -795,6 +915,89 @@ async function logoResponse(id: string): Promise<Response> {
   });
 }
 
+// ---------- v280 · in diretta: la canzone appena cambia ----------
+// Un flusso di eventi («text/event-stream»): «hi» appena collegati, «now» con la canzone (subito quella di adesso, poi ogni volta che cambia;
+// «lag»: i millisecondi passati da quando la radio l'ha annunciata), «ping» ogni 15 secondi, «end» prima di chiudere
+// (dopo 100 secondi, prima del limite di Supabase: «again» = ricollegati). Se la radio non manda i titoli: «now» vuoto e
+// «end» senza «again». La funzione resta collegata alla radio solo finché il sito ascolta.
+const LIVE_MS = Number(Deno.env.get('RADIO_LIVE_MS') || 100000);
+const LIVE_PING = Number(Deno.env.get('RADIO_LIVE_PING_MS') || 15000);
+function withArt(d: Now, a: Art | null): Now {
+  if (!a) return d;
+  const x: Now = { ...d, art: a.art, artSize: a.size };
+  if (a.album) x.album = a.album;
+  if (a.artist) x.artist = a.artist;
+  if (a.song) x.song = a.song;
+  return x;
+}
+async function runLive(id: string, st: Station, signal: AbortSignal, send: (o: Record<string, unknown>) => void): Promise<string> {
+  const conn = await openStream(st.url, signal, id);
+  try {
+    const { head } = conn;
+    const station = (head.headers.get('icy-name') || st.name || '').trim();
+    const metaint = Number(head.headers.get('icy-metaint') || 0);
+    if (!(metaint > 0 && metaint <= 262144)) { send({ t: 'now', ok: true, title: '', artist: '', song: '', station, lag: 0 }); return 'nometa'; }
+    let last: string | null = null, gen = 0;
+    const onTitle = (raw: string) => {
+      if (raw === last) return;
+      last = raw;
+      const my = ++gen, at = Date.now();
+      const c = cleanTitle(raw, station);
+      const data: Now = { ok: true, title: c.title, artist: c.artist, song: c.song, station };
+      const emit = (d: Now) => { if (my === gen) send({ t: 'now', ...d, lag: Date.now() - at }); };
+      if (!(data.artist && data.song) || notMusic(data.artist, data.song, station)) {
+        emit(data);
+        nowCache.set(id, { data, t: Date.now() });
+        return;
+      }
+      // la copertina: se arriva entro 1,5 secondi insieme alla canzone; se no prima la canzone e poi la copertina
+      let sent = false;
+      const quick = setTimeout(() => { sent = true; emit(data); }, 1500);
+      findArt(data.artist, data.song, st.cc, station).catch(() => null).then((a) => {
+        clearTimeout(quick);
+        const d2 = withArt(data, a);
+        if (!sent || a) emit(d2);
+        if (my === gen) nowCache.set(id, { data: d2, t: Date.now() });
+      });
+    };
+    await metaLoop(conn.next, metaint, (meta) => { const t = streamTitle(meta); if (t !== null) onTitle(t); }, signal);
+    return 'closed';
+  } finally {
+    conn.close();
+  }
+}
+function liveResponse(id: string, st: Station, reqSignal: AbortSignal): Response {
+  const enc = new TextEncoder(), ctrl = new AbortController();
+  let closed = false, ping = 0, stopT = 0;
+  const off = () => { closed = true; clearInterval(ping); clearTimeout(stopT); ctrl.abort(); };
+  reqSignal.addEventListener('abort', off, { once: true }); // il sito se n'è andato: ci si stacca anche dalla radio
+  const body = new ReadableStream<Uint8Array>({
+    start(c) {
+      const send = (o: Record<string, unknown>) => {
+        if (closed) return;
+        try { c.enqueue(enc.encode('data: ' + JSON.stringify({ ...o, v: VERSION }) + '\n\n')); } catch (_) { off(); }
+      };
+      const stop = () => { if (closed) return; off(); try { c.close(); } catch (_) { /* già chiuso */ } };
+      send({ t: 'hi' }); // (subito: il sito capisce che la diretta gli arriva davvero un pezzo alla volta)
+      ping = setInterval(() => send({ t: 'ping' }), LIVE_PING);
+      stopT = setTimeout(() => { send({ t: 'end', again: true }); stop(); }, LIVE_MS);
+      runLive(id, st, ctrl.signal, send).then(
+        (why) => { send({ t: 'end', again: why === 'closed', why }); stop(); },
+        (e) => { send({ t: 'end', again: false, why: String((e as Error)?.message || e).slice(0, 120) }); stop(); },
+      );
+    },
+    cancel() { off(); },
+  });
+  return new Response(body, {
+    headers: {
+      ...CORS, 'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-cache, no-transform', 'X-Accel-Buffering': 'no',
+      'X-Radio-Now': String(VERSION), 'Access-Control-Expose-Headers': 'X-Radio-Now',
+    },
+  });
+}
+// v280: nessun errore «in sospeso» deve fermare la funzione (per esempio chiudendo una diretta già interrotta)
+globalThis.addEventListener('unhandledrejection', (e) => { e.preventDefault(); });
+
 Deno.serve(async (req: Request) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: CORS });
   if (req.method !== 'GET' && req.method !== 'POST') return json({ ok: false, error: 'usa GET' }, 405);
@@ -805,12 +1008,21 @@ Deno.serve(async (req: Request) => {
   if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(id)) return json({ ok: false, error: 'codice della radio non valido' }, 400);
   if (sp.get('logo') === '1') return await logoResponse(id); // v273: il logo della radio
 
+  if (sp.get('live') === '1') { // v280: in diretta
+    try {
+      const st = await rbStation(id);
+      if (!st) return json({ ok: false, error: 'radio non trovata', title: '' });
+      return liveResponse(id, st, req.signal);
+    } catch (e) {
+      return json({ ok: true, title: '', artist: '', song: '', station: '', note: String((e as Error)?.message || e).slice(0, 120) });
+    }
+  }
   const hit = nowCache.get(id);
-  if (hit && Date.now() - hit.t < 12000) return json(hit.data);
+  if (hit && Date.now() - hit.t < 5000) return json(hit.data);
   try {
     const st = await rbStation(id);
     if (!st) return json({ ok: false, error: 'radio non trovata', title: '' }); // 200: il sito smette solo con questa radio
-    const data = await nowPlaying(st.url, st.name);
+    const data = await nowPlaying(st.url, st.name, id);
     if (data.artist && data.song) {
       const a = await findArt(data.artist, data.song, st.cc, data.station || st.name).catch(() => null); // v273: la copertina
       if (a) {
