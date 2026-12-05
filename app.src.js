@@ -1355,6 +1355,21 @@ Object.assign(STR.hi, {"fr.title": "दोस्त सुन रहे है�
 Object.assign(STR.bn, {"fr.title": "বন্ধুরা শুনছে", "fr.npTitle": "বন্ধুরা শুনছে", "fr.homeTitle": "আপনার বন্ধুরা শুনছে", "fr.share": "আমি কী শুনছি তা আমার বন্ধুদের দেখান", "fr.shareMe": "আপনিও বন্ধুদের দেখান আপনি কী শুনছেন", "fr.shareHint": "শুধু আপনার বন্ধুরা এটি দেখতে পায়। যেকোনো সময় বন্ধ করতে পারেন।", "fr.shareOn": "এখন আপনার বন্ধুরা দেখতে পায় আপনি কী শুনছেন।", "fr.shareOff": "আপনার বন্ধুরা আর দেখতে পায় না আপনি কী শুনছেন।", "fr.none": "এখন কোনো বন্ধু শুনছে না।", "fr.now": "এখন", "fr.ago": "{n} মিনিট আগে", "fr.someone": "একজন বন্ধু", "fr.listenTo": "{name} {what} শুনছে: আপনিও শুনুন", "fr.goneSong": "এই গানটি আর পাওয়া যাচ্ছে না।", "fr.goneRadio": "এই রেডিও এখান থেকে শোনা যায় না।", "fr.err": "আপনার পছন্দ সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।", "fr.adminNoTable": "শুধু অ্যাডমিনদের জন্য: Supabase-এ “বন্ধুরা শুনছে”-এর টেবিল নেই। amici_in_ascolto_v281.sql ফাইলটি SQL এডিটরে পেস্ট করুন (LEGGIMI দেখুন)।"});
 Object.assign(STR.ar, {"fr.title": "الأصدقاء يستمعون", "fr.npTitle": "الأصدقاء يستمعون", "fr.homeTitle": "أصدقاؤك يستمعون", "fr.share": "إظهار ما أستمع إليه لأصدقائي", "fr.shareMe": "إظهار ما تستمع إليه لأصدقائك أيضًا", "fr.shareHint": "لا يراه إلا أصدقاؤك. يمكنك إيقافه في أي وقت.", "fr.shareOn": "أصبح أصدقاؤك يرون ما تستمع إليه.", "fr.shareOff": "لم يعد أصدقاؤك يرون ما تستمع إليه.", "fr.none": "لا يوجد أصدقاء يستمعون الآن.", "fr.now": "الآن", "fr.ago": "منذ {n} د", "fr.someone": "صديق", "fr.listenTo": "{name} يستمع إلى {what}: استمع أنت أيضًا", "fr.goneSong": "هذه الأغنية لم تعد متاحة.", "fr.goneRadio": "لا يمكن الاستماع إلى هذه الإذاعة من هنا.", "fr.err": "تعذّر حفظ اختيارك. حاول مرة أخرى.", "fr.adminNoTable": "للمشرفين فقط: جدول «الأصدقاء يستمعون» غير موجود في Supabase. الصق الملف amici_in_ascolto_v281.sql في محرر SQL (انظر LEGGIMI)."});
 Object.assign(STR.pnb, {"fr.title": "یار سن رہے نیں", "fr.npTitle": "یار سن رہے نیں", "fr.homeTitle": "تہاڈے یار سن رہے نیں", "fr.share": "جو میں سناں، اوہ میرے یاراں نوں دسو", "fr.shareMe": "جو تسیں سنو، اوہ اپنے یاراں نوں وی وکھاؤ", "fr.shareHint": "ایہہ صرف تہاڈے یار ویکھ سکدے نیں۔ تسیں جدوں چاہو بند کر سکدے او۔", "fr.shareOn": "ہُن تہاڈے یار ویکھ سکدے نیں تسیں کی سن رہے او۔", "fr.shareOff": "ہُن تہاڈے یار نہیں ویکھ سکدے تسیں کی سن رہے او۔", "fr.none": "ہُن کوئی یار نہیں سن رہیا۔", "fr.now": "ہُن", "fr.ago": "{n} منٹ پہلاں", "fr.someone": "اک یار", "fr.listenTo": "{name} {what} سن رہے نیں: تسیں وی سنو", "fr.goneSong": "ایہہ گانا ہُن موجود نہیں۔", "fr.goneRadio": "ایہہ ریڈیو ایتھوں نہیں سنیا جا سکدا۔", "fr.err": "تہاڈی چوݨ محفوظ نہیں ہو سکی۔ فیر کوشش کرو۔", "fr.adminNoTable": "صرف ایڈمن لئی: Supabase تے «یار سن رہے نیں» والا ٹیبل نہیں۔ فائل amici_in_ascolto_v281.sql نوں SQL ایڈیٹر وچ پیسٹ کرو (LEGGIMI ویکھو)۔"});
+// v282: il meteo, il ponte della radio; e la lingua rumena (tutti i testi)
+Object.assign(STR.it, {"radio.finding": "Cerco un altro modo per ascoltarla…", "radio.adminOld": "Solo per chi amministra: su Supabase la funzione radio-now è una versione vecchia: molte radio non partono e mancano dei loghi. Ripubblicala con il file radio-now.ts (vedi LEGGIMI).", "radio.adminBridgeSql": "Solo per chi amministra: per il ponte delle radio manca su Supabase il file radio_e_rumeno_v282.sql (vedi LEGGIMI). Senza, le radio solo «http» non partono.", "radio.adminBridgeBudget": "Solo per chi amministra: il ponte delle radio ha finito il traffico di questo mese ({gb} GB). Le radio solo «http» ripartono il primo del mese, oppure alza il limite RADIO_BRIDGE_GB su Supabase (vedi LEGGIMI).", "radio.adminBridgeUse": "Solo per chi amministra: il ponte delle radio ha usato {used} GB su {gb} GB questo mese.", "meteo.title": "Che tempo fa", "meteo.here": "Dove sono", "meteo.hereName": "La tua posizione", "meteo.change": "Cambia posto", "meteo.add": "Aggiungi un posto", "meteo.searchPh": "Cerca una città", "meteo.searchIn": "Una città in {country}", "meteo.country": "Paese", "meteo.capital": "La capitale: {city}", "meteo.noResults": "Nessuna città con questo nome.", "meteo.saved": "I tuoi posti", "meteo.remove": "Togli {place}", "meteo.loading": "Guardo il cielo…", "meteo.error": "Il meteo non arriva. Riprova fra poco.", "meteo.retry": "Riprova", "meteo.locating": "Cerco dove sei…", "meteo.locDenied": "Non hai dato il permesso per la posizione: scegli un posto con «Cambia posto».", "meteo.locFail": "Non riesco a sapere dove sei: scegli un posto con «Cambia posto».", "meteo.tzNote": "È la città del tuo fuso orario: tocca «Dove sono» per il meteo della località in cui ti trovi.", "meteo.at": "ore {time}", "meteo.feels": "Percepita {t}", "meteo.humidity": "Umidità {n}%", "meteo.wind": "Vento {v}", "meteo.rainChance": "Pioggia {n}%", "meteo.today": "Oggi", "meteo.source": "Dati meteo", "meteo.privacy": "La tua posizione resta su questo dispositivo: ai servizi del meteo arriva solo la zona (circa 1 km).", "meteo.aria": "Meteo di {place}: {cond}, {t}", "meteo.c.clear": "Sereno", "meteo.c.partly": "Poco nuvoloso", "meteo.c.cloudy": "Nuvoloso", "meteo.c.fog": "Nebbia", "meteo.c.drizzle": "Pioviggine", "meteo.c.freezing": "Pioggia gelata", "meteo.c.rain": "Pioggia", "meteo.c.heavyRain": "Pioggia forte", "meteo.c.showers": "Rovesci", "meteo.c.snow": "Neve", "meteo.c.storm": "Temporale", "meteo.c.hail": "Grandine", "meteo.s.sun": "CHE SOLE!", "meteo.s.night": "ZZZ…", "meteo.s.cloud": "PUFF!", "meteo.s.overcast": "MMH…", "meteo.s.fog": "EH?!", "meteo.s.drizzle": "PLIC!", "meteo.s.rain": "PLIC PLOC!", "meteo.s.pour": "SPLASH!", "meteo.s.snow": "FIOCCA!", "meteo.s.storm": "KRA-BOOM!", "meteo.s.hail": "TOC TOC TOC!", "meteo.s.wind": "FIUUU!", "meteo.s.hot": "UFF!", "meteo.s.cold": "BRRR!", "meteo.b.sun": "Giornata perfetta per leggere all’aperto!", "meteo.b.night": "Notte serena: un capitolo sotto le stelle?", "meteo.b.cloud": "Qualche nuvola, nessun problema.", "meteo.b.overcast": "Cielo grigio? Ci pensa un buon fumetto.", "meteo.b.fog": "Nebbia fitta: atmosfera da giallo.", "meteo.b.drizzle": "Due gocce: tieni l’ombrello a portata di mano.", "meteo.b.rain": "Ombrello e un capitolo nuovo.", "meteo.b.pour": "Diluvia: meglio restare a leggere.", "meteo.b.snow": "Coperta, cioccolata calda e fumetti.", "meteo.b.storm": "Tuoni e fulmini: atmosfera da horror!", "meteo.b.hail": "Grandine! Al riparo, con un buon fumetto.", "meteo.b.wind": "Tieni stretto il tuo fumetto!", "meteo.b.hot": "Che caldo! Cerca un po’ d’ombra.", "meteo.b.cold": "Fa freddo: copriti bene!"});
+Object.assign(STR.en, {"radio.finding": "Looking for another way to play it…", "radio.adminOld": "Admins only: the radio-now function on Supabase is an old version, so many stations won’t play and some logos are missing. Deploy it again with the radio-now.ts file (see README).", "radio.adminBridgeSql": "Admins only: the radio bridge needs the radio_e_rumeno_v282.sql file on Supabase (see README). Without it, “http”-only stations won’t play.", "radio.adminBridgeBudget": "Admins only: the radio bridge has used up this month’s traffic ({gb} GB). “http”-only stations will play again on the 1st of the month, or raise the RADIO_BRIDGE_GB limit on Supabase (see README).", "radio.adminBridgeUse": "Admins only: the radio bridge has used {used} GB of {gb} GB this month.", "meteo.title": "Weather", "meteo.here": "Where I am", "meteo.hereName": "Your location", "meteo.change": "Change place", "meteo.add": "Add a place", "meteo.searchPh": "Search for a city", "meteo.searchIn": "A city in {country}", "meteo.country": "Country", "meteo.capital": "The capital: {city}", "meteo.noResults": "No city with this name.", "meteo.saved": "Your places", "meteo.remove": "Remove {place}", "meteo.loading": "Checking the sky…", "meteo.error": "The weather isn’t coming through. Try again soon.", "meteo.retry": "Try again", "meteo.locating": "Finding where you are…", "meteo.locDenied": "You didn’t allow location access: pick a place with “Change place”.", "meteo.locFail": "I can’t tell where you are: pick a place with “Change place”.", "meteo.tzNote": "This is your time zone’s city: tap “Where I am” for the weather where you are.", "meteo.at": "{time}", "meteo.feels": "Feels like {t}", "meteo.humidity": "Humidity {n}%", "meteo.wind": "Wind {v}", "meteo.rainChance": "Rain {n}%", "meteo.today": "Today", "meteo.source": "Weather data", "meteo.privacy": "Your location stays on this device: the weather services only get the area (about 1 km).", "meteo.aria": "Weather in {place}: {cond}, {t}", "meteo.c.clear": "Clear", "meteo.c.partly": "Partly cloudy", "meteo.c.cloudy": "Cloudy", "meteo.c.fog": "Fog", "meteo.c.drizzle": "Drizzle", "meteo.c.freezing": "Freezing rain", "meteo.c.rain": "Rain", "meteo.c.heavyRain": "Heavy rain", "meteo.c.showers": "Showers", "meteo.c.snow": "Snow", "meteo.c.storm": "Thunderstorm", "meteo.c.hail": "Hail", "meteo.s.sun": "SUNNY!", "meteo.s.night": "ZZZ…", "meteo.s.cloud": "PUFF!", "meteo.s.overcast": "HMM…", "meteo.s.fog": "HUH?!", "meteo.s.drizzle": "PLIP!", "meteo.s.rain": "PITTER-PAT!", "meteo.s.pour": "SPLASH!", "meteo.s.snow": "FLURRY!", "meteo.s.storm": "KA-BOOM!", "meteo.s.hail": "RAT-A-TAT!", "meteo.s.wind": "WHOOSH!", "meteo.s.hot": "PHEW!", "meteo.s.cold": "BRRR!", "meteo.b.sun": "Perfect day for reading outdoors!", "meteo.b.night": "Clear night: a chapter under the stars?", "meteo.b.cloud": "A few clouds, no problem.", "meteo.b.overcast": "Grey skies? A good comic will fix that.", "meteo.b.fog": "Thick fog: perfect mystery mood.", "meteo.b.drizzle": "A few drops: keep your umbrella handy.", "meteo.b.rain": "An umbrella and a new chapter.", "meteo.b.pour": "It’s pouring: better stay in and read.", "meteo.b.snow": "Blanket, hot chocolate and comics.", "meteo.b.storm": "Thunder and lightning: horror vibes!", "meteo.b.hail": "Hail! Take cover with a good comic.", "meteo.b.wind": "Hold on tight to your comic!", "meteo.b.hot": "So hot! Find some shade.", "meteo.b.cold": "It’s cold: wrap up warm!"});
+Object.assign(STR.es, {"radio.finding": "Busco otra forma de escucharla…", "radio.adminOld": "Solo para administración: en Supabase la función radio-now es una versión antigua: muchas radios no suenan y faltan logotipos. Vuelve a publicarla con el archivo radio-now.ts (mira el LÉEME).", "radio.adminBridgeSql": "Solo para administración: para el puente de las radios falta en Supabase el archivo radio_e_rumeno_v282.sql (mira el LÉEME). Sin él, las radios solo «http» no suenan.", "radio.adminBridgeBudget": "Solo para administración: el puente de las radios ha agotado el tráfico de este mes ({gb} GB). Las radios solo «http» vuelven a sonar el día 1 del mes, o sube el límite RADIO_BRIDGE_GB en Supabase (mira el LÉEME).", "radio.adminBridgeUse": "Solo para administración: el puente de las radios ha usado {used} GB de {gb} GB este mes.", "meteo.title": "El tiempo", "meteo.here": "Dónde estoy", "meteo.hereName": "Tu ubicación", "meteo.change": "Cambiar lugar", "meteo.add": "Añadir un lugar", "meteo.searchPh": "Busca una ciudad", "meteo.searchIn": "Una ciudad de {country}", "meteo.country": "País", "meteo.capital": "La capital: {city}", "meteo.noResults": "Ninguna ciudad con este nombre.", "meteo.saved": "Tus lugares", "meteo.remove": "Quitar {place}", "meteo.loading": "Miro el cielo…", "meteo.error": "El tiempo no llega. Inténtalo de nuevo en un rato.", "meteo.retry": "Reintentar", "meteo.locating": "Busco dónde estás…", "meteo.locDenied": "No has dado permiso para la ubicación: elige un lugar con «Cambiar lugar».", "meteo.locFail": "No consigo saber dónde estás: elige un lugar con «Cambiar lugar».", "meteo.tzNote": "Es la ciudad de tu huso horario: toca «Dónde estoy» para el tiempo del lugar en el que estás.", "meteo.at": "{time} h", "meteo.feels": "Sensación {t}", "meteo.humidity": "Humedad {n}%", "meteo.wind": "Viento {v}", "meteo.rainChance": "Lluvia {n}%", "meteo.today": "Hoy", "meteo.source": "Datos del tiempo", "meteo.privacy": "Tu ubicación se queda en este dispositivo: a los servicios del tiempo solo les llega la zona (aprox. 1 km).", "meteo.aria": "El tiempo en {place}: {cond}, {t}", "meteo.c.clear": "Despejado", "meteo.c.partly": "Poco nuboso", "meteo.c.cloudy": "Nublado", "meteo.c.fog": "Niebla", "meteo.c.drizzle": "Llovizna", "meteo.c.freezing": "Lluvia helada", "meteo.c.rain": "Lluvia", "meteo.c.heavyRain": "Lluvia fuerte", "meteo.c.showers": "Chubascos", "meteo.c.snow": "Nieve", "meteo.c.storm": "Tormenta", "meteo.c.hail": "Granizo", "meteo.s.sun": "¡QUÉ SOL!", "meteo.s.night": "ZZZ…", "meteo.s.cloud": "¡PUF!", "meteo.s.overcast": "MMM…", "meteo.s.fog": "¿¡EH!?", "meteo.s.drizzle": "¡PLIC!", "meteo.s.rain": "¡PLIC PLOC!", "meteo.s.pour": "¡SPLASH!", "meteo.s.snow": "¡NIEVA!", "meteo.s.storm": "¡CATAPLUM!", "meteo.s.hail": "¡TOC TOC TOC!", "meteo.s.wind": "¡FIUUU!", "meteo.s.hot": "¡UF!", "meteo.s.cold": "¡BRRR!", "meteo.b.sun": "¡Día perfecto para leer al aire libre!", "meteo.b.night": "Noche despejada: ¿un capítulo bajo las estrellas?", "meteo.b.cloud": "Alguna nube, ningún problema.", "meteo.b.overcast": "¿Cielo gris? Lo arregla un buen cómic.", "meteo.b.fog": "Niebla espesa: ambiente de novela negra.", "meteo.b.drizzle": "Cuatro gotas: ten el paraguas a mano.", "meteo.b.rain": "Paraguas y un capítulo nuevo.", "meteo.b.pour": "Diluvia: mejor quedarse a leer.", "meteo.b.snow": "Manta, chocolate caliente y cómics.", "meteo.b.storm": "Truenos y relámpagos: ¡ambiente de terror!", "meteo.b.hail": "¡Granizo! A cubierto, con un buen cómic.", "meteo.b.wind": "¡Sujeta bien tu cómic!", "meteo.b.hot": "¡Qué calor! Busca un poco de sombra.", "meteo.b.cold": "Hace frío: ¡abrígate bien!"});
+Object.assign(STR.fr, {"radio.finding": "Je cherche un autre moyen de l’écouter…", "radio.adminOld": "Réservé à l’administration : sur Supabase, la fonction radio-now est une ancienne version : beaucoup de radios ne se lancent pas et des logos manquent. Redéployez-la avec le fichier radio-now.ts (voir LISEZMOI).", "radio.adminBridgeSql": "Réservé à l’administration : pour le pont des radios, il manque sur Supabase le fichier radio_e_rumeno_v282.sql (voir LISEZMOI). Sans lui, les radios uniquement « http » ne se lancent pas.", "radio.adminBridgeBudget": "Réservé à l’administration : le pont des radios a épuisé le trafic de ce mois ({gb} Go). Les radios uniquement « http » repartiront le 1er du mois, ou augmentez la limite RADIO_BRIDGE_GB sur Supabase (voir LISEZMOI).", "radio.adminBridgeUse": "Réservé à l’administration : le pont des radios a utilisé {used} Go sur {gb} Go ce mois-ci.", "meteo.title": "La météo", "meteo.here": "Où je suis", "meteo.hereName": "Votre position", "meteo.change": "Changer de lieu", "meteo.add": "Ajouter un lieu", "meteo.searchPh": "Chercher une ville", "meteo.searchIn": "Une ville en/au {country}", "meteo.country": "Pays", "meteo.capital": "La capitale : {city}", "meteo.noResults": "Aucune ville de ce nom.", "meteo.saved": "Vos lieux", "meteo.remove": "Retirer {place}", "meteo.loading": "Je regarde le ciel…", "meteo.error": "La météo n’arrive pas. Réessayez dans un moment.", "meteo.retry": "Réessayer", "meteo.locating": "Je cherche où vous êtes…", "meteo.locDenied": "Vous n’avez pas autorisé la localisation : choisissez un lieu avec « Changer de lieu ».", "meteo.locFail": "Impossible de savoir où vous êtes : choisissez un lieu avec « Changer de lieu ».", "meteo.tzNote": "C’est la ville de votre fuseau horaire : touchez « Où je suis » pour la météo de l’endroit où vous êtes.", "meteo.at": "{time}", "meteo.feels": "Ressenti {t}", "meteo.humidity": "Humidité {n} %", "meteo.wind": "Vent {v}", "meteo.rainChance": "Pluie {n} %", "meteo.today": "Auj.", "meteo.source": "Données météo", "meteo.privacy": "Votre position reste sur cet appareil : les services météo ne reçoivent que la zone (environ 1 km).", "meteo.aria": "Météo à {place} : {cond}, {t}", "meteo.c.clear": "Ciel dégagé", "meteo.c.partly": "Peu nuageux", "meteo.c.cloudy": "Nuageux", "meteo.c.fog": "Brouillard", "meteo.c.drizzle": "Bruine", "meteo.c.freezing": "Pluie verglaçante", "meteo.c.rain": "Pluie", "meteo.c.heavyRain": "Forte pluie", "meteo.c.showers": "Averses", "meteo.c.snow": "Neige", "meteo.c.storm": "Orage", "meteo.c.hail": "Grêle", "meteo.s.sun": "QUEL SOLEIL !", "meteo.s.night": "ZZZ…", "meteo.s.cloud": "POUF !", "meteo.s.overcast": "HUM…", "meteo.s.fog": "HEIN ?!", "meteo.s.drizzle": "PLIC !", "meteo.s.rain": "PLIC PLOC !", "meteo.s.pour": "SPLASH !", "meteo.s.snow": "IL NEIGE !", "meteo.s.storm": "BRAOUM !", "meteo.s.hail": "TOC TOC TOC !", "meteo.s.wind": "FIOUUU !", "meteo.s.hot": "OUF !", "meteo.s.cold": "BRRR !", "meteo.b.sun": "Journée parfaite pour lire dehors !", "meteo.b.night": "Nuit claire : un chapitre sous les étoiles ?", "meteo.b.cloud": "Quelques nuages, aucun problème.", "meteo.b.overcast": "Ciel gris ? Une bonne BD s’en charge.", "meteo.b.fog": "Brouillard épais : ambiance polar.", "meteo.b.drizzle": "Quelques gouttes : gardez le parapluie sous la main.", "meteo.b.rain": "Un parapluie et un nouveau chapitre.", "meteo.b.pour": "Il pleut à verse : mieux vaut rester lire.", "meteo.b.snow": "Plaid, chocolat chaud et BD.", "meteo.b.storm": "Tonnerre et éclairs : ambiance horreur !", "meteo.b.hail": "De la grêle ! À l’abri, avec une bonne BD.", "meteo.b.wind": "Tenez bien votre BD !", "meteo.b.hot": "Quelle chaleur ! Cherchez un peu d’ombre.", "meteo.b.cold": "Il fait froid : couvrez-vous bien !"});
+Object.assign(STR.de, {"radio.finding": "Ich suche einen anderen Weg, ihn zu hören…", "radio.adminOld": "Nur für die Verwaltung: Die Funktion radio-now auf Supabase ist eine alte Version: Viele Sender starten nicht und einige Logos fehlen. Mit der Datei radio-now.ts erneut veröffentlichen (siehe LIESMICH).", "radio.adminBridgeSql": "Nur für die Verwaltung: Für die Radio-Brücke fehlt auf Supabase die Datei radio_e_rumeno_v282.sql (siehe LIESMICH). Ohne sie starten Sender, die nur „http“ haben, nicht.", "radio.adminBridgeBudget": "Nur für die Verwaltung: Die Radio-Brücke hat das Datenvolumen dieses Monats verbraucht ({gb} GB). Sender, die nur „http“ haben, laufen wieder ab dem 1. des Monats, oder erhöhe das Limit RADIO_BRIDGE_GB auf Supabase (siehe LIESMICH).", "radio.adminBridgeUse": "Nur für die Verwaltung: Die Radio-Brücke hat diesen Monat {used} GB von {gb} GB verbraucht.", "meteo.title": "Das Wetter", "meteo.here": "Wo ich bin", "meteo.hereName": "Dein Standort", "meteo.change": "Ort ändern", "meteo.add": "Ort hinzufügen", "meteo.searchPh": "Stadt suchen", "meteo.searchIn": "Eine Stadt in: {country}", "meteo.country": "Land", "meteo.capital": "Die Hauptstadt: {city}", "meteo.noResults": "Keine Stadt mit diesem Namen.", "meteo.saved": "Deine Orte", "meteo.remove": "{place} entfernen", "meteo.loading": "Ich schaue in den Himmel…", "meteo.error": "Das Wetter kommt nicht an. Versuch es gleich noch einmal.", "meteo.retry": "Nochmal", "meteo.locating": "Ich suche, wo du bist…", "meteo.locDenied": "Du hast den Standort nicht erlaubt: Wähle einen Ort mit „Ort ändern“.", "meteo.locFail": "Ich kann nicht herausfinden, wo du bist: Wähle einen Ort mit „Ort ändern“.", "meteo.tzNote": "Das ist die Stadt deiner Zeitzone: Tippe auf „Wo ich bin“ für das Wetter dort, wo du bist.", "meteo.at": "{time} Uhr", "meteo.feels": "Gefühlt {t}", "meteo.humidity": "Feuchte {n} %", "meteo.wind": "Wind {v}", "meteo.rainChance": "Regen {n} %", "meteo.today": "Heute", "meteo.source": "Wetterdaten", "meteo.privacy": "Dein Standort bleibt auf diesem Gerät: Die Wetterdienste erhalten nur die Gegend (etwa 1 km).", "meteo.aria": "Wetter in {place}: {cond}, {t}", "meteo.c.clear": "Klar", "meteo.c.partly": "Leicht bewölkt", "meteo.c.cloudy": "Bewölkt", "meteo.c.fog": "Nebel", "meteo.c.drizzle": "Nieselregen", "meteo.c.freezing": "Eisregen", "meteo.c.rain": "Regen", "meteo.c.heavyRain": "Starkregen", "meteo.c.showers": "Schauer", "meteo.c.snow": "Schnee", "meteo.c.storm": "Gewitter", "meteo.c.hail": "Hagel", "meteo.s.sun": "SONNE PUR!", "meteo.s.night": "ZZZ…", "meteo.s.cloud": "PUFF!", "meteo.s.overcast": "HMM…", "meteo.s.fog": "HÄ?!", "meteo.s.drizzle": "PLITSCH!", "meteo.s.rain": "PLITSCH PLATSCH!", "meteo.s.pour": "PLATSCH!", "meteo.s.snow": "ES SCHNEIT!", "meteo.s.storm": "KRAWUMM!", "meteo.s.hail": "KLONK KLONK!", "meteo.s.wind": "WUSCH!", "meteo.s.hot": "PUH!", "meteo.s.cold": "BRRR!", "meteo.b.sun": "Perfekter Tag zum Lesen im Freien!", "meteo.b.night": "Klare Nacht: ein Kapitel unter den Sternen?", "meteo.b.cloud": "Ein paar Wolken, kein Problem.", "meteo.b.overcast": "Grauer Himmel? Ein guter Comic hilft.", "meteo.b.fog": "Dichter Nebel: Krimi-Stimmung.", "meteo.b.drizzle": "Ein paar Tropfen: Schirm griffbereit halten.", "meteo.b.rain": "Schirm und ein neues Kapitel.", "meteo.b.pour": "Es schüttet: lieber drinnen lesen.", "meteo.b.snow": "Decke, heiße Schokolade und Comics.", "meteo.b.storm": "Blitz und Donner: Horror-Stimmung!", "meteo.b.hail": "Hagel! Ab ins Trockene, mit einem guten Comic.", "meteo.b.wind": "Halt deinen Comic gut fest!", "meteo.b.hot": "So heiß! Such dir etwas Schatten.", "meteo.b.cold": "Es ist kalt: zieh dich warm an!"});
+Object.assign(STR.pt, {"radio.finding": "Procurando outro jeito de ouvir…", "radio.adminOld": "Só para quem administra: no Supabase a função radio-now é uma versão antiga: muitas rádios não tocam e faltam logotipos. Publique-a de novo com o arquivo radio-now.ts (veja o LEIAME).", "radio.adminBridgeSql": "Só para quem administra: para a ponte das rádios falta no Supabase o arquivo radio_e_rumeno_v282.sql (veja o LEIAME). Sem ele, as rádios só «http» não tocam.", "radio.adminBridgeBudget": "Só para quem administra: a ponte das rádios gastou o tráfego deste mês ({gb} GB). As rádios só «http» voltam a tocar no dia 1º do mês, ou aumente o limite RADIO_BRIDGE_GB no Supabase (veja o LEIAME).", "radio.adminBridgeUse": "Só para quem administra: a ponte das rádios usou {used} GB de {gb} GB este mês.", "meteo.title": "O tempo", "meteo.here": "Onde estou", "meteo.hereName": "Sua localização", "meteo.change": "Mudar de lugar", "meteo.add": "Adicionar um lugar", "meteo.searchPh": "Procure uma cidade", "meteo.searchIn": "Uma cidade de {country}", "meteo.country": "País", "meteo.capital": "A capital: {city}", "meteo.noResults": "Nenhuma cidade com esse nome.", "meteo.saved": "Seus lugares", "meteo.remove": "Tirar {place}", "meteo.loading": "Olhando o céu…", "meteo.error": "A previsão não chega. Tente de novo daqui a pouco.", "meteo.retry": "Tentar de novo", "meteo.locating": "Procurando onde você está…", "meteo.locDenied": "Você não deu permissão de localização: escolha um lugar em «Mudar de lugar».", "meteo.locFail": "Não consigo saber onde você está: escolha um lugar em «Mudar de lugar».", "meteo.tzNote": "É a cidade do seu fuso horário: toque em «Onde estou» para ver o tempo onde você está.", "meteo.at": "{time}", "meteo.feels": "Sensação {t}", "meteo.humidity": "Umidade {n}%", "meteo.wind": "Vento {v}", "meteo.rainChance": "Chuva {n}%", "meteo.today": "Hoje", "meteo.source": "Dados do tempo", "meteo.privacy": "Sua localização fica neste aparelho: os serviços do tempo só recebem a região (cerca de 1 km).", "meteo.aria": "O tempo em {place}: {cond}, {t}", "meteo.c.clear": "Céu limpo", "meteo.c.partly": "Poucas nuvens", "meteo.c.cloudy": "Nublado", "meteo.c.fog": "Neblina", "meteo.c.drizzle": "Garoa", "meteo.c.freezing": "Chuva congelante", "meteo.c.rain": "Chuva", "meteo.c.heavyRain": "Chuva forte", "meteo.c.showers": "Pancadas de chuva", "meteo.c.snow": "Neve", "meteo.c.storm": "Tempestade", "meteo.c.hail": "Granizo", "meteo.s.sun": "QUE SOL!", "meteo.s.night": "ZZZ…", "meteo.s.cloud": "PUF!", "meteo.s.overcast": "HUM…", "meteo.s.fog": "HEIN?!", "meteo.s.drizzle": "PLIC!", "meteo.s.rain": "PLIC PLOC!", "meteo.s.pour": "SPLASH!", "meteo.s.snow": "NEVANDO!", "meteo.s.storm": "CABRUM!", "meteo.s.hail": "TOC TOC TOC!", "meteo.s.wind": "FIUUU!", "meteo.s.hot": "UFA!", "meteo.s.cold": "BRRR!", "meteo.b.sun": "Dia perfeito para ler ao ar livre!", "meteo.b.night": "Noite limpa: um capítulo sob as estrelas?", "meteo.b.cloud": "Algumas nuvens, sem problema.", "meteo.b.overcast": "Céu cinza? Um bom quadrinho resolve.", "meteo.b.fog": "Neblina densa: clima de romance policial.", "meteo.b.drizzle": "Uns pingos: deixe o guarda-chuva por perto.", "meteo.b.rain": "Guarda-chuva e um capítulo novo.", "meteo.b.pour": "Está caindo um toró: melhor ficar lendo.", "meteo.b.snow": "Cobertor, chocolate quente e quadrinhos.", "meteo.b.storm": "Trovões e relâmpagos: clima de terror!", "meteo.b.hail": "Granizo! Abrigue-se com um bom quadrinho.", "meteo.b.wind": "Segure firme o seu quadrinho!", "meteo.b.hot": "Que calor! Procure uma sombra.", "meteo.b.cold": "Está frio: agasalhe-se bem!"});
+Object.assign(STR.ru, {"radio.finding": "Ищу другой способ её послушать…", "radio.adminOld": "Только для администратора: функция radio-now на Supabase — старая версия: многие станции не играют, а некоторых логотипов нет. Опубликуйте её заново из файла radio-now.ts (см. README).", "radio.adminBridgeSql": "Только для администратора: для радиомоста на Supabase нет файла radio_e_rumeno_v282.sql (см. README). Без него станции только с «http» не играют.", "radio.adminBridgeBudget": "Только для администратора: радиомост израсходовал трафик этого месяца ({gb} ГБ). Станции только с «http» снова заиграют 1-го числа, либо увеличьте лимит RADIO_BRIDGE_GB на Supabase (см. README).", "radio.adminBridgeUse": "Только для администратора: радиомост в этом месяце использовал {used} ГБ из {gb} ГБ.", "meteo.title": "Погода", "meteo.here": "Где я", "meteo.hereName": "Ваше местоположение", "meteo.change": "Сменить место", "meteo.add": "Добавить место", "meteo.searchPh": "Найти город", "meteo.searchIn": "Город: {country}", "meteo.country": "Страна", "meteo.capital": "Столица: {city}", "meteo.noResults": "Города с таким названием нет.", "meteo.saved": "Ваши места", "meteo.remove": "Убрать: {place}", "meteo.loading": "Смотрю на небо…", "meteo.error": "Погода не загружается. Попробуйте чуть позже.", "meteo.retry": "Ещё раз", "meteo.locating": "Определяю, где вы…", "meteo.locDenied": "Вы не разрешили доступ к местоположению: выберите место через «Сменить место».", "meteo.locFail": "Не получается определить, где вы: выберите место через «Сменить место».", "meteo.tzNote": "Это город вашего часового пояса: нажмите «Где я», чтобы увидеть погоду там, где вы находитесь.", "meteo.at": "{time}", "meteo.feels": "Ощущается {t}", "meteo.humidity": "Влажность {n}%", "meteo.wind": "Ветер {v}", "meteo.rainChance": "Дождь {n}%", "meteo.today": "Сегодня", "meteo.source": "Данные о погоде", "meteo.privacy": "Ваше местоположение остаётся на этом устройстве: сервисы погоды получают только район (около 1 км).", "meteo.aria": "Погода: {place}: {cond}, {t}", "meteo.c.clear": "Ясно", "meteo.c.partly": "Малооблачно", "meteo.c.cloudy": "Облачно", "meteo.c.fog": "Туман", "meteo.c.drizzle": "Морось", "meteo.c.freezing": "Ледяной дождь", "meteo.c.rain": "Дождь", "meteo.c.heavyRain": "Сильный дождь", "meteo.c.showers": "Ливни", "meteo.c.snow": "Снег", "meteo.c.storm": "Гроза", "meteo.c.hail": "Град", "meteo.s.sun": "ВОТ ЭТО СОЛНЦЕ!", "meteo.s.night": "ХРРР…", "meteo.s.cloud": "ПУФ!", "meteo.s.overcast": "ХМ…", "meteo.s.fog": "А?!", "meteo.s.drizzle": "КАП!", "meteo.s.rain": "КАП-КАП!", "meteo.s.pour": "ПЛЮХ!", "meteo.s.snow": "СНЕГОПАД!", "meteo.s.storm": "БА-БАХ!", "meteo.s.hail": "ТУК-ТУК-ТУК!", "meteo.s.wind": "ВЖУХ!", "meteo.s.hot": "УФ!", "meteo.s.cold": "БРРР!", "meteo.b.sun": "Идеальный день, чтобы читать на улице!", "meteo.b.night": "Ясная ночь: глава под звёздами?", "meteo.b.cloud": "Пара облаков — не беда.", "meteo.b.overcast": "Серое небо? Хороший комикс поможет.", "meteo.b.fog": "Густой туман: атмосфера детектива.", "meteo.b.drizzle": "Пара капель: держите зонт под рукой.", "meteo.b.rain": "Зонт и новая глава.", "meteo.b.pour": "Льёт как из ведра: лучше остаться дома и читать.", "meteo.b.snow": "Плед, горячий шоколад и комиксы.", "meteo.b.storm": "Гром и молнии: атмосфера хоррора!", "meteo.b.hail": "Град! В укрытие — с хорошим комиксом.", "meteo.b.wind": "Держите свой комикс покрепче!", "meteo.b.hot": "Ну и жара! Найдите немного тени.", "meteo.b.cold": "Холодно: одевайтесь теплее!"});
+Object.assign(STR.zh, {"radio.finding": "正在寻找其他收听方式…", "radio.adminOld": "仅管理员可见：Supabase 上的 radio-now 函数是旧版本：很多电台无法播放，部分标志也会缺失。请用 radio-now.ts 文件重新部署（见说明文件）。", "radio.adminBridgeSql": "仅管理员可见：电台中转还需要在 Supabase 上运行 radio_e_rumeno_v282.sql 文件（见说明文件）。没有它，只有「http」地址的电台无法播放。", "radio.adminBridgeBudget": "仅管理员可见：电台中转本月的流量已用完（{gb} GB）。只有「http」地址的电台将在下月 1 日恢复，或在 Supabase 上调高 RADIO_BRIDGE_GB 限额（见说明文件）。", "radio.adminBridgeUse": "仅管理员可见：电台中转本月已用 {used} GB，共 {gb} GB。", "meteo.title": "天气", "meteo.here": "我在哪儿", "meteo.hereName": "你的位置", "meteo.change": "换个地方", "meteo.add": "添加地点", "meteo.searchPh": "搜索城市", "meteo.searchIn": "{country}的城市", "meteo.country": "国家/地区", "meteo.capital": "首都：{city}", "meteo.noResults": "没有叫这个名字的城市。", "meteo.saved": "你的地点", "meteo.remove": "移除 {place}", "meteo.loading": "正在看天…", "meteo.error": "天气暂时获取不到，请稍后再试。", "meteo.retry": "重试", "meteo.locating": "正在查找你的位置…", "meteo.locDenied": "你没有允许获取位置：请用「换个地方」选择一个地点。", "meteo.locFail": "无法确定你的位置：请用「换个地方」选择一个地点。", "meteo.tzNote": "这是你所在时区的城市：点「我在哪儿」查看你所在地的天气。", "meteo.at": "{time}", "meteo.feels": "体感 {t}", "meteo.humidity": "湿度 {n}%", "meteo.wind": "风速 {v}", "meteo.rainChance": "降雨 {n}%", "meteo.today": "今天", "meteo.source": "天气数据", "meteo.privacy": "你的位置只保存在这台设备上：天气服务只会收到大致区域（约 1 公里）。", "meteo.aria": "{place}的天气：{cond}，{t}", "meteo.c.clear": "晴", "meteo.c.partly": "少云", "meteo.c.cloudy": "多云", "meteo.c.fog": "雾", "meteo.c.drizzle": "毛毛雨", "meteo.c.freezing": "冻雨", "meteo.c.rain": "雨", "meteo.c.heavyRain": "大雨", "meteo.c.showers": "阵雨", "meteo.c.snow": "雪", "meteo.c.storm": "雷雨", "meteo.c.hail": "冰雹", "meteo.s.sun": "好大的太阳！", "meteo.s.night": "呼呼…", "meteo.s.cloud": "噗！", "meteo.s.overcast": "嗯……", "meteo.s.fog": "咦？！", "meteo.s.drizzle": "滴！", "meteo.s.rain": "滴答滴答！", "meteo.s.pour": "哗啦啦！", "meteo.s.snow": "下雪啦！", "meteo.s.storm": "轰隆隆！", "meteo.s.hail": "噼里啪啦！", "meteo.s.wind": "呼——！", "meteo.s.hot": "好热！", "meteo.s.cold": "好冷！", "meteo.b.sun": "最适合在户外看书的一天！", "meteo.b.night": "晴朗的夜晚：在星空下读一章？", "meteo.b.cloud": "有几朵云，没关系。", "meteo.b.overcast": "天灰灰的？一本好漫画就搞定。", "meteo.b.fog": "大雾弥漫：悬疑气氛拉满。", "meteo.b.drizzle": "下了几滴雨：把伞放在手边。", "meteo.b.rain": "一把伞，加上新的一章。", "meteo.b.pour": "下大雨了：还是待在家里看书吧。", "meteo.b.snow": "毯子、热巧克力和漫画。", "meteo.b.storm": "电闪雷鸣：恐怖片氛围！", "meteo.b.hail": "下冰雹了！带上好漫画去躲一躲。", "meteo.b.wind": "抓紧你的漫画！", "meteo.b.hot": "好热！找个阴凉的地方吧。", "meteo.b.cold": "天冷了：多穿点！"});
+Object.assign(STR.ja, {"radio.finding": "別の聴き方を探しています…", "radio.adminOld": "管理者のみ：Supabase の radio-now 関数が古いバージョンです。多くの局が再生できず、一部のロゴも表示されません。radio-now.ts ファイルで再デプロイしてください（説明書を参照）。", "radio.adminBridgeSql": "管理者のみ：ラジオの中継には Supabase で radio_e_rumeno_v282.sql ファイルが必要です（説明書を参照）。ないと「http」だけの局は再生できません。", "radio.adminBridgeBudget": "管理者のみ：ラジオの中継は今月の通信量を使い切りました（{gb} GB）。「http」だけの局は月初めに再開します。または Supabase で RADIO_BRIDGE_GB の上限を上げてください（説明書を参照）。", "radio.adminBridgeUse": "管理者のみ：今月のラジオ中継の使用量は {gb} GB 中 {used} GB です。", "meteo.title": "天気", "meteo.here": "現在地", "meteo.hereName": "あなたの現在地", "meteo.change": "場所を変える", "meteo.add": "場所を追加", "meteo.searchPh": "都市を検索", "meteo.searchIn": "{country}の都市", "meteo.country": "国・地域", "meteo.capital": "首都：{city}", "meteo.noResults": "この名前の都市はありません。", "meteo.saved": "あなたの場所", "meteo.remove": "{place}を削除", "meteo.loading": "空を見ています…", "meteo.error": "天気を取得できません。少ししてからもう一度お試しください。", "meteo.retry": "再試行", "meteo.locating": "現在地を探しています…", "meteo.locDenied": "位置情報が許可されていません：「場所を変える」から場所を選んでください。", "meteo.locFail": "現在地がわかりません：「場所を変える」から場所を選んでください。", "meteo.tzNote": "タイムゾーンの都市です：「現在地」をタップすると、いる場所の天気が見られます。", "meteo.at": "{time}", "meteo.feels": "体感 {t}", "meteo.humidity": "湿度 {n}%", "meteo.wind": "風 {v}", "meteo.rainChance": "降水 {n}%", "meteo.today": "今日", "meteo.source": "天気データ", "meteo.privacy": "位置情報はこの端末に残ります。天気サービスに届くのはおおよその地域（約1km）だけです。", "meteo.aria": "{place}の天気：{cond}、{t}", "meteo.c.clear": "晴れ", "meteo.c.partly": "晴れ時々くもり", "meteo.c.cloudy": "くもり", "meteo.c.fog": "霧", "meteo.c.drizzle": "霧雨", "meteo.c.freezing": "着氷性の雨", "meteo.c.rain": "雨", "meteo.c.heavyRain": "大雨", "meteo.c.showers": "にわか雨", "meteo.c.snow": "雪", "meteo.c.storm": "雷雨", "meteo.c.hail": "ひょう", "meteo.s.sun": "いい天気！", "meteo.s.night": "ZZZ…", "meteo.s.cloud": "もくもく！", "meteo.s.overcast": "どんより…", "meteo.s.fog": "もやもや…", "meteo.s.drizzle": "ポツッ！", "meteo.s.rain": "ポツポツ！", "meteo.s.pour": "ザーザー！", "meteo.s.snow": "しんしん…", "meteo.s.storm": "ゴロゴロドカーン！", "meteo.s.hail": "バラバラッ！", "meteo.s.wind": "ビューッ！", "meteo.s.hot": "あつっ！", "meteo.s.cold": "さむっ！", "meteo.b.sun": "外で読書するのにぴったりの日！", "meteo.b.night": "晴れた夜：星空の下で一章いかが？", "meteo.b.cloud": "雲が少し、問題なし。", "meteo.b.overcast": "空がどんより？いいマンガで解決。", "meteo.b.fog": "濃い霧：ミステリーの雰囲気。", "meteo.b.drizzle": "ぽつぽつ：傘を手元に。", "meteo.b.rain": "傘と新しい一章を。", "meteo.b.pour": "土砂降り：おうちで読むのが一番。", "meteo.b.snow": "毛布とホットチョコとマンガ。", "meteo.b.storm": "雷と稲妻：ホラーの雰囲気！", "meteo.b.hail": "ひょうだ！いいマンガと一緒に避難を。", "meteo.b.wind": "マンガをしっかり持って！", "meteo.b.hot": "暑い！日陰を探そう。", "meteo.b.cold": "寒い：あたたかくしてね！"});
+Object.assign(STR.hi, {"radio.finding": "इसे सुनने का कोई और तरीका ढूँढ रहे हैं…", "radio.adminOld": "केवल एडमिन के लिए: Supabase पर radio-now फ़ंक्शन पुराना संस्करण है: कई स्टेशन नहीं चलते और कुछ लोगो नहीं दिखते। radio-now.ts फ़ाइल से इसे फिर से प्रकाशित करें (README देखें)।", "radio.adminBridgeSql": "केवल एडमिन के लिए: रेडियो ब्रिज के लिए Supabase पर radio_e_rumeno_v282.sql फ़ाइल नहीं है (README देखें)। इसके बिना सिर्फ़ «http» वाले स्टेशन नहीं चलते।", "radio.adminBridgeBudget": "केवल एडमिन के लिए: रेडियो ब्रिज ने इस महीने का ट्रैफ़िक ({gb} GB) पूरा कर लिया है। सिर्फ़ «http» वाले स्टेशन महीने की 1 तारीख़ से फिर चलेंगे, या Supabase पर RADIO_BRIDGE_GB सीमा बढ़ाएँ (README देखें)।", "radio.adminBridgeUse": "केवल एडमिन के लिए: रेडियो ब्रिज ने इस महीने {gb} GB में से {used} GB इस्तेमाल किए हैं।", "meteo.title": "मौसम", "meteo.here": "मैं कहाँ हूँ", "meteo.hereName": "आपकी जगह", "meteo.change": "जगह बदलें", "meteo.add": "जगह जोड़ें", "meteo.searchPh": "शहर खोजें", "meteo.searchIn": "{country} का कोई शहर", "meteo.country": "देश", "meteo.capital": "राजधानी: {city}", "meteo.noResults": "इस नाम का कोई शहर नहीं।", "meteo.saved": "आपकी जगहें", "meteo.remove": "{place} हटाएँ", "meteo.loading": "आसमान देख रहे हैं…", "meteo.error": "मौसम नहीं आ रहा। थोड़ी देर में फिर कोशिश करें।", "meteo.retry": "फिर कोशिश करें", "meteo.locating": "आपकी जगह ढूँढ रहे हैं…", "meteo.locDenied": "आपने जगह की अनुमति नहीं दी: «जगह बदलें» से कोई जगह चुनें।", "meteo.locFail": "पता नहीं चल पा रहा कि आप कहाँ हैं: «जगह बदलें» से कोई जगह चुनें।", "meteo.tzNote": "यह आपके टाइम ज़ोन का शहर है: जहाँ आप हैं वहाँ का मौसम देखने के लिए «मैं कहाँ हूँ» दबाएँ।", "meteo.at": "{time}", "meteo.feels": "महसूस {t}", "meteo.humidity": "नमी {n}%", "meteo.wind": "हवा {v}", "meteo.rainChance": "बारिश {n}%", "meteo.today": "आज", "meteo.source": "मौसम का डेटा", "meteo.privacy": "आपकी जगह इसी डिवाइस पर रहती है: मौसम सेवाओं तक सिर्फ़ इलाक़ा (लगभग 1 किमी) पहुँचता है।", "meteo.aria": "{place} का मौसम: {cond}, {t}", "meteo.c.clear": "साफ़", "meteo.c.partly": "हल्के बादल", "meteo.c.cloudy": "बादल", "meteo.c.fog": "कोहरा", "meteo.c.drizzle": "बूँदाबाँदी", "meteo.c.freezing": "जमने वाली बारिश", "meteo.c.rain": "बारिश", "meteo.c.heavyRain": "तेज़ बारिश", "meteo.c.showers": "बौछारें", "meteo.c.snow": "बर्फ़", "meteo.c.storm": "आँधी-तूफ़ान", "meteo.c.hail": "ओले", "meteo.s.sun": "कितनी धूप!", "meteo.s.night": "ज़्ज़्ज़…", "meteo.s.cloud": "फुस्स!", "meteo.s.overcast": "हम्म…", "meteo.s.fog": "हैं?!", "meteo.s.drizzle": "टप!", "meteo.s.rain": "टप-टप!", "meteo.s.pour": "छपाक!", "meteo.s.snow": "बर्फ़ गिर रही है!", "meteo.s.storm": "कड़-कड़ धड़ाम!", "meteo.s.hail": "खट-खट-खट!", "meteo.s.wind": "सूँ-सूँ!", "meteo.s.hot": "उफ़!", "meteo.s.cold": "ब्र्र्र!", "meteo.b.sun": "बाहर पढ़ने के लिए बढ़िया दिन!", "meteo.b.night": "साफ़ रात: तारों के नीचे एक अध्याय?", "meteo.b.cloud": "थोड़े बादल, कोई बात नहीं।", "meteo.b.overcast": "आसमान धुँधला? एक अच्छी कॉमिक सब ठीक कर देगी।", "meteo.b.fog": "घना कोहरा: जासूसी कहानी जैसा माहौल।", "meteo.b.drizzle": "कुछ बूँदें: छाता पास रखें।", "meteo.b.rain": "छाता और एक नया अध्याय।", "meteo.b.pour": "मूसलाधार बारिश: घर पर पढ़ना ही अच्छा।", "meteo.b.snow": "कंबल, गरम चॉकलेट और कॉमिक्स।", "meteo.b.storm": "बिजली और गरज: हॉरर जैसा माहौल!", "meteo.b.hail": "ओले! एक अच्छी कॉमिक के साथ छत के नीचे रहें।", "meteo.b.wind": "अपनी कॉमिक कसकर पकड़ें!", "meteo.b.hot": "कितनी गर्मी! थोड़ी छाँव ढूँढें।", "meteo.b.cold": "ठंड है: अच्छी तरह ओढ़ लें!"});
+Object.assign(STR.bn, {"radio.finding": "শোনার অন্য একটি উপায় খুঁজছি…", "radio.adminOld": "শুধু অ্যাডমিনের জন্য: Supabase-এ radio-now ফাংশনটি পুরোনো সংস্করণ: অনেক স্টেশন চলে না আর কিছু লোগো দেখা যায় না। radio-now.ts ফাইল দিয়ে এটি আবার প্রকাশ করুন (README দেখুন)।", "radio.adminBridgeSql": "শুধু অ্যাডমিনের জন্য: রেডিও ব্রিজের জন্য Supabase-এ radio_e_rumeno_v282.sql ফাইলটি নেই (README দেখুন)। এটি ছাড়া শুধু «http» স্টেশনগুলো চলে না।", "radio.adminBridgeBudget": "শুধু অ্যাডমিনের জন্য: রেডিও ব্রিজ এই মাসের ট্রাফিক ({gb} GB) শেষ করে ফেলেছে। শুধু «http» স্টেশনগুলো মাসের ১ তারিখ থেকে আবার চলবে, অথবা Supabase-এ RADIO_BRIDGE_GB সীমা বাড়ান (README দেখুন)।", "radio.adminBridgeUse": "শুধু অ্যাডমিনের জন্য: রেডিও ব্রিজ এই মাসে {gb} GB-এর মধ্যে {used} GB ব্যবহার করেছে।", "meteo.title": "আবহাওয়া", "meteo.here": "আমি কোথায়", "meteo.hereName": "আপনার অবস্থান", "meteo.change": "জায়গা বদলান", "meteo.add": "জায়গা যোগ করুন", "meteo.searchPh": "শহর খুঁজুন", "meteo.searchIn": "{country}-এর একটি শহর", "meteo.country": "দেশ", "meteo.capital": "রাজধানী: {city}", "meteo.noResults": "এই নামে কোনো শহর নেই।", "meteo.saved": "আপনার জায়গাগুলো", "meteo.remove": "{place} সরান", "meteo.loading": "আকাশ দেখছি…", "meteo.error": "আবহাওয়া আসছে না। একটু পরে আবার চেষ্টা করুন।", "meteo.retry": "আবার চেষ্টা করুন", "meteo.locating": "আপনি কোথায় খুঁজছি…", "meteo.locDenied": "আপনি অবস্থানের অনুমতি দেননি: «জায়গা বদলান» থেকে একটি জায়গা বেছে নিন।", "meteo.locFail": "আপনি কোথায় আছেন বুঝতে পারছি না: «জায়গা বদলান» থেকে একটি জায়গা বেছে নিন।", "meteo.tzNote": "এটি আপনার টাইম জোনের শহর: আপনি যেখানে আছেন সেখানকার আবহাওয়ার জন্য «আমি কোথায়» চাপুন।", "meteo.at": "{time}", "meteo.feels": "অনুভূত {t}", "meteo.humidity": "আর্দ্রতা {n}%", "meteo.wind": "বাতাস {v}", "meteo.rainChance": "বৃষ্টি {n}%", "meteo.today": "আজ", "meteo.source": "আবহাওয়ার তথ্য", "meteo.privacy": "আপনার অবস্থান এই ডিভাইসেই থাকে: আবহাওয়ার সেবাগুলো শুধু এলাকাটি (প্রায় ১ কিমি) পায়।", "meteo.aria": "{place}-এর আবহাওয়া: {cond}, {t}", "meteo.c.clear": "পরিষ্কার", "meteo.c.partly": "আংশিক মেঘলা", "meteo.c.cloudy": "মেঘলা", "meteo.c.fog": "কুয়াশা", "meteo.c.drizzle": "গুঁড়ি গুঁড়ি বৃষ্টি", "meteo.c.freezing": "জমাট বৃষ্টি", "meteo.c.rain": "বৃষ্টি", "meteo.c.heavyRain": "ভারী বৃষ্টি", "meteo.c.showers": "ঝাপটা বৃষ্টি", "meteo.c.snow": "তুষার", "meteo.c.storm": "বজ্রঝড়", "meteo.c.hail": "শিলাবৃষ্টি", "meteo.s.sun": "কী রোদ!", "meteo.s.night": "ঘুম ঘুম…", "meteo.s.cloud": "পুফ!", "meteo.s.overcast": "হুম…", "meteo.s.fog": "অ্যাঁ?!", "meteo.s.drizzle": "টুপ!", "meteo.s.rain": "টুপটাপ!", "meteo.s.pour": "ঝমঝম!", "meteo.s.snow": "তুষার পড়ছে!", "meteo.s.storm": "গুড়ুম গুড়ুম!", "meteo.s.hail": "ঠকঠক ঠকঠক!", "meteo.s.wind": "শোঁ শোঁ!", "meteo.s.hot": "উফ!", "meteo.s.cold": "ব্রররর!", "meteo.b.sun": "বাইরে পড়ার জন্য দারুণ দিন!", "meteo.b.night": "পরিষ্কার রাত: তারার নিচে একটা অধ্যায়?", "meteo.b.cloud": "কয়েকটা মেঘ, কোনো সমস্যা নেই।", "meteo.b.overcast": "আকাশ ধূসর? একটা ভালো কমিকই যথেষ্ট।", "meteo.b.fog": "ঘন কুয়াশা: রহস্য গল্পের আবহ।", "meteo.b.drizzle": "কয়েক ফোঁটা: ছাতাটা হাতের কাছে রাখুন।", "meteo.b.rain": "ছাতা আর একটা নতুন অধ্যায়।", "meteo.b.pour": "মুষলধারে বৃষ্টি: ঘরে বসে পড়াই ভালো।", "meteo.b.snow": "কম্বল, গরম চকলেট আর কমিকস।", "meteo.b.storm": "বজ্র আর বিদ্যুৎ: হরর গল্পের আবহ!", "meteo.b.hail": "শিলাবৃষ্টি! একটা ভালো কমিক নিয়ে আশ্রয়ে থাকুন।", "meteo.b.wind": "আপনার কমিকটা শক্ত করে ধরুন!", "meteo.b.hot": "কী গরম! একটু ছায়া খুঁজুন।", "meteo.b.cold": "ঠান্ডা পড়েছে: ভালো করে গরম কাপড় পরুন!"});
+Object.assign(STR.ar, {"radio.finding": "أبحث عن طريقة أخرى للاستماع إليها…", "radio.adminOld": "للمشرفين فقط: الدالة radio-now على Supabase إصدار قديم: كثير من الإذاعات لا تعمل وتغيب بعض الشعارات. انشرها من جديد بالملف radio-now.ts (راجع ملف التعليمات).", "radio.adminBridgeSql": "للمشرفين فقط: لجسر الإذاعات ينقص على Supabase الملف radio_e_rumeno_v282.sql (راجع ملف التعليمات). من دونه لا تعمل الإذاعات التي لها عنوان «http» فقط.", "radio.adminBridgeBudget": "للمشرفين فقط: استهلك جسر الإذاعات حركة هذا الشهر ({gb} غيغابايت). تعود الإذاعات التي لها «http» فقط للعمل في أول الشهر، أو ارفع الحد RADIO_BRIDGE_GB على Supabase (راجع ملف التعليمات).", "radio.adminBridgeUse": "للمشرفين فقط: استخدم جسر الإذاعات هذا الشهر {used} غيغابايت من {gb} غيغابايت.", "meteo.title": "الطقس", "meteo.here": "أين أنا", "meteo.hereName": "موقعك", "meteo.change": "غيّر المكان", "meteo.add": "أضف مكانًا", "meteo.searchPh": "ابحث عن مدينة", "meteo.searchIn": "مدينة في {country}", "meteo.country": "البلد", "meteo.capital": "العاصمة: {city}", "meteo.noResults": "لا توجد مدينة بهذا الاسم.", "meteo.saved": "أماكنك", "meteo.remove": "أزل {place}", "meteo.loading": "أنظر إلى السماء…", "meteo.error": "لم يصل الطقس. حاول بعد قليل.", "meteo.retry": "أعد المحاولة", "meteo.locating": "أبحث عن مكانك…", "meteo.locDenied": "لم تسمح بالوصول إلى الموقع: اختر مكانًا من «غيّر المكان».", "meteo.locFail": "لا أستطيع معرفة مكانك: اختر مكانًا من «غيّر المكان».", "meteo.tzNote": "هذه مدينة منطقتك الزمنية: اضغط «أين أنا» لترى الطقس حيث أنت.", "meteo.at": "{time}", "meteo.feels": "المحسوسة {t}", "meteo.humidity": "الرطوبة {n}%", "meteo.wind": "الرياح {v}", "meteo.rainChance": "المطر {n}%", "meteo.today": "اليوم", "meteo.source": "بيانات الطقس", "meteo.privacy": "يبقى موقعك على هذا الجهاز: لا تصل إلى خدمات الطقس إلا المنطقة (نحو 1 كم).", "meteo.aria": "الطقس في {place}: {cond}، {t}", "meteo.c.clear": "صافٍ", "meteo.c.partly": "غائم جزئيًا", "meteo.c.cloudy": "غائم", "meteo.c.fog": "ضباب", "meteo.c.drizzle": "رذاذ", "meteo.c.freezing": "مطر متجمد", "meteo.c.rain": "مطر", "meteo.c.heavyRain": "مطر غزير", "meteo.c.showers": "زخات", "meteo.c.snow": "ثلج", "meteo.c.storm": "عاصفة رعدية", "meteo.c.hail": "بَرَد", "meteo.s.sun": "يا لها من شمس!", "meteo.s.night": "خخخ…", "meteo.s.cloud": "بوف!", "meteo.s.overcast": "همم…", "meteo.s.fog": "هاه؟!", "meteo.s.drizzle": "طق!", "meteo.s.rain": "طق طق!", "meteo.s.pour": "طششش!", "meteo.s.snow": "إنها تثلج!", "meteo.s.storm": "بوووم!", "meteo.s.hail": "طق طق طق!", "meteo.s.wind": "ووووش!", "meteo.s.hot": "أوف!", "meteo.s.cold": "بررر!", "meteo.b.sun": "يوم مثالي للقراءة في الهواء الطلق!", "meteo.b.night": "ليلة صافية: فصل تحت النجوم؟", "meteo.b.cloud": "بعض الغيوم، لا مشكلة.", "meteo.b.overcast": "سماء رمادية؟ قصة مصورة جيدة تكفي.", "meteo.b.fog": "ضباب كثيف: أجواء قصة بوليسية.", "meteo.b.drizzle": "بضع قطرات: أبقِ المظلة قريبة.", "meteo.b.rain": "مظلة وفصل جديد.", "meteo.b.pour": "المطر غزير: الأفضل أن تبقى وتقرأ.", "meteo.b.snow": "بطانية وشوكولاتة ساخنة وقصص مصورة.", "meteo.b.storm": "رعد وبرق: أجواء رعب!", "meteo.b.hail": "بَرَد! احتمِ مع قصة مصورة جيدة.", "meteo.b.wind": "أمسك قصتك المصورة جيدًا!", "meteo.b.hot": "يا للحر! ابحث عن بعض الظل.", "meteo.b.cold": "الجو بارد: تدفّأ جيدًا!"});
+Object.assign(STR.pnb, {"radio.finding": "ایہنوں سنن دا کوئی ہور طریقہ لبھ رہے آں…", "radio.adminOld": "صرف ایڈمن لئی: Supabase اتے radio-now فنکشن پرانا ورژن اے: کئی سٹیشن نئیں چلدے تے کجھ لوگو نئیں دسدے۔ radio-now.ts فائل نال ایہنوں فیر شائع کرو (README ویکھو)۔", "radio.adminBridgeSql": "صرف ایڈمن لئی: ریڈیو پل لئی Supabase اتے radio_e_rumeno_v282.sql فائل نئیں (README ویکھو)۔ ایہدے بغیر صرف «http» والے سٹیشن نئیں چلدے۔", "radio.adminBridgeBudget": "صرف ایڈمن لئی: ریڈیو پل نے ایس مہینے دا ٹریفک ({gb} GB) مکا دتا اے۔ صرف «http» والے سٹیشن مہینے دی پہلی تریخ توں فیر چلن گے، یا Supabase اتے RADIO_BRIDGE_GB دی حد ودھاؤ (README ویکھو)۔", "radio.adminBridgeUse": "صرف ایڈمن لئی: ریڈیو پل نے ایس مہینے {gb} GB وچوں {used} GB ورتے نیں۔", "meteo.title": "موسم", "meteo.here": "میں کتھے آں", "meteo.hereName": "تہاڈی تھاں", "meteo.change": "تھاں بدلو", "meteo.add": "تھاں جوڑو", "meteo.searchPh": "شہر لبھو", "meteo.searchIn": "{country} دا کوئی شہر", "meteo.country": "ملک", "meteo.capital": "راجگڑھ: {city}", "meteo.noResults": "ایس ناں دا کوئی شہر نئیں۔", "meteo.saved": "تہاڈیاں تھاواں", "meteo.remove": "{place} ہٹاؤ", "meteo.loading": "اسمان ویکھ رہے آں…", "meteo.error": "موسم نئیں آ رہیا۔ تھوڑی دیر بعد فیر کوشش کرو۔", "meteo.retry": "فیر کوشش کرو", "meteo.locating": "تہاڈی تھاں لبھ رہے آں…", "meteo.locDenied": "تسیں تھاں دی اجازت نئیں دتی: «تھاں بدلو» توں کوئی تھاں چنو۔", "meteo.locFail": "پتہ نئیں لگ رہیا تسیں کتھے او: «تھاں بدلو» توں کوئی تھاں چنو۔", "meteo.tzNote": "ایہ تہاڈے ٹائم زون دا شہر اے: جتھے تسیں او اوتھوں دا موسم ویکھن لئی «میں کتھے آں» دباؤ۔", "meteo.at": "{time}", "meteo.feels": "محسوس {t}", "meteo.humidity": "نمی {n}%", "meteo.wind": "ہوا {v}", "meteo.rainChance": "مینہ {n}%", "meteo.today": "اج", "meteo.source": "موسم دا ڈیٹا", "meteo.privacy": "تہاڈی تھاں ایسے ڈیوائس اتے رہندی اے: موسم دیاں سروساں تک صرف علاقہ (لگ بھگ 1 کلومیٹر) اپڑدا اے۔", "meteo.aria": "{place} دا موسم: {cond}، {t}", "meteo.c.clear": "صاف", "meteo.c.partly": "تھوڑے بدل", "meteo.c.cloudy": "بدل", "meteo.c.fog": "دھند", "meteo.c.drizzle": "پھوہار", "meteo.c.freezing": "جمن والا مینہ", "meteo.c.rain": "مینہ", "meteo.c.heavyRain": "تیز مینہ", "meteo.c.showers": "بوچھاڑاں", "meteo.c.snow": "برف", "meteo.c.storm": "طوفان", "meteo.c.hail": "گڑے", "meteo.s.sun": "کنی دھپ!", "meteo.s.night": "زززز…", "meteo.s.cloud": "پھُس!", "meteo.s.overcast": "ہمم…", "meteo.s.fog": "ہیں؟!", "meteo.s.drizzle": "ٹپ!", "meteo.s.rain": "ٹپ ٹپ!", "meteo.s.pour": "چھپاک!", "meteo.s.snow": "برف پے رہی اے!", "meteo.s.storm": "کڑک دھڑام!", "meteo.s.hail": "ٹھک ٹھک ٹھک!", "meteo.s.wind": "شوں شوں!", "meteo.s.hot": "اُف!", "meteo.s.cold": "برررر!", "meteo.b.sun": "باہر پڑھن لئی کمال دا دن!", "meteo.b.night": "صاف رات: تاریاں تھلے اک باب؟", "meteo.b.cloud": "کجھ بدل، کوئی گل نئیں۔", "meteo.b.overcast": "اسمان سلیٹی؟ اک چنگی کامک کافی اے۔", "meteo.b.fog": "گوڑھی دھند: جاسوسی کہانی ورگا ماحول۔", "meteo.b.drizzle": "کجھ قطرے: چھتری کول رکھو۔", "meteo.b.rain": "چھتری تے اک نواں باب۔", "meteo.b.pour": "تیز مینہ: گھر بہہ کے پڑھنا ای چنگا۔", "meteo.b.snow": "کمبل، گرم چاکلیٹ تے کامکس۔", "meteo.b.storm": "گرج تے بجلی: ڈراؤنا ماحول!", "meteo.b.hail": "گڑے! اک چنگی کامک نال چھت تھلے رہو۔", "meteo.b.wind": "اپنی کامک گھٹ کے پھڑو!", "meteo.b.hot": "کنی گرمی! تھوڑی چھاں لبھو۔", "meteo.b.cold": "ٹھنڈ اے: چنگی طرحاں کپڑے پاؤ!"});
+STR.ro = {"gate.sub":"Conținut pentru adulți","gate.body":"Această arhivă conține opere destinate unui public matur. Pentru a continua declari că ai cel puțin 18 ani și că accepți în cunoștință de cauză conținut explicit.","gate.enter":"Am cel puțin 18 ani — Deblochează","gate.leave":"Anulează","gate.legal":"Continuând declari de asemenea că respecți legile în vigoare în jurisdicția ta privind accesul la conținut pentru adulți.","apptab.home":"Acasă","apptab.messages":"Mesaje","apptab.you":"Tu","apptu.guest":"Vizitator","apptu.guestSub":"Conectează-te ca să-ți salvezi lecturile și favoritele","apptu.profile":"Profilul tău","apptu.cart":"Coș","apptu.more":"Descoperă","apptu.news":"Arhiva noutăților","apptu.guide":"Ghidul site-ului","apptu.help":"Asistență","apptu.status":"Starea site-ului","apptu.settings":"Setări","apptu.lang":"Limba","apptu.dark":"Temă întunecată","apptu.mature":"Conținut 18+","apptu.textOnly":"Doar text","apptu.push":"Activează notificările","apptu.iosNote":"Pe iPhone notificările sosesc doar dacă adaugi site-ul pe ecranul principal.","apptu.close":"Închide","apphome.resume":"Continuă","nav.library":"Cartotecă","nav.characters":"Dosare","nav.music":"Muzică","nav.founder":"Fondator","nav.admin":"Administrare","nav.login":"Conectează-te","nav.logout":"Ieși","songs.listen":"🎵 Ascultă muzică","songs.allMusic":"Muzică","songs.noneYet":"Încă nu există melodii disponibile.","hero.title1":"ARHIVA","hero.title2":"PLĂCERII INTERZISE","hero.tagline":"Benzi desenate de autor — ediție rezervată","hero.lede":"Patru sigilii, patru voci: Lucifer, Lilith, Lucifera și Lucio păzesc colecțiile acestei case. Cartoteca e deschisă tuturor — conținutul 18+ rămâne în spatele unui comutator separat, pe care îl deblochezi când vrei. Fiecare planșă se naște în engleză și intră în cartotecă așa cum este — doar limba ta de acces e treaba noastră.","hero.cta1":"Răsfoiește cartoteca","hero.cta2":"Cunoaște dosarele","characters.eyebrow":"Dosare","characters.title":"Cele Cinci Sigilii","characters.desc":"Fiecare personaj conduce o colecție proprie, cu ton și mitologie distincte.","dossier.comingSoon":"Primele capitole sunt pe drum.","library.eyebrow":"Cartotecă","library.title":"Catalogul operelor","shelf.eyebrow":"Colecție","founder.eyebrow":"Editură","founder.title":"Fondatorul","founder.role":"Fondator & Director editorial","support.eyebrow":"Susține proiectul","support.title":"Fă-ne cinste cu o cafea (sau o prăjitură)","support.desc":"LUX COMICS & MEDUSA COMICS este un proiect independent, fără abonamente sau cumpărături obligatorii. Dacă o poveste ți-a plăcut, o poți susține după bunul tău plac — cât vrei, când vrei. În mențiunea plății poți scrie ce titlu vrei să răsplătești.","support.paypal":"Donează cu PayPal","support.satispay":"Donează cu Satispay","support.revolut":"Donează cu Revolut","support.note":"Donație liberă și informală în sprijinul unui proiect personal — nu este o cumpărătură și nu dă dreptul la conținut rezervat pe care nu l-ai avea deja. Colaboratorilor nu li se cere niciodată nimic.","support.titleButton":"Susține","support.titlePanelHeading":"Susține acest titlu","support.priceNote":"Preț orientativ: €{price} — sau cât vrei.","support.freeNote":"Cumpără sau donează cât vrei, după bunul tău plac.","support.payNote":"Scrie „{title}” în mențiunea/nota plății.","support.emailLabel":"E-mail pentru a primi banda desenată","support.emailPlaceholder":"tu@email.com","support.emailSubmit":"Trimite cererea","support.emailSent":"Am primit — ți-o trimitem imediat ce plata este confirmată.","support.emailRequired":"Introdu un e-mail valid.","founder.body":"Nox Morningstar a fondat LUX COMICS & MEDUSA COMICS ca refugiu pentru povești care altundeva nu și-ar găsi locul: opere desenate pentru un public adult și conștient, unde interzisul este materie narativă, nu provocare de dragul provocării. Fiecare colecție — Lucifer, Lilith, Lucifera, Lucio — își poartă semnătura sub forma unui sigiliu, garanția unei singure viziuni editoriale în spatele unor voci diferite.","admin.eyebrow":"Zonă rezervată","admin.title":"Administrarea cartotecii","admin.noticeLabel":"Stare —","admin.tab.catalog":"Catalog","admin.tab.stats":"Statistici","admin.tab.social":"Personaje & Social","admin.tab.comments":"Comentarii","admin.tab.requests":"Cereri","admin.tab.announcements":"Noutăți","admin.tab.users":"Utilizatori","admin.tab.maintenance":"Întreținere","users.title":"Utilizatori înregistrați","users.hint":"Bifa albastră se poate acorda doar după 90 de zile de la înscriere. Decizi tu, titlu cu titlu.","users.empty":"Încă nu există utilizatori înregistrați.","users.noName":"Utilizator","users.joined":"Înscris pe","users.daysHere":"{n} zile pe site","users.eligible":"Eligibil","users.waitingDays":"încă {n} zile","users.grant":"Acordă bifa","users.revoke":"Scoate bifa","users.earlyGrantConfirm":"{name} nu a ajuns încă la 90 de zile (mai lipsesc {n}). Vrei să acorzi totuși bifa ca excepție?","notif.title":"Notificări","notif.markAll":"Marchează-le pe toate ca citite","notif.clearAll":"Șterge-le pe toate","notif.empty":"Nicio notificare.","notif.someone":"Cineva","notif.justNow":"Acum","notif.minsAgo":"acum {n} min","notif.hoursAgo":"acum {n} h","notif.daysAgo":"acum {n} z","nav.community":"Comunitate","nav.contatti":"Contacte","contatti.eyebrow":"Comunitate","contatti.title":"Contacte","contatti.signedOut":"Conectează-te ca să-ți vezi contactele.","userDir.recentChats":"Conversații recente","nav.myComics":"Benzile mele","nav.menu":"Meniu","nav.groupRead":"Citește","nav.subComics":"Benzi desenate","nav.subExtra":"Extra","nav.groupCommunity":"Comunitate","nav.groupOther":"Gestionare","pixai.eyebrow":"În evidență","pixai.communityEyebrow":"Cine iubește PixAI","pixai.communityTitle":"Comunitatea PixAI","mycomics.eyebrow":"Biblioteca ta","mycomics.title":"Benzile mele","mycomics.tab.continue":"Continuă lectura","mycomics.tab.favorites":"Favorite","mycomics.tab.purchases":"Cumpărăturile mele","mycomics.codex.owned":"{n} deținute","mycomics.codex.inProgress":"{n} în curs","mycomics.signedOut":"Conectează-te ca să-ți vezi istoricul, favoritele și cumpărăturile.","mycomics.emptyContinue":"Încă n-ai citit niciun titlu.","mycomics.emptyFavorites":"Încă nicio favorită — atinge inimioara de pe un titlu.","mycomics.emptyPurchases":"Încă nicio cumpărătură înregistrată.","mycomics.statusSeen":"Văzută de Nox","mycomics.statusPending":"În așteptare","mycomics.tab.offline":"Offline","mycomics.emptyOffline":"Momentan niciun titlu descărcat pentru offline.","offline.download":"Descarcă pentru offline","offline.remove":"Scoate din offline","offline.expiresIn":"Expiră în {n} zile","offline.expiresToday":"Expiră azi","community.eyebrow":"Dincolo de cartotecă","community.title":"Comunitate","community.rule":"Fără material pornografic: cel mult conținut senzual. Cine încalcă regula este banat și șters de pe site.","community.tabChannels":"Canale","community.tabDms":"Mesaje private","community.tabCollab":"Colaboratori","community.collabHint":"Operele publicate împreună cu colaboratorii invitați, toate într-un singur loc.","diary.tab":"Jurnal","diary.hint":"Împărtășește o fotografie, o stare sau o notă a zilei — toată lumea le va vedea aici.","diary.kindPhoto":"📷 Fotografie","diary.kindMood":"🙂 Stare","diary.kindNote":"📝 Nota zilei","diary.captionPh":"Descriere (opțional)…","diary.moodPh":"Vrei să adaugi câteva cuvinte? (opțional)…","diary.notePh":"Cum a fost azi?","diary.publish":"Publică","diary.filterAll":"Toți","diary.filterBy":"De {name} ×","diary.needPhoto":"Alege mai întâi o fotografie.","diary.needMood":"Alege mai întâi o stare.","diary.publishError":"Publicarea nu a reușit. Încearcă din nou.","diary.empty":"Încă nicio postare — fii primul.","pubProfile.notFound":"Profilul nu a fost găsit.","pubProfile.statTitles":"Titluri","pubProfile.statFriends":"prieteni","pubProfile.statFavs":"favorite","pubProfile.titlesHeading":"Titluri publicate","pubProfile.diaryHeading":"Jurnal","pubProfile.memberSince":"Membru din {date}","userDir.title":"Utilizatori","userDir.online":"Online","userDir.offline":"Offline","userDir.empty":"Încă niciun utilizator.","userDir.verifiedFriends":"Prieteni verificați","userDir.others":"Alți utilizatori","userDir.loadError":"Nu reușesc să încarc utilizatorii acum. Încearcă mai târziu.","chat.notFound":"Deschide această pagină dintr-un profil sau din panoul Utilizatori.","chat.openError":"Nu am reușit să deschidem conversația. Încearcă din nou peste puțin timp.","chat.messagePlaceholder":"Scrie un mesaj…","chat.file":"Fișier","chat.photo":"Fotografie","chat.sendError":"Mesajul nu a fost trimis. Încearcă din nou.","chat.delete":"Șterge","chat.deleteConfirm":"Ștergi această conversație? Nu se poate anula.","chat.deleteError":"Conversația nu a putut fi ștearsă. Încearcă mai târziu.","chat.newMessage":"+ Nou","chat.translate":"Tradu","chat.translateUndo":"Arată originalul","community.archive":"Arhivează","community.unarchive":"Restabilește","community.newChannelPh":"Numele noului canal (ex. Cinema)","community.createChannel":"Creează canal","community.back":"← Înapoi","community.messagePh":"Scrie un mesaj…","community.send":"Trimite","community.dmHint":"Ca să-i scrii cuiva în privat, deschide un mesaj de-al lui într-un canal și folosește „Mesaj privat”.","community.noChannels":"Încă niciun canal. Creează tu unul.","community.noMessages":"Încă niciun mesaj.","community.noDms":"Încă nicio conversație privată.","community.privateMessage":"Mesaj privat","community.report":"Raportează","community.reportPrompt":"De ce raportezi acest mesaj? (opțional)","community.reportSent":"Raportare trimisă, mulțumim.","community.you":"Tu","community.tabFriends":"Prieteni","community.addFriend":"Adaugă prieten","community.requestSent":"Cerere trimisă","community.acceptFriend":"Acceptă prietenia","community.declineFriend":"Refuză","community.pendingReceived":"Cereri primite","community.pendingSent":"Cereri trimise","community.friendsList":"Prietenii tăi","community.removeFriend":"Elimină prietenul","community.removeFriendConfirm":"Îl elimini pe {name} dintre prietenii tăi? Dacă te răzgândești, va trebui să vă împrieteniți din nou de la capăt.","community.removeFriendError":"Prietenia nu a putut fi eliminată. Încearcă mai târziu.","community.searchFriends":"Caută o persoană","community.searchFriendsPh":"Nume de utilizator…","community.noResults":"Niciun rezultat.","contatti.searchPh":"Caută după numele profilului…","contatti.tabScopri":"Descoperă","contatti.tabAmici":"Prieteni","contatti.tabRichieste":"Cereri","contatti.noRequests":"Momentan nicio cerere.","contatti.mutualFriends":"{n} prieteni comuni","contatti.private":"Profil privat","contatti.request":"Cere","servers.tab":"Servere","servers.empty":"Încă niciun server — revino curând.","servers.membersLabel":"Membri","servers.join":"Înscrie-te","servers.joined":"Înscris","servers.noMembers":"Încă niciun membru.","servers.channelsLabel":"Canale","servers.newChannelPh":"Numele noului canal…","servers.noChannels":"Încă niciun canal — creează unul.","servers.newBadge":"Nou","servers.teaser":"Încearcă serverele — spații dedicate cu canalele lor, ca PixAI.","events.tab":"Evenimente","events.upcomingLabel":"În curând","events.pastLabel":"Arhivă","events.noUpcoming":"Momentan niciun eveniment în curând.","events.noPast":"Încă niciun eveniment trecut.","events.days":"Zile","events.hours":"Ore","events.minutes":"Min","events.seconds":"Sec","events.attend":"Voi fi acolo","events.going":"Vei fi acolo ✓","events.attendeeCount":"vor participa","events.traceHasAttended":"a participat la","events.traceOn":"pe","events.traceAt":"la","events.seeAll":"Vezi toate evenimentele →","pixai.serverCta":"Intră în Comunitatea PixAI","pubProfile.statFollowers":"urmăritori","pubProfile.follow":"Urmărește","pubProfile.unfollow":"Urmărești deja","pubProfile.locked":"🔒 Acest profil este privat. Împrietenește-te ca să vezi jurnalul, titlurile și favoritele.","profile.privacyLabel":"Confidențialitate","profile.privateProfile":"Profil privat","profile.privateProfileHint":"Cine vrea să te adauge va trebui să trimită o cerere pe care o aprobi tu.","profile.privateProfileHintOn":"Profilul tău este vizibil doar pentru cei pe care îi accepți ca prieteni. Cine nu e prieten vede un profil blocat cu lacăt.","collabSession.title":"Sesiuni de creație active","collabSession.hint":"Un prieten invitat să creeze poate publica titluri doar cât timp sesiunea lui este activă.","collabSession.active":"Sesiune de creație activă","collabSession.hintCollab":"Poți adăuga titluri în cartotecă cât timp sesiunea este activă. Dacă nu reușești să termini la timp, cere o prelungire.","collabSession.requestExtension":"Nu reușesc, cere o prelungire","collabSession.countdown":"Expiră în {h}h {m}min","collabSession.expired":"Sesiune expirată.","collabSession.extensionPending":"Prelungire cerută, se așteaptă administratorul","collabSession.invite":"Invită să creeze","collabSession.inviteConfirm":"Îl inviți pe {name} să creeze și să publice timp de 24 de ore?","collabSession.inviteSent":"Invitație trimisă.","collabSession.inviteNotif":"Ai fost invitat să creezi și să publici un titlu — ai 24 de ore.","collabSession.extend48":"Prelungire 48h","myTitles.heading":"Titlurile tale publicate","myTitles.cancel":"Anulează modificarea","smallnox.title":"Asistentul tău","smallnox.blurb":"SmallNox aprobă singur comentariile și înscrierile curate și te anunță — supărat — doar când ceva pare suspect.","smallnox.communityBlurb":"SmallNox veghează asupra acestor canale — dacă scrii ceva împotriva regulilor, observă.","smallnox.modalTitle":"Salut, sunt SmallNox","smallnox.modalBody":"Verific singur comentariile și înscrierile noi: dacă sunt curate le las să treacă imediat, altfel le semnalez lui Nox Morningstar. În canalele comunității fac aceeași treabă — scrie cu respect și nu mă vei vedea niciodată supărat.","smallnox.tipsTitle":"Un sfat rapid","smallnox.tip1":"Scrie @numeutilizator într-un comentariu sau într-un mesaj ca să etichetezi pe cineva — va primi o notificare.","smallnox.tip2":"În mesajele private găsești emoji și GIF-uri sub câmpul de text.","smallnox.tip3":"În cartotecă, atinge filtrul „Colaboratori” ca să vezi lucrările unei anumite persoane.","smallnox.tip4":"În comunitatea ta, mesajele private au bife de citire și o bulină verde dacă cealaltă persoană e online.","smallnox.tip5":"Ai publicat tu un titlu? Îl poți modifica oricând din zona Administrare, chiar și după ce sesiunea a expirat.","smallnox.tip6":"Atinge emblema din stânga sus de pe orice pagină ca să te întorci imediat acasă.","smallnoxUpdates.title":"Noutăți din Arhivă","smallnoxUpdates.sub":"Ce s-a schimbat recent pe site — ți-l rezum eu.","smallnoxUpdates.close":"Am înțeles","smallnoxUpdates.viewHistory":"Vezi toate noutățile","community.loadError":"Încărcarea nu a reușit (verifică conexiunea).","community.retry":"Încearcă din nou","admin.tab.moderation":"Moderarea comunității","mod.reportsTitle":"Raportări deschise","mod.flaggedTitle":"Mesaje semnalate automat","mod.bannedTitle":"Utilizatori banați (e-mailuri blocate)","mod.empty":"Nimic momentan.","mod.typeChannel":"Mesaj în canal","mod.typeDm":"Mesaj privat","mod.hide":"Ascunde","mod.ban":"Banează și șterge","mod.noUser":"Utilizatorul nu a fost găsit.","mod.banConfirm":"Confirmi? Utilizatorul va fi banat, contul îi va fi șters și nu se va mai putea înregistra cu același e-mail.","mod.banFailed":"Operațiunea nu a reușit.","users.onlineNow":"{n} utilizatori online acum","users.onlineTag":"Online acum","announcements.eyebrow":"De la redacție","announcements.title":"Noutăți","announcements.readMore":"Citește","announcements.share":"Distribuie","announcements.downloadPdf":"Descarcă PDF-ul","announcements.archived":"Arhivat","announcements.expiresIn":"expiră în {h}h","announcements.extend":"Prelungește 24h","announcements.newTitle":"Anunț nou","announcements.f.title":"Titlu","announcements.f.body":"Text","announcements.f.link":"Link (opțional)","announcements.f.image":"Imagine (opțional — orice proporție)","announcements.f.pdf":"Fișier PDF (opțional)","announcements.publish":"Publică anunțul","announcements.publishError":"Publicarea nu a reușit. Încearcă din nou.","announcements.existingTitle":"Anunțuri publicate","announcements.empty":"Încă niciun anunț.","announcements.statusPublished":"Publicat","announcements.statusHidden":"Ascuns","announcements.hide":"Ascunde","announcements.show":"Arată","topRanked.eyebrow":"Preferatele cititorilor","topRanked.title":"Cele mai citite","latest.eyebrow":"Abia publicat","latest.title":"Ultimele capitole","latest.newTag":"Nou","profile.title":"Profilul meu","profile.sub":"Vizibil pentru ceilalți când comentezi","profile.displayName":"Nume afișat","profile.bio":"Bio (opțional)","profile.favChars":"Personaje preferate","profile.createLabel":"Creează conținut","profile.createHint":"Alege sigiliul pentru care vrei să publici — te duce la formularul potrivit, gata pregătit.","profile.avatarHd":"Fotografie de profil HD (opțional)","profile.avatarHdHint":"Arătată la rezoluție maximă celor care îți ating avatarul. Dacă nu o încarci, se vede fotografia normală.","profile.banner":"Banner de profil (opțional)","profile.socials":"Rețelele tale sociale (opționale)","profile.website":"Site web","pubProfile.favoritesHeading":"Favorite","profile.photosTab":"Fotografii","profile.videosTab":"Videoclipuri","profile.addPhoto":"+ Adaugă fotografii","profile.noPhotos":"Încă nicio fotografie.","profile.photoError":"Încărcarea nu a reușit. Încearcă din nou.","profile.deletePhotoConfirm":"Ștergi această fotografie?","profile.addVideo":"Adaugă","profile.noVideos":"Încă niciun videoclip.","profile.videoUrlPh":"Lipește un link YouTube sau Vimeo…","profile.videoUrlError":"Link nevalid — folosește un link YouTube sau Vimeo.","profile.deleteVideo":"Șterge","push.enable":"Activează notificările","push.enabled":"Notificări active","push.unsupported":"Browserul tău nu acceptă notificările push.","push.denied":"Permisiune refuzată — le poți activa din nou din setările browserului.","push.error":"Notificările nu au putut fi activate, încearcă din nou.","push.errorShort":"Eroare, încearcă din nou","push.installFirst":"Instalează pentru notificări","push.installFirstLong":"Pe iPhone/iPad notificările funcționează doar după ce instalezi site-ul: atinge Distribuie → Adaugă pe ecranul principal, apoi deschide aplicația de acolo și încearcă din nou.","profile.birthDate":"Data nașterii","profile.gender":"Sex","profile.genderUnset":"— Prefer să nu spun —","profile.genderM":"Masculin","profile.genderF":"Feminin","profile.genderX":"Altul","profile.avatarInfoEmpty":"Nicio informație suplimentară împărtășită","profile.save":"Salvează profilul","profile.saveError":"Salvarea nu a reușit. Încearcă din nou.","requests.title":"Cererile mele","requests.hint":"Un titlu pe care l-ai vrea, o traducere, o idee — scrie-mi aici, o citesc eu.","requests.placeholder":"Scrie cererea ta…","requests.submit":"Trimite cererea","requests.submitError":"Trimiterea nu a reușit. Încearcă din nou.","requests.statusNew":"În așteptare","requests.statusRead":"Citită","requests.adminTitle":"Cereri primite","requests.empty":"Nicio cerere primită.","requests.markRead":"Marchează ca citită","requests.sent":"Cerere trimisă! Îți voi răspunde cât mai curând.","sync.notConfigured":"Backend-ul Supabase nu este încă conectat — site-ul funcționează local, în așteptarea configurării.","sync.configuredNoToken":"Conectat la Supabase — îți poți publica titlurile, aici le vezi doar pe ale tale.","sync.ready":"Conectat la Supabase — ești autentificat ca administrator, modificările sunt publice pentru toți.","sync.syncing":"Sincronizare în curs…","sync.error":"Eroare de sincronizare — modificările rămân salvate doar aici, încearcă mai târziu.","sync.resync":"Sincronizează acum","admin.signin.email":"E-mail administrator","admin.signin.password":"Parolă","admin.signin.btn":"Conectează-te ca administrator","admin.signin.error":"Date de acces nevalide sau backend inaccesibil.","admin.signOut":"Ieși din administrare","admin.f.title":"Titlu","admin.f.character":"Personaj","admin.f.issue":"Număr / Volum","admin.f.date":"Data publicării","admin.f.synopsis":"Rezumat (engleză — textul operelor)","admin.add":"Adaugă în cartotecă","admin.edit":"Modifică","admin.saveChanges":"Salvează modificările","admin.export":"Exportă JSON","admin.import":"Importă JSON","footer.line":"ARHIVĂ DESCHISĂ TUTUROR · SECȚIUNEA 18+ LA CERERE · TRAD.CLAB WORKS","newsletter.eyebrow":"Rămâi la curent","newsletter.title":"Abonează-te la newsletter","newsletter.sub":"Titluri noi, colaborări și apariții — direct în căsuța ta, fără spam.","newsletter.placeholder":"tu@email.com","newsletter.submit":"Abonează-mă","newsletter.success":"Gata — verifică-ți e-mailul ca să confirmi.","newsletter.error":"Abonarea nu a reușit. Încearcă din nou.","auth.loginTitle":"Conectează-te la Arhivă","auth.registerTitle":"Creează-ți contul","auth.sub":"Cont personal","auth.username":"E-mail","auth.password":"Parolă","auth.loginBtn":"Conectează-te","auth.registerBtn":"Înregistrează-te","auth.cancel":"Anulează","auth.switchToRegister":"Nu ai cont?","auth.switchToRegisterBtn":"Înregistrează-te","auth.switchToLogin":"Ai deja un cont?","auth.switchToLoginBtn":"Conectează-te","quiz.intro":"Înainte să te înregistrezi, arată că știi Arhiva.","quiz.lockedOut":"Prea multe încercări greșite. Încearcă din nou peste {min} minute.","auth.note":"Cu contul îți regăsești favoritele și lecturile pe orice dispozitiv, scrii în comunitate și primești notificări.","err.userExists":"Numele de utilizator este deja folosit.","err.badLogin":"Date de acces nevalide.","err.required":"Completează toate câmpurile.","admin.deleted":"eliminat","admin.confirmDelete":"Elimini acest titlu din cartotecă?","filter.all":"Toate","filter.allGenres":"Toate genurile","filter.new":"Noutăți","maintenance.text":"Site în întreținere — actualizăm arhiva, revino în curând.","maintenance.toggle":"Modul întreținere (vizibil pentru toți vizitatorii)","maintenance.scheduleTitle":"Ce văd vizitatorii","maintenance.scheduleHint":"Explică de ce site-ul e în pauză și pentru cât timp — rămâne salvat și cu comutatorul oprit, așa că îl poți pregăti dinainte.","maintenance.reasonLabel":"Motiv (ce faci)","maintenance.reasonPh":"Ex. Încarc capitole noi și repar cititorul de pagini.","maintenance.startLabel":"Început estimat","maintenance.endLabel":"Sfârșit estimat","maintenance.saveSchedule":"Salvează detaliile","maintenance.scheduleSaved":"Salvat.","maintenance.fromLabel":"De la","maintenance.toLabel":"până la","night.toggle":"Închidere automată pe timp de noapte","night.hint":"Site-ul se blochează singur în fiecare noapte în acest interval orar, după ora celui care îl vizitează (în Italia, în America sau în Japonia, fiecare are noaptea lui), și se redeschide singur dimineața.","night.startLabel":"Se închide la","night.endLabel":"Se redeschide la","night.lockTitle":"Noapte bună","night.lockText":"Arhiva se închide noaptea și se redeschide dimineața.","night.reopensAt":"Se redeschide la {time}","offline.title":"Copie offline (doar pentru tine)","offline.hint":"Descarcă toate titlurile, paginile și copertele într-un singur fișier comprimat pe computerul tău — vizibil doar aici, niciodată vizitatorilor.","offline.export":"Descarcă tot pentru uz offline","offline.preparing":"Pregătire…","offline.progress":"{done}/{total} — {label}","offline.zipping":"Comprimarea fișierului…","offline.done":"Gata — verifică descărcările browserului.","offline.error":"Exportul nu a reușit.","gate.title":"Deblochează conținutul 18+","toggle.mature":"Conținut 18+","admin.f.genres":"Genuri (opțional, chiar și mai multe)","admin.f.mature":"Conținut pentru adulți (18+)","badge.allages":"Toți","state.allages":"Vezi: conținut pentru toate vârstele.","state.mature":"Vezi: conținut pentru toate vârstele + 18+ deblocat.","admin.gate.notSignedIn":"Conectează-te din butonul „Conectează-te” de sus ca să administrezi cartoteca.","admin.gate.notAdmin":"Contul {email} nu are permisiuni de administrare.","admin.f.price":"Preț (EUR, opțional)","admin.f.stock":"Exemplare disponibile (gol = nelimitate/nu e de vânzare)","stock.soldOut":"EPUIZAT","stock.left":"exemplare rămase","admin.stock.sell":"-1 exemplar (vândut)","admin.stock.restore":"Repune în vitrină","pages.label":"Paginile benzii desenate (imagini 1:1, tip carusel) — trage ca să reordonezi","pages.uploading":"Se încarcă pagina {n} din {total}…","pages.uploadError":"Încărcarea paginilor nu a reușit. Încearcă din nou.","cover.label":"Copertă (imagine de previzualizare în cartotecă)","cover.uploading":"Se încarcă coperta…","cover.change":"Schimbă coperta","cover.addExisting":"Adaugă copertă","synopsis.translating":"Traducerea rezumatului e în curs…","synopsis.translateExisting":"Tradu rezumatul","synopsis.retranslate":"Retradu rezumatul","synopsis.translateError":"Traducerea nu a reușit. Încearcă din nou.","rewatermark.button":"Refă filigranul paginilor","rewatermark.progress":"Filigran pagina {n} din {total}…","rewatermark.error":"Filigranul nu a reușit. Încearcă din nou.","rewatermark.done":"Cu filigran","catalog.permanent":"Permanent","catalog.temporary":"Pe durată determinată","catalog.makeTemporary":"Fă-l temporar","catalog.makePermanent":"Fă-l permanent","collab.name":"Colaborator (opțional)","collab.url":"Link spre profil (ex. Instagram)","collab.verified":"Colaborator verificat (arată bifa albastră)","verified.label":"Verificat","verified.commenter":"E-mail verificat","verified.founder":"Cont oficial","verified.collaborator":"Colaborator verificat","verified.notVerified":"Neverificat","collab.credit":"În colaborare cu","collab.categoryLabel":"Colaboratori","collab.categoryOption":"Colaboratori (în afara celor 4 personaje)","collab.viewAll":"vezi toate operele împreună","collab.collectionBanner":"Opere realizate cu","collab.showAll":"Arată tot","titleModal.publishedBy":"Publicat de","share.button":"Distribuie","share.tagline":"pe LUX COMICS & MEDUSA COMICS","share.copied":"Link copiat — lipește-l unde vrei să-l distribui.","share.manual":"Copiază acest text ca să-l distribui:","pdf.label":"Sau încarcă banda desenată ca PDF (A4) în loc de pagini separate","pdf.uploading":"Se încarcă PDF-ul…","pdf.download":"Descarcă PDF","pdf.preparing":"Pregătire…","pdf.loginToDownload":"Conectează-te ca să descarci PDF-ul","pdf.checking":"Verificare…","pdf.needVerified":"Susține ca să deblochezi PDF-ul","pdf.downloadError":"Descărcarea nu a reușit. Încearcă din nou.","offline.syncing":"Salvare offline: {done}/{total} titluri…","offline.downloadAll":"Descarcă tot pentru offline","entry.question":"Vrei să intri online sau să folosești versiunea offline?","entry.online":"Intră online","entry.offline":"Folosește versiunea offline","entry.wifiHint":"Sfat: conectează-te la Wi-Fi în loc de datele mobile înainte să descarci conținutul.","offline.staleWarning":"Conținutul s-ar putea să nu fie actualizat — datează de acum mai bine de 3 zile.","offline.expiryNote":"Conținutul descărcat rămâne disponibil offline 3 zile de la descărcare, apoi este șters automat ca să facă loc.","maintenance.lockTitle":"Site în întreținere","maintenance.lockText":"Actualizăm arhiva. Revino peste puțin timp.","charimg.title":"Imaginile de profil ale personajelor","social.title":"Linkuri sociale (vizibile în subsol)","social.save":"Salvează linkurile sociale","comments.moderationTitle":"Comentarii în așteptarea aprobării","comments.title":"Comentarii","comments.submit":"Trimite comentariul","comments.placeholder":"Scrie un comentariu...","comments.loginToComment":"Conectează-te ca să lași un comentariu.","comments.empty":"Încă niciun comentariu.","comments.pending":"în așteptare","comments.noPending":"Niciun comentariu în așteptare.","comments.submittedPending":"Trimis — în așteptarea aprobării.","comments.submittedPublished":"Publicat.","comments.reply":"Răspunde","fav.add":"Salvează","fav.remove":"Salvat","card.readMore":"Citește tot ↓","card.readLess":"Arată mai puțin ↑","card.details":"Detalii ↓","card.detailsLess":"Închide ↑","card.progress":"Oprit la pagina {page} din {total}","like.add":"Îmi place","like.remove":"Îți place","stats.title":"Statistici pe capitol","stats.empty":"Încă niciun titlu publicat.","stats.purchaseNote":"„Cumpărăturile” nu sunt încă reale — niciun procesator de plăți nu este conectat. „Coș” numără interesul (de câte ori a fost adăugat), nu vânzări confirmate.","stats.views":"vizualizări","stats.comments":"comentarii","stats.likes":"aprecieri","stats.saves":"salvări","stats.shares":"distribuiri","stats.cartAdds":"adăugări în coș","cart.open":"Coș","cart.title":"Coșul tău","cart.pending":"Plata e în configurare","cart.notice":"Coșul este gata, dar plata nu este încă legată de niciun procesator. Când administratorul va alege unul, vei putea finaliza cumpărătura aici.","cart.clear":"Golește coșul","cart.empty":"Coșul este gol.","cart.add":"Adaugă în coș","auth.confirmEmailSent":"Verifică-ți e-mailul ca să confirmi contul, apoi conectează-te.","servers.uncategorized":"Fără categorie","servers.newCategory":"+ Categorie nouă","servers.newCategoryPrompt":"Numele categoriei (ex. EVENIMENTE)","servers.deleteCategory":"Șterge categoria","servers.deleteCategoryConfirm":"Ștergi categoria „{name}”? Canalele ei rămân, dar ajung la „Fără categorie”.","servers.sheetNew":"Canal nou","servers.sheetEdit":"Modifică canalul","servers.editChannel":"Modifică canalul","servers.typeLabel":"Tip","servers.typeText":"Text","servers.typeVoice":"Vocal","servers.typeAnnounce":"Anunțuri","servers.chName":"Nume","servers.chNamePh":"ex. previzualizari-benzi","servers.chEmoji":"Emoji (opțional)","servers.chTopic":"Descriere scurtă (opțional)","servers.chTopicPh":"Despre ce se vorbește aici","servers.chCategory":"Categorie","servers.save":"Salvează","servers.cancel":"Anulează","servers.delete":"Șterge canalul","servers.deleteChannelConfirm":"Ștergi canalul „{name}”? Nu se poate anula.","servers.saveError":"Nu s-a putut salva. Încearcă din nou.","servers.announceLocked":"🔒 Doar echipa poate scrie în acest canal.","servers.pickChannel":"Alege un canal din stânga ca să citești mesajele sau să intri într-o cameră vocală.","servers.voiceNote":"Audio prin Daily. Camera rămâne oprită, iar chatul și partajarea ecranului sunt dezactivate. Browserul îți cere permisiunea pentru microfon prima dată.","servers.voiceJoin":"Intră în canal","servers.voiceLeave":"Ieși","servers.voiceMute":"Microfon","servers.voiceMuted":"microfon oprit","servers.voiceEmpty":"Cameră goală","servers.voiceCount1":"1 persoană în cameră","servers.voiceCountN":"{n} persoane în cameră","servers.voiceJoinError":"Nu s-a putut intra în cameră. Încearcă din nou.","fmt.bold":"Aldin","fmt.italic":"Cursiv","fmt.strike":"Tăiat","fmt.code":"Cod","fmt.spoiler":"Spoiler","fmt.quote":"Citat","fmt.emoji":"Emoji","fmt.spoilerHint":"Spoiler, atinge ca să vezi","nav.communityNews":"Noutăți în comunitate","servers.voiceConnecting":"Mă conectez…","servers.voiceNoAudio":"Nu reușesc să activez sunetul acum. Ești trecut în cameră, dar nu te poate auzi nimeni. Încearcă mai târziu.","profile.edit":"Modifică profilul","profile.editClose":"Închide modificarea","profile.noNameYet":"Alege-ți numele","profile.instagramEmbed":"Postările/reel-urile tale de pe Instagram (opționale, câte vrei)","profile.addInstagramLink":"+ Adaugă link","profile.instagramEmbedHint":"Vor apărea direct în profilul tău, așa cum le vezi pe Instagram.","profile.instagramHeading":"Instagram","sound.settingsLabel":"Sunetele notificărilor","sound.enabled":"Sunete active","sound.test":"Încearcă sunetul","community.important":"Important","events.traceFrom":"din","events.traceTo":"până la","events.liveEndsIn":"În desfășurare — se termină în","notif.verified":"Felicitări! Ai primit bifa albastră: acum apare lângă numele tău în comentarii.","users.verifiedNotice":"Bifă acordată. {name} primește o notificare, un push și un e-mail.","role.none":"Niciun rol","role.mod":"Moderator","role.coll":"Colaborator","events.addPhoto":"Adaugă fotografie","recommended.eyebrow":"Pentru tine","recommended.title":"Recomandate pentru tine","recommended.because":"Pentru că îl urmărești pe {char}","novitaArchive.eyebrow":"De la redacție","novitaArchive.title":"Arhiva noutăților","novitaArchive.desc":"Tot ce a fost publicat, chiar și ce nu mai e pe pagina principală.","novitaArchive.seeAll":"Toate noutățile →","novitaArchive.archived":"Arhivat","novitaArchive.empty":"Încă nicio noutate publicată.","novitaArchive.error":"Nu reușesc să citesc noutățile acum.","exportData.title":"Datele tale","exportData.hint":"Un fișier cu profilul tău (inclusiv data nașterii), lecturile, favoritele, notele, comentariile, jurnalul și cererile — doar pentru tine, de păstrat.","exportData.button":"Descarcă-ți datele","exportData.needLogin":"Conectează-te ca să-ți descarci datele.","exportData.preparing":"Pregătire…","exportData.done":"Descărcat.","exportData.error":"Nu a reușit.","series.f.key":"Serie (opțional — la fel pentru fiecare capitol legat)","series.f.number":"Numărul capitolului (opțional, decide ordinea)","series.chapterLabel":"Capitolul","series.partOf":"Face parte din:","series.prevChapter":"Capitolul anterior","series.nextChapter":"Capitolul următor","reader.single":"Simplă","reader.double":"Pagină dublă","reader.themeLight":"☀ Luminos","reader.themeDark":"● Întunecat","rating.none":"Încă nicio notă","statusPage.eyebrow":"Diagnostic public","statusPage.title":"Starea site-ului","statusPage.desc":"Dacă ceva nu funcționează, verifică aici înainte să scrii — această pagină o actualizează manual administratorul, nu e automată.","statusPage.empty":"Încă nicio informație publicată.","statusPage.error":"Nu reușesc să citesc starea acum.","statusPage.ok":"Totul în regulă","statusPage.warn":"Unele încetiniri","statusPage.bad":"Probleme în curs","statusPage.wordOk":"Funcțional","statusPage.wordWarn":"Încetinit","statusPage.wordBad":"Indisponibil","statusPage.updated":"actualizat","faqPage.eyebrow":"Asistență","faqPage.title":"Întrebări frecvente","faqPage.desc":"Cele mai obișnuite întrebări despre cont, bifa albastră, titluri și Luxtify.","faqPage.searchPh":"Caută o întrebare…","faqPage.noResults":"Nicio întrebare nu corespunde căutării.","faqPage.contact1":"Nu ai găsit răspunsul? Scrie de pe","faqPage.contact2":"sau lasă o cerere din","faqPage.contactProfile":"profilul tău","guidePage.eyebrow":"Începe de aici","guidePage.title":"Ghidul site-ului","guidePage.desc":"Atinge o secțiune ca să sari la ea sau derulează totul în ordine.","guidePage.prev":"Anterioara","guidePage.next":"Următoarea","sno.retry":"Încearcă din nou","sno.close":"Închide","sno.uploadStart":"Încărcare în curs…","sno.uploadDoneCaption":"ÎNCĂRCARE REUȘITĂ","sno.uploadDoneStatus":"Fișiere salvate.","sno.uploadFailStatus":"Verifică conexiunea și încearcă din nou.","sno.downloadStart":"Descărcare în curs…","sno.downloadDoneCaption":"DISPONIBIL OFFLINE","sno.downloadDoneStatus":"Titlu salvat pentru citirea offline.","sno.downloadFailStatus":"Verifică conexiunea sau spațiul disponibil.","sno.errorCaption":"CEVA N-A MERS BINE","contatti.chatTab":"Chat","contatti.newMessage":"Mesaj nou","contatti.seeAll":"Vezi toate conversațiile →","appcat.all":"Toate","appcat.allChars":"Toți","appcat.collab":"În colaborare","appcat.seeAll":"Vezi toate","appcat.grid":"Grilă","appcat.list":"Listă","appcat.titles":"{n} titluri","appcat.title1":"1 titlu","appcat.characters":"Personaje","appcat.categories":"Categorii","chat.archivedToggle":"Arhivate ({n})","chat.unarchive":"Restabilește","chat.archivedNote":"Conversație arhivată","apptu.version":"Versiunea site-ului","apptu.update":"Actualizează","follow.off":"Urmărește","follow.on":"Urmărești deja","follow.hint":"Te anunțăm când apare un capitol nou de-al lui.","follow.done":"Îl urmărești pe {name}: te vom anunța de capitolele noi","follow.undone":"Nu-l mai urmărești pe {name}","follow.error":"Nu s-a putut, încearcă din nou peste puțin timp.","a2hs.title":"Instalează LUX COMICS","a2hs.sub":"Se deschide pe tot ecranul și te anunță de mesaje și capitole noi.","a2hs.subInApp":"Deschide-o în Safari ca s-o instalezi pe telefon.","a2hs.how":"Cum se face","a2hs.install":"Instalează","a2hs.later":"Nu acum","a2hs.guideTitle":"Instalează LUX COMICS pe telefon","a2hs.step1":"Atinge Distribuie: în Safari e jos (pe iPad sus), în Chrome sus în dreapta.","a2hs.step2":"Derulează și atinge „Adaugă pe ecranul principal”.","a2hs.step3":"Atinge „Adaugă”: pictograma apare printre aplicațiile tale.","a2hs.step4":"Deschide LUX COMICS din pictogramă și activează notificările din Tu › Setări.","a2hs.inapp1":"Atinge cele trei puncte (⋯) de sus.","a2hs.inapp2":"Alege „Deschide în Safari” (sau „Deschide în browser”).","a2hs.inapp3":"Din Safari urmează pașii ca s-o instalezi.","a2hs.ok":"Am înțeles","push.askTitle":"Activează notificările","push.askSub":"Mesaje, capitole noi ale personajelor pe care le urmărești și evenimente.","push.askGo":"Activează","apptu.install":"Instalează aplicația","collab.noWorks":"Încă nicio operă în colaborare. Când vei publica una cu un colaborator, va apărea aici.","reader.flowPages":"Planșe","reader.flowScroll":"Derulare","reader.pageN":"Planșa {n}","apptab.notifications":"Notificări","apptab.cart":"Coș","apptab.share":"Distribuie aplicația","apptab.youSub":"Profil și setări","common.delete":"Șterge","del.confirmPost":"Ștergi această postare? Nu se poate anula.","del.confirmComment":"Ștergi acest comentariu?","del.confirmMessage":"Ștergi acest mesaj? Dispare și pentru cealaltă persoană.","del.confirmChannelMsg":"Ștergi acest mesaj din canal?","del.failed":"Ștergerea nu a reușit. Verifică conexiunea și încearcă din nou.","del.denied":"Nu s-a putut șterge: lipsește permisiunea.","del.linked":"Nu s-a putut șterge: mai există conținut legat.","del.offline":"Ești offline: încearcă din nou când revine conexiunea.","net.actionFailed":"Nu a reușit. Verifică conexiunea și încearcă din nou.","chat.translateFail":"Traducerea nu a reușit · încearcă din nou","chat.translateSame":"E deja în limba ta","comments.sendError":"Comentariul nu a fost trimis. Verifică conexiunea și încearcă din nou.","gif.search":"Caută GIF-uri…","gif.none":"Niciun GIF găsit","gif.error":"Căutarea GIF-urilor nu e disponibilă acum. Încearcă din nou peste puțin timp.","gif.offline":"Ești offline: GIF-urile revin odată cu conexiunea.","del.auth":"Sesiunea a expirat: reîncarcă pagina și încearcă din nou.","side.discover":"Descoperă","side.theme":"Zi sau noapte","rail.label":"Carnetul arhivei","rail.now":"Acum în arhivă","rail.online":"Online acum","rail.onlineOne":"{a} e în arhivă","rail.onlineTwo":"{a} și {b}","rail.onlineMany":"{a}, {b} și alți {n}","rail.viewsTitle":"Vizualizări","rail.views":"vizualizări","rail.today":"azi","rail.toCommunity":"Mergi la comunitate","rail.onLuxtify":"Pe Luxtify","rail.latestSong":"Ultima apariție","rail.listen":"Ascultă","rail.fromCommunity":"Din comunitate","rail.latestMsgs":"Ultimele mesaje","rail.openCommunity":"Deschide comunitatea","rail.seals":"Patru sigilii","rail.keepers":"Păzitorii","rail.collection":"Colecția lui {name}","rail.gif":"a trimis un GIF","rail.attach":"a trimis un atașament","rank.reads":"lecturi","rec.readNow":"Citește acum","push.test":"Probă","push.testTitle":"Notificări active — atinge pentru o notificare de probă","push.testBody":"Notificare de probă: dacă o vezi, pe acest dispozitiv notificările funcționează.","push.testSent":"Trimisă ✓","push.testFail":"Acest dispozitiv nu reușește să afișeze notificările. Verifică dacă sunt permise: Setări → Notificări (pe iPhone) sau setările browserului.","push.testHint":"„Probă” face să apară o notificare de pe acest dispozitiv. Dacă nu o vezi, verifică Nu deranja (Concentrare) și Setări → Notificări.","share.title":"Distribuie","share.close":"Închide","share.email":"E-mail","share.copyLink":"Copiază linkul","share.copiedShort":"Copiat ✓","share.copyManual":"Copiază-l de mai sus","share.more":"Mai mult…","share.others":"Alte aplicații","share.rowLabel":"Distribuie pe","share.note":"WhatsApp și Telegram se deschid cu contactele tale: alege cui să-l trimiți. Cine îl primește vede coperta și titlul.","share.igCopied":"Link copiat: lipește-l în chatul de Instagram care tocmai s-a deschis.","chatInfo.label":"Informații contact","chatInfo.profile":"Vezi profilul","chatInfo.background":"Fundalul chatului","chatInfo.bio":"Bio","chatInfo.numbers":"Pe site","chatInfo.friends":"prieteni","chatInfo.followers":"urmăritori","chatInfo.favs":"favorite","chatInfo.favChars":"Personaje preferate","chatInfo.photos":"Fotografii din chat","chatInfo.noPhotos":"Fotografiile pe care vi le trimiteți apar aici.","chatInfo.lastSeen":"văzut ultima dată {t}","chatInfo.privateTitle":"Profil privat","chatInfo.private":"Detaliile profilului le văd doar prietenii.","chatInfo.none":"Profilul nu a fost găsit.","nav.groupHelp":"Ajutor","smallnox.tip7":"Schimbă limba din meniul 🌐: site-ul, rezumatele, evenimentele și noutățile trec în limba ta.","smallnox.tip8":"În fișa unei benzi desenate atinge WhatsApp, Telegram, Instagram sau Facebook ca s-o trimiți cui vrei.","smallnox.tip9":"De pe computer, în Mesaje găsești lângă chat fișa persoanei: bio, prieteni și fotografiile pe care vi le-ați trimis.","support.registerDonation":"Înregistrează-ți donația","support.registerHint":"Vei primi o chitanță PDF cu data, porecla și e-mailul.","support.amountLabel":"Suma donată (opțional)","support.amountPlaceholder":"ex. 5","support.methodLabel":"Plătit cu","support.amountInvalid":"Scrie o sumă validă, de exemplu 5 sau 7,50.","support.donationSaved":"Donație înregistrată. Mulțumim!","support.receiptBtn":"Chitanță (PDF)","support.prevReceipts":"Chitanțele tale pentru acest titlu","receipt.heading":"Chitanță de donație","receipt.download":"Descarcă PDF","receipt.share":"Distribuie","receipt.lang":"Limba chitanței","receipt.close":"Închide","receipt.making":"Pregătesc chitanța…","receipt.failed":"Chitanța nu a putut fi creată. Încearcă din nou.","receipt.nonFiscal":"Document nefiscal","receipt.number":"Nr. chitanță","receipt.date":"Data","receipt.donor":"Donator","receipt.nickname":"Poreclă","receipt.email":"E-mail","receipt.donation":"Donație","receipt.reason":"Mențiune","receipt.reasonText":"Sprijin liber pentru „{title}”","receipt.amount":"Sumă","receipt.amountNone":"neindicată","receipt.method":"Metodă","receipt.status":"Stare","receipt.verified":"Plată verificată","receipt.thanks":"Mulțumim pentru sprijin!","receipt.footer":"Acest document nu este o factură și nu are valoare fiscală: atestă doar donația înregistrată pe site-ul {site}.","receipt.generated":"Creată pe {date}","support.amountPaidLabel":"Suma plătită (opțional)","receipt.headingPurchase":"Chitanță de cumpărare","receipt.buyer":"Cumpărător","receipt.purchase":"Cumpărătură","receipt.reasonPurchase":"Cumpărarea „{title}”","receipt.thanksPurchase":"Mulțumim pentru cumpărătură!","receipt.footerPurchase":"Acest document nu este o factură și nu are valoare fiscală: atestă doar cumpărătura înregistrată pe site-ul {site}.","smallnox.tip10":"Ai făcut o donație? Din „Susține” o înregistrezi și descarci chitanța PDF, cu data, porecla și e-mailul.","smallnox.tip11":"Ai cumpărat o bandă desenată? Chitanța PDF o descarci imediat după cerere și o regăsești în Benzile mele › Cumpărăturile mele.","dossier.biography":"Biografie","dossier.readMore":"Citește toată biografia","dossier.readLess":"Arată mai puțin","dossier.readBio":"Citește biografia","chat.translateBusy":"Traducerea nu e disponibilă acum · încearcă mai târziu","chat.bgUpload":"Încarcă o imagine…","chat.bgReset":"Scoate fundalul","channel.searchPh":"Caută în acest canal…","channel.searchEmpty":"Niciun mesaj nu corespunde căutării.","push.iosUpdate":"Pe iPhone și iPad notificările sosesc doar cu iOS 16.4 sau mai nou: actualizează din Setări › General › Actualizare software, apoi redeschide aplicația și încearcă din nou.","push.deniedIos":"Notificările LUX COMICS sunt blocate pe acest dispozitiv: deschide Setări › Notificări › LUX COMICS, activează „Permite notificările” și revino aici.","auth.errExists":"Există deja un cont cu acest e-mail: conectează-te în loc să te înregistrezi.","auth.errWeak":"Parolă prea scurtă: folosește cel puțin {n} caractere.","auth.errWeakRules":"Parolă prea slabă sau prea comună: alege una mai lungă, cu litere, cifre și simboluri.","auth.errEmail":"Acest e-mail nu pare valid: verifică-l.","auth.errRate":"Prea multe încercări în scurt timp: încearcă din nou peste câteva minute.","auth.errClosed":"Înregistrările noi sunt închise momentan.","auth.errNotConfirmed":"Mai întâi confirmă e-mailul: deschide mesajul pe care ți l-am trimis (uită-te și în Spam).","auth.errNetwork":"Nicio conexiune: verifică internetul și încearcă din nou.","auth.errGeneric":"Nu s-a putut: încearcă din nou peste puțin timp.","quiz.q1":"Cine este fondatorul LUX COMICS & MEDUSA COMICS?","quiz.q2":"Câte colecții principale alcătuiesc Arhiva?","quiz.q2.o":"Două|Trei|Patru|Cinci","quiz.q3":"Cine este sora lui Lucifer în acest univers?","quiz.q4":"În ce oraș se petrece colecția LUX?","quiz.q4.o":"Londra|Los Angeles|Edinburgh|New York","quiz.q5":"Cum se numește reședința lui Lucio?","quiz.q6":"În ce oraș se petrece The Black Manor?","quiz.q6.o":"Edinburgh|Los Angeles|Londra|Paris","lxcover.issue":"Nr. {n}","lxcover.stamp":"Ediție rezervată","lxcover.inIssue":"În acest număr","lxcover.signup":"Creează cont","lxcover.guest":"Răsfoiește fără cont","lxcover.sealTap":"Atinge sigiliul","lxcover.sealClick":"Dă clic pe sigiliu","lxcover.sealAria":"Rupe sigiliul: intră în Arhivă","lxcover.drag":"Sau trage colțul și răsfoiește ca vizitator","lxcover.luxtify":"Luxtify: muzică, playlisturi și podcasturi","lxcover.open":"Arhiva e deschisă","lxcover.hello":"Salut, {name}: Arhiva e deschisă","lxcover.guestToast":"Răsfoiești ca vizitator: conectează-te când vrei","lxcover.aria":"Coperta site-ului: conectează-te sau răsfoiește","lxcover.card":"Legitimația Arhivei","lxcover.read":"Citește","lxcover.openTitle":"Citește „{title}” fără cont","lxcover.newChapter":"Capitol nou","lxcover.lastChapter":"Ultimul capitol","lxcover.nOfM":"{i} din {n}","lxcover.closeBtn":"Închide albumul","lxcover.closeHint":"Închide albumul fără să ieși: se redeschide când îți atingi profilul","lxcover.who":"Cine citește?","lxcover.enter":"Intră","lxcover.enterAs":"Intră ca {name}","lxcover.dragMe":"Sau trage colțul și întoarce pagina","lxcover.switchAcc":"Schimbă contul","auth.forgot":"Ai uitat parola?","auth.forgotTitle":"Recuperează parola","auth.forgotNote":"Scrie e-mailul contului tău: îți trimitem un link ca să alegi una nouă.","auth.forgotBtn":"Trimite-mi linkul","auth.forgotSent":"Gata! Dacă e-mailul este înregistrat, în curând îți sosește un link ca să alegi o parolă nouă. Uită-te și în spam.","auth.errMail":"Momentan site-ul nu reușește să trimită e-mailul: încearcă mai târziu.","auth.forgotBackText":"Ți-ai amintit-o?","auth.backToLogin":"Înapoi la conectare","auth.resetTitle":"Alege o parolă nouă","auth.resetNew":"Parolă nouă","auth.resetRepeat":"Repetă parola nouă","auth.resetBtn":"Salvează parola","auth.resetMismatch":"Cele două parole nu sunt la fel.","auth.resetDone":"Parolă schimbată: ești înăuntru.","auth.resetExpired":"Linkul nu mai este valabil (se folosește o singură dată și expiră repede): cere altul.","auth.resetSame":"E aceeași parolă ca înainte: alege una diferită.","auth.showPass":"Arată parola","auth.hidePass":"Ascunde parola","cart.sub":"Totul împreună, cu o singură plată","cart.total":"Total","cart.step1":"Plătește totalul","cart.step2Buy":"Apoi trimite-ne cererea","cart.step2Don":"Apoi înregistrează donația","cart.payWith":"Plătește cu {m}","cart.satispayHint":"Cu Satispay suma o scrii tu: {total}.","cart.noteCode":"În nota plății scrie:","cart.copy":"Copiază","cart.copied":"Cod copiat","cart.emailLabel":"E-mail pentru a primi benzile desenate","cart.sent":"Cerere trimisă. Imediat ce plata este confirmată, primești totul la e-mailul pe care l-ai scris.","cart.donLogin":"Conectează-te ca să înregistrezi donația și să ai chitanța PDF.","cart.added":"Adăugat în coș","cart.inCartOpen":"În coș · Deschide","cart.remove":"Scoate din coș","offline.allConfirm":"Descarci toate titlurile (în total: {n}, pagini: {p}) ca să le citești și fără conexiune. Sunt multe date: mai bine pe Wi-Fi. Rămân pe telefon 3 zile. Vrei să continui?","entry.luxtifySub":"Doar muzică, playlisturi și podcasturi","lxguest.closeHint":"Închide site-ul ca pe un album: îl redeschizi când vrei, chiar și fără cont","lxguest.again":"Redeschide ca vizitator","lxguest.noteTag":"Albumul s-a închis","lxguest.noteTxt":"Cele {min} minute ca vizitator s-au terminat. Ca să citești mai departe, creează un cont gratuit: regăsești fiecare bandă desenată unde ai lăsat-o.","lxguest.tag":"Cont gratuit","lxguest.n1Title":"Îți place Arhiva?","lxguest.n1Txt":"Cu un cont gratuit îți salvezi lecturile și favoritele și reiei fiecare bandă desenată de la pagina unde ai lăsat-o, chiar și de pe alt dispozitiv.","lxguest.n2Title":"Intră în comunitate","lxguest.n2Txt":"Cu un cont gratuit scrii în comunitate, vorbești cu ceilalți cititori și primești notificările Arhivei.","lxguest.n3Title":"La {time} albumul se închide","lxguest.n3Txt":"Ca vizitator se citesc {min} minute în total: apoi e nevoie de un cont gratuit. Creează-l acum și citește mai departe fără întreruperi.","search.btn":"Caută","search.ph":"Caută benzi desenate, personaje, serii…","search.close":"Închide","search.chars":"Personaje","search.recent":"Căutate recent","search.clear":"Șterge","search.latest":"Cele mai noi apariții","search.results":"Benzi desenate","search.none":"Nicio bandă desenată pentru „{q}”.","search.noneHint":"Încearcă cu mai puține cuvinte sau cu numele unui personaj.","search.more":"Arată încă {n}","search.mature1":"Există și un rezultat pentru adulți: îl vezi dacă activezi „{toggle}”.","search.matureN":"Există și {n} rezultate pentru adulți: le vezi dacă activezi „{toggle}”.","search.keys":"↑ ↓ ca să alegi · Enter ca să deschizi · Esc ca să închizi","search.count1":"1 bandă desenată","search.countN":"{n} benzi desenate","search.wait":"Catalogul e pe drum…","lxarrive.tag":"Te așteaptă","lxarrive.aria":"Citește imediat „{title}”","lxarrive.adult":"pentru adulți: mai întâi îți cerem vârsta","lxend.tag":"Sfârșitul capitolului","lxend.follow":"Urmărește-l pe {name}: te anunțăm când apare următorul capitol.","lxend.following":"Îl urmărești deja pe {name}: te anunțăm când apare următorul capitol.","lxend.guestFollow":"Creează contul gratuit și urmărește-l pe {name}: te anunțăm când apare următorul capitol și citești fără limită de timp.","lxend.guest":"Cu un cont gratuit regăsești fiecare bandă desenată unde ai lăsat-o și citești fără limită de timp.","lxend.followBtn":"Urmărește-l pe {name}","lxend.followingBtn":"Îl urmărești pe {name}","promo.scan":"Scanează și citește","zoom.hint":"Două degete sau dublă atingere pe o planșă ca s-o mărești","zoom.help":"Două degete ca să mărești · dublă atingere · glisează lateral ca să schimbi planșa","zoom.helpMouse":"Rotița sau dublu clic ca să mărești · săgețile ca să schimbi planșa","zoom.aria":"Planșa {n} din {total}, mărită","zoom.open":"Mărește","zoom.in":"Mărește","zoom.out":"Micșorează","zoom.fit":"Potrivește pe ecran","zoom.prev":"Planșa anterioară","zoom.next":"Planșa următoare","lxapp.cardSub":"Aplicația Arhivei · gratuită","lxapp.cardPitch":"Pe tot ecranul, cu anunțuri pentru capitolele noi; se redeschide unde ai rămas.","lxapp.guideSub":"Gratuit, fără să treci prin magazin","lxapp.b1":"Pe tot ecranul","lxapp.b2":"Anunțuri pentru capitolele noi","lxapp.b3":"Continuă de unde ai rămas","lxapp.s26a":"Atinge ⋯ de lângă adresă, jos.","lxapp.s26b":"Atinge „Distribuie”.","lxapp.s26c":"Derulează și atinge „Adaugă pe ecranul principal”.","lxapp.s26d":"Lasă activat „Deschide ca aplicație web” și atinge „Adaugă”.","lxapp.done":"Instalată: găsești LUX COMICS printre aplicațiile tale.","reg.intro":"Încă puține date și ești de-al nostru: așa te găsesc prietenii și te pot menționa.","reg.account":"Și acum accesul: e-mail și parolă.","reg.nick":"Poreclă","reg.nickHint":"Între 3 și 20 de litere, cifre, _ și . — ceilalți te menționează cu @poreclă.","reg.nickBad":"Doar litere, cifre, _ și . (între 3 și 20, fără spații).","reg.nickChecking":"Verific dacă e liberă…","reg.nickFree":"Liberă ✓","reg.nickTaken":"Deja luată: încearcă alta.","reg.nickYours":"E a ta ✓","reg.name":"Nume","reg.namePh":"Cum vrei să ți se spună","reg.birth":"Data nașterii","reg.gender":"Sex","reg.nation":"Naționalitate","reg.nationPick":"— Alege țara —","reg.errNick":"Alege o poreclă: între 3 și 20 de litere, cifre, _ și .","reg.errNickTaken":"Această poreclă e deja luată: încearcă alta.","reg.errName":"Scrie-ți numele.","reg.errBirth":"Scrie-ți data nașterii.","reg.errNation":"Alege-ți naționalitatea.","reg.completeTitle":"Completează-ți profilul","reg.completeSub":"Ajung câteva secunde: așa te găsesc prietenii și te pot menționa cu @poreclă.","reg.save":"Salvează","reg.later":"Mai târziu","reg.saved":"Profil salvat ✓","reg.saveError":"Nu a fost salvat: încearcă din nou peste puțin timp.","collab.mentionHint":"Scrie porecla de pe site cu @ (de exemplu @selene_88): când apare capitolul, primesc anunțul.","notif.mention":"te-a menționat","notif.mentionDiary":"te-a menționat în jurnal","notif.mentionDiaryComment":"te-a menționat într-un comentariu din jurnal","notif.mentionChannel":"te-a menționat în canalul {name}","notif.mentionServer":"te-a menționat în serverul „{name}”","notif.mentionComments":"te-a menționat în comentariile la „{title}”","notif.mentionCollab":"te-a trecut printre colaboratorii la „{title}”","notif.groupAdded":"te-a adăugat în grupul „{name}”","group.title":"Grupuri","group.new":"Grup nou","group.empty":"Creează un grup cu prietenii tăi: fiecare mesaj ajunge la toți.","group.newTitle":"Grup nou","group.name":"Numele grupului","group.namePh":"De exemplu: Cititorii de joi","group.pick":"Alege prietenii","group.search":"Caută printre prieteni…","group.picked":"Aleși: {n}","group.noFriends":"Ca să creezi un grup ai nevoie de prieteni: adaugă-i din Contacte.","group.findFriends":"Găsește prieteni","group.create":"Creează grupul","group.created":"Grup creat ✓","group.members":"Participanți: {n}","group.noMsgs":"Încă niciun mesaj","group.admin":"Administrează","group.add":"Adaugă prieteni","group.addDo":"Adaugă","group.added":"Adăugați în grup ✓","group.noneToAdd":"Prietenii tăi sunt deja toți în grup.","group.rename":"Schimbă numele","group.renamed":"Nume schimbat ✓","group.mute":"Pune pe silențios","group.unmute":"Reactivează anunțurile","group.mutedOn":"Anunțurile acestui grup sunt pe silențios","group.mutedOff":"Anunțuri reactivate","group.mutedTag":"pe silențios","group.muteNote":"Cu „Pune pe silențios” nu-ți mai sosesc anunțurile acestui grup: mesajele le găsești oricum aici.","group.leave":"Ieși din grup","group.leaveConfirm":"Ieși din grupul „{name}”?","group.left":"Ai părăsit grupul","group.remove":"Scoate din grup","group.removeConfirm":"Îl scoți pe {name} din grup?","group.removed":"{name} nu mai este în grup","group.gone":"Nu mai faci parte din acest grup.","group.hello":"Grupul e gata: scrie primul mesaj, ajunge la toți.","group.errName":"Dă-i un nume grupului.","group.errPick":"Alege cel puțin un prieten.","group.errGeneric":"Nu a reușit: încearcă din nou peste puțin timp.","group.participants":"Participanți","photo.label":"Fotografie de profil","photo.hint":"Opțională: așa te recunosc prietenii imediat.","photo.choose":"Alege o fotografie","photo.change":"Schimbă","photo.remove":"Scoate","photo.bad":"Nu reușesc să deschid această imagine: alege alta (JPG sau PNG).","photo.tooBig":"Această imagine e prea mare: alege alta.","photo.saveFail":"Fotografia nu a fost încărcată: încearcă din nou sau scoate-o și salvează restul.","reg.birthPh":"Atinge ca să alegi data","group.photo":"Fotografia grupului","group.photoHint":"Opțională: o văd toți participanții.","group.photoAdd":"Adaugă o fotografie","group.photoChange":"Schimbă fotografia","group.photoSaved":"Fotografia grupului salvată ✓","group.photoRemoved":"Fotografia grupului scoasă","group.photoErr":"Fotografia nu a fost salvată: încearcă din nou peste puțin timp.","group.createdNoPhoto":"Grup creat. Fotografia nu a fost salvată: o poți pune din informațiile grupului.","group.errAdmin":"Doar cine administrează grupul poate face asta.","lock.badge":"Doar pentru donatori","lock.badgeOpen":"Deblocat pentru tine","lock.title":"Doar pentru donatori","lock.text":"„{title}” se citește cu o donație: când o confirmăm, se deblochează pentru tine timp de 48 de ore.","lock.donate":"Donează ca s-o citești","lock.login":"Conectează-te ca să donezi","lock.pending":"Donația ta e înregistrată: se deblochează imediat ce o confirmăm.","lock.expired":"Cele 48 de ore ale tale s-au terminat ({date}). Cu o altă donație se redeschide.","lock.openFor":"Deblocat pentru tine: {left} (până la {date})","lock.leftH":"încă {n} ore","lock.leftH1":"încă 1 oră","lock.leftM":"încă {n} minute","lock.leftM1":"încă 1 minut","lock.admin":"Doar pentru donatori — tu o citești mereu (ești administratorul).","lock.creator":"Doar pentru donatori — tu o citești mereu (ai publicat-o tu).","lock.supportNote":"Acest titlu este „Doar pentru donatori”: înregistrează-ți aici donația. Când o confirmăm, se deblochează pentru tine timp de 48 de ore.","lock.supportLogin":"Acest titlu este „Doar pentru donatori”: ca să-l deblochezi cu o donație ai nevoie de cont.","lock.donationSaved":"Donație înregistrată. Mulțumim! Când o confirmăm, „{title}” se deblochează pentru tine timp de 48 de ore.","lock.notif":"ți-a confirmat donația: „{title}” e deblocat pentru tine timp de 48 de ore","lock.ended":"Cele 48 de ore pentru „{title}” s-au terminat. Mulțumim că l-ai susținut!","legal.privacy":"Confidențialitate","legal.terms":"Regulile site-ului","legal.a11y":"Accesibilitate","legal.newsConsent":"Abonându-te accepți să primești e-mailurile noastre: te dezabonezi când vrei.","legal.privacyLink":"Cum folosim datele tale","legal.tuRow":"Confidențialitate și reguli","delAcc.title":"Șterge-mi contul","delAcc.hint":"Șterge pentru totdeauna profilul și tot ce ai scris și publicat. Înainte, dacă vrei, descarcă-ți datele.","delAcc.button":"Șterge-mi contul","delAcc.confirmTitle":"Îți ștergi contul?","delAcc.confirmText":"Nu se poate anula. Se șterg pentru totdeauna:","delAcc.l1":"profilul, fotografiile și data nașterii","delAcc.l2":"comentariile, jurnalul, mesajele și postările","delAcc.l3":"lecturile, favoritele, notele, prietenii și persoanele pe care le urmărești","delAcc.keep":"Rămân, fără numele tău, serverele și grupurile folosite și de alții, precum și donațiile și cumpărăturile deja înregistrate (pentru contabilitate).","delAcc.check":"Am înțeles: contul meu dispare pentru totdeauna.","delAcc.go":"Șterge pentru totdeauna","delAcc.cancel":"Anulează","delAcc.working":"Șterg…","delAcc.done":"Contul tău a fost șters. Mulțumim că ai trecut prin Arhivă.","delAcc.errShared":"Ai creat spații folosite și de alte persoane (de exemplu un server): scrie-ne la {mail} și îl ștergem împreună.","delAcc.errAdmin":"Contul administratorului nu se șterge de aici.","delAcc.errNotReady":"Această funcție nu este încă activă: scrie-ne la {mail} și îl ștergem noi.","delAcc.error":"Contul nu a putut fi șters. Încearcă mai târziu sau scrie-ne la {mail}.","rating.votes1":"{n} notă","rating.votesN":"{n} note","rating.starLabel":"Notă: {n} din 5","offline.short":"Descarcă","offline.shortSaved":"Descărcat","events.attended1":"1 a participat","events.attendedN":"{n} au participat","blog.nav":"Blog","blog.gazette":"Gazeta Arhivei","blog.motto":"Știri, actualizări și lecturi din Arhivă și împrejurimi","blog.free":"Gratuit pentru toți","blog.issue":"Anul {y} · Nr. {n}","blog.editionNight":"Ediția de noapte","blog.editionDay":"Ediția de zi","blog.filtersLabel":"Secțiunile blogului","blog.filterAll":"Tot","blog.filter.news":"Știri","blog.filter.update":"Actualizări","blog.filter.link":"De pe web","blog.kind.news":"Știre","blog.kind.update":"Actualizare","blog.kind.link":"De pe web","blog.pinned":"În evidență","blog.draft":"Ciornă","blog.draftNote":"Ciornă: o vezi doar tu","blog.empty":"Blogul abia s-a născut: primul articol vine curând.","blog.emptyFilter":"Încă nimic în această secțiune.","blog.error":"Nu reușesc să citesc blogul acum. Încearcă din nou peste puțin timp.","blog.more":"Alte articole","blog.write":"Scrie un articol","blog.edit":"Modifică","blog.back":"Toate articolele","blog.by":"de {name}","blog.updated":"actualizat pe {date}","blog.readTime":"{n} min de lectură","blog.translated":"Tradus automat din original ({lang}).","blog.originalShown":"Citești originalul.","blog.showOriginal":"Citește originalul","blog.showTranslation":"Citește traducerea","blog.source":"Sursa: {name}","blog.readOn":"Citește pe {site}","blog.notFound":"Acest articol nu există (poate a fost scos).","blog.others":"De citit și","blog.comments1":"1 comentariu","blog.commentsN":"{n} comentarii","blog.comLogin":"Ca să comentezi îți trebuie un cont (e gratuit). Ca să citești, nu: blogul e al tuturor.","blog.signup":"Creează un cont","blog.comWrite":"Comentariul tău","blog.comHint":"Comentariul tău se vede după aprobare.","blog.comEmpty":"Scrie ceva înainte să trimiți.","blog.comError":"Nu reușesc să citesc comentariile acum.","blog.approve":"Aprobă","blog.cover":"Copertă cu QR","blog.coverSub":"Prima pagină a Gazetei cu QR-ul care duce la articol: pentru Instagram, WhatsApp și unde vrei.","blog.coverAlt":"Previzualizarea copertei cu QR","blog.fmtLabel":"Format","blog.fmt.story":"Story 9:16","blog.fmt.post":"Postare 4:5","blog.fmt.square":"Pătrat 1:1","blog.fmt.og":"Previzualizare link","blog.studioLang":"Limba copertei","blog.studioDl":"Descarcă","blog.studioShare":"Distribuie","blog.studioWait":"Pregătesc coperta…","blog.studioTip":"Pe telefon „Distribuie” deschide meniul de distribuire: acolo alegi Instagram, WhatsApp sau altă aplicație. În story, spațiul de sus și de jos rămâne liber pentru butoanele Instagram.","blog.studioSaved":"Descărcată: {name}","blog.studioAgain":"Gata: atinge din nou „Distribuie”.","blog.studioFail":"Nu reușesc să creez imaginea: încearcă din nou.","blog.scan":"Scanează QR-ul ca să citești articolul","blog.homeEyebrow":"De pe blog","blog.homeAll":"Citește blogul →","notif.blogComment":"a comentat pe blog: „{title}”","notif.mentionBlog":"te-a menționat în comentariile blogului „{title}”","blog.reads1":"1 lectură","blog.readsN":"{n} lecturi","blog.like":"Îmi place","blog.liked":"Îți place","blog.likeAdd":"Dă „Îmi place”","blog.likeRemove":"Retrage „Îmi place”","blog.likes1":"1 apreciere","blog.likesN":"{n} aprecieri","blog.likeErr":"„Îmi place” nu a fost salvat: încearcă din nou peste puțin timp.","blog.popTag":"Ultima știre","blog.popRead":"Citește articolul","blog.popWhere":"Blogul îl găsești mereu în „{you}” › „{blog}”.","blog.doc1":"Document","blog.docN":"Documente","blog.docOpen":"Deschide","blog.docGet":"Descarcă","blog.docOpenAria":"Deschide PDF-ul „{name}”","blog.docGetAria":"Descarcă PDF-ul „{name}”","promo.scanPatreon":"Scanează și urmărește-mă pe Patreon","promo.onPatreon":"Pe Patreon","radio.nav":"Radio","radio.title":"Radio","radio.world":"Toată lumea","radio.count":"{n} radiouri","radio.country":"Țara","radio.search":"Caută un radio","radio.top":"Cele mai ascultate","radio.found":"Radiouri găsite","radio.recent":"Ascultate recent","radio.more":"Alte radiouri","radio.loading":"Caut radiourile…","radio.empty":"Niciun radio cu acest nume.","radio.none":"Niciun radio pentru această țară.","radio.searchAll":"Caută în toată lumea","radio.error":"Nu reușesc să încarc radiourile. Verifică conexiunea și încearcă din nou.","radio.retry":"Încearcă din nou","radio.play":"Ascultă {name}","radio.pauseName":"Pune pe pauză {name}","radio.pause":"Pauză","radio.resume":"Continuă","radio.stop":"Oprește radioul","radio.connecting":"Mă conectez…","radio.live":"În direct","radio.onAir":"În eter","radio.paused":"Pe pauză","radio.cantPlay":"Acest radio nu se aude aici acum. Încearcă altul.","radio.close":"Închide","radio.source":"Lista radiourilor: Radio Browser","radio.homeTitle":"Radio · {country}","radio.homeAll":"Toate","radio.here":"ești aici","msg.title":"Mesaje","msg.newChat":"Mesaj nou","msg.searchPh":"Caută un chat sau un prieten","msg.searchClear":"Șterge căutarea","msg.fAll":"Toate","msg.fUnread":"Necitite","msg.fFav":"Favorite","msg.noUnread":"Ai citit tot ✓","msg.noFav":"Niciun chat favorit: atinge ⋯ pe un chat și alege „Adaugă la favorite”.","msg.noMatch":"Niciun chat găsit.","msg.startWith":"Scrie-i unui prieten","msg.pick":"Alege un chat sau scrie-i unui prieten.","msg.today":"Azi","msg.yesterday":"Ieri","msg.unread1":"1 mesaj necitit","msg.unreadN":"{n} mesaje necitite","msg.toBottom":"Mergi la ultimul mesaj","msg.reply":"Răspunde","msg.replyCancel":"Anulează răspunsul","msg.copy":"Copiază textul","msg.copied":"Text copiat ✓","msg.cancel":"Anulează","msg.more":"Alte acțiuni","msg.msgActions":"Acțiuni pentru mesaj","msg.favAdd":"Adaugă la favorite","msg.favRemove":"Scoate de la favorite","msg.favOn":"Adăugat la favorite ★","msg.favOff":"Scos de la favorite","msg.archived":"Chat arhivat","msg.unarchived":"Chat restabilit","msg.markRead":"Marchează ca citit","msg.deleteChat":"Șterge chatul","msg.chatDeleted":"Chat șters","msg.deleted":"Mesaj șters","msg.groupInfo":"Informații grup","msg.seenToday":"văzut ultima dată azi la {t}","msg.seenYesterday":"văzut ultima dată ieri la {t}","msg.seenOn":"văzut ultima dată pe {d}","msg.attach":"Atașează o fotografie sau un fișier","msg.back":"Înapoi","msg.earlier":"Mesaje anterioare","msg.failed":"Netrimis · atinge ca să încerci din nou","msg.quoteGo":"Mergi la mesaj","msg.read2":"Citit","msg.sent":"Trimis","radio.listening":"În ascultare","radio.change":"Schimbă radioul","radio.tapResume":"Atinge ▶ ca să continui","radio.admin404":"Doar pentru administrare: ca să vezi melodiile și copertele, publică pe Supabase funcția radio-now (vezi CITEȘTE-MĂ).","radio.admin401":"Doar pentru administrare: pe Supabase, în funcția radio-now, oprește „Verify JWT” (vezi CITEȘTE-MĂ).","radio.npFrom":"Asculți de la","radio.npOpen":"Deschide radioul pe tot ecranul","radio.fav":"Salvează printre radiourile tale","radio.unfav":"Scoate din radiourile tale","radio.favs":"Radiourile tale","radio.favAdded":"Salvat printre radiourile tale","radio.favRemoved":"Scos din radiourile tale","radio.since":"în eter de {n} min","radio.sinceNew":"abia a început","radio.prevSt":"Radioul anterior","radio.nextSt":"Radioul următor","radio.sleep":"Oprește radioul peste un timp","radio.sleepOn":"Radioul se oprește peste {n} min","radio.sleepOff":"Cronometru scos: radioul nu se oprește singur","radio.sleepDone":"Radio oprit: cronometrul s-a terminat","radio.share":"Distribuie","radio.shareSong":"Ascult „{song}” de {artist} pe {radio}","radio.shareSong2":"Ascult „{song}” pe {radio}","radio.shareRadio":"Ascult {radio}","radio.copied":"Copiat: lipește-l unde vrei","radio.history":"Mai devreme în eter","radio.others":"Alte radiouri","radio.searchPh":"Caută un radio, un oraș sau un gen","radio.inWorld":"În restul lumii","radio.countries":"Țări","radio.genres":"Genuri","radio.genreAll":"Toate","radio.noMatch":"Niciun radio găsit. Încearcă alt cuvânt, un oraș sau un gen.","radio.g.pop":"Pop","radio.g.rock":"Rock","radio.g.jazz":"Jazz","radio.g.classical":"Clasică","radio.g.news":"Știri","radio.g.dance":"Dance","radio.g.80s":"Anii ’80","radio.g.chill":"Chill","radio.g.hiphop":"Hip hop","radio.g.latin":"Latino","radio.devices":"Ascultă pe","radio.devThis":"Acest dispozitiv","radio.devOn":"Asculți pe {dev}","radio.devCtl":"Radioul cântă pe {dev}: cel pe care îl atingi pornește acolo.","radio.devListenHere":"Ascultă aici","radio.devPlays":"Cântă: {radio}","radio.devPausedOn":"Pe pauză: {radio}","radio.devIdle":"Radio oprit","radio.devSearch":"Îți caut dispozitivele…","radio.devHint":"Nu vezi celălalt dispozitiv? Acolo deschide site-ul, intră cu contul tău și pornește un radio.","radio.devLogin":"Ca să comanzi radioul de pe alt dispozitiv, intră cu contul tău pe amândouă.","radio.devTap":"Pe {dev} e nevoie de o atingere pe ecran ca să pornească muzica","radio.devGone":"{dev} nu mai răspunde","radio.devNoReply":"{dev} nu răspunde: e site-ul deschis acolo?","radio.devMoved":"Acum radioul cântă pe {dev}","radio.devBy":"Radio comandat de pe {dev}","radio.devOffline":"Conectare în curs: încearcă din nou într-o clipă","radio.devErr":"Doar pentru administrare: dispozitivele nu reușesc să se conecteze ({why}). Pe Supabase, în Realtime → Settings, „Allow public access” trebuie să fie activat.","radio.dev.phone":"Telefon","radio.dev.tablet":"Tabletă","radio.dev.computer":"Computer","radio.adminOld":"Doar pentru administrare: pe Supabase funcția radio-now este o versiune veche: multe radiouri nu pornesc și lipsesc unele logouri. Publică-o din nou cu fișierul radio-now.ts (vezi CITEȘTE-MĂ).","fr.title":"Prietenii care ascultă","fr.npTitle":"Prieteni care ascultă","fr.homeTitle":"Prietenii tăi ascultă","fr.share":"Arată-le prietenilor ce ascult","fr.shareMe":"Arată-le și tu prietenilor ce asculți","fr.shareHint":"Îl văd doar prietenii tăi. Îl poți opri când vrei.","fr.shareOn":"Acum prietenii tăi văd ce asculți.","fr.shareOff":"Prietenii tăi nu mai văd ce asculți.","fr.none":"Niciun prieten nu ascultă acum.","fr.now":"acum","fr.ago":"acum {n} min","fr.someone":"Un prieten","fr.listenTo":"{name} ascultă {what}: ascultă și tu","fr.goneSong":"Această melodie nu mai este disponibilă.","fr.goneRadio":"Acest radio nu se poate asculta de aici.","fr.err":"Alegerea nu a putut fi salvată. Încearcă din nou.","fr.adminNoTable":"Doar pentru administrare: pe Supabase lipsește tabelul prietenilor care ascultă. Lipește fișierul amici_in_ascolto_v281.sql în editorul SQL (vezi CITEȘTE-MĂ).","__faq":[{"group":"Cont","items":[["Cum mă înregistrez?","Din butonul „Conectează-te” de sus, apoi „Creează cont”. Dacă întrebările de verificare sunt active, răspunde mai întâi la o întrebare despre Arhivă."],["Mi-am uitat parola, ce fac?","Pe ecranul de conectare există linkul „Ai uitat parola?”: primești un e-mail ca să alegi una nouă."],["Îmi pot face profilul privat?","Da, din profilul tău poți alege dacă e public sau vizibil doar pentru cei pe care îi accepți ca prieteni."]]},{"group":"Bifa albastră și roluri","items":[["Cum obțin bifa albastră?","Trebuie să fii înscris de cel puțin 90 de zile. După aceea, administratorul ți-o poate acorda din panoul Utilizatori."],["Ce înseamnă „Colaborator”?","Este cine a lucrat la un titlu împreună cu autorul principal: apare în creditele acelui titlu sau melodii."]]},{"group":"Titluri și lectură","items":[["Cum încarc un titlu?","Din „Creează conținut” în meniu, dacă ai cont. Titlul este verificat automat înainte să fie vizibil pentru toți."],["De ce unele titluri sunt blocate?","Este conținut 18+: se deblochează activând comutatorul „Conținut 18+” după ce îți confirmi vârsta."],["Pot citi fără cont?","Da, dar PDF-urile și unele pagini curate (fără filigran) cer conectarea."]]},{"group":"Comunitate","items":[["Cum raportez un mesaj?","Atinge „Raportează” pe mesaj, în canalul comunității. Îl vede doar moderarea."],["De ce am fost banat?","Pentru încălcarea regulii despre conținut: fără material pornografic, doar senzual. Decizia aparține administratorului."]]},{"group":"Luxtify","items":[["De ce o melodie e încețoșată?","Este o melodie 18+: cu comutatorul activat și vârsta confirmată se deblochează, ca la titluri."],["Pot vedea versurile în timp ce ascult?","Da, dacă melodia are versurile sincronizate, ele apar în stil karaoke pe ecranul de redare."]]}],"__guide":[{"id":"start","icon":"🔑","title":"Primii pași","steps":[["Creează un cont","Atinge „Conectează-te” sus, apoi „Înregistrează-te”. Dacă testul e activ, răspunzi la o întrebare despre universul site-ului — fondator, colecții, personaje."],["Alege limba","Meniul din dreapta sus schimbă limba interfeței. Planșele rămân în engleză: se schimbă doar site-ul din jurul lor."],["Conținut 18+","Comutatorul de sus deblochează conținutul pentru adulți după ce îți confirmi vârsta. Rămâne oprit până îl activezi tu."],["Modul doar text","Butonul cu trei linii, lângă temă, ascunde imaginile ca să navighezi mai ușor pe o conexiune lentă."]]},{"id":"read","icon":"📖","title":"Citirea benzilor desenate","steps":[["Cartoteca și Dosarele","Cartoteca este catalogul complet, care se poate filtra pe colecții. Dosarele prezintă personajele care le conduc."],["Deschiderea unui titlu","Atinge o copertă ca să vezi rezumatul, comentariile și butonul pentru a începe lectura."],["Capitole legate","Dacă un titlu face parte dintr-o serie, o casetă sub rezumat duce la capitolul anterior sau următor."],["Cititorul","Pagină dublă, zoom și o temă luminoasă/întunecată proprie, independentă de cea a site-ului: alegerile tale rămân salvate."],["Notează și comentează","Cinci stele sub rezumat ca să dai o notă. În comentarii, numele celui care scrie duce la profilul lui."]]},{"id":"mycomics","icon":"📚","title":"Benzile mele","steps":[["Continuă lectura","Reia exact de la pagina unde ai rămas ultima dată."],["Favorite și cumpărături","Tot ce ai salvat sau cumpărat, într-un singur loc."],["Offline","Descarcă un titlu ca să-l citești fără conexiune; rămâne disponibil o perioadă limitată, apoi trebuie descărcat din nou."]]},{"id":"luxtify","icon":"🎵","title":"Luxtify","steps":[["Biblioteca muzicală","Albume, playlisturi (inclusiv cele automate pe colecții) și podcasturi, toate dintr-un singur ecran."],["Versuri sincronizate","Dacă o melodie le are, versurile apar în stil karaoke în timpul ascultării."],["Egalizator","În player, butonul EQ deschide patru butoane rotative care rămân salvate pentru ascultările următoare."],["Credite și comentarii","Fiecare colaborator al unei melodii poate avea un rol (Voce, Versuri, Producție…). Și în comentariile melodiilor numele duce la profil."]]},{"id":"community","icon":"💬","title":"Comunitate","steps":[["Canale și servere","Scrie în canalele publice tematice sau creează-l pe al tău. Etichetele „Moderator” sau „Colaborator” apar lângă numele celor care le au."],["Caută în canal","O casetă de căutare deasupra mesajelor filtrează ce s-a scris deja, fără să derulezi tot."],["Prieteni și mesaje private","Caută o persoană după nume, trimite o cerere de prietenie, apoi scrie-i în privat."],["Evenimente","Confirmă „Voi fi acolo” la un târg sau o întâlnire. După eveniment, cei care au participat își pot adăuga propriile fotografii lângă amintire."]]},{"id":"profile","icon":"👤","title":"Profilul tău","steps":[["Modifică profilul","Fotografie, bio, personaje preferate și rețele sociale — totul de aici."],["Bifa albastră","După 90 de zile pe site, administratorul ți-o poate acorda."],["Datele tale","În josul profilului, un buton descarcă un fișier cu tot ce te privește: profil, favorite, comentarii, cereri."]]},{"id":"help","icon":"🧭","title":"Noutăți și asistență","steps":[["Arhiva noutăților","Toate noutățile publicate vreodată, inclusiv cele care nu mai sunt pe pagina principală."],["Întrebări frecvente","Răspunsurile la cele mai obișnuite întrebări, cu o căutare ca să le găsești repede."],["Starea site-ului","Dacă ceva nu funcționează, verifică aici înainte să scrii: administratorul o actualizează manual."]]}],"__chars":{"Lucifer":{"role":"Purtătorul de Lumină","bio":"Suveranul colecției-fanion: putere, cădere și dorință povestite la scară mare."},"Lilith":{"role":"Prima Rebelă","bio":"Vocea feminină a casei: autonomie, seducție și mit rescrise chiar de ea."},"Lucifera":{"role":"Sora Întunecată","bio":"Sora lui Lucifer: aceeași flacără, purtată cu o privire numai a ei — mai intimă, mai pământeană."},"Lucio":{"role":"Chipul Uman","bio":"Al patrulea sigiliu, cel mai apropiat de cititor: ispite mici, de zi cu zi, ușor de recunoscut."},"Nox":{"role":"Fondatorul","bio":"Semnătura din spatele fiecărei colecții a casei: vocea lui se aude acum și la persoana întâi."}},"radio.finding":"Caut altă cale de a o asculta…","radio.adminBridgeSql":"Doar pentru administrare: pentru puntea radiourilor lipsește pe Supabase fișierul radio_e_rumeno_v282.sql (vezi CITEȘTE-MĂ). Fără el, radiourile doar „http” nu pornesc.","radio.adminBridgeBudget":"Doar pentru administrare: puntea radiourilor a consumat traficul acestei luni ({gb} GB). Radiourile doar „http” pornesc din nou pe 1 ale lunii, sau mărește limita RADIO_BRIDGE_GB pe Supabase (vezi CITEȘTE-MĂ).","radio.adminBridgeUse":"Doar pentru administrare: puntea radiourilor a folosit {used} GB din {gb} GB luna aceasta.","meteo.title":"Vremea","meteo.here":"Unde sunt","meteo.hereName":"Locul tău","meteo.change":"Schimbă locul","meteo.add":"Adaugă un loc","meteo.searchPh":"Caută un oraș","meteo.searchIn":"Un oraș din {country}","meteo.country":"Țara","meteo.capital":"Capitala: {city}","meteo.noResults":"Niciun oraș cu acest nume.","meteo.saved":"Locurile tale","meteo.remove":"Scoate {place}","meteo.loading":"Mă uit la cer…","meteo.error":"Vremea nu se încarcă. Încearcă din nou puțin mai târziu.","meteo.retry":"Încearcă din nou","meteo.locating":"Caut unde ești…","meteo.locDenied":"Nu ai dat permisiunea pentru locație: alege un loc cu „Schimbă locul”.","meteo.locFail":"Nu reușesc să aflu unde ești: alege un loc cu „Schimbă locul”.","meteo.tzNote":"Este orașul fusului tău orar: apasă „Unde sunt” pentru vremea din locul în care te afli.","meteo.at":"ora {time}","meteo.feels":"Resimțită {t}","meteo.humidity":"Umiditate {n}%","meteo.wind":"Vânt {v}","meteo.rainChance":"Ploaie {n}%","meteo.today":"Azi","meteo.source":"Date meteo","meteo.privacy":"Locația ta rămâne pe acest dispozitiv: la serviciile meteo ajunge doar zona (aproximativ 1 km).","meteo.aria":"Vremea în {place}: {cond}, {t}","meteo.c.clear":"Senin","meteo.c.partly":"Parțial noros","meteo.c.cloudy":"Noros","meteo.c.fog":"Ceață","meteo.c.drizzle":"Burniță","meteo.c.freezing":"Ploaie înghețată","meteo.c.rain":"Ploaie","meteo.c.heavyRain":"Ploaie puternică","meteo.c.showers":"Averse","meteo.c.snow":"Ninsoare","meteo.c.storm":"Furtună","meteo.c.hail":"Grindină","meteo.s.sun":"CE SOARE!","meteo.s.night":"ZZZ…","meteo.s.cloud":"PUF!","meteo.s.overcast":"HMM…","meteo.s.fog":"HĂ?!","meteo.s.drizzle":"PIC!","meteo.s.rain":"PIC-PIC!","meteo.s.pour":"PLEOSC!","meteo.s.snow":"NINGE!","meteo.s.storm":"BUBUIE!","meteo.s.hail":"TOC TOC TOC!","meteo.s.wind":"FÂȘȘȘ!","meteo.s.hot":"UF!","meteo.s.cold":"BRRR!","meteo.b.sun":"Zi perfectă pentru citit în aer liber!","meteo.b.night":"Noapte senină: un capitol sub stele?","meteo.b.cloud":"Câțiva nori, nicio problemă.","meteo.b.overcast":"Cer gri? O bandă desenată bună rezolvă totul.","meteo.b.fog":"Ceață deasă: atmosferă de roman polițist.","meteo.b.drizzle":"Câțiva stropi: ține umbrela la îndemână.","meteo.b.rain":"Umbrelă și un capitol nou.","meteo.b.pour":"Plouă cu găleata: mai bine rămâi să citești.","meteo.b.snow":"Pătură, ciocolată caldă și benzi desenate.","meteo.b.storm":"Tunete și fulgere: atmosferă de horror!","meteo.b.hail":"Grindină! Adăpostește-te cu o bandă desenată bună.","meteo.b.wind":"Ține-ți bine banda desenată!","meteo.b.hot":"Ce cald! Caută puțină umbră.","meteo.b.cold":"E frig: îmbracă-te bine!"};
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1392,8 +1407,8 @@ var CHAR_META = {
 var currentLang = localStorage.getItem('lux_lang') || 'it';
 /* v226: le lingue del sito. Date e numeri nel formato del paese; arabo e
    panjabi (Pakistan) si scrivono da destra a sinistra. */
-var LUX_LANGS = [{"code": "it", "name": "Italiano"}, {"code": "en", "name": "English"}, {"code": "es", "name": "Español"}, {"code": "fr", "name": "Français"}, {"code": "de", "name": "Deutsch"}, {"code": "pt", "name": "Português"}, {"code": "ru", "name": "Русский"}, {"code": "zh", "name": "中文"}, {"code": "ja", "name": "日本語"}, {"code": "hi", "name": "हिन्दी"}, {"code": "bn", "name": "বাংলা"}, {"code": "ar", "name": "العربية"}, {"code": "pnb", "name": "پنجابی"}];
-var LUX_LOCALES = { zh: 'zh-CN', pt: 'pt-BR', hi: 'hi-IN', bn: 'bn-BD', pnb: 'pa-Arab-PK' };
+var LUX_LANGS = [{"code": "it", "name": "Italiano"}, {"code": "en", "name": "English"}, {"code": "es", "name": "Español"}, {"code": "fr", "name": "Français"}, {"code": "de", "name": "Deutsch"}, {"code": "pt", "name": "Português"}, {"code": "ro", "name": "Română"}, {"code": "ru", "name": "Русский"}, {"code": "zh", "name": "中文"}, {"code": "ja", "name": "日本語"}, {"code": "hi", "name": "हिन्दी"}, {"code": "bn", "name": "বাংলা"}, {"code": "ar", "name": "العربية"}, {"code": "pnb", "name": "پنجابی"}];
+var LUX_LOCALES = { zh: 'zh-CN', pt: 'pt-BR', hi: 'hi-IN', bn: 'bn-BD', pnb: 'pa-Arab-PK', ro: 'ro-RO' };
 function luxLocale(){ return LUX_LOCALES[currentLang] || currentLang; }
 function luxIsRtl(lang){ return ["ar", "pnb"].indexOf(lang || currentLang) !== -1; }
 
@@ -1455,6 +1470,7 @@ function setLang(lang){
   try { luxResetRelang(); } catch(e){} // v242: la finestra «Scegli una nuova password»
   try { var cm = document.getElementById('cartModal'); if(cm && !cm.classList.contains('hidden')) renderCartModal(); } catch(e){} // v246: il carrello aperto
   try { luxBlogRelang(); } catch(e){} // v263: il blog e «Dal blog» in home
+  try { luxMeteoRelang(); } catch(e){} // v282: il meteo nella Home
 }
 var titleModalRelang = false; // v227: la scheda si rifà per la lingua, non è una nuova apertura
 
@@ -8425,7 +8441,16 @@ function luxWhenAfterSave(item, saved, w){
    scaduto, o la funzione sul server va aggiornata) ci si ferma e lo si dice. Prima ogni sinossi si
    ritraduceva in tutte le 13 lingue, e qualunque errore diventava «riprova più tardi». */
 var LUX_TR = { server: 0, usage: null, usageErr: null, usageAt: 0, checking: false, running: false, stop: false };
-var LUX_TR_NAMES = { it:'italiano', en:'inglese', es:'spagnolo', fr:'francese', de:'tedesco', pt:'portoghese', ru:'russo', zh:'cinese', ja:'giapponese', hi:'hindi', bn:'bengalese', ar:'arabo', pnb:'panjabi' };
+var LUX_TR_NAMES = { it:'italiano', en:'inglese', es:'spagnolo', fr:'francese', de:'tedesco', pt:'portoghese', ru:'russo', zh:'cinese', ja:'giapponese', hi:'hindi', bn:'bengalese', ar:'arabo', pnb:'panjabi', ro:'rumeno' };
+// v282: il rumeno si chiede solo alla funzione translate-synopsis v282: quella di prima non lo conosce e, se le si chiede
+// solo il rumeno, rifà tutte le altre lingue (quota DeepL sprecata). Finché non si sa quale versione c'è, il rumeno aspetta.
+function luxTrHasRo(){ return (LUX_TR.server || 0) >= 282; }
+function luxTrLangs(){ return LUX_LANGS.map(function(l){ return l.code; }).filter(function(l){ return l !== 'ro' || luxTrHasRo(); }); }
+function luxTrKnow(){ // (si chiede la versione alla funzione, senza tradurre niente; al massimo una volta al minuto)
+  if((LUX_TR.server || 0) >= 233 || !getSession() || Date.now() - (LUX_TR.knowAt || 0) < 60e3) return Promise.resolve();
+  LUX_TR.knowAt = Date.now();
+  return luxTrCheckUsage().then(function(){}, function(){});
+}
 var synopsisRowNotes = {}; // id del titolo -> com'è andata la sua traduzione (si legge sotto il titolo, in Amministra)
 var luxTrSaveNote = '';    // dopo il salvataggio di un titolo: se la sinossi non si è tradotta, perché
 function luxTrNames(langs){
@@ -8456,7 +8481,8 @@ function luxTrRenderUsage(){
     var left = Math.max(0, u.character_limit - (u.character_count || 0));
     txt = 'Quota DeepL di questo mese: usati ' + luxFmtInt(u.character_count || 0) + ' caratteri su ' + luxFmtInt(u.character_limit) + ', ne restano ' + luxFmtInt(left) + '.';
   } else if(LUX_TR.usageErr) txt = luxTrMessage(LUX_TR.usageErr);
-  else if(LUX_TR.usageAt && !LUX_TR.server) txt = 'La funzione translate-synopsis su Supabase è ancora la versione di prima: traduce, ma consuma più quota DeepL e non dice cosa non va. Aggiornala con il file translate-synopsis.ts della v233.';
+  else if(LUX_TR.usageAt && !LUX_TR.server) txt = 'La funzione translate-synopsis su Supabase è ancora la versione di prima: traduce, ma consuma più quota DeepL e non dice cosa non va. Aggiornala con il file translate-synopsis.ts della v282.';
+  if(LUX_TR.server >= 233 && LUX_TR.server < 282) txt += (txt ? ' ' : '') + 'Per tradurre anche in rumeno (trame, eventi, novità, blog, personaggi) aggiorna la funzione translate-synopsis con il file translate-synopsis.ts della v282.'; // v282
   el.textContent = txt;
   el.hidden = !txt;
 }
@@ -8504,7 +8530,7 @@ function updateAdminTranslateBar(){
   }
   if(!LUX_TR.usageAt && !LUX_TR.checking){
     LUX_TR.checking = true;
-    luxTrCheckUsage().then(function(){ LUX_TR.checking = false; luxTrRenderUsage(); });
+    luxTrCheckUsage().then(function(){ LUX_TR.checking = false; if(luxTrHasRo()) updateAdminTranslateBar(); else luxTrRenderUsage(); }); // v282: con la v282 si contano anche le trame in rumeno
   } else luxTrRenderUsage();
 }
 // mentre si traduce «in blocco» i due pulsanti aspettano (uno alla volta)
@@ -8656,11 +8682,14 @@ function luxPatchRowI18n(table, id, i18n){
    tolgono; un campo uguale a prima (opts.prev) tiene le sue e si traduce solo nelle lingue che
    mancano. Un campo alla volta: prima i due campi partivano insieme, 26 richieste a DeepL nello
    stesso momento. Quello che arriva si salva anche se poi ci si deve fermare. */
-function luxTranslateRow(table, row, opts){
+function luxTranslateRow(table, row, opts){ // v282: prima si sa se la funzione conosce il rumeno
+  return luxTrKnow().then(function(){ return luxTranslateRow0(table, row, opts); });
+}
+function luxTranslateRow0(table, row, opts){
   opts = opts || {};
   var fields = LUX_I18N_FIELDS[table];
   if(!row || !row.id || !fields || !getSession()) return Promise.resolve(false);
-  var all = LUX_LANGS.map(function(l){ return l.code; });
+  var all = luxTrLangs(); // v282
   var prev = opts.prev || null;
   var before = JSON.stringify(row.i18n || {});
   var i18n = JSON.parse(before);
@@ -8700,7 +8729,7 @@ function translateExistingContent(){
   luxTrBusy(true);
   luxTrSetResult('');
   if(info) info.textContent = 'Cerco eventi e novità da tradurre…';
-  var langs = LUX_LANGS.map(function(l){ return l.code; });
+  var langs = luxTrLangs(); // v282 (il rumeno solo con translate-synopsis v282)
   var missing = function(table, row){
     return LUX_I18N_FIELDS[table].some(function(f){
       return row[f] && langs.some(function(l){ return !(row.i18n && row.i18n[l] && row.i18n[l][f]); });
@@ -8710,7 +8739,8 @@ function translateExistingContent(){
     luxTrFinish(btn, msg, isErr);
     updateAdminTranslateBar();
   }
-  refreshSessionIfNeeded().then(function(){
+  refreshSessionIfNeeded().then(luxTrKnow).then(function(){
+    langs = luxTrLangs(); // v282
     var s = getSession();
     if(!s) throw luxTrErr(401, { code: 'auth' });
     var hdr = { headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + s.access_token } };
@@ -8943,9 +8973,12 @@ function synopsisForCurrentLang(item){
    le altre dopo gli script SQL (v226; l'inglese, synopsis_en, con traduzioni_v233.sql). Si usano
    solo le colonne che il catalogo ha (altrimenti salvare darebbe errore). */
 var SYNOPSIS_BASE = ['it', 'es', 'fr', 'de'];
-var SYNOPSIS_MORE = ['en', 'pt', 'ru', 'zh', 'ja', 'hi', 'bn', 'ar', 'pnb'];
+var SYNOPSIS_MORE = ['en', 'pt', 'ru', 'zh', 'ja', 'hi', 'bn', 'ar', 'pnb', 'ro']; // (v282: synopsis_ro, con radio_e_rumeno_v282.sql)
 var synopsisDbLangsMemo = null; // il catalogo si rilegge al massimo una volta ogni secondo e mezzo (prima: una volta per titolo)
-function synopsisDbLangs(){
+// v282: le lingue da chiedere a DeepL: il rumeno solo se la funzione translate-synopsis è la v282 (vedi luxTrHasRo)
+function synopsisDbLangs(){ return synopsisDbCols().filter(function(l){ return l !== 'ro' || luxTrHasRo(); }); }
+// le colonne delle trame che il catalogo ha davvero
+function synopsisDbCols(){
   var now = Date.now();
   if(synopsisDbLangsMemo && now - synopsisDbLangsMemo.at < 1500) return synopsisDbLangsMemo.langs.slice();
   var items = getCatalog();
@@ -8960,7 +8993,7 @@ function synopsisDbLangs(){
 function synopsisPatchFrom(result, clearMissing){
   var out = {};
   result = result || {};
-  synopsisDbLangs().forEach(function(l){
+  synopsisDbCols().forEach(function(l){ // v282: una trama cambiata svuota anche il rumeno, se non è arrivato
     if(typeof result[l] === 'string' && result[l]) out['synopsis_' + l] = result[l];
     else if(clearMissing) out['synopsis_' + l] = null;
   });
@@ -9069,7 +9102,16 @@ function luxTrPick(result, targets){
 function luxTrVeryOld(result){
   return !!result && !result._meta && !['pt', 'ru', 'zh', 'ja', 'ar'].some(function(l){ return typeof result[l] === 'string'; });
 }
+// v282: alla funzione di prima non si chiede mai il rumeno (e mai solo il rumeno: rifarebbe tutte le lingue)
 function luxTranslateOnce(text, targets){
+  if(!targets || targets.indexOf('ro') === -1 || luxTrHasRo()) return luxTranslateOnce0(text, targets);
+  return luxTrKnow().then(function(){
+    if(luxTrHasRo()) return luxTranslateOnce0(text, targets);
+    var rest = targets.filter(function(l){ return l !== 'ro'; });
+    return rest.length ? luxTranslateOnce0(text, rest) : { _meta: { version: LUX_TR.server || 0, source: null, failed: {} } };
+  });
+}
+function luxTranslateOnce0(text, targets){
   if(!getSession()) return Promise.reject(luxTrErr(401, { code: 'auth' }));
   return refreshSessionIfNeeded().then(function(){
     var s = getSession();
@@ -10826,7 +10868,7 @@ function publishSingleDraftNewItem(draftItem){
     synopsis_it: null, synopsis_es: null, synopsis_fr: null, synopsis_de: null
   };
   var steps = Promise.resolve();
-  steps = steps.then(function(){
+  steps = steps.then(luxTrKnow).then(function(){ // (v282)
     if(!draftItem.synopsis) return;
     var targets = synopsisDbLangs();
     return translateSynopsis(draftItem.synopsis, targets).then(function(result){
@@ -10968,7 +11010,7 @@ function handleAddEntry(){
     synopsis_it: null, synopsis_es: null, synopsis_fr: null, synopsis_de: null
   };
   // v226: le altre lingue del catalogo (in modifica restano quelle di prima finché non arriva la nuova traduzione)
-  synopsisDbLangs().forEach(function(l){
+  synopsisDbCols().forEach(function(l){ // v282: anche il rumeno resta com'era
     var k = 'synopsis_' + l;
     if(!(k in newItem)) newItem[k] = isEdit && existing ? (existing[k] || null) : null;
   });
@@ -11014,7 +11056,7 @@ function runTitleUploadSequence(newItem, isEdit){
   // arrivano si svuotano: erano la traduzione del testo di prima). Uguale a prima: solo le lingue che
   // mancano. Se la traduzione non riesce il titolo si salva lo stesso, e alla fine si dice perché.
   luxTrSaveNote = '';
-  uploadSteps = uploadSteps.then(function(){
+  uploadSteps = uploadSteps.then(luxTrKnow).then(function(){ // (v282: prima si sa se la funzione conosce il rumeno)
     var before = isEdit ? getCatalog(true).find(function(x){ return x.id === newItem.id; }) : null;
     var changed = !before || (before.synopsis || '') !== (newItem.synopsis || '');
     if(!newItem.synopsis){ if(changed) applySynopsisTranslations(newItem, {}, true); return; }
@@ -18145,7 +18187,9 @@ function renderMusicLibraryTab(tab){
    v280: canzone e copertina cambiano subito, quando la canzone nuova si sente davvero («in diretta» con radio-now); il
    logo della radio anche quando radio-now non riesce a darlo; le copertine disegnate a 1024 px.
    v281: «Gli amici in ascolto»: cosa stanno ascoltando i tuoi amici (una radio o una canzone di Luxtify), nella Radio,
-   nella Radio a tutto schermo e nella Home; ognuno decide se mostrarlo ai suoi amici (in fondo al modulo). */
+   nella Radio a tutto schermo e nella Home; ognuno decide se mostrarlo ai suoi amici (in fondo al modulo).
+   v282: più radio che si sentono (l'indirizzo sicuro trovato da radio-now, o il ponte), le dirette HLS anche su Chrome
+   (hls.js), le copertine di Radio Manila e Torino International; in fondo il meteo nella Home in stile fumetto. */
 var LUX_RADIO_TZ = 'Africa/Abidjan:CI,Accra:GH,Addis_Ababa:ET,Algiers:DZ,Asmara:ER,Asmera:ER,Bamako:ML,Bangui:CF,Banjul:GM,Bissau:GW,Blantyre:MW,Brazzaville:CG,Bujumbura:BI,Cairo:EG,Casablanca:MA,Ceuta:ES,Conakry:GN,Dakar:SN,Dar_es_Salaam:TZ,Djibouti:DJ,Douala:CM,El_Aaiun:EH,Freetown:SL,Gaborone:BW,Harare:ZW,Johannesburg:ZA,Juba:SS,Kampala:UG,Khartoum:SD,Kigali:RW,Kinshasa:CD,Lagos:NG,Libreville:GA,Lome:TG,Luanda:AO,Lubumbashi:CD,Lusaka:ZM,Malabo:GQ,Maputo:MZ,Maseru:LS,Mbabane:SZ,Mogadishu:SO,Monrovia:LR,Nairobi:KE,Ndjamena:TD,Niamey:NE,Nouakchott:MR,Ouagadougou:BF,Porto-Novo:BJ,Sao_Tome:ST,Timbuktu:ML,Tripoli:LY,Tunis:TN,Windhoek:NA;America/Adak:US,Anchorage:US,Anguilla:AI,Antigua:AG,Araguaina:BR,Argentina/Buenos_Aires:AR,Argentina/Catamarca:AR,Argentina/Cordoba:AR,Argentina/Jujuy:AR,Argentina/La_Rioja:AR,Argentina/Mendoza:AR,Argentina/Rio_Gallegos:AR,Argentina/Salta:AR,Argentina/San_Juan:AR,Argentina/San_Luis:AR,Argentina/Tucuman:AR,Argentina/Ushuaia:AR,Aruba:AW,Asuncion:PY,Atikokan:CA,Atka:US,Bahia:BR,Bahia_Banderas:MX,Barbados:BB,Belem:BR,Belize:BZ,Blanc-Sablon:CA,Boa_Vista:BR,Bogota:CO,Boise:US,Buenos_Aires:AR,Cambridge_Bay:CA,Campo_Grande:BR,Cancun:MX,Caracas:VE,Catamarca:AR,Cayenne:GF,Cayman:KY,Chicago:US,Chihuahua:MX,Ciudad_Juarez:MX,ComodRivadavia:AR,Coral_Harbour:CA,Cordoba:AR,Costa_Rica:CR,Coyhaique:CL,Creston:CA,Cuiaba:BR,Curacao:CW,Danmarkshavn:GL,Dawson:CA,Dawson_Creek:CA,Denver:US,Detroit:US,Dominica:DM,Edmonton:CA,Eirunepe:BR,El_Salvador:SV,Ensenada:MX,Fort_Nelson:CA,Fort_Wayne:US,Fortaleza:BR,Glace_Bay:CA,Godthab:GL,Goose_Bay:CA,Grand_Turk:TC,Grenada:GD,Guadeloupe:GP,Guatemala:GT,Guayaquil:EC,Guyana:GY,Halifax:CA,Havana:CU,Hermosillo:MX,Indiana/Indianapolis:US,Indiana/Knox:US,Indiana/Marengo:US,Indiana/Petersburg:US,Indiana/Tell_City:US,Indiana/Vevay:US,Indiana/Vincennes:US,Indiana/Winamac:US,Indianapolis:US,Inuvik:CA,Iqaluit:CA,Jamaica:JM,Jujuy:AR,Juneau:US,Kentucky/Louisville:US,Kentucky/Monticello:US,Knox_IN:US,Kralendijk:BQ,La_Paz:BO,Lima:PE,Los_Angeles:US,Louisville:US,Lower_Princes:SX,Maceio:BR,Managua:NI,Manaus:BR,Marigot:MF,Martinique:MQ,Matamoros:MX,Mazatlan:MX,Mendoza:AR,Menominee:US,Merida:MX,Metlakatla:US,Mexico_City:MX,Miquelon:PM,Moncton:CA,Monterrey:MX,Montevideo:UY,Montreal:CA,Montserrat:MS,Nassau:BS,New_York:US,Nipigon:CA,Nome:US,Noronha:BR,North_Dakota/Beulah:US,North_Dakota/Center:US,North_Dakota/New_Salem:US,Nuuk:GL,Ojinaga:MX,Panama:PA,Pangnirtung:CA,Paramaribo:SR,Phoenix:US,Port-au-Prince:HT,Port_of_Spain:TT,Porto_Acre:BR,Porto_Velho:BR,Puerto_Rico:PR,Punta_Arenas:CL,Rainy_River:CA,Rankin_Inlet:CA,Recife:BR,Regina:CA,Resolute:CA,Rio_Branco:BR,Rosario:AR,Santa_Isabel:MX,Santarem:BR,Santiago:CL,Santo_Domingo:DO,Sao_Paulo:BR,Scoresbysund:GL,Shiprock:US,Sitka:US,St_Barthelemy:BL,St_Johns:CA,St_Kitts:KN,St_Lucia:LC,St_Thomas:VI,St_Vincent:VC,Swift_Current:CA,Tegucigalpa:HN,Thule:GL,Thunder_Bay:CA,Tijuana:MX,Toronto:CA,Tortola:VG,Vancouver:CA,Virgin:VI,Whitehorse:CA,Winnipeg:CA,Yakutat:US,Yellowknife:CA;Antarctica/Casey:AQ,Davis:AQ,DumontDUrville:AQ,Macquarie:AU,Mawson:AQ,McMurdo:AQ,Palmer:AQ,Rothera:AQ,South_Pole:AQ,Syowa:AQ,Troll:AQ,Vostok:AQ;Arctic/Longyearbyen:SJ;Asia/Aden:YE,Almaty:KZ,Amman:JO,Anadyr:RU,Aqtau:KZ,Aqtobe:KZ,Ashgabat:TM,Ashkhabad:TM,Atyrau:KZ,Baghdad:IQ,Bahrain:BH,Baku:AZ,Bangkok:TH,Barnaul:RU,Beirut:LB,Bishkek:KG,Brunei:BN,Calcutta:IN,Chita:RU,Choibalsan:MN,Chongqing:CN,Chungking:CN,Colombo:LK,Dacca:BD,Damascus:SY,Dhaka:BD,Dili:TL,Dubai:AE,Dushanbe:TJ,Famagusta:CY,Gaza:PS,Harbin:CN,Hebron:PS,Ho_Chi_Minh:VN,Hong_Kong:HK,Hovd:MN,Irkutsk:RU,Istanbul:TR,Jakarta:ID,Jayapura:ID,Jerusalem:IL,Kabul:AF,Kamchatka:RU,Karachi:PK,Kashgar:CN,Kathmandu:NP,Katmandu:NP,Khandyga:RU,Kolkata:IN,Krasnoyarsk:RU,Kuala_Lumpur:MY,Kuching:MY,Kuwait:KW,Macao:MO,Macau:MO,Magadan:RU,Makassar:ID,Manila:PH,Muscat:OM,Nicosia:CY,Novokuznetsk:RU,Novosibirsk:RU,Omsk:RU,Oral:KZ,Phnom_Penh:KH,Pontianak:ID,Pyongyang:KP,Qatar:QA,Qostanay:KZ,Qyzylorda:KZ,Rangoon:MM,Riyadh:SA,Saigon:VN,Sakhalin:RU,Samarkand:UZ,Seoul:KR,Shanghai:CN,Singapore:SG,Srednekolymsk:RU,Taipei:TW,Tashkent:UZ,Tbilisi:GE,Tehran:IR,Tel_Aviv:IL,Thimbu:BT,Thimphu:BT,Tokyo:JP,Tomsk:RU,Ujung_Pandang:ID,Ulaanbaatar:MN,Ulan_Bator:MN,Urumqi:CN,Ust-Nera:RU,Vientiane:LA,Vladivostok:RU,Yakutsk:RU,Yangon:MM,Yekaterinburg:RU,Yerevan:AM;Atlantic/Azores:PT,Bermuda:BM,Canary:ES,Cape_Verde:CV,Faeroe:FO,Faroe:FO,Jan_Mayen:SJ,Madeira:PT,Reykjavik:IS,South_Georgia:GS,St_Helena:SH,Stanley:FK;Australia/ACT:AU,Adelaide:AU,Brisbane:AU,Broken_Hill:AU,Canberra:AU,Currie:AU,Darwin:AU,Eucla:AU,Hobart:AU,LHI:AU,Lindeman:AU,Lord_Howe:AU,Melbourne:AU,NSW:AU,North:AU,Perth:AU,Queensland:AU,South:AU,Sydney:AU,Tasmania:AU,Victoria:AU,West:AU,Yancowinna:AU;Brazil/Acre:BR,DeNoronha:BR,East:BR,West:BR;Canada/Atlantic:CA,Central:CA,Eastern:CA,Mountain:CA,Newfoundland:CA,Pacific:CA,Saskatchewan:CA,Yukon:CA;Chile/Continental:CL,EasterIsland:CL;Europe/Amsterdam:NL,Andorra:AD,Astrakhan:RU,Athens:GR,Belfast:GB,Belgrade:RS,Berlin:DE,Bratislava:SK,Brussels:BE,Bucharest:RO,Budapest:HU,Busingen:DE,Chisinau:MD,Copenhagen:DK,Dublin:IE,Gibraltar:GI,Guernsey:GG,Helsinki:FI,Isle_of_Man:IM,Istanbul:TR,Jersey:JE,Kaliningrad:RU,Kiev:UA,Kirov:RU,Kyiv:UA,Lisbon:PT,Ljubljana:SI,London:GB,Luxembourg:LU,Madrid:ES,Malta:MT,Mariehamn:AX,Minsk:BY,Monaco:MC,Moscow:RU,Nicosia:CY,Oslo:NO,Paris:FR,Podgorica:ME,Prague:CZ,Riga:LV,Rome:IT,Samara:RU,San_Marino:SM,Sarajevo:BA,Saratov:RU,Simferopol:UA,Skopje:MK,Sofia:BG,Stockholm:SE,Tallinn:EE,Tirane:AL,Tiraspol:MD,Ulyanovsk:RU,Uzhgorod:UA,Vaduz:LI,Vatican:VA,Vienna:AT,Vilnius:LT,Volgograd:RU,Warsaw:PL,Zagreb:HR,Zaporozhye:UA,Zurich:CH;Indian/Antananarivo:MG,Chagos:IO,Christmas:CX,Cocos:CC,Comoro:KM,Kerguelen:TF,Mahe:SC,Maldives:MV,Mauritius:MU,Mayotte:YT,Reunion:RE;Mexico/BajaNorte:MX,BajaSur:MX,General:MX;Pacific/Apia:WS,Auckland:NZ,Bougainville:PG,Chatham:NZ,Chuuk:FM,Easter:CL,Efate:VU,Enderbury:KI,Fakaofo:TK,Fiji:FJ,Funafuti:TV,Galapagos:EC,Gambier:PF,Guadalcanal:SB,Guam:GU,Honolulu:US,Johnston:UM,Kanton:KI,Kiritimati:KI,Kosrae:FM,Kwajalein:MH,Majuro:MH,Marquesas:PF,Midway:UM,Nauru:NR,Niue:NU,Norfolk:NF,Noumea:NC,Pago_Pago:AS,Palau:PW,Pitcairn:PN,Pohnpei:FM,Ponape:FM,Port_Moresby:PG,Rarotonga:CK,Saipan:MP,Samoa:AS,Tahiti:PF,Tarawa:KI,Tongatapu:TO,Truk:FM,Wake:UM,Wallis:WF,Yap:FM;US/Alaska:US,Aleutian:US,Arizona:US,Central:US,East-Indiana:US,Eastern:US,Hawaii:US,Indiana-Starke:US,Michigan:US,Mountain:US,Pacific:US,Samoa:AS;_/Cuba:CU,Egypt:EG,Eire:IE,GB:GB,GB-Eire:GB,Hongkong:HK,Iceland:IS,Iran:IR,Israel:IL,Jamaica:JM,Japan:JP,Kwajalein:MH,Libya:LY,NZ:NZ,NZ-CHAT:NZ,Navajo:US,PRC:CN,Poland:PL,Portugal:PT,ROC:TW,ROK:KR,Singapore:SG,Turkey:TR,W-SU:RU';
 var LUX_RADIO_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi (de1 è stato spento nel 2025); poi le riserve
 var LUX_RADIO_PAGE = 40;
@@ -18153,6 +18197,7 @@ var LR = { st: null, playId: '', alt: -1, state: 'idle', now: '', nowArtist: '',
   loadTimer: null, audio: null, switching: false, retries: 0, okAt: 0, auto: false, needTap: false,
   nowAt: 0, nowKnown: false, hist: [], sleepAt: 0, sleepMin: 0 }; // (v274)
 LR.nowVer = -1; // v279: la versione di radio-now (dalle sue risposte; -1: non si sa ancora)
+LR.mode = 'direct'; LR.fixUrl = ''; LR.seeking = false; LR.findDone = false; LR.hlsJs = false; LR.bridgeOk = false; LR.bridgeWhy = ''; LR.bridgeGb = 0; LR.hls = null; LR.tried = {}; // v282
 LR.liveCtl = null; LR.liveId = ''; LR.liveT = null; LR.liveDog = null; LR.liveSeen = 0; LR.liveFails = 0; LR.liveNo = false; LR.liveRest = ''; LR.nowPend = null; // v280: «in diretta»
 var LRV = { cc: '', q: '', all: false, list: [], offset: 0, more: false, loading: false, err: false, seq: 0, countries: null, byId: {}, home: [], rz: null, returnFocus: null, qTimer: null,
   cards: {}, cardOrder: [], homeSeen: false, homeObs: null, homeObsEl: null, tapArmed: false, tapOff: null, tapUntil: 0, leaving: false, savedCore: null, saveAt: 0, tag: '', sleepT: null, logoMap: null, metaKey: '', lastCanvas: null }; // (v273, v274, v277)
@@ -18189,7 +18234,7 @@ function luxRadioDetectCc(){
     var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
     for(var i = 0; i < langs.length && !cc; i++){ var m = /[-_]([A-Za-z]{2})(?=$|[-_])/.exec(String(langs[i] || '')); if(m) cc = m[1].toUpperCase(); }
   }
-  return cc || ({ it: 'IT', en: 'GB', es: 'ES', fr: 'FR', de: 'DE', pt: 'BR', ru: 'RU', zh: 'CN', ja: 'JP', hi: 'IN', bn: 'BD', ar: 'EG', pnb: 'PK' })[currentLang] || 'IT';
+  return cc || ({ it: 'IT', en: 'GB', es: 'ES', fr: 'FR', de: 'DE', pt: 'BR', ru: 'RU', zh: 'CN', ja: 'JP', hi: 'IN', bn: 'BD', ar: 'EG', pnb: 'PK', ro: 'RO' })[currentLang] || 'IT';
 }
 // un paese scelto a mano resta finché sei nello stesso posto; se viaggi, si torna al paese in cui sei
 function luxRadioCc(){
@@ -18262,7 +18307,8 @@ function luxRadioCountries(){
 
 /* ---- le stazioni ---- */
 function luxRadioClean(r){
-  var url = String((r && (r.url_resolved || r.url)) || '').trim();
+  var u1 = String((r && r.url_resolved) || '').trim(), u2 = String((r && r.url) || '').trim();
+  var url = /^http:/i.test(u1) && /^https:\/\//i.test(u2) && !/\.(pls|m3u|xspf|asx)(?:[?#]|$)/i.test(u2) ? u2 : (u1 || u2); // v282: se l'elenco ha anche l'indirizzo sicuro, quello
   if(!r || !r.stationuuid || !/^https?:\/\//i.test(url) || !luxRadioCanPlay(r)) return null;
   var logo = String(r.favicon || '').trim();
   return {
@@ -18335,6 +18381,7 @@ function luxRadioAudio(){
   a.addEventListener('playing', function(){
     clearTimeout(LR.loadTimer);
     if(!LR.st) return;
+    if(LR.mode !== 'direct') luxRadioFixSet(LR.st.id, LR.mode, LR.fixUrl); // v282: il modo che funziona, per la prossima volta
     if(Date.now() - LR.okAt > 60000) LR.retries = 0; // suona da un po': si torna a poter riattaccare
     LR.okAt = Date.now();
     LR.state = 'playing';
@@ -18354,7 +18401,11 @@ function luxRadioAudio(){
     if(LRV.leaving || !a.error || !LR.st || LR.switching || !a.getAttribute('src')) return; // un errore di un indirizzo di prima: niente
     if(LR.state === 'loading' || LR.state === 'playing') luxRadioFail();
   });
-  a.addEventListener('ended', function(){ if(LR.st && LR.state === 'playing') luxRadioResume(); }); // la diretta si è interrotta: si riattacca
+  a.addEventListener('ended', function(){
+    if(!LR.st || LR.state !== 'playing') return;
+    if(LR.mode === 'bridge'){ luxRadioBridgeAgain(); return; } // v282: il ponte si chiude ogni 140 secondi: ci si ricollega subito, senza «Mi collego…»
+    luxRadioResume(); // la diretta si è interrotta: si riattacca
+  });
   LR.audio = a;
   return a;
 }
@@ -18370,14 +18421,25 @@ function luxRadioStopSongs(){
 function luxRadioStart(id, url){
   var a = luxRadioAudio();
   LR.playId = id; LR.state = 'loading';
+  var n = LR.tryN = (LR.tryN || 0) + 1; // (v282: ogni tentativo ha il suo numero: le risposte di uno di prima non contano)
   LRV.metaKey = ''; // (v277: la prossima volta la scheda dello schermo bloccato si rifà)
+  LR.tried[luxRadioSrc(url)] = 1; // (v282)
   LR.switching = true;
+  luxRadioDetach(); // (v282: una diretta HLS di prima)
   try { a.pause(); } catch(e){}
-  a.src = luxRadioSrc(url);
+  var k = luxRadioK(), hls = luxRadioIsHls(url) && (!k.hls || LR.hlsJs) && k.mse; // v282: HLS dove il browser non la apre da solo (o non ci riesce)
+  if(hls){ try { a.removeAttribute('src'); a.load(); } catch(e){} }
+  else a.src = luxRadioSrc(url);
   LR.switching = false;
+  clearTimeout(LR.loadTimer);
+  LR.loadTimer = setTimeout(function(){ if(LR.playId === id && LR.tryN === n && LR.state === 'loading') luxRadioFail(); }, LR.mode === 'bridge' ? 20000 : luxRadioLikelyFail(url) ? 6000 : 12000); // (v282: prima 15 s)
+  if(hls){ luxRadioHlsPlay(a, id, url, n); return; }
   var p = null;
   try { p = a.play(); } catch(e){}
-  if(p && p.catch) p.catch(function(err){
+  if(p && p.catch) p.catch(function(err){ if(LR.tryN === n) luxRadioPlayErr(id, err); });
+}
+// v282: il telefono non ha potuto far partire la musica
+function luxRadioPlayErr(id, err){
     if(LR.playId !== id) return;
     if(err && err.name === 'NotAllowedError'){
       // il telefono vuole un tocco: basta premere ▶ (v273: cambiando pagina, anche al primo tocco sulla pagina)
@@ -18389,9 +18451,6 @@ function luxRadioStart(id, url){
     }
     if(err && err.name === 'AbortError') return;
     luxRadioFail();
-  });
-  clearTimeout(LR.loadTimer);
-  LR.loadTimer = setTimeout(function(){ if(LR.playId === id && LR.state === 'loading') luxRadioFail(); }, 15000);
 }
 function luxRadioPlay(s){
   if(!s) return;
@@ -18403,8 +18462,9 @@ function luxRadioPlay(s){
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.st = s; LR.alt = -1; luxRadioNowReset(); LR.nowEmpty = 0; LR.nowFails = 0; LR.retries = 0; LR.okAt = 0;
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
+  luxRadioModeFor(s); // v282: il modo che ha funzionato l'ultima volta (diretto, indirizzo sicuro, ponte)
   luxRadioIndex([s]);
-  luxRadioStart(s.id, s.url);
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
   luxRadioNowStart(); // v280: la canzone si chiede subito, mentre la radio si collega (prima: solo dopo che suonava)
   luxRadioApi('/json/url/' + encodeURIComponent(s.id)).catch(function(){}); // conta l'ascolto nell'elenco, come chiede Radio Browser
   luxRadioRemember(s);
@@ -18413,7 +18473,7 @@ function luxRadioPlay(s){
   luxRadioMediaMeta();
 }
 function luxRadioFail(){
-  if(!LR.st) return;
+  if(!LR.st || LR.seeking) return; // (v282: radio-now sta già cercando)
   clearTimeout(LR.loadTimer);
   var s = LR.st;
   if(LR.state === 'playing' && LR.retries < 3){
@@ -18424,10 +18484,21 @@ function luxRadioFail(){
     setTimeout(function(){ if(LR.st === s && LR.playId === pid && LR.state === 'loading') luxRadioResume(); }, 1500);
     return;
   }
-  if(s.alts && LR.alt + 1 < s.alts.length){ LR.alt++; luxRadioStart(s.alts[LR.alt].id, s.alts[LR.alt].url); luxRadioUi(); return; } // un altro indirizzo della stessa radio
-  LR.state = 'error';
+  if(LR.mode === 'direct' && s.alts && LR.alt + 1 < s.alts.length){ LR.alt++; luxRadioStart(s.alts[LR.alt].id, s.alts[LR.alt].url); luxRadioUi(); return; } // un altro indirizzo della stessa radio
+  if(!LR.hlsJs && luxRadioIsHls(luxRadioCurUrl()) && luxRadioK().hls && luxRadioK().mse){ LR.hlsJs = true; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } // v282: l'HLS del browser non va: con hls.js
+  if(!LR.findDone){ luxRadioSeek(); return; } // v282: nessun indirizzo va: si chiede a radio-now
+  if(LR.mode === 'fix' && LR.bridgeOk){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; } // (v282: l'indirizzo sicuro non va: il ponte)
+  luxRadioGiveUp();
+}
+// v282: non si riesce ad ascoltarla
+function luxRadioGiveUp(){
+  if(!LR.st) return;
+  if(LR.mode !== 'direct') luxRadioFixDrop(LR.st.id);
+  LR.state = 'error'; LR.seeking = false;
+  clearTimeout(LR.loadTimer);
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.switching = true;
+  luxRadioDetach();
   try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){}
   LR.switching = false;
   luxRadioUi();
@@ -18439,7 +18510,9 @@ function luxRadioPause(){
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
   clearTimeout(LR.loadTimer);
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
+  LR.seeking = false; // (v282)
   LR.switching = true;
+  luxRadioDetach(); // (v282)
   try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){} // in pausa non scarica niente: alla ripresa si torna in diretta
   LR.switching = false;
   luxRadioUi();
@@ -18451,8 +18524,7 @@ function luxRadioResume(auto){
   LR.auto = auto === true;
   if(!LR.auto){ LR.needTap = false; luxRadioTapOff(); }
   luxRadioStopSongs();
-  var s = LR.st, alt = LR.alt >= 0 ? s.alts[LR.alt] : null;
-  luxRadioStart(alt ? alt.id : s.id, alt ? alt.url : s.url);
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); // (v282: nel modo che funziona)
   luxRadioNowStart(); // (v280)
   luxRadioUi();
   luxRadioMediaMeta();
@@ -18462,10 +18534,12 @@ function luxRadioStop(quiet){
   clearTimeout(LR.loadTimer);
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.st = null; LR.playId = ''; LR.state = 'idle'; luxRadioNowReset();
+  LR.seeking = false; LR.mode = 'direct'; LR.fixUrl = ''; // (v282)
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
   LR.sleepAt = 0; LR.sleepMin = 0; clearInterval(LRV.sleepT); LRV.sleepT = null; // (v274: spenta, il timer non serve più)
   if(LR.audio){
     LR.switching = true;
+    luxRadioDetach(); // (v282)
     try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){}
     LR.switching = false;
   }
@@ -18794,6 +18868,8 @@ function luxRadioLogoNote(id, ok){
 // il logo da mostrare negli elenchi: quello scelto da radio-now, se si sa che c'è (il migliore, anche dal sito della
 // radio); altrimenti quello dell'elenco Radio Browser
 function luxRadioLogoSrc(s){
+  var own = luxRadioOwnLogo(s); // v282: Radio Manila, Torino International
+  if(own) return own;
   if(s.id && !LR.nowOff && luxRadioLogoKnown(s.id) === 1) return luxRadioLogoProxy(s);
   return s.logo || '';
 }
@@ -18816,7 +18892,7 @@ function luxRadioCardHtml(s){
 }
 function luxRadioStatusText(){
   if(!LR.st) return '';
-  if(LR.state === 'loading') return t('radio.connecting');
+  if(LR.state === 'loading') return t(LR.seeking ? 'radio.finding' : 'radio.connecting'); // (v282: «Cerco un altro modo per ascoltarla…»)
   if(LR.needTap) return luxRadioTapText();
   if(LR.state === 'paused') return t('radio.paused');
   if(LR.state === 'error') return t('radio.cantPlay');
@@ -19046,6 +19122,7 @@ function openLuxRadio(){
     '<div class="rd-genres" id="rdGenres" role="group" aria-label="' + escapeHtml(t('radio.genres')) + '"></div>' + // v274: i generi
     '<div class="rd-remote" id="rdRemote" role="status" hidden></div>' + // v275: la radio suona su un altro dispositivo
     '<p class="rd-admin" id="rdAdmin" hidden></p>' + // v273: per chi amministra, perché le canzoni non compaiono
+    '<p class="rd-admin rd-bridge-use" id="rdBridgeUse" hidden></p>' + // v282: per chi amministra, il traffico del ponte
     '<div class="rd-body" id="rdBody"><div id="rdFriends" class="fr-sec"></div><div id="rdRecent"></div><div id="rdList"></div></div>' + // (v281: gli amici in ascolto)
     '<div class="rd-bar" id="rdBar" hidden></div>';
   document.body.appendChild(ov);
@@ -19102,6 +19179,7 @@ function openLuxRadio(){
   luxRadioUi();
   luxRadioRtLook(); // v275: la radio suona su un altro dispositivo?
   luxFrPaintRadio(); luxFrLoad(true); // v281: gli amici in ascolto
+  luxRadioBridgeUse(); // v282: per chi amministra
   var x = ov.querySelector('[data-rd-close]');
   if(x) x.focus();
 }
@@ -19386,16 +19464,19 @@ function luxRadioCard(s){
   };
   try { paint(null); } catch(e){ c.url = ''; }
   var redraw = function(){ var vs = luxRadioViewSt(); if((LR.st && LR.st.id === s.id) || (vs && vs.id === s.id)){ luxRadioUi(); if(LR.st && LR.st.id === s.id && !(LR.now && /^https:/.test(LR.nowArt))) luxRadioMediaMeta(); } };
-  var fontsReady = (document.fonts && document.fonts.load) ? Promise.all([document.fonts.load('700 36px Cinzel'), document.fonts.load('italic 500 24px "Crimson Pro"')]).catch(function(){}) : Promise.resolve();
+  var fontsReady = (document.fonts && document.fonts.load) ? Promise.all([document.fonts.load('700 36px Cinzel', 'AaĂăȘșȚț'), document.fonts.load('italic 500 24px "Crimson Pro"', 'AaĂăȘșȚț')]).catch(function(){}) : Promise.resolve();
   // v277: il logo si chiede sempre a radio-now (dalla v277 lo cerca anche sul sito della radio; la prima volta può
   // metterci qualche secondo), tranne per le radio che di sicuro non ce l'hanno; poi, se c'è, quello dell'elenco
-  var tries = [];
-  if(!LR.nowOff && (s.logo || luxRadioLogoKnown(s.id) !== 0)) tries.push({ src: luxRadioLogoProxy(s), proxy: true, ms: 16000 });
-  if(s.logo) tries.push({ src: s.logo, ms: 6000 });
+  var tries = [], own = luxRadioOwnLogo(s);
+  if(own) tries.push({ src: own, ms: 12000 }); // v282: la copertina fatta apposta (dal sito: si può sempre disegnare)
+  else {
+    if(!LR.nowOff && (s.logo || luxRadioLogoKnown(s.id) !== 0)) tries.push({ src: luxRadioLogoProxy(s), proxy: true, ms: 16000 });
+    if(s.logo) tries.push({ src: s.logo, ms: 6000 });
+  }
   // v280: il logo dell'elenco come immagine semplice (come negli elenchi): si vede subito e resta quando radio-now non
   // riesce a darlo per disegnarlo (per esempio un sito che risponde ai browser ma non alla funzione); quello disegnato,
   // se arriva, prende il suo posto
-  var ext = luxRadioExtSrc(s), t0 = Date.now();
+  var ext = own ? '' : luxRadioExtSrc(s), t0 = Date.now();
   var showExt = function(){ if(LRV.cards[s.id] !== c || c.logo || c.ext || !c.extW) return; c.ext = ext; redraw(); };
   if(ext) luxRadioProbeImg(ext, 10000).then(function(im){
     if(LRV.cards[s.id] !== c || c.logo) return;
@@ -19558,11 +19639,13 @@ function luxRadioHomeWatch(sec){
 /* ---- v273: per chi amministra, perché le canzoni non compaiono ---- */
 function luxRadioAdminText(){
   var off = LR.nowOff && (LR.nowWhy === '404' || LR.nowWhy === '401');
-  var old = LR.nowVer === 0 || (LR.nowVer > 0 && LR.nowVer < 280); // v279: su Supabase c'è una versione vecchia di radio-now (v280: serve la 280)
-  if(!off && !old) return '';
+  var old = LR.nowVer === 0 || (LR.nowVer > 0 && LR.nowVer < 282); // v279: su Supabase c'è una versione vecchia di radio-now (v282: serve la 282)
+  var bw = LR.bridgeWhy === 'nosql' || LR.bridgeWhy === 'budget' ? LR.bridgeWhy : ''; // v282: il ponte
+  if(!off && !old && !bw) return '';
   try { if(typeof isAdmin !== 'function' || !isAdmin()) return ''; } catch(e){ return ''; }
   if(off) return t(LR.nowWhy === '404' ? 'radio.admin404' : 'radio.admin401');
-  return t('radio.adminOld');
+  if(old) return t('radio.adminOld');
+  return t(bw === 'nosql' ? 'radio.adminBridgeSql' : 'radio.adminBridgeBudget').replace('{gb}', luxRadioNum(LR.bridgeGb || 2));
 }
 function luxRadioAdminNote(){
   var el = document.getElementById('rdAdmin');
@@ -19607,6 +19690,7 @@ function luxRadioRestore(){
   var known = luxRadioFind(s.id);
   if(known && known.name === s.name) s = known;
   LR.st = s; LR.alt = (d.alt | 0) >= 0 && (d.alt | 0) < s.alts.length ? (d.alt | 0) : -1;
+  luxRadioModeFor(s); // v282: cambiando pagina, subito nel modo che funziona
   LR.state = 'paused'; LR.playId = s.id; LR.retries = 0; LR.okAt = 0; LR.nowEmpty = 0; LR.nowFails = 0;
   LR.now = String(d.now || '').slice(0, 160);
   LR.nowArtist = LR.now ? String(d.ar || '').slice(0, 100) : ''; LR.nowSong = LR.now ? String(d.so || '').slice(0, 120) : '';
@@ -19626,9 +19710,11 @@ function luxRadioReset(){
   clearTimeout(LR.loadTimer);
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.st = null; LR.playId = ''; LR.state = 'idle'; luxRadioNowReset();
+  LR.seeking = false; LR.mode = 'direct'; LR.fixUrl = ''; // (v282)
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
   if(LR.audio){
     LR.switching = true;
+    luxRadioDetach(); // (v282)
     try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){}
     LR.switching = false;
   }
@@ -19662,13 +19748,14 @@ function luxRadioTapOff(){ if(LRV.tapOff) LRV.tapOff(); }
 // solo le radio che questo telefono o computer sa suonare: niente «HLS» dove non va (computer con Chrome), niente Ogg su iPhone
 function luxRadioCanPlay(r){
   if(!luxRadioCanPlay.k){
-    var a = document.createElement('audio'), k = { hls: false, ogg: true };
+    var a = document.createElement('audio'), k = { hls: false, ogg: true, mse: false };
     try { k.hls = !!(a.canPlayType('application/vnd.apple.mpegurl') || a.canPlayType('application/x-mpegURL')); } catch(e){}
+    try { var MS = window.MediaSource || window.ManagedMediaSource; k.mse = !!(MS && MS.isTypeSupported && MS.isTypeSupported('audio/mp4; codecs="mp4a.40.2"')); } catch(e){} // v282: hls.js
     try { k.ogg = !!(a.canPlayType('audio/ogg; codecs="vorbis"') || a.canPlayType('audio/ogg')); } catch(e){}
     luxRadioCanPlay.k = k;
   }
   var k = luxRadioCanPlay.k, codec = String(r.codec || '').toUpperCase(), url = String(r.url_resolved || r.url || '');
-  if((Number(r.hls) === 1 || /\.m3u8(?:[?#]|$)/i.test(url)) && !k.hls) return false;
+  if((Number(r.hls) === 1 || /\.m3u8(?:[?#]|$)/i.test(url)) && !k.hls && !k.mse) return false; // (v282: con hls.js anche su Chrome e Firefox)
   if(/^(?:OGG|VORBIS)/.test(codec) && !k.ogg) return false;
   return true;
 }
@@ -20707,6 +20794,7 @@ function luxRadioInit(){
   luxRadioRestore();
   luxRadioRtInit(); // v275: la radio da un altro dispositivo
   luxFrInit(); // v281: gli amici in ascolto
+  luxMeteoInit(); // v282: il meteo nella Home
   if(/[?&]radio=1(?:&|$)/.test(window.location.search || '')) setTimeout(openLuxRadio, 0);
 }
 
@@ -20965,6 +21053,682 @@ function luxFrInit(){
   setInterval(luxFrTick, 30000);
   document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'visible') luxFrTick(); });
   window.addEventListener('storage', function(e){ if(e && e.key === 'lux_session'){ luxFrShareLoad(true).then(function(){ luxFrPaintAll(); luxFrTick(); }); } }); // (entrato o uscito da un'altra scheda)
+}
+
+/* ============ v282: PIÙ RADIO CHE SI SENTONO ============
+   Il sito è sicuro (https) e i browser (anche iPad e iPhone) bloccano le radio che trasmettono solo con «http://». Prima
+   si prova l'indirizzo dell'elenco (con https) e gli altri della stessa radio; se nessuno va, si chiede a radio-now
+   («&find=1») un indirizzo sicuro della stessa radio; se non c'è, il ponte («&stream=1»): l'audio passa da radio-now, in
+   https (ogni 140 secondi la funzione chiude e il sito si ricollega da solo). Il modo che funziona si ricorda per 7 giorni.
+   Le dirette HLS dove il browser non le apre da solo (Chrome, Firefox): con hls.js (file del sito, solo quando serve). */
+var LUX_HLS_SRC = 'hls.light.min.js?v=282';
+function luxRadioFixMap(){ try { var m = JSON.parse(localStorage.getItem('lux_radio_fix') || '{}'); return m && typeof m === 'object' ? m : {}; } catch(e){ return {}; } }
+function luxRadioFixGet(id){
+  var x = luxRadioFixMap()[id];
+  if(!x || !(Date.now() - (Number(x.at) || 0) < 7 * 864e5)) return null;
+  if(x.m === 'bridge') return { m: 'bridge', u: '' };
+  if(x.m === 'fix' && /^https:\/\/[^\s"'<>]+$/i.test(String(x.u || '')) && String(x.u).length <= 600) return { m: 'fix', u: String(x.u) };
+  return null;
+}
+function luxRadioFixSet(id, m, u){
+  try {
+    var map = luxRadioFixMap(), was = map[id];
+    if(was && was.m === m && (was.u || '') === (u || '') && Date.now() - (Number(was.at) || 0) < 864e5) return;
+    map[id] = { m: m, u: m === 'fix' ? String(u || '').slice(0, 600) : '', at: Date.now() };
+    var ks = Object.keys(map);
+    if(ks.length > 150){ ks.sort(function(a, b){ return (map[a].at || 0) - (map[b].at || 0); }); ks.slice(0, ks.length - 150).forEach(function(k){ delete map[k]; }); }
+    localStorage.setItem('lux_radio_fix', JSON.stringify(map));
+  } catch(e){}
+}
+function luxRadioFixDrop(id){ try { var map = luxRadioFixMap(); if(map[id]){ delete map[id]; localStorage.setItem('lux_radio_fix', JSON.stringify(map)); } } catch(e){} }
+function luxRadioModeFor(s){
+  var fx = s && s.id ? luxRadioFixGet(s.id) : null;
+  LR.mode = fx ? fx.m : 'direct'; LR.fixUrl = fx && fx.m === 'fix' ? fx.u : '';
+  LR.tried = {}; LR.findDone = false; LR.seeking = false; LR.hlsJs = false; LR.bridgeOk = !!(fx && fx.m === 'bridge');
+}
+function luxRadioBridgeUrl(s){ return SUPABASE_URL + '/functions/v1/radio-now?id=' + encodeURIComponent(s.id) + '&stream=1&b=' + Date.now().toString(36); }
+function luxRadioCurUrl(){
+  var s = LR.st;
+  if(!s) return '';
+  if(LR.mode === 'bridge') return luxRadioBridgeUrl(s);
+  if(LR.mode === 'fix' && LR.fixUrl) return LR.fixUrl;
+  var alt = LR.alt >= 0 ? s.alts[LR.alt] : null;
+  return alt ? alt.url : s.url;
+}
+function luxRadioCurId(){ var s = LR.st, alt = s && LR.mode === 'direct' && LR.alt >= 0 ? s.alts[LR.alt] : null; return alt ? alt.id : (s ? s.id : ''); }
+// un indirizzo «http» con una porta sua (per esempio :8000): con https quasi mai va, si aspetta meno
+function luxRadioLikelyFail(url){ return LR.mode === 'direct' && /^http:\/\/[^\/?#]+:(?!80(?:[\/?#]|$)|443(?:[\/?#]|$))\d+/i.test(String(url || '')); }
+function luxRadioSeek(){
+  var s = LR.st;
+  if(!s) return;
+  LR.findDone = true; LR.seeking = true; LR.state = 'loading';
+  clearTimeout(LR.loadTimer);
+  LR.switching = true;
+  luxRadioDetach();
+  try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){}
+  LR.switching = false;
+  luxRadioUi();
+  var pid = LR.playId, done = false;
+  var mine = function(){ return LR.st === s && LR.playId === pid && LR.seeking; };
+  var guard = setTimeout(function(){ if(!done && mine()){ done = true; LR.seeking = false; luxRadioGiveUp(); } }, 20000);
+  luxRadioNowFetch(s.id, '&find=1&fv=282').then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    if(done || !mine()) return;
+    done = true; clearTimeout(guard); LR.seeking = false;
+    if(d && Number(d.v) >= 282){
+      LR.nowVer = Math.max(LR.nowVer, Number(d.v));
+      LR.bridgeOk = !!d.bridge; LR.bridgeWhy = d.bridge ? '' : String(d.why || ''); if(Number(d.bl) > 0) LR.bridgeGb = Number(d.bl);
+      if(d.ok && /^https:\/\/[^\s"'<>]+$/i.test(String(d.url || '')) && !LR.tried[String(d.url)]){ LR.mode = 'fix'; LR.fixUrl = String(d.url); luxRadioStart(s.id, LR.fixUrl); luxRadioUi(); return; }
+      if(d.bridge){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; }
+    } else if(d && d.v) LR.nowVer = Number(d.v); // (radio-now vecchia: per chi amministra, l'avviso)
+    luxRadioGiveUp();
+  }).catch(function(){ if(done || !mine()) return; done = true; clearTimeout(guard); LR.seeking = false; luxRadioGiveUp(); });
+}
+function luxRadioBridgeAgain(){
+  var a = luxRadioAudio(), s = LR.st, pid = LR.playId, n = LR.tryN = (LR.tryN || 0) + 1;
+  LR.switching = true;
+  try { a.src = luxRadioBridgeUrl(s); } catch(e){}
+  LR.switching = false;
+  var p = null;
+  try { p = a.play(); } catch(e){}
+  if(p && p.catch) p.catch(function(err){ if(LR.tryN === n && LR.st === s && LR.playId === pid && !(err && err.name === 'AbortError')) luxRadioPlayErr(pid, err); });
+  clearTimeout(LR.loadTimer);
+  LR.loadTimer = setTimeout(function(){ if(LR.tryN === n && LR.st === s && LR.playId === pid && LR.state === 'playing' && a.paused) luxRadioFail(); }, 15000);
+}
+/* ---- le dirette HLS con hls.js ---- */
+function luxRadioIsHls(url){ return /\.m3u8(?:[?#]|$)/i.test(String(url || '')); }
+function luxRadioK(){ if(!luxRadioCanPlay.k) luxRadioCanPlay({}); return luxRadioCanPlay.k; }
+function luxRadioDetach(){ if(LR.hls){ try { LR.hls.destroy(); } catch(e){} LR.hls = null; } }
+function luxRadioHlsLib(){
+  if(window.Hls) return Promise.resolve(window.Hls);
+  if(luxRadioHlsLib.p) return luxRadioHlsLib.p;
+  luxRadioHlsLib.p = new Promise(function(res, rej){
+    var sc = document.createElement('script');
+    sc.src = LUX_HLS_SRC; sc.async = true;
+    sc.onload = function(){ if(window.Hls) res(window.Hls); else { luxRadioHlsLib.p = null; rej(new Error('hls')); } };
+    sc.onerror = function(){ luxRadioHlsLib.p = null; rej(new Error('hls')); };
+    document.head.appendChild(sc);
+  });
+  return luxRadioHlsLib.p;
+}
+function luxRadioHlsPlay(a, id, url, n){
+  luxRadioHlsLib().then(function(Hls){
+    if(LR.playId !== id || LR.tryN !== n || LR.state !== 'loading') return;
+    if(!Hls.isSupported()){ luxRadioFail(); return; }
+    var h = new Hls({ enableWorker: true, lowLatencyMode: false, backBufferLength: 30, maxBufferLength: 30 });
+    LR.hls = h;
+    h.on(Hls.Events.ERROR, function(ev, data){ if(data && data.fatal && LR.hls === h){ luxRadioDetach(); if(LR.playId === id && LR.tryN === n) luxRadioFail(); } });
+    h.on(Hls.Events.MANIFEST_PARSED, function(){
+      if(LR.hls !== h || LR.playId !== id) return;
+      var p = null;
+      try { p = a.play(); } catch(e){}
+      if(p && p.catch) p.catch(function(err){ if(LR.tryN === n) luxRadioPlayErr(id, err); });
+    });
+    h.loadSource(url);
+    h.attachMedia(a);
+  }, function(){ if(LR.playId === id && LR.tryN === n) luxRadioFail(); });
+}
+/* ---- v282: le copertine fatte apposta per alcune radio (file del sito: nitide, e si possono sempre disegnare) ---- */
+var LUX_RADIO_OWN = [
+  { re: /^ radio ?manila(?: |$)/, file: 'radio-cover-manila.jpg' },
+  { re: / torino ?international(?: |$)/, file: 'radio-cover-torino-international.jpg' }
+];
+function luxRadioOwnLogo(s){
+  var n = luxRadioWords(s && s.name); // (« radio manila fm»: le parole del nome, anche «Radio-Manila»)
+  if(!n.trim()) return '';
+  for(var i = 0; i < LUX_RADIO_OWN.length; i++){
+    if(!LUX_RADIO_OWN[i].re.test(n)) continue;
+    try { return new URL(LUX_RADIO_OWN[i].file + '?v=282', location.href).href; } catch(e){ return LUX_RADIO_OWN[i].file + '?v=282'; }
+  }
+  return '';
+}
+/* ---- v282: per chi amministra, quanto ha usato il ponte questo mese ---- */
+function luxRadioBridgeUse(){
+  var el = document.getElementById('rdBridgeUse');
+  if(!el) return;
+  try { if(typeof isAdmin !== 'function' || !isAdmin()) { el.hidden = true; return; } } catch(e){ return; }
+  var s0 = typeof getSession === 'function' ? getSession() : null;
+  if(!s0 || !s0.access_token) return;
+  Promise.resolve(typeof refreshSessionIfNeeded === 'function' ? refreshSessionIfNeeded() : true).catch(function(){}).then(function(){
+    var s = getSession();
+    return Promise.all([
+      fetch(SUPABASE_URL + '/rest/v1/rpc/lux_bridge_month', { method: 'POST', headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + (s ? s.access_token : ''), 'Content-Type': 'application/json' }, body: '{}' })
+        .then(function(r){ return r.ok ? r.json() : null; }, function(){ return null; }),
+      fetch(SUPABASE_URL + '/functions/v1/radio-now?info=1').then(function(r){ return r.ok ? r.json() : null; }, function(){ return null; })
+    ]);
+  }).then(function(res){
+    var el2 = document.getElementById('rdBridgeUse');
+    if(!el2 || !res) return;
+    var bytes = res[0], info = res[1];
+    if(info && Number(info.bl) > 0) LR.bridgeGb = Number(info.bl);
+    if(typeof bytes !== 'number' || !info || Number(info.v) < 282){ el2.hidden = true; return; }
+    var gb = function(n){ try { return Number(n).toLocaleString(luxRadioLocale(), { maximumFractionDigits: n < 10 ? 2 : 1 }); } catch(e){ return String(Math.round(n * 100) / 100); } };
+    luxRadioText(el2.parentNode, '#rdBridgeUse', t('radio.adminBridgeUse').replace('{used}', gb(bytes / 1e9)).replace('{gb}', gb(LR.bridgeGb || 2)));
+  }).catch(function(){});
+}
+
+/* ============ v282: IL METEO (nella Home, in stile fumetto) ============
+   Il tempo del posto scelto, come una vignetta: la didascalia con il posto e l'ora, il cielo disegnato, la temperatura in
+   uno scoppio, una parola da fumetto (PLIC PLOC!, BRRR!…), il fumetto con una battuta, i prossimi giorni.
+   All'inizio la città del fuso orario del telefono (per esempio Roma). «📍 Dove sono» chiede la posizione solo quando lo
+   tocchi (il telefono chiede il permesso una volta) e mostra la località in cui ti trovi. «Cambia posto»: un paese (subito
+   la sua capitale) o una città di qualsiasi paese; i posti scelti restano come scorciatoie (al massimo 6).
+   Dati: Open-Meteo (gratuito, senza chiave); il nome della località della tua posizione: BigDataCloud (gratuito per i
+   siti). La posizione resta su questo dispositivo: ai servizi arriva solo la zona (circa 1 km). */
+var LM = { st: null, wx: {}, busy: {}, timer: null, clock: null, curW: null, locating: false, err: '', tzBusy: false, dn: null, dnLang: '', inited: false, ver: 0 };
+var LM_FORECAST = 'https://api.open-meteo.com/v1/forecast';
+var LM_GEOCODE = 'https://geocoding-api.open-meteo.com/v1/search';
+var LM_REVERSE = 'https://api.bigdatacloud.net/data/reverse-geocode-client';
+var LM_TTL = 20 * 60e3, LM_MAX = 6;
+// le capitali (in inglese: Open-Meteo le trova in tutte le lingue)
+var LM_CAPITALS = 'AD:Andorra la Vella,AE:Abu Dhabi,AF:Kabul,AG:Saint John\'s,AL:Tirana,AM:Yerevan,AO:Luanda,AR:Buenos Aires,AT:Vienna,AU:Canberra,AZ:Baku,' +
+  'BA:Sarajevo,BB:Bridgetown,BD:Dhaka,BE:Brussels,BF:Ouagadougou,BG:Sofia,BH:Manama,BI:Gitega,BJ:Porto-Novo,BN:Bandar Seri Begawan,BO:La Paz,BR:Brasilia,' +
+  'BS:Nassau,BT:Thimphu,BW:Gaborone,BY:Minsk,BZ:Belmopan,CA:Ottawa,CD:Kinshasa,CF:Bangui,CG:Brazzaville,CH:Bern,CI:Yamoussoukro,CL:Santiago,CM:Yaounde,' +
+  'CN:Beijing,CO:Bogota,CR:San Jose,CU:Havana,CV:Praia,CY:Nicosia,CZ:Prague,DE:Berlin,DJ:Djibouti,DK:Copenhagen,DM:Roseau,DO:Santo Domingo,DZ:Algiers,' +
+  'EC:Quito,EE:Tallinn,EG:Cairo,ER:Asmara,ES:Madrid,ET:Addis Ababa,FI:Helsinki,FJ:Suva,FM:Palikir,FR:Paris,GA:Libreville,GB:London,GD:Saint George\'s,' +
+  'GE:Tbilisi,GH:Accra,GL:Nuuk,GM:Banjul,GN:Conakry,GQ:Malabo,GR:Athens,GT:Guatemala City,GW:Bissau,GY:Georgetown,HK:Hong Kong,HN:Tegucigalpa,HR:Zagreb,' +
+  'HT:Port-au-Prince,HU:Budapest,ID:Jakarta,IE:Dublin,IL:Jerusalem,IN:New Delhi,IQ:Baghdad,IR:Tehran,IS:Reykjavik,IT:Rome,JM:Kingston,JO:Amman,JP:Tokyo,' +
+  'KE:Nairobi,KG:Bishkek,KH:Phnom Penh,KI:Tarawa,KM:Moroni,KN:Basseterre,KP:Pyongyang,KR:Seoul,KW:Kuwait City,KZ:Astana,LA:Vientiane,LB:Beirut,LC:Castries,' +
+  'LI:Vaduz,LK:Colombo,LR:Monrovia,LS:Maseru,LT:Vilnius,LU:Luxembourg,LV:Riga,LY:Tripoli,MA:Rabat,MC:Monaco,MD:Chisinau,ME:Podgorica,MG:Antananarivo,' +
+  'MH:Majuro,MK:Skopje,ML:Bamako,MM:Naypyidaw,MN:Ulaanbaatar,MR:Nouakchott,MT:Valletta,MU:Port Louis,MV:Male,MW:Lilongwe,MX:Mexico City,MY:Kuala Lumpur,' +
+  'MZ:Maputo,NA:Windhoek,NE:Niamey,NG:Abuja,NI:Managua,NL:Amsterdam,NO:Oslo,NP:Kathmandu,NR:Yaren,NZ:Wellington,OM:Muscat,PA:Panama City,PE:Lima,' +
+  'PG:Port Moresby,PH:Manila,PK:Islamabad,PL:Warsaw,PR:San Juan,PS:Ramallah,PT:Lisbon,PW:Ngerulmud,PY:Asuncion,QA:Doha,RO:Bucharest,RS:Belgrade,RU:Moscow,' +
+  'RW:Kigali,SA:Riyadh,SB:Honiara,SC:Victoria,SD:Khartoum,SE:Stockholm,SG:Singapore,SI:Ljubljana,SK:Bratislava,SL:Freetown,SM:San Marino,SN:Dakar,' +
+  'SO:Mogadishu,SR:Paramaribo,SS:Juba,ST:Sao Tome,SV:San Salvador,SY:Damascus,SZ:Mbabane,TD:N\'Djamena,TG:Lome,TH:Bangkok,TJ:Dushanbe,TL:Dili,TM:Ashgabat,' +
+  'TN:Tunis,TO:Nuku\'alofa,TR:Ankara,TT:Port of Spain,TV:Funafuti,TW:Taipei,TZ:Dodoma,UA:Kyiv,UG:Kampala,US:Washington,UY:Montevideo,UZ:Tashkent,' +
+  'VA:Vatican City,VC:Kingstown,VE:Caracas,VN:Hanoi,VU:Port Vila,WS:Apia,XK:Pristina,YE:Sanaa,ZA:Pretoria,ZM:Lusaka,ZW:Harare';
+function luxMeteoCapitals(){
+  if(luxMeteoCapitals.m) return luxMeteoCapitals.m;
+  var m = {};
+  LM_CAPITALS.split(',').forEach(function(x){ var i = x.indexOf(':'); if(i === 2) m[x.slice(0, 2)] = x.slice(3); });
+  return (luxMeteoCapitals.m = m);
+}
+function luxMeteoLangCode(){ return currentLang === 'pnb' ? 'pa' : (currentLang || 'it'); }
+function luxMeteoLocale(){ return typeof luxRadioLocale === 'function' ? luxRadioLocale() : (currentLang || 'it'); }
+function luxMeteoCountry(cc){
+  if(!/^[A-Z]{2}$/.test(cc || '')) return '';
+  try {
+    if(!LM.dn || LM.dnLang !== currentLang){ LM.dn = new Intl.DisplayNames([luxMeteoLocale(), 'en'], { type: 'region' }); LM.dnLang = currentLang; }
+    var n = LM.dn.of(cc);
+    return n && n !== cc ? n : cc;
+  } catch(e){ return cc; }
+}
+function luxMeteoKey(lat, lon){ return (Math.round(lat * 100) / 100).toFixed(2) + ',' + (Math.round(lon * 100) / 100).toFixed(2); }
+function luxMeteoTzId(){ try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e){ return ''; } }
+function luxMeteoPlace(p){ // un posto pulito (da quello che arriva dai servizi o dalla memoria del telefono)
+  if(!p || !isFinite(p.lat) || !isFinite(p.lon) || Math.abs(p.lat) > 90 || Math.abs(p.lon) > 180) return null;
+  var lat = Math.round(Number(p.lat) * 100) / 100, lon = Math.round(Number(p.lon) * 100) / 100;
+  return { k: luxMeteoKey(lat, lon), name: String(p.name || '').replace(/\s+/g, ' ').trim().slice(0, 60), admin: String(p.admin || '').replace(/\s+/g, ' ').trim().slice(0, 60),
+    cc: /^[A-Z]{2}$/.test(String(p.cc || '').toUpperCase()) ? String(p.cc).toUpperCase() : '', lat: lat, lon: lon };
+}
+function luxMeteoLoad(){
+  if(LM.st) return LM.st;
+  var d = null;
+  try { d = JSON.parse(localStorage.getItem('lux_meteo') || 'null'); } catch(e){}
+  var tzId = luxMeteoTzId();
+  var places = d && Array.isArray(d.places) ? d.places.map(luxMeteoPlace).filter(function(p){ return p && p.name; }).slice(0, LM_MAX) : [];
+  var here = d && d.here ? luxMeteoPlace(d.here) : null;
+  if(here) here.at = Number(d.here.at) || 0;
+  var tz = d && d.tz && d.tzId === tzId ? luxMeteoPlace(d.tz) : null; // (cambiando fuso orario, si cerca la città nuova)
+  LM.st = { places: places, cur: d && typeof d.cur === 'string' ? d.cur.slice(0, 40) : '', here: here, tz: tz && tz.name ? tz : null, tzId: tzId };
+  return LM.st;
+}
+function luxMeteoSave(){
+  var s = LM.st;
+  if(!s) return;
+  try { localStorage.setItem('lux_meteo', JSON.stringify({ v: 1, places: s.places, cur: s.cur, here: s.here, tz: s.tz, tzId: s.tzId })); } catch(e){}
+}
+// il posto che si guarda adesso: quello scelto; se no la città del fuso orario
+function luxMeteoCur(){
+  var s = luxMeteoLoad();
+  if(s.cur === 'here' && s.here) return Object.assign({ kind: 'here' }, s.here);
+  if(s.cur && s.cur !== 'here'){ var p = s.places.filter(function(x){ return x.k === s.cur; })[0]; if(p) return Object.assign({ kind: 'place' }, p); }
+  if(s.tz) return Object.assign({ kind: 'tz' }, s.tz);
+  return null;
+}
+function luxMeteoJson(url, ms){
+  var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  var tm = setTimeout(function(){ if(ctrl) ctrl.abort(); }, ms || 9000);
+  var opt = { credentials: 'omit', referrerPolicy: 'no-referrer' };
+  if(ctrl) opt.signal = ctrl.signal;
+  return fetch(url, opt).then(function(r){ clearTimeout(tm); if(!r.ok) throw new Error('meteo ' + r.status); return r.json(); }, function(e){ clearTimeout(tm); throw e; });
+}
+function luxMeteoGeocode(q, cc){
+  var url = LM_GEOCODE + '?name=' + encodeURIComponent(q) + '&count=8&format=json&language=' + encodeURIComponent(luxMeteoLangCode()) + (cc ? '&countryCode=' + encodeURIComponent(cc) : '');
+  return luxMeteoJson(url, 8000).then(function(d){
+    var seen = {};
+    return (d && Array.isArray(d.results) ? d.results : []).map(function(r){
+      return r ? luxMeteoPlace({ name: r.name, admin: r.admin1, cc: r.country_code, lat: Number(r.latitude), lon: Number(r.longitude) }) : null;
+    }).filter(function(p){ if(!p || !p.name || seen[p.k]) return false; seen[p.k] = 1; return true; });
+  });
+}
+function luxMeteoReverse(lat, lon){
+  return luxMeteoJson(LM_REVERSE + '?latitude=' + lat + '&longitude=' + lon + '&localityLanguage=' + encodeURIComponent(luxMeteoLangCode()), 8000).then(function(d){
+    return { name: String((d && (d.city || d.locality)) || ''), admin: String((d && d.principalSubdivision) || ''), cc: String((d && d.countryCode) || '') };
+  }, function(){ return { name: '', admin: '', cc: '' }; });
+}
+// la città del fuso orario («Europe/Rome» → Roma), e se non si trova la capitale del paese
+function luxMeteoTzCity(){
+  var s = luxMeteoLoad();
+  if(s.tz || LM.tzBusy) return;
+  var tz = s.tzId, cc = (typeof luxRadioTzMap === 'function' && luxRadioTzMap()[tz]) || (typeof luxRadioDetectCc === 'function' ? luxRadioDetectCc() : '') || 'IT';
+  var city = /^(Etc|UTC|GMT|Universal|Zulu)/i.test(tz) ? '' : (tz.split('/').pop() || '').replace(/_/g, ' ');
+  var cap = luxMeteoCapitals()[cc] || 'Rome';
+  LM.tzBusy = true;
+  (city ? luxMeteoGeocode(city, cc) : Promise.resolve([])).then(function(list){
+    return list[0] || luxMeteoGeocode(cap, cc).then(function(l2){ return l2[0] || null; });
+  }).then(function(p){
+    LM.tzBusy = false;
+    if(!p){ LM.err = 'geo'; luxMeteoRender(); return; }
+    s.tz = p; luxMeteoSave();
+    luxMeteoRender(); luxMeteoRefresh(false);
+  }).catch(function(){ LM.tzBusy = false; LM.err = 'net'; luxMeteoRender(); });
+}
+/* ---- il tempo (Open-Meteo), ricordato 20 minuti ---- */
+function luxMeteoUnits(){ return /-(US|LR|MM)(?:-|$)/i.test(String(navigator.language || '')) ? 'f' : 'c'; }
+function luxMeteoCacheGet(key){
+  try { var m = JSON.parse(localStorage.getItem('lux_meteo_wx') || '{}'); var x = m && m[key]; return x && x.d && x.at ? x : null; } catch(e){ return null; }
+}
+function luxMeteoCacheSet(key, x){
+  try {
+    var m = JSON.parse(localStorage.getItem('lux_meteo_wx') || '{}') || {};
+    m[key] = x;
+    var ks = Object.keys(m).sort(function(a, b){ return m[b].at - m[a].at; });
+    ks.slice(8).forEach(function(k){ delete m[k]; });
+    localStorage.setItem('lux_meteo_wx', JSON.stringify(m));
+  } catch(e){}
+}
+function luxMeteoShape(d){
+  var c = d.current || {}, dl = d.daily || {}, num = function(v){ var n = Number(v); return isFinite(n) ? n : null; };
+  return { t: num(c.temperature_2m), feels: num(c.apparent_temperature), hum: num(c.relative_humidity_2m), day: Number(c.is_day) !== 0, code: Number(c.weather_code) || 0,
+    wind: num(c.wind_speed_10m), gust: num(c.wind_gusts_10m), off: Number(d.utc_offset_seconds) || 0, tz: String(d.timezone || '').slice(0, 64), unit: luxMeteoUnits(),
+    days: (Array.isArray(dl.time) ? dl.time : []).slice(0, 4).map(function(x, i){
+      return { date: String(x).slice(0, 10), code: Number((dl.weather_code || [])[i]) || 0, max: num((dl.temperature_2m_max || [])[i]), min: num((dl.temperature_2m_min || [])[i]), rain: num((dl.precipitation_probability_max || [])[i]) };
+    }) };
+}
+function luxMeteoFetch(p, force){
+  var u = luxMeteoUnits(), key = p.k + '|' + u, c = LM.wx[key] || luxMeteoCacheGet(key);
+  if(c && !LM.wx[key]) LM.wx[key] = c;
+  if(c && !force && Date.now() - c.at < LM_TTL) return Promise.resolve(c.d);
+  if(LM.busy[key]) return LM.busy[key];
+  var url = LM_FORECAST + '?latitude=' + p.lat + '&longitude=' + p.lon +
+    '&current=temperature_2m,apparent_temperature,relative_humidity_2m,is_day,precipitation,weather_code,wind_speed_10m,wind_gusts_10m' +
+    '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=4' + (u === 'f' ? '&temperature_unit=fahrenheit&wind_speed_unit=mph' : '');
+  var job = luxMeteoJson(url, 10000).then(function(d){
+    if(!d || !d.current) throw new Error('meteo');
+    var x = { at: Date.now(), d: luxMeteoShape(d) };
+    LM.wx[key] = x; luxMeteoCacheSet(key, x);
+    return x.d;
+  });
+  LM.busy[key] = job;
+  return job.then(function(v){ delete LM.busy[key]; return v; }, function(e){ delete LM.busy[key]; if(c) return c.d; throw e; });
+}
+function luxMeteoRefresh(force){
+  var p = luxMeteoCur();
+  if(!p){ luxMeteoTzCity(); return; }
+  var my = ++LM.ver;
+  luxMeteoFetch(p, force).then(function(){ if(my === LM.ver){ LM.err = ''; luxMeteoRender(); } }, function(){ if(my === LM.ver){ LM.err = 'net'; luxMeteoRender(); } });
+}
+
+/* ---- come si legge il cielo ---- */
+function luxMeteoKind(code, day){
+  if(code === 0) return day ? 'clear' : 'clearNight';
+  if(code === 1 || code === 2) return day ? 'partly' : 'partlyNight';
+  if(code === 3) return 'cloudy';
+  if(code === 45 || code === 48) return 'fog';
+  if(code >= 51 && code <= 55) return 'drizzle';
+  if(code === 56 || code === 57 || code === 66 || code === 67) return 'freezing';
+  if(code === 61 || code === 63) return 'rain';
+  if(code === 65 || code === 82) return 'heavyRain';
+  if(code === 80 || code === 81) return 'showers';
+  if((code >= 71 && code <= 77) || code === 85 || code === 86) return 'snow';
+  if(code === 95) return 'storm';
+  if(code === 96 || code === 99) return 'hail';
+  return day ? 'partly' : 'partlyNight';
+}
+var LM_COND = { clear: 'clear', clearNight: 'clear', partly: 'partly', partlyNight: 'partly', cloudy: 'cloudy', fog: 'fog', drizzle: 'drizzle', freezing: 'freezing',
+  rain: 'rain', heavyRain: 'heavyRain', showers: 'showers', snow: 'snow', storm: 'storm', hail: 'hail' };
+// la «voce» della vignetta: la cosa più forte vince (temporale, neve, pioggia, vento, caldo o freddo, il cielo)
+function luxMeteoMood(w){
+  var k = luxMeteoKind(w.code, w.day);
+  var tc = w.t == null ? 15 : (w.unit === 'f' ? (w.t - 32) * 5 / 9 : w.t);
+  var gust = w.gust == null ? 0 : (w.unit === 'f' ? w.gust * 1.609 : w.gust);
+  var m = k === 'storm' ? 'storm' : k === 'hail' ? 'hail' : k === 'snow' ? 'snow' : (k === 'heavyRain' || k === 'showers') ? 'pour' :
+    (k === 'rain' || k === 'freezing') ? 'rain' : k === 'drizzle' ? 'drizzle' : gust >= 50 ? 'wind' : tc >= 30 ? 'hot' : tc <= 0 ? 'cold' :
+    k === 'fog' ? 'fog' : k === 'cloudy' ? 'overcast' : (k === 'partly' || k === 'partlyNight') ? 'cloud' : w.day ? 'sun' : 'night';
+  return { kind: k, mood: m, windy: gust >= 50 };
+}
+/* ---- i disegni (SVG, contorno nero come nei fumetti) ---- */
+function luxMeteoSun(cx, cy, r, face){
+  var rays = '';
+  for(var i = 0; i < 12; i++){
+    var a = i * Math.PI / 6, a1 = a - 0.13, a2 = a + 0.13, r1 = r + 6, r2 = r + (i % 2 ? 16 : 24);
+    rays += '<polygon points="' + (cx + r1 * Math.cos(a1)).toFixed(1) + ',' + (cy + r1 * Math.sin(a1)).toFixed(1) + ' ' + (cx + r2 * Math.cos(a)).toFixed(1) + ',' + (cy + r2 * Math.sin(a)).toFixed(1) + ' ' +
+      (cx + r1 * Math.cos(a2)).toFixed(1) + ',' + (cy + r1 * Math.sin(a2)).toFixed(1) + '" fill="#ffb703" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>';
+  }
+  return '<g class="mt-sun">' + rays + '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="#ffd60a" stroke="#111" stroke-width="5"/>' +
+    '<path d="M' + (cx - r * 0.55) + ' ' + (cy - r * 0.2) + 'a' + (r * 0.6) + ' ' + (r * 0.6) + ' 0 0 1 ' + (r * 0.5) + ' ' + (-r * 0.45) + '" fill="none" stroke="#fff6b8" stroke-width="5" stroke-linecap="round"/>' +
+    (face ? '<circle cx="' + (cx - r * 0.32) + '" cy="' + (cy - r * 0.08) + '" r="' + (r * 0.09) + '" fill="#111"/><circle cx="' + (cx + r * 0.32) + '" cy="' + (cy - r * 0.08) + '" r="' + (r * 0.09) + '" fill="#111"/>' +
+      '<path d="M' + (cx - r * 0.36) + ' ' + (cy + r * 0.22) + 'q' + (r * 0.36) + ' ' + (r * 0.32) + ' ' + (r * 0.72) + ' 0" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>' : '') + '</g>';
+}
+function luxMeteoMoon(cx, cy, r){
+  return '<g class="mt-moon"><path d="M' + (cx + r * 0.35) + ' ' + (cy - r) + 'a' + r + ' ' + r + ' 0 1 0 ' + (r * 0.65) + ' ' + (r * 1.62) + 'a' + (r * 0.82) + ' ' + (r * 0.82) + ' 0 0 1 ' + (-r * 0.65) + ' ' + (-r * 1.62) + 'z" fill="#fff1a8" stroke="#111" stroke-width="5" stroke-linejoin="round"/>' +
+    '<circle cx="' + (cx - r * 0.25) + '" cy="' + (cy + r * 0.2) + '" r="' + (r * 0.12) + '" fill="#f0d36a"/><circle cx="' + (cx + r * 0.05) + '" cy="' + (cy + r * 0.55) + '" r="' + (r * 0.08) + '" fill="#f0d36a"/></g>';
+}
+function luxMeteoStars(){
+  var pts = [[30, 28, 7], [205, 40, 6], [175, 18, 4], [55, 70, 4], [215, 95, 5]], h = '';
+  pts.forEach(function(p){
+    var x = p[0], y = p[1], r = p[2], d = '';
+    for(var i = 0; i < 10; i++){ var a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.45 : r; d += (i ? ' ' : '') + (x + rr * Math.cos(a)).toFixed(1) + ',' + (y + rr * Math.sin(a)).toFixed(1); }
+    h += '<polygon points="' + d + '" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/>';
+  });
+  return '<g class="mt-stars">' + h + '</g>';
+}
+function luxMeteoCloud(x, y, s, dark){
+  var f = dark ? '#8d99ae' : '#ffffff', sh = dark ? '#6c7a91' : '#dbe5f1';
+  return '<g class="mt-cloud" transform="translate(' + x + ' ' + y + ') scale(' + s + ')">' +
+    '<path d="M18 62c-12 0-18-9-18-18 0-11 9-19 20-18 3-14 16-24 31-22 9-12 31-14 43 0 14-3 28 7 29 21 11 1 19 10 19 20 0 10-8 17-19 17z" fill="' + f + '" stroke="#111" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="M22 54c-6 0-10-4-10-9M60 22c4-6 12-8 18-6" fill="none" stroke="' + sh + '" stroke-width="5" stroke-linecap="round"/></g>';
+}
+function luxMeteoDrops(n, x0, y0, w, big){
+  var h = '';
+  for(var i = 0; i < n; i++){
+    var x = x0 + (w * (i + 0.5) / n) + (i % 2 ? 4 : -4), y = y0 + (i % 3) * 12, s = big ? 1.25 : 1;
+    h += '<path transform="translate(' + x.toFixed(1) + ' ' + y + ') rotate(18) scale(' + s + ')" d="M0 -9c3 5 6 9 6 12a6 6 0 0 1-12 0c0-3 3-7 6-12z" fill="#4cc9f0" stroke="#111" stroke-width="2.6" stroke-linejoin="round"/>';
+  }
+  return '<g class="mt-drops">' + h + '</g>';
+}
+function luxMeteoFlakes(n, x0, y0, w){
+  var h = '';
+  for(var i = 0; i < n; i++){
+    var x = x0 + (w * (i + 0.5) / n), y = y0 + (i % 2) * 16, r = 7;
+    h += '<g transform="translate(' + x.toFixed(1) + ' ' + y + ')"><path d="M0 -' + r + 'V' + r + 'M-' + (r * 0.87).toFixed(1) + ' -' + (r / 2) + 'L' + (r * 0.87).toFixed(1) + ' ' + (r / 2) + 'M-' + (r * 0.87).toFixed(1) + ' ' + (r / 2) + 'L' + (r * 0.87).toFixed(1) + ' -' + (r / 2) + '" stroke="#111" stroke-width="5" stroke-linecap="round"/>' +
+      '<path d="M0 -' + r + 'V' + r + 'M-' + (r * 0.87).toFixed(1) + ' -' + (r / 2) + 'L' + (r * 0.87).toFixed(1) + ' ' + (r / 2) + 'M-' + (r * 0.87).toFixed(1) + ' ' + (r / 2) + 'L' + (r * 0.87).toFixed(1) + ' -' + (r / 2) + '" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>';
+  }
+  return '<g class="mt-flakes">' + h + '</g>';
+}
+function luxMeteoBolt(x, y, s){
+  return '<polygon class="mt-bolt" transform="translate(' + x + ' ' + y + ') scale(' + s + ')" points="14,0 34,0 24,22 38,22 8,62 16,32 2,32" fill="#ffd60a" stroke="#111" stroke-width="4" stroke-linejoin="round"/>';
+}
+function luxMeteoHail(n, x0, y0, w){
+  var h = '';
+  for(var i = 0; i < n; i++) h += '<circle cx="' + (x0 + w * (i + 0.5) / n).toFixed(1) + '" cy="' + (y0 + (i % 3) * 11) + '" r="5" fill="#e8f7ff" stroke="#111" stroke-width="2.6"/>';
+  return '<g class="mt-hail">' + h + '</g>';
+}
+function luxMeteoFog(){
+  var h = '';
+  [[40, 118, 120], [62, 134, 140], [30, 150, 110]].forEach(function(l){ h += '<path d="M' + l[0] + ' ' + l[1] + 'h' + l[2] + '" stroke="#111" stroke-width="9" stroke-linecap="round"/><path d="M' + l[0] + ' ' + l[1] + 'h' + l[2] + '" stroke="#eceff3" stroke-width="4" stroke-linecap="round"/>'; });
+  return '<g class="mt-fog">' + h + '</g>';
+}
+function luxMeteoWind(){
+  return '<g class="mt-wind" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"><path d="M14 58h70c10 0 14-12 4-16"/><path d="M8 80h96c12 0 16 14 4 18"/><path d="M24 102h50"/></g>';
+}
+function luxMeteoSpeed(cx, cy){ // le linee d'azione dietro, come nelle vignette
+  var h = '';
+  for(var i = 0; i < 16; i++){ var a = i * Math.PI / 8, r1 = 58, r2 = 120; h += '<path d="M' + (cx + r1 * Math.cos(a)).toFixed(1) + ' ' + (cy + r1 * Math.sin(a)).toFixed(1) + 'L' + (cx + r2 * Math.cos(a)).toFixed(1) + ' ' + (cy + r2 * Math.sin(a)).toFixed(1) + '"/>'; }
+  return '<g class="mt-speed" stroke="rgba(0,0,0,.18)" stroke-width="3" stroke-linecap="round">' + h + '</g>';
+}
+function luxMeteoArt(kind, windy){
+  var g = '';
+  switch(kind){
+    case 'clear': g = luxMeteoSpeed(120, 86) + luxMeteoSun(120, 86, 40, true); break;
+    case 'clearNight': g = luxMeteoStars() + luxMeteoMoon(118, 84, 42); break;
+    case 'partly': g = luxMeteoSun(150, 62, 30, true) + luxMeteoCloud(40, 70, 1.05, false); break;
+    case 'partlyNight': g = luxMeteoStars() + luxMeteoMoon(158, 60, 30) + luxMeteoCloud(36, 74, 1.05, false); break;
+    case 'cloudy': g = luxMeteoCloud(92, 30, 0.9, true) + luxMeteoCloud(28, 66, 1.1, false); break;
+    case 'fog': g = luxMeteoCloud(52, 24, 1, false) + luxMeteoFog(); break;
+    case 'drizzle': g = luxMeteoCloud(42, 26, 1.1, false) + luxMeteoDrops(4, 60, 124, 120, false); break;
+    case 'rain': g = luxMeteoCloud(42, 22, 1.1, true) + luxMeteoDrops(6, 52, 120, 140, false); break;
+    case 'showers': case 'heavyRain': g = luxMeteoCloud(92, 14, 0.85, true) + luxMeteoCloud(30, 36, 1.1, true) + luxMeteoDrops(8, 40, 126, 160, true); break;
+    case 'freezing': g = luxMeteoCloud(42, 22, 1.1, true) + luxMeteoDrops(3, 56, 124, 70, false) + luxMeteoFlakes(3, 130, 128, 70); break;
+    case 'snow': g = luxMeteoCloud(42, 22, 1.1, false) + luxMeteoFlakes(5, 50, 124, 150); break;
+    case 'storm': g = luxMeteoCloud(36, 18, 1.15, true) + luxMeteoBolt(108, 96, 1.05) + luxMeteoDrops(4, 40, 128, 160, false); break;
+    case 'hail': g = luxMeteoCloud(36, 18, 1.15, true) + luxMeteoBolt(112, 96, 0.9) + luxMeteoHail(7, 40, 126, 160); break;
+    default: g = luxMeteoSun(150, 62, 30, true) + luxMeteoCloud(40, 70, 1.05, false);
+  }
+  if(windy) g += luxMeteoWind();
+  return '<svg class="mt-art" viewBox="0 0 240 180" aria-hidden="true" focusable="false">' + g + '</svg>';
+}
+function luxMeteoMini(kind){ // il disegno piccolo dei prossimi giorni
+  var g = kind === 'clear' || kind === 'clearNight' ? luxMeteoSun(60, 50, 26, false) : kind === 'partly' || kind === 'partlyNight' ? luxMeteoSun(78, 34, 18, false) + luxMeteoCloud(14, 40, 0.62, false) :
+    kind === 'cloudy' || kind === 'fog' ? luxMeteoCloud(10, 24, 0.75, kind === 'cloudy') : kind === 'snow' ? luxMeteoCloud(14, 12, 0.62, false) + luxMeteoFlakes(3, 24, 76, 70) :
+    kind === 'storm' || kind === 'hail' ? luxMeteoCloud(14, 8, 0.66, true) + luxMeteoBolt(48, 56, 0.55) : luxMeteoCloud(14, 10, 0.66, kind === 'heavyRain' || kind === 'showers') + luxMeteoDrops(3, 26, 80, 66, false);
+  return '<svg class="mt-mini" viewBox="0 0 120 100" aria-hidden="true" focusable="false">' + g + '</svg>';
+}
+function luxMeteoBurst(txt, hot, cold){
+  var d = '';
+  for(var i = 0; i < 28; i++){ var a = -Math.PI / 2 + i * Math.PI / 14, r = i % 2 ? 44 : 60; d += (i ? ' ' : '') + (64 + r * Math.cos(a)).toFixed(1) + ',' + (64 + r * Math.sin(a)).toFixed(1); }
+  return '<svg class="mt-burst" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><polygon points="' + d + '" fill="' + (hot ? '#ff5d73' : cold ? '#8fd3ff' : '#ffffff') + '" stroke="#111" stroke-width="5" stroke-linejoin="round"/>' +
+    '<text x="64" y="66" text-anchor="middle" dominant-baseline="middle" class="mt-burst-t">' + escapeHtml(txt) + '</text></svg>';
+}
+/* ---- la vignetta ---- */
+function luxMeteoDeg(v){ return v == null ? '–' : Math.round(v) + '°'; }
+function luxMeteoTime(w){
+  var loc = luxMeteoLocale(), now = new Date();
+  try { if(w.tz) return new Intl.DateTimeFormat(loc, { hour: '2-digit', minute: '2-digit', timeZone: w.tz }).format(now); } catch(e){}
+  try { return new Intl.DateTimeFormat(loc, { hour: '2-digit', minute: '2-digit', timeZone: 'UTC' }).format(new Date(now.getTime() + w.off * 1000)); } catch(e2){ return ''; }
+}
+function luxMeteoDay(date, i){
+  if(i === 0) return t('meteo.today');
+  try { return new Intl.DateTimeFormat(luxMeteoLocale(), { weekday: 'short', timeZone: 'UTC' }).format(new Date(date + 'T12:00:00Z')); } catch(e){ return date.slice(5); }
+}
+function luxMeteoPlaceText(p){
+  var parts = [p.name, p.admin, luxMeteoCountry(p.cc)].filter(function(x, i, a){ return x && a.indexOf(x) === i; });
+  return parts.join(' · ');
+}
+function luxMeteoHomeOk(){ return typeof luxRadioHomeHero === 'function' && !!luxRadioHomeHero(); }
+function luxMeteoSec(){
+  var hero = luxRadioHomeHero(), sec = document.getElementById('luxMeteoHome');
+  if(!hero){ if(sec) sec.remove(); return null; }
+  if(!sec){
+    sec = document.createElement('section');
+    sec.id = 'luxMeteoHome';
+    sec.className = 'section mt-sec';
+    sec.addEventListener('click', luxMeteoClick);
+    var after = document.getElementById('luxFriendsHome') || document.getElementById('luxRadioHome') || hero;
+    after.parentNode.insertBefore(sec, after.nextSibling);
+  }
+  if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
+  return sec;
+}
+function luxMeteoChipsHtml(cur){
+  var s = luxMeteoLoad(), h = '';
+  h += '<button type="button" class="mt-chip mt-chip-here" data-mt-here aria-pressed="' + (cur && cur.kind === 'here') + '">' +
+    '<span aria-hidden="true">📍</span> ' + escapeHtml(s.here && s.here.name ? s.here.name : t('meteo.here')) + '</button>';
+  s.places.forEach(function(p){
+    h += '<button type="button" class="mt-chip" data-mt-go="' + escapeHtml(p.k) + '" aria-pressed="' + !!(cur && cur.kind === 'place' && cur.k === p.k) + '">' +
+      (p.cc ? '<span aria-hidden="true">' + luxRadioFlag(p.cc) + '</span> ' : '') + '<span dir="auto">' + escapeHtml(p.name) + '</span></button>';
+  });
+  h += '<button type="button" class="mt-chip mt-chip-add" data-mt-change aria-label="' + escapeHtml(t('meteo.add')) + '"><span aria-hidden="true">＋</span></button>';
+  return '<div class="mt-chips" role="group" aria-label="' + escapeHtml(t('meteo.saved')) + '">' + h + '</div>';
+}
+function luxMeteoRender(){
+  if(!luxMeteoHomeOk()) return;
+  var sec = luxMeteoSec();
+  if(!sec) return;
+  var cur = luxMeteoCur(), w = null;
+  if(cur){ var c = LM.wx[cur.k + '|' + luxMeteoUnits()] || luxMeteoCacheGet(cur.k + '|' + luxMeteoUnits()); if(c){ LM.wx[cur.k + '|' + luxMeteoUnits()] = c; w = c.d; } }
+  var head = '<div class="section-head"><div><h2>' + escapeHtml(t('meteo.title')) + '</h2></div></div>';
+  var body;
+  if(!w){
+    var msg = LM.locating ? t('meteo.locating') : LM.err ? t('meteo.error') : t('meteo.loading');
+    body = '<div class="mt-panel mt-wait" data-mood="' + (LM.err ? 'overcast' : 'cloud') + '"><div class="mt-cap"><span class="mt-place">' + escapeHtml(cur ? luxMeteoPlaceText(cur) : t('meteo.title')) + '</span></div>' +
+      '<p class="mt-msg" role="status">' + escapeHtml(msg) + '</p>' + (LM.err ? '<button type="button" class="mt-btn" data-mt-retry>' + escapeHtml(t('meteo.retry')) + '</button>' : '') + '</div>';
+  } else {
+    var md = luxMeteoMood(w), cond = t('meteo.c.' + LM_COND[md.kind]);
+    var tc = w.t == null ? 15 : (w.unit === 'f' ? (w.t - 32) * 5 / 9 : w.t);
+    var wind = w.wind == null ? '' : Math.round(w.wind) + (w.unit === 'f' ? ' mph' : ' km/h');
+    var facts = [w.feels != null ? t('meteo.feels').replace('{t}', luxMeteoDeg(w.feels)) : '', w.hum != null ? t('meteo.humidity').replace('{n}', Math.round(w.hum)) : '',
+      wind ? t('meteo.wind').replace('{v}', wind) : '', w.days[0] && w.days[0].rain != null ? t('meteo.rainChance').replace('{n}', Math.round(w.days[0].rain)) : ''].filter(Boolean);
+    var days = w.days.map(function(d, i){
+      var k = luxMeteoKind(d.code, true);
+      return '<li class="mt-day"><span class="mt-dn">' + escapeHtml(luxMeteoDay(d.date, i)) + '</span>' + luxMeteoMini(k) +
+        '<span class="mt-dt"><b>' + escapeHtml(luxMeteoDeg(d.max)) + '</b> <span>' + escapeHtml(luxMeteoDeg(d.min)) + '</span></span><span class="mt-sr">' + escapeHtml(t('meteo.c.' + LM_COND[k])) + '</span></li>';
+    }).join('');
+    var aria = t('meteo.aria').replace('{place}', luxMeteoPlaceText(cur)).replace('{cond}', cond).replace('{t}', luxMeteoDeg(w.t));
+    body = '<div class="mt-panel" data-mood="' + md.mood + '" role="group" aria-label="' + escapeHtml(aria) + '">' +
+      '<div class="mt-cap"><span class="mt-place" dir="auto"><span aria-hidden="true">' + (cur.kind === 'here' ? '📍 ' : '') + '</span>' + escapeHtml(luxMeteoPlaceText(cur)) + '</span>' +
+      '<span class="mt-time" data-mt-time></span></div>' +
+      '<button type="button" class="mt-btn mt-change" data-mt-change>' + escapeHtml(t('meteo.change')) + '</button>' +
+      '<div class="mt-stage">' + luxMeteoArt(md.kind, md.windy) + luxMeteoBurst(luxMeteoDeg(w.t), tc >= 30, tc <= 0) +
+      '<span class="mt-sfx" aria-hidden="true">' + escapeHtml(t('meteo.s.' + md.mood)) + '</span></div>' +
+      '<div class="mt-info"><p class="mt-cond">' + escapeHtml(cond) + '</p>' +
+      '<p class="mt-bubble">' + escapeHtml(t('meteo.b.' + md.mood)) + '</p>' +
+      '<ul class="mt-facts">' + facts.map(function(f){ return '<li>' + escapeHtml(f) + '</li>'; }).join('') + '</ul></div>' +
+      '<ol class="mt-days">' + days + '</ol>' +
+      (cur.kind === 'tz' ? '<p class="mt-note">' + escapeHtml(t('meteo.tzNote')) + '</p>' : '') + '</div>';
+  }
+  var html = head + body + luxMeteoChipsHtml(cur) + '<p class="mt-src">' + escapeHtml(t('meteo.source')) + ' · <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a></p>';
+  LM.curW = w;
+  if(typeof luxRadioSetHtml === 'function') luxRadioSetHtml(sec, html); else if(sec.innerHTML !== html) sec.innerHTML = html;
+  luxMeteoClock();
+}
+// l'ora del posto si aggiorna da sola, senza ridisegnare la vignetta (così le animazioni non ripartono)
+function luxMeteoClock(){
+  var sec = document.getElementById('luxMeteoHome'), el = sec && sec.querySelector('[data-mt-time]');
+  if(!el || !LM.curW) return;
+  var tx = luxMeteoTime(LM.curW), s2 = tx ? t('meteo.at').replace('{time}', tx) : '';
+  if(el.textContent !== s2) el.textContent = s2;
+}
+/* ---- toccando ---- */
+function luxMeteoClick(e){
+  var b = e.target && e.target.closest ? e.target.closest('[data-mt-here], [data-mt-go], [data-mt-change], [data-mt-retry]') : null;
+  if(!b) return;
+  if(b.hasAttribute('data-mt-here')){ luxMeteoGoHere(); return; }
+  if(b.hasAttribute('data-mt-retry')){ LM.err = ''; luxMeteoRender(); luxMeteoRefresh(true); return; }
+  if(b.hasAttribute('data-mt-change')){ luxMeteoSheet(); return; }
+  var k = b.getAttribute('data-mt-go'), s = luxMeteoLoad();
+  if(s.places.some(function(p){ return p.k === k; })){ s.cur = k; luxMeteoSave(); luxMeteoRender(); luxMeteoRefresh(false); }
+}
+// «📍 Dove sono»: già saputo → subito; se no si chiede la posizione (solo ora, toccandolo)
+function luxMeteoGoHere(){
+  var s = luxMeteoLoad();
+  if(s.here && Date.now() - (s.here.at || 0) < 30 * 60e3){ s.cur = 'here'; luxMeteoSave(); luxMeteoRender(); luxMeteoRefresh(false); return; }
+  luxMeteoLocate(true);
+}
+function luxMeteoLocate(show){
+  if(!('geolocation' in navigator)){ if(show && typeof luxToast === 'function') luxToast(t('meteo.locFail')); return; }
+  if(LM.locating) return;
+  LM.locating = true;
+  if(show){ luxMeteoRender(); }
+  navigator.geolocation.getCurrentPosition(function(pos){
+    var lat = Math.round(pos.coords.latitude * 100) / 100, lon = Math.round(pos.coords.longitude * 100) / 100; // (la zona, circa 1 km)
+    luxMeteoReverse(lat, lon).then(function(r){
+      var s = luxMeteoLoad(), p = luxMeteoPlace({ name: r.name || t('meteo.hereName'), admin: r.admin, cc: r.cc, lat: lat, lon: lon });
+      LM.locating = false;
+      if(!p) return;
+      p.at = Date.now();
+      s.here = p;
+      if(show || s.cur === 'here') s.cur = 'here';
+      luxMeteoSave(); luxMeteoRender(); luxMeteoRefresh(false);
+      if(document.getElementById('mtSheet')) closeLuxSheet();
+    });
+  }, function(err){
+    LM.locating = false;
+    luxMeteoRender();
+    if(show && typeof luxToast === 'function') luxToast(t(err && err.code === 1 ? 'meteo.locDenied' : 'meteo.locFail'));
+  }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 10 * 60e3 });
+}
+// la località di prima, rinnovata senza chiedere niente: solo se il permesso c'è già
+function luxMeteoHereQuiet(){
+  var s = luxMeteoLoad();
+  if(s.cur !== 'here' || !s.here || Date.now() - (s.here.at || 0) < 30 * 60e3) return;
+  try {
+    if(navigator.permissions && navigator.permissions.query) navigator.permissions.query({ name: 'geolocation' }).then(function(ps){ if(ps && ps.state === 'granted') luxMeteoLocate(false); }, function(){});
+  } catch(e){}
+}
+function luxMeteoPick(p){
+  var s = luxMeteoLoad();
+  if(!p) return;
+  s.places = [p].concat(s.places.filter(function(x){ return x.k !== p.k; })).slice(0, LM_MAX);
+  s.cur = p.k;
+  luxMeteoSave();
+  closeLuxSheet();
+  luxMeteoRender();
+  luxMeteoRefresh(false);
+}
+/* ---- «Cambia posto» ---- */
+function luxMeteoSheet(){
+  var s = luxMeteoLoad(), cur = luxMeteoCur(), caps = luxMeteoCapitals();
+  var cc0 = (cur && cur.cc) || (typeof luxRadioDetectCc === 'function' ? luxRadioDetectCc() : 'IT');
+  if(!caps[cc0]) cc0 = 'IT';
+  var list = Object.keys(caps).map(function(cc){ return { cc: cc, n: luxMeteoCountry(cc) }; });
+  try { var coll = new Intl.Collator(luxMeteoLocale()); list.sort(function(a, b){ return coll.compare(a.n, b.n); }); } catch(e){ list.sort(function(a, b){ return a.n < b.n ? -1 : 1; }); }
+  var opts = list.map(function(x){ return '<option value="' + x.cc + '"' + (x.cc === cc0 ? ' selected' : '') + '>' + luxRadioFlag(x.cc) + ' ' + escapeHtml(x.n) + '</option>'; }).join('');
+  var saved = s.places.map(function(p){
+    return '<li><span dir="auto">' + (p.cc ? luxRadioFlag(p.cc) + ' ' : '') + escapeHtml(luxMeteoPlaceText(p)) + '</span>' +
+      '<button type="button" class="mt-x" data-mt-del="' + escapeHtml(p.k) + '" aria-label="' + escapeHtml(t('meteo.remove').replace('{place}', p.name)) + '">✕</button></li>';
+  }).join('');
+  luxSheet('<div class="mt-sheet" id="mtSheet"' + (luxIsRtl() ? ' dir="rtl"' : '') + '><h2 class="las-title">' + escapeHtml(t('meteo.change')) + '</h2>' +
+    '<button type="button" class="mt-btn mt-here-btn" data-mt-here><span aria-hidden="true">📍</span> ' + escapeHtml(t('meteo.here')) + '</button>' +
+    '<label class="mt-lbl"><span>' + escapeHtml(t('meteo.country')) + '</span><select id="mtCountry">' + opts + '</select></label>' +
+    '<button type="button" class="mt-btn mt-cap-btn" data-mt-capital></button>' +
+    '<label class="mt-lbl"><span>' + escapeHtml(t('meteo.searchPh')) + '</span><input id="mtSearch" type="search" autocomplete="off" enterkeyhint="search" maxlength="60"></label>' +
+    '<div class="mt-results" id="mtResults" aria-live="polite"></div>' +
+    (saved ? '<h3 class="mt-h3">' + escapeHtml(t('meteo.saved')) + '</h3><ul class="mt-saved">' + saved + '</ul>' : '') +
+    '<p class="mt-priv">' + escapeHtml(t('meteo.privacy')) + '</p></div>', function(body){
+    var sel = body.querySelector('#mtCountry'), inp = body.querySelector('#mtSearch'), out = body.querySelector('#mtResults'), capBtn = body.querySelector('[data-mt-capital]');
+    var capPlace = null, seq = 0, qT = null;
+    var capPaint = function(){
+      var cc = sel.value, name = capPlace && capPlace.cc === cc ? capPlace.name : (caps[cc] || '');
+      capBtn.innerHTML = '<span aria-hidden="true">' + luxRadioFlag(cc) + '</span> ' + escapeHtml(t('meteo.capital').replace('{city}', name));
+      inp.placeholder = t('meteo.searchIn').replace('{country}', luxMeteoCountry(cc));
+    };
+    var capLoad = function(){
+      var cc = sel.value, my = ++seq;
+      capPlace = null; capPaint();
+      luxMeteoGeocode(caps[cc] || '', cc).then(function(l){ if(my === seq && l[0]){ capPlace = l[0]; capPaint(); } }, function(){});
+    };
+    var search = function(){
+      var q = inp.value.trim(), cc = sel.value, my = ++seq;
+      if(q.length < 2){ out.innerHTML = ''; return; }
+      out.innerHTML = '<p class="mt-msg">' + escapeHtml(t('meteo.loading')) + '</p>';
+      luxMeteoGeocode(q, cc).then(function(l){
+        if(my !== seq) return;
+        out.innerHTML = l.length ? '<ul class="mt-res">' + l.map(function(p, i){
+          return '<li><button type="button" class="mt-resbtn" data-mt-res="' + i + '"><span aria-hidden="true">' + luxRadioFlag(p.cc) + '</span> <span dir="auto">' + escapeHtml(luxMeteoPlaceText(p)) + '</span></button></li>';
+        }).join('') + '</ul>' : '<p class="mt-msg">' + escapeHtml(t('meteo.noResults')) + '</p>';
+        out._list = l;
+      }, function(){ if(my === seq) out.innerHTML = '<p class="mt-msg">' + escapeHtml(t('meteo.error')) + '</p>'; });
+    };
+    sel.addEventListener('change', function(){ capLoad(); if(inp.value.trim().length >= 2) search(); });
+    inp.addEventListener('input', function(){ clearTimeout(qT); qT = setTimeout(search, 350); });
+    inp.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); clearTimeout(qT); search(); } });
+    body.addEventListener('click', function(e){
+      var x = e.target.closest ? e.target.closest('[data-mt-here], [data-mt-capital], [data-mt-res], [data-mt-del]') : null;
+      if(!x) return;
+      if(x.hasAttribute('data-mt-here')){ luxMeteoLocate(true); return; }
+      if(x.hasAttribute('data-mt-capital')){
+        if(capPlace && capPlace.cc === sel.value){ luxMeteoPick(capPlace); return; }
+        var cc = sel.value;
+        luxMeteoGeocode(caps[cc] || '', cc).then(function(l){ if(l[0]) luxMeteoPick(l[0]); }, function(){ if(typeof luxToast === 'function') luxToast(t('meteo.error')); });
+        return;
+      }
+      if(x.hasAttribute('data-mt-res')){ var p = (out._list || [])[Number(x.getAttribute('data-mt-res'))]; if(p) luxMeteoPick(p); return; }
+      var k = x.getAttribute('data-mt-del'), st = luxMeteoLoad();
+      st.places = st.places.filter(function(p2){ return p2.k !== k; });
+      if(st.cur === k) st.cur = st.here ? 'here' : '';
+      luxMeteoSave(); luxMeteoRender(); luxMeteoRefresh(false);
+      var li = x.closest('li'); if(li) li.remove();
+    });
+    capLoad();
+  });
+}
+function luxMeteoRelang(){ if(luxMeteoHomeOk()) luxMeteoRender(); }
+function luxMeteoTick(){
+  if(!luxMeteoHomeOk() || document.visibilityState !== 'visible') return;
+  luxMeteoHereQuiet();
+  luxMeteoRefresh(false);
+}
+function luxMeteoInit(){
+  if(LM.inited || !luxMeteoHomeOk()) return;
+  LM.inited = true;
+  luxMeteoLoad();
+  luxMeteoRender();
+  luxMeteoHereQuiet();
+  luxMeteoRefresh(false);
+  LM.timer = setInterval(luxMeteoTick, 10 * 60e3); // (ogni 10 minuti si guarda se è ora di chiedere: ogni 20 minuti al massimo)
+  LM.clock = setInterval(function(){ if(document.visibilityState === 'visible') luxMeteoClock(); }, 20e3);
+  document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'visible'){ luxMeteoClock(); luxMeteoTick(); } });
 }
 
 /* ============ v272: MESSAGGI — elenco e conversazione nuovi; niente avviso per i propri messaggi ============
@@ -25754,7 +26518,7 @@ function luxKeepReceipt(rec){
 var LUX_RC_FONTS = ['700 20px Cinzel', '400 20px "Crimson Pro"', '600 20px "Crimson Pro"', 'italic 400 20px "Crimson Pro"', '400 20px "Space Mono"', '700 20px "Space Mono"'];
 function luxReceiptFonts(){
   if(!document.fonts || !document.fonts.load) return Promise.resolve();
-  var all = Promise.all(LUX_RC_FONTS.map(function(f){ return document.fonts.load(f).catch(function(){}); }));
+  var all = Promise.all(LUX_RC_FONTS.map(function(f){ return document.fonts.load(f, 'AaĂăȘșȚț').catch(function(){}); })); // v282: anche ă ș ț (rumeno)
   return Promise.race([all, new Promise(function(res){ setTimeout(res, 2500); })]);
 }
 var _luxRcLogo = null;
@@ -25956,7 +26720,7 @@ function luxJpegToPdf(jpeg, w, h, meta){
   return out;
 }
 function luxReceiptFileName(rec, lang){
-  var w = { it: 'ricevuta', es: 'recibo', pt: 'recibo', fr: 'recu', de: 'quittung' }[lang] || 'receipt';
+  var w = { it: 'ricevuta', es: 'recibo', pt: 'recibo', fr: 'recu', de: 'quittung', ro: 'chitanta' }[lang] || 'receipt';
   return w + '-' + rec.code + '.pdf';
 }
 function luxBuildReceipt(rec, lang){
@@ -27259,7 +28023,7 @@ function gifCustomerId(){
   if(!v){ v = 'lux-' + Math.random().toString(36).slice(2, 12); try{ localStorage.setItem('lux_gif_cid', v); }catch(e){} }
   return v;
 }
-function gifLocale(){ return ({ it:'it_IT', en:'en_US', es:'es_ES', fr:'fr_FR', de:'de_DE' })[currentLang] || 'it_IT'; }
+function gifLocale(){ return ({ it:'it_IT', en:'en_US', es:'es_ES', fr:'fr_FR', de:'de_DE', ro:'ro_RO' })[currentLang] || 'it_IT'; }
 // legge sia il formato di KLIPY (file → misure → formato) sia quello "stile Tenor"
 function gifPickUrls(g){
   var f = g && (g.file || g.files);
@@ -28777,7 +29541,7 @@ function luxIgCover(url){
 function luxIgFonts(){
   if(!document.fonts || !document.fonts.load) return Promise.resolve();
   var list = ['900 80px "Cinzel Decorative"', '700 40px "Cinzel"', '600 30px "Cinzel"', '700 30px "Space Mono"', 'italic 400 40px "Crimson Pro"'];
-  return Promise.all(list.map(function(f){ return document.fonts.load(f).catch(function(){}); })).catch(function(){});
+  return Promise.all(list.map(function(f){ return document.fonts.load(f, 'AaĂăȘșȚț').catch(function(){}); })).catch(function(){}); // v282: anche ă ș ț
 }
 function luxIgDraw(){
   var w = document.getElementById('luxIgStudio');
@@ -32504,7 +33268,7 @@ function fillEventArchiveCard(card, ev){
    portoghese e russo; i caratteri del telefono per le altre scritture). L'amministratore scrive in Amministra › Blog:
    pubblicando, l'articolo si traduce e si prepara l'anteprima per i social (b/<id>.html, funzione generate-blog-preview). */
 var LUX_BLOG = { rows: null, idx: null, err: null, loading: null, more: false, filter: 'all', shown: 13, open: null, single: {}, pv: {}, orig: {}, auth: null, liked: null, likesOn: false, likeBusy: {}, pdfOn: null };
-var LUX_GZ_STYLE = { en: 'black', fr: 'black', de: 'black', it: 'serif', es: 'serif', pt: 'serif', ru: 'serif', zh: 'cjk', ja: 'cjk', hi: 'indic', bn: 'indic', ar: 'arabic', pnb: 'arabic' };
+var LUX_GZ_STYLE = { en: 'black', fr: 'black', de: 'black', it: 'serif', es: 'serif', pt: 'serif', ru: 'serif', zh: 'cjk', ja: 'cjk', hi: 'indic', bn: 'indic', ar: 'arabic', pnb: 'arabic', ro: 'serif' };
 var LUX_GZ_FONTS = {
   black: '"UnifrakturMaguntia", "Old English Text MT", "Playfair Display", Georgia, serif',
   serif: '"Playfair Display", "Bodoni 72", Didot, Georgia, serif',
@@ -33681,7 +34445,7 @@ function luxGzRender(cv, p, fmt, lang){
   return luxEnsureLang(lang).then(function(){
     var d = luxGzData(p, lang);
     d.fmt = fmt;
-    return Promise.all([p.image_url ? luxIgCover(p.image_url) : null, luxGzLogo(), luxGzFonts(lang, luxRt(lang, 'blog.gazette') + d.title + d.kicker + 'Aa')]).then(function(res){
+    return Promise.all([p.image_url ? luxIgCover(p.image_url) : null, luxGzLogo(), luxGzFonts(lang, luxRt(lang, 'blog.gazette') + d.title + d.kicker + 'AaĂăȘșȚț')]).then(function(res){
       d.img = res[0] || null;
       d.logo = res[1] || null;
       return luxGzPaint(cv, d);
