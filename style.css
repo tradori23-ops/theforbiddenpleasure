@@ -7417,3 +7417,105 @@ body.theme-light .mt-sec{--mt-shadow:#6e1423;}
 @keyframes mtPop{from{transform:scale(.4) rotate(-14deg);opacity:0;}to{opacity:1;}}
 /* ============ v282: LA RADIO ============ */
 .rd-admin.rd-bridge-use{opacity:.85;}
+/* ============ v284: IL METEO ACCANTO AL LOGO ============
+   Un bollino in alto, accanto al logo, in tutte le pagine: il cielo disegnato e la temperatura, sul colore del tempo
+   (come la vignetta: giallo col sole, azzurro con le nuvole, blu di notte e con la pioggia…). Al telefono è stretto (il
+   cielo sopra, la temperatura sotto); su iPad e computer c'è anche il nome del posto. Toccandolo, la vignetta intera si
+   apre in una finestra che «esplode» dal bollino. */
+.mt-badge{
+  position:relative;flex:none;box-sizing:border-box;display:inline-flex;align-items:center;gap:3px;height:34px;margin:0 auto 0 10px;padding:0 9px 0 5px;
+  border:2px solid var(--mt-ink);border-radius:8px;box-shadow:2px 2px 0 var(--mt-shadow);color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;
+  --mt-a:#ffd23f;--mt-b:#ff9f1c;--mt-dot:rgba(150,40,0,.22);
+  background:radial-gradient(var(--mt-dot) 1px,transparent 1.5px) 0 0/6px 6px,linear-gradient(160deg,var(--mt-a),var(--mt-b));
+  font-family:var(--mt-comic);line-height:1;transition:transform .12s ease,box-shadow .12s ease;
+}
+.mt-badge[data-mood="night"]{--mt-a:#22337a;--mt-b:#0b1240;--mt-dot:rgba(255,255,255,.12);}
+.mt-badge[data-mood="cloud"]{--mt-a:#9bd3ee;--mt-b:#58a8d6;--mt-dot:rgba(0,40,90,.18);}
+.mt-badge[data-mood="overcast"]{--mt-a:#b3bdc9;--mt-b:#7c8899;--mt-dot:rgba(0,0,0,.16);}
+.mt-badge[data-mood="fog"]{--mt-a:#d3d3d3;--mt-b:#a2a2a2;--mt-dot:rgba(0,0,0,.14);}
+.mt-badge[data-mood="drizzle"],.mt-badge[data-mood="rain"]{--mt-a:#5c9be0;--mt-b:#2a5ca8;--mt-dot:rgba(0,10,60,.24);}
+.mt-badge[data-mood="pour"]{--mt-a:#3d62a6;--mt-b:#1b3263;--mt-dot:rgba(255,255,255,.1);}
+.mt-badge[data-mood="snow"]{--mt-a:#eaf5ff;--mt-b:#b6d6f5;--mt-dot:rgba(30,80,140,.16);}
+.mt-badge[data-mood="storm"],.mt-badge[data-mood="hail"]{--mt-a:#6a439e;--mt-b:#2b1650;--mt-dot:rgba(255,255,255,.1);}
+.mt-badge[data-mood="wind"]{--mt-a:#a4dade;--mt-b:#4f9da6;--mt-dot:rgba(0,50,60,.2);}
+.mt-badge[data-mood="hot"]{--mt-a:#ff9a3d;--mt-b:#e63946;--mt-dot:rgba(120,0,0,.24);}
+.mt-badge[data-mood="cold"]{--mt-a:#cfe8ff;--mt-b:#86b9ea;--mt-dot:rgba(0,40,110,.18);}
+.mt-badge:hover{box-shadow:3px 3px 0 var(--mt-shadow);transform:translate(-1px,-1px);}
+.mt-badge:active{box-shadow:0 0 0 var(--mt-shadow);transform:translate(2px,2px);}
+.mt-badge:focus-visible{outline:3px solid var(--gold-bright,#e3c273);outline-offset:3px;}
+.mt-badge[aria-expanded="true"]{box-shadow:0 0 0 var(--mt-shadow);transform:translate(2px,2px);}
+.mt-badge-sky{flex:none;display:block;width:27px;height:22px;pointer-events:none;}
+.mt-badge-sky svg{display:block;width:100%;height:100%;overflow:visible;}
+.mt-badge-t,.mt-badge-p{white-space:nowrap;color:#fff;-webkit-text-stroke:1.4px #111;paint-order:stroke fill;text-shadow:1.5px 1.5px 0 #111;pointer-events:none;}
+.mt-badge-t{font-size:19px;letter-spacing:.03em;}
+.mt-badge-p{display:none;min-width:0;max-width:10em;overflow:hidden;text-overflow:ellipsis;font-size:15px;letter-spacing:.07em;text-transform:uppercase;}
+@media (min-width:600px){
+  .mt-badge{gap:5px;padding-right:12px;}
+  .mt-badge-p{display:block;}
+}
+/* al telefono: stretto, il cielo sopra e la temperatura sotto (accanto al logo c'è poco posto). Il logo non si stringe
+   mai (andrebbe a capo): se manca qualche pixel, si stringe un poco il bollino */
+@media (max-width:479px){
+  body.has-app-tabbar header.topbar .topbar-tools{gap:0;}
+  header.topbar .brand{flex-shrink:0;}
+  .mt-badge{flex:0 1 auto;flex-direction:column;justify-content:center;gap:2px;width:36px;min-width:28px;height:44px;margin-left:2px;padding:2px 0 3px;}
+  .mt-badge-sky{width:28px;height:20px;}
+  .mt-badge-t{font-size:15px;}
+}
+/* i telefoni più stretti (iPhone SE e mini, molti Android): un po' di posto in più accanto al logo */
+@media (max-width:389px){
+  body.has-app-tabbar header.topbar{padding-left:calc(12px + var(--sal));padding-right:calc(12px + var(--sar));}
+  header.topbar .brand{gap:7px;}
+  header.topbar .brand-text .l1{font-size:13px;}
+  header.topbar .brand-text .l2{font-size:8.5px;letter-spacing:.17em;}
+  .mt-badge{width:33px;}
+  .mt-badge-sky{width:26px;height:19px;}
+}
+/* sotto i 350 (iPhone SE della prima serie, «Zoom schermo» dei mini): anche il logo e i tasti in alto un poco più piccoli */
+@media (max-width:349px){
+  body.has-app-tabbar header.topbar{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar));}
+  header.topbar .brand{gap:5px;}
+  header.topbar .brand .seal{width:28px;height:28px;}
+  header.topbar .brand-text .l1{font-size:12px;}
+  header.topbar .brand-text .l2{font-size:8px;letter-spacing:.14em;}
+  body.has-app-tabbar #btnSearch,body.has-app-tabbar #btnNotifications,body.has-app-tabbar #btnCart{width:40px;}
+  .mt-badge{margin-left:0;}
+}
+/* computer, con la colonna a sinistra: sotto il logo (la riga e le voci scendono un poco) */
+@media (min-width:1320px){
+  body.has-app-tabbar header.topbar .mt-badge{position:absolute;left:58px;top:80px;margin:0;}
+  body.has-app-tabbar header.topbar::after{top:124px;}
+  body.has-app-tabbar .app-tabbar{padding-top:152px;}
+}
+/* la finestra del meteo */
+html.mt-pop-on,html.mt-pop-on body{overflow:hidden;}
+.mt-pop{
+  --rd-card:#170d0f;--rd-card2:#1d1112;--rd-ink:#f0e4cd;--rd-dim:#a89a7c;--rd-line:rgba(201,162,77,0.3);
+  position:fixed;inset:0;z-index:297;box-sizing:border-box;display:flex;align-items:flex-start;justify-content:center;
+  padding:calc(10px + env(safe-area-inset-top,0px)) calc(10px + env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) calc(10px + env(safe-area-inset-left,0px));
+  color:var(--rd-ink);font-family:'Crimson Pro',Georgia,serif;
+}
+body.theme-light .mt-pop{--rd-card:#fffdf8;--rd-card2:#efe7d3;--rd-ink:#2a1d12;--rd-dim:#6a5b44;--rd-line:rgba(138,106,31,0.32);}
+.mt-pop-scrim{position:absolute;inset:0;background:rgba(5,2,3,.62);animation:mtFadeIn .25s ease both;}
+.mt-pop.is-out .mt-pop-scrim{animation:mtFadeOut .26s ease both;}
+.mt-pop-card{position:relative;box-sizing:border-box;width:min(760px,100%);max-height:100%;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+  padding:8px 14px 16px;border-radius:18px;background:var(--rd-card);border:1px solid var(--rd-line);box-shadow:0 18px 50px rgba(0,0,0,.55);}
+.mt-pop-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px;}
+.mt-pop-title{margin:0;font-family:'Cinzel',serif;font-size:20px;font-weight:600;letter-spacing:.04em;line-height:1.2;color:var(--rd-ink);}
+.mt-pop-x{flex:none;width:44px;height:44px;margin-right:-6px;display:flex;align-items:center;justify-content:center;border:0;border-radius:22px;background:none;color:var(--rd-ink);cursor:pointer;}
+.mt-pop-x:hover{background:rgba(236,226,198,.08);}
+.mt-pop-x:focus-visible{outline:2px solid var(--gold-bright,#e3c273);outline-offset:-2px;}
+.mt-pop-x svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;}
+[dir="rtl"] .mt-pop-x{margin-right:0;margin-left:-6px;}
+body.theme-light .mt-pop-x:hover{background:rgba(42,29,18,.07);}
+.mt-pop .mt-chips{margin-top:14px;}
+@media (min-width:641px){
+  .mt-pop{padding-top:calc(76px + env(safe-area-inset-top,0px));}
+  .mt-pop-card{padding:10px 20px 18px;}
+}
+@keyframes mtFadeIn{from{opacity:0;}}
+@keyframes mtFadeOut{to{opacity:0;}}
+@media (prefers-reduced-motion:reduce){
+  .mt-pop-scrim,.mt-pop.is-out .mt-pop-scrim{animation:none;}
+  .mt-badge{transition:none;}
+}
