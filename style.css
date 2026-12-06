@@ -7689,3 +7689,127 @@ body.theme-light .adm-act-top .adm-act{border-color:rgba(138,106,31,.42);backgro
 /* su iPhone il pannello sta dentro lo schermo anche con le barre di Safari (dvh: l'altezza che si vede davvero) */
 .adm-sheet-panel{max-height:min(88dvh,780px);}
 @media (min-width:761px){ .adm-sheet-panel{max-height:min(86dvh,760px);} }
+
+/* ============ v290: «ADESSO NELL’ARCHIVIO» — LE CANDELE ACCESE E IL REGISTRO ============
+   Nel Taccuino a destra (schermo grande) e nella striscia sotto il riquadro del titolo della Home (portatile, tablet,
+   telefono). La nicchia resta scura anche con il tema chiaro: è una finestra sull'archivio di notte. */
+.lx-sr{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+/* la testata della scheda: il sigillo di ceralacca con il numero */
+.home-rail-head.lx-head{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:start;}
+.home-rail-head.lx-head > .home-rail-eyebrow{grid-column:1;grid-row:1;}
+.home-rail-head.lx-head > h3{grid-column:1;grid-row:2;}
+.home-rail-head.lx-head > .lx-wax{grid-column:2;grid-row:1/span 2;}
+.lx-wax{flex:none;display:block;width:52px;height:52px;margin-block:-6px -4px;margin-inline-end:-6px;filter:drop-shadow(0 2px 2px rgba(60,10,15,.35));}
+.lx-wax text{font-family:'Cinzel',Georgia,serif;font-weight:700;}
+/* la nicchia con le candele */
+.lx-niche{position:relative;isolation:isolate;display:flex;align-items:flex-end;justify-content:center;gap:12px;height:122px;margin:2px 0 0;padding:0 12px 19px;overflow:hidden;
+  border-radius:150px 150px 14px 14px/56px 56px 14px 14px;background:radial-gradient(130% 100% at 50% 100%,#2d1517 0%,#170b0c 55%,#0d0607 100%);
+  box-shadow:inset 0 0 0 1px rgba(201,162,77,.28),inset 0 -20px 30px rgba(0,0,0,.35);}
+.lx-niche::after{content:"";position:absolute;left:16px;right:16px;bottom:12px;height:2px;background:linear-gradient(90deg,transparent,rgba(201,162,77,.6),transparent);}
+.lx-cdl{position:relative;z-index:1;flex:none;display:block;border-radius:50%;color:inherit;text-decoration:none;}
+a.lx-cdl:focus-visible{outline:2px solid #e3c273;outline-offset:3px;}
+.lx-halo{position:absolute;left:50%;bottom:14px;width:92px;height:92px;margin-left:-46px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,176,84,.24),rgba(255,176,84,0) 66%);}
+.lx-cdl img{position:relative;display:block;width:40px;height:40px;border-radius:50%;object-fit:cover;background:#2a1a1d;
+  box-shadow:0 0 0 2px #d9b765,0 0 16px 3px rgba(255,170,70,.25);}
+.lx-cdl.is-me img{box-shadow:0 0 0 2px #f0d38a,0 0 18px 4px rgba(255,170,70,.32);}
+.lx-tu{position:absolute;left:50%;bottom:-9px;z-index:2;transform:translateX(-50%);padding:0 6px;border-radius:8px;background:#e3c273;color:#1a0f08;
+  font:600 11.5px/16px 'Crimson Pro',Georgia,serif;white-space:nowrap;}
+.lx-more{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#241417;
+  box-shadow:0 0 0 2px rgba(201,162,77,.55);color:#e3c273;font:600 15px/1 'Crimson Pro',Georgia,serif;direction:ltr;unicode-bidi:isolate;}
+.lx-flame{position:absolute;left:50%;bottom:calc(100% + 6px);width:13px;height:22px;margin-left:-6.5px;transform-origin:50% 92%;
+  border-radius:50% 50% 45% 45%/62% 62% 38% 38%;background:radial-gradient(ellipse 50% 58% at 50% 74%,#fffbe8 0%,#ffe08a 30%,#f5a53a 62%,rgba(214,98,47,0) 82%);
+  filter:drop-shadow(0 0 6px rgba(255,190,90,.8));animation:lxFlick var(--fd,2s) ease-in-out var(--fdl,0s) infinite alternate;}
+.lx-flame::after{content:"";position:absolute;left:50%;bottom:-6px;width:1.5px;height:7px;margin-left:-.75px;border-radius:1px;background:#2a1d12;}
+@keyframes lxFlick{0%{transform:scale(1,1) rotate(-1.5deg);opacity:.94}30%{transform:scale(.93,1.07) rotate(1.8deg);opacity:1}62%{transform:scale(1.05,.95) rotate(-.6deg);opacity:.9}100%{transform:scale(.97,1.03) rotate(1deg);opacity:1}}
+/* chi arriva: la sua candela si accende */
+.lx-cdl.is-new .lx-flame{animation:lxLight .9s ease-out both,lxFlick var(--fd,2s) ease-in-out .9s infinite alternate;}
+.lx-cdl.is-new img{animation:lxIn .6s ease-out both;}
+@keyframes lxLight{0%{transform:scale(0,0);opacity:0}60%{transform:scale(1.25,1.35);opacity:1}100%{transform:scale(1,1);opacity:1}}
+@keyframes lxIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+/* il registro: una riga per persona, il margine rosso, i puntini e «qui ora» */
+.lx-reg{position:relative;list-style:none;margin:12px 0 0;padding:0;}
+.lx-reg::before{content:"";position:absolute;inset-inline-start:13px;top:0;bottom:0;width:1px;background:rgba(196,80,100,.42);}
+.lx-reg li{border-bottom:1px solid rgba(201,162,77,.13);}
+.lx-reg li:first-child{border-top:1px solid rgba(201,162,77,.13);}
+.lx-reg a{display:flex;align-items:center;min-height:40px;padding-inline-start:27px;color:inherit;text-decoration:none;}
+.lx-reg a:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px;border-radius:4px;}
+.lx-reg-n{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:italic 400 17px/1.2 'Crimson Pro',Georgia,serif;color:var(--parchment);}
+.lx-reg a:hover .lx-reg-n,.lx-reg a:focus-visible .lx-reg-n{text-decoration:underline;text-underline-offset:3px;}
+.lx-lead{flex:1;min-width:14px;height:2px;margin:6px 8px 0;opacity:.5;background-image:radial-gradient(circle,var(--parchment-dim) .9px,transparent 1.1px);background-size:6px 2px;background-repeat:repeat-x;}
+.lx-here{flex:none;display:flex;align-items:center;gap:6px;font:400 14.5px/1 'Crimson Pro',Georgia,serif;color:var(--parchment-dim);white-space:nowrap;}
+.lx-here::before{content:"";width:7px;height:11px;border-radius:50% 50% 45% 45%/62% 62% 38% 38%;
+  background:radial-gradient(ellipse 50% 58% at 50% 74%,#fff3c4 0%,#ffcf5c 38%,#ef8f22 72%,rgba(214,98,47,0) 92%);}
+.lx-reg-more a{font:italic 400 15.5px/1.2 'Crimson Pro',Georgia,serif;color:var(--gold-bright);}
+.lx-alone{margin:12px 0 0;font:italic 400 15.5px/1.4 'Crimson Pro',Georgia,serif;color:var(--parchment-dim);}
+/* la settimana: sette candele, più alte o più basse; oggi ha la fiammella */
+.lx-week{margin-top:12px;padding-top:11px;border-top:1px solid rgba(201,162,77,.14);}
+.lx-body > .lx-week:first-child{margin-top:0;padding-top:0;border-top:0;}
+.lx-week-h{display:flex;justify-content:space-between;gap:10px;font:italic 400 14px/1.2 'Crimson Pro',Georgia,serif;color:var(--parchment-dim);}
+.lx-week-row{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;gap:0 18px;}
+.lx-week-tot{display:flex;flex-direction:column;gap:3px;padding-bottom:2px;}
+.lx-week-tot b{font:600 30px/1 'Crimson Pro',Georgia,serif;font-feature-settings:"onum" 1;color:var(--parchment);}
+.lx-week-tot span{font:italic 400 14px/1.2 'Crimson Pro',Georgia,serif;color:var(--parchment-dim);}
+.lx-wk{display:flex;align-items:flex-end;justify-content:space-between;gap:2px;padding-top:18px;}
+.lx-wk > span{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:5px;}
+.lx-wk i{display:block;width:8px;border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,#cdbd96,#efe3c4 45%,#cdbd96);box-shadow:inset 0 0 0 1px rgba(201,162,77,.3);}
+.lx-wk small{max-width:100%;overflow:hidden;font:400 12.5px/1 'Crimson Pro',Georgia,serif;color:var(--parchment-dim);white-space:nowrap;}
+.lx-wk .is-today small{font-weight:600;color:var(--gold-bright);}
+.lx-wk .lx-flame{top:-17px;bottom:auto;width:7px;height:12px;margin-left:-3.5px;filter:drop-shadow(0 0 4px rgba(255,180,80,.85));}
+.lx-wk .lx-flame::after{bottom:-4px;width:1px;height:4px;margin-left:-.5px;}
+body.theme-light .lx-reg::before{background:rgba(138,26,44,.42);}
+body.theme-light .lx-reg li{border-color:rgba(138,106,31,.17);}
+body.theme-light .lx-week{border-top-color:rgba(138,106,31,.18);}
+body.theme-light .lx-wk i{background:linear-gradient(90deg,#e9dcbc,#fff8e8 45%,#e9dcbc);box-shadow:inset 0 0 0 1px rgba(138,106,31,.35);}
+
+/* la striscia nella Home: c'è dove non c'è il Taccuino (sotto i 1560 px, o se il Taccuino non si è fatto) */
+#homeNowBand{display:none;}
+body.has-app-tabbar #homeNowBand{display:block;padding-top:22px;padding-bottom:0;}
+body.has-app-tabbar #homeNowBand[hidden]{display:none;}
+@media (min-width:1560px){ body.has-app-tabbar.has-home-rail #homeNowBand{display:none;} }
+.lx-band{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"vis head" "names names" "st st";align-items:center;gap:8px 14px;
+  padding:13px 14px 12px;border-radius:18px;background:#150c0d;border:1px solid rgba(201,162,77,.18);color:var(--parchment);text-decoration:none;-webkit-tap-highlight-color:transparent;}
+.lx-band > .lx-niche-w,.lx-band > .lx-band-vis{grid-area:vis;}
+.lx-band-head{grid-area:head;min-width:0;display:flex;flex-direction:column;gap:2px;}
+.lx-band-names{grid-area:names;}
+.lx-band-st{grid-area:st;}
+.lx-band-wk{grid-area:wk;}
+.lx-band-go{grid-area:go;}
+.lx-band.is-guest{grid-template-areas:"vis head" "vis st";row-gap:2px;}
+.lx-band:hover{border-color:rgba(201,162,77,.42);}
+.lx-band:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px;}
+body.theme-light .lx-band{background:#fffdf7;border-color:rgba(138,106,31,.25);}
+body.theme-light .lx-band:hover{border-color:rgba(138,106,31,.5);}
+.lx-niche-w{position:relative;flex:none;display:block;}
+.lx-band .lx-niche{height:62px;gap:7px;margin:0;padding:0 10px 9px;border-radius:40px 40px 10px 10px/24px 24px 10px 10px;}
+.lx-band .lx-niche::after{left:8px;right:8px;bottom:5px;height:1.5px;}
+.lx-band .lx-cdl img{width:28px;height:28px;box-shadow:0 0 0 1.5px #d9b765,0 0 10px 2px rgba(255,170,70,.25);}
+.lx-band .lx-halo{bottom:6px;width:54px;height:54px;margin-left:-27px;}
+.lx-band .lx-flame{bottom:calc(100% + 4px);width:8px;height:14px;margin-left:-4px;}
+.lx-band .lx-flame::after{bottom:-4px;width:1px;height:4px;margin-left:-.5px;}
+.lx-band .lx-tu{bottom:-7px;padding:0 4px;font-size:10px;line-height:13px;}
+.lx-band .lx-more{width:28px;height:28px;font-size:12.5px;box-shadow:0 0 0 1.5px rgba(201,162,77,.55);}
+.lx-wax-stamp{position:absolute;top:-11px;inset-inline-end:-12px;z-index:3;width:32px;height:32px;margin:0;transform:rotate(-10deg);}
+.lx-band-eb{font:italic 400 14px/1.2 'Crimson Pro',Georgia,serif;color:var(--gold-bright);}
+.lx-band-h{font:700 15px/1.25 'Cinzel',Georgia,serif;letter-spacing:.02em;color:var(--parchment);}
+.lx-band-names{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;min-width:0;
+  font:italic 400 17px/1.3 'Crimson Pro',Georgia,serif;color:var(--parchment);}
+.lx-band-st{min-width:0;font:400 14px/1.3 'Crimson Pro',Georgia,serif;color:var(--parchment-dim);}
+.lx-band-names + .lx-band-st{margin-top:-6px;}
+.lx-band-vis{flex:none;display:block;width:128px;}
+.lx-band-wk{display:none;flex:none;width:176px;}
+.lx-band .lx-wk{padding-top:16px;}
+.lx-band-go{display:none;flex:none;width:32px;height:32px;border-radius:50%;align-items:center;justify-content:center;border:1px solid rgba(201,162,77,.3);color:var(--gold-bright);}
+.lx-band-go svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+[dir=rtl] .lx-band-go svg{transform:scaleX(-1);}
+body.theme-light .lx-band-go{border-color:rgba(138,106,31,.3);}
+@media (min-width:700px){
+  .lx-band{grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-areas:"vis head wk go" "vis names wk go" "vis st wk go";gap:2px 18px;padding:14px 18px;}
+  .lx-band.is-guest{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"vis head go" "vis st go";}
+  .lx-band-names + .lx-band-st{margin-top:0;}
+  .lx-band-wk{display:block;}
+  .lx-band-go{display:flex;}
+}
+@media (prefers-reduced-motion: reduce){
+  .lx-flame,.lx-cdl.is-new .lx-flame,.lx-cdl.is-new img{animation:none!important;}
+}
