@@ -7590,3 +7590,72 @@ body.theme-light .rd-hide-no{border-color:rgba(138,106,31,0.4);}
 /* schermi in verticale grandi (tablet), come «Ascolta su»; schermi enormi girati: cresce con --u */
 @media (orientation:portrait) and (min-width:600px) and (min-height:700px){ .rd-np-src,.rd-np-hide{font-size:17px;} }
 @media (orientation:portrait) and (min-width:1280px) and (min-height:1800px){ .rd-np-src,.rd-np-hide{font-size:calc(var(--u) * 17);} }
+
+/* ============ v288: IL QUIZ «QUALE PERSONAGGIO SEI?», LE PAGINE PER GOOGLE ============ */
+/* la striscia del quiz (Home, sotto la copertina; Dossier, sotto i sigilli) */
+.cq-band{max-width:1100px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));padding-block:8px 6px;}
+.cq-band-in{display:flex;align-items:center;gap:18px 26px;flex-wrap:wrap;padding:18px 22px;border:1px solid var(--line);border-radius:14px;
+  background:linear-gradient(110deg,rgba(110,20,35,.38),rgba(21,12,13,.6) 55%,rgba(63,107,87,.22));box-shadow:var(--shadow-deep);}
+body.theme-light .cq-band-in{background:linear-gradient(110deg,rgba(138,26,44,.1),rgba(255,255,255,.75) 55%,rgba(47,84,67,.1));}
+.cq-band-faces{display:flex;flex:none;padding-inline-start:12px;}
+.cq-band-faces img{display:block;width:62px;height:78px;margin-inline-start:-12px;object-fit:cover;border-radius:31px 31px 10px 10px;border:2px solid var(--gold);background:var(--void-2);box-shadow:0 6px 16px rgba(0,0,0,.35);}
+.cq-band-tx{flex:1 1 240px;min-width:0;}
+.cq-band-tx h2,.cq-band-tx h3{margin:0 0 4px;font-family:'Cinzel',serif;font-size:clamp(20px,3.2vw,26px);line-height:1.2;color:var(--gold-bright);text-wrap:balance;}
+.cq-band-tx p{margin:0;color:var(--parchment-dim);font-size:17px;line-height:1.45;}
+.cq-band .btn{flex:none;}
+.cq-band--dossier{margin-top:26px;padding:0;}
+@media (max-width:560px){.cq-band-in{padding:16px;}.cq-band .btn{width:100%;}}
+
+/* il quiz */
+html.cq-on,html.cq-on body{overflow:hidden;}
+.cq{position:fixed;inset:0;z-index:9600;display:flex;align-items:center;justify-content:center;padding:max(12px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) max(12px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));}
+.cq-scrim{position:absolute;inset:0;background:rgba(6,3,4,.78);opacity:0;transition:opacity .22s ease;}
+.cq-card{position:relative;width:100%;max-width:560px;max-height:100%;overflow:auto;overscroll-behavior:contain;border-radius:18px;border:1px solid rgba(201,162,77,.38);
+  background:radial-gradient(120% 60% at 50% 0%,rgba(110,20,35,.55),transparent 60%),var(--void-2);color:var(--parchment);box-shadow:0 30px 80px rgba(0,0,0,.6);
+  transform:translateY(18px) scale(.98);opacity:0;transition:transform .26s cubic-bezier(.2,.8,.2,1),opacity .22s ease;}
+body.theme-light .cq-card{background:radial-gradient(120% 60% at 50% 0%,rgba(138,26,44,.12),transparent 60%),#fffdf7;border-color:rgba(138,106,31,.35);box-shadow:0 30px 80px rgba(80,60,40,.25);}
+.cq.open .cq-scrim{opacity:1;}
+.cq.open .cq-card{transform:none;opacity:1;}
+.cq-x{position:absolute;top:10px;inset-inline-end:10px;z-index:2;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:rgba(11,6,7,.55);color:var(--parchment);font-size:26px;line-height:1;cursor:pointer;}
+body.theme-light .cq-x{background:rgba(255,255,255,.8);}
+.cq-x:hover{border-color:var(--gold-bright);}
+.cq-body{padding:28px 24px 26px;}
+.cq-h{margin:0 0 14px;font-family:'Cinzel',serif;font-size:clamp(22px,4.6vw,28px);line-height:1.25;color:var(--parchment);text-wrap:balance;outline:none;}
+.cq-start{text-align:center;}
+.cq-faces{display:flex;justify-content:center;margin:8px 0 20px;padding-inline-start:16px;}
+.cq-faces img{width:88px;height:110px;margin-inline-start:-16px;object-fit:cover;border-radius:44px 44px 12px 12px;border:2px solid var(--gold);background:var(--void);box-shadow:0 10px 24px rgba(0,0,0,.45);}
+.cq-faces img:nth-child(2),.cq-faces img:nth-child(3){transform:translateY(-8px);}
+.cq-intro{margin:0 auto 22px;max-width:44ch;color:var(--parchment-dim);font-size:18px;line-height:1.5;}
+.cq-go{min-width:200px;}
+.cq-from{display:flex;align-items:center;gap:14px;margin:6px 0 20px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;text-align:start;background:rgba(201,162,77,.08);font-size:17px;line-height:1.4;}
+.cq-from img{flex:none;width:56px;height:70px;object-fit:cover;border-radius:28px 28px 8px 8px;border:2px solid var(--gold);}
+.cq-prog{height:4px;margin:4px 48px 14px 0;border-radius:2px;background:rgba(201,162,77,.18);overflow:hidden;}
+[dir=rtl] .cq-prog{margin:4px 0 14px 48px;}
+.cq-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-bright));border-radius:2px;transition:width .25s ease;}
+.cq-step{margin:0 0 6px;color:var(--gold-bright);font-family:'Cinzel',serif;font-size:13px;letter-spacing:.08em;}
+.cq-ans{display:flex;flex-direction:column;gap:10px;}
+.cq-a{display:block;width:100%;min-height:52px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:rgba(201,162,77,.06);color:var(--parchment);font:inherit;font-size:18px;line-height:1.35;text-align:start;cursor:pointer;transition:border-color .15s,background .15s,transform .15s;}
+.cq-a:hover{border-color:var(--gold-bright);background:rgba(201,162,77,.13);}
+.cq-a:active{transform:scale(.99);}
+.cq-a.is-on{border-color:var(--gold-bright);background:rgba(201,162,77,.18);}
+.cq-back{margin-top:16px;padding:8px 2px;border:0;background:none;color:var(--parchment-dim);font:inherit;font-size:16px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
+.cq-res{text-align:center;}
+.cq-portrait{width:min(240px,62vw);margin:4px auto 16px;aspect-ratio:4/5;border-radius:120px 120px 16px 16px;overflow:hidden;border:3px solid var(--gold);box-shadow:0 0 0 8px rgba(201,162,77,.12),0 18px 44px rgba(0,0,0,.5);background:var(--cq-b,#2a080e);}
+.cq-portrait img{display:block;width:100%;height:100%;object-fit:cover;}
+.cq-you{margin:0;color:var(--parchment-dim);font-style:italic;font-size:18px;}
+.cq-name{margin:2px 0 2px;font-family:'Cinzel Decorative','Cinzel',serif;font-size:clamp(34px,8vw,48px);line-height:1.1;color:var(--gold-bright);outline:none;}
+.cq-role{margin:0 0 14px;color:var(--parchment);font-style:italic;font-size:19px;}
+.cq-text{margin:0 auto 20px;max-width:46ch;font-size:18px;line-height:1.55;color:var(--parchment);}
+.cq-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;}
+.cq-acts .btn{flex:1 1 200px;}
+.cq-panel{display:flex;gap:8px;margin:14px 0 0;}
+.cq-url{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--void);color:var(--parchment);font:inherit;font-size:15px;}
+.cq-again{margin-top:16px;padding:8px 2px;border:0;background:none;color:var(--parchment-dim);font:inherit;font-size:16px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
+@media (max-width:480px){.cq{padding:0;align-items:stretch;}.cq-card{max-width:none;border-radius:0;border:0;}.cq-body{padding:24px 18px calc(24px + env(safe-area-inset-bottom,0px));}}
+@media (prefers-reduced-motion:reduce){.cq-scrim,.cq-card,.cq-a,.cq-prog i{transition:none;}}
+
+/* Amministra › Statistiche: le pagine per Google */
+.seo-line{margin:0 0 12px;font-size:17px;line-height:1.45;}
+.seo-line.is-err{color:#e2a98a;}
+body.theme-light .seo-line.is-err{color:#a23b1c;}
+.seo-btns{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 10px;}
