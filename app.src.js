@@ -1430,6 +1430,21 @@ Object.assign(STR.bn, {"cq.title": "আপনি কোন চরিত্র?",
 Object.assign(STR.ar, {"cq.title": "أيّ شخصية تشبهك؟", "cq.intro": "سبعة أسئلة وأربعة أختام. الجواب الأول هو الأصدق: في النهاية تظهر الشخصية الأقرب إليك بين Lucifer وLilith وLucifera وLucio.", "cq.start": "البدء", "cq.progress": "السؤال {n} من {tot}", "cq.back": "رجوع", "cq.close": "إغلاق", "cq.youAre": "شخصيتك", "cq.readStories": "قراءة القصص", "cq.share": "مشاركة النتيجة", "cq.story": "صورة للقصص", "cq.again": "إعادة الاختبار", "cq.shareText": "شخصيتي {name}، {role}. وأنت، أيّ شخصية تشبهك؟", "cq.from": "في هذا الرابط نتيجة: {name}، {role}. وماذا عنك؟", "cq.fromBtn": "اكتشاف شخصيتك", "cq.copy": "نسخ الرابط", "cq.copied": "تم نسخ الرابط", "cq.saved": "تم حفظ الصورة", "cq.bandTitle": "أيّ شخصية تشبهك؟", "cq.bandSub": "سبعة أسئلة وأربعة أختام، وشخصية واحدة تشبهك.", "cq.bandBtn": "بدء الاختبار", "cq.storyIam": "شخصيتي", "cq.storyAsk": "وما شخصيتك؟", "cq.shareTitle": "اختبار LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "اختبار LUX COMICS & MEDUSA COMICS: سبعة أسئلة لمعرفة أيّ الأختام الأربعة يشبهك.", "cq.ogResult": "شخصيتي {name}، {role}. وما شخصيتك؟", "seo.allComics": "كل القصص المصوّرة", "cq.q1": "ليلة السبت. أين مكانك؟", "cq.q1.a1": "على سطح مرتفع، والمدينة كلها عند قدميّ.", "cq.q1.a2": "حيث لا ينتظرني أحد: غيّرت خططي في اللحظة الأخيرة.", "cq.q1.a3": "في مكان صغير ودافئ، مع القلة الذين يهمّونني.", "cq.q1.a4": "أتجوّل بلا وجهة: شيء جميل يحدث دائمًا.", "cq.q2": "ما أكبر إغراء بالنسبة إليك؟", "cq.q2.a1": "السلطة: أن أقرّر كيف تسير الأمور.", "cq.q2.a2": "الحرية: لا قواعد ولا أسياد.", "cq.q2.a3": "سرّ لا يعرفه إلا شخص واحد.", "cq.q2.a4": "الأشياء الصغيرة: حلوى إضافية، وساعة أخرى في السرير.", "cq.q3": "شخص يتحدّاك أمام الجميع. ما ردّك؟", "cq.q3.a1": "أجيب بهدوء، فتفهم القاعة كلها من صاحب الكلمة.", "cq.q3.a2": "أضحك وأمضي: تلك القواعد لا تعنيني.", "cq.q3.a3": "لا أقول شيئًا. لكنني لا أنسى.", "cq.q3.a4": "أحوّل الأمر إلى مزحة: بعد خمس دقائق نشرب شيئًا معًا.", "cq.q4": "شيء واحد يرافقك دائمًا: ما هو؟", "cq.q4.a1": "تاج، حتى لو لم يره أحد.", "cq.q4.a2": "مفتاح يفتح أيّ باب.", "cq.q4.a3": "رسالة لم تُرسَل قط.", "cq.q4.a4": "الهاتف، مع قائمة الأغاني المناسبة.", "cq.q5": "أجمل عيوبك؟", "cq.q5.a1": "الكبرياء.", "cq.q5.a2": "النفور من القواعد.", "cq.q5.a3": "الغيرة.", "cq.q5.a4": "الكسل.", "cq.q6": "ما الذي يغضبك حقًّا؟", "cq.q6.a1": "أن يستهين بي أحد.", "cq.q6.a2": "أن يقرّر أحد بدلًا مني.", "cq.q6.a3": "الخيانة، ولو كانت صغيرة.", "cq.q6.a4": "من يأخذون أنفسهم بجدية زائدة.", "cq.q7": "في قصةٍ ما، أين مكانك؟", "cq.q7.a1": "على العرش، في نهاية كل شيء.", "cq.q7.a2": "خارج الصفحات: قصتي أكتبها بنفسي.", "cq.q7.a3": "في الظل، حيث يُحسم كل شيء فعلًا.", "cq.q7.a4": "بين الناس، حيث تحدث الأشياء الحقيقية.", "cq.r.lucifer": "أحلامك كبيرة، والسقوط لا يخيفك: كل تحدٍّ عرش ينتظر من يفوز به. فيك سحر من يعرف ما يريد، والنور الذي يبلغ به ما يريد.", "cq.r.lilith": "القواعد بقلمك، وتغييرها بإرادتك. لا أحد يقرّر عنك: حريتك أغلى من أيّ وعد، ومن يلتقيك لا ينساك.", "cq.r.lucifera": "فيك اللهب نفسه الذي في العظماء، لكنه محفوظ لأحبّتك. وفاؤك يمضي حتى النهاية، وصمتك أبلغ من ألف كلمة: عالمك صغير، ولهذا هو ثمين.", "cq.r.lucio": "أنت الأقرب إلى من حولك: ضحك، وأخطاء، وبداية جديدة كل مرة. إغراءاتك صغيرة وحقيقية، ولهذا بالذات يرى الجميع أنفسهم فيك."});
 Object.assign(STR.pnb, {"cq.title": "تسیں کیہڑا کردار او؟", "cq.intro": "ست سوال، چار مہراں۔ دل نال جواب دیو: اخیر وچ پتہ لگے گا کہ Lucifer، Lilith، Lucifera تے Lucio وچوں کون تہاڈے سبھ توں نیڑے اے۔", "cq.start": "شروع کرو", "cq.progress": "سوال {n} / {tot}", "cq.back": "پچھے", "cq.close": "بند کرو", "cq.youAre": "تہاڈا کردار", "cq.readStories": "کہانیاں پڑھو", "cq.share": "نتیجہ شیئر کرو", "cq.story": "سٹوری لئی تصویر", "cq.again": "کوئز فیر کرو", "cq.shareText": "میرا کردار: {name}، {role}۔ تسیں کیہڑا کردار او؟", "cq.from": "ایس لنک وچ نتیجہ اے: {name}، {role}۔ تے تسیں؟", "cq.fromBtn": "پتہ کرو تسیں کون او", "cq.copy": "لنک کاپی کرو", "cq.copied": "لنک کاپی ہو گیا", "cq.saved": "تصویر سانبھ لئی گئی", "cq.bandTitle": "تسیں کیہڑا کردار او؟", "cq.bandSub": "ست سوال، چار مہراں: ویکھو کون تہاڈے نیڑے اے۔", "cq.bandBtn": "کوئز کرو", "cq.storyIam": "میرا کردار", "cq.storyAsk": "تے تہاڈا کردار؟", "cq.shareTitle": "LUX COMICS & MEDUSA COMICS دا کوئز", "cq.ogDesc": "LUX COMICS & MEDUSA COMICS دا کوئز: ست سوالاں نال پتہ کرو کہ چار مہراں وچوں کون تہاڈے سبھ توں نیڑے اے۔", "cq.ogResult": "میرا کردار: {name}، {role}۔ تے تہاڈا؟", "seo.allComics": "سارے کامکس", "cq.q1": "سنیچر دی رات اے۔ تسیں کتھے او؟", "cq.q1.a1": "اک اچی چھت اتے، سارا شہر میرے پیراں تھلے۔", "cq.q1.a2": "اوتھے جتھے کوئی میری اڈیک نئیں کردا: آخری ویلے پلان بدل دتا۔", "cq.q1.a3": "اک نکی جہی نگھی تھاں تے، اوہناں تھوڑے جہے لوکاں نال جیہڑے اہم نیں۔", "cq.q1.a4": "بِنا مقصد دی سیر: کجھ چنگا ہو ای جاندا اے۔", "cq.q2": "تہاڈا سبھ توں وڈا لالچ کیہ اے؟", "cq.q2.a1": "طاقت: ایہہ فیصلہ کرنا کہ گلاں کیویں چلن۔", "cq.q2.a2": "آزادی: نہ کوئی اصول، نہ کوئی مالک۔", "cq.q2.a3": "اک راز، جیہڑا صرف اک بندے نال سانجھا ہووے۔", "cq.q2.a4": "نکیاں نکیاں گلاں: اک مٹھائی ہور، بستر وچ اک گھنٹہ ہور۔", "cq.q3": "جے کوئی سبھ دے ساہمنے تہانوں چیلنج کرے، تے تہاڈا جواب؟", "cq.q3.a1": "سکون نال جواب، تے سارے کمرے نوں سمجھ آ جاندی اے کہ حکم کس دا چلدا اے۔", "cq.q3.a2": "ہس کے ٹر جانا: اوہ اصول میرے اتے لاگو نئیں ہوندے۔", "cq.q3.a3": "کجھ نہ کہنا۔ پر بھلنا وی نئیں۔", "cq.q3.a4": "ہاسے وچ ٹال دینا: پنج منٹ بعد اسیں اکٹھے بیٹھے ہوندے آں۔", "cq.q4": "اپنے نال رکھن لئی اک شے چنو۔", "cq.q4.a1": "اک تاج، بھاویں کوئی اوہنوں نہ ویکھے۔", "cq.q4.a2": "اک چابی، جیہڑی ہر بوہا کھول دیوے۔", "cq.q4.a3": "اک خط، جیہڑا کدی گھلیا نئیں گیا۔", "cq.q4.a4": "فون، صحیح پلے لسٹ نال۔", "cq.q5": "تہاڈی سبھ توں سوہنی کمزوری؟", "cq.q5.a1": "غرور۔", "cq.q5.a2": "اصولاں توں چڑ۔", "cq.q5.a3": "ساڑا۔", "cq.q5.a4": "سستی۔", "cq.q6": "تہانوں سچی مچی کس گل تے غصہ آؤندا اے؟", "cq.q6.a1": "جدوں کوئی مینوں گھٹ سمجھے۔", "cq.q6.a2": "جدوں کوئی میری تھاں فیصلہ کرے۔", "cq.q6.a3": "دھوکا، بھاویں نکا ای ہووے۔", "cq.q6.a4": "اوہ لوک جیہڑے اپنے آپ نوں بہت سنجیدہ لیندے نیں۔", "cq.q7": "کسے کہانی وچ تہاڈی تھاں کتھے ہووے گی؟", "cq.q7.a1": "تخت اتے، سبھ کجھ دے اخیر وچ۔", "cq.q7.a2": "صفحیاں توں باہر: اپنی کہانی لکھنا میرے ہتھ وچ اے۔", "cq.q7.a3": "پرچھاویں وچ، جتھے اصل وچ سبھ کجھ طے ہوندا اے۔", "cq.q7.a4": "لوکاں دے وچکار، جتھے سچیاں گلاں ہوندیاں نیں۔", "cq.r.lucifer": "تہاڈی سوچ وڈی اے تے ڈِگن دا ڈر تہانوں روک نئیں سکدا: ہر چیلنج تہاڈے لئی جتن والا اک تخت اے۔ تہاڈے وچ اوس انسان دی کشش اے جیہڑا جاندا اے کہ اوہنوں کیہ چاہیدا اے، تے اوہنوں حاصل کرن دی روشنی وی۔", "cq.r.lilith": "اصول تہاڈی قلم نال لکھے جاندے نیں، تے تہاڈی مرضی نال بدلدے نیں۔ تہاڈی تھاں کوئی فیصلہ نئیں کر سکدا: تہاڈی آزادی ہر وعدے توں ودھ قیمتی اے، تے تہانوں بھلانا ناممکن اے۔", "cq.r.lucifera": "تہاڈے اندر اوہی اگ اے جیہڑی وڈیاں وچ ہوندی اے، پر اوہ صرف تہاڈے پیاریاں لئی اے۔ تہاڈی وفاداری اخیر تیکر نبھدی اے تے تہاڈی چپ ہزار لفظاں توں ودھ بولدی اے: تہاڈی دنیا نکی اے، تے ایسے لئی انمول اے۔", "cq.r.lucio": "تسیں اپنے آلے دوالے دے لوکاں دے سبھ توں نیڑے او: ہاسا، غلطیاں، فیر نویں شروعات۔ تہاڈے لالچ نکے تے سچے نیں، تے ایسے لئی ہر کوئی تہاڈے وچ اپنا آپ ویکھدا اے۔"});
 Object.assign(STR.ro, {"cq.title": "Ce personaj ești?", "cq.intro": "Șapte întrebări, patru sigilii. Răspunde din instinct: la final afli de cine te apropii cel mai mult — Lucifer, Lilith, Lucifera sau Lucio.", "cq.start": "Începe", "cq.progress": "Întrebarea {n} din {tot}", "cq.back": "Înapoi", "cq.close": "Închide", "cq.youAre": "Personajul tău", "cq.readStories": "Citește poveștile", "cq.share": "Distribuie rezultatul", "cq.story": "Imagine pentru story", "cq.again": "Reia testul", "cq.shareText": "Personajul meu: {name}, {role}. Tu ce personaj ești?", "cq.from": "În acest link e un rezultat: {name}, {role}. Și tu?", "cq.fromBtn": "Află cine ești", "cq.copy": "Copiază linkul", "cq.copied": "Link copiat", "cq.saved": "Imagine salvată", "cq.bandTitle": "Ce personaj ești?", "cq.bandSub": "Șapte întrebări, patru sigilii: află cine ți se potrivește.", "cq.bandBtn": "Fă testul", "cq.storyIam": "Personajul meu", "cq.storyAsk": "Și tu, cine ești?", "cq.shareTitle": "Testul LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "Testul LUX COMICS & MEDUSA COMICS: șapte întrebări ca să afli care dintre cele patru sigilii ți se potrivește.", "cq.ogResult": "Personajul meu: {name}, {role}. Și al tău?", "seo.allComics": "Toate benzile desenate", "cq.q1": "E sâmbătă seara. Unde ești?", "cq.q1.a1": "Pe o terasă sus, cu tot orașul la picioarele mele.", "cq.q1.a2": "Acolo unde nu mă așteaptă nimeni: mi-am schimbat planul în ultimul moment.", "cq.q1.a3": "Într-un loc mic și cald, cu puținii oameni care contează.", "cq.q1.a4": "Hoinărind fără țintă: se întâmplă mereu ceva frumos.", "cq.q2": "Care e cea mai mare tentație a ta?", "cq.q2.a1": "Puterea: să hotărăsc cum merg lucrurile.", "cq.q2.a2": "Libertatea: nicio regulă, niciun stăpân.", "cq.q2.a3": "Un secret împărțit cu o singură persoană.", "cq.q2.a4": "Lucrurile mărunte: încă un desert, încă o oră în pat.", "cq.q3": "Cineva te provoacă în fața tuturor. Ce faci?", "cq.q3.a1": "Răspund calm, și toată sala înțelege cine conduce.", "cq.q3.a2": "Râd și plec: regulile astea nu sunt pentru mine.", "cq.q3.a3": "Nu spun nimic. Dar nu uit.", "cq.q3.a4": "O iau în glumă: după cinci minute bem ceva împreună.", "cq.q4": "Alege un obiect pe care să-l porți cu tine.", "cq.q4.a1": "O coroană, chiar dacă nu o vede nimeni.", "cq.q4.a2": "O cheie care deschide orice ușă.", "cq.q4.a3": "O scrisoare netrimisă.", "cq.q4.a4": "Telefonul, cu playlistul potrivit.", "cq.q5": "Cel mai frumos defect al tău?", "cq.q5.a1": "Orgoliul.", "cq.q5.a2": "Faptul că nu suport regulile.", "cq.q5.a3": "Gelozia.", "cq.q5.a4": "Lenea.", "cq.q6": "Ce te înfurie cu adevărat?", "cq.q6.a1": "Când cineva mă subestimează.", "cq.q6.a2": "Când cineva decide în locul meu.", "cq.q6.a3": "O trădare, chiar și mică.", "cq.q6.a4": "Oamenii care se iau prea în serios.", "cq.q7": "Într-o poveste, unde ai fi?", "cq.q7.a1": "Pe tron, la capătul tuturor lucrurilor.", "cq.q7.a2": "În afara paginilor: povestea mea o scriu eu.", "cq.q7.a3": "În umbră, acolo unde se hotărăște totul cu adevărat.", "cq.q7.a4": "Printre oameni, acolo unde se întâmplă lucrurile adevărate.", "cq.r.lucifer": "Gândești în mare și nu te temi de cădere: fiecare provocare e un tron de cucerit. Ai farmecul oamenilor care știu ce vor și lumina de care e nevoie ca să-l obții.", "cq.r.lilith": "Regulile le scrii tu și le schimbi când vrei. Nimeni nu decide în locul tău: libertatea ta valorează mai mult decât orice promisiune, iar cine te întâlnește nu te uită.", "cq.r.lucifera": "Arzi cu aceeași flacără ca marii, dar o păstrezi pentru cei pe care îi iubești. Loialitatea ta merge până la capăt, iar tăcerile tale spun mai mult decât o mie de cuvinte: lumea ta e mică, și tocmai de aceea e prețioasă.", "cq.r.lucio": "Ești persoana cea mai apropiată de cei din jur: râzi, greșești, o iei de la capăt. Tentațiile tale sunt mici și adevărate, și tocmai de aceea oricine se regăsește în tine."});
+// v290: «Adesso nell’archivio» — le candele accese e il registro (now.)
+Object.assign(STR.it, {"now.candles": "Candele accese", "now.here": "qui ora", "now.you": "tu", "now.more": "e altre {n} persone", "now.namesMany": "{a}, {b} e altre {n} persone", "now.alone": "Per ora ci sei solo tu: quando arriva qualcuno, si accende un’altra candela.", "now.aloneShort": "Per ora ci sei solo tu", "now.week": "Visualizzazioni degli ultimi 7 giorni", "now.total": "{n} in tutto", "now.today": "{n} oggi"});
+Object.assign(STR.en, {"now.candles": "Candles lit", "now.here": "here now", "now.you": "you", "now.more": "and {n} more people", "now.namesMany": "{a}, {b} and {n} more", "now.alone": "For now it’s just you: when someone arrives, another candle lights up.", "now.aloneShort": "For now it’s just you", "now.week": "Views over the last 7 days", "now.total": "{n} in total", "now.today": "{n} today"});
+Object.assign(STR.es, {"now.candles": "Velas encendidas", "now.here": "aquí ahora", "now.you": "tú", "now.more": "y {n} personas más", "now.namesMany": "{a}, {b} y {n} más", "now.alone": "Por ahora solo estás tú: cuando llegue alguien, se encenderá otra vela.", "now.aloneShort": "Por ahora solo estás tú", "now.week": "Visualizaciones de los últimos 7 días", "now.total": "{n} en total", "now.today": "{n} hoy"});
+Object.assign(STR.fr, {"now.candles": "Bougies allumées", "now.here": "ici maintenant", "now.you": "toi", "now.more": "et {n} autres personnes", "now.namesMany": "{a}, {b} et {n} autres", "now.alone": "Pour l’instant, il n’y a que toi : quand quelqu’un arrive, une autre bougie s’allume.", "now.aloneShort": "Pour l’instant, il n’y a que toi", "now.week": "Vues des 7 derniers jours", "now.total": "{n} au total", "now.today": "{n} aujourd’hui"});
+Object.assign(STR.de, {"now.candles": "Brennende Kerzen", "now.here": "jetzt hier", "now.you": "du", "now.more": "und {n} weitere Personen", "now.namesMany": "{a}, {b} und {n} weitere", "now.alone": "Im Moment bist nur du hier: Sobald jemand kommt, geht eine weitere Kerze an.", "now.aloneShort": "Im Moment bist nur du hier", "now.week": "Aufrufe der letzten 7 Tage", "now.total": "{n} insgesamt", "now.today": "{n} heute"});
+Object.assign(STR.pt, {"now.candles": "Velas acesas", "now.here": "aqui agora", "now.you": "você", "now.more": "e mais {n} pessoas", "now.namesMany": "{a}, {b} e mais {n}", "now.alone": "Por enquanto só tem você: quando alguém chegar, outra vela se acende.", "now.aloneShort": "Por enquanto só tem você", "now.week": "Visualizações dos últimos 7 dias", "now.total": "{n} no total", "now.today": "{n} hoje"});
+Object.assign(STR.ru, {"now.candles": "Зажжённые свечи", "now.here": "сейчас здесь", "now.you": "ты", "now.more": "и ещё {n}", "now.namesMany": "{a}, {b} и ещё {n}", "now.alone": "Пока здесь только ты: когда кто-нибудь придёт, зажжётся ещё одна свеча.", "now.aloneShort": "Пока здесь только ты", "now.week": "Просмотры за последние 7 дней", "now.total": "всего {n}", "now.today": "сегодня {n}"});
+Object.assign(STR.zh, {"now.candles": "点亮的蜡烛", "now.here": "此刻在这里", "now.you": "你", "now.more": "还有 {n} 人", "now.namesMany": "{a}、{b} 以及其他 {n} 人", "now.alone": "现在只有你在这里：有人来时，会再点亮一支蜡烛。", "now.aloneShort": "现在只有你在这里", "now.week": "最近 7 天的浏览量", "now.total": "共 {n}", "now.today": "今日 {n}"});
+Object.assign(STR.ja, {"now.candles": "灯るろうそく", "now.here": "いまここに", "now.you": "あなた", "now.more": "ほか{n}人", "now.namesMany": "{a}、{b}ほか{n}人", "now.alone": "いまはあなただけです。誰かが来ると、もう一本ろうそくが灯ります。", "now.aloneShort": "いまはあなただけです", "now.week": "直近7日間の閲覧数", "now.total": "合計 {n}", "now.today": "今日 {n}"});
+Object.assign(STR.hi, {"now.candles": "जलती मोमबत्तियाँ", "now.here": "अभी यहाँ", "now.you": "आप", "now.more": "और {n} लोग", "now.namesMany": "{a}, {b} और {n} अन्य", "now.alone": "अभी यहाँ सिर्फ़ आप हैं: जब कोई आएगा, एक और मोमबत्ती जल उठेगी।", "now.aloneShort": "अभी यहाँ सिर्फ़ आप हैं", "now.week": "पिछले 7 दिनों के व्यूज़", "now.total": "कुल {n}", "now.today": "आज {n}"});
+Object.assign(STR.bn, {"now.candles": "জ্বলন্ত মোমবাতি", "now.here": "এখন এখানে", "now.you": "আপনি", "now.more": "আরও {n} জন", "now.namesMany": "{a}, {b} এবং আরও {n} জন", "now.alone": "এখন এখানে শুধু আপনি: কেউ এলে আরেকটি মোমবাতি জ্বলে উঠবে।", "now.aloneShort": "এখন এখানে শুধু আপনি", "now.week": "গত 7 দিনের ভিউ", "now.total": "মোট {n}", "now.today": "আজ {n}"});
+Object.assign(STR.ar, {"now.candles": "شموع مضاءة", "now.here": "هنا الآن", "now.you": "أنت", "now.more": "و{n} آخرون", "now.namesMany": "{a} و{b} و{n} آخرين", "now.alone": "أنت وحدك هنا الآن: عندما يصل أحد، تُضاء شمعة أخرى.", "now.aloneShort": "أنت وحدك هنا الآن", "now.week": "المشاهدات في آخر 7 أيام", "now.total": "{n} إجمالًا", "now.today": "اليوم {n}"});
+Object.assign(STR.pnb, {"now.candles": "بلدیاں موم بتیاں", "now.here": "ہُن ایتھے", "now.you": "تُسیں", "now.more": "تے {n} ہور", "now.namesMany": "{a}، {b} تے {n} ہور", "now.alone": "ہُن ایتھے صرف تُسیں او: جدوں کوئی آوے گا، اک ہور موم بتی بلے گی۔", "now.aloneShort": "ہُن ایتھے صرف تُسیں او", "now.week": "پچھلے 7 دناں دیاں ویوز", "now.total": "کُل {n}", "now.today": "اج {n}"});
+Object.assign(STR.ro, {"now.candles": "Lumânări aprinse", "now.here": "aici acum", "now.you": "tu", "now.more": "și încă {n} persoane", "now.namesMany": "{a}, {b} și încă {n}", "now.alone": "Deocamdată ești doar tu: când vine cineva, se aprinde încă o lumânare.", "now.aloneShort": "Deocamdată ești doar tu", "now.week": "Vizualizări în ultimele 7 zile", "now.total": "{n} în total", "now.today": "{n} azi"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -11531,6 +11546,7 @@ var homeRailMq = null;
 function setupHomeRail(){
   if(!sideRailPage() || !window.matchMedia || !SUPABASE_URL) return; // v223: anche nelle altre pagine
   if(window.LUX_NET === 'slow') return;
+  setupHomeNowBand(); // v290: «Adesso nell’archivio» anche sugli schermi senza Taccuino
   if(!homeRailMq){
     homeRailMq = window.matchMedia('(min-width: 1560px)');
     var onChange = function(){ if(homeRailMq.matches) buildHomeRail(); };
@@ -11541,6 +11557,7 @@ function setupHomeRail(){
 }
 // cambio lingua: il Taccuino si rifà nella lingua nuova
 function refreshHomeRailLang(){
+  lxnPaint(); // v290: anche la striscia, nella lingua nuova
   var old = document.getElementById('homeRail');
   if(!old) return;
   old.parentNode.removeChild(old);
@@ -11549,6 +11566,7 @@ function refreshHomeRailLang(){
 // v221: se chi guarda entra o esce, il Taccuino si rifà ("Online ora" e la
 // Community si vedono solo dopo l'accesso)
 function homeRailAuthCheck(){
+  lxnAuthCheck(); // v290: anche la striscia (chi è online si vede solo dopo l'accesso)
   var rail = document.getElementById('homeRail');
   if(!rail) return;
   if(rail.getAttribute('data-signed') === (isSignedIn() ? '1' : '0')) return;
@@ -11587,7 +11605,8 @@ function buildHomeRail(){
   rail.setAttribute('aria-label', t('rail.label'));
   rail.setAttribute('data-signed', isSignedIn() ? '1' : '0');
   rail.innerHTML =
-    homeRailCard('now', t('rail.now'), t('rail.online'), '<div class="home-rail-online"></div><p class="home-rail-note"></p><div class="home-rail-stats"></div>',
+    homeRailCard('now', t('rail.now'), t('rail.online'), '<div class="lx-body"></div>', // v290: le candele e il registro (lxnPaintCard)
+     
       '<a class="home-rail-link" href="community.html#communitySection">' + escapeHtml(t('rail.toCommunity')) + arrow + '</a>') +
     homeRailCard('song', t('rail.onLuxtify'), t('rail.latestSong'), '<div class="home-rail-song"></div>') +
     homeRailCard('posts', t('rail.fromCommunity'), t('rail.latestMsgs'), '<div class="home-rail-posts"></div>',
@@ -11599,47 +11618,272 @@ function buildHomeRail(){
   fillHomeRailSong(rail);
   fillHomeRailPosts(rail);
 }
-function fillHomeRailNow(rail){
-  var card = rail.querySelector('[data-rail="now"]');
-  var me = currentUserId();
-  // chi è online lo vede solo chi ha fatto l'accesso, come nel resto del sito
-  var people = isSignedIn()
-    ? fetch(SUPABASE_URL + '/rest/v1/profiles?select=id,display_name,avatar_url,last_seen&order=last_seen.desc.nullslast&limit=40', { headers: communityHeaders() })
-        .then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; })
+function fillHomeRailNow(rail){ lxnStart(); } // v290: vedi lxnPaint (le candele accese e il registro)
+/* ============ v290: «ADESSO NELL’ARCHIVIO» — LE CANDELE ACCESE E IL REGISTRO ============
+   Chi è nell’archivio adesso è una candela accesa in una nicchia (c’è anche la tua, così non è mai vuota); il sigillo di
+   ceralacca dice quante sono; sotto, il registro con i nomi e «qui ora», e le visualizzazioni degli ultimi 7 giorni come
+   candele più alte o più basse (oggi ha la fiammella).
+   Sullo schermo grande sta nel Taccuino a destra (#homeRail); più stretto (portatile, tablet, telefono) è una striscia
+   nella Home (#homeNowBand), subito sotto il riquadro del titolo. I dati si chiedono una volta sola per tutte e due e si
+   aggiornano da soli: chi c'è ogni minuto, i numeri ogni cinque (solo mentre la pagina si vede).
+   Chi è online lo vede solo chi ha fatto l'accesso, come prima: chi non l'ha fatto vede solo le visualizzazioni. */
+var LXN = { people: null, me: null, meId: null, signed: null, tot: null, week: null, at: 0, tick: 0, timer: null, busy: null, prev: null, wid: 0 };
+// il bordo irregolare della ceralacca (calcolato una volta: un cerchio che «cola» un poco)
+var LXN_WAX_D = 'M61.2 32C60.9 34.6 58.8 37.1 57.7 39.6C56.7 42 56.1 44.5 54.8 46.6C53.4 48.8 51.7 51 49.6 52.4C47.6 53.7 44.8 54.1 42.5 55C40.2 55.9 38.1 57.1 35.7 57.8C33.3 58.5 30.6 59.2 28.1 59.1C25.6 58.9 23.1 57.8 20.6 56.9C18.1 56.1 15.2 55.4 13 53.9C10.9 52.3 8.7 50 7.8 47.5C7 45.1 8 41.7 7.9 39.1C7.8 36.5 7.5 34.5 7.2 32C6.9 29.5 5.6 26.8 5.9 24.3C6.3 21.9 7.9 19.6 9.3 17.4C10.7 15.3 12.5 13.5 14.3 11.5C16.1 9.6 17.8 7 20.1 5.8C22.3 4.6 25.4 4.4 28 4.3C30.6 4.3 33.3 5 35.8 5.6C38.3 6.2 41 6.6 43.1 7.8C45.2 9 46.7 11.3 48.4 13.1C50.1 14.8 51.4 16.5 53.2 18.3C55.1 20.1 58.4 21.6 59.7 23.9C61 26.1 61.5 29.4 61.2 32Z';
+
+// il sigillo di ceralacca con il numero (ogni sigillo ha il suo colore sfumato: due sigilli nella pagina non si pestano i piedi)
+function lxnWax(n, cls){
+  var id = 'lxw' + (++LXN.wid), s = n > 99 ? '99+' : String(n), fs = s.length > 2 ? 14 : s.length > 1 ? 18 : 22;
+  return '<svg class="lx-wax' + (cls ? ' ' + cls : '') + '" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><radialGradient id="' + id + '" cx="38%" cy="32%" r="72%">' +
+    '<stop offset="0" stop-color="#c2414f"/><stop offset=".5" stop-color="#8a1a2c"/><stop offset="1" stop-color="#560d19"/></radialGradient></defs>' +
+    '<path d="' + LXN_WAX_D + '" fill="url(#' + id + ')"/>' +
+    '<circle cx="32" cy="32" r="19.5" fill="none" stroke="rgba(40,0,8,.45)" stroke-width="2.2"/>' +
+    '<circle cx="32" cy="32.8" r="19.5" fill="none" stroke="rgba(255,205,190,.22)" stroke-width="1"/>' +
+    '<text x="32" y="' + (32 + fs * .36).toFixed(1) + '" text-anchor="middle" font-size="' + fs + '" fill="#f6dccb" stroke="rgba(60,0,10,.35)" stroke-width=".6">' + s + '</text></svg>';
+}
+// la fiammella: ognuna con il suo tempo, così non si muovono tutte insieme
+function lxnFlame(i){
+  return '<span class="lx-flame" style="--fd:' + (1.7 + (i % 4) * .23).toFixed(2) + 's;--fdl:-' + ((i * .37) % 1.6).toFixed(2) + 's" aria-hidden="true"></span>';
+}
+// una candela: il volto con la fiammella sopra (nel Taccuino si tocca e apre il profilo; nella striscia tocca tutta la striscia)
+function lxnCandle(p, me, i, link, isNew){
+  var label = me ? t('now.you') + (p.display_name ? ' · ' + p.display_name : '') : homeRailName(p), tag = link ? 'a' : 'span';
+  return '<' + tag + ' class="lx-cdl' + (me ? ' is-me' : '') + (isNew ? ' is-new' : '') + '"' +
+    (link ? ' href="profile.html?user=' + encodeURIComponent(p.id) + '" title="' + escapeHtml(label) + '" aria-label="' + escapeHtml(label) + '"' : '') + '>' +
+    '<span class="lx-halo" aria-hidden="true"></span>' + lxnFlame(i) +
+    '<img src="' + escapeHtml(avatarSrc(p.avatar_url, p.display_name, p.id, 80)) + '" alt="" loading="lazy" decoding="async">' +
+    (me ? '<span class="lx-tu" aria-hidden="true">' + escapeHtml(t('now.you')) + '</span>' : '') + '</' + tag + '>';
+}
+function lxnMore(n, link){
+  var tag = link ? 'a' : 'span', lab = t('now.more').replace('{n}', n);
+  return '<' + tag + ' class="lx-cdl lx-cdl-more"' + (link ? ' href="community.html#communitySection" title="' + escapeHtml(lab) + '" aria-label="' + escapeHtml(lab) + '"' : '') +
+    '><span class="lx-more">+' + n + '</span></' + tag + '>';
+}
+function lxnFmt(n){ return Number(n || 0).toLocaleString(luxLocale()); }
+// il giorno di Roma (AAAA-MM-GG), oggi o qualche giorno prima
+function lxnRomeDay(offset){
+  var d = new Date(), y, m, dd;
+  try{
+    var parts = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Rome', year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(d)
+      .forEach(function(x){ parts[x.type] = x.value; });
+    y = +parts.year; m = +parts.month; dd = +parts.day;
+    if(!y || !m || !dd) throw new Error('data');
+  }catch(e){ y = d.getFullYear(); m = d.getMonth() + 1; dd = d.getDate(); }
+  return new Date(Date.UTC(y, m - 1, dd + (offset || 0))).toISOString().slice(0, 10);
+}
+// i giorni della settimana: due lettere nelle lingue con l'alfabeto latino o cirillico, una sola nelle altre
+function lxnDayLabel(day, long){
+  var d = new Date(day + 'T12:00:00Z');
+  try{
+    if(long) return new Intl.DateTimeFormat(luxLocale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(d);
+    if(/^(it|en|es|fr|de|pt|ro|ru)$/.test(currentLang)){
+      var s = new Intl.DateTimeFormat(luxLocale(), { weekday: 'short', timeZone: 'UTC' }).format(d).replace(/\.$/, '');
+      return s.slice(0, currentLang === 'pt' ? 3 : 2);
+    }
+    return new Intl.DateTimeFormat(luxLocale(), { weekday: 'narrow', timeZone: 'UTC' }).format(d);
+  }catch(e){ return long ? day : ''; }
+}
+// gli ultimi 7 giorni, anche quelli senza visite (zero); oggi vale il numero più fresco
+function lxnWeekDays(){
+  var by = {}, out = [];
+  (LXN.week || []).forEach(function(r){ if(r && r.day) by[String(r.day).slice(0, 10)] = Number(r.views) || 0; });
+  for(var i = 6; i >= 0; i--){ var day = lxnRomeDay(-i); out.push({ day: day, n: by[day] || 0 }); }
+  if(LXN.tot && LXN.tot.today_views != null) out[6].n = Math.max(out[6].n, Number(LXN.tot.today_views) || 0);
+  return out;
+}
+function lxnWeekBars(mini){
+  var days = lxnWeekDays(), max = 1, H = mini ? 30 : 44;
+  days.forEach(function(x){ if(x.n > max) max = x.n; });
+  var aria = t('now.week') + ': ' + days.map(function(x){ return lxnDayLabel(x.day, true) + ' ' + lxnFmt(x.n); }).join(', ');
+  return '<div class="lx-wk" role="img" aria-label="' + escapeHtml(aria) + '">' + days.map(function(x, i){
+    var h = x.n ? Math.max(4, Math.round(x.n / max * H)) : 2, last = i === 6;
+    return '<span' + (last ? ' class="is-today"' : '') + ' title="' + escapeHtml(lxnDayLabel(x.day, true) + ': ' + lxnFmt(x.n)) + '">' + (last ? lxnFlame(9) : '') +
+      '<i style="height:' + h + 'px"></i><small aria-hidden="true">' + escapeHtml(lxnDayLabel(x.day)) + '</small></span>';
+  }).join('') + '</div>';
+}
+// nel Taccuino: «Visualizzazioni … 959 in tutto», poi il numero di oggi accanto alle sette candele
+function lxnWeekHtml(label){
+  if(!LXN.week && !LXN.tot) return '';
+  var days = lxnWeekDays(), total = LXN.tot && LXN.tot.views != null ? LXN.tot.views : null;
+  return '<div class="lx-week"><div class="lx-week-h"><span>' + (label ? escapeHtml(t('rail.viewsTitle')) : '') + '</span>' +
+      (total != null ? '<span>' + escapeHtml(t('now.total').replace('{n}', lxnFmt(total))) + '</span>' : '') + '</div>' +
+    '<div class="lx-week-row"><div class="lx-week-tot"><b>' + lxnFmt(days[6].n) + '</b><span>' + escapeHtml(t('rail.today')) + '</span></div>' + lxnWeekBars(false) + '</div></div>';
+}
+function lxnStatsLine(withTitle){
+  if(!LXN.week && !LXN.tot) return '';
+  var days = lxnWeekDays(), total = LXN.tot && LXN.tot.views != null ? LXN.tot.views : null;
+  return (withTitle ? t('rail.viewsTitle') + ': ' : '') + t('now.today').replace('{n}', lxnFmt(days[6].n)) +
+    (total != null ? ' · ' + t('now.total').replace('{n}', lxnFmt(total)) : '');
+}
+// i nomi in fila, come si scrivono in ogni lingua («A, B e C»); da quattro in su: «A, B e altre N persone»
+function lxnNames(list){
+  var names = list.map(homeRailName);
+  if(names.length > 3) return t('now.namesMany').replace('{a}', names[0]).replace('{b}', names[1]).replace('{n}', names.length - 2);
+  try{ return new Intl.ListFormat(luxLocale(), { style: 'long', type: 'conjunction' }).format(names); }catch(e){ return names.join(', '); }
+}
+// il registro: una riga per persona, con «qui ora»; da cinque in su, tre righe e «e altre N persone»
+function lxnRegHtml(ppl){
+  if(!ppl.length) return '<p class="lx-alone">' + escapeHtml(t('now.alone')) + '</p>';
+  var many = ppl.length > 4, rows = many ? ppl.slice(0, 3) : ppl;
+  return '<ol class="lx-reg">' + rows.map(function(p){
+    return '<li><a href="profile.html?user=' + encodeURIComponent(p.id) + '"><span class="lx-reg-n">' + escapeHtml(homeRailName(p)) + '</span>' +
+      '<span class="lx-lead" aria-hidden="true"></span><span class="lx-here">' + escapeHtml(t('now.here')) + '</span></a></li>';
+  }).join('') + (many ? '<li class="lx-reg-more"><a href="community.html#communitySection">' + escapeHtml(t('now.more').replace('{n}', ppl.length - 3)) + '</a></li>' : '') + '</ol>';
+}
+
+/* ---- i dati (una volta sola per il Taccuino e per la striscia) ---- */
+function lxnLoad(full){
+  if(LXN.busy) return LXN.busy;
+  if(!SUPABASE_URL) return Promise.resolve();
+  var signed = isSignedIn(), me = currentUserId();
+  if(LXN.meId && LXN.meId !== me){ LXN.me = null; LXN.meId = null; }
+  // chi si è fatto vivo negli ultimi 10 minuti (poi «online ora» lo decide isOnlineSince, come nel resto del sito)
+  var since = new Date(Date.now() - 10 * 60000).toISOString();
+  var people = signed
+    ? fetch(SUPABASE_URL + '/rest/v1/profiles?select=id,display_name,avatar_url,last_seen&last_seen=gte.' + encodeURIComponent(since) +
+        '&order=last_seen.desc.nullslast&limit=60', { headers: communityHeaders() })
+        .then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
     : Promise.resolve([]);
-  var totals = fetch(SUPABASE_URL + '/rest/v1/rpc/site_view_totals', {
-    method:'POST', headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + SUPABASE_ANON_KEY, 'Content-Type':'application/json' }, body:'{}'
-  }).then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; });
-  Promise.all([people, totals]).then(function(res){
-    if(!card || !card.isConnected) return;
-    var on = (Array.isArray(res[0]) ? res[0] : []).filter(function(p){ return p && p.id !== me && isOnlineSince(p.last_seen); });
-    var tot = res[1] && typeof res[1] === 'object' && res[1].views != null ? res[1] : null;
-    var avBox = card.querySelector('.home-rail-online'), note = card.querySelector('.home-rail-note'), stats = card.querySelector('.home-rail-stats');
-    if(on.length){
-      avBox.innerHTML = on.slice(0, 5).map(function(p){
-        var name = homeRailName(p);
-        return '<a class="home-rail-av" href="profile.html?user=' + encodeURIComponent(p.id) + '" title="' + escapeHtml(name) + '">' +
-          '<img src="' + escapeHtml(avatarSrc(p.avatar_url, p.display_name, p.id, 80)) + '" alt="' + escapeHtml(name) + '" loading="lazy"><i aria-hidden="true"></i></a>';
-      }).join('') + (on.length > 5 ? '<span class="home-rail-more">+' + (on.length - 5) + '</span>' : '');
-      var a = homeRailName(on[0]), b = on[1] ? homeRailName(on[1]) : '';
-      note.textContent = on.length === 1 ? t('rail.onlineOne').replace('{a}', a)
-        : on.length === 2 ? t('rail.onlineTwo').replace('{a}', a).replace('{b}', b)
-        : t('rail.onlineMany').replace('{a}', a).replace('{b}', b).replace('{n}', on.length - 2);
-    } else {
-      avBox.parentNode.removeChild(avBox);
-      note.parentNode.removeChild(note);
-      card.querySelector('h3').textContent = t('rail.viewsTitle');
+  var mine = signed && me && !LXN.me
+    ? fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(me) + '&select=id,display_name,avatar_url', { headers: communityHeaders() })
+        .then(function(r){ return r.ok ? r.json() : []; }).then(function(rows){ return (Array.isArray(rows) && rows[0]) || { id: me }; })
+        .catch(function(){ return { id: me }; })
+    : Promise.resolve(null);
+  var anon = { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + SUPABASE_ANON_KEY };
+  var nums = full || !LXN.at
+    ? Promise.all([
+        fetch(SUPABASE_URL + '/rest/v1/rpc/site_view_totals', { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, anon), body: '{}' })
+          .then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }),
+        fetch(SUPABASE_URL + '/rest/v1/site_views_daily?select=day,views&order=day.desc&limit=7', { headers: anon })
+          .then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
+      ])
+    : Promise.resolve(null);
+  LXN.busy = Promise.all([people, mine, nums]).then(function(res){
+    LXN.busy = null; LXN.at = Date.now();
+    if(isSignedIn() !== signed || currentUserId() !== me) return; // si è entrati o usciti nel frattempo: rifà tutto lxnAuthCheck
+    LXN.signed = signed;
+    if(signed){
+      if(Array.isArray(res[0])) LXN.people = res[0].filter(function(p){ return p && p.id && p.id !== me && isOnlineSince(p.last_seen); });
+      else if(!LXN.people) LXN.people = [];
+      if(res[1]){ LXN.me = res[1]; LXN.meId = me; }
+    } else { LXN.people = []; LXN.me = null; LXN.meId = null; }
+    if(res[2]){
+      if(res[2][0] && typeof res[2][0] === 'object' && res[2][0].views != null) LXN.tot = res[2][0];
+      if(Array.isArray(res[2][1])) LXN.week = res[2][1];
     }
-    if(tot){
-      var fmt = function(n){ return Number(n || 0).toLocaleString(luxLocale()); };
-      stats.innerHTML = '<div class="home-rail-stat"><b>' + fmt(tot.views) + '</b><span>' + escapeHtml(t('rail.views')) + '</span></div>' +
-        '<div class="home-rail-stat"><b>' + fmt(tot.today_views) + '</b><span>' + escapeHtml(t('rail.today')) + '</span></div>';
-    } else {
-      stats.parentNode.removeChild(stats);
-    }
-    if(on.length || tot) card.hidden = false;
+    lxnPaint();
+  }, function(){ LXN.busy = null; });
+  return LXN.busy;
+}
+
+/* ---- il disegno ---- */
+function lxnKey(){
+  var p = LXN.people || [];
+  return [currentLang, LXN.signed ? 1 : 0, LXN.me ? LXN.me.id + '|' + (LXN.me.avatar_url || '') + '|' + (LXN.me.display_name || '') : '',
+    p.map(function(x){ return x.id + ':' + (x.display_name || '') + ':' + (x.avatar_url || ''); }).join(','),
+    LXN.tot ? LXN.tot.views + '/' + LXN.tot.today_views : '', (LXN.week || []).map(function(r){ return r.day + '=' + r.views; }).join(','), lxnRomeDay(0)].join('#');
+}
+// nel Taccuino (schermo grande): testata con il sigillo, la nicchia, il registro, la settimana
+function lxnPaintCard(card, fresh){
+  var head = card.querySelector('.home-rail-head'), h3 = head && head.querySelector('h3'), body = card.querySelector('.lx-body');
+  if(!head || !h3 || !body) return;
+  var ppl = LXN.people || [], signed = !!(LXN.signed && LXN.me);
+  head.classList.add('lx-head');
+  var old = head.querySelector('.lx-wax'); if(old) old.parentNode.removeChild(old);
+  if(luxIsRtl()) card.setAttribute('dir', 'rtl'); else card.removeAttribute('dir');
+  if(signed){
+    var n = ppl.length + 1, many = ppl.length > 4, show = many ? ppl.slice(0, 3) : ppl;
+    h3.innerHTML = escapeHtml(t('now.candles')) + '<span class="lx-sr">: ' + n + '</span>';
+    head.insertAdjacentHTML('beforeend', lxnWax(n));
+    body.innerHTML = '<div class="lx-niche">' + lxnCandle(LXN.me, true, 0, true, fresh[LXN.me.id]) +
+        show.map(function(p, i){ return lxnCandle(p, false, i + 1, true, fresh[p.id]); }).join('') + (many ? lxnMore(ppl.length - 3, true) : '') + '</div>' +
+      lxnRegHtml(ppl) + lxnWeekHtml(true);
+  } else {
+    h3.textContent = t('rail.viewsTitle');
+    body.innerHTML = lxnWeekHtml(false);
+  }
+  card.hidden = !body.innerHTML;
+}
+// la striscia nella Home (portatile, tablet, telefono): la nicchia con il sigillo, i nomi, i numeri
+function lxnPaintBand(band, fresh){
+  var ppl = LXN.people || [], signed = !!(LXN.signed && LXN.me);
+  if(!signed && !LXN.week && !LXN.tot){ band.hidden = true; band.innerHTML = ''; return; }
+  if(luxIsRtl()) band.setAttribute('dir', 'rtl'); else band.removeAttribute('dir');
+  band.setAttribute('aria-label', t('rail.now'));
+  var vis, title, names = '';
+  if(signed){
+    var slots = (band.clientWidth || window.innerWidth) < 380 ? 2 : 3; // quante candele oltre la tua
+    var show = ppl.length > slots ? ppl.slice(0, slots - 1) : ppl, extra = ppl.length - show.length;
+    vis = '<span class="lx-niche-w" aria-hidden="true"><span class="lx-niche">' + lxnCandle(LXN.me, true, 0, false, fresh[LXN.me.id]) +
+      show.map(function(p, i){ return lxnCandle(p, false, i + 1, false, fresh[p.id]); }).join('') + (extra > 0 ? lxnMore(extra, false) : '') +
+      '</span>' + lxnWax(ppl.length + 1, 'lx-wax-stamp') + '</span>';
+    title = t('now.candles');
+    names = ppl.length ? lxnNames(ppl) : t('now.aloneShort');
+  } else {
+    vis = '<span class="lx-band-vis" aria-hidden="true">' + lxnWeekBars(true) + '</span>';
+    title = t('rail.viewsTitle');
+  }
+  var stats = lxnStatsLine(signed);
+  // (una griglia: al telefono i nomi e i numeri vanno a tutta larghezza sotto le candele; dal portatile tutto su una riga)
+  band.innerHTML = '<a class="lx-band' + (signed ? '' : ' is-guest') + '" href="community.html#communitySection">' + vis +
+    '<span class="lx-band-head"><span class="lx-band-eb">' + escapeHtml(t('rail.now')) + '</span>' +
+      '<b class="lx-band-h">' + escapeHtml(title) + (signed ? '<span class="lx-sr">: ' + (ppl.length + 1) + '</span>' : '') + '</b></span>' +
+    (names ? '<span class="lx-band-names">' + escapeHtml(names) + '</span>' : '') +
+    (stats ? '<span class="lx-band-st">' + escapeHtml(stats) + '</span>' : '') +
+    (signed && (LXN.week || LXN.tot) ? '<span class="lx-band-wk" aria-hidden="true">' + lxnWeekBars(true) + '</span>' : '') +
+    '<span class="lx-band-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a>';
+  band.hidden = false;
+}
+function lxnPaint(force){
+  var card = document.querySelector('#homeRail [data-rail="now"]'), band = document.getElementById('homeNowBand');
+  if((!card && !band) || LXN.signed === null) return;
+  var key = lxnKey(), fresh = {}, ids = {}, any = false;
+  if(LXN.me) ids[LXN.me.id] = 1;
+  (LXN.people || []).forEach(function(p){ ids[p.id] = 1; });
+  // chi è arrivato dall'ultima volta: la sua candela si accende (con l'animazione)
+  if(LXN.prev) Object.keys(ids).forEach(function(id){ if(!LXN.prev[id]) fresh[id] = 1; });
+  if(card && (force || card.getAttribute('data-k') !== key)){ card.setAttribute('data-k', key); lxnPaintCard(card, fresh); any = true; }
+  if(band && (force || band.getAttribute('data-k') !== key)){ band.setAttribute('data-k', key); lxnPaintBand(band, fresh); any = true; }
+  if(any || !LXN.prev) LXN.prev = ids;
+}
+function lxnLive(){ return !!(document.querySelector('#homeRail [data-rail="now"]') || document.getElementById('homeNowBand')); }
+function lxnStart(){
+  if(!SUPABASE_URL) return;
+  lxnPaint(true);
+  if(!LXN.at || Date.now() - LXN.at > 15000) lxnLoad(true);
+  if(LXN.timer) return;
+  LXN.timer = setInterval(function(){
+    if(document.visibilityState === 'hidden' || !lxnLive()) return;
+    LXN.tick++;
+    lxnLoad(LXN.tick % 5 === 0);
+  }, 60000);
+  document.addEventListener('visibilitychange', function(){
+    if(document.visibilityState === 'visible' && LXN.at && Date.now() - LXN.at > 60000 && lxnLive()) lxnLoad(false);
   });
 }
+// si è entrati o usciti: si ricomincia da capo (chi è online si vede solo dopo l'accesso)
+function lxnAuthCheck(){
+  if(LXN.signed === null && !LXN.at) return;
+  if(LXN.signed === isSignedIn() && (!LXN.signed || LXN.meId === currentUserId())) return;
+  LXN.people = null; LXN.me = null; LXN.meId = null; LXN.prev = null; LXN.signed = null; LXN.at = 0;
+  if(lxnLive()) lxnLoad(true);
+}
+// la striscia nella Home, subito sotto il riquadro del titolo (sullo schermo grande la nasconde lo stile: c'è il Taccuino)
+function setupHomeNowBand(){
+  var hero = luxRadioHomeHero();
+  if(!hero) return;
+  if(!document.getElementById('homeNowBand')){
+    var sec = document.createElement('section');
+    sec.id = 'homeNowBand';
+    sec.className = 'section lx-now-sec';
+    sec.hidden = true;
+    hero.parentNode.insertBefore(sec, hero.nextSibling);
+  }
+  lxnStart();
+}
+// chi vuole stare subito sotto il riquadro del titolo (la radio, gli amici, «Continua a leggere») si mette dopo la striscia
+function lxnAfterHero(hero){ var b = document.getElementById('homeNowBand'); return b && b.parentNode === hero.parentNode ? b : hero; }
 function fillHomeRailSong(rail){
   var card = rail.querySelector('[data-rail="song"]');
   fetch(SUPABASE_URL + '/rest/v1/songs?select=*,catalog(title,cover_url,mature,character)&order=created_at.desc&limit=12', { headers:{ 'apikey':SUPABASE_ANON_KEY } })
@@ -12356,7 +12600,7 @@ function renderHomeContinue(){
     sec.className = 'section';
     sec.id = 'homeContinueSection';
     var rdh = document.getElementById('luxRadioHome'); // v273: sotto il riquadro della radio
-    hero.parentNode.insertBefore(sec, (rdh && rdh.parentNode === hero.parentNode ? rdh : hero).nextSibling);
+    hero.parentNode.insertBefore(sec, (rdh && rdh.parentNode === hero.parentNode ? rdh : lxnAfterHero(hero)).nextSibling); // v290: dopo la striscia
   }
   var item = items[0];
   var total = item.pages.length;
@@ -20126,7 +20370,8 @@ function luxRadioHomeCard0(){
     sec.addEventListener('load', luxRadioExtFit, true); // (v280)
   }
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
-  if(sec.previousElementSibling !== hero || sec.parentNode !== hero.parentNode) hero.parentNode.insertBefore(sec, hero.nextSibling);
+  var ah = lxnAfterHero(hero); // v290: sotto la striscia «Adesso nell’archivio», se c'è
+  if(sec.previousElementSibling !== ah || sec.parentNode !== ah.parentNode) ah.parentNode.insertBefore(sec, ah.nextSibling);
   var frh = document.getElementById('luxFriendsHome'); if(frh && sec.nextSibling !== frh) sec.parentNode.insertBefore(frh, sec.nextSibling); // v281: gli amici subito sotto
   var art = LR.nowArt, pic = art || luxRadioCard(s), c = LRV.cards[s.id], ext = art ? '' : luxRadioExtOf(s); // (v280: il logo dell'elenco)
   var key = [s.id, art || ('card' + (c && c.logo ? 'L' : '') + (pic ? pic.length : 0) + (ext ? 'X' : '')), currentLang, LR.remote ? LR.remote.id + luxRadioDevName(LR.remote.d) : ''].join('|');
@@ -21579,7 +21824,7 @@ function luxFrPaintHome(){
     sec.addEventListener('click', luxFrClick);
     sec.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true); // (resta l'iniziale)
   }
-  var after = document.getElementById('luxRadioHome') || hero;
+  var after = document.getElementById('luxRadioHome') || lxnAfterHero(hero); // v290
   if(sec.previousElementSibling !== after || sec.parentNode !== after.parentNode) after.parentNode.insertBefore(sec, after.nextSibling);
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
   luxRadioSetHtml(sec, '<div class="section-head"><div><h2>' + escapeHtml(t('fr.homeTitle')) + '</h2></div></div>' +
