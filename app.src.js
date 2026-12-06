@@ -1400,6 +1400,21 @@ Object.assign(STR.bn, {"radio.g.anime": "অ্যানিমে ও মাঙ�
 Object.assign(STR.ar, {"radio.g.anime": "أنمي ومانغا", "radio.animeSub": "شارات وأغاني الأنمي من كل أنحاء العالم", "radio.animeJpop": "J-pop واليابان", "radio.animeNone": "لا أجد محطات أنمي الآن: حاول مرة أخرى بعد قليل.", "radio.animeShareTx": "إذاعات الأنمي والمانغا: شارات وأغانٍ من كل أنحاء العالم", "radio.tapListen": "اضغط ▶ للاستماع", "radio.shareCopy": "نسخ الرابط", "radio.shareCopied": "تم النسخ!", "radio.shareHint": "الصقه حيث تشاء: في رسالة، على WhatsApp، على Instagram.", "radio.shareHold": "إذا لم يُنسخ، اضغط مطولًا على الرابط واختر «نسخ».", "radio.shareLink": "الرابط"});
 Object.assign(STR.pnb, {"radio.g.anime": "اینیمے تے مانگا", "radio.animeSub": "ساری دنیا دے اینیمے تھیم گانے تے گیت", "radio.animeJpop": "J-pop تے جاپان", "radio.animeNone": "ہُنے اینیمے دے سٹیشن نہیں لبھ رہے: تھوڑی دیر بعد فیر کوشش کرو۔", "radio.animeShareTx": "اینیمے تے مانگا ریڈیو: ساری دنیا دے تھیم گانے", "radio.tapListen": "سنن لئی ▶ دباؤ", "radio.shareCopy": "لنک کاپی کرو", "radio.shareCopied": "کاپی ہو گیا!", "radio.shareHint": "جتھے چاہو پیسٹ کرو: میسج وچ، WhatsApp تے، Instagram تے۔", "radio.shareHold": "جے کاپی نہ ہووے تے لنک نوں دبا کے رکھو تے «کاپی» چنو۔", "radio.shareLink": "لنک"});
 Object.assign(STR.ro, {"radio.g.anime": "Anime și manga", "radio.animeSub": "Generice și melodii din anime, din toată lumea", "radio.animeJpop": "J-pop și Japonia", "radio.animeNone": "Acum nu găsesc radiouri de anime: încearcă din nou puțin mai târziu.", "radio.animeShareTx": "Radiouri de anime și manga: generice și melodii din toată lumea", "radio.tapListen": "Atinge ▶ ca să asculți", "radio.shareCopy": "Copiază linkul", "radio.shareCopied": "Copiat!", "radio.shareHint": "Lipește-l unde vrei: într-un mesaj, pe WhatsApp, pe Instagram.", "radio.shareHold": "Dacă nu se copiază, ține apăsat pe link și alege „Copiază”.", "radio.shareLink": "Linkul"});
+// v287: la Radio, versione di sicurezza (da dove arriva il suono, il sito della radio, le radio nascoste a tutti)
+Object.assign(STR.it, {"radio.direct": "Il suono arriva direttamente da ogni radio, dal suo indirizzo originale.", "radio.owner": "Gestisci una radio e non vuoi che compaia qui? Scrivici.", "radio.homepage": "Sito della radio", "radio.hideAll": "Nascondi a tutti", "radio.unhideAll": "Mostra di nuovo a tutti", "radio.hiddenTag": "Nascosta a tutti", "radio.hideAsk": "«{radio}» non comparirà più nella Radio, nelle ricerche e nei link, per nessuno. Puoi rimetterla quando vuoi.", "radio.hideDone": "Radio nascosta a tutti", "radio.unhideDone": "La radio è di nuovo visibile a tutti", "radio.hideErr": "Non riesco: serve il file SQL della versione 287 su Supabase, con l'accesso all'account che amministra il sito."});
+Object.assign(STR.en, {"radio.direct": "The sound comes straight from each station, from its original address.", "radio.owner": "Do you run a station and don’t want it here? Write to us.", "radio.homepage": "Station website", "radio.hideAll": "Hide for everyone", "radio.unhideAll": "Show again to everyone", "radio.hiddenTag": "Hidden for everyone", "radio.hideAsk": "“{radio}” will no longer appear in the Radio, in searches or in links, for anyone. You can bring it back whenever you like.", "radio.hideDone": "Station hidden for everyone", "radio.unhideDone": "The station is visible to everyone again", "radio.hideErr": "That didn’t work: the version 287 SQL file is needed on Supabase, signed in with the account that runs the site."});
+Object.assign(STR.es, {"radio.direct": "El sonido llega directamente de cada radio, desde su dirección original.", "radio.owner": "¿Gestionas una radio y no quieres que aparezca aquí? Escríbenos.", "radio.homepage": "Web de la radio", "radio.hideAll": "Ocultar para todos", "radio.unhideAll": "Mostrar de nuevo a todos", "radio.hiddenTag": "Oculta para todos", "radio.hideAsk": "«{radio}» ya no aparecerá en la Radio, en las búsquedas ni en los enlaces, para nadie. Puedes volver a mostrarla cuando quieras.", "radio.hideDone": "Radio oculta para todos", "radio.unhideDone": "La radio vuelve a ser visible para todos", "radio.hideErr": "No ha funcionado: hace falta el archivo SQL de la versión 287 en Supabase, con la sesión de la cuenta que administra el sitio."});
+Object.assign(STR.fr, {"radio.direct": "Le son arrive directement de chaque radio, depuis son adresse d’origine.", "radio.owner": "Vous gérez une radio et ne voulez pas qu’elle apparaisse ici ? Écrivez-nous.", "radio.homepage": "Site de la radio", "radio.hideAll": "Masquer pour tous", "radio.unhideAll": "Afficher de nouveau pour tous", "radio.hiddenTag": "Masquée pour tous", "radio.hideAsk": "« {radio} » n’apparaîtra plus dans la Radio, dans les recherches ni dans les liens, pour personne. Vous pourrez la remettre quand vous voudrez.", "radio.hideDone": "Radio masquée pour tous", "radio.unhideDone": "La radio est de nouveau visible pour tous", "radio.hideErr": "Échec : il faut le fichier SQL de la version 287 sur Supabase, avec le compte qui administre le site."});
+Object.assign(STR.de, {"radio.direct": "Der Ton kommt direkt von jedem Sender, von seiner ursprünglichen Adresse.", "radio.owner": "Du betreibst einen Sender und willst nicht, dass er hier erscheint? Schreib uns.", "radio.homepage": "Website des Senders", "radio.hideAll": "Für alle ausblenden", "radio.unhideAll": "Wieder für alle anzeigen", "radio.hiddenTag": "Für alle ausgeblendet", "radio.hideAsk": "„{radio}“ erscheint für niemanden mehr im Radio, in der Suche oder in Links. Du kannst ihn jederzeit wieder einblenden.", "radio.hideDone": "Sender für alle ausgeblendet", "radio.unhideDone": "Der Sender ist wieder für alle sichtbar", "radio.hideErr": "Hat nicht geklappt: Auf Supabase wird die SQL-Datei der Version 287 gebraucht, angemeldet mit dem Konto, das die Seite verwaltet."});
+Object.assign(STR.pt, {"radio.direct": "O som vem direto de cada rádio, do seu endereço original.", "radio.owner": "Você administra uma rádio e não quer que ela apareça aqui? Escreva para nós.", "radio.homepage": "Site da rádio", "radio.hideAll": "Ocultar para todos", "radio.unhideAll": "Mostrar de novo para todos", "radio.hiddenTag": "Oculta para todos", "radio.hideAsk": "“{radio}” não vai mais aparecer na Rádio, nas buscas nem nos links, para ninguém. Você pode trazê-la de volta quando quiser.", "radio.hideDone": "Rádio oculta para todos", "radio.unhideDone": "A rádio está visível para todos de novo", "radio.hideErr": "Não deu certo: é preciso o arquivo SQL da versão 287 no Supabase, com o acesso da conta que administra o site."});
+Object.assign(STR.ru, {"radio.direct": "Звук идёт напрямую от каждой станции, с её оригинального адреса.", "radio.owner": "Вы управляете радиостанцией и не хотите, чтобы она была здесь? Напишите нам.", "radio.homepage": "Сайт станции", "radio.hideAll": "Скрыть для всех", "radio.unhideAll": "Снова показать всем", "radio.hiddenTag": "Скрыта для всех", "radio.hideAsk": "«{radio}» больше не будет появляться ни в Радио, ни в поиске, ни по ссылкам — ни для кого. Её можно вернуть в любой момент.", "radio.hideDone": "Станция скрыта для всех", "radio.unhideDone": "Станция снова видна всем", "radio.hideErr": "Не получилось: нужен SQL-файл версии 287 в Supabase и вход в аккаунт, который управляет сайтом."});
+Object.assign(STR.zh, {"radio.direct": "声音直接来自每个电台的原始地址。", "radio.owner": "你经营电台，不想让它出现在这里？请联系我们。", "radio.homepage": "电台网站", "radio.hideAll": "对所有人隐藏", "radio.unhideAll": "重新对所有人显示", "radio.hiddenTag": "已对所有人隐藏", "radio.hideAsk": "“{radio}”将不再出现在电台、搜索和链接中，对任何人都不显示。你可以随时恢复。", "radio.hideDone": "电台已对所有人隐藏", "radio.unhideDone": "电台已重新对所有人可见", "radio.hideErr": "操作失败：需要在 Supabase 上运行 287 版本的 SQL 文件，并登录管理网站的账号。"});
+Object.assign(STR.ja, {"radio.direct": "音声は各ラジオ局の元のアドレスから直接届きます。", "radio.owner": "ラジオ局を運営していて、ここに表示したくない場合はご連絡ください。", "radio.homepage": "ラジオ局のサイト", "radio.hideAll": "全員に非表示", "radio.unhideAll": "全員に再表示", "radio.hiddenTag": "全員に非表示中", "radio.hideAsk": "「{radio}」は、ラジオ・検索・リンクのどこにも、誰に対しても表示されなくなります。いつでも元に戻せます。", "radio.hideDone": "ラジオ局を全員に非表示にしました", "radio.unhideDone": "ラジオ局が再び全員に表示されます", "radio.hideErr": "できませんでした：Supabase でバージョン 287 の SQL ファイルが必要です（サイトを管理するアカウントでログイン）。"});
+Object.assign(STR.hi, {"radio.direct": "आवाज़ सीधे हर रेडियो से, उसके मूल पते से आती है।", "radio.owner": "क्या आप कोई रेडियो चलाते हैं और नहीं चाहते कि वह यहाँ दिखे? हमें लिखें।", "radio.homepage": "रेडियो की वेबसाइट", "radio.hideAll": "सबके लिए छिपाएँ", "radio.unhideAll": "फिर से सबको दिखाएँ", "radio.hiddenTag": "सबके लिए छिपा हुआ", "radio.hideAsk": "“{radio}” अब किसी को भी रेडियो, खोज या लिंक में नहीं दिखेगा। आप इसे कभी भी वापस ला सकते हैं।", "radio.hideDone": "रेडियो सबके लिए छिपा दिया गया", "radio.unhideDone": "रेडियो फिर से सबको दिख रहा है", "radio.hideErr": "नहीं हो सका: Supabase पर संस्करण 287 की SQL फ़ाइल चाहिए, साइट संभालने वाले खाते से लॉग इन करके।"});
+Object.assign(STR.bn, {"radio.direct": "শব্দ সরাসরি প্রতিটি রেডিওর মূল ঠিকানা থেকে আসে।", "radio.owner": "আপনি কি কোনো রেডিও চালান এবং চান না সেটি এখানে দেখা যাক? আমাদের লিখুন।", "radio.homepage": "রেডিওর ওয়েবসাইট", "radio.hideAll": "সবার জন্য লুকান", "radio.unhideAll": "আবার সবাইকে দেখান", "radio.hiddenTag": "সবার জন্য লুকানো", "radio.hideAsk": "“{radio}” আর কারও জন্য রেডিও, অনুসন্ধান বা লিংকে দেখা যাবে না। আপনি যেকোনো সময় এটি ফিরিয়ে আনতে পারেন।", "radio.hideDone": "রেডিও সবার জন্য লুকানো হয়েছে", "radio.unhideDone": "রেডিও আবার সবাই দেখতে পাচ্ছে", "radio.hideErr": "হলো না: Supabase-এ সংস্করণ 287-এর SQL ফাইল লাগবে, সাইট পরিচালনার অ্যাকাউন্টে লগ ইন করে।"});
+Object.assign(STR.ar, {"radio.direct": "يصل الصوت مباشرة من كل محطة، من عنوانها الأصلي.", "radio.owner": "هل تدير محطة ولا تريد أن تظهر هنا؟ راسلنا.", "radio.homepage": "موقع المحطة", "radio.hideAll": "إخفاء عن الجميع", "radio.unhideAll": "إظهارها للجميع من جديد", "radio.hiddenTag": "مخفية عن الجميع", "radio.hideAsk": "لن تظهر «{radio}» بعد الآن في الراديو أو البحث أو الروابط لأي أحد. يمكنك إعادتها متى شئت.", "radio.hideDone": "تم إخفاء المحطة عن الجميع", "radio.unhideDone": "المحطة ظاهرة للجميع من جديد", "radio.hideErr": "تعذّر ذلك: يلزم ملف SQL الخاص بالإصدار 287 على Supabase، مع تسجيل الدخول بالحساب الذي يدير الموقع."});
+Object.assign(STR.pnb, {"radio.direct": "آواز سدھی ہر ریڈیو توں، اوہدے اصل پتے توں آندی اے۔", "radio.owner": "تسیں کوئی ریڈیو چلاندے او تے نہیں چاہندے کہ اوہ ایتھے وکھے؟ سانوں لکھو۔", "radio.homepage": "ریڈیو دی ویب سائٹ", "radio.hideAll": "سب توں لکاؤ", "radio.unhideAll": "فیر سب نوں وکھاؤ", "radio.hiddenTag": "سب توں لکیا ہویا", "radio.hideAsk": "«{radio}» ہُن کسے نوں وی ریڈیو، تلاش یا لنکاں وچ نہیں وکھے گا۔ تسیں جدوں چاہو اوہنوں واپس لیا سکدے او۔", "radio.hideDone": "ریڈیو سب توں لکا دتا گیا", "radio.unhideDone": "ریڈیو فیر سب نوں وکھ رہیا اے", "radio.hideErr": "نہیں ہو سکیا: Supabase تے ورژن 287 دی SQL فائل چاہیدی اے، سائٹ چلان والے اکاؤنٹ نال لاگ ان کر کے۔"});
+Object.assign(STR.ro, {"radio.direct": "Sunetul vine direct de la fiecare radio, de la adresa sa originală.", "radio.owner": "Administrezi un radio și nu vrei să apară aici? Scrie-ne.", "radio.homepage": "Site-ul radioului", "radio.hideAll": "Ascunde pentru toți", "radio.unhideAll": "Arată din nou tuturor", "radio.hiddenTag": "Ascuns pentru toți", "radio.hideAsk": "„{radio}” nu va mai apărea în Radio, în căutări sau în linkuri, pentru nimeni. Îl poți readuce oricând.", "radio.hideDone": "Radio ascuns pentru toți", "radio.unhideDone": "Radioul este din nou vizibil pentru toți", "radio.hideErr": "Nu a mers: e nevoie de fișierul SQL al versiunii 287 pe Supabase, cu contul care administrează site-ul."});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1521,6 +1536,7 @@ function showEntryModeGate(opts){
   try { if(sessionStorage.getItem('lux_entry_mode')) return; } catch(e){ return; } // già scelto in questa apertura
   if(luxArriveSkipGate()){ try { sessionStorage.setItem('lux_entry_mode', 'online'); } catch(e){} return; } // v251: chi arriva da un link (un capitolo, un QR) è online
   if(document.getElementById('blogSection') && navigator.onLine !== false){ try { sessionStorage.setItem('lux_entry_mode', 'online'); } catch(e){} return; } // v263: il blog è aperto a tutti: si entra e basta
+  if(document.getElementById('legalSection') && navigator.onLine !== false){ try { sessionStorage.setItem('lux_entry_mode', 'online'); } catch(e){} return; } // v287: anche le Regole e la privacy (ci arriva chi gestisce una radio)
   // v248: con la copertina sopra è la seconda pagina dell'albo: sta sotto di lei. L'illustrazione è quella
   // verticale sui telefoni e sugli schermi più alti che larghi, l'orizzontale sugli altri: se è la stessa
   // della copertina (anche in alta definizione) si usa quella, già scaricata
@@ -18230,6 +18246,7 @@ var LR = { st: null, playId: '', alt: -1, state: 'idle', now: '', nowArtist: '',
   nowAt: 0, nowKnown: false, hist: [], sleepAt: 0, sleepMin: 0 }; // (v274)
 LR.nowVer = -1; // v279: la versione di radio-now (dalle sue risposte; -1: non si sa ancora)
 LR.mode = 'direct'; LR.fixUrl = ''; LR.seeking = false; LR.findDone = false; LR.hlsJs = false; LR.bridgeOk = false; LR.bridgeWhy = ''; LR.bridgeGb = 0; LR.hls = null; LR.tried = {}; // v282
+var LUX_RADIO_BRIDGE = false; // v287: il «ponte» è spento: l'audio non passa mai dai server del sito (ogni radio suona dal suo indirizzo)
 LR.liveCtl = null; LR.liveId = ''; LR.liveT = null; LR.liveDog = null; LR.liveSeen = 0; LR.liveFails = 0; LR.liveNo = false; LR.liveRest = ''; LR.nowPend = null; // v280: «in diretta»
 var LRV = { cc: '', q: '', all: false, list: [], offset: 0, more: false, loading: false, err: false, seq: 0, countries: null, byId: {}, home: [], rz: null, returnFocus: null, qTimer: null,
   cards: {}, cardOrder: [], homeSeen: false, homeObs: null, homeObsEl: null, tapArmed: false, tapOff: null, tapUntil: 0, leaving: false, savedCore: null, saveAt: 0, tag: '', sleepT: null, logoMap: null, metaKey: '', lastCanvas: null }; // (v273, v274, v277)
@@ -18343,15 +18360,17 @@ function luxRadioClean(r){
   var url = /^http:/i.test(u1) && /^https:\/\//i.test(u2) && !/\.(pls|m3u|xspf|asx)(?:[?#]|$)/i.test(u2) ? u2 : (u1 || u2); // v282: se l'elenco ha anche l'indirizzo sicuro, quello
   if(!r || !r.stationuuid || !/^https?:\/\//i.test(url) || !luxRadioCanPlay(r)) return null;
   var logo = String(r.favicon || '').trim();
-  return {
+  var st = {
     id: String(r.stationuuid), url: url,
     name: (String(r.name || '').replace(/\s+/g, ' ').trim() || '—').slice(0, 80),
     logo: /^https?:\/\/[^\s"'<>]+$/i.test(logo) ? logo.replace(/^http:/i, 'https:') : '',
     tags: String(r.tags || '').split(',').map(function(x){ return x.trim(); }).filter(function(x){ return x && x.length <= 20; }).slice(0, 2),
     place: String(r.state || '').replace(/\s+/g, ' ').trim().slice(0, 40),
     cc: String(r.countrycode || '').toUpperCase(), alts: [],
-    clicks: Number(r.clickcount) || 0
+    clicks: Number(r.clickcount) || 0,
+    home: luxRadioSiteUrl(r.homepage) // v287: il sito della radio
   };
+  return luxRadioVisible(st) ? st : null; // (v287: le radio nascoste a tutti: solo chi amministra le vede)
 }
 function luxRadioNameKey(name){ return String(name || '').toLowerCase().replace(/[\s\-_.,·|:;()\[\]'"!¡?¿+*\/\\]+/g, ''); }
 // la stessa radio compare a volte più volte (con indirizzi diversi): una riga sola, gli altri indirizzi di riserva
@@ -18521,7 +18540,7 @@ function luxRadioFail(){
   if(LR.mode === 'direct' && s.alts && LR.alt + 1 < s.alts.length){ LR.alt++; luxRadioStart(s.alts[LR.alt].id, s.alts[LR.alt].url); luxRadioUi(); return; } // un altro indirizzo della stessa radio
   if(!LR.hlsJs && luxRadioIsHls(luxRadioCurUrl()) && luxRadioK().hls && luxRadioK().mse){ LR.hlsJs = true; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } // v282: l'HLS del browser non va: con hls.js
   if(!LR.findDone){ luxRadioSeek(); return; } // v282: nessun indirizzo va: si chiede a radio-now
-  if(LR.mode === 'fix' && LR.bridgeOk){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; } // (v282: l'indirizzo sicuro non va: il ponte)
+  if(LUX_RADIO_BRIDGE && LR.mode === 'fix' && LR.bridgeOk){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; } // (v282: l'indirizzo sicuro non va: il ponte)
   luxRadioGiveUp();
 }
 // v282: non si riesce ad ascoltarla
@@ -18860,7 +18879,7 @@ function luxRadioRecent(){ return luxRadioStored('lux_radio_recent', 8, 2); }
 function luxRadioRemember(s){
   var k = luxRadioNameKey(s.name);
   var a = luxRadioRecent().filter(function(x){ return x.id !== s.id && luxRadioNameKey(x.name) !== k; });
-  a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, alts: (s.alts || []).slice(0, 2) });
+  a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', alts: (s.alts || []).slice(0, 2) });
   try { localStorage.setItem('lux_radio_recent', JSON.stringify(a.slice(0, 8))); } catch(e){}
 }
 
@@ -18916,7 +18935,7 @@ function luxRadioRowHtml(s){
   var abroad = s.cc && (LRV.all || s.cc !== LRV.cc); // v274: le radio di un altro paese, con la bandiera e il nome del paese
   var sub = (abroad ? [luxRadioFlag(s.cc) + ' ' + luxRadioCountryName(s.cc)] : []).concat(s.tags).concat(s.place ? [s.place] : []).join(' · ');
   return '<button type="button" class="rd-row" data-rd-id="' + escapeHtml(s.id) + '">' + luxRadioLogo(s) +
-    '<span class="rd-tx"><span class="rd-nm" dir="auto">' + escapeHtml(s.name) + '</span>' +
+    '<span class="rd-tx"><span class="rd-nm" dir="auto">' + escapeHtml(s.name) + '</span>' + (s.hid ? '<span class="rd-hidtag">' + escapeHtml(t('radio.hiddenTag')) + '</span>' : '') + // (v287: per chi amministra)
     (sub ? '<span class="rd-sub" dir="auto">' + escapeHtml(sub) + '</span>' : '') +
     '<span class="rd-st" dir="auto"></span></span><span class="rd-act" aria-hidden="true"></span></button>';
 }
@@ -18968,7 +18987,8 @@ function luxRadioRenderList(){
       (LRV.more ? '<div class="rd-morebox"><button type="button" class="rd-pillbtn" data-rd-more' + (LRV.loading ? ' disabled' : '') + '>' + escapeHtml(LRV.loading ? t('radio.loading') : t('radio.more')) + '</button></div>' : '');
   }
   html += (LRV.err ? '<p class="rd-note rd-warn">' + escapeHtml(t('radio.error')) + '</p>' : '') +
-    '<p class="rd-src">' + escapeHtml(t('radio.source')) + ' · <a href="https://www.radio-browser.info" target="_blank" rel="noopener">radio-browser.info</a></p>';
+    '<p class="rd-src">' + escapeHtml(t('radio.source')) + ' · <a href="https://www.radio-browser.info" target="_blank" rel="noopener">radio-browser.info</a></p>' +
+    '<p class="rd-src rd-src2">' + escapeHtml(t('radio.direct')) + ' <a href="termini.html#' + (currentLang === 'it' ? 'radio' : 'en-radio') + '">' + escapeHtml(t('radio.owner')) + '</a></p>'; // v287
   box.innerHTML = html;
   luxRadioPaint();
 }
@@ -19702,7 +19722,7 @@ function luxRadioSave(force){
   try {
     var s = LR.st;
     var d = { v: 1, on: LR.state === 'playing' || LR.state === 'loading' || !!LR.needTap,
-      st: { id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, alts: (s.alts || []).slice(0, 4) },
+      st: { id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', alts: (s.alts || []).slice(0, 4) },
       alt: LR.alt, now: LR.now, ar: LR.nowArtist, so: LR.nowSong, art: /^https:/.test(LR.nowArt) ? LR.nowArt : '', asz: LR.nowArtSize, al: LR.nowAlbum,
       nat: LR.nowAt || 0, nk: !!LR.nowKnown, sl: LR.sleepAt || 0, slm: LR.sleepMin || 0,
       h: (LR.hist || []).slice(0, 20).map(function(x){ return { id: x.id, t: x.t, a: x.a, s: x.s, art: x.art, at: x.at }; }) };
@@ -19718,7 +19738,8 @@ function luxRadioCleanSaved(x){
   if(!x || !x.id || !x.name || !/^https?:\/\//i.test(String(x.url || ''))) return null;
   return { id: String(x.id).slice(0, 64), url: String(x.url), name: String(x.name).slice(0, 80), logo: /^https:\/\/[^\s"'<>]+$/i.test(x.logo || '') ? String(x.logo) : '',
     tags: Array.isArray(x.tags) ? x.tags.slice(0, 2).map(String) : [], place: String(x.place || '').slice(0, 40), cc: String(x.cc || '').slice(0, 2),
-    alts: Array.isArray(x.alts) ? x.alts.filter(function(a){ return a && a.id && /^https?:\/\//i.test(String(a.url || '')); }).slice(0, 4).map(function(a){ return { id: String(a.id), url: String(a.url) }; }) : [] };
+    alts: Array.isArray(x.alts) ? x.alts.filter(function(a){ return a && a.id && /^https?:\/\//i.test(String(a.url || '')); }).slice(0, 4).map(function(a){ return { id: String(a.id), url: String(a.url) }; }) : [],
+    home: luxRadioSiteUrl(x.home) }; // (v287)
 }
 function luxRadioRestore(){
   if(LR.st) return;
@@ -19726,6 +19747,7 @@ function luxRadioRestore(){
   try { d = JSON.parse(sessionStorage.getItem(LUX_RADIO_LIVE) || 'null'); } catch(e){}
   if(!d || d.v !== 1) return;
   var age = Date.now() - (Number(d.t) || 0), s = luxRadioCleanSaved(d.st);
+  if(s && !luxRadioVisible(s)) s = null; // (v287: nascosta a tutti)
   if(!s || !(age >= 0 && age < 3 * 3600e3)){ try { sessionStorage.removeItem(LUX_RADIO_LIVE); } catch(e){} return; }
   var known = luxRadioFind(s.id);
   if(known && known.name === s.name) s = known;
@@ -19805,8 +19827,8 @@ function luxRadioStored(key, max, alts){
     var a = JSON.parse(localStorage.getItem(key) || '[]');
     return Array.isArray(a) ? a.filter(function(s){ return s && s.id && s.url && s.name; }).map(function(s){
       return { id: String(s.id), url: String(s.url), name: String(s.name).slice(0, 80), logo: /^https:\/\//.test(s.logo || '') ? s.logo : '', tags: Array.isArray(s.tags) ? s.tags.slice(0, 2).map(String) : [],
-        place: String(s.place || '').slice(0, 40), cc: String(s.cc || ''), alts: Array.isArray(s.alts) ? s.alts.filter(function(a){ return a && a.id && a.url; }).slice(0, alts) : [] };
-    }).slice(0, max) : [];
+        place: String(s.place || '').slice(0, 40), cc: String(s.cc || ''), alts: Array.isArray(s.alts) ? s.alts.filter(function(a){ return a && a.id && a.url; }).slice(0, alts) : [], home: luxRadioSiteUrl(s.home) };
+    }).filter(luxRadioVisible).slice(0, max) : []; // (v287: niente radio nascoste a tutti)
   } catch(e){ return []; }
 }
 
@@ -19818,7 +19840,7 @@ function luxRadioToggleFav(s){
   if(!s) return;
   var a = luxRadioFavs(), had = a.some(function(x){ return luxRadioSame(x, s); });
   a = a.filter(function(x){ return !luxRadioSame(x, s); });
-  if(!had) a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, alts: (s.alts || []).slice(0, 4) });
+  if(!had) a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', alts: (s.alts || []).slice(0, 4) });
   try { localStorage.setItem('lux_radio_fav', JSON.stringify(a.slice(0, 40))); } catch(e){}
   if(typeof luxToast === 'function') luxToast(t(had ? 'radio.favRemoved' : 'radio.favAdded'));
   luxRadioRenderRecent();
@@ -20017,6 +20039,8 @@ function luxRadioNpHtml(){
             b('', 'data-np-share', t('radio.share'), LR_NP.share) +
           '</div>' +
           '<button type="button" class="rd-np-dev" data-rd-dev hidden></button>' + // v275: «Ascolta su»
+          '<p class="rd-np-src" hidden></p>' + // v287: il sito della radio
+          '<div class="rd-np-adm" hidden><button type="button" class="rd-np-hide" data-np-hide></button></div>' + // v287: per chi amministra
           '<p class="rd-np-sleepmsg" hidden></p>' +
           '<div class="rd-np-more">' +
             '<section class="rd-np-box rd-np-hist" hidden><h3>' + escapeHtml(t('radio.history')) + '</h3><div class="rd-np-rows"></div></section>' +
@@ -20114,7 +20138,7 @@ function luxRadioNpClose(fromPop, how){
   LRN.hist = false;
 }
 function luxRadioNpClick(e){
-  var b = e.target.closest('[data-np-close], [data-rd-open], [data-rd-toggle], [data-np-fav], [data-np-prev], [data-np-next], [data-np-sleep], [data-np-share], [data-rd-id], [data-rd-dev]');
+  var b = e.target.closest('[data-np-close], [data-rd-open], [data-rd-toggle], [data-np-fav], [data-np-prev], [data-np-next], [data-np-sleep], [data-np-share], [data-rd-id], [data-rd-dev], [data-np-hide]');
   if(!b || b.disabled) return;
   if(b.hasAttribute('data-np-close')){ luxRadioNpMirror(false); luxRadioNpClose(); return; }
   if(b.hasAttribute('data-rd-open')){ openLuxRadio(); return; } // (la finestra Radio si apre sopra: chiudendola si torna qui)
@@ -20125,6 +20149,7 @@ function luxRadioNpClick(e){
   if(b.hasAttribute('data-np-next')){ luxRadioAct('next'); return; }
   if(b.hasAttribute('data-np-sleep')){ luxRadioAct('sleep'); return; }
   if(b.hasAttribute('data-np-share')){ luxRadioShare(); return; }
+  if(b.hasAttribute('data-np-hide')){ luxRadioHideToggle(LR.st); return; } // v287: per chi amministra
   if(b.hasAttribute('data-rd-id')){ var s = luxRadioFind(b.getAttribute('data-rd-id')); if(s) luxRadioPick(s); }
 }
 // trascinando verso il basso (dall'alto della pagina) si chiude
@@ -20227,6 +20252,7 @@ function luxRadioNpPaint0(){
     luxRadioPaint(); // (il nome per chi usa il lettore dello schermo: «Ascolta …»)
   }
   luxRadioText(el, '.rd-admin', luxRadioAdminText());
+  luxRadioNpSrcPaint(el, s); // v287
   luxFrPaintNp(); // v281
 }
 
@@ -20413,7 +20439,7 @@ function luxRadioRtHello(){
   luxRadioRtCast({ k: 'hi', from: luxRadioDevId(), d: luxRadioDevInfo() });
   luxRadioRtReport(true);
 }
-function luxRadioRtClean(x){ return x ? { id: x.id, url: x.url, name: x.name, logo: x.logo || '', tags: (x.tags || []).slice(0, 2), place: x.place || '', cc: x.cc || '', alts: (x.alts || []).slice(0, 2) } : null; }
+function luxRadioRtClean(x){ return x ? { id: x.id, url: x.url, name: x.name, logo: x.logo || '', tags: (x.tags || []).slice(0, 2), place: x.place || '', cc: x.cc || '', alts: (x.alts || []).slice(0, 2), home: x.home || '' } : null; }
 function luxRadioRtArt(u){ u = String(u || ''); return /^https:\/\/[^\s"'<>]+$/i.test(u) || (/^data:image\/(?:png|jpeg|webp|svg\+xml)[;,]/i.test(u) && u.length < 40000) ? u : ''; }
 function luxRadioRtState(){
   var s = LR.st, now = Date.now(), q = s ? luxRadioQueue() : [];
@@ -20833,6 +20859,7 @@ function luxRadioInit(){
   });
   var nav = document.getElementById('luxtifyNavRadio');
   if(nav) nav.addEventListener('click', function(){ openLuxRadio(); });
+  luxRadioHiddenLoad(); // v287: le radio nascoste a tutti
   luxRadioHome();
   window.addEventListener('resize', function(){ clearTimeout(LRV.rz); LRV.rz = setTimeout(luxRadioPillPos, 200); });
   // v273: cambiando pagina la radio continua (e tornando indietro con «‹» si allinea all'ultima pagina vista)
@@ -20994,6 +21021,7 @@ function luxFrWhat(r){ // la radio e la canzone che suona; oppure la canzone e c
   return { a: r.title || '♪', b: r.artist || '' };
 }
 function luxFrRowHtml(r){
+  if(r && r.kind === 'radio' && !luxRadioVisible({ id: r.item_id, name: r.station || '' })) return ''; // (v287: nascosta a tutti)
   var p = LF.prof[r.user_id] || {}, name = luxFrName(r.user_id), w = luxFrWhat(r);
   var src = typeof avatarSrc === 'function' ? avatarSrc(p.avatar_url || '', name, r.user_id, 80) : (p.avatar_url || '');
   var av = '<span class="rd-logo sm fr-av" style="--rd-h:' + luxRadioHue(name) + '"><b>' + escapeHtml(luxRadioInitials(name)) + '</b>' +
@@ -21073,6 +21101,7 @@ function luxFrPlay(uid){
       luxRadioPick(s);
     };
     var s0 = luxRadioFind(r.item_id);
+    if(s0 && !luxRadioVisible(s0)){ toast('fr.goneRadio'); return; } // (v287: nascosta a tutti)
     if(s0){ go(s0); return; }
     luxRadioApi('/json/stations/byuuid/' + encodeURIComponent(r.item_id)).then(function(list){
       var s = Array.isArray(list) && list[0] ? luxRadioClean(list[0]) : null;
@@ -21119,7 +21148,7 @@ function luxRadioFixMap(){ try { var m = JSON.parse(localStorage.getItem('lux_ra
 function luxRadioFixGet(id){
   var x = luxRadioFixMap()[id];
   if(!x || !(Date.now() - (Number(x.at) || 0) < 7 * 864e5)) return null;
-  if(x.m === 'bridge') return { m: 'bridge', u: '' };
+  if(x.m === 'bridge') return LUX_RADIO_BRIDGE ? { m: 'bridge', u: '' } : null; // (v287: il ponte è spento)
   if(x.m === 'fix' && /^https:\/\/[^\s"'<>]+$/i.test(String(x.u || '')) && String(x.u).length <= 600) return { m: 'fix', u: String(x.u) };
   return null;
 }
@@ -21137,7 +21166,7 @@ function luxRadioFixDrop(id){ try { var map = luxRadioFixMap(); if(map[id]){ del
 function luxRadioModeFor(s){
   var fx = s && s.id ? luxRadioFixGet(s.id) : null;
   LR.mode = fx ? fx.m : 'direct'; LR.fixUrl = fx && fx.m === 'fix' ? fx.u : '';
-  LR.tried = {}; LR.findDone = false; LR.seeking = false; LR.hlsJs = false; LR.bridgeOk = !!(fx && fx.m === 'bridge');
+  LR.tried = {}; LR.findDone = false; LR.seeking = false; LR.hlsJs = false; LR.bridgeOk = LUX_RADIO_BRIDGE && !!(fx && fx.m === 'bridge');
 }
 function luxRadioBridgeUrl(s){ return SUPABASE_URL + '/functions/v1/radio-now?id=' + encodeURIComponent(s.id) + '&stream=1&b=' + Date.now().toString(36); }
 function luxRadioCurUrl(){
@@ -21169,9 +21198,9 @@ function luxRadioSeek(){
     done = true; clearTimeout(guard); LR.seeking = false;
     if(d && Number(d.v) >= 282){
       LR.nowVer = Math.max(LR.nowVer, Number(d.v));
-      LR.bridgeOk = !!d.bridge; LR.bridgeWhy = d.bridge ? '' : String(d.why || ''); if(Number(d.bl) > 0) LR.bridgeGb = Number(d.bl);
+      LR.bridgeOk = LUX_RADIO_BRIDGE && !!d.bridge; LR.bridgeWhy = LR.bridgeOk || !LUX_RADIO_BRIDGE ? '' : String(d.why || ''); if(Number(d.bl) > 0) LR.bridgeGb = Number(d.bl);
       if(d.ok && /^https:\/\/[^\s"'<>]+$/i.test(String(d.url || '')) && !LR.tried[String(d.url)]){ LR.mode = 'fix'; LR.fixUrl = String(d.url); luxRadioStart(s.id, LR.fixUrl); luxRadioUi(); return; }
-      if(d.bridge){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; }
+      if(LUX_RADIO_BRIDGE && d.bridge){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; }
     } else if(d && d.v) LR.nowVer = Number(d.v); // (radio-now vecchia: per chi amministra, l'avviso)
     luxRadioGiveUp();
   }).catch(function(){ if(done || !mine()) return; done = true; clearTimeout(guard); LR.seeking = false; luxRadioGiveUp(); });
@@ -21238,6 +21267,7 @@ function luxRadioOwnLogo(s){
 function luxRadioBridgeUse(){
   var el = document.getElementById('rdBridgeUse');
   if(!el) return;
+  if(!LUX_RADIO_BRIDGE){ el.hidden = true; return; } // v287: il ponte è spento
   try { if(typeof isAdmin !== 'function' || !isAdmin()) { el.hidden = true; return; } } catch(e){ return; }
   var s0 = typeof getSession === 'function' ? getSession() : null;
   if(!s0 || !s0.access_token) return;
@@ -21311,8 +21341,10 @@ function luxRadioDeepLink(){
     on();
   };
   var s0 = luxRadioFind(v) || (LR.st && String(LR.st.id).toLowerCase() === v.toLowerCase() ? LR.st : null);
-  if(s0){ setTimeout(function(){ go(s0); }, 0); return; }
-  luxRadioApi('/json/stations/byuuid/' + encodeURIComponent(v.toLowerCase())).then(function(list){
+  var ready = luxRadioHiddenLoad(); // v287: (prima si sa quali radio sono nascoste a tutti)
+  if(s0){ ready.then(function(){ go(luxRadioVisible(s0) ? s0 : null); }); return; }
+  Promise.all([ready, luxRadioApi('/json/stations/byuuid/' + encodeURIComponent(v.toLowerCase()))]).then(function(res){
+    var list = res[1];
     go(Array.isArray(list) && list[0] ? luxRadioClean(list[0]) : null);
   }).catch(function(){ go(null); });
 }
@@ -21431,7 +21463,7 @@ function luxRadioAnimeKind(r, anime){
 }
 function luxRadioAnimeRevive(x){
   var s = luxRadioCleanSaved(x);
-  if(!s) return null;
+  if(!s || !luxRadioVisible(s)) return null; // (v287: nascosta a tutti)
   s.clicks = Number(x.clicks) || 0; s.anime = x.anime === 1 ? 1 : 2;
   return s;
 }
@@ -21567,6 +21599,131 @@ function luxRadioRelang(){
   }
   luxRadioHomeTitles();
   luxRadioUi();
+}
+
+/* ============ v287: LA RADIO, VERSIONE DI SICUREZZA ============
+   Il «ponte» è spento (LUX_RADIO_BRIDGE, in cima): ogni radio suona dal suo indirizzo originale, l'audio non passa dai
+   server del sito. Nella Radio a tutto schermo il sito ufficiale della radio. Le radio nascoste a tutti: la tabella
+   radio_hidden su Supabase (file radio_nascoste_v287.sql: la leggono tutti, la cambia solo chi amministra). */
+var LRH = { ids: {}, keys: {}, p: null, at: 0, noTable: false };
+function luxRadioAdminNow(){ try { return typeof isAdmin === 'function' && !!isAdmin(); } catch(e){ return false; } }
+// il sito della radio (dall'elenco Radio Browser): solo indirizzi web veri
+function luxRadioSiteUrl(u){ var h = String(u || '').trim(); return /^https?:\/\/[a-z0-9][^\s"'<>]{2,298}$/i.test(h) ? h : ''; }
+function luxRadioSiteName(u){ try { return new URL(u).hostname.replace(/^www\./i, ''); } catch(e){ return String(u || '').replace(/^https?:\/\//i, '').split(/[\/?#]/)[0]; } }
+function luxRadioIsHidden(s){ return !!s && (LRH.ids[String(s.id || '').toLowerCase()] === 1 || (!!s.name && LRH.keys[luxRadioNameKey(s.name)] === 1)); }
+// una radio da mostrare? Le nascoste a tutti solo a chi amministra (segnate: «Nascosta a tutti»)
+function luxRadioVisible(s){
+  if(!s) return false;
+  if(!luxRadioIsHidden(s)){ if(s.hid) s.hid = false; return true; }
+  if(luxRadioAdminNow()){ s.hid = true; return true; }
+  return false;
+}
+function luxRadioHiddenSet(rows){
+  LRH.ids = {}; LRH.keys = {};
+  (rows || []).forEach(function(r){
+    var id = String((r && r.station_id) || '').toLowerCase(), k = String((r && r.name_key) || '');
+    if(LUX_RADIO_ID_RE.test(id)) LRH.ids[id] = 1;
+    if(k && k.length <= 120) LRH.keys[k] = 1;
+  });
+}
+// l'elenco delle radio nascoste (ricordato 10 minuti in questa scheda); risponde sempre, anche senza la tabella
+function luxRadioHiddenLoad(force){
+  if(LRH.p && !force && Date.now() - LRH.at < 10 * 60e3) return LRH.p;
+  if(!force){
+    try {
+      var c = JSON.parse(sessionStorage.getItem('lux_radio_hidden') || 'null');
+      if(c && Date.now() - (Number(c.t) || 0) < 10 * 60e3 && Array.isArray(c.r)){ luxRadioHiddenSet(c.r); LRH.at = Number(c.t); return (LRH.p = Promise.resolve(true)); }
+    } catch(e){}
+  }
+  LRH.at = Date.now();
+  if(typeof SUPABASE_URL === 'undefined' || !SUPABASE_URL || typeof fetch !== 'function') return (LRH.p = Promise.resolve(false));
+  var ctl = typeof AbortController !== 'undefined' ? new AbortController() : null, tm = setTimeout(function(){ if(ctl) ctl.abort(); }, 6000);
+  LRH.p = fetch(SUPABASE_URL + '/rest/v1/radio_hidden?select=station_id,name_key&limit=5000', { headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + SUPABASE_ANON_KEY }, signal: ctl ? ctl.signal : undefined })
+    .then(function(r){
+      clearTimeout(tm);
+      if(r.status === 404 || r.status === 400){ LRH.noTable = true; return []; } // (la tabella non c'è ancora: il file SQL della v287)
+      if(!r.ok) throw new Error('radio_hidden ' + r.status);
+      LRH.noTable = false;
+      return r.json();
+    }).then(function(rows){
+      rows = Array.isArray(rows) ? rows : [];
+      luxRadioHiddenSet(rows);
+      try { sessionStorage.setItem('lux_radio_hidden', JSON.stringify({ t: Date.now(), r: rows.map(function(x){ return { station_id: x.station_id, name_key: x.name_key }; }) })); } catch(e){}
+      luxRadioHiddenApply();
+      return true;
+    }).catch(function(){ clearTimeout(tm); LRH.at = Date.now() - 9 * 60e3; return false; }); // (non risponde: si riprova fra un minuto)
+  return LRH.p;
+}
+// le radio nascoste spariscono da quello che si vede (per chi non amministra); chi amministra le vede segnate
+function luxRadioHiddenApply(){
+  if(!luxRadioAdminNow()){
+    LRV.list = LRV.list.filter(luxRadioVisible);
+    LRV.home = (LRV.home || []).filter(luxRadioVisible);
+    if(LRV.animeP) LRV.animeP = LRV.animeP.then(function(l){ return l.filter(luxRadioVisible); });
+    Array.prototype.forEach.call(document.querySelectorAll('.rd-row[data-rd-id], .rd-card[data-rd-id]'), function(el){
+      var s = luxRadioFind(el.getAttribute('data-rd-id'));
+      if(s && !luxRadioVisible(s)) el.remove();
+    });
+    if(LR.st && !LR.remote && luxRadioIsHidden(LR.st)) luxRadioStop(); // (stava suonando una radio appena nascosta)
+  } else {
+    LRV.list.forEach(luxRadioVisible); // (solo per segnarle)
+  }
+  if(document.getElementById('luxRadio')){ luxRadioRenderRecent(); luxRadioRenderList(); }
+  luxRadioUi();
+}
+// la Radio a tutto schermo: il sito della radio; per chi amministra «Nascondi a tutti» / «Mostra di nuovo a tutti»
+function luxRadioNpSrcPaint(el, s){
+  var src = el.querySelector('.rd-np-src'), adm = el.querySelector('.rd-np-adm');
+  if(src){
+    var k0 = luxRadioFind(s.id), home = s.home || (k0 && k0.home) || '', key = home + '|' + currentLang;
+    if(src.getAttribute('data-k') !== key){
+      src.setAttribute('data-k', key);
+      src.hidden = !home;
+      src.innerHTML = home ? '<span>' + escapeHtml(t('radio.homepage')) + ':</span> <a href="' + escapeHtml(home) + '" target="_blank" rel="noopener noreferrer nofollow" dir="ltr">' + escapeHtml(luxRadioSiteName(home)) + ' ↗</a>' : '';
+    }
+  }
+  if(adm){
+    var on = luxRadioAdminNow() && !LR.remote && LUX_RADIO_ID_RE.test(String(s.id || ''));
+    adm.hidden = !on;
+    if(on){
+      var hid = luxRadioIsHidden(s), b = adm.querySelector('[data-np-hide]'), lab = t(hid ? 'radio.unhideAll' : 'radio.hideAll');
+      if(b.textContent !== lab) b.textContent = lab;
+      b.classList.toggle('is-hidden', hid);
+    }
+  }
+}
+// chi amministra nasconde una radio a tutti (con la conferma), o la rimette
+function luxRadioHideToggle(s){
+  if(!s || !luxRadioAdminNow() || typeof luxDb !== 'function') return;
+  var id = String(s.id || '').toLowerCase(), key = luxRadioNameKey(s.name).slice(0, 120);
+  if(!LUX_RADIO_ID_RE.test(id)) return;
+  var toast = function(k){ if(typeof luxToast === 'function') luxToast(t(k)); };
+  var after = function(){ try { sessionStorage.removeItem('lux_radio_hidden'); } catch(e){} luxRadioHiddenLoad(true).then(function(){ luxRadioUi(); }); };
+  if(luxRadioIsHidden(s)){
+    var q = key ? 'radio_hidden?or=(station_id.eq.' + encodeURIComponent(id) + ',name_key.eq.' + encodeURIComponent('"' + key.replace(/"/g, '') + '"') + ')' : 'radio_hidden?station_id=eq.' + encodeURIComponent(id);
+    luxDb('DELETE', q).then(function(rows){
+      if(!Array.isArray(rows) || !rows.length) throw new Error('nessuna riga');
+      delete LRH.ids[id]; if(key) delete LRH.keys[key]; s.hid = false;
+      toast('radio.unhideDone'); luxRadioUi(); after();
+    }).catch(function(){ toast('radio.hideErr'); });
+    return;
+  }
+  if(typeof luxSheet !== 'function') return;
+  luxSheet('<div class="rd-share rd-hide"><h3 class="rd-share-t">' + escapeHtml(t('radio.hideAll')) + '</h3>' +
+    '<p class="rd-share-tx" dir="auto">' + escapeHtml(t('radio.hideAsk').replace('{radio}', s.name)) + '</p>' +
+    '<button type="button" class="rd-share-copy rd-hide-yes">' + escapeHtml(t('radio.hideAll')) + '</button>' +
+    '<button type="button" class="rd-hide-no">' + escapeHtml(t('msg.cancel')) + '</button></div>', function(body){
+    body.querySelector('.rd-hide-no').addEventListener('click', function(){ if(typeof closeLuxSheet === 'function') closeLuxSheet(); });
+    body.querySelector('.rd-hide-yes').addEventListener('click', function(){
+      var b = this;
+      b.disabled = true;
+      luxDb('POST', 'radio_hidden', { station_id: id, name: String(s.name || '').slice(0, 120), name_key: key }).then(function(){
+        LRH.ids[id] = 1; if(key) LRH.keys[key] = 1; s.hid = true;
+        if(typeof closeLuxSheet === 'function') closeLuxSheet();
+        toast('radio.hideDone'); luxRadioUi(); after();
+      }).catch(function(){ b.disabled = false; if(typeof closeLuxSheet === 'function') closeLuxSheet(); toast('radio.hideErr'); });
+    });
+  });
 }
 
 /* ============ v282: IL METEO (nella Home, in stile fumetto) ============
