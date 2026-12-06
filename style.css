@@ -7817,8 +7817,8 @@ body.theme-light .lx-band-go{border-color:rgba(138,106,31,.3);}
 /* =====================================================================
    v291: IL NUOVO MARCHIO — LUX COMICS, THE LITERARY SOCIETY
    Il logo orizzontale (lo stemma della House of Morningstar e la scritta) nell'intestazione e in fondo alla pagina;
-   la palette avorio e bordeaux; il motto nella Home. Il logo non si ricolora: sul tema scuro sta su un supporto avorio,
-   come un ex libris (il bordeaux sul nero non si leggerebbe).
+   la palette avorio e bordeaux; il motto nella Home. (v293: sul tema scuro non c'è più il supporto avorio: si vede
+   la versione in oro del logo, vedi in fondo.)
    ===================================================================== */
 :root{--lux-brand:#761f2e;--lux-ivory:#f5f0e5;--lux-ink:#241d19;--lux-gold:#a18549;--lux-green:#17392e;--wine:#761f2e;}
 body.theme-light{--void:#f5f0e5;--wine:#761f2e;--wine-deep:#5e1825;--parchment:#241d19;--line:rgba(118,31,46,0.18);--header-bg:rgba(245,240,229,0.94);}
@@ -7829,8 +7829,7 @@ header.topbar .brand.lux-brand{display:flex;align-items:center;gap:0;min-width:0
 .lux-brand-link:focus-visible{outline:2px solid var(--lux-brand);outline-offset:4px;}
 body:not(.theme-light) .lux-brand-link:focus-visible{outline-color:#e3c273;}
 .lux-brand-logo{display:block;width:clamp(125px,42vw,200px);max-width:100%;height:auto;aspect-ratio:640 / 220;object-fit:contain;}
-/* tema scuro: il supporto avorio, con un filo d'oro antico */
-body:not(.theme-light) .lux-brand-logo{background:var(--lux-ivory);padding:3px 8px;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(161,133,73,.6);}
+/* (v293: tolto il supporto avorio del tema scuro: ora c'è il logo in oro) */
 
 /* computer, con la colonna a sinistra: il logo in cima, il meteo sotto la scritta, poi la riga e le voci */
 @media (min-width:1320px){
@@ -7854,9 +7853,18 @@ body:not(.theme-light) .lux-brand-logo{background:var(--lux-ivory);padding:3px 8
 /* in fondo alla pagina */
 footer .fbrand.lux-fbrand{display:flex;justify-content:center;margin:0 auto 12px;font-size:0;letter-spacing:0;}
 footer .lux-fbrand .lux-brand-logo{width:min(240px,64vw);}
-body:not(.theme-light) footer .lux-fbrand .lux-brand-logo{padding:6px 12px;border-radius:12px;}
 
 /* la Home: il motto della Society, sotto il testo */
 .hero .hero-motto{margin:16px auto 0;font:600 12.5px/1.5 'Cinzel',Georgia,serif;letter-spacing:.24em;color:#d9bf7f;
   text-shadow:0 1px 8px rgba(0,0,0,.8);text-wrap:balance;}
 body.has-app-tabbar .hero .hero-motto{margin:12px 0 0;font-size:11.5px;letter-spacing:.16em;}
+
+/* =====================================================================
+   v293: IL LOGO PER IL TEMA SCURO
+   Nel tema scuro il logo in oro (lux-comics-logo-oro-*.webp), direttamente sul fondo, senza riquadro; nel tema chiaro
+   quello bordeaux. Il tema chiaro si riconosce da html.lux-light (messo prima che la pagina compaia) o da body.theme-light
+   (messo dal sito): basta uno dei due. L'immagine nascosta non si scarica (loading="lazy").
+   ===================================================================== */
+.lux-brand-logo.lux-logo-dark{display:none;}
+html:not(.lux-light) body:not(.theme-light) .lux-brand-logo.lux-logo-light{display:none;}
+html:not(.lux-light) body:not(.theme-light) .lux-brand-logo.lux-logo-dark{display:block;}

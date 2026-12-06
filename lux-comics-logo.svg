@@ -26,8 +26,8 @@
 <path d="M166,548 L180,560 L184,610 L166,596 Z M634,548 L620,560 L616,610 L634,596 Z" fill="#761F2E"/>
 <text font-family="LuxCinzel" font-weight="700" font-size="25.5" letter-spacing="1.4" fill="#761F2E"><textPath href="#lribtext" startOffset="50%" text-anchor="middle">HOUSE OF MORNINGSTAR</textPath></text>
 <path d="M400,664 L402.49,683.99 L411.31,678.69 L406.01,687.51 L426,690 L406.01,692.49 L411.31,701.31 L402.49,696.01 L400,716 L397.51,696.01 L388.69,701.31 L393.99,692.49 L374,690 L393.99,687.51 L388.69,678.69 L397.51,683.99Z" fill="#761F2E"/></g>
-<text x="1428" y="352" text-anchor="middle" font-family="LuxCinzel" font-weight="600" font-size="164" letter-spacing="5" fill="#761F2E">LUX COMICS</text>
-<text x="1428" y="452" text-anchor="middle" font-family="LuxCinzel" font-weight="400" font-size="50" letter-spacing="11.5" fill="#761F2E">THE LITERARY SOCIETY</text>
-<path d="M860,540 H1384 M1472,540 H1996" stroke="#761F2E" stroke-width="3.2" stroke-linecap="round"/>
-<path d="M1428,510 L1430.68,533.53 L1440.73,527.27 L1434.47,537.32 L1458,540 L1434.47,542.68 L1440.73,552.73 L1430.68,546.47 L1428,570 L1425.32,546.47 L1415.27,552.73 L1421.53,542.68 L1398,540 L1421.53,537.32 L1415.27,527.27 L1425.32,533.53Z" fill="#761F2E"/>
+<text x="1428" y="338" text-anchor="middle" font-family="LuxCinzel" font-weight="600" font-size="158" letter-spacing="5" fill="#761F2E">LUX COMICS</text>
+<text x="1428" y="450" text-anchor="middle" font-family="LuxCinzel" font-weight="700" font-size="70" letter-spacing="5" fill="#761F2E">THE LITERARY SOCIETY</text>
+<path d="M880,534 H1382 M1474,534 H1976" stroke="#761F2E" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M1428,502 L1430.87,527.07 L1441.44,520.56 L1434.93,531.13 L1460,534 L1434.93,536.87 L1441.44,547.44 L1430.87,540.93 L1428,566 L1425.13,540.93 L1414.56,547.44 L1421.07,536.87 L1396,534 L1421.07,531.13 L1414.56,520.56 L1425.13,527.07Z" fill="#761F2E"/>
 </svg>
