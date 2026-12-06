@@ -1,8 +1,8 @@
 {
   "id": "/index.html",
-  "name": "LUX COMICS & MEDUSA COMICS",
+  "name": "LUX COMICS — The Literary Society",
   "short_name": "LUX COMICS",
-  "description": "L'Archivio dei fumetti d'autore di Nox Morningstar: leggi i capitoli a tutto schermo, segui i tuoi personaggi e ricevi un avviso quando esce un capitolo nuovo.",
+  "description": "La grande biblioteca di LUX COMICS: fumetti originali, manga, graphic novel e artbook di Nox Morningstar. Leggi i capitoli a tutto schermo, segui i tuoi personaggi e ricevi un avviso quando esce un capitolo nuovo.",
   "lang": "it",
   "dir": "ltr",
   "start_url": "./index.html?app=1",
