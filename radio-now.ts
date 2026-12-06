@@ -1,4 +1,6 @@
-// Edge Function: radio-now  (v282, la Radio)
+// Edge Function: radio-now  (v287, la Radio)
+// v287 · versione di sicurezza: il «ponte» (v282) è spento, se non lo accendi tu con il secret RADIO_BRIDGE=1
+// (sconsigliato): l'audio delle radio non passa mai da qui, ogni radio suona dal suo indirizzo originale.
 // Dice che cosa sta suonando adesso una radio: «In onda: Artista — Canzone»,
 // con la copertina del disco quando si trova. La usa il sito solo mentre
 // qualcuno ascolta quella radio (v280: «in diretta», vedi sotto).
@@ -73,10 +75,10 @@
 // (la funzione usa la chiave di servizio che Supabase le dà già da sola).
 // Facoltativi, nei Secrets delle Edge Functions: RADIO_BRIDGE_GB (il limite del
 // mese in GB, per esempio 5), RADIO_BRIDGE_SECONDS (380 sui piani a pagamento:
-// meno pause), RADIO_BRIDGE=0 (ponte spento).
+// meno pause). v287: il ponte è spento; RADIO_BRIDGE=1 lo riaccende (sconsigliato).
 
 const UA = 'LuxComicsRadio/1.1 (+https://noxmorningstar.com)';
-const VERSION = 282; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
+const VERSION = 287; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
 // v279: per i siti delle radio e le icone, come un browser (alcuni siti rifiutano i programmi che non conoscono)
 const WEB_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 LuxComicsRadio/1.2';
 const RB_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi; poi le riserve
@@ -1195,7 +1197,7 @@ async function findCached(id: string, st: Station): Promise<Found> {
 // lo prende da Radio Browser, mai dal sito), senza i titoli dentro l'audio, al massimo RADIO_BRIDGE_SECONDS per volta (poi il
 // sito si ricollega da solo), fino al limite del mese (RADIO_BRIDGE_GB). Quanto traffico passa si scrive su Supabase ogni
 // minuto e alla fine (tabella radio_bridge_usage, file radio_e_rumeno_v282.sql).
-const BRIDGE_OFF = Deno.env.get('RADIO_BRIDGE') === '0';
+const BRIDGE_OFF = Deno.env.get('RADIO_BRIDGE') !== '1'; // v287: spento, se non lo accendi tu (prima: acceso, se non lo spegnevi con RADIO_BRIDGE=0)
 const BRIDGE_MS = Math.max(5, Math.min(3600, Number(Deno.env.get('RADIO_BRIDGE_SECONDS') || 140))) * 1000;
 const BRIDGE_GB = Math.max(0, Number(Deno.env.get('RADIO_BRIDGE_GB') || 2));
 const BRIDGE_MAX = Math.max(1, Number(Deno.env.get('RADIO_BRIDGE_MAX') || 40)); // collegamenti insieme, per ogni copia della funzione

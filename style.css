@@ -7565,3 +7565,28 @@ body.theme-light .rd-share-url:focus{outline-color:#8a6a1f;}
 body.theme-light .rd-share-copy{background:#8a6a1f;color:#ffffff;}
 body.theme-light .rd-share-copy.is-done{background:#1f6f63;}
 body.theme-light .rd-share-copy:focus-visible{outline-color:#6b5015;}
+/* ============ v287: LA RADIO — VERSIONE DI SICUREZZA ============
+   Nella Radio a tutto schermo il sito ufficiale della radio («Sito della radio: …») e, per chi amministra, «Nascondi a
+   tutti»; nelle righe, per chi amministra, «Nascosta a tutti»; in fondo alla Radio da dove arriva il suono. */
+.rd-np-src{margin:12px auto 0;max-width:100%;text-align:center;font-size:15px;line-height:1.4;color:var(--rd-dim);overflow-wrap:anywhere;}
+.rd-np-src[hidden]{display:none;}
+.rd-np-src a{color:var(--rd-goldb);text-decoration:underline;text-underline-offset:3px;}
+.rd-np-src a:focus-visible{outline:2px solid var(--rd-goldb);outline-offset:2px;border-radius:3px;}
+.rd-np-adm{display:flex;justify-content:center;margin:12px 0 0;}
+.rd-np-adm[hidden]{display:none;}
+.rd-np-hide{min-height:40px;padding:6px 16px;border:1px dashed rgba(232,131,111,0.7);border-radius:20px;background:none;color:#f0a090;font:600 15px 'Crimson Pro',Georgia,serif;cursor:pointer;}
+.rd-np-hide.is-hidden{border-style:solid;border-color:var(--rd-goldb);color:var(--rd-goldb);}
+.rd-np-hide:focus-visible{outline:2px solid var(--rd-goldb);outline-offset:2px;}
+.rd-hidtag{display:inline-block;margin:2px 0 1px;padding:1px 7px;border-radius:9px;border:1px dashed rgba(232,131,111,0.7);color:#e8836f;font:600 11px 'Crimson Pro',Georgia,serif;}
+body.theme-light .rd-hidtag{color:#a3281a;border-color:rgba(163,40,26,0.55);}
+.rd-src2{margin-top:6px;}
+.rd-src2 a{color:inherit;text-decoration:underline;text-underline-offset:2px;}
+/* la conferma «Nascondi a tutti» (nel foglio, come «Condividi») */
+.rd-hide .rd-hide-yes{background:#b4412f;color:#fff8f0;}
+.rd-hide-no{min-height:44px;border:1px solid rgba(227,194,115,0.35);border-radius:22px;background:none;color:var(--parchment);font:600 16px 'Crimson Pro',Georgia,serif;cursor:pointer;}
+.rd-hide-no:focus-visible{outline:2px solid #e3c273;outline-offset:2px;}
+body.theme-light .rd-hide .rd-hide-yes{background:#a3281a;color:#ffffff;}
+body.theme-light .rd-hide-no{border-color:rgba(138,106,31,0.4);}
+/* schermi in verticale grandi (tablet), come «Ascolta su»; schermi enormi girati: cresce con --u */
+@media (orientation:portrait) and (min-width:600px) and (min-height:700px){ .rd-np-src,.rd-np-hide{font-size:17px;} }
+@media (orientation:portrait) and (min-width:1280px) and (min-height:1800px){ .rd-np-src,.rd-np-hide{font-size:calc(var(--u) * 17);} }
