@@ -7659,3 +7659,33 @@ body.theme-light .cq-x{background:rgba(255,255,255,.8);}
 .seo-line.is-err{color:#e2a98a;}
 body.theme-light .seo-line.is-err{color:#a23b1c;}
 .seo-btns{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 10px;}
+
+/* =====================================================================
+   v289: IL PROFILO IN CIMA alla colonna a sinistra (computer) e
+   «PER INSTAGRAM» e «LINK E QR» IN CIMA al pannello del titolo (telefono)
+   ===================================================================== */
+@media (min-width:1320px){
+  /* il tuo account subito sotto il logo (prima era in fondo e sugli schermi bassi restava fuori) */
+  body.has-app-tabbar #appTabTu{order:-1;margin:0 0 12px;}
+  /* se lo schermo è basso la colonna scorre, così nessuna voce resta fuori; sotto il logo le voci sfumano */
+  body.has-app-tabbar .app-tabbar{overflow-x:hidden;overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(201,162,77,.3) transparent;
+    -webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent 128px,#000 146px);mask-image:linear-gradient(to bottom,transparent 0,transparent 128px,#000 146px);}
+}
+/* schermi bassi (portatili): voci un poco più fitte, così di solito ci sta tutto */
+@media (min-width:1320px) and (max-height:959px){
+  body.has-app-tabbar .app-tabbar{padding-top:146px;padding-bottom:12px;}
+  body.has-app-tabbar .app-tab{height:40px;}
+  body.has-app-tabbar #appTabNotif,body.has-app-tabbar #appTabNotif[hidden] + #appTabCart{margin-top:16px;}
+}
+@media (min-width:1320px) and (min-height:760px) and (max-height:959px){
+  body.has-app-tabbar .app-tabbar .app-side-extra{margin-top:20px;}
+  body.has-app-tabbar .app-side-link{height:30px;}
+}
+/* il pannello del titolo: «Per Instagram» e «Link e QR» in cima, subito visibili per ogni titolo */
+.adm-act-top{gap:8px;margin:12px 0 0;}
+.adm-act-top .adm-act{min-height:54px;padding:8px 10px;border:1px solid rgba(227,194,115,.4);background:rgba(201,162,77,.07);}
+.adm-act-top .adm-act:hover,.adm-act-top .adm-act:focus-visible{background:rgba(201,162,77,.15);}
+body.theme-light .adm-act-top .adm-act{border-color:rgba(138,106,31,.42);background:#fff7e6;}
+/* su iPhone il pannello sta dentro lo schermo anche con le barre di Safari (dvh: l'altezza che si vede davvero) */
+.adm-sheet-panel{max-height:min(88dvh,780px);}
+@media (min-width:761px){ .adm-sheet-panel{max-height:min(86dvh,760px);} }

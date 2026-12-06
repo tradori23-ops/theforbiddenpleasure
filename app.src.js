@@ -8053,6 +8053,10 @@ function admSheetRender(){
       '<div class="adm-sheet-ttl"><b id="admSheetTitle">' + escapeHtml(item.title || '—') + '</b><span>' + meta + '</span><span class="adm-tags">' + tags + '</span></div>' +
       '<button type="button" class="adm-sheet-x" data-adm-close aria-label="' + escapeHtml(t('apptu.close')) + '">' + I.x + '</button>' +
     '</div>' +
+    '<div class="adm-act-duo adm-act-top">' + // v289: in cima, così si vedono subito anche al telefono (prima, con il pannello lungo, finivano sotto)
+      '<button type="button" class="adm-act" data-adm-ig="' + id + '">' + I.insta + '<span>Per Instagram<small>storia e post</small></span></button>' +
+      '<button type="button" class="adm-act" data-adm-promo="' + id + '">' + I.qr + '<span>Link e QR<small>che si contano</small></span></button>' +
+    '</div>' +
     (note && !busy ? '<p class="adm-sheet-note' + (note.err ? ' is-error' : '') + '">' + escapeHtml(note.text) + '</p>' : '') +
     (isSched ? admSchedBoxHtml(item, pms) : '') +
     '<div class="adm-acts">' +
@@ -8069,10 +8073,6 @@ function admSheetRender(){
       (item.stock != null ? '<div class="adm-act adm-stock">' + I.box + '<span>' + item.stock + ' ' + escapeHtml(t('stock.left')) + '<small>In vendita</small></span>' +
         '<span class="adm-stock-btns"><button type="button" class="btn btn-sm btn-ghost" data-sell-one="' + id + '"' + (item.stock <= 0 ? ' disabled' : '') + '>' + escapeHtml(t('admin.stock.sell')) + '</button>' +
         '<button type="button" class="btn btn-sm btn-ghost" data-restock="' + id + '">' + escapeHtml(t('admin.stock.restore')) + '</button></span></div>' : '') +
-      '<div class="adm-act-duo">' + // v251: due in una riga (il pannello resta corto: «Elimina» sta nello schermo)
-        '<button type="button" class="adm-act" data-adm-ig="' + id + '">' + I.insta + '<span>Per Instagram<small>storia e post</small></span></button>' +
-        '<button type="button" class="adm-act" data-adm-promo="' + id + '">' + I.qr + '<span>Link e QR<small>che si contano</small></span></button>' +
-      '</div>' +
       '<button type="button" class="adm-act" data-adm-view="' + id + '">' + I.eye + '<span>' + (isSched ? 'Anteprima della scheda<small>Come la vedrà chi legge (adesso la vedi solo tu)</small>' : 'Apri la scheda<small>Come la vede chi legge</small>') + '</span></button>' +
     '</div>' +
     '<button type="button" class="adm-del" data-del="' + id + '">' + I.trash + '<span>' + (luxTrashOn() ? 'Sposta nel cestino' : 'Elimina questo titolo') + '</span></button>'; // v253
