@@ -1445,6 +1445,21 @@ Object.assign(STR.bn, {"now.candles": "জ্বলন্ত মোমবাত�
 Object.assign(STR.ar, {"now.candles": "شموع مضاءة", "now.here": "هنا الآن", "now.you": "أنت", "now.more": "و{n} آخرون", "now.namesMany": "{a} و{b} و{n} آخرين", "now.alone": "أنت وحدك هنا الآن: عندما يصل أحد، تُضاء شمعة أخرى.", "now.aloneShort": "أنت وحدك هنا الآن", "now.week": "المشاهدات في آخر 7 أيام", "now.total": "{n} إجمالًا", "now.today": "اليوم {n}"});
 Object.assign(STR.pnb, {"now.candles": "بلدیاں موم بتیاں", "now.here": "ہُن ایتھے", "now.you": "تُسیں", "now.more": "تے {n} ہور", "now.namesMany": "{a}، {b} تے {n} ہور", "now.alone": "ہُن ایتھے صرف تُسیں او: جدوں کوئی آوے گا، اک ہور موم بتی بلے گی۔", "now.aloneShort": "ہُن ایتھے صرف تُسیں او", "now.week": "پچھلے 7 دناں دیاں ویوز", "now.total": "کُل {n}", "now.today": "اج {n}"});
 Object.assign(STR.ro, {"now.candles": "Lumânări aprinse", "now.here": "aici acum", "now.you": "tu", "now.more": "și încă {n} persoane", "now.namesMany": "{a}, {b} și încă {n}", "now.alone": "Deocamdată ești doar tu: când vine cineva, se aprinde încă o lumânare.", "now.aloneShort": "Deocamdată ești doar tu", "now.week": "Vizualizări în ultimele 7 zile", "now.total": "{n} în total", "now.today": "{n} azi"});
+// v291: il nuovo marchio — la Home della Literary Society (titolo, sottotitolo, testo, motto, pulsanti)
+Object.assign(STR.it, {"hero.title": "LA GRANDE BIBLIOTECA DI LUX COMICS", "hero.tagline": "Una società letteraria internazionale per chi legge, chi colleziona e chi ama la cultura geek.", "hero.lede": "Scopri fumetti originali, manga, graphic novel, storie illustrate e artbook esclusivi. Un luogo dove immaginazione, creatività e culture si incontrano.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "Esplora la biblioteca", "hero.cta2": "Incontra i personaggi"});
+Object.assign(STR.en, {"hero.title": "THE GRAND LIBRARY OF LUX COMICS", "hero.tagline": "An international literary society for readers, collectors & geeks.", "hero.lede": "Discover original comics, manga, graphic novels, illustrated stories and exclusive artbooks. A place where imagination, creativity and cultures come together.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "Explore the Library", "hero.cta2": "Meet the Characters"});
+Object.assign(STR.es, {"hero.title": "LA GRAN BIBLIOTECA DE LUX COMICS", "hero.tagline": "Una sociedad literaria internacional para quienes leen, coleccionan y aman la cultura geek.", "hero.lede": "Descubre cómics originales, manga, novelas gráficas, historias ilustradas y artbooks exclusivos. Un lugar donde la imaginación, la creatividad y las culturas se encuentran.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "Explorar la biblioteca", "hero.cta2": "Conocer a los personajes"});
+Object.assign(STR.fr, {"hero.title": "LA GRANDE BIBLIOTHÈQUE DE LUX COMICS", "hero.tagline": "Une société littéraire internationale pour celles et ceux qui lisent, collectionnent et aiment la culture geek.", "hero.lede": "Découvrez des bandes dessinées originales, des mangas, des romans graphiques, des histoires illustrées et des artbooks exclusifs. Un lieu où l’imagination, la créativité et les cultures se rencontrent.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "Explorer la bibliothèque", "hero.cta2": "Rencontrer les personnages"});
+Object.assign(STR.de, {"hero.title": "DIE GROSSE BIBLIOTHEK VON LUX COMICS", "hero.tagline": "Eine internationale literarische Gesellschaft für alle, die lesen, sammeln und Geek-Kultur lieben.", "hero.lede": "Entdecke originale Comics, Manga, Graphic Novels, illustrierte Geschichten und exklusive Artbooks. Ein Ort, an dem Fantasie, Kreativität und Kulturen zusammenkommen.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "Die Bibliothek erkunden", "hero.cta2": "Die Figuren kennenlernen"});
+Object.assign(STR.pt, {"hero.title": "A GRANDE BIBLIOTECA DA LUX COMICS", "hero.tagline": "Uma sociedade literária internacional para quem lê, coleciona e ama a cultura geek.", "hero.lede": "Descubra quadrinhos originais, mangás, graphic novels, histórias ilustradas e artbooks exclusivos. Um lugar onde imaginação, criatividade e culturas se encontram.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "Explorar a biblioteca", "hero.cta2": "Conhecer os personagens"});
+Object.assign(STR.ru, {"hero.title": "ВЕЛИКАЯ БИБЛИОТЕКА LUX COMICS", "hero.tagline": "Международное литературное общество для тех, кто читает, коллекционирует и любит гик-культуру.", "hero.lede": "Открой для себя оригинальные комиксы, мангу, графические романы, иллюстрированные истории и эксклюзивные артбуки. Место, где встречаются воображение, творчество и культуры.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "Открыть библиотеку", "hero.cta2": "Познакомиться с персонажами"});
+Object.assign(STR.zh, {"hero.title": "LUX COMICS 大图书馆", "hero.tagline": "一个面向读者、收藏者与极客的国际文学社团。", "hero.lede": "发现原创漫画、日漫、图像小说、插画故事和独家画集。一个想象力、创造力与多元文化交汇的地方。", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "探索图书馆", "hero.cta2": "认识角色"});
+Object.assign(STR.ja, {"hero.title": "LUX COMICS 大図書館", "hero.tagline": "読む人、集める人、そしてギークのための国際的な文学ソサエティ。", "hero.lede": "オリジナルコミック、マンガ、グラフィックノベル、イラストストーリー、限定アートブックに出会えます。想像力と創造性、そして文化が出会う場所です。", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "図書館を探検する", "hero.cta2": "キャラクターに会う"});
+Object.assign(STR.hi, {"hero.title": "LUX COMICS की महान लाइब्रेरी", "hero.tagline": "पाठकों, संग्राहकों और गीक्स के लिए एक अंतरराष्ट्रीय साहित्यिक सोसायटी।", "hero.lede": "मौलिक कॉमिक्स, मांगा, ग्राफ़िक नॉवेल, सचित्र कहानियाँ और विशेष आर्टबुक खोजें। एक ऐसी जगह जहाँ कल्पना, रचनात्मकता और संस्कृतियाँ मिलती हैं।", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "लाइब्रेरी देखें", "hero.cta2": "किरदारों से मिलें"});
+Object.assign(STR.bn, {"hero.title": "LUX COMICS-এর মহাগ্রন্থাগার", "hero.tagline": "পাঠক, সংগ্রাহক ও গিকদের জন্য একটি আন্তর্জাতিক সাহিত্য সমিতি।", "hero.lede": "মৌলিক কমিকস, মাঙ্গা, গ্রাফিক নভেল, সচিত্র গল্প আর এক্সক্লুসিভ আর্টবুক আবিষ্কার করুন। এমন এক জায়গা যেখানে কল্পনা, সৃজনশীলতা আর নানা সংস্কৃতি মিলে যায়।", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "গ্রন্থাগার ঘুরে দেখুন", "hero.cta2": "চরিত্রদের সঙ্গে পরিচিত হন"});
+Object.assign(STR.ar, {"hero.title": "مكتبة LUX COMICS الكبرى", "hero.tagline": "جمعية أدبية دولية للقرّاء والمقتنين وعشّاق ثقافة الجيك.", "hero.lede": "اكتشف قصصًا مصوّرة أصلية ومانغا وروايات مصوّرة وقصصًا مرسومة وكتب فنون حصرية. مكان تلتقي فيه المخيّلة والإبداع والثقافات.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "استكشف المكتبة", "hero.cta2": "تعرّف على الشخصيات"});
+Object.assign(STR.pnb, {"hero.title": "LUX COMICS دی وڈی لائبریری", "hero.tagline": "پڑھن والیاں، اکٹھا کرن والیاں تے گیکس لئی اک عالمی ادبی سوسائٹی۔", "hero.lede": "اصل کامکس، مانگا، گرافک ناول، تصویری کہانیاں تے خاص آرٹ بکس لبھو۔ اک اجیہی تھاں جتھے تخیل، تخلیق تے ثقافتاں اکٹھیاں ہوندیاں نیں۔", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "لائبریری ویکھو", "hero.cta2": "کرداراں نوں ملو"});
+Object.assign(STR.ro, {"hero.title": "MAREA BIBLIOTECĂ LUX COMICS", "hero.tagline": "O societate literară internațională pentru cei care citesc, colecționează și iubesc cultura geek.", "hero.lede": "Descoperă benzi desenate originale, manga, romane grafice, povești ilustrate și artbook-uri exclusive. Un loc unde imaginația, creativitatea și culturile se întâlnesc.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "Explorează biblioteca", "hero.cta2": "Cunoaște personajele"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -7388,6 +7403,12 @@ function makeHeaderLogoClickable(){
   if(!target || target.dataset.logoClickable) return;
   target.dataset.logoClickable = '1';
   target.style.cursor = 'pointer';
+  // v291: il logo ora è un link (si raggiunge anche con la tastiera); nella Home non ricarica la pagina: torna in cima
+  var logoLink = target.querySelector('a.lux-brand-link');
+  if(logoLink) logoLink.addEventListener('click', function(e){
+    var p = window.location.pathname;
+    if(/index\.html$/.test(p) || p === '/' || p.endsWith('/')){ e.preventDefault(); try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch(_e){ window.scrollTo(0, 0); } }
+  });
   target.addEventListener('click', function(){
     if(!/index\.html$/.test(window.location.pathname) && window.location.pathname !== '/' && !window.location.pathname.endsWith('/')){
       window.location.href = 'index.html';
@@ -34983,7 +35004,7 @@ function luxBlogShowList(){
   art.hidden = true; art.innerHTML = '';
   list.hidden = false;
   if(fl) fl.hidden = false;
-  document.title = t('blog.gazette') + ' — LUX COMICS & MEDUSA COMICS';
+  document.title = t('blog.gazette') + ' — LUX COMICS'; // v291
   luxCanon('blog.html'); // v288
   luxBlogMast();
   if(LUX_BLOG.rows === null){ list.innerHTML = '<p class="gz-note gz-wait">…</p>'; return; }
@@ -35098,7 +35119,7 @@ function luxBlogShowArticle(id, loaded, relang){
     luxBlogMast();
     art.innerHTML = '<nav class="gz-art-nav"><a href="blog.html" class="gz-back" data-gz-back>' + escapeHtml(t('blog.back')) + '</a></nav>' +
       '<p class="gz-note gz-empty">' + escapeHtml(t(LUX_BLOG.err === 'error' ? 'blog.error' : 'blog.notFound')) + '</p>';
-    document.title = t('blog.gazette') + ' — LUX COMICS & MEDUSA COMICS';
+    document.title = t('blog.gazette') + ' — LUX COMICS'; // v291
   luxCanon('blog.html'); // v288
     return;
   }

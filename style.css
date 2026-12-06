@@ -7813,3 +7813,50 @@ body.theme-light .lx-band-go{border-color:rgba(138,106,31,.3);}
 @media (prefers-reduced-motion: reduce){
   .lx-flame,.lx-cdl.is-new .lx-flame,.lx-cdl.is-new img{animation:none!important;}
 }
+
+/* =====================================================================
+   v291: IL NUOVO MARCHIO — LUX COMICS, THE LITERARY SOCIETY
+   Il logo orizzontale (lo stemma della House of Morningstar e la scritta) nell'intestazione e in fondo alla pagina;
+   la palette avorio e bordeaux; il motto nella Home. Il logo non si ricolora: sul tema scuro sta su un supporto avorio,
+   come un ex libris (il bordeaux sul nero non si leggerebbe).
+   ===================================================================== */
+:root{--lux-brand:#761f2e;--lux-ivory:#f5f0e5;--lux-ink:#241d19;--lux-gold:#a18549;--lux-green:#17392e;--wine:#761f2e;}
+body.theme-light{--void:#f5f0e5;--wine:#761f2e;--wine-deep:#5e1825;--parchment:#241d19;--line:rgba(118,31,46,0.18);--header-bg:rgba(245,240,229,0.94);}
+
+/* il logo: proporzioni sempre quelle vere (niente stiramenti), largo quanto c'è posto */
+header.topbar .brand.lux-brand{display:flex;align-items:center;gap:0;min-width:0;flex:0 1 auto;}
+.lux-brand-link{display:flex;align-items:center;min-width:0;border-radius:10px;text-decoration:none;-webkit-tap-highlight-color:transparent;}
+.lux-brand-link:focus-visible{outline:2px solid var(--lux-brand);outline-offset:4px;}
+body:not(.theme-light) .lux-brand-link:focus-visible{outline-color:#e3c273;}
+.lux-brand-logo{display:block;width:clamp(125px,42vw,200px);max-width:100%;height:auto;aspect-ratio:640 / 220;object-fit:contain;}
+/* tema scuro: il supporto avorio, con un filo d'oro antico */
+body:not(.theme-light) .lux-brand-logo{background:var(--lux-ivory);padding:3px 8px;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(161,133,73,.6);}
+
+/* computer, con la colonna a sinistra: il logo in cima, il meteo sotto la scritta, poi la riga e le voci */
+@media (min-width:1320px){
+  body.has-app-tabbar header.topbar{padding-top:22px;}
+  body.has-app-tabbar header.topbar .lux-brand-logo{width:192px;}
+  body.has-app-tabbar header.topbar .mt-badge{left:84px;top:96px;}
+  body.has-app-tabbar header.topbar::after{top:146px;}
+  body.has-app-tabbar .app-tabbar{padding-top:168px;
+    -webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent 150px,#000 168px);mask-image:linear-gradient(to bottom,transparent 0,transparent 150px,#000 168px);}
+}
+/* schermi bassi (portatili): il logo un poco più piccolo, così le voci partono dove partivano */
+@media (min-width:1320px) and (max-height:959px){
+  body.has-app-tabbar header.topbar{padding-top:14px;}
+  body.has-app-tabbar header.topbar .lux-brand-logo{width:172px;}
+  body.has-app-tabbar header.topbar .mt-badge{left:76px;top:80px;}
+  body.has-app-tabbar header.topbar::after{top:126px;}
+  body.has-app-tabbar .app-tabbar{padding-top:146px;
+    -webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent 128px,#000 146px);mask-image:linear-gradient(to bottom,transparent 0,transparent 128px,#000 146px);}
+}
+
+/* in fondo alla pagina */
+footer .fbrand.lux-fbrand{display:flex;justify-content:center;margin:0 auto 12px;font-size:0;letter-spacing:0;}
+footer .lux-fbrand .lux-brand-logo{width:min(240px,64vw);}
+body:not(.theme-light) footer .lux-fbrand .lux-brand-logo{padding:6px 12px;border-radius:12px;}
+
+/* la Home: il motto della Society, sotto il testo */
+.hero .hero-motto{margin:16px auto 0;font:600 12.5px/1.5 'Cinzel',Georgia,serif;letter-spacing:.24em;color:#d9bf7f;
+  text-shadow:0 1px 8px rgba(0,0,0,.8);text-wrap:balance;}
+body.has-app-tabbar .hero .hero-motto{margin:12px 0 0;font-size:11.5px;letter-spacing:.16em;}
