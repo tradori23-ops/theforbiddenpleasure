@@ -1415,6 +1415,21 @@ Object.assign(STR.bn, {"radio.direct": "শব্দ সরাসরি প্�
 Object.assign(STR.ar, {"radio.direct": "يصل الصوت مباشرة من كل محطة، من عنوانها الأصلي.", "radio.owner": "هل تدير محطة ولا تريد أن تظهر هنا؟ راسلنا.", "radio.homepage": "موقع المحطة", "radio.hideAll": "إخفاء عن الجميع", "radio.unhideAll": "إظهارها للجميع من جديد", "radio.hiddenTag": "مخفية عن الجميع", "radio.hideAsk": "لن تظهر «{radio}» بعد الآن في الراديو أو البحث أو الروابط لأي أحد. يمكنك إعادتها متى شئت.", "radio.hideDone": "تم إخفاء المحطة عن الجميع", "radio.unhideDone": "المحطة ظاهرة للجميع من جديد", "radio.hideErr": "تعذّر ذلك: يلزم ملف SQL الخاص بالإصدار 287 على Supabase، مع تسجيل الدخول بالحساب الذي يدير الموقع."});
 Object.assign(STR.pnb, {"radio.direct": "آواز سدھی ہر ریڈیو توں، اوہدے اصل پتے توں آندی اے۔", "radio.owner": "تسیں کوئی ریڈیو چلاندے او تے نہیں چاہندے کہ اوہ ایتھے وکھے؟ سانوں لکھو۔", "radio.homepage": "ریڈیو دی ویب سائٹ", "radio.hideAll": "سب توں لکاؤ", "radio.unhideAll": "فیر سب نوں وکھاؤ", "radio.hiddenTag": "سب توں لکیا ہویا", "radio.hideAsk": "«{radio}» ہُن کسے نوں وی ریڈیو، تلاش یا لنکاں وچ نہیں وکھے گا۔ تسیں جدوں چاہو اوہنوں واپس لیا سکدے او۔", "radio.hideDone": "ریڈیو سب توں لکا دتا گیا", "radio.unhideDone": "ریڈیو فیر سب نوں وکھ رہیا اے", "radio.hideErr": "نہیں ہو سکیا: Supabase تے ورژن 287 دی SQL فائل چاہیدی اے، سائٹ چلان والے اکاؤنٹ نال لاگ ان کر کے۔"});
 Object.assign(STR.ro, {"radio.direct": "Sunetul vine direct de la fiecare radio, de la adresa sa originală.", "radio.owner": "Administrezi un radio și nu vrei să apară aici? Scrie-ne.", "radio.homepage": "Site-ul radioului", "radio.hideAll": "Ascunde pentru toți", "radio.unhideAll": "Arată din nou tuturor", "radio.hiddenTag": "Ascuns pentru toți", "radio.hideAsk": "„{radio}” nu va mai apărea în Radio, în căutări sau în linkuri, pentru nimeni. Îl poți readuce oricând.", "radio.hideDone": "Radio ascuns pentru toți", "radio.unhideDone": "Radioul este din nou vizibil pentru toți", "radio.hideErr": "Nu a mers: e nevoie de fișierul SQL al versiunii 287 pe Supabase, cu contul care administrează site-ul."});
+// v288: il quiz «Quale personaggio sei?» (cq.) e il link «Tutti i fumetti» (seo.)
+Object.assign(STR.it, {"cq.title": "Quale personaggio sei?", "cq.intro": "Sette domande, quattro sigilli. Rispondi d’istinto: alla fine scopri chi ti somiglia di più tra Lucifer, Lilith, Lucifera e Lucio.", "cq.start": "Inizia", "cq.progress": "Domanda {n} di {tot}", "cq.back": "Indietro", "cq.close": "Chiudi", "cq.youAre": "Sei", "cq.readStories": "Leggi le sue storie", "cq.share": "Condividi il risultato", "cq.story": "Immagine per le storie", "cq.again": "Rifai il quiz", "cq.shareText": "Sono {name}, {role}. E tu quale personaggio sei?", "cq.from": "Chi ti ha mandato questo link è {name}, {role}. E tu?", "cq.fromBtn": "Scopri chi sei", "cq.copy": "Copia il link", "cq.copied": "Link copiato", "cq.saved": "Immagine salvata", "cq.bandTitle": "Quale personaggio sei?", "cq.bandSub": "Sette domande, quattro sigilli: scopri chi ti somiglia.", "cq.bandBtn": "Fai il quiz", "cq.storyIam": "Sono", "cq.storyAsk": "E tu chi sei?", "cq.shareTitle": "Il quiz di LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "Il quiz di LUX COMICS & MEDUSA COMICS: sette domande per scoprire quale dei quattro sigilli ti somiglia.", "cq.ogResult": "Sono {name}, {role}. E tu?", "seo.allComics": "Tutti i fumetti", "cq.q1": "È sabato sera. Dove ti trovi?", "cq.q1.a1": "In cima a una terrazza, con tutta la città ai miei piedi.", "cq.q1.a2": "Dove nessuno mi aspetta: ho cambiato programma all’ultimo momento.", "cq.q1.a3": "In un posto piccolo e caldo, con le poche persone che contano.", "cq.q1.a4": "In giro senza meta: qualcosa di bello succede sempre.", "cq.q2": "Qual è la tua tentazione più grande?", "cq.q2.a1": "Il potere: decidere come vanno le cose.", "cq.q2.a2": "La libertà: nessuna regola, nessun padrone.", "cq.q2.a3": "Un segreto condiviso con una sola persona.", "cq.q2.a4": "Le piccole cose: un dolce in più, un’ora in più a letto.", "cq.q3": "Qualcuno ti sfida davanti a tutti. Cosa fai?", "cq.q3.a1": "Rispondo con calma, e la stanza capisce chi comanda.", "cq.q3.a2": "Rido e me ne vado: le sue regole non valgono per me.", "cq.q3.a3": "Non dico niente. Ma non lo dimentico.", "cq.q3.a4": "Ci scherzo su: dopo cinque minuti siamo al bar insieme.", "cq.q4": "Scegli un oggetto da portare con te.", "cq.q4.a1": "Una corona, anche se nessuno la vede.", "cq.q4.a2": "Una chiave che apre qualsiasi porta.", "cq.q4.a3": "Una lettera mai spedita.", "cq.q4.a4": "Il telefono, con la playlist giusta.", "cq.q5": "Il tuo difetto più bello?", "cq.q5.a1": "L’orgoglio.", "cq.q5.a2": "Non sopportare le regole.", "cq.q5.a3": "La gelosia.", "cq.q5.a4": "La pigrizia.", "cq.q6": "Che cosa ti fa davvero arrabbiare?", "cq.q6.a1": "Quando qualcuno mi sottovaluta.", "cq.q6.a2": "Quando qualcuno decide al posto mio.", "cq.q6.a3": "Un tradimento, anche piccolo.", "cq.q6.a4": "Chi si prende troppo sul serio.", "cq.q7": "In una storia, dove staresti?", "cq.q7.a1": "Sul trono, alla fine di tutto.", "cq.q7.a2": "Fuori dalle pagine: la mia storia la scrivo io.", "cq.q7.a3": "Nell’ombra, dove si decide tutto davvero.", "cq.q7.a4": "Tra la gente, dove succedono le cose vere.", "cq.r.lucifer": "Pensi in grande e non hai paura di cadere: ogni sfida, per te, è un trono da conquistare. Hai il fascino di chi sa cosa vuole, e la luce per prenderselo.", "cq.r.lilith": "Le regole le scrivi tu, e le cambi quando vuoi. Nessuno decide al posto tuo: la tua libertà vale più di ogni promessa, e chi ti incontra non ti dimentica.", "cq.r.lucifera": "Hai la stessa fiamma dei grandi, ma la tieni per chi ami. La tua lealtà va fino in fondo e i tuoi silenzi dicono più di mille parole: il tuo mondo è piccolo, ed è per questo che è prezioso.", "cq.r.lucio": "Sei la persona più vicina a chi ti sta accanto: ridi, sbagli, ricominci. Le tue tentazioni sono piccole e vere, ed è proprio per questo che chiunque si riconosce in te."});
+Object.assign(STR.en, {"cq.title": "Which character are you?", "cq.intro": "Seven questions, four seals. Go with your gut: at the end you’ll find out who you’re most like — Lucifer, Lilith, Lucifera or Lucio.", "cq.start": "Start", "cq.progress": "Question {n} of {tot}", "cq.back": "Back", "cq.close": "Close", "cq.youAre": "You are", "cq.readStories": "Read their stories", "cq.share": "Share your result", "cq.story": "Image for stories", "cq.again": "Take the quiz again", "cq.shareText": "I’m {name}, {role}. Which character are you?", "cq.from": "The person who sent you this link is {name}, {role}. What about you?", "cq.fromBtn": "Find out who you are", "cq.copy": "Copy link", "cq.copied": "Link copied", "cq.saved": "Image saved", "cq.bandTitle": "Which character are you?", "cq.bandSub": "Seven questions, four seals: find out who you’re most like.", "cq.bandBtn": "Take the quiz", "cq.storyIam": "I am", "cq.storyAsk": "Who are you?", "cq.shareTitle": "The LUX COMICS & MEDUSA COMICS quiz", "cq.ogDesc": "The LUX COMICS & MEDUSA COMICS quiz: seven questions to find out which of the four seals you’re most like.", "cq.ogResult": "I’m {name}, {role}. What about you?", "seo.allComics": "All comics", "cq.q1": "It’s Saturday night. Where are you?", "cq.q1.a1": "On a rooftop terrace, with the whole city at my feet.", "cq.q1.a2": "Somewhere nobody expects me: I changed plans at the last minute.", "cq.q1.a3": "In a small, warm place, with the few people who matter.", "cq.q1.a4": "Wandering around: something good always happens.", "cq.q2": "What’s your greatest temptation?", "cq.q2.a1": "Power: deciding how things go.", "cq.q2.a2": "Freedom: no rules, no masters.", "cq.q2.a3": "A secret shared with just one person.", "cq.q2.a4": "The little things: one more dessert, one more hour in bed.", "cq.q3": "Someone challenges you in front of everyone. What do you do?", "cq.q3.a1": "I answer calmly, and the whole room understands who’s in charge.", "cq.q3.a2": "I laugh and walk away: their rules don’t apply to me.", "cq.q3.a3": "I say nothing. But I don’t forget.", "cq.q3.a4": "I make a joke of it: five minutes later we’re having a drink together.", "cq.q4": "Choose an object to carry with you.", "cq.q4.a1": "A crown, even if no one sees it.", "cq.q4.a2": "A key that opens any door.", "cq.q4.a3": "A letter never sent.", "cq.q4.a4": "My phone, with the right playlist.", "cq.q5": "Your most beautiful flaw?", "cq.q5.a1": "Pride.", "cq.q5.a2": "Not being able to stand rules.", "cq.q5.a3": "Jealousy.", "cq.q5.a4": "Laziness.", "cq.q6": "What really makes you angry?", "cq.q6.a1": "When someone underestimates me.", "cq.q6.a2": "When someone decides for me.", "cq.q6.a3": "A betrayal, even a small one.", "cq.q6.a4": "People who take themselves too seriously.", "cq.q7": "In a story, where would you be?", "cq.q7.a1": "On the throne, at the end of it all.", "cq.q7.a2": "Off the page: I write my own story.", "cq.q7.a3": "In the shadows, where everything is really decided.", "cq.q7.a4": "Among people, where the real things happen.", "cq.r.lucifer": "You think big and you’re not afraid to fall: every challenge is a throne to win. You have the charm of someone who knows what they want, and the light to take it.", "cq.r.lilith": "You write the rules, and you change them whenever you like. No one decides for you: your freedom is worth more than any promise, and no one who meets you forgets you.", "cq.r.lucifera": "You burn with the same flame as the great ones, but you keep it for the people you love. Your loyalty goes all the way, and your silences say more than a thousand words: your world is small, and that’s what makes it precious.", "cq.r.lucio": "You’re the closest person to the people around you: you laugh, you make mistakes, you start again. Your temptations are small and real, and that’s exactly why anyone can see themselves in you."});
+Object.assign(STR.es, {"cq.title": "¿Qué personaje eres?", "cq.intro": "Siete preguntas, cuatro sellos. Responde por instinto: al final descubrirás a quién te pareces más entre Lucifer, Lilith, Lucifera y Lucio.", "cq.start": "Empezar", "cq.progress": "Pregunta {n} de {tot}", "cq.back": "Atrás", "cq.close": "Cerrar", "cq.youAre": "Eres", "cq.readStories": "Lee sus historias", "cq.share": "Comparte tu resultado", "cq.story": "Imagen para historias", "cq.again": "Repite el quiz", "cq.shareText": "Soy {name}, {role}. ¿Y tú qué personaje eres?", "cq.from": "Quien te envió este enlace es {name}, {role}. ¿Y tú?", "cq.fromBtn": "Descubre quién eres", "cq.copy": "Copiar el enlace", "cq.copied": "Enlace copiado", "cq.saved": "Imagen guardada", "cq.bandTitle": "¿Qué personaje eres?", "cq.bandSub": "Siete preguntas, cuatro sellos: descubre a quién te pareces.", "cq.bandBtn": "Haz el quiz", "cq.storyIam": "Soy", "cq.storyAsk": "¿Y tú quién eres?", "cq.shareTitle": "El quiz de LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "El quiz de LUX COMICS & MEDUSA COMICS: siete preguntas para descubrir a cuál de los cuatro sellos te pareces.", "cq.ogResult": "Soy {name}, {role}. ¿Y tú?", "seo.allComics": "Todos los cómics", "cq.q1": "Es sábado por la noche. ¿Dónde estás?", "cq.q1.a1": "En lo alto de una terraza, con toda la ciudad a mis pies.", "cq.q1.a2": "Donde nadie me espera: cambié de planes en el último momento.", "cq.q1.a3": "En un lugar pequeño y cálido, con las pocas personas que importan.", "cq.q1.a4": "Dando vueltas sin rumbo: siempre pasa algo bonito.", "cq.q2": "¿Cuál es tu mayor tentación?", "cq.q2.a1": "El poder: decidir cómo van las cosas.", "cq.q2.a2": "La libertad: ni reglas ni amos.", "cq.q2.a3": "Un secreto compartido con una sola persona.", "cq.q2.a4": "Las pequeñas cosas: un postre más, una hora más en la cama.", "cq.q3": "Alguien te desafía delante de todo el mundo. ¿Qué haces?", "cq.q3.a1": "Respondo con calma, y toda la sala entiende quién manda.", "cq.q3.a2": "Me río y me voy: sus reglas no valen para mí.", "cq.q3.a3": "No digo nada. Pero no lo olvido.", "cq.q3.a4": "Le quito hierro: a los cinco minutos estamos en el bar.", "cq.q4": "Elige un objeto para llevar contigo.", "cq.q4.a1": "Una corona, aunque nadie la vea.", "cq.q4.a2": "Una llave que abre cualquier puerta.", "cq.q4.a3": "Una carta que nunca envié.", "cq.q4.a4": "El móvil, con la playlist adecuada.", "cq.q5": "¿Tu defecto más bonito?", "cq.q5.a1": "El orgullo.", "cq.q5.a2": "No soportar las reglas.", "cq.q5.a3": "Los celos.", "cq.q5.a4": "La pereza.", "cq.q6": "¿Qué te enfada de verdad?", "cq.q6.a1": "Que alguien me subestime.", "cq.q6.a2": "Que alguien decida por mí.", "cq.q6.a3": "Una traición, aunque sea pequeña.", "cq.q6.a4": "La gente que se toma demasiado en serio.", "cq.q7": "En una historia, ¿dónde estarías?", "cq.q7.a1": "En el trono, al final de todo.", "cq.q7.a2": "Fuera de las páginas: mi historia la escribo yo.", "cq.q7.a3": "En la sombra, donde de verdad se decide todo.", "cq.q7.a4": "Entre la gente, donde pasan las cosas de verdad.", "cq.r.lucifer": "Piensas en grande y no te da miedo caer: cada desafío es un trono por conquistar. Tienes el encanto de quien sabe lo que quiere, y la luz para tomarlo.", "cq.r.lilith": "Las reglas las escribes tú, y las cambias cuando quieres. Nadie decide por ti: tu libertad vale más que cualquier promesa, y quien te conoce no te olvida.", "cq.r.lucifera": "Ardes con la misma llama que los grandes, pero la guardas para quien amas. Tu lealtad llega hasta el final y tus silencios dicen más que mil palabras: tu mundo es pequeño, y por eso es valioso.", "cq.r.lucio": "Eres la persona más cercana a quien tienes al lado: ríes, te equivocas, vuelves a empezar. Tus tentaciones son pequeñas y verdaderas, y justo por eso cualquiera se reconoce en ti."});
+Object.assign(STR.fr, {"cq.title": "Quel personnage es-tu ?", "cq.intro": "Sept questions, quatre sceaux. Réponds à l’instinct : à la fin, tu découvriras à qui tu ressembles le plus entre Lucifer, Lilith, Lucifera et Lucio.", "cq.start": "Commencer", "cq.progress": "Question {n} sur {tot}", "cq.back": "Retour", "cq.close": "Fermer", "cq.youAre": "Tu es", "cq.readStories": "Lire ses histoires", "cq.share": "Partager ton résultat", "cq.story": "Image pour les stories", "cq.again": "Refaire le quiz", "cq.shareText": "Je suis {name}, {role}. Et toi, quel personnage es-tu ?", "cq.from": "La personne qui t’a envoyé ce lien est {name}, {role}. Et toi ?", "cq.fromBtn": "Découvre qui tu es", "cq.copy": "Copier le lien", "cq.copied": "Lien copié", "cq.saved": "Image enregistrée", "cq.bandTitle": "Quel personnage es-tu ?", "cq.bandSub": "Sept questions, quatre sceaux : découvre à qui tu ressembles.", "cq.bandBtn": "Faire le quiz", "cq.storyIam": "Je suis", "cq.storyAsk": "Et toi, qui es-tu ?", "cq.shareTitle": "Le quiz de LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "Le quiz de LUX COMICS & MEDUSA COMICS : sept questions pour découvrir auquel des quatre sceaux tu ressembles.", "cq.ogResult": "Je suis {name}, {role}. Et toi ?", "seo.allComics": "Toutes les BD", "cq.q1": "C’est samedi soir. Où es-tu ?", "cq.q1.a1": "En haut d’une terrasse, avec toute la ville à mes pieds.", "cq.q1.a2": "Là où personne ne m’attend : j’ai changé de programme au dernier moment.", "cq.q1.a3": "Dans un petit endroit chaleureux, avec les rares personnes qui comptent.", "cq.q1.a4": "Dehors, sans but : il se passe toujours quelque chose de beau.", "cq.q2": "Quelle est ta plus grande tentation ?", "cq.q2.a1": "Le pouvoir : décider de la marche des choses.", "cq.q2.a2": "La liberté : ni règles ni maîtres.", "cq.q2.a3": "Un secret partagé avec une seule personne.", "cq.q2.a4": "Les petites choses : un dessert de plus, une heure de plus au lit.", "cq.q3": "Quelqu’un te défie devant tout le monde. Que fais-tu ?", "cq.q3.a1": "Je réponds calmement, et toute la salle comprend qui commande.", "cq.q3.a2": "Je ris et je m’en vais : ces règles ne valent rien pour moi.", "cq.q3.a3": "Je ne dis rien. Mais je n’oublie pas.", "cq.q3.a4": "J’en plaisante : cinq minutes après, on boit un verre ensemble.", "cq.q4": "Choisis un objet à emporter avec toi.", "cq.q4.a1": "Une couronne, même si personne ne la voit.", "cq.q4.a2": "Une clé qui ouvre toutes les portes.", "cq.q4.a3": "Une lettre jamais envoyée.", "cq.q4.a4": "Mon téléphone, avec la bonne playlist.", "cq.q5": "Ton plus beau défaut ?", "cq.q5.a1": "L’orgueil.", "cq.q5.a2": "Ne pas supporter les règles.", "cq.q5.a3": "La jalousie.", "cq.q5.a4": "La paresse.", "cq.q6": "Qu’est-ce qui te met vraiment en colère ?", "cq.q6.a1": "Quand quelqu’un me sous-estime.", "cq.q6.a2": "Quand quelqu’un décide à ma place.", "cq.q6.a3": "Une trahison, même petite.", "cq.q6.a4": "Les gens qui se prennent trop au sérieux.", "cq.q7": "Dans une histoire, où serais-tu ?", "cq.q7.a1": "Sur le trône, à la fin de tout.", "cq.q7.a2": "Hors des pages : mon histoire, c’est moi qui l’écris.", "cq.q7.a3": "Dans l’ombre, là où tout se décide vraiment.", "cq.q7.a4": "Parmi les gens, là où se passent les vraies choses.", "cq.r.lucifer": "Tu vois grand et tu n’as pas peur de tomber : chaque défi est un trône à conquérir. Tu as le charme des personnes qui savent ce qu’elles veulent, et la lumière pour le prendre.", "cq.r.lilith": "Les règles, c’est toi qui les écris, et tu les changes quand tu veux. Personne ne décide à ta place : ta liberté vaut plus que toutes les promesses, et qui te rencontre ne t’oublie pas.", "cq.r.lucifera": "Tu brûles de la même flamme que les grands, mais tu la gardes pour les personnes que tu aimes. Ta loyauté va jusqu’au bout et tes silences en disent plus que mille mots : ton monde est petit, et c’est pour ça qu’il est précieux.", "cq.r.lucio": "Tu es la personne la plus proche de ton entourage : tu ris, tu te trompes, tu recommences. Tes tentations sont petites et vraies, et c’est justement pour ça que tout le monde se reconnaît en toi."});
+Object.assign(STR.de, {"cq.title": "Welche Figur bist du?", "cq.intro": "Sieben Fragen, vier Siegel. Antworte aus dem Bauch heraus: Am Ende erfährst du, wem du am ähnlichsten bist – Lucifer, Lilith, Lucifera oder Lucio.", "cq.start": "Los geht’s", "cq.progress": "Frage {n} von {tot}", "cq.back": "Zurück", "cq.close": "Schließen", "cq.youAre": "Du bist", "cq.readStories": "Zu den Geschichten", "cq.share": "Ergebnis teilen", "cq.story": "Bild für Storys", "cq.again": "Quiz wiederholen", "cq.shareText": "Ich bin {name}, {role}. Und welche Figur bist du?", "cq.from": "Wer dir diesen Link geschickt hat, ist {name}, {role}. Und du?", "cq.fromBtn": "Finde heraus, wer du bist", "cq.copy": "Link kopieren", "cq.copied": "Link kopiert", "cq.saved": "Bild gespeichert", "cq.bandTitle": "Welche Figur bist du?", "cq.bandSub": "Sieben Fragen, vier Siegel: Finde heraus, wem du ähnelst.", "cq.bandBtn": "Zum Quiz", "cq.storyIam": "Ich bin", "cq.storyAsk": "Und wer bist du?", "cq.shareTitle": "Das Quiz von LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "Das Quiz von LUX COMICS & MEDUSA COMICS: sieben Fragen, um herauszufinden, welchem der vier Siegel du ähnelst.", "cq.ogResult": "Ich bin {name}, {role}. Und du?", "seo.allComics": "Alle Comics", "cq.q1": "Es ist Samstagabend. Wo bist du?", "cq.q1.a1": "Oben auf einer Dachterrasse, die ganze Stadt zu meinen Füßen.", "cq.q1.a2": "Wo mich niemand erwartet: Ich habe im letzten Moment umgeplant.", "cq.q1.a3": "An einem kleinen, warmen Ort, mit den wenigen Menschen, die zählen.", "cq.q1.a4": "Unterwegs, ohne Ziel: Irgendwas Schönes passiert immer.", "cq.q2": "Was ist deine größte Versuchung?", "cq.q2.a1": "Macht: selbst bestimmen, wie die Dinge laufen.", "cq.q2.a2": "Freiheit: keine Regeln, keine Herren.", "cq.q2.a3": "Ein Geheimnis, das ich nur mit einem Menschen teile.", "cq.q2.a4": "Die kleinen Dinge: noch ein Dessert, noch eine Stunde im Bett.", "cq.q3": "Jemand fordert dich vor allen heraus. Was tust du?", "cq.q3.a1": "Ich antworte ruhig, und der ganze Raum weiß, wer hier das Sagen hat.", "cq.q3.a2": "Ich lache und gehe: Solche Regeln gelten nicht für mich.", "cq.q3.a3": "Ich sage nichts. Aber ich vergesse es nicht.", "cq.q3.a4": "Ich mache einen Witz daraus: Fünf Minuten später trinken wir zusammen was.", "cq.q4": "Wähle einen Gegenstand, den du mitnimmst.", "cq.q4.a1": "Eine Krone, auch wenn niemand sie sieht.", "cq.q4.a2": "Einen Schlüssel, der jede Tür öffnet.", "cq.q4.a3": "Einen Brief, der nie abgeschickt wurde.", "cq.q4.a4": "Mein Handy, mit der richtigen Playlist.", "cq.q5": "Deine schönste Schwäche?", "cq.q5.a1": "Stolz.", "cq.q5.a2": "Regeln nicht ertragen zu können.", "cq.q5.a3": "Eifersucht.", "cq.q5.a4": "Faulheit.", "cq.q6": "Was macht dich wirklich wütend?", "cq.q6.a1": "Wenn mich jemand unterschätzt.", "cq.q6.a2": "Wenn jemand über meinen Kopf hinweg entscheidet.", "cq.q6.a3": "Ein Verrat, auch ein kleiner.", "cq.q6.a4": "Leute, die sich zu ernst nehmen.", "cq.q7": "Wo wärst du in einer Geschichte?", "cq.q7.a1": "Auf dem Thron, am Ende von allem.", "cq.q7.a2": "Außerhalb der Seiten: Meine Geschichte schreibe ich selbst.", "cq.q7.a3": "Im Schatten, wo wirklich alles entschieden wird.", "cq.q7.a4": "Mitten unter den Leuten, wo die echten Dinge passieren.", "cq.r.lucifer": "Du denkst groß und hast keine Angst zu fallen: Jede Herausforderung ist ein Thron, den es zu erobern gilt. Du hast den Charme von Menschen, die wissen, was sie wollen – und das Licht, es sich zu nehmen.", "cq.r.lilith": "Die Regeln schreibst du, und du änderst sie, wann du willst. Niemand entscheidet für dich: Deine Freiheit ist mehr wert als jedes Versprechen, und wer dir begegnet, vergisst dich nicht.", "cq.r.lucifera": "Du brennst mit derselben Flamme wie die Großen, aber du bewahrst sie für die Menschen, die du liebst. Deine Loyalität geht bis zum Ende, und dein Schweigen sagt mehr als tausend Worte: Deine Welt ist klein, und genau deshalb kostbar.", "cq.r.lucio": "Du bist den Menschen um dich herum am nächsten: Du lachst, machst Fehler, fängst neu an. Deine Versuchungen sind klein und echt, und genau deshalb erkennen sich alle in dir wieder."});
+Object.assign(STR.pt, {"cq.title": "Que personagem é você?", "cq.intro": "Sete perguntas, quatro selos. Responda por instinto: no fim, você descobre com quem mais se parece entre Lucifer, Lilith, Lucifera e Lucio.", "cq.start": "Começar", "cq.progress": "Pergunta {n} de {tot}", "cq.back": "Voltar", "cq.close": "Fechar", "cq.youAre": "Você é", "cq.readStories": "Leia as histórias", "cq.share": "Compartilhe seu resultado", "cq.story": "Imagem para os stories", "cq.again": "Refazer o quiz", "cq.shareText": "Eu sou {name}, {role}. E você, que personagem é?", "cq.from": "Quem te mandou este link é {name}, {role}. E você?", "cq.fromBtn": "Descubra quem você é", "cq.copy": "Copiar o link", "cq.copied": "Link copiado", "cq.saved": "Imagem salva", "cq.bandTitle": "Que personagem é você?", "cq.bandSub": "Sete perguntas, quatro selos: descubra com quem você se parece.", "cq.bandBtn": "Fazer o quiz", "cq.storyIam": "Eu sou", "cq.storyAsk": "E você, quem é?", "cq.shareTitle": "O quiz da LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "O quiz da LUX COMICS & MEDUSA COMICS: sete perguntas para descobrir com qual dos quatro selos você se parece.", "cq.ogResult": "Eu sou {name}, {role}. E você?", "seo.allComics": "Todos os quadrinhos", "cq.q1": "É sábado à noite. Onde você está?", "cq.q1.a1": "No alto de um terraço, com a cidade inteira aos meus pés.", "cq.q1.a2": "Onde ninguém me espera: mudei de planos na última hora.", "cq.q1.a3": "Num lugar pequeno e aconchegante, com as poucas pessoas que importam.", "cq.q1.a4": "Andando por aí, sem destino: sempre acontece algo bom.", "cq.q2": "Qual é a sua maior tentação?", "cq.q2.a1": "O poder: decidir como as coisas vão ser.", "cq.q2.a2": "A liberdade: nenhuma regra, nenhum dono.", "cq.q2.a3": "Um segredo dividido com uma só pessoa.", "cq.q2.a4": "As pequenas coisas: mais uma sobremesa, mais uma hora na cama.", "cq.q3": "Alguém te desafia na frente de todo mundo. O que você faz?", "cq.q3.a1": "Respondo com calma, e a sala inteira entende quem manda.", "cq.q3.a2": "Dou risada e vou embora: essas regras não valem para mim.", "cq.q3.a3": "Não digo nada. Mas não esqueço.", "cq.q3.a4": "Levo na brincadeira: cinco minutos depois já estamos tomando algo.", "cq.q4": "Escolha um objeto para levar com você.", "cq.q4.a1": "Uma coroa, mesmo que ninguém a veja.", "cq.q4.a2": "Uma chave que abre qualquer porta.", "cq.q4.a3": "Uma carta nunca enviada.", "cq.q4.a4": "O celular, com a playlist certa.", "cq.q5": "Seu defeito mais bonito?", "cq.q5.a1": "O orgulho.", "cq.q5.a2": "Não suportar regras.", "cq.q5.a3": "O ciúme.", "cq.q5.a4": "A preguiça.", "cq.q6": "O que te deixa com raiva de verdade?", "cq.q6.a1": "Quando alguém me subestima.", "cq.q6.a2": "Quando alguém decide por mim.", "cq.q6.a3": "Uma traição, mesmo pequena.", "cq.q6.a4": "Gente que se leva a sério demais.", "cq.q7": "Numa história, onde você estaria?", "cq.q7.a1": "No trono, no fim de tudo.", "cq.q7.a2": "Fora das páginas: a minha história quem escreve sou eu.", "cq.q7.a3": "Na sombra, onde tudo se decide de verdade.", "cq.q7.a4": "No meio das pessoas, onde as coisas de verdade acontecem.", "cq.r.lucifer": "Você pensa grande e não tem medo de cair: cada desafio é um trono a conquistar. Tem o charme de quem sabe o que quer, e a luz para conquistar isso.", "cq.r.lilith": "As regras quem escreve é você, e você muda quando quiser. Ninguém decide por você: sua liberdade vale mais que qualquer promessa, e quem te conhece não te esquece.", "cq.r.lucifera": "Você arde com a mesma chama dos grandes, mas guarda essa chama para quem ama. Sua lealdade vai até o fim e seus silêncios dizem mais que mil palavras: seu mundo é pequeno, e é por isso que ele é precioso.", "cq.r.lucio": "Você é a pessoa mais próxima de quem está ao seu lado: ri, erra, recomeça. Suas tentações são pequenas e verdadeiras, e é justamente por isso que qualquer pessoa se reconhece em você."});
+Object.assign(STR.ru, {"cq.title": "Какой ты персонаж?", "cq.intro": "Семь вопросов, четыре печати. Отвечай не раздумывая: в конце узнаешь, кто тебе ближе всего — Lucifer, Lilith, Lucifera или Lucio.", "cq.start": "Начать", "cq.progress": "Вопрос {n} из {tot}", "cq.back": "Назад", "cq.close": "Закрыть", "cq.youAre": "Твой персонаж", "cq.readStories": "Читать истории", "cq.share": "Поделиться результатом", "cq.story": "Картинка для историй", "cq.again": "Пройти ещё раз", "cq.shareText": "Мой персонаж — {name}, {role}. А какой персонаж ты?", "cq.from": "Тебе прислали результат: {name}, {role}. А какой персонаж ты?", "cq.fromBtn": "Узнать, кто ты", "cq.copy": "Копировать ссылку", "cq.copied": "Ссылка скопирована", "cq.saved": "Картинка сохранена", "cq.bandTitle": "Какой ты персонаж?", "cq.bandSub": "Семь вопросов, четыре печати: узнай, кто тебе ближе.", "cq.bandBtn": "Пройти тест", "cq.storyIam": "Мой персонаж", "cq.storyAsk": "А кто ты?", "cq.shareTitle": "Тест LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "Тест LUX COMICS & MEDUSA COMICS: семь вопросов, чтобы узнать, какая из четырёх печатей тебе ближе.", "cq.ogResult": "Мой персонаж — {name}, {role}. А твой?", "seo.allComics": "Все комиксы", "cq.q1": "Суббота, вечер. Где ты?", "cq.q1.a1": "На крыше-террасе, и весь город у моих ног.", "cq.q1.a2": "Там, где меня никто не ждёт: планы поменялись в последний момент.", "cq.q1.a3": "В маленьком тёплом месте, с теми немногими, кто важен.", "cq.q1.a4": "Брожу без цели: что-то хорошее всегда случается.", "cq.q2": "Какое у тебя самое сильное искушение?", "cq.q2.a1": "Власть: решать, как всё будет.", "cq.q2.a2": "Свобода: никаких правил, никаких хозяев.", "cq.q2.a3": "Тайна, которую знает только один человек.", "cq.q2.a4": "Мелочи: ещё один десерт, ещё час в постели.", "cq.q3": "Кто-то бросает тебе вызов при всех. Что ты делаешь?", "cq.q3.a1": "Отвечаю спокойно — и весь зал понимает, кто здесь главный.", "cq.q3.a2": "Смеюсь и ухожу: эти правила не для меня.", "cq.q3.a3": "Молчу. Но не забываю.", "cq.q3.a4": "Отшучиваюсь: через пять минут мы уже вместе в баре.", "cq.q4": "Выбери вещь, которую возьмёшь с собой.", "cq.q4.a1": "Корону, даже если её никто не видит.", "cq.q4.a2": "Ключ, который открывает любую дверь.", "cq.q4.a3": "Письмо, которое так и не отправлено.", "cq.q4.a4": "Телефон с правильным плейлистом.", "cq.q5": "Твой самый красивый недостаток?", "cq.q5.a1": "Гордость.", "cq.q5.a2": "Неприязнь к правилам.", "cq.q5.a3": "Ревность.", "cq.q5.a4": "Лень.", "cq.q6": "Что тебя по-настоящему злит?", "cq.q6.a1": "Когда меня недооценивают.", "cq.q6.a2": "Когда кто-то решает за меня.", "cq.q6.a3": "Предательство, даже маленькое.", "cq.q6.a4": "Те, кто слишком серьёзно к себе относится.", "cq.q7": "Твоё место в истории?", "cq.q7.a1": "На троне, в самом конце.", "cq.q7.a2": "За пределами страниц: свою историю пишу только я.", "cq.q7.a3": "В тени, где на самом деле всё решается.", "cq.q7.a4": "Среди людей, где происходит настоящее.", "cq.r.lucifer": "Ты мыслишь масштабно и не боишься падения: каждый вызов — это трон, который нужно завоевать. В тебе есть обаяние человека, который знает, чего хочет, и свет, чтобы это взять.", "cq.r.lilith": "Правила пишешь ты — и меняешь их, когда захочешь. Никто не решает за тебя: твоя свобода дороже любых обещаний, и тебя невозможно забыть.", "cq.r.lucifera": "В тебе горит то же пламя, что и в великих, но ты бережёшь его для тех, кого любишь. Твоя верность — до конца, а твоё молчание говорит больше тысячи слов: твой мир невелик, и поэтому он так дорог.", "cq.r.lucio": "Ты ближе всех к тем, кто рядом: смеёшься, ошибаешься, начинаешь заново. Твои искушения маленькие и настоящие — и именно поэтому в тебе узнают себя все."});
+Object.assign(STR.zh, {"cq.title": "你是哪个角色？", "cq.intro": "七个问题，四枚印记。凭直觉作答：最后你会知道，Lucifer、Lilith、Lucifera 和 Lucio 中谁最像你。", "cq.start": "开始", "cq.progress": "第 {n} 题，共 {tot} 题", "cq.back": "上一步", "cq.close": "关闭", "cq.youAre": "你是", "cq.readStories": "阅读相关故事", "cq.share": "分享结果", "cq.story": "生成故事图片", "cq.again": "再测一次", "cq.shareText": "我是 {name}，{role}。你是哪个角色？", "cq.from": "发给你这个链接的人是 {name}，{role}。那你呢？", "cq.fromBtn": "测测你是谁", "cq.copy": "复制链接", "cq.copied": "链接已复制", "cq.saved": "图片已保存", "cq.bandTitle": "你是哪个角色？", "cq.bandSub": "七个问题，四枚印记：看看谁最像你。", "cq.bandBtn": "开始测试", "cq.storyIam": "我是", "cq.storyAsk": "你是谁？", "cq.shareTitle": "LUX COMICS & MEDUSA COMICS 测试", "cq.ogDesc": "LUX COMICS & MEDUSA COMICS 测试：七个问题，看看四枚印记中谁最像你。", "cq.ogResult": "我是 {name}，{role}。那你呢？", "seo.allComics": "全部漫画", "cq.q1": "周六晚上，你在哪里？", "cq.q1.a1": "在高高的露台上，整座城市尽在脚下。", "cq.q1.a2": "在没人等我的地方：我在最后一刻改了计划。", "cq.q1.a3": "在一个温暖的小地方，和少数重要的人在一起。", "cq.q1.a4": "随便逛逛：总会有好事发生。", "cq.q2": "你最大的诱惑是什么？", "cq.q2.a1": "权力：由我决定事情的走向。", "cq.q2.a2": "自由：没有规则，没有主人。", "cq.q2.a3": "一个只和一个人分享的秘密。", "cq.q2.a4": "小小的享受：多一份甜点，多睡一小时。", "cq.q3": "有人当众向你挑衅，你会怎么做？", "cq.q3.a1": "平静地回应，全场都明白谁说了算。", "cq.q3.a2": "笑一笑就走：那些规则对我无效。", "cq.q3.a3": "一言不发。但我不会忘记。", "cq.q3.a4": "开个玩笑化解：五分钟后我们已经一起在喝东西了。", "cq.q4": "选一件随身带的东西。", "cq.q4.a1": "一顶王冠，即使没人看得见。", "cq.q4.a2": "一把能打开任何门的钥匙。", "cq.q4.a3": "一封从未寄出的信。", "cq.q4.a4": "手机，配上合适的歌单。", "cq.q5": "你最美的缺点是？", "cq.q5.a1": "骄傲。", "cq.q5.a2": "受不了规则。", "cq.q5.a3": "嫉妒。", "cq.q5.a4": "懒惰。", "cq.q6": "什么事会让你真正生气？", "cq.q6.a1": "被人低估。", "cq.q6.a2": "有人替我做决定。", "cq.q6.a3": "背叛，哪怕很小。", "cq.q6.a4": "太把自己当回事的人。", "cq.q7": "在一个故事里，你会在哪里？", "cq.q7.a1": "在王座上，在一切的终点。", "cq.q7.a2": "在书页之外：我的故事由我来写。", "cq.q7.a3": "在阴影里，真正做决定的地方。", "cq.q7.a4": "在人群中，真实发生的地方。", "cq.r.lucifer": "你心怀远大，不怕跌落：每一次挑战，都是一座等你征服的王座。你拥有那种清楚自己想要什么的魅力，也有将它握在手中的光芒。", "cq.r.lilith": "规则由你来写，也由你随时改写。没人能替你做决定：你的自由胜过任何承诺，遇见你的人都忘不了你。", "cq.r.lucifera": "你燃烧着与伟大者相同的火焰，却只为所爱之人保留。你的忠诚坚持到底，你的沉默胜过千言万语：你的世界不大，正因如此才珍贵。", "cq.r.lucio": "你是身边人最亲近的那个人：你会笑，会犯错，也会重新开始。你的诱惑小而真实，正因如此，每个人都能在你身上看到自己。"});
+Object.assign(STR.ja, {"cq.title": "あなたはどのキャラクター？", "cq.intro": "7つの質問、4つの紋章。直感で答えてください。最後に、Lucifer、Lilith、Lucifera、Lucioの中で誰にいちばん近いかがわかります。", "cq.start": "はじめる", "cq.progress": "質問 {n} / {tot}", "cq.back": "戻る", "cq.close": "閉じる", "cq.youAre": "あなたは", "cq.readStories": "物語を読む", "cq.share": "結果をシェア", "cq.story": "ストーリー用の画像", "cq.again": "もう一度", "cq.shareText": "私は{name}、{role}。あなたはどのキャラクター？", "cq.from": "このリンクを送った人は{name}、{role}でした。あなたは？", "cq.fromBtn": "診断してみる", "cq.copy": "リンクをコピー", "cq.copied": "リンクをコピーしました", "cq.saved": "画像を保存しました", "cq.bandTitle": "あなたはどのキャラクター？", "cq.bandSub": "7つの質問、4つの紋章。あなたに近いのは誰？", "cq.bandBtn": "診断する", "cq.storyIam": "私は", "cq.storyAsk": "あなたは誰？", "cq.shareTitle": "LUX COMICS & MEDUSA COMICSの診断", "cq.ogDesc": "LUX COMICS & MEDUSA COMICSの診断：7つの質問で、4つの紋章のうち誰があなたに近いかがわかります。", "cq.ogResult": "私は{name}、{role}。あなたは？", "seo.allComics": "すべてのコミック", "cq.q1": "土曜の夜。あなたはどこにいる？", "cq.q1.a1": "高いテラスの上。街じゅうが足もとに広がっている。", "cq.q1.a2": "誰も待っていない場所。直前で予定を変えた。", "cq.q1.a3": "小さくて温かい場所で、大切な数人と。", "cq.q1.a4": "あてもなく街をぶらぶら。何かいいことが必ず起きる。", "cq.q2": "あなたのいちばんの誘惑は？", "cq.q2.a1": "権力。物事の行方を自分で決めること。", "cq.q2.a2": "自由。ルールも主人もいらない。", "cq.q2.a3": "たったひとりと分け合う秘密。", "cq.q2.a4": "小さな幸せ。デザートをもうひとつ、ベッドでもう1時間。", "cq.q3": "みんなの前で誰かに挑発されたら？", "cq.q3.a1": "落ち着いて言い返す。誰が主導権を握っているか、全員が悟る。", "cq.q3.a2": "笑って立ち去る。そんなルールは私には関係ない。", "cq.q3.a3": "何も言わない。でも、忘れない。", "cq.q3.a4": "冗談にしてしまう。5分後には一緒に飲んでいる。", "cq.q4": "持ち歩くものをひとつ選んで。", "cq.q4.a1": "王冠。たとえ誰にも見えなくても。", "cq.q4.a2": "どんな扉も開ける鍵。", "cq.q4.a3": "出さずにいる手紙。", "cq.q4.a4": "スマホと、ぴったりのプレイリスト。", "cq.q5": "あなたのいちばん美しい欠点は？", "cq.q5.a1": "プライド。", "cq.q5.a2": "ルールに耐えられないこと。", "cq.q5.a3": "嫉妬。", "cq.q5.a4": "怠けぐせ。", "cq.q6": "本気で腹が立つのはどんなとき？", "cq.q6.a1": "見くびられたとき。", "cq.q6.a2": "誰かに勝手に決められたとき。", "cq.q6.a3": "裏切り。たとえ小さくても。", "cq.q6.a4": "自分を深刻に考えすぎる人。", "cq.q7": "物語の中で、あなたの居場所は？", "cq.q7.a1": "玉座の上、すべての終わりに。", "cq.q7.a2": "ページの外。自分の物語は自分で書く。", "cq.q7.a3": "影の中。本当に物事が決まる場所。", "cq.q7.a4": "人々のあいだ。本物の出来事が起きる場所。", "cq.r.lucifer": "大きく考え、落ちることを恐れない。どんな挑戦も、手に入れるべき玉座。望むものを知る人の魅力と、それをつかむ光を持っている。", "cq.r.lilith": "ルールを書くのはあなた。変えたいときに変える。あなたの代わりに決められる人はいない。あなたの自由はどんな約束よりも重く、出会った人はあなたを忘れない。", "cq.r.lucifera": "偉大な者たちと同じ炎を宿しながら、それを愛する人のためにとっておく。あなたの忠誠は最後まで続き、その沈黙は千の言葉よりも雄弁。あなたの世界は小さいけれど、だからこそかけがえがない。", "cq.r.lucio": "身近な人にいちばん寄り添う人。笑って、間違えて、またやり直す。あなたの誘惑は小さくて本物で、だからこそ誰もがあなたに自分を重ねる。"});
+Object.assign(STR.hi, {"cq.title": "आप कौन-सा किरदार हैं?", "cq.intro": "सात सवाल, चार मुहरें। दिल से जवाब दीजिए: आख़िर में पता चलेगा कि Lucifer, Lilith, Lucifera और Lucio में से कौन आपके सबसे क़रीब है।", "cq.start": "शुरू करें", "cq.progress": "सवाल {n} / {tot}", "cq.back": "पीछे", "cq.close": "बंद करें", "cq.youAre": "आपका किरदार", "cq.readStories": "कहानियाँ पढ़ें", "cq.share": "नतीजा शेयर करें", "cq.story": "स्टोरी के लिए तस्वीर", "cq.again": "क्विज़ फिर से करें", "cq.shareText": "मेरा किरदार: {name}, {role}। आप कौन-सा किरदार हैं?", "cq.from": "इस लिंक में एक नतीजा है: {name}, {role}। और आप?", "cq.fromBtn": "जानिए आप कौन हैं", "cq.copy": "लिंक कॉपी करें", "cq.copied": "लिंक कॉपी हो गया", "cq.saved": "तस्वीर सेव हो गई", "cq.bandTitle": "आप कौन-सा किरदार हैं?", "cq.bandSub": "सात सवाल, चार मुहरें: जानिए कौन आपके सबसे क़रीब है।", "cq.bandBtn": "क्विज़ खेलें", "cq.storyIam": "मेरा किरदार", "cq.storyAsk": "और आपका किरदार?", "cq.shareTitle": "LUX COMICS & MEDUSA COMICS की क्विज़", "cq.ogDesc": "LUX COMICS & MEDUSA COMICS की क्विज़: सात सवाल, और पता चलेगा कि चार मुहरों में से कौन आपके सबसे क़रीब है।", "cq.ogResult": "मेरा किरदार: {name}, {role}। और आपका?", "seo.allComics": "सभी कॉमिक्स", "cq.q1": "शनिवार की रात है। आप कहाँ हैं?", "cq.q1.a1": "एक ऊँची छत पर, पूरा शहर मेरे क़दमों में।", "cq.q1.a2": "वहाँ, जहाँ कोई मेरा इंतज़ार नहीं कर रहा: आख़िरी पल में प्लान बदल दिया।", "cq.q1.a3": "एक छोटी, गर्मजोशी भरी जगह पर, उन चंद लोगों के साथ जो मायने रखते हैं।", "cq.q1.a4": "बेमक़सद घूमना: कुछ अच्छा तो होता ही है।", "cq.q2": "आपका सबसे बड़ा प्रलोभन क्या है?", "cq.q2.a1": "ताक़त: तय करना कि चीज़ें कैसे चलेंगी।", "cq.q2.a2": "आज़ादी: न कोई नियम, न कोई मालिक।", "cq.q2.a3": "एक राज़, जो सिर्फ़ एक इंसान के साथ बाँटा हो।", "cq.q2.a4": "छोटी-छोटी चीज़ें: एक मिठाई और, बिस्तर में एक घंटा और।", "cq.q3": "अगर कोई सबके सामने आपको चुनौती दे, तो आपका जवाब?", "cq.q3.a1": "शांति से जवाब, और पूरे कमरे को समझ आ जाता है कि कमान किसके हाथ में है।", "cq.q3.a2": "हँसकर चल देना: वे नियम मुझ पर लागू नहीं होते।", "cq.q3.a3": "कुछ न कहना। पर भूलना भी नहीं।", "cq.q3.a4": "मज़ाक में टाल देना: पाँच मिनट बाद हम साथ बैठकर कुछ पी रहे होते हैं।", "cq.q4": "अपने साथ रखने के लिए एक चीज़ चुनिए।", "cq.q4.a1": "एक ताज, भले ही उसे कोई न देखे।", "cq.q4.a2": "एक चाबी, जो हर दरवाज़ा खोल दे।", "cq.q4.a3": "एक ख़त, जो कभी भेजा नहीं गया।", "cq.q4.a4": "फ़ोन, सही प्लेलिस्ट के साथ।", "cq.q5": "आपकी सबसे ख़ूबसूरत कमी?", "cq.q5.a1": "गर्व।", "cq.q5.a2": "नियमों से चिढ़।", "cq.q5.a3": "जलन।", "cq.q5.a4": "आलस।", "cq.q6": "आपको सच में किस बात पर ग़ुस्सा आता है?", "cq.q6.a1": "जब कोई मुझे कम आँके।", "cq.q6.a2": "जब कोई मेरी जगह फ़ैसला ले।", "cq.q6.a3": "धोखा, चाहे छोटा ही क्यों न हो।", "cq.q6.a4": "वे लोग जो ख़ुद को बहुत गंभीरता से लेते हैं।", "cq.q7": "किसी कहानी में आपकी जगह कहाँ होगी?", "cq.q7.a1": "सिंहासन पर, सबके अंत में।", "cq.q7.a2": "पन्नों से बाहर: अपनी कहानी लिखना मेरे हाथ में है।", "cq.q7.a3": "परछाईं में, जहाँ असल में सब तय होता है।", "cq.q7.a4": "लोगों के बीच, जहाँ सच्ची चीज़ें होती हैं।", "cq.r.lucifer": "आपकी सोच बड़ी है और गिरने का डर आपको रोक नहीं पाता: हर चुनौती आपके लिए जीतने लायक़ एक सिंहासन है। आपमें उस इंसान का आकर्षण है जो जानता है कि उसे क्या चाहिए, और उसे पाने की रोशनी भी।", "cq.r.lilith": "नियम आपकी क़लम से लिखे जाते हैं, और बदलते भी आपकी मर्ज़ी से हैं। आपकी जगह कोई फ़ैसला नहीं ले सकता: आपकी आज़ादी हर वादे से ज़्यादा क़ीमती है, और आपको भुलाना नामुमकिन है।", "cq.r.lucifera": "आपके भीतर वही आग है जो महान लोगों में होती है, पर वह सिर्फ़ आपके अपनों के लिए है। आपकी वफ़ादारी आख़िर तक साथ निभाती है और आपकी ख़ामोशी हज़ार शब्दों से ज़्यादा कहती है: आपकी दुनिया छोटी है, और इसीलिए अनमोल है।", "cq.r.lucio": "आप अपने आसपास के लोगों के सबसे क़रीब हैं: हँसी, ग़लतियाँ, फिर नई शुरुआत। आपके प्रलोभन छोटे और सच्चे हैं, और ठीक इसी वजह से सब आपमें अपनी झलक देखते हैं।"});
+Object.assign(STR.bn, {"cq.title": "আপনি কোন চরিত্র?", "cq.intro": "সাতটি প্রশ্ন, চারটি সিলমোহর। মন থেকে উত্তর দিন: শেষে জানবেন Lucifer, Lilith, Lucifera আর Lucio-র মধ্যে কে আপনার সবচেয়ে কাছের।", "cq.start": "শুরু করুন", "cq.progress": "প্রশ্ন {n} / {tot}", "cq.back": "পেছনে", "cq.close": "বন্ধ করুন", "cq.youAre": "আপনার চরিত্র", "cq.readStories": "গল্পগুলো পড়ুন", "cq.share": "ফলাফল শেয়ার করুন", "cq.story": "স্টোরির জন্য ছবি", "cq.again": "আবার কুইজ দিন", "cq.shareText": "আমার চরিত্র {name}, {role}। আপনি কোন চরিত্র?", "cq.from": "যিনি আপনাকে এই লিংক পাঠিয়েছেন, তাঁর চরিত্র {name}, {role}। আর আপনার?", "cq.fromBtn": "জেনে নিন আপনি কে", "cq.copy": "লিংক কপি করুন", "cq.copied": "লিংক কপি হয়েছে", "cq.saved": "ছবি সেভ হয়েছে", "cq.bandTitle": "আপনি কোন চরিত্র?", "cq.bandSub": "সাতটি প্রশ্ন, চারটি সিলমোহর: দেখুন কে আপনার সবচেয়ে কাছের।", "cq.bandBtn": "কুইজ দিন", "cq.storyIam": "আমার চরিত্র", "cq.storyAsk": "আর আপনি কে?", "cq.shareTitle": "LUX COMICS & MEDUSA COMICS-এর কুইজ", "cq.ogDesc": "LUX COMICS & MEDUSA COMICS-এর কুইজ: সাতটি প্রশ্নে জেনে নিন চারটি সিলমোহরের মধ্যে কে আপনার সবচেয়ে কাছের।", "cq.ogResult": "আমার চরিত্র {name}, {role}। আর আপনার?", "seo.allComics": "সব কমিকস", "cq.q1": "শনিবার রাত। আপনি কোথায়?", "cq.q1.a1": "উঁচু এক ছাদের বারান্দায়, পুরো শহর আমার পায়ের নিচে।", "cq.q1.a2": "যেখানে কেউ আমার অপেক্ষায় নেই: শেষ মুহূর্তে প্ল্যান বদলেছি।", "cq.q1.a3": "ছোট্ট এক উষ্ণ জায়গায়, অল্প কয়েকজন আপন মানুষের সঙ্গে।", "cq.q1.a4": "উদ্দেশ্যহীন ঘুরে বেড়াচ্ছি: ভালো কিছু ঘটেই যায়।", "cq.q2": "আপনার সবচেয়ে বড় প্রলোভন কী?", "cq.q2.a1": "ক্ষমতা: সবকিছু কীভাবে চলবে, তা ঠিক করা।", "cq.q2.a2": "স্বাধীনতা: কোনো নিয়ম নেই, কোনো প্রভু নেই।", "cq.q2.a3": "শুধু একজনের সঙ্গে ভাগ করা একটি গোপন কথা।", "cq.q2.a4": "ছোট ছোট আনন্দ: আরেকটা মিষ্টি, বিছানায় আরও এক ঘণ্টা।", "cq.q3": "কেউ সবার সামনে আপনাকে চ্যালেঞ্জ করল। আপনি কী করবেন?", "cq.q3.a1": "শান্তভাবে জবাব দিই, আর পুরো ঘর বুঝে যায় কে নেতৃত্বে।", "cq.q3.a2": "হেসে চলে যাই: ওসব নিয়ম আমার জন্য নয়।", "cq.q3.a3": "কিছুই বলি না। কিন্তু ভুলিও না।", "cq.q3.a4": "ঠাট্টায় উড়িয়ে দিই: পাঁচ মিনিট পর আমরা একসঙ্গে আড্ডা দিচ্ছি।", "cq.q4": "সঙ্গে নেওয়ার জন্য একটি জিনিস বেছে নিন।", "cq.q4.a1": "একটি মুকুট, কেউ না দেখলেও।", "cq.q4.a2": "এমন একটি চাবি, যা যেকোনো দরজা খোলে।", "cq.q4.a3": "কখনো না-পাঠানো একটি চিঠি।", "cq.q4.a4": "ফোন, সঠিক প্লেলিস্টসহ।", "cq.q5": "আপনার সবচেয়ে সুন্দর দোষ?", "cq.q5.a1": "অহংকার।", "cq.q5.a2": "নিয়ম সহ্য করতে না পারা।", "cq.q5.a3": "ঈর্ষা।", "cq.q5.a4": "আলস্য।", "cq.q6": "কোন জিনিস আপনাকে সত্যিই রাগিয়ে দেয়?", "cq.q6.a1": "কেউ আমাকে ছোট করে দেখলে।", "cq.q6.a2": "কেউ আমার হয়ে সিদ্ধান্ত নিলে।", "cq.q6.a3": "বিশ্বাসঘাতকতা, ছোট হলেও।", "cq.q6.a4": "যারা নিজেদের খুব বেশি গুরুত্ব দেয়।", "cq.q7": "একটি গল্পে আপনার জায়গা কোথায়?", "cq.q7.a1": "সিংহাসনে, সবকিছুর শেষে।", "cq.q7.a2": "পাতার বাইরে: নিজের গল্প আমি নিজেই লিখি।", "cq.q7.a3": "ছায়ায়, যেখানে আসলে সব ঠিক হয়।", "cq.q7.a4": "মানুষের মাঝে, যেখানে সত্যিকারের ঘটনা ঘটে।", "cq.r.lucifer": "আপনি বড় করে ভাবেন, পড়ে যাওয়ার ভয় পান না: প্রতিটি চ্যালেঞ্জ আপনার কাছে জয় করার মতো এক সিংহাসন। যে জানে সে কী চায়, তার আকর্ষণ আপনার আছে, আর তা অর্জনের আলোও।", "cq.r.lilith": "নিয়ম লেখেন আপনি, আর ইচ্ছেমতো বদলান। আপনার হয়ে কেউ সিদ্ধান্ত নিতে পারে না: আপনার স্বাধীনতা যেকোনো প্রতিশ্রুতির চেয়ে দামি, আর আপনাকে যে একবার দেখে, সে ভুলতে পারে না।", "cq.r.lucifera": "মহানদের মতোই আগুন আপনার ভেতরে জ্বলে, কিন্তু তা আপনি রাখেন শুধু প্রিয়জনদের জন্য। আপনার বিশ্বস্ততা শেষ পর্যন্ত টিকে থাকে, আর আপনার নীরবতা হাজার কথার চেয়ে বেশি বলে: আপনার পৃথিবী ছোট, আর সেই জন্যই অমূল্য।", "cq.r.lucio": "পাশের মানুষগুলোর সবচেয়ে কাছের মানুষ আপনি: হাসেন, ভুল করেন, আবার শুরু করেন। আপনার প্রলোভনগুলো ছোট আর সত্যি, আর ঠিক সেই কারণেই সবাই আপনার মধ্যে নিজেকে খুঁজে পায়।"});
+Object.assign(STR.ar, {"cq.title": "أيّ شخصية تشبهك؟", "cq.intro": "سبعة أسئلة وأربعة أختام. الجواب الأول هو الأصدق: في النهاية تظهر الشخصية الأقرب إليك بين Lucifer وLilith وLucifera وLucio.", "cq.start": "البدء", "cq.progress": "السؤال {n} من {tot}", "cq.back": "رجوع", "cq.close": "إغلاق", "cq.youAre": "شخصيتك", "cq.readStories": "قراءة القصص", "cq.share": "مشاركة النتيجة", "cq.story": "صورة للقصص", "cq.again": "إعادة الاختبار", "cq.shareText": "شخصيتي {name}، {role}. وأنت، أيّ شخصية تشبهك؟", "cq.from": "في هذا الرابط نتيجة: {name}، {role}. وماذا عنك؟", "cq.fromBtn": "اكتشاف شخصيتك", "cq.copy": "نسخ الرابط", "cq.copied": "تم نسخ الرابط", "cq.saved": "تم حفظ الصورة", "cq.bandTitle": "أيّ شخصية تشبهك؟", "cq.bandSub": "سبعة أسئلة وأربعة أختام، وشخصية واحدة تشبهك.", "cq.bandBtn": "بدء الاختبار", "cq.storyIam": "شخصيتي", "cq.storyAsk": "وما شخصيتك؟", "cq.shareTitle": "اختبار LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "اختبار LUX COMICS & MEDUSA COMICS: سبعة أسئلة لمعرفة أيّ الأختام الأربعة يشبهك.", "cq.ogResult": "شخصيتي {name}، {role}. وما شخصيتك؟", "seo.allComics": "كل القصص المصوّرة", "cq.q1": "ليلة السبت. أين مكانك؟", "cq.q1.a1": "على سطح مرتفع، والمدينة كلها عند قدميّ.", "cq.q1.a2": "حيث لا ينتظرني أحد: غيّرت خططي في اللحظة الأخيرة.", "cq.q1.a3": "في مكان صغير ودافئ، مع القلة الذين يهمّونني.", "cq.q1.a4": "أتجوّل بلا وجهة: شيء جميل يحدث دائمًا.", "cq.q2": "ما أكبر إغراء بالنسبة إليك؟", "cq.q2.a1": "السلطة: أن أقرّر كيف تسير الأمور.", "cq.q2.a2": "الحرية: لا قواعد ولا أسياد.", "cq.q2.a3": "سرّ لا يعرفه إلا شخص واحد.", "cq.q2.a4": "الأشياء الصغيرة: حلوى إضافية، وساعة أخرى في السرير.", "cq.q3": "شخص يتحدّاك أمام الجميع. ما ردّك؟", "cq.q3.a1": "أجيب بهدوء، فتفهم القاعة كلها من صاحب الكلمة.", "cq.q3.a2": "أضحك وأمضي: تلك القواعد لا تعنيني.", "cq.q3.a3": "لا أقول شيئًا. لكنني لا أنسى.", "cq.q3.a4": "أحوّل الأمر إلى مزحة: بعد خمس دقائق نشرب شيئًا معًا.", "cq.q4": "شيء واحد يرافقك دائمًا: ما هو؟", "cq.q4.a1": "تاج، حتى لو لم يره أحد.", "cq.q4.a2": "مفتاح يفتح أيّ باب.", "cq.q4.a3": "رسالة لم تُرسَل قط.", "cq.q4.a4": "الهاتف، مع قائمة الأغاني المناسبة.", "cq.q5": "أجمل عيوبك؟", "cq.q5.a1": "الكبرياء.", "cq.q5.a2": "النفور من القواعد.", "cq.q5.a3": "الغيرة.", "cq.q5.a4": "الكسل.", "cq.q6": "ما الذي يغضبك حقًّا؟", "cq.q6.a1": "أن يستهين بي أحد.", "cq.q6.a2": "أن يقرّر أحد بدلًا مني.", "cq.q6.a3": "الخيانة، ولو كانت صغيرة.", "cq.q6.a4": "من يأخذون أنفسهم بجدية زائدة.", "cq.q7": "في قصةٍ ما، أين مكانك؟", "cq.q7.a1": "على العرش، في نهاية كل شيء.", "cq.q7.a2": "خارج الصفحات: قصتي أكتبها بنفسي.", "cq.q7.a3": "في الظل، حيث يُحسم كل شيء فعلًا.", "cq.q7.a4": "بين الناس، حيث تحدث الأشياء الحقيقية.", "cq.r.lucifer": "أحلامك كبيرة، والسقوط لا يخيفك: كل تحدٍّ عرش ينتظر من يفوز به. فيك سحر من يعرف ما يريد، والنور الذي يبلغ به ما يريد.", "cq.r.lilith": "القواعد بقلمك، وتغييرها بإرادتك. لا أحد يقرّر عنك: حريتك أغلى من أيّ وعد، ومن يلتقيك لا ينساك.", "cq.r.lucifera": "فيك اللهب نفسه الذي في العظماء، لكنه محفوظ لأحبّتك. وفاؤك يمضي حتى النهاية، وصمتك أبلغ من ألف كلمة: عالمك صغير، ولهذا هو ثمين.", "cq.r.lucio": "أنت الأقرب إلى من حولك: ضحك، وأخطاء، وبداية جديدة كل مرة. إغراءاتك صغيرة وحقيقية، ولهذا بالذات يرى الجميع أنفسهم فيك."});
+Object.assign(STR.pnb, {"cq.title": "تسیں کیہڑا کردار او؟", "cq.intro": "ست سوال، چار مہراں۔ دل نال جواب دیو: اخیر وچ پتہ لگے گا کہ Lucifer، Lilith، Lucifera تے Lucio وچوں کون تہاڈے سبھ توں نیڑے اے۔", "cq.start": "شروع کرو", "cq.progress": "سوال {n} / {tot}", "cq.back": "پچھے", "cq.close": "بند کرو", "cq.youAre": "تہاڈا کردار", "cq.readStories": "کہانیاں پڑھو", "cq.share": "نتیجہ شیئر کرو", "cq.story": "سٹوری لئی تصویر", "cq.again": "کوئز فیر کرو", "cq.shareText": "میرا کردار: {name}، {role}۔ تسیں کیہڑا کردار او؟", "cq.from": "ایس لنک وچ نتیجہ اے: {name}، {role}۔ تے تسیں؟", "cq.fromBtn": "پتہ کرو تسیں کون او", "cq.copy": "لنک کاپی کرو", "cq.copied": "لنک کاپی ہو گیا", "cq.saved": "تصویر سانبھ لئی گئی", "cq.bandTitle": "تسیں کیہڑا کردار او؟", "cq.bandSub": "ست سوال، چار مہراں: ویکھو کون تہاڈے نیڑے اے۔", "cq.bandBtn": "کوئز کرو", "cq.storyIam": "میرا کردار", "cq.storyAsk": "تے تہاڈا کردار؟", "cq.shareTitle": "LUX COMICS & MEDUSA COMICS دا کوئز", "cq.ogDesc": "LUX COMICS & MEDUSA COMICS دا کوئز: ست سوالاں نال پتہ کرو کہ چار مہراں وچوں کون تہاڈے سبھ توں نیڑے اے۔", "cq.ogResult": "میرا کردار: {name}، {role}۔ تے تہاڈا؟", "seo.allComics": "سارے کامکس", "cq.q1": "سنیچر دی رات اے۔ تسیں کتھے او؟", "cq.q1.a1": "اک اچی چھت اتے، سارا شہر میرے پیراں تھلے۔", "cq.q1.a2": "اوتھے جتھے کوئی میری اڈیک نئیں کردا: آخری ویلے پلان بدل دتا۔", "cq.q1.a3": "اک نکی جہی نگھی تھاں تے، اوہناں تھوڑے جہے لوکاں نال جیہڑے اہم نیں۔", "cq.q1.a4": "بِنا مقصد دی سیر: کجھ چنگا ہو ای جاندا اے۔", "cq.q2": "تہاڈا سبھ توں وڈا لالچ کیہ اے؟", "cq.q2.a1": "طاقت: ایہہ فیصلہ کرنا کہ گلاں کیویں چلن۔", "cq.q2.a2": "آزادی: نہ کوئی اصول، نہ کوئی مالک۔", "cq.q2.a3": "اک راز، جیہڑا صرف اک بندے نال سانجھا ہووے۔", "cq.q2.a4": "نکیاں نکیاں گلاں: اک مٹھائی ہور، بستر وچ اک گھنٹہ ہور۔", "cq.q3": "جے کوئی سبھ دے ساہمنے تہانوں چیلنج کرے، تے تہاڈا جواب؟", "cq.q3.a1": "سکون نال جواب، تے سارے کمرے نوں سمجھ آ جاندی اے کہ حکم کس دا چلدا اے۔", "cq.q3.a2": "ہس کے ٹر جانا: اوہ اصول میرے اتے لاگو نئیں ہوندے۔", "cq.q3.a3": "کجھ نہ کہنا۔ پر بھلنا وی نئیں۔", "cq.q3.a4": "ہاسے وچ ٹال دینا: پنج منٹ بعد اسیں اکٹھے بیٹھے ہوندے آں۔", "cq.q4": "اپنے نال رکھن لئی اک شے چنو۔", "cq.q4.a1": "اک تاج، بھاویں کوئی اوہنوں نہ ویکھے۔", "cq.q4.a2": "اک چابی، جیہڑی ہر بوہا کھول دیوے۔", "cq.q4.a3": "اک خط، جیہڑا کدی گھلیا نئیں گیا۔", "cq.q4.a4": "فون، صحیح پلے لسٹ نال۔", "cq.q5": "تہاڈی سبھ توں سوہنی کمزوری؟", "cq.q5.a1": "غرور۔", "cq.q5.a2": "اصولاں توں چڑ۔", "cq.q5.a3": "ساڑا۔", "cq.q5.a4": "سستی۔", "cq.q6": "تہانوں سچی مچی کس گل تے غصہ آؤندا اے؟", "cq.q6.a1": "جدوں کوئی مینوں گھٹ سمجھے۔", "cq.q6.a2": "جدوں کوئی میری تھاں فیصلہ کرے۔", "cq.q6.a3": "دھوکا، بھاویں نکا ای ہووے۔", "cq.q6.a4": "اوہ لوک جیہڑے اپنے آپ نوں بہت سنجیدہ لیندے نیں۔", "cq.q7": "کسے کہانی وچ تہاڈی تھاں کتھے ہووے گی؟", "cq.q7.a1": "تخت اتے، سبھ کجھ دے اخیر وچ۔", "cq.q7.a2": "صفحیاں توں باہر: اپنی کہانی لکھنا میرے ہتھ وچ اے۔", "cq.q7.a3": "پرچھاویں وچ، جتھے اصل وچ سبھ کجھ طے ہوندا اے۔", "cq.q7.a4": "لوکاں دے وچکار، جتھے سچیاں گلاں ہوندیاں نیں۔", "cq.r.lucifer": "تہاڈی سوچ وڈی اے تے ڈِگن دا ڈر تہانوں روک نئیں سکدا: ہر چیلنج تہاڈے لئی جتن والا اک تخت اے۔ تہاڈے وچ اوس انسان دی کشش اے جیہڑا جاندا اے کہ اوہنوں کیہ چاہیدا اے، تے اوہنوں حاصل کرن دی روشنی وی۔", "cq.r.lilith": "اصول تہاڈی قلم نال لکھے جاندے نیں، تے تہاڈی مرضی نال بدلدے نیں۔ تہاڈی تھاں کوئی فیصلہ نئیں کر سکدا: تہاڈی آزادی ہر وعدے توں ودھ قیمتی اے، تے تہانوں بھلانا ناممکن اے۔", "cq.r.lucifera": "تہاڈے اندر اوہی اگ اے جیہڑی وڈیاں وچ ہوندی اے، پر اوہ صرف تہاڈے پیاریاں لئی اے۔ تہاڈی وفاداری اخیر تیکر نبھدی اے تے تہاڈی چپ ہزار لفظاں توں ودھ بولدی اے: تہاڈی دنیا نکی اے، تے ایسے لئی انمول اے۔", "cq.r.lucio": "تسیں اپنے آلے دوالے دے لوکاں دے سبھ توں نیڑے او: ہاسا، غلطیاں، فیر نویں شروعات۔ تہاڈے لالچ نکے تے سچے نیں، تے ایسے لئی ہر کوئی تہاڈے وچ اپنا آپ ویکھدا اے۔"});
+Object.assign(STR.ro, {"cq.title": "Ce personaj ești?", "cq.intro": "Șapte întrebări, patru sigilii. Răspunde din instinct: la final afli de cine te apropii cel mai mult — Lucifer, Lilith, Lucifera sau Lucio.", "cq.start": "Începe", "cq.progress": "Întrebarea {n} din {tot}", "cq.back": "Înapoi", "cq.close": "Închide", "cq.youAre": "Personajul tău", "cq.readStories": "Citește poveștile", "cq.share": "Distribuie rezultatul", "cq.story": "Imagine pentru story", "cq.again": "Reia testul", "cq.shareText": "Personajul meu: {name}, {role}. Tu ce personaj ești?", "cq.from": "În acest link e un rezultat: {name}, {role}. Și tu?", "cq.fromBtn": "Află cine ești", "cq.copy": "Copiază linkul", "cq.copied": "Link copiat", "cq.saved": "Imagine salvată", "cq.bandTitle": "Ce personaj ești?", "cq.bandSub": "Șapte întrebări, patru sigilii: află cine ți se potrivește.", "cq.bandBtn": "Fă testul", "cq.storyIam": "Personajul meu", "cq.storyAsk": "Și tu, cine ești?", "cq.shareTitle": "Testul LUX COMICS & MEDUSA COMICS", "cq.ogDesc": "Testul LUX COMICS & MEDUSA COMICS: șapte întrebări ca să afli care dintre cele patru sigilii ți se potrivește.", "cq.ogResult": "Personajul meu: {name}, {role}. Și al tău?", "seo.allComics": "Toate benzile desenate", "cq.q1": "E sâmbătă seara. Unde ești?", "cq.q1.a1": "Pe o terasă sus, cu tot orașul la picioarele mele.", "cq.q1.a2": "Acolo unde nu mă așteaptă nimeni: mi-am schimbat planul în ultimul moment.", "cq.q1.a3": "Într-un loc mic și cald, cu puținii oameni care contează.", "cq.q1.a4": "Hoinărind fără țintă: se întâmplă mereu ceva frumos.", "cq.q2": "Care e cea mai mare tentație a ta?", "cq.q2.a1": "Puterea: să hotărăsc cum merg lucrurile.", "cq.q2.a2": "Libertatea: nicio regulă, niciun stăpân.", "cq.q2.a3": "Un secret împărțit cu o singură persoană.", "cq.q2.a4": "Lucrurile mărunte: încă un desert, încă o oră în pat.", "cq.q3": "Cineva te provoacă în fața tuturor. Ce faci?", "cq.q3.a1": "Răspund calm, și toată sala înțelege cine conduce.", "cq.q3.a2": "Râd și plec: regulile astea nu sunt pentru mine.", "cq.q3.a3": "Nu spun nimic. Dar nu uit.", "cq.q3.a4": "O iau în glumă: după cinci minute bem ceva împreună.", "cq.q4": "Alege un obiect pe care să-l porți cu tine.", "cq.q4.a1": "O coroană, chiar dacă nu o vede nimeni.", "cq.q4.a2": "O cheie care deschide orice ușă.", "cq.q4.a3": "O scrisoare netrimisă.", "cq.q4.a4": "Telefonul, cu playlistul potrivit.", "cq.q5": "Cel mai frumos defect al tău?", "cq.q5.a1": "Orgoliul.", "cq.q5.a2": "Faptul că nu suport regulile.", "cq.q5.a3": "Gelozia.", "cq.q5.a4": "Lenea.", "cq.q6": "Ce te înfurie cu adevărat?", "cq.q6.a1": "Când cineva mă subestimează.", "cq.q6.a2": "Când cineva decide în locul meu.", "cq.q6.a3": "O trădare, chiar și mică.", "cq.q6.a4": "Oamenii care se iau prea în serios.", "cq.q7": "Într-o poveste, unde ai fi?", "cq.q7.a1": "Pe tron, la capătul tuturor lucrurilor.", "cq.q7.a2": "În afara paginilor: povestea mea o scriu eu.", "cq.q7.a3": "În umbră, acolo unde se hotărăște totul cu adevărat.", "cq.q7.a4": "Printre oameni, acolo unde se întâmplă lucrurile adevărate.", "cq.r.lucifer": "Gândești în mare și nu te temi de cădere: fiecare provocare e un tron de cucerit. Ai farmecul oamenilor care știu ce vor și lumina de care e nevoie ca să-l obții.", "cq.r.lilith": "Regulile le scrii tu și le schimbi când vrei. Nimeni nu decide în locul tău: libertatea ta valorează mai mult decât orice promisiune, iar cine te întâlnește nu te uită.", "cq.r.lucifera": "Arzi cu aceeași flacără ca marii, dar o păstrezi pentru cei pe care îi iubești. Loialitatea ta merge până la capăt, iar tăcerile tale spun mai mult decât o mie de cuvinte: lumea ta e mică, și tocmai de aceea e prețioasă.", "cq.r.lucio": "Ești persoana cea mai apropiată de cei din jur: râzi, greșești, o iei de la capăt. Tentațiile tale sunt mici și adevărate, și tocmai de aceea oricine se regăsește în tine."});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1516,6 +1531,7 @@ function setLang(lang){
   try { var cm = document.getElementById('cartModal'); if(cm && !cm.classList.contains('hidden')) renderCartModal(); } catch(e){} // v246: il carrello aperto
   try { luxBlogRelang(); } catch(e){} // v263: il blog e «Dal blog» in home
   try { luxMeteoRelang(); } catch(e){} // v282: il meteo (v284: il bollino accanto al logo e la sua finestra)
+  try { luxV288Relang(); } catch(e){} // v288: il quiz aperto, «Tutti i fumetti»
   try { luxRadioRelang(); } catch(e){} // v285: la Radio aperta, la barretta, le righe della Radio in Luxtify
 }
 var titleModalRelang = false; // v227: la scheda si rifà per la lingua, non è una nuova apertura
@@ -1534,6 +1550,7 @@ function showEntryModeGate(opts){
   if(document.getElementById('luxtifySection')) return; // siamo già su Luxtify: nessuna scelta da fare, è già la destinazione
   if(luxCoverBot() || document.getElementById('entryModeGate')) return; // v248: i motori di ricerca non scelgono; e ce n'è una sola
   try { if(sessionStorage.getItem('lux_entry_mode')) return; } catch(e){ return; } // già scelto in questa apertura
+  if(navigator.onLine !== false && window.LUX_NET !== 'slow'){ try { sessionStorage.setItem('lux_entry_mode', 'online'); } catch(e){} return; } // v288: con la rete la domanda non serve: si entra e basta (resta senza rete, o con la rete lentissima)
   if(luxArriveSkipGate()){ try { sessionStorage.setItem('lux_entry_mode', 'online'); } catch(e){} return; } // v251: chi arriva da un link (un capitolo, un QR) è online
   if(document.getElementById('blogSection') && navigator.onLine !== false){ try { sessionStorage.setItem('lux_entry_mode', 'online'); } catch(e){} return; } // v263: il blog è aperto a tutti: si entra e basta
   if(document.getElementById('legalSection') && navigator.onLine !== false){ try { sessionStorage.setItem('lux_entry_mode', 'online'); } catch(e){} return; } // v287: anche le Regole e la privacy (ci arriva chi gestisce una radio)
@@ -1666,6 +1683,8 @@ function luxCoverWanted(){
   // v248: a ogni visita, per tutti (con l'account: «Chi sta leggendo?»); già aperto in questa visita: no
   // (da ospite di nuovo sì se intanto sono passati i 45 minuti, per esempio con la scheda in background)
   try { if(sessionStorage.getItem('lux_cover_ok')) return !isSignedIn() && luxGuestExpired(); } catch(e){ return false; }
+  // v288: la copertina una volta al giorno (prima: a ogni visita). Già aperta oggi su questo telefono o computer: si entra e basta
+  if(luxCoverSeenToday()){ try { sessionStorage.setItem('lux_cover_ok', '1'); } catch(e){} return !isSignedIn() && luxGuestExpired(); }
   return true;
 }
 // v242: l'albo richiuso da chi ha l'account (resta così, in questa scheda, finché non rientra)
@@ -2520,6 +2539,7 @@ function luxCoverShow(how){
   if(closing && book) el.classList.add('lxc-zoom');
   document.body.appendChild(el);
   luxCoverEl = el;
+  if(how !== 'close' && !luxCoverLocked() && !luxGuestExpired()) luxCountEvent('cover_shown'); // v288: per le Statistiche (solo il numero)
   try { luxThemeColor(); } catch(e){} // v254
   luxCoverFit(el); // v244: a tutto schermo sul computer, ingrandita (prima delle misure)
   document.documentElement.classList.add('lux-cover-on');
@@ -2614,6 +2634,7 @@ function luxCoverFinish(guest, openItem){
   try { luxThemeColor(); } catch(e){} // v254
   document.documentElement.classList.remove('lux-cover-on', 'lux-cover-wait');
   try { sessionStorage.setItem('lux_cover_ok', '1'); sessionStorage.removeItem('lux_cover_lock'); } catch(e){}
+  luxCoverMarkToday(); luxCountEvent('cover_entered'); // v288: aperta oggi (fino a domani niente copertina); per le Statistiche, il numero di chi entra
   try { luxGuestAfterOpen(guest); } catch(e){} // v248: da ospite parte (o riparte) il tempo; con l'account non c'è
   try { if(luxCoverScrollY) window.scrollTo(0, luxCoverScrollY); } catch(e){}
   if(!openItem){ try { openItem = luxArriveTake(); } catch(e){} } // v251: arrivati dal link di un capitolo: qualunque sia il modo di aprire l'albo, si va lì
@@ -4106,6 +4127,7 @@ function refreshAdminUI(){
     renderCharImageAdmin();
     renderStatsPanel();
     renderSiteViewsAdmin(); // v220
+    try { luxEntryStatsRender(); luxSeoRender(); } catch(e){} // v288: l'ingresso, il quiz, le pagine per Google
     renderAdminRequests();
     renderAdminAnnouncements();
     renderAdminUsers();
@@ -4274,7 +4296,7 @@ function supabaseInsert(item){
       if(!r.ok) return r.json().then(function(e){ throw new Error(e.message || ('insert failed: ' + r.status)); });
       return r.json();
     })
-    .then(function(){ syncState = 'idle'; updateSyncStatus(); return true; })
+    .then(function(){ syncState = 'idle'; updateSyncStatus(); try { luxSeoSoon(); } catch(e){} return true; }) /* v288: le pagine per Google */
     .catch(function(err){
       syncState = 'error'; updateSyncStatus();
       console.warn('Supabase sync (insert) failed:', err);
@@ -4300,7 +4322,7 @@ function supabaseUpdate(id, patch){
       if(!r.ok) return r.json().then(function(e){ throw new Error(e.message || ('update failed: ' + r.status)); });
       return r.json();
     })
-    .then(function(){ syncState = 'idle'; updateSyncStatus(); return true; })
+    .then(function(){ syncState = 'idle'; updateSyncStatus(); try { luxSeoSoon(); } catch(e){} return true; }) /* v288: le pagine per Google */
     .catch(function(err){
       syncState = 'error'; updateSyncStatus();
       console.warn('Supabase sync (update) failed:', err);
@@ -4315,7 +4337,7 @@ function supabaseDelete(id){
   if(!SUPABASE_URL || !session) return Promise.resolve(luxDeleteErr('auth'));
   syncState = 'syncing'; updateSyncStatus();
   return luxDelete('catalog?id=eq.' + encodeURIComponent(id))
-    .then(function(){ syncState = 'idle'; updateSyncStatus(); return true; })
+    .then(function(){ syncState = 'idle'; updateSyncStatus(); try { luxSeoSoon(); } catch(e){} return true; }) /* v288: le pagine per Google */
     .catch(function(err){
       syncState = 'error'; updateSyncStatus();
       console.warn('Supabase sync (delete) failed:', err, err && err.detail);
@@ -4338,7 +4360,7 @@ function supabaseBulkUpsert(items){
     body: JSON.stringify(items)
   })
     .then(function(r){ if(!r.ok) throw new Error('bulk upsert failed: ' + r.status); return r.json(); })
-    .then(function(){ syncState = 'idle'; updateSyncStatus(); return true; })
+    .then(function(){ syncState = 'idle'; updateSyncStatus(); try { luxSeoSoon(); } catch(e){} return true; }) /* v288: le pagine per Google */
     .catch(function(err){
       syncState = 'error'; updateSyncStatus();
       console.warn('Supabase sync (bulk upsert) failed:', err);
@@ -18214,6 +18236,488 @@ function renderMusicLibraryTab(tab){
   }
 }
 
+/* ============ v288: LE PAGINE PER GOOGLE, L'INGRESSO, IL QUIZ «QUALE PERSONAGGIO SEI?» ============
+   - Le pagine dei fumetti per Google (una per fumetto, in 14 lingue, l'elenco fumetti/ e la mappa sitemap.xml) le crea
+     la funzione pagine-google su Supabase, solo per chi amministra: da Amministra › Statistiche («Aggiorna adesso»), da
+     sola un minuto e mezzo dopo che salvi un fumetto o un capitolo, e una volta al giorno quando chi amministra apre il sito.
+   - In fondo alle pagine il link «Tutti i fumetti» (fumetti/ nella lingua del sito); il blog dice a Google l'indirizzo
+     vero di ogni articolo (canonical, prima era sempre blog.html).
+   - L'ingresso: la domanda «online o offline» solo senza rete (o con la rete lentissima); la copertina una volta al giorno.
+     Per le Statistiche, solo numeri per giorno (niente di personale): copertina vista, entrati, quiz fatti, quiz condivisi.
+   - Il quiz: sette domande, quattro sigilli (Lucifer, Lilith, Lucifera, Lucio). Il risultato si condivide con un link che
+     mostra l'anteprima nella lingua di chi lo manda (quiz/<lingua>/<personaggio>/) e con un'immagine per le storie. */
+var LUX_SITE = 'https://noxmorningstar.com';
+
+/* ---- i numeri per le Statistiche (count_site_event, statistiche_v288.sql) ---- */
+var LUX_EVENT_KINDS = ['cover_shown', 'cover_entered', 'quiz_done', 'quiz_shared'];
+function luxCountEvent(kind){
+  if(!SUPABASE_URL || LUX_EVENT_KINDS.indexOf(kind) === -1) return;
+  try { if(isAdmin() || navigator.webdriver || luxCoverBot()) return; } catch(e){ return; }
+  try {
+    fetch(SUPABASE_URL + '/rest/v1/rpc/count_site_event', { method: 'POST', keepalive: true,
+      headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + SUPABASE_ANON_KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ kind: kind }) }).catch(function(){});
+  } catch(e){}
+}
+
+/* ---- la copertina una volta al giorno (il giorno di chi visita) ---- */
+function luxDayKey(){ var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+function luxCoverSeenToday(){ try { return localStorage.getItem('lux_cover_day') === luxDayKey(); } catch(e){ return false; } }
+function luxCoverMarkToday(){ try { localStorage.setItem('lux_cover_day', luxDayKey()); } catch(e){} }
+
+/* ---- Amministra › Statistiche: l'ingresso e il quiz, ultimi 14 giorni ---- */
+function luxEntryStatsRender(){
+  if(!isAdmin()) return;
+  var box = document.getElementById('entryStatsAdmin');
+  if(!box || !SUPABASE_URL) return;
+  if(!getSession()){ box.innerHTML = '<p class="form-note">Serve l’accesso da amministratore.</p>'; return; }
+  luxDb('GET', 'site_events_daily?select=day,kind,n&order=day.desc&limit=200').then(function(rows){
+    rows = Array.isArray(rows) ? rows : [];
+    var by = {};
+    rows.forEach(function(r){ if(r && r.day){ (by[r.day] = by[r.day] || {})[r.kind] = +r.n || 0; } });
+    var todayKey = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    var p = todayKey.split('-').map(Number), days = [];
+    for(var i = 13; i >= 0; i--){
+      var dt = new Date(Date.UTC(p[0], p[1] - 1, p[2] - i)), k = dt.toISOString().slice(0, 10), r = by[k] || {};
+      days.push({ long: i === 0 ? 'oggi' : dt.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }),
+        shown: r.cover_shown || 0, entered: r.cover_entered || 0, quiz: r.quiz_done || 0, shared: r.quiz_shared || 0 });
+    }
+    var sum = function(f){ return days.slice(-7).reduce(function(s, d){ return s + d[f]; }, 0); };
+    var n = function(x){ return Number(x || 0).toLocaleString('it-IT'); };
+    var pct = function(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) + '%' : '—'; };
+    var s7 = sum('shown'), e7 = sum('entered');
+    box.innerHTML =
+      '<div class="sv-figs">' +
+        '<div class="sv-fig"><span>Copertina vista · 7 giorni</span><b>' + n(s7) + '</b><small>una volta al giorno per telefono o computer</small></div>' +
+        '<div class="sv-fig"><span>Entrati</span><b>' + n(e7) + '</b><small>' + (s7 ? pct(e7, s7) + ' di chi l’ha vista' : 'ancora nessuno') + '</small></div>' +
+        '<div class="sv-fig"><span>Quiz fatti · 7 giorni</span><b>' + n(sum('quiz')) + '</b><small>' + n(sum('shared')) + ' condivisi</small></div>' +
+      '</div>' +
+      '<details class="sv-more"><summary>I numeri giorno per giorno</summary><table class="sv-table"><thead><tr><th>Giorno</th><th>Copertina vista</th><th>Entrati</th><th>Quiz</th><th>Condivisi</th></tr></thead><tbody>' +
+        days.slice().reverse().map(function(d){
+          return '<tr><td>' + escapeHtml(d.long) + '</td><td>' + n(d.shown) + '</td><td>' + n(d.entered) + (d.shown ? ' <small>(' + pct(d.entered, d.shown) + ')</small>' : '') + '</td><td>' + n(d.quiz) + '</td><td>' + n(d.shared) + '</td></tr>';
+        }).join('') +
+      '</tbody></table></details>' +
+      '<p class="form-note">Copertina vista: chi arriva sul sito e trova la copertina (una volta al giorno per ogni telefono o computer). Entrati: chi la apre. La differenza è chi si ferma lì. Chi arriva dal link di un capitolo, di una radio o del quiz entra senza copertina e qui non conta. Le tue visite da amministratore non contano.</p>';
+  }).catch(function(e){
+    var m = String((e && e.message) || '');
+    var missing = /^(400|404)\b/.test(m) || /PGRST205|does not exist|schema cache/i.test(m);
+    box.innerHTML = '<p class="form-note">' + (missing ? 'Per questi numeri serve il file SQL della versione 288 (statistiche_v288.sql): segui il LEGGIMI.' : 'I numeri non sono arrivati: riprova più tardi.') + '</p>';
+  });
+}
+
+/* ---- le pagine per Google (la funzione pagine-google) ---- */
+var LUX_SEO = { busy: false, t: 0 };
+function luxSeoLast(){ try { return JSON.parse(localStorage.getItem('lux_seo_last') || 'null'); } catch(e){ return null; } }
+function luxSeoRun(manual){
+  if(!SUPABASE_URL || !isAdmin() || LUX_SEO.busy) return Promise.resolve(null);
+  LUX_SEO.busy = true;
+  luxSeoRender();
+  var done = function(o){
+    LUX_SEO.busy = false;
+    try { localStorage.setItem('lux_seo_last', JSON.stringify(o)); } catch(e){}
+    luxSeoRender();
+    if(manual && typeof luxToast === 'function') luxToast(o.ok ? 'Pagine per Google aggiornate' : 'Pagine per Google: non è riuscito');
+    return o;
+  };
+  return Promise.resolve(typeof refreshSessionIfNeeded === 'function' ? refreshSessionIfNeeded() : null).then(function(){
+    var s = getSession();
+    if(!s) throw { code: 'auth' };
+    return fetch(SUPABASE_URL + '/functions/v1/pagine-google', { method: 'POST',
+      headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' }, body: '{}' })
+      .then(null, function(){ throw { code: 'network' }; });
+  }).then(function(r){
+    return r.json().catch(function(){ return {}; }).then(function(j){
+      if(r.status === 404 && !(j && j.error)) throw { code: 'missing' };
+      if(r.status === 401 || r.status === 403) throw { code: 'auth' };
+      if(!r.ok || !j || !j.ok) throw { code: (j && j.code) || 'error', msg: j && j.error };
+      return j;
+    });
+  }).then(function(j){
+    return done({ at: Date.now(), ok: true, works: +j.works || 0, pages: +j.pages || 0, changed: +j.changed || 0, deleted: +j.deleted || 0 });
+  }, function(e){
+    return done({ at: Date.now(), ok: false, code: (e && e.code) || 'error', msg: e && e.msg ? String(e.msg).slice(0, 160) : '' });
+  });
+}
+// dopo un salvataggio nel catalogo: un minuto e mezzo dopo l'ultimo (se ne fai tanti di fila, si aggiorna una volta sola)
+function luxSeoSoon(){
+  if(!isAdmin()) return;
+  clearTimeout(LUX_SEO.t);
+  LUX_SEO.t = setTimeout(function(){ luxSeoRun(false); }, +(window.LUX_SEO_TEST_MS || 0) || 90000);
+}
+// una volta al giorno, quando chi amministra apre il sito (così entrano anche i capitoli usciti da soli, in programma)
+function luxSeoDaily(){
+  if(!isAdmin() || !SUPABASE_URL || LUX_SEO.daily) return;
+  var last = luxSeoLast();
+  if(last && Date.now() - (+last.at || 0) < 20 * 3600e3) return;
+  LUX_SEO.daily = true;
+  setTimeout(function(){ if(isAdmin()) luxSeoRun(false); }, +(window.LUX_SEO_TEST_MS || 0) || 20000);
+}
+function luxSeoWhen(ts){
+  var d = new Date(ts), now = new Date();
+  return (d.toDateString() === now.toDateString() ? 'oggi' : d.toLocaleDateString('it-IT', { day: 'numeric', month: 'long' })) + ' alle ' + d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+}
+function luxSeoRender(){
+  var box = document.getElementById('seoAdmin');
+  if(!box || !isAdmin()) return;
+  var last = luxSeoLast(), line = '', err = false;
+  if(LUX_SEO.busy) line = 'Sto aggiornando le pagine…';
+  else if(!last) line = 'Non ancora aggiornate da questo telefono o computer.';
+  else if(last.ok){
+    var ch = (last.changed || 0) + (last.deleted || 0);
+    line = ch ? 'Aggiornate ' + luxSeoWhen(last.at) + ': ' + last.works + ' fumetti, ' + last.pages + ' pagine (' + ch + ' cambiate).'
+              : 'Tutto già aggiornato (' + luxSeoWhen(last.at) + '): ' + last.works + ' fumetti, ' + last.pages + ' pagine.';
+  } else {
+    err = true;
+    line = ({ missing: 'Su Supabase manca ancora la funzione «pagine-google»: segui il punto 3 del LEGGIMI della versione 288.',
+              token: 'Su Supabase manca il segreto GITHUB_TOKEN (è lo stesso delle anteprime dei fumetti).',
+              auth: 'Serve l’accesso da amministratore: esci ed entra di nuovo.',
+              network: 'Connessione assente: riprova tra poco.' })[last.code] || ('Non è riuscito' + (last.msg ? ': ' + last.msg : '.'));
+  }
+  box.innerHTML =
+    '<p class="seo-line' + (err ? ' is-err' : '') + '">' + escapeHtml(line) + '</p>' +
+    '<div class="seo-btns"><button type="button" class="btn btn-primary" data-seo-run' + (LUX_SEO.busy ? ' disabled' : '') + '>' + (LUX_SEO.busy ? 'Sto aggiornando…' : 'Aggiorna adesso') + '</button>' +
+    '<a class="btn btn-ghost" href="' + LUX_SITE + '/fumetti/" target="_blank" rel="noopener">Guarda le pagine</a></div>' +
+    '<p class="form-note">Una pagina per ogni fumetto, in 14 lingue, più l’elenco di tutti i fumetti e la mappa del sito per Google (sitemap.xml). Si aggiornano da sole un minuto e mezzo dopo che salvi un fumetto o un capitolo, e una volta al giorno quando entri nel sito con il tuo account. Non entrano i fumetti 18+, quelli in programma o nel cestino. Google le scopre nei giorni seguenti.</p>';
+  var b = box.querySelector('[data-seo-run]');
+  if(b) b.addEventListener('click', function(){ luxSeoRun(true); });
+}
+// in fondo alle pagine: «Tutti i fumetti» nella lingua del sito
+function luxSeoFooter(){
+  var l = typeof currentLang === 'string' ? currentLang : 'it';
+  var href = '/fumetti/' + (l !== 'it' && LUX_CQ_LANGS.indexOf(l) !== -1 ? l + '/' : '');
+  Array.prototype.forEach.call(document.querySelectorAll('a[data-lux-fumetti]'), function(a){ if(a.getAttribute('href') !== href) a.setAttribute('href', href); });
+}
+// l'indirizzo vero della pagina per Google (il blog: ogni articolo il suo)
+function luxCanon(path){
+  try {
+    var l = document.querySelector('link[rel="canonical"]');
+    if(!l){ l = document.createElement('link'); l.rel = 'canonical'; document.head.appendChild(l); }
+    var href = LUX_SITE + '/' + String(path || '');
+    if(l.getAttribute('href') !== href) l.setAttribute('href', href);
+  } catch(e){}
+}
+
+/* ---- il quiz «Quale personaggio sei?» ---- */
+var LUX_CQ_IDS = ['lucifer', 'lilith', 'lucifera', 'lucio'];
+var LUX_CQ_CHAR = { lucifer: 'Lucifer', lilith: 'Lilith', lucifera: 'Lucifera', lucio: 'Lucio' };
+var LUX_CQ_N = 7;
+var LUX_CQ_LANGS = ['en', 'es', 'fr', 'de', 'pt', 'ru', 'zh', 'ja', 'hi', 'bn', 'ar', 'pnb', 'ro']; // (le anteprime dei link: quiz/<lingua>/)
+var LUX_CQ_COLOR = { lucifer: 'vino', lilith: 'verderame', lucifera: 'prugna', lucio: 'bronzo' };
+var CQ = { el: null, step: 0, ans: [], from: '', res: '', order: [], back: null, panel: '' };
+function luxCqName(id){ var c = LUX_CQ_CHAR[id] || ''; try { return charDisplayName(c) || c; } catch(e){ return c; } }
+function luxCqRole(id){
+  var c = LUX_CQ_CHAR[id] || '', o = null;
+  try { o = charById(c); } catch(e){}
+  try { return (o ? charRole(o) : '') || charMetaText(c, 'role') || ''; } catch(e){ return ''; }
+}
+function luxCqColors(id){
+  var c = null; try { c = charById(LUX_CQ_CHAR[id]); } catch(e){}
+  var k = (c && c.color) || LUX_CQ_COLOR[id];
+  return (typeof LUX_CHAR_COLORS !== 'undefined' && LUX_CHAR_COLORS[k]) || { a: '#7a1a2b', b: '#2a080e', ink: '#f0d690' };
+}
+function luxCqImg(id){ return ({ lucifer: 'quiz-lucifer.webp', lilith: 'quiz-lilith.webp', lucifera: 'quiz-lucifera.webp', lucio: 'quiz-lucio.webp' })[id] || ''; } // (i nomi per intero)
+function luxCqFill(s, id){ return String(s || '').replace('{name}', luxCqName(id)).replace('{role}', luxCqRole(id)); }
+// ?quiz (il quiz) o ?quiz=lilith (il link di un risultato)
+function luxCqParam(){
+  try {
+    var p = new URLSearchParams(window.location.search);
+    if(!p.has('quiz')) return null;
+    var v = String(p.get('quiz') || '').toLowerCase();
+    return LUX_CQ_IDS.indexOf(v) !== -1 ? v : '';
+  } catch(e){ return null; }
+}
+// arrivati dal link del quiz: dritti al quiz, senza la copertina (come i link della Radio)
+function luxCqArrive(){
+  if(luxCqParam() === null || navigator.onLine === false) return false;
+  try { if(luxCoverBot()) return false; } catch(e){}
+  try { if(luxGuestExpired()) return false; } catch(e){}
+  try { if(sessionStorage.getItem('lux_cover_lock') === '1') return false; sessionStorage.setItem('lux_cover_ok', '1'); } catch(e){ return false; }
+  return true;
+}
+function luxCqShareUrl(id){
+  var l = typeof currentLang === 'string' && LUX_CQ_LANGS.indexOf(currentLang) !== -1 ? currentLang + '/' : '';
+  return LUX_SITE + '/quiz/' + l + (LUX_CQ_IDS.indexOf(id) !== -1 ? id + '/' : '');
+}
+function luxCqOpen(from){
+  if(CQ.el) return;
+  CQ.from = LUX_CQ_IDS.indexOf(from) !== -1 ? from : '';
+  CQ.step = 0; CQ.ans = []; CQ.res = ''; CQ.panel = '';
+  CQ.order = [];
+  for(var i = 0; i < LUX_CQ_N; i++){ // le risposte in ordine sparso (sempre lo stesso finché il quiz resta aperto)
+    var o = [0, 1, 2, 3];
+    for(var j = 3; j > 0; j--){ var k = Math.floor(Math.random() * (j + 1)), x = o[j]; o[j] = o[k]; o[k] = x; }
+    CQ.order.push(o);
+  }
+  CQ.back = document.activeElement;
+  var el = document.createElement('div');
+  el.id = 'luxCq'; el.className = 'cq';
+  el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-labelledby', 'cqT');
+  el.innerHTML = '<div class="cq-scrim" data-cq-close></div><div class="cq-card"><button type="button" class="cq-x" data-cq-close></button><div class="cq-body"></div></div>';
+  if(luxIsRtl()) el.setAttribute('dir', 'rtl'); // (arabo e panjabi: da destra a sinistra)
+  document.body.appendChild(el);
+  CQ.el = el;
+  document.documentElement.classList.add('cq-on');
+  el.addEventListener('click', luxCqClick);
+  document.addEventListener('keydown', luxCqKey);
+  luxCqPaint();
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ if(CQ.el === el) el.classList.add('open'); }); });
+}
+function luxCqKey(e){
+  if(!CQ.el) return;
+  if(e.key === 'Escape'){ e.preventDefault(); luxCqClose(); return; }
+  if(e.key === 'Tab'){ // il fuoco resta dentro il quiz
+    var f = Array.prototype.filter.call(CQ.el.querySelectorAll('button:not([disabled]),a[href],input'), function(x){ return x.offsetParent !== null; });
+    if(!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  }
+}
+function luxCqClose(){
+  var el = CQ.el;
+  if(!el) return;
+  CQ.el = null;
+  document.removeEventListener('keydown', luxCqKey);
+  document.documentElement.classList.remove('cq-on');
+  el.classList.remove('open');
+  setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 260);
+  try { // ?quiz sparisce dall'indirizzo: ricaricando la pagina il quiz non si riapre
+    var p = new URLSearchParams(window.location.search);
+    if(p.has('quiz')){ p.delete('quiz'); var q = p.toString(); history.replaceState(history.state, '', window.location.pathname + (q ? '?' + q : '') + window.location.hash); }
+  } catch(e){}
+  try { if(CQ.back && CQ.back.focus && document.contains(CQ.back)) CQ.back.focus({ preventScroll: true }); } catch(e){}
+}
+function luxCqClick(e){
+  var b = e.target.closest('[data-cq-close],[data-cq-start],[data-cq-ans],[data-cq-back],[data-cq-again],[data-cq-share],[data-cq-story],[data-cq-copy]');
+  if(!b || !CQ.el) return;
+  if(b.hasAttribute('data-cq-close')){ luxCqClose(); return; }
+  if(b.hasAttribute('data-cq-start')){ CQ.step = 1; luxCqPaint(true); return; }
+  if(b.hasAttribute('data-cq-back')){ if(CQ.step > 1){ CQ.step--; luxCqPaint(true); } return; }
+  if(b.hasAttribute('data-cq-ans')){
+    var k = +b.getAttribute('data-cq-ans');
+    if(!(k >= 0 && k < 4)) return;
+    CQ.ans[CQ.step - 1] = k;
+    CQ.ans.length = CQ.step;
+    if(CQ.step < LUX_CQ_N){ CQ.step++; luxCqPaint(true); return; }
+    CQ.res = luxCqScore(CQ.ans);
+    try { localStorage.setItem('lux_cq_res', CQ.res); } catch(err){}
+    luxCountEvent('quiz_done');
+    luxCqPaint(true);
+    return;
+  }
+  if(b.hasAttribute('data-cq-again')){ CQ.step = 1; CQ.ans = []; CQ.res = ''; CQ.panel = ''; CQ.from = ''; luxCqPaint(true); return; }
+  if(b.hasAttribute('data-cq-share')){ luxCqShare(); return; }
+  if(b.hasAttribute('data-cq-story')){ luxCqStory(b); return; }
+  if(b.hasAttribute('data-cq-copy')){ luxCqCopy(); return; }
+}
+// il risultato: il personaggio scelto più volte (a parità, quello scelto per ultimo)
+function luxCqScore(ans){
+  var s = [0, 0, 0, 0];
+  ans.forEach(function(k){ s[k]++; });
+  var max = Math.max.apply(null, s), best = 0;
+  for(var i = ans.length - 1; i >= 0; i--){ if(s[ans[i]] === max){ best = ans[i]; break; } }
+  return LUX_CQ_IDS[best];
+}
+function luxCqPaint(focus){
+  var el = CQ.el;
+  if(!el) return;
+  var body = el.querySelector('.cq-body'), x = el.querySelector('.cq-x');
+  if(luxIsRtl()) el.setAttribute('dir', 'rtl'); else el.removeAttribute('dir');
+  x.setAttribute('aria-label', t('cq.close'));
+  x.textContent = '×';
+  var html;
+  if(CQ.res) html = luxCqResultHtml(CQ.res);
+  else if(!CQ.step){
+    var faces = LUX_CQ_IDS.map(function(id){ return '<img src="' + luxCqImg(id) + '" alt="" width="120" height="150" decoding="async">'; }).join('');
+    html = '<div class="cq-start">' +
+      (CQ.from ? '<p class="cq-from"><img src="' + luxCqImg(CQ.from) + '" alt="" width="64" height="80"><span>' + escapeHtml(luxCqFill(t('cq.from'), CQ.from)) + '</span></p>' : '<div class="cq-faces" aria-hidden="true">' + faces + '</div>') +
+      '<h2 id="cqT" class="cq-h">' + escapeHtml(t('cq.title')) + '</h2>' +
+      '<p class="cq-intro">' + escapeHtml(t('cq.intro')) + '</p>' +
+      '<button type="button" class="btn btn-primary cq-go" data-cq-start>' + escapeHtml(t(CQ.from ? 'cq.fromBtn' : 'cq.start')) + '</button>' +
+    '</div>';
+  } else {
+    var q = CQ.step, chosen = CQ.ans[q - 1];
+    html = '<div class="cq-q">' +
+      '<div class="cq-prog" role="progressbar" aria-valuemin="1" aria-valuemax="' + LUX_CQ_N + '" aria-valuenow="' + q + '"><i style="width:' + Math.round(q / LUX_CQ_N * 100) + '%"></i></div>' +
+      '<p class="cq-step">' + escapeHtml(t('cq.progress').replace('{n}', luxCqNum(q)).replace('{tot}', luxCqNum(LUX_CQ_N))) + '</p>' +
+      '<h2 id="cqT" class="cq-h" dir="auto">' + escapeHtml(t('cq.q' + q)) + '</h2>' +
+      '<div class="cq-ans">' + CQ.order[q - 1].map(function(k){
+        return '<button type="button" class="cq-a' + (chosen === k ? ' is-on' : '') + '" data-cq-ans="' + k + '" dir="auto">' + escapeHtml(t('cq.q' + q + '.a' + (k + 1))) + '</button>';
+      }).join('') + '</div>' +
+      (q > 1 ? '<button type="button" class="cq-back" data-cq-back>' + escapeHtml(t('cq.back')) + '</button>' : '') +
+    '</div>';
+  }
+  body.innerHTML = html;
+  if(focus){
+    var h = body.querySelector('h2');
+    if(h){ h.setAttribute('tabindex', '-1'); try { h.focus({ preventScroll: true }); } catch(e){} }
+    try { el.querySelector('.cq-card').scrollTop = 0; } catch(e){}
+  }
+}
+function luxCqNum(n){ try { return Number(n).toLocaleString(typeof luxLocale === 'function' ? luxLocale() : undefined); } catch(e){ return String(n); } }
+function luxCqResultHtml(id){
+  var name = luxCqName(id), role = luxCqRole(id), col = luxCqColors(id);
+  return '<div class="cq-res" style="--cq-a:' + col.a + ';--cq-b:' + col.b + '">' +
+    '<figure class="cq-portrait"><img src="' + luxCqImg(id) + '" alt="' + escapeHtml(name + (role ? ', ' + role : '')) + '" width="480" height="600" decoding="async"></figure>' +
+    '<p class="cq-you">' + escapeHtml(t('cq.youAre')) + '</p>' +
+    '<h2 id="cqT" class="cq-name">' + escapeHtml(name) + '</h2>' +
+    (role ? '<p class="cq-role">' + escapeHtml(role) + '</p>' : '') +
+    '<p class="cq-text">' + escapeHtml(t('cq.r.' + id)) + '</p>' +
+    '<div class="cq-acts">' +
+      '<button type="button" class="btn btn-primary" data-cq-share>' + escapeHtml(t('cq.share')) + '</button>' +
+      '<button type="button" class="btn btn-ghost" data-cq-story>' + escapeHtml(t('cq.story')) + '</button>' +
+      '<a class="btn btn-ghost" href="schedario.html?character=' + encodeURIComponent(LUX_CQ_CHAR[id]) + '#library">' + escapeHtml(t('cq.readStories')) + '</a>' +
+    '</div>' +
+    (CQ.panel ? '<div class="cq-panel">' + CQ.panel + '</div>' : '') +
+    '<button type="button" class="cq-again" data-cq-again>' + escapeHtml(t('cq.again')) + '</button>' +
+  '</div>';
+}
+// condividere il risultato: il link (con l'anteprima nella lingua di chi lo manda)
+function luxCqShare(){
+  var id = CQ.res, url = luxCqShareUrl(id), text = luxCqFill(t('cq.shareText'), id);
+  luxCountEvent('quiz_shared');
+  if(navigator.share){
+    navigator.share({ title: t('cq.shareTitle'), text: text, url: url }).catch(function(err){ if(err && err.name === 'AbortError') return; luxCqLinkPanel(url); });
+    return;
+  }
+  luxCqLinkPanel(url);
+}
+// dove il telefono non sa condividere: il link da copiare
+function luxCqLinkPanel(url){
+  if(!CQ.el || !CQ.res) return;
+  CQ.panel = '<input class="cq-url" type="text" readonly dir="ltr" value="' + escapeHtml(url) + '" aria-label="' + escapeHtml(t('cq.share')) + '"><button type="button" class="btn btn-primary" data-cq-copy>' + escapeHtml(t('cq.copy')) + '</button>';
+  luxCqPaint(false);
+  var inp = CQ.el.querySelector('.cq-url');
+  if(inp){ try { inp.focus(); inp.select(); } catch(e){} }
+}
+function luxCqCopy(){
+  var inp = CQ.el && CQ.el.querySelector('.cq-url');
+  if(!inp) return;
+  var ok = function(){ if(typeof luxToast === 'function') luxToast(t('cq.copied')); };
+  var old = function(){ try { inp.focus(); inp.select(); if(document.execCommand('copy')) ok(); } catch(e){} };
+  try { if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(inp.value).then(ok, old); return; } } catch(e){}
+  old();
+}
+// l'immagine per le storie (Instagram, WhatsApp…): 1080×1920, nella lingua del sito
+function luxCqStory(btn){
+  var id = CQ.res;
+  if(!id) return;
+  luxCountEvent('quiz_shared');
+  if(btn) btn.disabled = true;
+  luxCqDraw(id).then(function(blob){
+    if(btn) btn.disabled = false;
+    if(!blob) return;
+    var name = 'lux-quiz-' + id + '.png', file = null;
+    try { file = new File([blob], name, { type: 'image/png' }); } catch(e){}
+    if(file && navigator.canShare && navigator.share){
+      var ok = false; try { ok = navigator.canShare({ files: [file] }); } catch(e){}
+      if(ok){
+        navigator.share({ files: [file], title: t('cq.shareTitle'), text: luxCqFill(t('cq.shareText'), id) + ' ' + luxCqShareUrl(id) })
+          .catch(function(err){ if(err && err.name === 'AbortError') return; luxCqDownload(blob, name); });
+        return;
+      }
+    }
+    luxCqDownload(blob, name);
+  }).catch(function(e){ if(btn) btn.disabled = false; console.warn('[quiz] immagine', e); });
+}
+function luxCqDownload(blob, name){
+  try {
+    var u = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = u; a.download = name; a.rel = 'noopener';
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(u); if(a.parentNode) a.parentNode.removeChild(a); }, 4000);
+    if(typeof luxToast === 'function') luxToast(t('cq.saved'));
+  } catch(e){}
+}
+function luxCqArch(g, x, y, w, h){
+  var r = w / 2;
+  g.beginPath();
+  g.moveTo(x, y + h); g.lineTo(x, y + r);
+  g.arc(x + r, y + r, r, Math.PI, 0, false);
+  g.lineTo(x + w, y + h); g.closePath();
+}
+function luxCqCover(g, img, x, y, w, h){
+  var s = Math.max(w / img.naturalWidth, h / img.naturalHeight), iw = img.naturalWidth * s, ih = img.naturalHeight * s;
+  g.drawImage(img, x + (w - iw) / 2, y + (h - ih) * 0.2, iw, ih);
+}
+// una riga, rimpicciolita finché ci sta
+function luxCqLine(g, text, font, size, maxW, x, y){
+  var s = size;
+  g.font = font.replace('{s}', s);
+  while(s > 20 && g.measureText(text).width > maxW){ s -= 4; g.font = font.replace('{s}', s); }
+  g.fillText(text, x, y);
+}
+function luxCqDraw(id){
+  var W = 1080, H = 1920, cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  var g = cv.getContext('2d');
+  if(!g) return Promise.resolve(null);
+  var col = luxCqColors(id);
+  var fonts = document.fonts && document.fonts.load ? Promise.all([
+    document.fonts.load('700 120px "Cinzel Decorative"'), document.fonts.load('700 40px "Cinzel"'),
+    document.fonts.load('italic 400 52px "Crimson Pro"'), document.fonts.load('600 52px "Crimson Pro"')
+  ]).catch(function(){}) : Promise.resolve();
+  var pic = new Promise(function(res){ var im = new Image(); im.onload = function(){ res(im); }; im.onerror = function(){ res(null); }; im.src = luxCqImg(id); });
+  return Promise.all([fonts, pic]).then(function(r){
+    var img = r[1], rtl = luxIsRtl();
+    var bg = g.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, col.a); bg.addColorStop(0.55, col.b); bg.addColorStop(1, '#0b0607');
+    g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    var vg = g.createRadialGradient(W / 2, H * 0.4, 220, W / 2, H * 0.4, 1150);
+    vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)');
+    g.fillStyle = vg; g.fillRect(0, 0, W, H);
+    g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.direction = 'ltr';
+    g.fillStyle = '#e3c273';
+    try { g.letterSpacing = '6px'; } catch(e){}
+    luxCqLine(g, 'LUX COMICS & MEDUSA COMICS', '700 {s}px "Cinzel", Georgia, serif', 40, 960, W / 2, 150);
+    try { g.letterSpacing = '0px'; } catch(e){}
+    var pw = 640, ph = 800, px = (W - pw) / 2, py = 230;
+    g.save(); luxCqArch(g, px, py, pw, ph); g.clip();
+    if(img) luxCqCover(g, img, px, py, pw, ph); else { g.fillStyle = col.b; g.fillRect(px, py, pw, ph); }
+    var sh = g.createLinearGradient(0, py + ph * 0.62, 0, py + ph);
+    sh.addColorStop(0, 'rgba(0,0,0,0)'); sh.addColorStop(1, 'rgba(0,0,0,0.5)');
+    g.fillStyle = sh; g.fillRect(px, py, pw, ph);
+    g.restore();
+    g.lineWidth = 6; g.strokeStyle = '#c9a24d'; luxCqArch(g, px, py, pw, ph); g.stroke();
+    g.lineWidth = 2; g.strokeStyle = 'rgba(227,194,115,0.55)'; luxCqArch(g, px - 18, py - 18, pw + 36, ph + 36); g.stroke();
+    g.direction = rtl ? 'rtl' : 'ltr';
+    g.fillStyle = '#ece2c6';
+    luxCqLine(g, t('cq.storyIam'), 'italic 400 {s}px "Crimson Pro", Georgia, serif', 56, 940, W / 2, 1150);
+    g.direction = 'ltr';
+    g.fillStyle = '#f6ead0';
+    luxCqLine(g, luxCqName(id), '700 {s}px "Cinzel Decorative", "Cinzel", Georgia, serif', 150, 960, W / 2, 1305);
+    g.direction = rtl ? 'rtl' : 'ltr';
+    g.fillStyle = '#e3c273';
+    luxCqLine(g, luxCqRole(id), 'italic 400 {s}px "Crimson Pro", Georgia, serif', 66, 960, W / 2, 1400);
+    g.strokeStyle = 'rgba(227,194,115,0.6)'; g.lineWidth = 2;
+    g.beginPath(); g.moveTo(W / 2 - 160, 1470); g.lineTo(W / 2 + 160, 1470); g.stroke();
+    g.fillStyle = '#ece2c6';
+    luxCqLine(g, t('cq.storyAsk'), '600 {s}px "Crimson Pro", Georgia, serif', 68, 960, W / 2, 1590);
+    g.direction = 'ltr';
+    g.fillStyle = '#e3c273';
+    luxCqLine(g, 'noxmorningstar.com/quiz', '700 {s}px "Cinzel", Georgia, serif', 42, 960, W / 2, 1765);
+    return new Promise(function(res){ try { cv.toBlob(function(b){ res(b); }, 'image/png'); } catch(e){ res(null); } });
+  });
+}
+
+/* ---- all'avvio e cambiando lingua ---- */
+function luxV288Init(){
+  luxSeoFooter();
+  setTimeout(luxSeoFooter, 1500); // (il piede a volte arriva dopo)
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest && e.target.closest('[data-cq-open]');
+    if(b){ e.preventDefault(); luxCqOpen(''); }
+  });
+  var p = luxCqParam();
+  if(p !== null) setTimeout(function(){ luxCqOpen(p); }, 350);
+  luxSeoDaily();
+  setTimeout(luxSeoDaily, 6000); // (chi amministra: l'accesso a volte si conferma dopo)
+}
+function luxV288Relang(){
+  luxSeoFooter();
+  if(CQ.el) luxCqPaint(false);
+}
+
 /* ============ v271: LA RADIO — le radio del paese in cui sei ============
    L'elenco delle radio viene da Radio Browser (radio-browser.info): un elenco libero e gratuito, curato da chi
    ascolta, con decine di migliaia di radio di tutto il mondo. Il paese si capisce dal fuso orario del telefono
@@ -21676,6 +22180,7 @@ function luxRadioNpSrcPaint(el, s){
   var src = el.querySelector('.rd-np-src'), adm = el.querySelector('.rd-np-adm');
   if(src){
     var k0 = luxRadioFind(s.id), home = s.home || (k0 && k0.home) || '', key = home + '|' + currentLang;
+    if(!home) luxRadioHomeFetch(s); // v288: radio salvata prima della v287: l'indirizzo del sito si chiede a Radio Browser
     if(src.getAttribute('data-k') !== key){
       src.setAttribute('data-k', key);
       src.hidden = !home;
@@ -21691,6 +22196,35 @@ function luxRadioNpSrcPaint(el, s){
       b.classList.toggle('is-hidden', hid);
     }
   }
+}
+// v288: le radio salvate sul telefono prima della v287 (le tue radio, le recenti, l'ultima ascoltata) non hanno l'indirizzo
+// del sito: lo si chiede una volta a Radio Browser, si scrive nelle copie salvate e la Radio a tutto schermo lo mostra
+var LRHome = {}; // id → 'wait' | indirizzo | '' (non c'è)
+function luxRadioHomeFetch(s){
+  var id = String((s && s.id) || '').toLowerCase();
+  if(!LUX_RADIO_ID_RE.test(id) || LRHome[id] !== undefined) return;
+  LRHome[id] = 'wait';
+  luxRadioApi('/json/stations/byuuid/' + encodeURIComponent(id)).then(function(list){
+    var r = Array.isArray(list) ? list[0] : null, home = r ? luxRadioSiteUrl(r.homepage) : '';
+    LRHome[id] = home;
+    if(!home) return;
+    s.home = home;
+    var k = luxRadioFind(s.id); if(k && !k.home) k.home = home;
+    if(LR.st && String(LR.st.id || '').toLowerCase() === id && !LR.st.home){ LR.st.home = home; luxRadioSave(true); }
+    luxRadioHomeStore(id, home);
+    var np = document.getElementById('luxRadioNp');
+    if(np && LR.st && String(LR.st.id || '').toLowerCase() === id) luxRadioNpSrcPaint(np, LR.st);
+  }, function(){ LRHome[id] = ''; });
+}
+function luxRadioHomeStore(id, home){
+  ['lux_radio_recent', 'lux_radio_fav'].forEach(function(key){
+    try {
+      var a = JSON.parse(localStorage.getItem(key) || '[]'), ch = false;
+      if(!Array.isArray(a)) return;
+      a.forEach(function(x){ if(x && String(x.id || '').toLowerCase() === id && !x.home){ x.home = home; ch = true; } });
+      if(ch) localStorage.setItem(key, JSON.stringify(a));
+    } catch(e){}
+  });
 }
 // chi amministra nasconde una radio a tutti (con la conferma), o la rimette
 function luxRadioHideToggle(s){
@@ -29235,7 +29769,7 @@ function luxPromoInit(){
   luxPromoAdminDevice();
   var p = null, c = '';
   try { p = new URLSearchParams(window.location.search); c = String(p.get('da') || '').trim().toLowerCase(); } catch(e){ return; }
-  if(p.get('title') || c || (p.has('radio') && luxRadioArrive())) luxArrive.viaLink = true; // (v285: anche dal link della Radio, o di una radio: dritti lì, senza la copertina)
+  if(p.get('title') || c || (p.has('radio') && luxRadioArrive()) || (p.has('quiz') && luxCqArrive())) luxArrive.viaLink = true; // (v288: anche dal link del quiz) // (v285: anche dal link della Radio, o di una radio: dritti lì, senza la copertina)
   if(!c) return;
   if(luxPromoOk(c)){ luxLSJ(LUX_PROMO_KEY, { c: c, t: Date.now() }); luxPromoCount('open', c); }
   // il codice sparisce dall'indirizzo (resta il capitolo): ricaricando o ricondividendo l'indirizzo non si conta di nuovo
@@ -34205,6 +34739,7 @@ function luxBlogShowList(){
   list.hidden = false;
   if(fl) fl.hidden = false;
   document.title = t('blog.gazette') + ' — LUX COMICS & MEDUSA COMICS';
+  luxCanon('blog.html'); // v288
   luxBlogMast();
   if(LUX_BLOG.rows === null){ list.innerHTML = '<p class="gz-note gz-wait">…</p>'; return; }
   var rows = luxBlogVisible();
@@ -34319,6 +34854,7 @@ function luxBlogShowArticle(id, loaded, relang){
     art.innerHTML = '<nav class="gz-art-nav"><a href="blog.html" class="gz-back" data-gz-back>' + escapeHtml(t('blog.back')) + '</a></nav>' +
       '<p class="gz-note gz-empty">' + escapeHtml(t(LUX_BLOG.err === 'error' ? 'blog.error' : 'blog.notFound')) + '</p>';
     document.title = t('blog.gazette') + ' — LUX COMICS & MEDUSA COMICS';
+  luxCanon('blog.html'); // v288
     return;
   }
   var same = LUX_BLOG.open && LUX_BLOG.open.post === p && art.querySelector('.gz-art');
@@ -34362,6 +34898,7 @@ function luxBlogShowArticle(id, loaded, relang){
     '</section>' +
     '<section class="gz-others" data-gz-others hidden aria-labelledby="gzOthH"><h2 class="gz-others-h" id="gzOthH">' + escapeHtml(t('blog.others')) + '</h2><div class="gz-others-list"></div></section>';
   document.title = L.title + ' — ' + t('blog.gazette');
+  luxCanon('blog.html?post=' + encodeURIComponent(p.id)); // v288: per Google ogni articolo ha il suo indirizzo
   luxBlogShareRow(p, art.querySelector('[data-gz-sharerow]'));
   if(!relang) luxBlogComLoad(p, art.querySelector('.gz-com')); else luxBlogComRelang(p, art.querySelector('.gz-com'));
   luxBlogOthers(p, art);
@@ -37600,6 +38137,7 @@ function __appInit(){
   });
 
   try { luxRadioInit(); } catch(e){ console.warn('radio', e); } // v271: la Radio
+  try { luxV288Init(); } catch(e){ console.warn('[v288]', e); } // v288: il quiz, «Tutti i fumetti», le pagine per Google
   updateSyncStatus();
   checkDeepLinkOnLoad(); // try immediately in case the title is already in local cache
   luxCatalogLoad = fetchCatalogFromSupabase().then(function(items){
