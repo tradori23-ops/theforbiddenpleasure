@@ -1460,6 +1460,21 @@ Object.assign(STR.bn, {"hero.title": "LUX COMICS-এর মহাগ্রন্
 Object.assign(STR.ar, {"hero.title": "مكتبة LUX COMICS الكبرى", "hero.tagline": "جمعية أدبية دولية للقرّاء والمقتنين وعشّاق ثقافة الجيك.", "hero.lede": "اكتشف قصصًا مصوّرة أصلية ومانغا وروايات مصوّرة وقصصًا مرسومة وكتب فنون حصرية. مكان تلتقي فيه المخيّلة والإبداع والثقافات.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "استكشف المكتبة", "hero.cta2": "تعرّف على الشخصيات"});
 Object.assign(STR.pnb, {"hero.title": "LUX COMICS دی وڈی لائبریری", "hero.tagline": "پڑھن والیاں، اکٹھا کرن والیاں تے گیکس لئی اک عالمی ادبی سوسائٹی۔", "hero.lede": "اصل کامکس، مانگا، گرافک ناول، تصویری کہانیاں تے خاص آرٹ بکس لبھو۔ اک اجیہی تھاں جتھے تخیل، تخلیق تے ثقافتاں اکٹھیاں ہوندیاں نیں۔", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "لائبریری ویکھو", "hero.cta2": "کرداراں نوں ملو"});
 Object.assign(STR.ro, {"hero.title": "MAREA BIBLIOTECĂ LUX COMICS", "hero.tagline": "O societate literară internațională pentru cei care citesc, colecționează și iubesc cultura geek.", "hero.lede": "Descoperă benzi desenate originale, manga, romane grafice, povești ilustrate și artbook-uri exclusive. Un loc unde imaginația, creativitatea și culturile se întâlnesc.", "hero.motto": "READ · DISCOVER · COLLECT · BELONG", "hero.cta1": "Explorează biblioteca", "hero.cta2": "Cunoaște personajele"});
+// v294: il portone della biblioteca al posto dell'albo (i testi che parlavano dell'albo, del sigillo e dell'angolo)
+Object.assign(STR.it, {"lxcover.sealTap": "Bussa al portone", "lxcover.sealClick": "Bussa al portone", "lxcover.sealAria": "Bussa al portone: accedi all'Archivio", "lxcover.drag": "Oppure spingi il portone ed entra come ospite", "lxcover.dragMe": "Oppure spingi il portone ed entra", "lxcover.aria": "Il portone dell'Archivio: accedi o entra", "lxcover.closeBtn": "Chiudi il portone", "lxcover.closeHint": "Chiudi il portone senza uscire: si riapre toccando il tuo profilo", "lxguest.closeHint": "Chiudi il portone del sito: lo riapri quando vuoi, anche senza account", "lxguest.noteTag": "Il portone si è chiuso", "lxguest.n3Title": "Alle {time} il portone si chiude"});
+Object.assign(STR.en, {"lxcover.sealTap": "Knock on the door", "lxcover.sealClick": "Knock on the door", "lxcover.sealAria": "Knock on the door: sign in to the Archive", "lxcover.drag": "Or push the door open and come in as a guest", "lxcover.dragMe": "Or push the door open and come in", "lxcover.aria": "The Archive's front door: sign in or come in", "lxcover.closeBtn": "Close the door", "lxcover.closeHint": "Close the door without signing out: tap your profile to open it again", "lxguest.closeHint": "Close the site's door: open it again whenever you like, even without an account", "lxguest.noteTag": "The door has closed", "lxguest.n3Title": "The door closes at {time}"});
+Object.assign(STR.es, {"lxcover.sealTap": "Llama a la puerta", "lxcover.sealClick": "Llama a la puerta", "lxcover.sealAria": "Llama a la puerta: accede al Archivo", "lxcover.drag": "O empuja la puerta y entra como invitado", "lxcover.dragMe": "O empuja la puerta y entra", "lxcover.aria": "La puerta del Archivo: accede o entra", "lxcover.closeBtn": "Cerrar la puerta", "lxcover.closeHint": "Cierra la puerta sin salir: se vuelve a abrir tocando tu perfil", "lxguest.closeHint": "Cierra la puerta del sitio: vuelve a abrirla cuando quieras, incluso sin cuenta", "lxguest.noteTag": "La puerta se ha cerrado", "lxguest.n3Title": "La puerta se cierra a las {time}"});
+Object.assign(STR.fr, {"lxcover.sealTap": "Frappez à la porte", "lxcover.sealClick": "Frappez à la porte", "lxcover.sealAria": "Frappez à la porte : connectez-vous à l'Archive", "lxcover.drag": "Ou poussez la porte et entrez en invité", "lxcover.dragMe": "Ou poussez la porte et entrez", "lxcover.aria": "La porte de l'Archive : connectez-vous ou entrez", "lxcover.closeBtn": "Fermer la porte", "lxcover.closeHint": "Fermez la porte sans vous déconnecter : elle se rouvre en touchant votre profil", "lxguest.closeHint": "Fermez la porte du site : vous la rouvrez quand vous voulez, même sans compte", "lxguest.noteTag": "La porte s'est refermée", "lxguest.n3Title": "La porte se referme à {time}"});
+Object.assign(STR.de, {"lxcover.sealTap": "Klopf an die Tür", "lxcover.sealClick": "Klopf an die Tür", "lxcover.sealAria": "Klopf an die Tür: Im Archiv anmelden", "lxcover.drag": "Oder drück die Tür auf und komm als Gast herein", "lxcover.dragMe": "Oder drück die Tür auf und komm herein", "lxcover.aria": "Die Tür zum Archiv: anmelden oder eintreten", "lxcover.closeBtn": "Tür schließen", "lxcover.closeHint": "Schließ die Tür, ohne dich abzumelden: Tipp auf dein Profil, um sie wieder zu öffnen", "lxguest.closeHint": "Schließ die Tür der Seite: Du kannst sie jederzeit wieder öffnen, auch ohne Konto", "lxguest.noteTag": "Die Tür hat sich geschlossen", "lxguest.n3Title": "Um {time} schließt sich die Tür"});
+Object.assign(STR.pt, {"lxcover.sealTap": "Bata na porta", "lxcover.sealClick": "Bata na porta", "lxcover.sealAria": "Bata na porta: entre no Acervo", "lxcover.drag": "Ou empurre a porta e entre como visitante", "lxcover.dragMe": "Ou empurre a porta e entre", "lxcover.aria": "A porta do Acervo: faça login ou entre", "lxcover.closeBtn": "Fechar a porta", "lxcover.closeHint": "Feche a porta sem sair: ela se abre de novo quando você toca no seu perfil", "lxguest.closeHint": "Feche a porta do site: abra de novo quando quiser, mesmo sem conta", "lxguest.noteTag": "A porta se fechou", "lxguest.n3Title": "A porta se fecha às {time}"});
+Object.assign(STR.ru, {"lxcover.sealTap": "Постучите в дверь", "lxcover.sealClick": "Постучите в дверь", "lxcover.sealAria": "Постучите в дверь: вход в архив", "lxcover.drag": "Или толкните дверь и войдите как гость", "lxcover.dragMe": "Или толкните дверь и войдите", "lxcover.aria": "Дверь архива: войдите в аккаунт или просто зайдите", "lxcover.closeBtn": "Закрыть дверь", "lxcover.closeHint": "Закройте дверь, не выходя из аккаунта: чтобы открыть снова, коснитесь своего профиля", "lxguest.closeHint": "Закройте дверь сайта: открыть её снова можно в любой момент, даже без аккаунта", "lxguest.noteTag": "Дверь закрылась", "lxguest.n3Title": "В {time} дверь закроется"});
+Object.assign(STR.zh, {"lxcover.sealTap": "敲敲大门", "lxcover.sealClick": "敲敲大门", "lxcover.sealAria": "敲门：登录档案库", "lxcover.drag": "或推开大门，以访客身份进入", "lxcover.dragMe": "或推开大门进去", "lxcover.aria": "档案库的大门：登录或直接进入", "lxcover.closeBtn": "关上大门", "lxcover.closeHint": "关上大门但不退出登录：轻点你的头像即可重新打开", "lxguest.closeHint": "关上网站的大门：随时可以再打开，不需要账号", "lxguest.noteTag": "大门已经关上了", "lxguest.n3Title": "大门将在 {time} 关上"});
+Object.assign(STR.ja, {"lxcover.sealTap": "扉をノック", "lxcover.sealClick": "扉をノック", "lxcover.sealAria": "扉をノックしてアーカイブにログイン", "lxcover.drag": "または扉を押して、ゲストとして入る", "lxcover.dragMe": "または扉を押して中へ", "lxcover.aria": "アーカイブの扉：ログインするか、そのまま入る", "lxcover.closeBtn": "扉を閉じる", "lxcover.closeHint": "ログアウトせずに扉を閉じます。プロフィールをタップすると、また開きます", "lxguest.closeHint": "サイトの扉を閉じます。アカウントがなくても、いつでもまた開けます", "lxguest.noteTag": "扉が閉まりました", "lxguest.n3Title": "{time}に扉が閉まります"});
+Object.assign(STR.hi, {"lxcover.sealTap": "दरवाज़े पर दस्तक दें", "lxcover.sealClick": "दरवाज़े पर दस्तक दें", "lxcover.sealAria": "दरवाज़े पर दस्तक दें: आर्काइव में लॉग इन करें", "lxcover.drag": "या दरवाज़ा धकेलकर मेहमान की तरह अंदर आएँ", "lxcover.dragMe": "या दरवाज़ा धकेलकर अंदर आएँ", "lxcover.aria": "आर्काइव का दरवाज़ा: लॉग इन करें या अंदर आएँ", "lxcover.closeBtn": "दरवाज़ा बंद करें", "lxcover.closeHint": "लॉग आउट किए बिना दरवाज़ा बंद करें: अपनी प्रोफ़ाइल पर टैप करते ही यह फिर खुल जाएगा", "lxguest.closeHint": "साइट का दरवाज़ा बंद करें: जब चाहें फिर से खोलें, बिना अकाउंट के भी", "lxguest.noteTag": "दरवाज़ा बंद हो गया", "lxguest.n3Title": "{time} पर दरवाज़ा बंद हो जाएगा"});
+Object.assign(STR.bn, {"lxcover.sealTap": "দরজায় কড়া নাড়ুন", "lxcover.sealClick": "দরজায় কড়া নাড়ুন", "lxcover.sealAria": "দরজায় কড়া নাড়ুন: আর্কাইভে লগ ইন করুন", "lxcover.drag": "অথবা দরজা ঠেলে অতিথি হিসেবে ভেতরে আসুন", "lxcover.dragMe": "অথবা দরজা ঠেলে ভেতরে আসুন", "lxcover.aria": "আর্কাইভের দরজা: লগ ইন করুন বা ভেতরে আসুন", "lxcover.closeBtn": "দরজা বন্ধ করুন", "lxcover.closeHint": "লগ আউট না করেই দরজা বন্ধ করুন: আপনার প্রোফাইলে ট্যাপ করলেই আবার খুলবে", "lxguest.closeHint": "সাইটের দরজা বন্ধ করুন: যখন খুশি আবার খুলুন, অ্যাকাউন্ট ছাড়াই", "lxguest.noteTag": "দরজাটা বন্ধ হয়ে গেছে", "lxguest.n3Title": "{time}-এ দরজাটা বন্ধ হয়ে যাবে"});
+Object.assign(STR.ar, {"lxcover.sealTap": "اطرق الباب", "lxcover.sealClick": "اطرق الباب", "lxcover.sealAria": "اطرق الباب: سجّل الدخول إلى الأرشيف", "lxcover.drag": "أو ادفع الباب وادخل كزائر", "lxcover.dragMe": "أو ادفع الباب وادخل", "lxcover.aria": "باب الأرشيف: سجّل الدخول أو ادخل", "lxcover.closeBtn": "أغلق الباب", "lxcover.closeHint": "أغلق الباب دون تسجيل الخروج: المس ملفك الشخصي لتفتحه من جديد", "lxguest.closeHint": "أغلق باب الموقع: افتحه من جديد متى شئت، حتى من دون حساب", "lxguest.noteTag": "أُغلق الباب", "lxguest.n3Title": "يُغلق الباب عند الساعة {time}"});
+Object.assign(STR.pnb, {"lxcover.sealTap": "بوہا کھڑکاؤ", "lxcover.sealClick": "بوہا کھڑکاؤ", "lxcover.sealAria": "بوہا کھڑکاؤ: آرکائیو وچ لاگ ان کرو", "lxcover.drag": "یا بوہا دھک کے مہمان وانگوں اندر آؤ", "lxcover.dragMe": "یا بوہا دھک کے اندر آؤ", "lxcover.aria": "آرکائیو دا بوہا: لاگ ان کرو یا اندر آؤ", "lxcover.closeBtn": "بوہا بند کرو", "lxcover.closeHint": "لاگ آؤٹ کیتے بغیر بوہا بند کرو: اپنے پروفائل تے ٹیپ کرو تے ایہ فیر کھل جاوے گا", "lxguest.closeHint": "سائٹ دا بوہا بند کرو: جدوں جی کرے فیر کھولو، اکاؤنٹ توں بغیر وی", "lxguest.noteTag": "بوہا بند ہو گیا اے", "lxguest.n3Title": "{time} وجے بوہا بند ہو جاوے گا"});
+Object.assign(STR.ro, {"lxcover.sealTap": "Bate la ușă", "lxcover.sealClick": "Bate la ușă", "lxcover.sealAria": "Bate la ușă: intră în Arhivă", "lxcover.drag": "Sau împinge ușa și intră ca vizitator", "lxcover.dragMe": "Sau împinge ușa și intră", "lxcover.aria": "Ușa Arhivei: conectează-te sau intră", "lxcover.closeBtn": "Închide ușa", "lxcover.closeHint": "Închide ușa fără să ieși: se redeschide când îți atingi profilul", "lxguest.closeHint": "Închide ușa site-ului: o redeschizi când vrei, chiar și fără cont", "lxguest.noteTag": "Ușa s-a închis", "lxguest.n3Title": "La {time} ușa se închide"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1588,9 +1603,7 @@ function showEntryModeGate(opts){
   // verticale sui telefoni e sugli schermi più alti che larghi, l'orizzontale sugli altri: se è la stessa
   // della copertina (anche in alta definizione) si usa quella, già scaricata
   var under = !!opts.under && !!luxCoverEl;
-  var tall = window.innerWidth <= 640 || window.innerWidth < window.innerHeight;
-  var art = tall ? 'entry-bg-mobile.webp' : 'entry-bg-desktop.webp';
-  if(under && luxCoverEl._art === (tall ? 'tall' : 'wide') && luxCoverEl._artSrc) art = luxCoverEl._artSrc;
+  var art = under ? 'url(porta-sala.webp)' : 'radial-gradient(ellipse 70% 60% at 50% 50%,#2a1c14,#0b0607)'; // v294: sotto il portone la sala di lettura (già scaricata); da sola, la notte (niente da scaricare senza rete)
   var overlay = document.createElement('div');
   overlay.id = 'entryModeGate';
   overlay.setAttribute('role', 'dialog');
@@ -1598,7 +1611,7 @@ function showEntryModeGate(opts){
   overlay.setAttribute('aria-labelledby', 'entryGateQ');
   if(under) overlay.className = 'entry-gate-under';
   overlay.style.cssText = 'position:fixed;inset:0;z-index:' + (under ? 9790 : 100000) + ';display:flex;align-items:center;justify-content:center;padding:20px;background-color:#0b0607;background-image:linear-gradient(rgba(11,6,7,0.72),rgba(11,6,7,0.72)),' +
-    'url(' + art + ');background-size:cover;background-position:center;';
+    art + ';background-size:cover;background-position:center;';
   var offlineHint = !navigator.onLine ? ' entry-gate-suggested' : '';
   overlay.innerHTML =
     '<div class="entry-gate-card" style="max-width:400px;width:100%;background:rgba(26,17,19,0.92);border:1px solid rgba(201,162,77,0.35);border-radius:10px;padding:28px 24px;text-align:center;">' +
@@ -1688,15 +1701,22 @@ function showEntryModeGate(opts){
    v248: la copertina c'è a ogni visita per tutti (con l'account: «Chi sta leggendo?»), e sotto di lei la
    seconda pagina, «online o versione offline?». Anche chi non ha l'account può chiudere l'albo; da ospite
    si legge 45 minuti alla volta, poi l'albo si richiude con un biglietto (vedi luxGuestTick). */
-var LUX_COVER_ART = {
-  // dove sta il sigillo nell'immagine: centro (ex, ey) e raggio (er) in proporzione;
-  // i due portali (fuoco a sinistra, cosmo a destra): centro e misure in proporzione
-  tall: { src: 'entry-bg-mobile.webp', w: 887, h: 1774, ex: .502, ey: .254, er: .282,
-          portals: [[.150, .452, .234, .476], [.848, .452, .245, .480]] },
-  wide: { src: 'entry-bg-desktop.webp', hd: 'entry-bg-desktop-hd.webp', w: 1672, h: 941, ex: .5, ey: .372, er: .183,
-          portals: [[.166, .524, .179, .612], [.821, .531, .200, .625]] }
-};
-var luxCoverEl = null;        // la copertina, finché è sullo schermo
+/* ============ v294: IL PORTONE DELLA BIBLIOTECA ============
+   La copertina dell'albo diventa l'ingresso di una biblioteca inglese, di notte: il portale di pietra (stile Tudor)
+   con lo stemma e «LUX COMICS — THE LITERARY SOCIETY», le lanterne accese, il portone di quercia a due ante (i disegni
+   sono in porta-*.webp, fatti da tools/v294/door_gen.py). Si entra come prima: «Entra» (con l'account), «Accedi» o
+   «Crea account» (la «Tessera dell'Archivio»), «Sfoglia senza account», la scheda del capitolo nuovo; oppure spingendo
+   il portone, col dito o col mouse. Bussando con gli anelli chi non ha l'account trova la Tessera, chi ce l'ha entra.
+   Il portone si apre verso l'interno, si vede la sala di lettura e ci si entra (ci si avvicina fino a passare la
+   soglia), poi c'è il sito. Uscendo dall'account, o con «Chiudi il portone», si esce dalla sala e il portone si
+   richiude. Il capitolo nuovo è una scheda del catalogo (la segnatura 741.5 è quella dei fumetti nella Dewey).
+   Telefono e finestre strette: il portale in alto, la scheda e l'accesso sotto, in colonna. Schermi larghi: il
+   portale al centro, la scheda in basso a sinistra, l'accesso a destra (in arabo e panjabi al contrario), e le
+   finestre accese ai lati se c'è posto. Movimento ridotto: si entra con una dissolvenza. Il resto (una volta al
+   giorno, i 45 minuti da ospite, il link di un capitolo, «Chi sta leggendo?») è come prima. */
+var LUX_DOOR = { w: 1000, h: 1640, show: 1330 }; // il portale disegnato (largo 1000); fin dove si vede sopra i pulsanti, in colonna
+var LUX_DOOR_OPEN = 76;       // gradi: le ante aperte del tutto
+var luxCoverEl = null;        // la copertina (il portone), finché è sullo schermo
 var luxCoverInertList = [];   // le parti del sito rese «inerti» sotto la copertina
 var luxCoverTimers = [];
 var luxCoverScrollY = 0;
@@ -1719,33 +1739,25 @@ function luxCoverWanted(){
 }
 // v242: l'albo richiuso da chi ha l'account (resta così, in questa scheda, finché non rientra)
 function luxCoverLocked(){ try { return sessionStorage.getItem('lux_cover_lock') === '1'; } catch(e){ return false; } }
-// computer (finestra abbastanza grande): l'albo sul tavolo; altrimenti a schermo intero
-// v244: computer (o tablet) con la finestra in orizzontale: a tutto schermo, ingrandita (luxCoverCinema)
-function luxCoverCinema(){ var w = window.innerWidth, h = window.innerHeight; return w >= 1024 && h >= 560 && w >= h * 1.3; }
-function luxCoverMode(){
-  if(luxCoverCinema()) return 'full';
-  return (window.innerWidth >= 900 && window.innerHeight >= 680) ? 'book' : 'full';
+// v294: più largo che alto (computer, tablet o telefono girati): il portale al centro, la scheda e l'accesso ai lati
+function luxCoverWide(){ var w = window.innerWidth, h = window.innerHeight; return w >= h * 1.12; }
+function luxCoverMode(){ return luxCoverWide() ? 'wide' : 'tall'; }
+// quanto è grande il portale: k = punti dello schermo per unità del disegno (uiH: l'altezza della colonna dei pulsanti)
+function luxDoorScale(mode, w, h, uiH){
+  if(mode === 'wide') return Math.max(.12, Math.min((h - 8) / LUX_DOOR.h, w * .44 / LUX_DOOR.w));
+  return Math.max(.14, Math.min((w - 6) / LUX_DOOR.w, (h - 56 - uiH) / LUX_DOOR.show, .7));
 }
-// l'immagine da usare: quella in alta definizione dove serve (schermo largo o molto definito), se c'è
-// e se il telefono non chiede di risparmiare (rete lenta, risparmio dati, poca memoria)
-function luxCoverArtSrc(key){
-  var a = LUX_COVER_ART[key];
-  if(a.hd && !luxCoverLite() && window.innerWidth * (window.devicePixelRatio || 1) > 1800) return a.hd;
-  return a.src;
+// la pietra del portale in alta definizione solo dove si vedrebbe la differenza (e non a chi risparmia dati)
+function luxDoorPortalSrc(k){
+  var hd = false;
+  try { hd = !luxCoverLite() && LUX_DOOR.w * k * (window.devicePixelRatio || 1) > 1250; } catch(e){}
+  return hd ? 'porta-portale-hd.webp' : 'porta-portale.webp';
 }
-// v244: la copertina a tutto schermo si disegna su una tela di (almeno) 1280×720 punti e si ingrandisce intera
-var LXC_CANVAS_W = 1280, LXC_CANVAS_H = 720;
-function luxCoverFit(el){
-  if(!el) return;
-  if(!el._cinema){ el._k = 1; el.style.removeProperty('width'); el.style.removeProperty('height'); el.style.removeProperty('transform'); return; }
-  var w = window.innerWidth, h = window.innerHeight;
-  var k = Math.max(1, Math.min(w / LXC_CANVAS_W, h / LXC_CANVAS_H));
-  el._k = k;
-  el.style.width = (w / k).toFixed(3) + 'px';
-  el.style.height = (h / k).toFixed(3) + 'px';
-  if(k > 1) el.style.transform = 'scale(' + k.toFixed(5) + ')'; else el.style.removeProperty('transform');
+function luxDoorFiles(mode, k){
+  var f = [luxDoorPortalSrc(k), 'porta-anta.webp', 'porta-anello.webp', 'porta-muro.webp', 'porta-sala.webp'];
+  if(mode === 'wide') f.push('porta-finestra.webp');
+  return f;
 }
-function luxCoverArtKey(mode){ return (mode === 'book' || window.innerWidth < window.innerHeight * 1.3) ? 'tall' : 'wide'; }
 // telefoni con poca memoria, rete lenta o risparmio dati: la copertina resta più tranquilla
 function luxCoverLite(){
   try { if(window.LUX_NET === 'slow' || (navigator.connection && navigator.connection.saveData) || (navigator.deviceMemory && navigator.deviceMemory <= 2)) return true; } catch(e){}
@@ -1774,139 +1786,70 @@ function luxCoverMaybeShow(){
   if(!shown && isSignedIn()) luxCoverPrefetch();
   return shown || !!luxCoverEl;
 }
-// chi ha fatto l'accesso: l'immagine della copertina si scarica con calma, così uscendo
-// dall'account la copertina si richiude già disegnata (non su 2G né con il risparmio dati)
+// chi ha fatto l'accesso: i disegni del portone si scaricano con calma, così uscendo dall'account il portone si
+// richiude già disegnato (non su 2G né con il risparmio dati)
 var luxCoverPrefetched = false;
 function luxCoverPrefetch(){
   if(luxCoverPrefetched || window.LUX_NET === 'slow') return;
   try { if(navigator.connection && navigator.connection.saveData) return; } catch(e){}
   luxCoverPrefetched = true;
-  setTimeout(function(){ new Image().src = luxCoverArtSrc(luxCoverArtKey(luxCoverMode())); }, 6000);
+  setTimeout(function(){
+    var m = luxCoverMode();
+    luxDoorFiles(m, luxDoorScale(m, window.innerWidth, window.innerHeight, 300)).forEach(function(s){ new Image().src = s; });
+  }, 6000);
 }
 
-/* ---- v239: la pagina che si piega come carta ----
-   Coordinate della pagina: (0,0) in alto a sinistra, larghezza W, altezza H. Il dorso è a
-   sinistra (a destra in arabo e panjabi); l'angolo che si solleva è quello in basso dall'altra
-   parte. P = dove si trova adesso quell'angolo. La piega è l'asse tra l'angolo e P: la parte
-   oltre la piega si ribalta sopra la pagina e se ne vede il retro (il risguardo). */
-function lxcClip(poly, nx, ny, c, cornerSide){
-  var out = [];
-  for(var i = 0; i < poly.length; i++){
-    var a = poly[i], b = poly[(i + 1) % poly.length];
-    var fa = nx * a.x + ny * a.y - c, fb = nx * b.x + ny * b.y - c;
-    var ina = cornerSide ? fa >= 0 : fa <= 0, inb = cornerSide ? fb >= 0 : fb <= 0;
-    if(ina) out.push(a);
-    if(ina !== inb){ var k = fa / (fa - fb); out.push({ x: a.x + (b.x - a.x) * k, y: a.y + (b.y - a.y) * k }); }
-  }
-  return out;
+/* ---- v294: le ante ----
+   L'angolo va da 0 (chiuso) a LUX_DOOR_OPEN (aperto): lo usano lo stile (--lxd-a) e la luce che filtra (--lxd-o). */
+function luxDoorAngle(el, a){
+  el._angle = Math.max(0, Math.min(LUX_DOOR_OPEN, a));
+  el.style.setProperty('--lxd-a', el._angle.toFixed(2) + 'deg');
+  el.style.setProperty('--lxd-o', (el._angle / LUX_DOOR_OPEN).toFixed(3));
 }
-function lxcPoly(pts){
-  if(pts.length < 3) return 'polygon(0px 0px,0px 0px,0px 0px)';
-  return 'polygon(' + pts.map(function(p){ return p.x.toFixed(1) + 'px ' + p.y.toFixed(1) + 'px'; }).join(',') + ')';
+function luxDoorStop(el){ if(el && el._raf){ cancelAnimationFrame(el._raf); el._raf = 0; } }
+// da un angolo all'altro: 'out' frena alla fine, 'thud' accelera e batte (un piccolo rimbalzo), altrimenti morbido
+function luxDoorTween(el, from, to, ms, ease, done){
+  luxDoorStop(el);
+  var t0 = performance.now();
+  var f = ease === 'out' ? function(x){ return 1 - Math.pow(1 - x, 3); }
+    : ease === 'thud' ? function(x){ return x < .82 ? Math.pow(x / .82, 2.2) : 1 - Math.sin((x - .82) / .18 * Math.PI) * .035; }
+    : function(x){ return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+  (function step(now){
+    var x = Math.min(1, Math.max(0, (now - t0) / ms));
+    luxDoorAngle(el, from + (to - from) * f(x));
+    if(x < 1) el._raf = requestAnimationFrame(step);
+    else { el._raf = 0; if(done) done(); }
+  })(t0);
 }
-function lxcClipStyle(el, v){ el.style.clipPath = v; el.style.webkitClipPath = v; }
-function lxcCorner(g){ return { x: g.rtl ? 0 : g.W, y: g.H }; }
-function lxcRest(g){ var k = Math.min(30, g.W * .08); return { x: g.rtl ? k : g.W - k, y: g.H - k }; } // l'orecchia
-function lxcPeek(g){ var k = Math.min(62, g.W * .16), j = Math.min(48, g.W * .12); return { x: g.rtl ? k : g.W - k, y: g.H - j }; }
-function lxcEnd(g){ return { x: g.rtl ? 2 * g.W : -g.W, y: g.H }; }
-// la carta non si strappa: l'angolo resta entro la larghezza della pagina dal piede del dorso,
-// entro la diagonale dalla sua cima, e non scende sotto il bordo
-function lxcConstrain(g, P){
-  var bx = g.rtl ? g.W : 0, dx = P.x - bx, dy = P.y - g.H, d = Math.sqrt(dx * dx + dy * dy);
-  if(d > g.W){ P = { x: bx + dx * g.W / d, y: g.H + dy * g.W / d }; }
-  var D = Math.sqrt(g.W * g.W + g.H * g.H);
-  dx = P.x - bx; dy = P.y; d = Math.sqrt(dx * dx + dy * dy);
-  if(d > D){ P = { x: bx + dx * D / d, y: dy * D / d }; }
-  return { x: P.x, y: Math.min(g.H, P.y) };
-}
-function lxcCurlInit(el){
-  var sheet = el.querySelector('.lxc-sheet');
-  var c = el._curl || (el._curl = {
-    front: el.querySelector('.lxc-front'), flap: el.querySelector('.lxc-flap'), cast: el.querySelector('.lxc-cast'), castg: el.querySelector('.lxc-castg'),
-    fsh: el.querySelector('.lxc-fshade'), flsh: el.querySelector('.lxc-flshade'), raf: 0, P: null
-  });
-  c.g = { W: sheet.offsetWidth, H: sheet.offsetHeight, rtl: luxIsRtl() };
-  c.g.D = c.g.W + c.g.H;
-  [c.fsh, c.flsh, c.castg].forEach(function(b){ b.style.height = (2 * c.g.D) + 'px'; });
-  return c;
-}
-// un'ombra lungo la piega: una striscia con il suo sfumato (larga 100px nel foglio di stile, alta 2D),
-// messa di traverso con una trasformazione: così mentre la pagina si muove non si ridisegna niente.
-// Inizia a distanza s0 dalla piega (misurata lungo n) ed è larga w.
-function lxcBand(b, nx, ny, s0, w, D){
-  var k = w / 100, ux = -ny, uy = nx;
-  b.style.transform = 'matrix(' + [nx * k, ny * k, ux, uy, s0 * nx - D * ux, s0 * ny - D * uy].map(function(v){ return v.toFixed(4); }).join(',') + ')';
-}
-function lxcCurl(el, P){
-  var c = el._curl;
-  if(!c || !c.g.W || !c.g.H) return;
-  c.P = P;
-  var g = c.g, W = g.W, H = g.H, C = lxcCorner(g);
-  var dx = C.x - P.x, dy = C.y - P.y, d = Math.sqrt(dx * dx + dy * dy);
-  if(d < .5){ // chiusa e piatta: niente piega
-    lxcClipStyle(c.front, '');
-    c.flap.style.display = 'none'; c.cast.style.display = 'none'; c.fsh.style.visibility = 'hidden';
-    return;
-  }
-  var nx = dx / d, ny = dy / d, cc = nx * (C.x + P.x) / 2 + ny * (C.y + P.y) / 2;
-  var rect = [{ x: 0, y: 0 }, { x: W, y: 0 }, { x: W, y: H }, { x: 0, y: H }];
-  lxcClipStyle(c.front, lxcPoly(lxcClip(rect, nx, ny, cc, false)));
-  // il retro: lo specchio del risguardo, ribaltato lungo la piega (una rotazione con spostamento)
-  var a00 = 1 - 2 * nx * nx, a01 = -2 * nx * ny, a11 = 1 - 2 * ny * ny, tx = 2 * cc * nx, ty = 2 * cc * ny;
-  c.flap.style.transform = 'matrix(' + [-a00, -a01, a01, a11, a00 * W + tx, a01 * W + ty].map(function(v){ return v.toFixed(5); }).join(',') + ')';
-  // (il ritaglio del retro va un po' oltre i bordi della pagina: lì si vede la sua ombra sulla copertina)
-  var m = 26, big = [{ x: -m, y: -m }, { x: W + m, y: -m }, { x: W + m, y: H + m }, { x: -m, y: H + m }];
-  lxcClipStyle(c.flap, lxcPoly(lxcClip(big, nx, ny, cc, true).map(function(p){ return { x: W - p.x, y: p.y }; })));
-  c.flap.style.display = 'block'; c.cast.style.display = 'block'; // (nel foglio di stile partono nascosti)
-  // le ombre: sulla pagina subito prima della piega, sotto (dove la pagina si è sollevata; si spegne
-  // quando è quasi del tutto girata) e sul retro che si curva (nelle coordinate del retro: n' = (-nx, ny))
-  var sw = Math.max(8, Math.min(90, d * .45)), E = lxcEnd(g);
-  var f = Math.min(1, Math.sqrt((P.x - E.x) * (P.x - E.x) + (P.y - E.y) * (P.y - E.y)) / (W * .35));
-  c.fsh.style.visibility = 'visible';
-  lxcBand(c.fsh, nx, ny, cc - sw, sw, g.D);
-  lxcBand(c.castg, nx, ny, cc, sw * 1.5, g.D);
-  c.castg.style.opacity = f.toFixed(3);
-  lxcBand(c.flsh, -nx, ny, cc - W * nx, sw * 2.2, g.D);
-}
-// muove l'angolo da «from» a «to» (con «lift» si alza a metà strada, come quando si gira una pagina)
-function lxcAnimate(el, from, to, ms, lift, done){
-  var c = el._curl;
-  if(!c) return;
-  cancelAnimationFrame(c.raf);
-  var t0 = 0;
-  function step(now){
-    if(!el.parentNode) return;
-    if(!t0) t0 = now;
-    var s = Math.min(1, (now - t0) / ms), e = s < .5 ? 4 * s * s * s : 1 - Math.pow(-2 * s + 2, 3) / 2;
-    var P = { x: from.x + (to.x - from.x) * e, y: from.y + (to.y - from.y) * e - lift * Math.sin(Math.PI * e) };
-    lxcCurl(el, s < 1 ? lxcConstrain(c.g, P) : to);
-    if(s < 1) c.raf = requestAnimationFrame(step);
-    else { c.raf = 0; if(done) done(); }
-  }
-  c.raf = requestAnimationFrame(step);
-}
-// ogni tanto l'orecchia si solleva un poco: si capisce che la pagina si può girare
-function lxcPeekLater(el){
+// ogni tanto il portone si socchiude un poco, come per un filo d'aria: si capisce che si può spingere
+function luxDoorPeekLater(el, ms){
+  if(!el) return;
   clearTimeout(el._peekT);
-  if(luxCoverReduced() || el._timeout) return; // v252: l'albo chiuso dopo i 45 minuti non invita a girare la pagina
+  if(luxCoverReduced() || el._timeout) return;
   el._peekT = setTimeout(function(){
-    if(el !== luxCoverEl) return;
-    if(el._opening || el._drag || el._hover || el.classList.contains('lxc-anim') || el.classList.contains('lxc-carded') || document.visibilityState === 'hidden'){ lxcPeekLater(el); return; }
-    var g = el._curl.g;
-    lxcAnimate(el, lxcRest(g), lxcPeek(g), 520, 0, function(){
-      lxcAnimate(el, lxcPeek(g), lxcRest(g), 620, 0, function(){ lxcPeekLater(el); });
+    if(el !== luxCoverEl || el._opening) return;
+    if(el._drag || el._hover || el._raf || el.classList.contains('lxc-anim') || el.classList.contains('lxc-carded') || document.visibilityState === 'hidden'){ luxDoorPeekLater(el, 4000); return; }
+    luxDoorTween(el, el._angle || 0, 7, 650, 'out', function(){
+      if(el !== luxCoverEl || el._opening || el._drag || el._hover) return;
+      luxDoorTween(el, el._angle, 0, 900, 'thud', function(){ luxDoorPeekLater(el, 15000); });
     });
-  }, el._peekCount++ ? 5200 : 2400);
+  }, ms || 2600);
+}
+// si bussa: gli anelli battono due volte (e il telefono, su Android, vibra appena)
+function luxDoorKnock(el){
+  el.classList.remove('lxd-knocking');
+  void el.offsetWidth;
+  el.classList.add('lxd-knocking');
+  clearTimeout(el._knockT);
+  el._knockT = setTimeout(function(){ el.classList.remove('lxd-knocking'); }, 600);
+  try { if(navigator.vibrate) navigator.vibrate([14, 80, 14]); } catch(e){}
 }
 
 function luxCoverBuild(){
-  var mode = luxCoverMode(), artKey = luxCoverArtKey(mode), art = LUX_COVER_ART[artKey], artSrc = luxCoverArtSrc(artKey);
-  var paper = window.innerWidth <= 700 ? 'hero-bg-m.webp' : 'hero-bg.webp';
+  var mode = luxCoverMode();
   var el = document.createElement('div');
   el.id = 'luxCover';
-  el.className = 'lux-cover lxc-' + mode + ' lxc-art-' + artKey + (luxCoverLite() ? ' lxc-lite' : '');
-  el._cinema = mode === 'full' && luxCoverCinema(); // v244: a tutto schermo sul computer
-  if(el._cinema) el.classList.add('lxc-cinema');
+  el.className = 'lux-cover lxd lxd-' + mode + (luxCoverLite() ? ' lxc-lite' : '');
   el._profile = isSignedIn(); // v242: chi ha l'account vede «Chi sta leggendo?» al posto di «Accedi»
   if(el._profile) el.classList.add('lxc-profile');
   el._timeout = !el._profile && luxGuestOut(); // v248: finiti i 45 minuti da ospite: il biglietto al posto del capitolo nuovo
@@ -1915,67 +1858,57 @@ function luxCoverBuild(){
   el.setAttribute('aria-modal', 'true');
   el.tabIndex = -1;
   el._mode = mode;
-  el._art = artKey;
-  el._artSrc = artSrc;
-  el._peekCount = 0;
-  var sparks = '', embers = '';
-  for(var i = 0; i < 16; i++){ // scintille: direzioni sparse a raggiera
-    var a = (i / 16) * 360 + Math.random() * 20;
-    sparks += '<i style="--a:' + a.toFixed(0) + 'deg;--k:' + (1.3 + Math.random() * 1.1).toFixed(2) + ';--d:' + (Math.random() * 90).toFixed(0) + 'ms;--s:' + (2.4 + Math.random() * 2).toFixed(1) + 'px"></i>';
+  el._angle = 0;
+  var motes = '';
+  for(var i = 0; i < 12; i++){ // il pulviscolo nella luce delle lanterne
+    var lx = i % 2 ? 938 : 62;
+    motes += '<i style="--mx:' + (lx + (Math.random() - .5) * 170).toFixed(0) + ';--my:' + (880 + Math.random() * 280).toFixed(0) + ';--dx:' + ((Math.random() - .5) * 40).toFixed(0) +
+      'px;--t:' + (5 + Math.random() * 5).toFixed(1) + 's;--d:-' + (Math.random() * 9).toFixed(1) + 's"></i>';
   }
-  for(var j = 0; j < 14; j++){ // braci dal portale di fuoco (LUX, a sinistra), polvere di stelle da quello del cosmo (MEDUSA)
-    var left = j % 2 === 0, x = left ? 3 + Math.random() * 27 : 70 + Math.random() * 27;
-    embers += '<i class="' + (left ? 'f' : 's') + '" style="--x:' + x.toFixed(1) + '%;--dx:' + ((Math.random() - .5) * 60).toFixed(0) + 'px;--k:' + (.45 + Math.random() * .4).toFixed(2) +
-      ';--t:' + (6 + Math.random() * 6).toFixed(1) + 's;--d:-' + (Math.random() * 10).toFixed(1) + 's;--s:' + (2 + Math.random() * 2.5).toFixed(1) + 'px"></i>';
-  }
+  var leaf = function(side){
+    return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="porta-anta.webp" alt="" decoding="async"><img class="lxd-ring" src="porta-anello.webp" alt="" decoding="async"></div><i class="lxd-dim"></i></div>';
+  };
   el.innerHTML =
-    '<div class="lxc-table" aria-hidden="true"></div>' +
-    '<div class="lxc-brand" aria-hidden="true"><img src="logo-sm.webp" alt=""><span>LUX COMICS · MEDUSA COMICS</span></div>' +
-    '<label class="lxc-lang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg><span class="lxc-lang-code"></span><select id="luxCoverLang"></select></label>' +
-    '<div class="lxc-bookwrap"><div class="lxc-tilt">' +
-      '<div class="lxc-pages" aria-hidden="true"><img class="lxc-pages-bg" src="' + paper + '" alt=""><img class="lxc-pages-logo" src="logo-lg.webp" alt=""><p class="lxc-pages-txt"></p></div>' +
-      '<div class="lxc-sheet">' +
-        '<div class="lxc-cast" aria-hidden="true"><i class="lxc-castg"></i></div>' +
-        '<div class="lxc-face lxc-front">' +
-          '<img class="lxc-art" src="' + artSrc + '" alt="" decoding="async">' +
-          // (sotto i veli, la testata e il timbro: a riposo le due metà coincidono con l'immagine)
-          '<div class="lxc-sealfx" aria-hidden="true"><div class="lxc-core"></div><div class="lxc-half l"></div><div class="lxc-half r"></div>' +
-            '<svg class="lxc-zig" viewBox="0 0 100 100" preserveAspectRatio="none"><path pathLength="100" d="M50 0 L46 11 L54 23 L47 36 L55 49 L46 62 L53 75 L47 88 L50 100"/></svg>' +
-            '<div class="lxc-sparks">' + sparks + '</div></div>' +
-          '<div class="lxc-glow l" aria-hidden="true"></div><div class="lxc-glow r" aria-hidden="true"></div>' +
-          '<div class="lxc-embers" aria-hidden="true">' + embers + '</div>' +
-          '<div class="lxc-veil-top"></div><div class="lxc-veil-bottom"></div>' +
-          '<div class="lxc-mast"><div class="lxc-issue"><span class="lxc-issue-n"></span><span class="lxc-issue-m"></span></div>' +
-            '<div class="lxc-lux">LUX COMICS</div><div class="lxc-medusa">&amp; MEDUSA COMICS</div></div>' +
-          '<div class="lxc-stamp" aria-hidden="true"></div>' +
-          '<div class="lxc-burst" aria-hidden="true"></div>' +
-          '<button type="button" class="lxc-seal" data-lxc="seal"></button>' +
-          '<div class="lxc-seal-label" aria-hidden="true"></div>' +
-          '<div class="lxc-blurb hidden"><button type="button" class="lxc-blurb-main" data-lxc="title"><span class="lxc-blurb-pic"><img class="lxc-blurb-img" alt="" decoding="async"><i class="lxc-blurb-18" aria-hidden="true">18+</i></span>' +
-            '<span class="lxc-blurb-txt"><small class="lxc-blurb-tag"></small><b></b><span class="lxc-blurb-row"><em class="lxc-blurb-go"></em><span class="lxc-blurb-date"></span></span></span></button>' +
-            '<span class="lxc-blurb-dots hidden"></span></div>' +
-          '<div class="lxc-note" role="note"><small class="lxc-note-tag"></small><p class="lxc-note-txt"></p></div>' +
-          '<div class="lxc-barcode" aria-hidden="true"><div class="lxc-bars"></div><span>noxmorningstar.com</span></div>' +
-          '<div class="lxc-actions"><button type="button" class="lxc-btn lxc-primary" data-lxc="login"></button><button type="button" class="lxc-btn lxc-ghost" data-lxc="register"></button></div>' +
-          '<button type="button" class="lxc-guest" data-lxc="guest"></button>' +
-          '<div class="lxc-who"><button type="button" class="lxc-me" data-lxc="me"><span class="lxc-me-pic"><img alt="" decoding="async"></span>' +
-            '<span class="lxc-me-txt"><small class="lxc-me-q"></small><b class="lxc-me-name"></b></span><span class="lxc-me-go"></span></button></div>' +
-          '<div class="lxc-who-links"><button type="button" data-lxc="switch"></button><span aria-hidden="true">·</span><button type="button" data-lxc="logout"></button></div>' +
-          '<a class="lxc-luxtify" href="luxtify.html" data-lxc="luxtify"><span aria-hidden="true">💿</span><span class="lxc-lx-t">Luxtify</span></a>' +
-          '<div class="lxc-fshade" aria-hidden="true"></div>' +
-        '</div>' +
-        '<div class="lxc-face lxc-flap" aria-hidden="true"><div class="lxc-back"><img class="lxc-backseal" src="logo-lg.webp" alt=""><div class="lxc-exlibris"></div></div><div class="lxc-flshade"></div></div>' +
-        '<div class="lxc-corner" aria-hidden="true"></div>' +
+    '<i class="lxd-probe" aria-hidden="true"></i>' +
+    '<div class="lxd-scene" aria-hidden="true">' +
+      '<div class="lxd-wall"></div><div class="lxd-ground"></div>' +
+      (mode === 'wide' ? '<img class="lxd-win l" src="porta-finestra.webp" alt="" decoding="async"><img class="lxd-win r" src="porta-finestra.webp" alt="" decoding="async">' : '') +
+      '<div class="lxd-portal">' +
+        '<img class="lxd-room" src="porta-sala.webp" alt="" decoding="async">' +
+        '<div class="lxd-doors">' + leaf('l') + leaf('r') + '</div>' +
+        '<i class="lxd-seam"></i><i class="lxd-sill"></i>' +
+        '<img class="lxd-stone" alt="">' +
       '</div>' +
-    '</div></div>' +
-    '<p class="lxc-hint" aria-hidden="true"></p>';
-
-  var img = el.querySelector('.lxc-art');
-  var ready = function(){ img.classList.add('is-ready'); };
-  if(img.complete && img.naturalWidth) ready();
-  else { img.addEventListener('load', ready); img.addEventListener('error', ready); }
-  // le due metà del sigillo sono ritagliate dalla stessa immagine, esattamente al loro posto
-  Array.prototype.forEach.call(el.querySelectorAll('.lxc-half'), function(h){ h.style.backgroundImage = 'url("' + artSrc + '")'; });
+      '<i class="lxd-lamp l"></i><i class="lxd-lamp r"></i><i class="lxd-flood"></i>' +
+      '<div class="lxd-motes">' + motes + '</div>' +
+      '<i class="lxd-shade"></i>' +
+    '</div>' +
+    '<div class="lxd-push" aria-hidden="true"></div>' +
+    '<button type="button" class="lxd-knock" data-lxc="seal"></button>' +
+    '<div class="lxc-seal-label lxd-knock-label" aria-hidden="true"></div>' +
+    '<div class="lxd-top">' +
+      '<div class="lxc-issue lxd-plaque"><span class="lxc-issue-n"></span><span class="lxc-issue-m"></span></div>' +
+      '<label class="lxc-lang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg><span class="lxc-lang-code"></span><select id="luxCoverLang"></select></label>' +
+    '</div>' +
+    '<div class="lxd-ui">' +
+      '<div class="lxd-col lxd-col-a">' +
+        '<div class="lxc-blurb hidden"><button type="button" class="lxc-blurb-main" data-lxc="title">' +
+          '<span class="lxd-cnum" aria-hidden="true">741.5 · LUX</span><span class="lxd-code" aria-hidden="true"><i></i><small>noxmorningstar.com</small></span>' +
+          '<span class="lxc-blurb-pic"><img class="lxc-blurb-img" alt="" decoding="async"><i class="lxc-blurb-18" aria-hidden="true">18+</i></span>' +
+          '<span class="lxc-blurb-txt"><small class="lxc-blurb-tag"></small><b></b><span class="lxc-blurb-row"><em class="lxc-blurb-go"></em><span class="lxc-blurb-date"></span></span></span></button>' +
+          '<span class="lxc-blurb-dots hidden"></span></div>' +
+        '<div class="lxc-note" role="note"><small class="lxc-note-tag"></small><p class="lxc-note-txt"></p></div>' +
+        '<a class="lxc-luxtify" href="luxtify.html" data-lxc="luxtify"><span aria-hidden="true">💿</span><span class="lxc-lx-t">Luxtify</span></a>' +
+      '</div>' +
+      '<div class="lxd-col lxd-col-b">' +
+        '<div class="lxc-actions"><button type="button" class="lxc-btn lxc-primary" data-lxc="login"></button><button type="button" class="lxc-btn lxc-ghost" data-lxc="register"></button></div>' +
+        '<div class="lxc-who"><button type="button" class="lxc-me" data-lxc="me"><span class="lxc-me-pic"><img alt="" decoding="async"></span>' +
+          '<span class="lxc-me-txt"><small class="lxc-me-q"></small><b class="lxc-me-name"></b></span><span class="lxc-me-go"></span></button></div>' +
+        '<button type="button" class="lxc-guest" data-lxc="guest"></button>' +
+        '<div class="lxc-who-links"><button type="button" data-lxc="switch"></button><span aria-hidden="true">·</span><button type="button" data-lxc="logout"></button></div>' +
+        '<p class="lxc-hint" aria-hidden="true"></p>' +
+      '</div>' +
+    '</div>';
 
   // la lingua: come il selettore principale (così si aggiornano anche quello di lato e quello in «Tu»)
   var sel = el.querySelector('#luxCoverLang');
@@ -1993,28 +1926,39 @@ function luxCoverBuild(){
     if(!b || el !== luxCoverEl || el._opening) return;
     var act = b.getAttribute('data-lxc');
     if(act === 'luxtify'){ try { sessionStorage.setItem('lux_cover_ok', '1'); } catch(err){} return; } // il link porta a Luxtify
-    // v242: con l'account si rientra toccando il proprio profilo (o il sigillo); oppure si cambia account o si esce
-    if(el._profile && (act === 'me' || act === 'seal')){ luxCoverOpen(false, false); return; }
-    if(el._profile && act === 'title'){
-      if(el._chSwipeT && performance.now() - el._chSwipeT < 500) return;
-      luxCoverOpen(false, false, el._item || null);
+    var go = function(){
+      // v242: con l'account si rientra toccando il proprio profilo (o bussando); oppure si cambia account o si esce
+      if(el._profile && (act === 'me' || act === 'seal')){ luxCoverOpen(false, false); return; }
+      if(el._profile && act === 'title'){
+        if(el._chSwipeT && performance.now() - el._chSwipeT < 500) return;
+        luxCoverOpen(false, false, el._item || null);
+        return;
+      }
+      if(act === 'switch' || act === 'logout'){ luxCoverSignOut(el, act === 'switch'); return; }
+      if(el._timeout && (act === 'guest' || act === 'title')){ luxCoverWall(el); return; } // v252: finiti i 45 minuti, solo con l'account
+      if(act === 'guest'){ luxCoverOpen(true, false); return; }
+      if(act === 'title'){ // v239–v241: il capitolo nuovo si apre subito (ma non se il dito l'ha appena fatto scorrere)
+        if(el._chSwipeT && performance.now() - el._chSwipeT < 500) return;
+        luxCoverOpen(true, false, el._item || null);
+        return;
+      }
+      el._ret = act === 'register' ? 'register' : 'login';
+      luxCoverCard(true);
+      openAuth(el._ret);
+    };
+    // v294: con gli anelli si bussa (due colpi), poi è come il sigillo di prima: con l'account si entra, senza c'è la Tessera
+    if(act === 'seal' && !luxCoverReduced()){
+      if(el._knocking) return;
+      el._knocking = true;
+      luxDoorKnock(el);
+      luxCoverLater(420, function(){ el._knocking = false; if(el === luxCoverEl && !el._opening) go(); });
       return;
     }
-    if(act === 'switch' || act === 'logout'){ luxCoverSignOut(el, act === 'switch'); return; }
-    if(el._timeout && (act === 'guest' || act === 'title')){ luxCoverWall(el); return; } // v252: finiti i 45 minuti, solo con l'account
-    if(act === 'guest'){ luxCoverOpen(true, false); return; }
-    if(act === 'title'){ // v239–v241: il capitolo nuovo si apre subito (ma non se il dito l'ha appena fatto scorrere)
-      if(el._chSwipeT && performance.now() - el._chSwipeT < 500) return;
-      luxCoverOpen(true, false, el._item || null);
-      return;
-    }
-    el._ret = act === 'register' ? 'register' : 'login';
-    luxCoverCard(true);
-    openAuth(el._ret);
+    go();
   });
 
-  // v241: il riquadro dei capitoli nuovi si sfoglia col dito (e si ferma mentre lo si tocca o ci si
-  // passa col mouse); con la tastiera, le frecce
+  // v241: la scheda dei capitoli nuovi si sfoglia col dito (e si ferma mentre la si tocca o ci si passa col mouse);
+  // con la tastiera, le frecce
   var blurb = el.querySelector('.lxc-blurb'), bmain = el.querySelector('.lxc-blurb-main');
   blurb.addEventListener('pointerdown', function(e){
     if((el._chapters || []).length < 2 || el._opening) return;
@@ -2043,83 +1987,61 @@ function luxCoverBuild(){
     luxCoverChGo(el, el._chIdx + dir, dir);
   });
 
-  // l'orecchia in basso: la pagina segue il dito (oltre metà, o con uno strappo deciso, gira)
-  var corner = el.querySelector('.lxc-corner'), wrap = el.querySelector('.lxc-bookwrap');
-  function pointerOnSheet(e){
-    var r = wrap.getBoundingClientRect(), g = el._curl.g;
-    return { x: (e.clientX - r.left) * (g.W / (r.width || g.W)), y: (e.clientY - r.top) * (g.H / (r.height || g.H)) };
-  }
-  function dragEnd(e, cancel){
+  // v294: il portone si spinge (di lato, o in su come per spingerlo dentro): le ante seguono il dito e, oltre un
+  // certo punto (o con uno strappo deciso), si aprono. Un tocco solo: si socchiude e ricade
+  var push = el.querySelector('.lxd-push');
+  function pushEnd(e, cancel){
     var d = el._drag;
     if(!d) return;
     el._drag = null;
-    el._hover = false;
-    el.classList.remove('lxc-dragging');
-    var g = el._curl.g, P = el._curl.P || lxcRest(g), dt = Math.max(1, d.lt - d.pt);
-    var vx = (d.lx - d.px) / dt * (g.rtl ? -1 : 1); // velocità verso il dorso (px/ms, negativa = verso il dorso)
-    var past = g.rtl ? P.x > g.W * .55 : P.x < g.W * .45;
-    if(!cancel && (past || (vx < -.55 && Math.abs(d.lx - d.x0) > 40))) {
-      if(el._timeout && !el._profile){ lxcAnimate(el, P, lxcRest(g), 360, 0); luxCoverWall(el); return; } // v252: da ospite non si apre più: la pagina ricade e c'è «Crea account»
-      luxCoverOpen(!el._profile, true); return; // (con l'account si rientra come sé)
+    el.classList.remove('lxd-dragging');
+    var dt = Math.max(1, d.lt - d.pt), v = Math.hypot(d.lx - d.px, d.ly - d.py) / dt; // punti al millisecondo
+    var moved = Math.abs(d.lx - d.x0) + Math.abs(d.ly - d.y0);
+    if(!cancel && (el._angle > LUX_DOOR_OPEN * .38 || (v > .55 && el._angle > 8))){
+      if(el._timeout && !el._profile){ luxDoorTween(el, el._angle, 0, 420, 'thud'); luxCoverWall(el); return; } // v252: da ospite non si entra più: il portone ricade e c'è «Crea account»
+      luxCoverOpen(!el._profile, true); return; // (con l'account si entra come sé)
     }
-    if(!cancel && Math.abs(d.lx - d.x0) < 6 && Math.abs(d.ly - d.y0) < 6 && !luxCoverReduced()){
-      // solo un tocco sull'orecchia: la pagina si solleva un poco e ricade (si capisce che va tirata)
-      var up = { x: g.rtl ? g.W * .24 : g.W * .76, y: g.H - g.H * .09 };
-      lxcAnimate(el, P, up, 300, 0, function(){ lxcAnimate(el, up, lxcRest(g), 520, 0, function(){ lxcPeekLater(el); }); });
+    if(!cancel && moved < 8 && !luxCoverReduced()){
+      luxDoorTween(el, el._angle, 13, 260, 'out', function(){ luxDoorTween(el, 13, 0, 760, 'thud', function(){ luxDoorPeekLater(el, 9000); }); });
       return;
     }
-    lxcAnimate(el, P, lxcRest(g), 360, 0, function(){ lxcPeekLater(el); });
+    luxDoorTween(el, el._angle, 0, 460, 'thud', function(){ luxDoorPeekLater(el, 9000); });
   }
-  corner.addEventListener('pointerdown', function(e){
+  push.addEventListener('pointerdown', function(e){
     if(el._opening || el.classList.contains('lxc-anim') || (e.pointerType === 'mouse' && e.button !== 0)) return;
     clearTimeout(el._peekT);
-    cancelAnimationFrame(el._curl.raf);
-    var p = pointerOnSheet(e), now = performance.now();
-    el._drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, ly: e.clientY, start: p, P0: el._curl.P || lxcRest(el._curl.g), px: e.clientX, pt: now, lx: e.clientX, lt: now };
-    try { corner.setPointerCapture(e.pointerId); } catch(err){}
-    el.classList.add('lxc-dragging');
-    luxCoverTilt(el, null);
+    luxDoorStop(el);
+    var now = performance.now();
+    el._drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, a0: el._angle || 0, px: e.clientX, py: e.clientY, pt: now, lx: e.clientX, ly: e.clientY, lt: now };
+    try { push.setPointerCapture(e.pointerId); } catch(err){}
+    el.classList.add('lxd-dragging');
     e.preventDefault();
   });
-  corner.addEventListener('pointermove', function(e){
+  push.addEventListener('pointermove', function(e){
     var d = el._drag;
     if(!d || e.pointerId !== d.id) return;
-    var p = pointerOnSheet(e), now = performance.now();
-    d.px = d.lx; d.pt = d.lt; d.lx = e.clientX; d.lt = now; d.ly = e.clientY;
-    lxcCurl(el, lxcConstrain(el._curl.g, { x: d.P0.x + p.x - d.start.x, y: d.P0.y + p.y - d.start.y }));
+    d.px = d.lx; d.py = d.ly; d.pt = d.lt; d.lx = e.clientX; d.ly = e.clientY; d.lt = performance.now();
+    var half = Math.max(40, (el._k || .4) * 230); // mezzo vano della porta, in punti dello schermo
+    var amt = Math.max(Math.abs(e.clientX - d.x0), (d.y0 - e.clientY) * .7);
+    luxDoorAngle(el, d.a0 + amt / half * LUX_DOOR_OPEN * .9);
   });
-  corner.addEventListener('pointerenter', function(e){
+  push.addEventListener('pointerup', function(e){ if(el._drag && e.pointerId === el._drag.id) pushEnd(e, false); });
+  push.addEventListener('pointercancel', function(e){ pushEnd(e, true); });
+  push.addEventListener('lostpointercapture', function(e){ if(el._drag) pushEnd(e, false); });
+  // col mouse: passandoci sopra il portone si socchiude
+  push.addEventListener('pointerenter', function(e){
     if(e.pointerType !== 'mouse' || el._drag || el._opening || el.classList.contains('lxc-anim') || luxCoverReduced() || el._timeout) return;
     el._hover = true;
     clearTimeout(el._peekT);
-    lxcAnimate(el, el._curl.P || lxcRest(el._curl.g), lxcPeek(el._curl.g), 240, 0);
+    luxDoorTween(el, el._angle || 0, 9, 320, 'out');
   });
-  corner.addEventListener('pointerleave', function(){
+  push.addEventListener('pointerleave', function(){
     if(!el._hover) return;
     el._hover = false;
     if(el._drag || el._opening || el.classList.contains('lxc-anim')) return;
-    lxcAnimate(el, el._curl.P || lxcRest(el._curl.g), lxcRest(el._curl.g), 300, 0, function(){ lxcPeekLater(el); });
+    luxDoorTween(el, el._angle || 0, 0, 520, 'thud', function(){ luxDoorPeekLater(el, 9000); });
   });
-  corner.addEventListener('pointerup', function(e){ if(el._drag && e.pointerId === el._drag.id) dragEnd(e, false); });
-  corner.addEventListener('pointercancel', function(e){ dragEnd(e, true); });
-  corner.addEventListener('lostpointercapture', function(e){ if(el._drag) dragEnd(e, false); });
-
-  // computer: l'albo si inclina un poco seguendo il mouse
-  wrap.addEventListener('pointermove', function(e){
-    if(el._mode !== 'book' || e.pointerType !== 'mouse' || el._drag || el._opening || luxCoverReduced()) return;
-    var r = wrap.getBoundingClientRect();
-    if(!r.width || !r.height) return;
-    luxCoverTilt(el, { x: (e.clientX - r.left) / r.width - .5, y: (e.clientY - r.top) / r.height - .5 });
-  });
-  wrap.addEventListener('pointerleave', function(){ luxCoverTilt(el, null); });
   return el;
-}
-function luxCoverTilt(el, p){
-  var tilt = el && el.querySelector('.lxc-tilt');
-  if(!tilt) return;
-  if(!p){ tilt.style.removeProperty('--lxc-rx'); tilt.style.removeProperty('--lxc-ry'); return; }
-  tilt.style.setProperty('--lxc-ry', (p.x * 10).toFixed(2) + 'deg');
-  tilt.style.setProperty('--lxc-rx', (-p.y * 8).toFixed(2) + 'deg');
 }
 
 // v239: la «Tessera dell'Archivio» — la finestra di accesso, aperta dalla copertina, ne prende l'aspetto
@@ -2186,7 +2108,7 @@ function luxCoverDateText(s){
   catch(e){ try { return d.toLocaleDateString(undefined, o); } catch(e2){ return String(s).slice(0, 10); } }
 }
 
-// i testi nella lingua scelta (anche quando si cambia lingua con la copertina aperta)
+// i testi nella lingua scelta (anche quando si cambia lingua col portone davanti)
 function luxCoverTexts(){
   var el = luxCoverEl;
   if(!el) return;
@@ -2198,26 +2120,23 @@ function luxCoverTexts(){
   try { month = new Date().toLocaleDateString(luxLocale(), { month: 'long', year: 'numeric' }); }
   catch(e){ try { month = new Date().toLocaleDateString(undefined, { month: 'long', year: 'numeric' }); } catch(e2){} }
   q('.lxc-issue-m').textContent = month;
-  q('.lxc-stamp').textContent = t('lxcover.stamp');
   var coarse = false;
   try { coarse = window.matchMedia('(pointer: coarse)').matches; } catch(e){}
   q('.lxc-seal-label').textContent = t(coarse ? 'lxcover.sealTap' : 'lxcover.sealClick');
-  q('.lxc-seal').setAttribute('aria-label', t('lxcover.sealAria'));
+  q('.lxd-knock').setAttribute('aria-label', t('lxcover.sealAria'));
   q('[data-lxc="login"]').textContent = t('nav.login');
   q('[data-lxc="register"]').textContent = t('lxcover.signup');
   // v252: finiti i 45 minuti, in evidenza «Crea account» (è quello che chiede il biglietto)
   var lgb = q('[data-lxc="login"]'), rgb = q('[data-lxc="register"]'), wall = !!el._timeout;
   lgb.classList.toggle('lxc-primary', !wall); lgb.classList.toggle('lxc-ghost', wall);
   rgb.classList.toggle('lxc-primary', wall); rgb.classList.toggle('lxc-ghost', !wall);
-  q('[data-lxc="guest"]').textContent = t('lxcover.guest'); // v252: dopo i 45 minuti non c'è (l'albo si riapre solo con l'account)
+  q('[data-lxc="guest"]').textContent = t('lxcover.guest');
   q('.lxc-note-tag').textContent = t('lxguest.noteTag');
   q('.lxc-note-txt').textContent = t('lxguest.noteTxt').replace('{min}', String(LUX_GUEST_MIN));
   var lx = q('[data-lxc="luxtify"]');
   lx.setAttribute('aria-label', t('lxcover.luxtify'));
   lx.title = t('lxcover.luxtify');
-  q('.lxc-hint').textContent = el._timeout ? '' : t(el._profile ? 'lxcover.dragMe' : 'lxcover.drag'); // (col profilo si rientra come sé, non come ospite; v252: finito il tempo, niente)
-  q('.lxc-pages-txt').textContent = t('lxcover.open');
-  q('.lxc-exlibris').textContent = 'Ex libris · ' + t('hero.title1') + ' ' + t('hero.title2');
+  q('.lxc-hint').textContent = el._timeout ? '' : t(el._profile ? 'lxcover.dragMe' : 'lxcover.drag'); // (col profilo si entra come sé, non come ospite; finito il tempo, niente)
   var sel = q('#luxCoverLang');
   sel.value = currentLang;
   sel.setAttribute('aria-label', t('apptu.lang'));
@@ -2268,16 +2187,13 @@ function luxCoverMeFill(){
   q('[data-lxc="switch"]').textContent = t('lxcover.switchAcc');
   q('[data-lxc="logout"]').textContent = t('nav.logout');
 }
-// «Cambia account · Esci» sta tra Luxtify e l'orecchia: se non ci sta (parole lunghe, telefono stretto)
-// Luxtify resta solo l'icona e, se non basta, le parole si stringono un poco
+// sulla riga di Luxtify: «Sfoglia senza account» (o «Cambia account · Esci»). Se non ci sta (parole lunghe,
+// telefono stretto) Luxtify resta solo l'icona e, se non basta, le parole si stringono un poco
 function luxCoverFitLinks(){
   var el = luxCoverEl;
   if(!el) return;
-  el.classList.remove('lxc-lx-icon', 'lxc-links-small', 'lxc-me-compact');
-  // v244: a tutto schermo, se la colonna a destra è stretta (finestre quasi quadrate) il profilo torna compatto
-  var who = el._profile && el._cinema && el.querySelector('.lxc-who');
-  if(who && who.offsetWidth && who.offsetWidth < 290) el.classList.add('lxc-me-compact');
-  var row = el._profile && el.querySelector('.lxc-who-links');
+  el.classList.remove('lxc-lx-icon', 'lxc-links-small');
+  var row = el.querySelector(el._profile ? '.lxc-who-links' : '.lxc-guest');
   var over = function(){ return !!(row && row.offsetParent && row.scrollWidth > row.clientWidth + 1); };
   if(!over()) return;
   el.classList.add('lxc-lx-icon');
@@ -2315,7 +2231,7 @@ function luxCoverSetProfile(el, on){
   luxCoverTexts();
 }
 // il pulsante «Chiudi l'albo»: nel pannello «Tu» (telefono e computer), sotto il proprio nome accanto a «Il tuo profilo»
-var LXC_BOOK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7.5h6M12 3v6l1.5-1.2L15 9"/></svg>';
+var LXC_BOOK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 21V10.2C5.5 6.2 8.4 3 12 3s6.5 3.2 6.5 7.2V21M3.5 21h17M12 3.6V21"/><circle cx="10" cy="13.2" r="1.1"/><circle cx="14" cy="13.2" r="1.1"/></svg>'; // v294: il portone
 function luxCoverSyncButtons(){
   var can = !luxCoverSkipPage() && !luxCoverBot(); // v248: anche chi non ha l'account chiude l'albo
   var hint = t(isSignedIn() ? 'lxcover.closeHint' : 'lxguest.closeHint');
@@ -2487,48 +2403,47 @@ function luxCoverChNext(el, ms){
     luxCoverChNext(el, 5000);
   }, ms || 5000);
 }
-// il pulsante del sigillo va sopra il sigillo disegnato nell'immagine (che si adatta allo schermo);
-// lì vanno anche le due metà che si spezzano, i bagliori dei portali e le braci
+// v294: dove sta il portale (e tutto quello che gli sta intorno): --k (punti per unità del disegno), --px, --py.
+// In colonna il portale sta sopra la scheda e l'accesso, che coprono solo i gradini e il fondo delle ante; se lo
+// schermo è troppo basso perché si veda bene, prima sparisce la frase in fondo, poi la scheda (mai quella del link
+// di un capitolo, né il biglietto dei 45 minuti)
 function luxCoverPlaceSeal(){
   var el = luxCoverEl;
   if(!el) return;
-  var front = el.querySelector('.lxc-front');
-  var W = front.offsetWidth, H = front.offsetHeight;
-  if(!W || !H) return;
-  var A = LUX_COVER_ART[el._art];
-  var s = Math.max(W / A.w, H / A.h); // come object-fit: cover, appoggiata in alto (vedi .lxc-art)
-  var ox = (W - A.w * s) / 2;
-  var sx = ox + A.ex * A.w * s, sy = A.ey * A.h * s, sr = A.er * A.w * s;
-  var set = function(k, v){ front.style.setProperty(k, v.toFixed(1) + 'px'); };
-  set('--lxc-sx', sx); set('--lxc-sy', sy); set('--lxc-sr', sr);
-  set('--lxc-bgw', A.w * s); set('--lxc-bgh', A.h * s); set('--lxc-bgx', ox - (sx - sr)); set('--lxc-bgy', -(sy - sr));
-  A.portals.forEach(function(p, i){
-    set('--lxc-p' + i + 'x', ox + p[0] * A.w * s); set('--lxc-p' + i + 'y', p[1] * A.h * s);
-    set('--lxc-p' + i + 'w', p[2] * A.w * s); set('--lxc-p' + i + 'h', p[3] * A.h * s);
-  });
-  front.style.setProperty('--lxc-rise', (H * .5).toFixed(0) + 'px');
-  // la pagina: misure nuove, la piega dov'era
-  var c = lxcCurlInit(el);
-  if(!c.raf && !el._drag){
-    if(el.classList.contains('lxc-turned')) lxcCurl(el, lxcEnd(c.g));
-    else if(!el._opening) lxcCurl(el, el._hover ? lxcPeek(c.g) : lxcRest(c.g));
+  var w = window.innerWidth, h = window.innerHeight, wide = el._mode === 'wide';
+  var st = 0;
+  try { st = parseFloat(getComputedStyle(el.querySelector('.lxd-probe')).paddingTop) || 0; } catch(e){}
+  var ui = el.querySelector('.lxd-ui'), uiH = 0, k;
+  el.classList.remove('lxd-nohint', 'lxc-noblurb');
+  if(wide) k = luxDoorScale('wide', w, h, 0);
+  else {
+    var measure = function(){ uiH = ui.offsetHeight || 260; return luxDoorScale('tall', w, h - st, uiH); };
+    k = measure();
+    if(k < .25){ el.classList.add('lxd-nohint'); k = measure(); }
+    if(k < .25 && !el._arrive && !el._timeout){ el.classList.add('lxc-noblurb'); k = measure(); }
   }
-  // schermi bassi: si toglie quello che finirebbe sopra il sigillo o sotto i pulsanti
-  el.classList.remove('lxc-noblurb', 'lxc-nolabel');
-  luxCoverFitNote(el); // v248: il biglietto dei 45 minuti sul telefono girato
-  if(el._art !== 'tall') return;
-  // (v242: con il profilo «Tocca il sigillo» non c'è — si entra dal profilo — e sotto ci sono «Chi sta leggendo?» e i link)
-  var prof = !!el._profile;
-  var label = front.querySelector('.lxc-seal-label'), actions = front.querySelector(prof ? '.lxc-who' : '.lxc-actions');
-  var blurb = front.querySelector('.lxc-blurb'), barcode = front.querySelector('.lxc-barcode'), note = front.querySelector('.lxc-note');
-  var sealBottom = sy + sr + 10;
-  var labelBottom = sealBottom + (prof ? 0 : (label.offsetHeight || 26));
-  var lowTop = Infinity;
-  [blurb, barcode, note].forEach(function(x){ if(x && x.offsetParent) lowTop = Math.min(lowTop, x.offsetTop); }); // (v248: anche il biglietto)
-  // v243: il capitolo nuovo ha la precedenza sulla scritta sotto il sigillo: se non ci stanno tutti e due
-  // sparisce la scritta; il riquadro sparisce solo se finirebbe sopra il sigillo
-  if(labelBottom + 8 > lowTop) el.classList.add(sealBottom + 8 <= lowTop || el._arrive || el._timeout ? 'lxc-nolabel' : 'lxc-noblurb'); // v251: il capitolo del link non sparisce mai (v252: e neanche il biglietto dei 45 minuti)
-  if(!prof && labelBottom + 8 > actions.offsetTop) el.classList.add('lxc-nolabel');
+  var pw = LUX_DOOR.w * k, ph = LUX_DOOR.h * k, px = (w - pw) / 2, py;
+  if(wide) py = h - ph; // i gradini in fondo allo schermo
+  else { var top = st + 54, room = h - uiH - top - LUX_DOOR.show * k; py = top + Math.max(0, room) * .45; }
+  el._k = k;
+  var set = function(n, v){ el.style.setProperty(n, v); };
+  set('--k', k.toFixed(5)); set('--px', px.toFixed(1) + 'px'); set('--py', py.toFixed(1) + 'px'); set('--lxd-uih', uiH + 'px');
+  var stone = el.querySelector('.lxd-stone'), src = luxDoorPortalSrc(k);
+  if(stone.getAttribute('src') !== src) stone.setAttribute('src', src);
+  if(wide){
+    set('--lxd-col', Math.round(Math.max(230, Math.min(430, px + 150 * k - 30))) + 'px');
+    // le finestre accese: a metà dello spazio ai lati, se ci stanno senza toccare il portale
+    var ww = 360 * k, side = px + 30 * k;
+    el.classList.toggle('lxd-nowin', side < ww * 1.35);
+    set('--lxd-wl', (side / 2 - ww / 2).toFixed(1) + 'px'); set('--lxd-wr', (w - side / 2 - ww / 2).toFixed(1) + 'px');
+  }
+  // entrando: il vano della porta va al centro dello schermo e si ingrandisce finché lo riempie
+  var cx = px + 500 * k, cy = py + 1095 * k, s = Math.max(w / (460 * k), h / (810 * k)) * 1.14;
+  set('--lxd-ox', cx.toFixed(1) + 'px'); set('--lxd-oy', cy.toFixed(1) + 'px');
+  set('--lxd-tx', (w / 2 - cx).toFixed(1) + 'px'); set('--lxd-ty', (h / 2 - cy).toFixed(1) + 'px'); set('--lxd-s', s.toFixed(3));
+  // «Bussa al portone» sotto gli anelli, se non finisce sotto la colonna dei pulsanti
+  el.classList.toggle('lxd-nolabel', !wide && py + 1262 * k + 26 > h - uiH - 4);
+  luxDoorAngle(el, el._angle || 0);
 }
 
 // sotto la copertina il sito non si raggiunge (né col tasto Tab né coi lettori di schermo);
@@ -2554,32 +2469,30 @@ function luxCoverSetInert(on){
   })(document.body);
 }
 
-// how: 'enter' = appare (all'avvio); 'close' = si richiude sopra il sito (uscendo dall'account)
+// how: 'enter' = appare (all'avvio); 'close' = si esce dalla sala e il portone si richiude (uscendo dall'account)
 function luxCoverShow(how){
   if(luxCoverEl) return;
   try { luxZoomClose(); } catch(e){} // v253: lo zoom sulla tavola si chiude
   luxCoverClearTimers();
-  try { luxGuestOnClose(); } catch(e){} // v248: da ospite il tempo si ferma (e, se sono passati i 45 minuti, l'albo resta chiuso col biglietto)
+  try { luxGuestOnClose(); } catch(e){} // v248: da ospite il tempo si ferma (e, se sono passati i 45 minuti, il portone resta chiuso col biglietto)
   luxCoverScrollY = window.pageYOffset || 0;
   var el = luxCoverBuild();
-  var book = el._mode === 'book';
   var closing = how === 'close' && !luxCoverReduced();
   el.classList.add('lxc-anim', 'lxc-instant');
-  el.classList.add(closing ? 'lxc-turned' : 'lxc-enter');
-  if(closing && book) el.classList.add('lxc-zoom');
+  el.classList.add(closing ? 'lxd-inside' : 'lxc-enter');
+  if(closing) el.classList.add('lxd-closing', 'lxd-zoom');
   document.body.appendChild(el);
   luxCoverEl = el;
   if(how !== 'close' && !luxCoverLocked() && !luxGuestExpired()) luxCountEvent('cover_shown'); // v288: per le Statistiche (solo il numero)
   try { luxThemeColor(); } catch(e){} // v254
-  luxCoverFit(el); // v244: a tutto schermo sul computer, ingrandita (prima delle misure)
   document.documentElement.classList.add('lux-cover-on');
-  try { showEntryModeGate({ under: true }); } catch(e){ console.warn('[ingresso]', e); } // v248: la seconda pagina, sotto la copertina (se non è già stata scelta)
-  luxCoverTexts(); // (dentro: le misure e la piega a riposo)
-  try { if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if(el === luxCoverEl){ luxCoverFitLinks(); luxCoverFitNote(el); } }); } catch(e){} // (le misure vere arrivano con i caratteri)
-  if(closing) lxcCurl(el, lxcEnd(el._curl.g)); // si parte dalla pagina girata
+  try { showEntryModeGate({ under: true }); } catch(e){ console.warn('[ingresso]', e); } // v248: la seconda pagina, sotto il portone (se non è già stata scelta)
+  luxCoverTexts(); // (dentro: le misure del portale)
+  try { if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if(el === luxCoverEl && !el._opening){ luxCoverPlaceSeal(); luxCoverFitLinks(); } }); } catch(e){} // (le misure vere arrivano con i caratteri)
+  if(closing) luxDoorAngle(el, LUX_DOOR_OPEN); // si parte da dentro, col portone aperto
   luxCoverSetInert(true);
   try { el.focus({ preventScroll: true }); } catch(e){}
-  var img = el.querySelector('.lxc-art');
+  var stone = el.querySelector('.lxd-stone');
   var started = false;
   function go(){
     if(started || el !== luxCoverEl || el._opening) return; // (se intanto si sta già aprendo, ci pensa luxCoverOpen)
@@ -2592,64 +2505,59 @@ function luxCoverShow(how){
         luxCoverLater(480, function(){
           document.documentElement.classList.remove('lux-cover-wait');
           el.classList.remove('lxc-anim');
-          lxcPeekLater(el);
+          luxDoorPeekLater(el, 2600);
         });
         return;
       }
-      var unzoom = book ? 1150 : 0;
-      if(book) el.classList.remove('lxc-zoom');
-      luxCoverLater(unzoom, function(){
-        el.classList.remove('lxc-turned');
-        var g = el._curl.g;
-        lxcAnimate(el, lxcEnd(g), lxcRest(g), 1150, g.H * .26, function(){
-          el.classList.add('lxc-stamping');
-          luxCoverLater(650, function(){
-            el.classList.remove('lxc-stamping', 'lxc-anim');
+      // si esce dalla sala (all'indietro, fino al portone) e il portone si richiude, con un colpo
+      el.classList.remove('lxd-inside', 'lxd-zoom');
+      luxCoverLater(620, function(){
+        luxDoorTween(el, LUX_DOOR_OPEN, 0, 1050, 'thud', function(){
+          el.classList.add('lxd-thud');
+          try { if(navigator.vibrate) navigator.vibrate(20); } catch(e){}
+          el.classList.remove('lxd-closing');
+          luxCoverLater(450, function(){
+            el.classList.remove('lxd-thud', 'lxc-anim');
             var b = el.querySelector(el._profile ? '[data-lxc="me"]' : '[data-lxc="' + (el._timeout ? 'register' : 'login') + '"]'); // (v252: dopo i 45 minuti, «Crea account»)
             try { if(b) b.focus({ preventScroll: true }); } catch(e){}
-            lxcPeekLater(el);
+            luxDoorPeekLater(el, 8000);
           });
         });
       });
     }); });
   }
-  // si aspetta l'immagine (al massimo poco più di un secondo), così non compare una copertina vuota
-  if(img.classList.contains('is-ready')) go();
-  else { img.addEventListener('load', go); img.addEventListener('error', go); luxCoverLater(1200, go); }
+  // si aspetta la pietra del portale (al massimo poco più di un secondo), così non compare un portone a metà
+  if(stone.complete && stone.naturalWidth) go();
+  else { stone.addEventListener('load', go); stone.addEventListener('error', go); luxCoverLater(1200, go); }
 }
 
-// l'apertura: il sigillo si spezza, la pagina si solleva e gira (dal computer poi ci si avvicina alla pagina)
+// v294: l'apertura: il portone si apre verso l'interno, si vede la sala e ci si entra (poi il sito)
 function luxCoverOpen(guest, fromDrag, openItem){
   var el = luxCoverEl;
   if(!el || el._opening) return;
   el._opening = true;
   luxCoverClearTimers();
   clearTimeout(el._peekT);
-  luxCoverTilt(el, null);
   luxCoverCard(false);
-  el.classList.remove('lxc-enter', 'lxc-instant', 'lxc-stamping');
+  el.classList.remove('lxc-enter', 'lxc-instant', 'lxd-knocking', 'lxd-closing', 'lxd-inside', 'lxd-dragging');
   el.classList.add('lxc-anim');
   document.documentElement.classList.remove('lux-cover-wait');
   if(luxCoverReduced()){
+    luxDoorStop(el);
     el.classList.add('lxc-fade');
     luxCoverLater(400, function(){ luxCoverFinish(guest, openItem); });
     return;
   }
-  var book = el._mode === 'book', c = el._curl;
-  var crack = fromDrag ? 0 : 600;
-  if(crack){
-    el.classList.add('lxc-cracking');
-    luxCoverLater(200, function(){ try { if(navigator.vibrate) navigator.vibrate([16, 40, 24]); } catch(e){} }); // Android: il sigillo si spezza anche in mano
-  }
-  luxCoverLater(crack, function(){
-    el.classList.remove('lxc-dragging');
-    el.classList.add('lxc-turned');
-    var g = c.g, from = c.P || lxcRest(g);
-    lxcAnimate(el, from, lxcEnd(g), book ? 1150 : 1000, fromDrag ? g.H * .12 : g.H * .26, function(){
-      if(!book){ luxCoverFinish(guest, openItem); return; }
-      luxCoverLater(220, function(){ // un attimo sul libro aperto, poi dentro
-        el.classList.add('lxc-zoom');
-        luxCoverLater(780, function(){ luxCoverFinish(guest, openItem); });
+  el.classList.add('lxd-opening'); // i pulsanti spariscono, la luce della sala cresce
+  var from = el._angle || 0;
+  luxCoverLater(fromDrag ? 0 : 120, function(){
+    try { if(navigator.vibrate && !fromDrag) navigator.vibrate(12); } catch(e){}
+    luxDoorTween(el, from, LUX_DOOR_OPEN, fromDrag ? 620 : 980, fromDrag ? 'out' : '');
+    luxCoverLater(fromDrag ? 300 : 560, function(){
+      el.classList.add('lxd-zoom'); // si entra: il vano si avvicina finché riempie lo schermo
+      luxCoverLater(780, function(){
+        el.classList.add('lxd-gone'); // e la sala lascia il posto al sito
+        luxCoverLater(330, function(){ luxCoverFinish(guest, openItem); });
       });
     });
   });
@@ -2657,7 +2565,7 @@ function luxCoverOpen(guest, fromDrag, openItem){
 function luxCoverFinish(guest, openItem){
   var el = luxCoverEl;
   luxCoverClearTimers();
-  if(el){ clearTimeout(el._peekT); clearTimeout(el._chTimer); clearTimeout(el._chT); if(el._curl) cancelAnimationFrame(el._curl.raf); }
+  if(el){ clearTimeout(el._peekT); clearTimeout(el._chTimer); clearTimeout(el._chT); clearTimeout(el._knockT); luxDoorStop(el); }
   luxCoverSetInert(false);
   if(el && el.parentNode) el.parentNode.removeChild(el);
   luxCoverEl = null;
@@ -2712,7 +2620,7 @@ function luxCoverRelang(){
   try { luxGateRelang(); luxNudgeTexts(); } catch(e){} // v248: la seconda pagina e l'invito nella lingua nuova
   try { luxZoomRelang(); } catch(e){} // v253: «Ingrandisci» e lo zoom nella lingua nuova
 }
-// telefono girato o finestra ridimensionata: il sigillo si risistema (o la copertina si rifà)
+// telefono girato o finestra ridimensionata: il portone si risistema (o, se cambia la disposizione, si rifà)
 function luxCoverOnResize(){
   if(!luxCoverEl) return;
   clearTimeout(luxCoverResizeT);
@@ -2720,13 +2628,10 @@ function luxCoverOnResize(){
     var el = luxCoverEl;
     if(!el || el._opening || el._drag) return;
     if(el.classList.contains('lxc-anim')){ luxCoverOnResize(); return; } // si risistema appena finisce l'animazione
-    var mode = luxCoverMode(), art = luxCoverArtKey(mode);
-    if(mode === el._mode && art === el._art && luxCoverCinema() === !!el._cinema && (!el._cinema || luxCoverArtSrc(art) === el._artSrc)){
-      luxCoverFit(el); luxCoverPlaceSeal(); luxCoverFitLinks(); return;
-    }
+    if(luxCoverMode() === el._mode){ luxCoverPlaceSeal(); luxCoverFitLinks(); return; }
     var had = el.contains(document.activeElement), carded = el.classList.contains('lxc-carded');
     clearTimeout(el._peekT);
-    if(el._curl) cancelAnimationFrame(el._curl.raf);
+    luxDoorStop(el);
     luxCoverSetInert(false);
     var nel = luxCoverBuild();
     nel._ret = el._ret;
@@ -2734,11 +2639,10 @@ function luxCoverOnResize(){
     clearTimeout(el._chTimer);
     el.parentNode.replaceChild(nel, el);
     luxCoverEl = nel;
-    luxCoverFit(nel);
     if(carded) nel.classList.add('lxc-carded');
     luxCoverTexts();
     luxCoverSetInert(true);
-    lxcPeekLater(nel);
+    luxDoorPeekLater(nel, 3000);
     if(had){ try { nel.focus({ preventScroll: true }); } catch(e){} }
   }, 150);
 }
@@ -2880,18 +2784,9 @@ function luxGuestTimeUp(){
   try { luxCoverShow('close'); } catch(e){ console.warn('[copertina]', e); }
 }
 
-// il biglietto sul telefono girato (e sulle finestre basse): se non sta sotto la testata, prima il testo
-// si stringe, poi resta solo il titolo («L'albo si è chiuso»); in verticale ci pensa luxCoverPlaceSeal
+// v248/v294: il biglietto dei 45 minuti sta nella colonna dei pulsanti (o in basso a sinistra): non copre più niente
 function luxCoverFitNote(el){
-  if(!el) return;
-  el.classList.remove('lxc-note-sm', 'lxc-note-tag-only');
-  if(!el._timeout || el._art === 'tall') return;
-  var note = el.querySelector('.lxc-note'), mast = el.querySelector('.lxc-mast');
-  if(!note || !note.offsetParent || !mast) return;
-  var clash = function(){ return note.offsetTop < mast.offsetTop + mast.offsetHeight + 8; };
-  if(!clash()) return;
-  el.classList.add('lxc-note-sm');
-  if(clash()) el.classList.add('lxc-note-tag-only');
+  if(el) el.classList.remove('lxc-note-sm', 'lxc-note-tag-only');
 }
 
 /* ---- l'invito a creare l'account ---- */
