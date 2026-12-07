@@ -7732,3 +7732,79 @@ html.lux-rtl .lxd-compact .lxc-blurb-dots{right:auto;left:6px;}
   .lxd-tall .lxd-ui{gap:9px 12px;}
   .lxd-tall .lxc-btn{min-height:44px;}
 }
+/* ============ v297: LA RADIO — le copertine delle canzoni negli elenchi, i titoli puliti, Notiziari e Relax ============
+   Nell'elenco: la copertina della canzone al posto del logo (il logo piccolo nell'angolo, con un anello del colore dello
+   sfondo), sotto il nome la canzone in chiaro e chi la canta più tenue. Le sezioni Notiziari (azzurro carta di giornale)
+   e Relax (lavanda di luna) come Anime e manga: il bottone in evidenza, il titolo con la sua tinta, i bottoni per saltare
+   a una categoria, le categorie con il loro titolo e quante radio ci sono. */
+.rd-row{--rd-ring:var(--rd-bg);}
+.rd-row:hover,.rd-row.is-on{--rd-ring:var(--rd-card);}
+.rd-logo.rd-rc{overflow:visible;}
+.rd-logo.rd-rc>img:not(.rd-rc-img){border-radius:inherit;}
+.rd-rc-img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:inherit;background:var(--rd-card2,#1d1112);animation:rd-rc-in .35s ease both;}
+@keyframes rd-rc-in{from{opacity:0;}to{opacity:1;}}
+.rd-rc-badge{position:absolute;right:-5px;bottom:-5px;z-index:2;width:24px;height:24px;border-radius:7px;overflow:hidden;display:flex;align-items:center;justify-content:center;
+  background:hsl(var(--rd-h,10) 34% 26%);color:#f6ead2;box-shadow:0 0 0 2px var(--rd-ring,var(--rd-bg,#0b0607));}
+.rd-rc-badge b{font:700 9px 'Cinzel',Georgia,serif;letter-spacing:0;}
+.rd-rc-badge img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;}
+[dir="rtl"] .rd-rc-badge{right:auto;left:-5px;}
+/* nelle schede (Le tue radio, ascoltate di recente, Luxtify, a tutto schermo) il logo sta dentro l'angolo */
+.rd-card .rd-logo.rd-rc{overflow:hidden;background-clip:padding-box;}
+.rd-card .rd-rc-badge{right:6px;bottom:6px;width:30px;height:30px;border-radius:8px;box-shadow:0 1px 5px rgba(0,0,0,0.5);}
+.rd-card .rd-rc-badge b{font-size:11px;}
+[dir="rtl"] .rd-card .rd-rc-badge{right:auto;left:6px;}
+/* la canzone sotto il nome */
+.rd-song{font-size:14.5px;line-height:1.3;color:var(--rd-dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.rd-song:empty{display:none;}
+.rd-song-t{color:var(--rd-ink);font-weight:500;}
+.rd-song-n,.rd-song-o{color:var(--rd-goldb);}
+.rd-card-song{font-size:12.5px;line-height:1.25;color:var(--rd-dim,#a89a7c);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.rd-card-song:empty{display:none;}
+.rd-card-song .rd-song-t{color:var(--rd-ink,#f0e4cd);font-weight:400;}
+#luxtifyRadioRow .rd-card-song,#luxtifyAnimeRow .rd-card-song{color:#a89a7c;}
+#luxtifyRadioRow .rd-card-song .rd-song-t,#luxtifyAnimeRow .rd-card-song .rd-song-t{color:var(--lx-ink,#f0e4cd);}
+#luxtifyRadioRow .rd-song-n,#luxtifyAnimeRow .rd-song-n,#luxtifyRadioRow .rd-song-o,#luxtifyAnimeRow .rd-song-o{color:var(--lx-goldb,#e3c273);}
+@media (prefers-reduced-motion:reduce){ .rd-rc-img{animation:none;} }
+/* i bottoni Notiziari e Relax fra i generi */
+.rd-chip-news{border-color:rgba(127,178,229,0.55);background:linear-gradient(135deg,rgba(127,178,229,0.18),rgba(127,178,229,0.04)),var(--rd-card);}
+.rd-chip-news:hover{border-color:#7fb2e5;}
+.rd-chip-news[aria-pressed="true"]{background:#7fb2e5;border-color:#7fb2e5;color:#0c1a2a;}
+.rd-chip-relax{border-color:rgba(185,166,232,0.55);background:linear-gradient(135deg,rgba(185,166,232,0.18),rgba(185,166,232,0.04)),var(--rd-card);}
+.rd-chip-relax:hover{border-color:#b9a6e8;}
+.rd-chip-relax[aria-pressed="true"]{background:#b9a6e8;border-color:#b9a6e8;color:#1b1230;}
+body.theme-light .rd-chip-news{border-color:rgba(31,95,158,0.42);background:linear-gradient(135deg,rgba(31,95,158,0.1),rgba(31,95,158,0.02)),var(--rd-card);}
+body.theme-light .rd-chip-news:hover{border-color:#1f5f9e;}
+body.theme-light .rd-chip-news[aria-pressed="true"]{background:#1f5f9e;border-color:#1f5f9e;color:#ffffff;}
+body.theme-light .rd-chip-relax{border-color:rgba(91,63,166,0.42);background:linear-gradient(135deg,rgba(91,63,166,0.1),rgba(91,63,166,0.02)),var(--rd-card);}
+body.theme-light .rd-chip-relax:hover{border-color:#5b3fa6;}
+body.theme-light .rd-chip-relax[aria-pressed="true"]{background:#5b3fa6;border-color:#5b3fa6;color:#ffffff;}
+/* il titolo della sezione */
+.rd-sec-head{--rd-tint:127,178,229;--rd-ta:0.2;--rd-tb:0.36;display:flex;align-items:center;gap:12px;margin:4px 2px 0;padding:14px 16px;border-radius:16px;
+  border:1px solid rgba(var(--rd-tint),var(--rd-tb));background:radial-gradient(120% 150% at 0% 0%,rgba(var(--rd-tint),var(--rd-ta)),rgba(var(--rd-tint),0) 62%),var(--rd-card);}
+.rd-sec-relax{--rd-tint:185,166,232;}
+body.theme-light .rd-sec-head{--rd-tint:31,95,158;--rd-ta:0.1;--rd-tb:0.28;}
+body.theme-light .rd-sec-relax{--rd-tint:91,63,166;}
+[dir="rtl"] .rd-sec-head{background:radial-gradient(120% 150% at 100% 0%,rgba(var(--rd-tint),var(--rd-ta)),rgba(var(--rd-tint),0) 62%),var(--rd-card);}
+.rd-sec-tx{flex:1;min-width:0;}
+.rd-sec-t{margin:0;font-family:'Cinzel',serif;font-size:19px;font-weight:600;letter-spacing:.03em;line-height:1.2;color:var(--rd-ink);overflow-wrap:anywhere;}
+.rd-sec-sub{margin:4px 0 0;font-size:15.5px;line-height:1.35;color:var(--rd-dim);}
+/* saltare a una categoria */
+.rd-sjumps{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:10px 0 0;padding:2px 2px 4px;}
+.rd-sjumps::-webkit-scrollbar{display:none;}
+.rd-sjump{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:4px 14px;border-radius:19px;border:1px solid var(--rd-line);background:none;color:var(--rd-ink);
+  font:500 15px 'Crimson Pro',Georgia,serif;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.rd-sjump:hover{border-color:var(--rd-gold);}
+.rd-sjump:focus-visible{outline:2px solid var(--rd-goldb);outline-offset:2px;}
+/* le categorie */
+.rd-sg{scroll-margin-top:10px;}
+.rd-sg-h{display:flex;align-items:center;gap:9px;margin:22px 2px 8px;font-family:'Cinzel',Georgia,serif;font-size:16.5px;font-weight:600;letter-spacing:.02em;line-height:1.25;color:var(--rd-ink);}
+.rd-sg-i{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:20px;font-size:16px;line-height:1;}
+.rd-sg-i .rd-ico{width:16px;height:16px;color:var(--rd-gold);}
+.rd-sjump .rd-sg-i{min-width:0;font-size:15px;}
+.rd-sjump .rd-sg-i .rd-ico{width:15px;height:15px;}
+.rd-sg-t{min-width:0;overflow-wrap:anywhere;}
+.rd-sg-n{margin-inline-start:auto;padding-inline-start:8px;font:400 11px 'Space Mono',monospace;letter-spacing:.04em;color:var(--rd-dim);}
+.rd-sg-more{padding-top:8px;}
+.rd-sg-hit{animation:rd-sg-hit 1.6s ease;}
+@keyframes rd-sg-hit{0%,45%{color:var(--rd-goldb);}100%{color:var(--rd-ink);}}
+@media (prefers-reduced-motion:reduce){ .rd-sg-hit{animation:none;} }

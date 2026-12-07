@@ -1475,6 +1475,21 @@ Object.assign(STR.bn, {"lxcover.sealTap": "দরজায় কড়া ন�
 Object.assign(STR.ar, {"lxcover.sealTap": "اطرق الباب", "lxcover.sealClick": "اطرق الباب", "lxcover.sealAria": "اطرق الباب: سجّل الدخول إلى الأرشيف", "lxcover.drag": "أو ادفع الباب وادخل كزائر", "lxcover.dragMe": "أو ادفع الباب وادخل", "lxcover.aria": "باب الأرشيف: سجّل الدخول أو ادخل", "lxcover.closeBtn": "أغلق الباب", "lxcover.closeHint": "أغلق الباب دون تسجيل الخروج: المس ملفك الشخصي لتفتحه من جديد", "lxguest.closeHint": "أغلق باب الموقع: افتحه من جديد متى شئت، حتى من دون حساب", "lxguest.noteTag": "أُغلق الباب", "lxguest.n3Title": "يُغلق الباب عند الساعة {time}"});
 Object.assign(STR.pnb, {"lxcover.sealTap": "بوہا کھڑکاؤ", "lxcover.sealClick": "بوہا کھڑکاؤ", "lxcover.sealAria": "بوہا کھڑکاؤ: آرکائیو وچ لاگ ان کرو", "lxcover.drag": "یا بوہا دھک کے مہمان وانگوں اندر آؤ", "lxcover.dragMe": "یا بوہا دھک کے اندر آؤ", "lxcover.aria": "آرکائیو دا بوہا: لاگ ان کرو یا اندر آؤ", "lxcover.closeBtn": "بوہا بند کرو", "lxcover.closeHint": "لاگ آؤٹ کیتے بغیر بوہا بند کرو: اپنے پروفائل تے ٹیپ کرو تے ایہ فیر کھل جاوے گا", "lxguest.closeHint": "سائٹ دا بوہا بند کرو: جدوں جی کرے فیر کھولو، اکاؤنٹ توں بغیر وی", "lxguest.noteTag": "بوہا بند ہو گیا اے", "lxguest.n3Title": "{time} وجے بوہا بند ہو جاوے گا"});
 Object.assign(STR.ro, {"lxcover.sealTap": "Bate la ușă", "lxcover.sealClick": "Bate la ușă", "lxcover.sealAria": "Bate la ușă: intră în Arhivă", "lxcover.drag": "Sau împinge ușa și intră ca vizitator", "lxcover.dragMe": "Sau împinge ușa și intră", "lxcover.aria": "Ușa Arhivei: conectează-te sau intră", "lxcover.closeBtn": "Închide ușa", "lxcover.closeHint": "Închide ușa fără să ieși: se redeschide când îți atingi profilul", "lxguest.closeHint": "Închide ușa site-ului: o redeschizi când vrei, chiar și fără cont", "lxguest.noteTag": "Ușa s-a închis", "lxguest.n3Title": "La {time} ușa se închide"});
+// v297: la Radio: Notiziari e Relax, divisi per categorie
+Object.assign(STR.it, {"radio.g.news": "Notiziari", "radio.g.relax": "Relax", "radio.newsSub": "Giornali radio, attualità, sport e approfondimenti: dal tuo paese e dal mondo.", "radio.relaxSub": "Musica per rilassarsi, concentrarsi o dormire, divisa per atmosfera.", "radio.sg.news": "Notizie", "radio.sg.talk": "Parlato e cultura", "radio.sg.sport": "Sport", "radio.sg.world": "Dal mondo", "radio.sg.here": "Dal tuo paese", "radio.sg.relax": "Musica rilassante", "radio.sg.lounge": "Lounge e chill out", "radio.sg.jazz": "Smooth jazz", "radio.sg.piano": "Piano e strumentale", "radio.sg.lofi": "Lo-fi", "radio.sg.ambient": "Ambient", "radio.sg.zen": "Meditazione e natura", "radio.sg.sleep": "Per dormire", "radio.secMore": "Altre {n}", "radio.secNone": "Adesso non trovo radio per questa sezione: riprova fra poco.", "radio.secJump": "Vai a"});
+Object.assign(STR.en, {"radio.g.relax": "Relax", "radio.newsSub": "News bulletins, current affairs, sport and talk: from your country and around the world.", "radio.relaxSub": "Music to unwind, focus or sleep, sorted by mood.", "radio.sg.news": "News", "radio.sg.talk": "Talk & culture", "radio.sg.sport": "Sport", "radio.sg.world": "Around the world", "radio.sg.here": "From your country", "radio.sg.relax": "Relaxing music", "radio.sg.lounge": "Lounge & chill-out", "radio.sg.jazz": "Smooth jazz", "radio.sg.piano": "Piano & instrumental", "radio.sg.lofi": "Lo-fi", "radio.sg.ambient": "Ambient", "radio.sg.zen": "Meditation & nature", "radio.sg.sleep": "For sleep", "radio.secMore": "{n} more", "radio.secNone": "I can’t find stations for this section right now: try again in a moment.", "radio.secJump": "Jump to"});
+Object.assign(STR.es, {"radio.g.relax": "Relax", "radio.newsSub": "Boletines, actualidad, deporte y análisis: de tu país y del mundo.", "radio.relaxSub": "Música para relajarse, concentrarse o dormir, ordenada por ambiente.", "radio.sg.news": "Noticias", "radio.sg.talk": "Tertulia y cultura", "radio.sg.sport": "Deportes", "radio.sg.world": "Del mundo", "radio.sg.here": "De tu país", "radio.sg.relax": "Música relajante", "radio.sg.lounge": "Lounge y chill out", "radio.sg.jazz": "Smooth jazz", "radio.sg.piano": "Piano e instrumental", "radio.sg.lofi": "Lo-fi", "radio.sg.ambient": "Ambient", "radio.sg.zen": "Meditación y naturaleza", "radio.sg.sleep": "Para dormir", "radio.secMore": "{n} más", "radio.secNone": "Ahora no encuentro radios para esta sección: inténtalo de nuevo en un rato.", "radio.secJump": "Ir a"});
+Object.assign(STR.fr, {"radio.g.relax": "Détente", "radio.newsSub": "Journaux, actualité, sport et débats : de votre pays et du monde entier.", "radio.relaxSub": "De la musique pour se détendre, se concentrer ou dormir, classée par ambiance.", "radio.sg.news": "Infos", "radio.sg.talk": "Débats et culture", "radio.sg.sport": "Sport", "radio.sg.world": "Du monde entier", "radio.sg.here": "De votre pays", "radio.sg.relax": "Musique relaxante", "radio.sg.lounge": "Lounge et chill-out", "radio.sg.jazz": "Smooth jazz", "radio.sg.piano": "Piano et instrumental", "radio.sg.lofi": "Lo-fi", "radio.sg.ambient": "Ambient", "radio.sg.zen": "Méditation et nature", "radio.sg.sleep": "Pour dormir", "radio.secMore": "{n} de plus", "radio.secNone": "Je ne trouve pas de radios pour cette rubrique pour le moment : réessayez dans un instant.", "radio.secJump": "Aller à"});
+Object.assign(STR.de, {"radio.g.relax": "Entspannung", "radio.newsSub": "Nachrichten, Aktuelles, Sport und Hintergründe: aus deinem Land und aus aller Welt.", "radio.relaxSub": "Musik zum Entspannen, Konzentrieren oder Einschlafen, nach Stimmung sortiert.", "radio.sg.news": "Nachrichten", "radio.sg.talk": "Wort und Kultur", "radio.sg.sport": "Sport", "radio.sg.world": "Aus aller Welt", "radio.sg.here": "Aus deinem Land", "radio.sg.relax": "Entspannende Musik", "radio.sg.lounge": "Lounge & Chill-out", "radio.sg.jazz": "Smooth Jazz", "radio.sg.piano": "Klavier & Instrumental", "radio.sg.lofi": "Lo-Fi", "radio.sg.ambient": "Ambient", "radio.sg.zen": "Meditation & Natur", "radio.sg.sleep": "Zum Einschlafen", "radio.secMore": "{n} weitere", "radio.secNone": "Gerade finde ich keine Sender für diesen Bereich: Versuch es gleich noch einmal.", "radio.secJump": "Springe zu"});
+Object.assign(STR.pt, {"radio.g.relax": "Relax", "radio.newsSub": "Noticiários, atualidade, esporte e debates: do seu país e do mundo.", "radio.relaxSub": "Música para relaxar, se concentrar ou dormir, separada por clima.", "radio.sg.news": "Notícias", "radio.sg.talk": "Debates e cultura", "radio.sg.sport": "Esportes", "radio.sg.world": "Do mundo", "radio.sg.here": "Do seu país", "radio.sg.relax": "Música relaxante", "radio.sg.lounge": "Lounge e chill out", "radio.sg.jazz": "Smooth jazz", "radio.sg.piano": "Piano e instrumental", "radio.sg.lofi": "Lo-fi", "radio.sg.ambient": "Ambient", "radio.sg.zen": "Meditação e natureza", "radio.sg.sleep": "Para dormir", "radio.secMore": "Mais {n}", "radio.secNone": "Agora não encontro rádios para esta seção: tente de novo daqui a pouco.", "radio.secJump": "Ir para"});
+Object.assign(STR.ru, {"radio.g.relax": "Релакс", "radio.newsSub": "Выпуски новостей, события, спорт и аналитика: из вашей страны и со всего мира.", "radio.relaxSub": "Музыка, чтобы расслабиться, сосредоточиться или уснуть, по настроению.", "radio.sg.news": "Новости", "radio.sg.talk": "Разговорное и культура", "radio.sg.sport": "Спорт", "radio.sg.world": "Со всего мира", "radio.sg.here": "Из вашей страны", "radio.sg.relax": "Расслабляющая музыка", "radio.sg.lounge": "Лаунж и чилаут", "radio.sg.jazz": "Смус-джаз", "radio.sg.piano": "Фортепиано и инструментальная", "radio.sg.lofi": "Lo-fi", "radio.sg.ambient": "Эмбиент", "radio.sg.zen": "Медитация и природа", "radio.sg.sleep": "Для сна", "radio.secMore": "Ещё {n}", "radio.secNone": "Сейчас не удаётся найти станции для этого раздела: попробуйте чуть позже.", "radio.secJump": "Перейти к"});
+Object.assign(STR.zh, {"radio.g.relax": "放松", "radio.newsSub": "新闻快报、时事、体育和深度节目：来自你的国家和世界各地。", "radio.relaxSub": "放松、专注或入睡的音乐，按氛围分类。", "radio.sg.news": "新闻", "radio.sg.talk": "谈话与文化", "radio.sg.sport": "体育", "radio.sg.world": "世界各地", "radio.sg.here": "来自你的国家", "radio.sg.relax": "轻松音乐", "radio.sg.lounge": "Lounge 与 Chill-out", "radio.sg.jazz": "柔和爵士", "radio.sg.piano": "钢琴与器乐", "radio.sg.lofi": "Lo-fi", "radio.sg.ambient": "氛围音乐", "radio.sg.zen": "冥想与自然", "radio.sg.sleep": "助眠", "radio.secMore": "另外 {n} 个", "radio.secNone": "现在找不到这个栏目的电台，请稍后再试。", "radio.secJump": "跳转到"});
+Object.assign(STR.ja, {"radio.g.relax": "リラックス", "radio.newsSub": "ニュース、時事、スポーツ、トーク番組：あなたの国と世界から。", "radio.relaxSub": "くつろぐ・集中する・眠るための音楽を、雰囲気ごとに。", "radio.sg.news": "ニュース", "radio.sg.talk": "トークと文化", "radio.sg.sport": "スポーツ", "radio.sg.world": "世界から", "radio.sg.here": "あなたの国から", "radio.sg.relax": "リラックス音楽", "radio.sg.lounge": "ラウンジ & チルアウト", "radio.sg.jazz": "スムースジャズ", "radio.sg.piano": "ピアノとインスト", "radio.sg.lofi": "ローファイ", "radio.sg.ambient": "アンビエント", "radio.sg.zen": "瞑想と自然の音", "radio.sg.sleep": "眠りのために", "radio.secMore": "ほか {n} 局", "radio.secNone": "今はこのコーナーのラジオ局が見つかりません。少ししてからもう一度お試しください。", "radio.secJump": "移動"});
+Object.assign(STR.hi, {"radio.g.relax": "रिलैक्स", "radio.newsSub": "समाचार बुलेटिन, ताज़ा घटनाएँ, खेल और चर्चा: आपके देश से और दुनिया भर से।", "radio.relaxSub": "आराम, ध्यान लगाने या सोने के लिए संगीत, मूड के हिसाब से।", "radio.sg.news": "समाचार", "radio.sg.talk": "बातचीत और संस्कृति", "radio.sg.sport": "खेल", "radio.sg.world": "दुनिया भर से", "radio.sg.here": "आपके देश से", "radio.sg.relax": "सुकून भरा संगीत", "radio.sg.lounge": "लाउंज और चिल-आउट", "radio.sg.jazz": "स्मूद जैज़", "radio.sg.piano": "पियानो और वाद्य संगीत", "radio.sg.lofi": "लो-फ़ाई", "radio.sg.ambient": "एम्बिएंट", "radio.sg.zen": "ध्यान और प्रकृति", "radio.sg.sleep": "सोने के लिए", "radio.secMore": "{n} और", "radio.secNone": "अभी इस हिस्से के स्टेशन नहीं मिल रहे: थोड़ी देर में फिर कोशिश करें।", "radio.secJump": "यहाँ जाएँ"});
+Object.assign(STR.bn, {"radio.g.relax": "রিল্যাক্স", "radio.newsSub": "সংবাদ বুলেটিন, চলতি ঘটনা, খেলা ও আলোচনা: আপনার দেশ আর সারা বিশ্ব থেকে।", "radio.relaxSub": "বিশ্রাম, মনোযোগ বা ঘুমের জন্য সংগীত, মেজাজ অনুযায়ী সাজানো।", "radio.sg.news": "খবর", "radio.sg.talk": "আলোচনা ও সংস্কৃতি", "radio.sg.sport": "খেলা", "radio.sg.world": "সারা বিশ্ব থেকে", "radio.sg.here": "আপনার দেশ থেকে", "radio.sg.relax": "আরামদায়ক সংগীত", "radio.sg.lounge": "লাউঞ্জ ও চিল-আউট", "radio.sg.jazz": "স্মুথ জ্যাজ", "radio.sg.piano": "পিয়ানো ও যন্ত্রসংগীত", "radio.sg.lofi": "লো-ফাই", "radio.sg.ambient": "অ্যাম্বিয়েন্ট", "radio.sg.zen": "ধ্যান ও প্রকৃতি", "radio.sg.sleep": "ঘুমের জন্য", "radio.secMore": "আরও {n}টি", "radio.secNone": "এখন এই বিভাগের কোনো স্টেশন পাচ্ছি না: একটু পরে আবার চেষ্টা করুন।", "radio.secJump": "এখানে যান"});
+Object.assign(STR.ar, {"radio.g.relax": "استرخاء", "radio.newsSub": "نشرات الأخبار والشؤون الجارية والرياضة والحوارات: من بلدك ومن العالم.", "radio.relaxSub": "موسيقى للاسترخاء أو التركيز أو النوم، مرتبة حسب الأجواء.", "radio.sg.news": "الأخبار", "radio.sg.talk": "حوارات وثقافة", "radio.sg.sport": "الرياضة", "radio.sg.world": "من العالم", "radio.sg.here": "من بلدك", "radio.sg.relax": "موسيقى هادئة", "radio.sg.lounge": "لاونج وتشيل آوت", "radio.sg.jazz": "جاز هادئ", "radio.sg.piano": "بيانو وموسيقى آلية", "radio.sg.lofi": "لو-فاي", "radio.sg.ambient": "أمبيانت", "radio.sg.zen": "تأمل وطبيعة", "radio.sg.sleep": "للنوم", "radio.secMore": "{n} أخرى", "radio.secNone": "لا أجد محطات لهذا القسم الآن: حاول مرة أخرى بعد قليل.", "radio.secJump": "انتقل إلى"});
+Object.assign(STR.pnb, {"radio.g.relax": "سکون", "radio.newsSub": "خبراں دے بلیٹن، تازہ حالات، کھیڈ تے گل بات: تہاڈے ملک توں تے ساری دنیا توں۔", "radio.relaxSub": "آرام، دھیان یا سون لئی موسیقی، موڈ دے حساب نال۔", "radio.sg.news": "خبراں", "radio.sg.talk": "گل بات تے ثقافت", "radio.sg.sport": "کھیڈاں", "radio.sg.world": "دنیا بھر توں", "radio.sg.here": "تہاڈے ملک توں", "radio.sg.relax": "سکون والی موسیقی", "radio.sg.lounge": "لاؤنج تے چِل آؤٹ", "radio.sg.jazz": "سموتھ جاز", "radio.sg.piano": "پیانو تے ساز", "radio.sg.lofi": "لو فائی", "radio.sg.ambient": "ایمبیئنٹ", "radio.sg.zen": "دھیان تے قدرت", "radio.sg.sleep": "سون لئی", "radio.secMore": "{n} ہور", "radio.secNone": "ہُنے ایس حصے دے سٹیشن نہیں لبھ رہے: تھوڑی دیر بعد فیر کوشش کرو۔", "radio.secJump": "ایتھے جاؤ"});
+Object.assign(STR.ro, {"radio.g.relax": "Relaxare", "radio.newsSub": "Buletine de știri, actualitate, sport și dezbateri: din țara ta și din toată lumea.", "radio.relaxSub": "Muzică pentru relaxare, concentrare sau somn, împărțită după atmosferă.", "radio.sg.news": "Știri", "radio.sg.talk": "Dezbateri și cultură", "radio.sg.sport": "Sport", "radio.sg.world": "Din lume", "radio.sg.here": "Din țara ta", "radio.sg.relax": "Muzică relaxantă", "radio.sg.lounge": "Lounge și chill-out", "radio.sg.jazz": "Smooth jazz", "radio.sg.piano": "Pian și instrumental", "radio.sg.lofi": "Lo-fi", "radio.sg.ambient": "Ambient", "radio.sg.zen": "Meditație și natură", "radio.sg.sleep": "Pentru somn", "radio.secMore": "Încă {n}", "radio.secNone": "Acum nu găsesc radiouri pentru această secțiune: încearcă din nou puțin mai târziu.", "radio.secJump": "Mergi la"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -19062,6 +19077,143 @@ function luxRadioCountries(){
 }
 
 /* ---- le stazioni ---- */
+/* ============ v297: I TITOLI DELLE CANZONI E I NOMI DELLE RADIO, PIÙ PULITI ============
+   Le radio mandano spesso il titolo tutto in maiuscolo («VASCO ROSSI - ALBACHIARA»), tutto in minuscolo, o con pezzi
+   che non servono: «(Radio Edit)», «[Explicit]», «- Remastered 2011», «Ft.», il sito della radio in fondo. Qui si
+   sistemano: le maiuscole giuste (solo quando il catalogo non ha trovato la canzone: se l'ha trovata, con la copertina
+   arriva anche il titolo scritto come va), via i pezzi tecnici, «feat.» sempre uguale. Il nome della radio o la
+   pubblicità al posto del cantante non sono una canzone: resta solo «In onda: …» (e niente copertina).
+   Anche i nomi delle radio: «RADIO MARIA» → «Radio Maria», «radio monte carlo» → «Radio Monte Carlo», «Radio 24 il sole
+   24 ore» → «Radio 24 · Il Sole 24 Ore», senza «(128k)», «MP3», «AAC+». Le maiuscole cambiano, le lettere no: la stessa
+   radio si riconosce come prima (le radio salvate, le nascoste a tutti). */
+var LUX_RADIO_SMALL = {}, LUX_RADIO_SMALL_A = {}, LUX_RADIO_KEEP = {}, LUX_RADIO_ELIDE = {}, LUX_RADIO_NOTACR = {};
+// le parole piccole (articoli, preposizioni, congiunzioni) restano minuscole, tranne la prima; «I» no (in inglese è «io»)
+('a ad al allo alla ai agli alle da dal dallo dalla dai dagli dalle di del dello della dei degli delle in nel nello nella nei negli nelle ' +
+  'su sul sullo sulla sui sugli sulle con col per tra fra e ed o od il lo la gli le un uno una che the an and but or nor of on at to by as ' +
+  'for vs via el los las y en por de des du et au aux les une à sur und dos das com și cu în pe din').split(' ').forEach(function(w){ LUX_RADIO_SMALL[w] = 1; });
+// nei nomi dei cantanti meno: «Francesco De Gregori», «Gigi D'Alessio» (ma «Simon and Garfunkel», «Armin van Buuren»)
+'and e y et und x with con the of van von feat vs'.split(' ').forEach(function(w){ LUX_RADIO_SMALL_A[w] = 1; });
+// le parole che si scrivono sempre così
+('ABBA AC/DC BBC CNN NPR DJ DJs MC FM RDS RTL Rai RMC NRJ MTV TV USA UK U2 UB40 INXS TLC BTS MGMT R&B RnB EDM II III IV OK SZA NF XL XXL HD DAB DAB+ ' +
+  'RNE KEXP WDR NDR SWR MDR ORF SRF RSI RTBF RTP RFM TSF RFI LBC BFM KBS MBC SBS NHK CBC ABC NBC CBS RTVE GR feat Lo-Fi').split(' ').forEach(function(w){ LUX_RADIO_KEEP[w.toLowerCase()] = w; });
+LUX_RADIO_KEEP.ft = 'feat'; LUX_RADIO_KEEP.featuring = 'feat';
+'l d dell dall nell sull all coll un'.split(' ').forEach(function(w){ LUX_RADIO_ELIDE[w] = 1; }); // L'Amore, dell'Anima
+'st mr dr jr sr mrs ms nd rd th pt ft vs hmm shh pfft brr grr psst tsk nth'.split(' ').forEach(function(w){ LUX_RADIO_NOTACR[w] = 1; }); // (senza vocali, ma non sigle)
+function luxRadioCap1(w){ w = String(w || ''); return w ? w.charAt(0).toUpperCase() + w.slice(1) : w; }
+// quante lettere hanno maiuscola e minuscola (n), e quante sono maiuscole (up)
+function luxRadioCased(s){
+  var n = 0, up = 0;
+  String(s || '').replace(/\p{L}/gu, function(c){ var u = c.toUpperCase(); if(u !== c.toLowerCase()){ n++; if(c === u) up++; } return c; });
+  return { n: n, up: up };
+}
+function luxRadioShout(s, min){ var c = luxRadioCased(luxRadioNoFeat(s)); return c.n >= (min || 4) && c.up === c.n; }   // TUTTO MAIUSCOLO
+function luxRadioWhisper(s, min){ var c = luxRadioCased(luxRadioNoFeat(s)); return c.n >= (min || 4) && c.up === 0; }  // tutto minuscolo
+function luxRadioNoFeat(s){ return String(s || '').replace(/(^|[\s(\[])feat\.(?=\s)/g, '$1'); } // («feat.» lo scriviamo noi: non conta)
+// una parola con le maiuscole giuste. first: la prima del titolo (o dopo «(», «-», «:»…); mode: 'song', 'artist' o 'name'
+function luxRadioCapWord(w, first, mode){
+  var m = /^([^\p{L}\p{N}]*)([\s\S]*?)([^\p{L}\p{N}]*)$/u.exec(w), pre = m[1], core = m[2], post = m[3];
+  if(!core) return w;
+  var lc = core.toLowerCase(), keep = LUX_RADIO_KEEP[lc];
+  if(keep) return pre + keep + post;
+  if(/^[a-z]\d+$/i.test(core)) return pre + core.toUpperCase() + post; // r101 → R101
+  if(/\d/.test(core)) return w; // 102.5, 90s, 1LIVE: come sono
+  if(/\p{L}\.\p{L}/u.test(core)) return pre + (/^\p{L}(?:\.\p{L})+$/u.test(core) ? core.toUpperCase() : core) + post; // R.E.M.; laut.fm, will.i.am come sono
+  if(!first && (mode === 'artist' ? LUX_RADIO_SMALL_A : LUX_RADIO_SMALL)[lc]) return pre + lc + post;
+  if(/^[a-z]{2,4}$/i.test(core) && !/[aeiouy]/i.test(core) && !LUX_RADIO_NOTACR[lc]) return pre + core.toUpperCase() + post; // NRJ, TLC, MTV
+  var ap = /^(\p{L}{1,5})(['’])(\p{L}[\s\S]*)$/u.exec(core);
+  if(ap){
+    var a = ap[1].toLowerCase(), rest = ap[3];
+    if(LUX_RADIO_ELIDE[a] && rest.length >= 2) return pre + (first || mode === 'artist' ? luxRadioCap1(a) : a) + ap[2] + luxRadioCapWord(rest, true, mode) + post; // L'Amore, dell'Anima, D'Alessio
+    if(a === 'o' && rest.length >= 2) return pre + 'O' + ap[2] + luxRadioCap1(rest.toLowerCase()) + post; // O'Neill
+    return pre + luxRadioCap1(lc) + post; // Don't, It's, C'era
+  }
+  if(core.indexOf('-') > 0 && !/-$/.test(core)) return pre + core.split('-').map(function(p){ return p ? luxRadioCapWord(p, true, mode) : p; }).join('-') + post; // Hip-Hop, Jay-Z
+  return pre + luxRadioCap1(lc) + post;
+}
+function luxRadioTitleCase(s, mode){
+  var first = true;
+  return String(s || '').split(/(\s+)/).map(function(w){
+    if(!w || /^\s+$/.test(w)) return w;
+    var out = luxRadioCapWord(w, first || /^[(\[“"«]/.test(w), mode);
+    first = /[:!?(\[\-–—\/|·•]$/.test(w);
+    return out;
+  }).join('');
+}
+// i pezzi che non fanno parte del titolo
+var LUX_RADIO_JUNK_IN = '(?:\\d{4}\\s+)?(?:digital(?:ly)?\\s+)?remaster(?:ed)?(?:\\s+version)?(?:\\s+\\d{4})?|(?:radio|single|album|lp|short)\\s+(?:edit|version)|radio\\s+mix|edit|' +
+  'clean(?:\\s+version)?|explicit(?:\\s+version)?|dirty(?:\\s+version)?|official(?:\\s+(?:music|lyric))?(?:\\s+(?:video|audio))?|lyrics?(?:\\s+video)?|audio|video\\s*clip|videoclip|' +
+  'hq(?:\\s+audio)?|hd|out\\s+now|nuovo\\s+singolo|new\\s+single';
+var LUX_RADIO_JUNK_BR = new RegExp('\\s*[\\(\\[]\\s*(?:' + LUX_RADIO_JUNK_IN + ')\\s*[\\)\\]]', 'gi');
+var LUX_RADIO_JUNK_END = new RegExp('\\s+[-–—]\\s+(?:' + LUX_RADIO_JUNK_IN + ')\\s*$', 'i');
+var LUX_RADIO_WEB = '(?:(?:https?:\\/\\/|www\\.)\\S+|[a-z0-9][a-z0-9-]*(?:\\.[a-z0-9-]+)*\\.(?:com|net|org|info|biz|fm|am|tv|radio|online|live|stream|music|it|de|fr|es|uk|co|eu|ch|at|nl|be|pt|br|ro|ru|pl|gr|tr|us|ca|au|ar|mx|in|jp|io|me|app)(?:\\/\\S*)?)';
+var LUX_RADIO_WEB_END = new RegExp('\\s+[-–—|•·]\\s+' + LUX_RADIO_WEB + '\\s*$', 'i'); // (in fondo: « - www.radiox.it»)
+var LUX_RADIO_WEB_ALL = new RegExp('^' + LUX_RADIO_WEB + '$', 'i'); // (solo il sito)
+function luxRadioTidyBits(s){
+  var x = String(s || '').replace(/\s+/g, ' ').trim();
+  if(!x) return '';
+  var y = x.replace(LUX_RADIO_JUNK_BR, '').replace(LUX_RADIO_JUNK_END, '').replace(LUX_RADIO_WEB_END, '')
+    .replace(/(^|[\s(\[])(?:feat|ft|featuring)\.?(?=\s)/gi, '$1feat.')
+    .replace(/^[\s\-–—|:•·*~_]+|[\s\-–—|:•·*~_]+$/g, '').replace(/\s+/g, ' ').trim();
+  var q = /^["“«]\s*([\s\S]+?)\s*["”»]$/.exec(y);
+  if(q) y = q[1];
+  return y || x;
+}
+// non sono canzoni (tutta la parte, senza accenti): la pubblicità, il notiziario, «sconosciuto»…
+var LUX_RADIO_NOTSONG_RE = /^(?:pubblicita|spot(?: pubblicitari[oa])?|jingle|promo|commercials?|commercial break|advert(?:isement|ising)?|ads?|news|notiziario|notizie|giornale radio|gr|meteo|traffico|viabilita|oroscopo|station id|ident|in diretta|diretta|live|on air|now playing|unknown|unknown artist|untitled|various artists?|artista sconosciuto|sconosciuto|n\/?a|-)$/;
+/* la canzone che arriva da radio-now, sistemata: { title, artist, song, art }.
+   title: il titolo intero (sempre lo stesso per la stessa canzone: dice quando la canzone cambia); artist e song solo
+   se è davvero una canzone; art: la copertina, solo per le canzoni. station: il nome della radio. */
+function luxRadioTidyNow(raw, artist, song, art, station){
+  var none = { title: '', artist: '', song: '', art: '' };
+  raw = String(raw || '').replace(/\s+/g, ' ').trim().slice(0, 160);
+  if(!raw) return none;
+  var fix = function(x){ x = luxRadioTidyBits(x); return luxRadioShout(x) ? luxRadioTitleCase(x, 'song') : luxRadioWhisper(x) ? luxRadioCap1(x) : x; };
+  var sk = luxRadioNameKey(station);
+  var isSt = function(x, part){ // il nome della radio (per il cantante o la canzone anche solo l'inizio: «Radio 105» per «Radio 105 Network»)
+    var k = luxRadioNameKey(x);
+    return !!k && !!sk && (k === sk || (!!part && k.length >= 4 && /(?:^|[^a-z])(?:radio|fm)(?:$|[^a-z])/i.test(x) && (sk.indexOf(k) === 0 || k.indexOf(sk) === 0)));
+  };
+  var a = String(artist || '').replace(/\s+/g, ' ').trim(), s = String(song || '').replace(/\s+/g, ' ').trim();
+  if(!(a && s)){ var m = /^(.+?)\s+[–—]\s+(.+)$/.exec(raw); a = m ? m[1] : ''; s = m ? m[2] : ''; } // («Artista – Canzone» con la lineetta lunga)
+  var title = fix(raw);
+  if(!title || isSt(title) || LUX_RADIO_WEB_ALL.test(title)) return none;
+  if(!(a && s)) return { title: title, artist: '', song: '', art: '' };
+  a = luxRadioTidyBits(a); s = luxRadioTidyBits(s);
+  var k0 = raw.indexOf(' - '), ra = k0 > 0 ? raw.slice(0, k0) : a, rs = k0 > 0 ? raw.slice(k0 + 3) : s; // (dal titolo intero: uguale anche quando il catalogo riscrive il cantante)
+  var junk = isSt(a, 1) ? rs : isSt(s, 1) ? ra : (LUX_RADIO_NOTSONG_RE.test(luxRadioFold(a)) || LUX_RADIO_NOTSONG_RE.test(luxRadioFold(s))) ? raw : null;
+  if(junk !== null){ var j = fix(junk); return !j || isSt(j, 1) || LUX_RADIO_WEB_ALL.test(j) ? none : { title: j.slice(0, 160), artist: '', song: '', art: '' }; }
+  if(!art){ // senza copertina il catalogo non l'ha trovata: le maiuscole le sistemiamo noi
+    if(luxRadioShout(a) || luxRadioWhisper(a)) a = luxRadioTitleCase(a, 'artist');
+    s = luxRadioShout(s) ? luxRadioTitleCase(s, 'song') : luxRadioWhisper(s) ? luxRadioCap1(s) : s;
+  }
+  return { title: title, artist: a.slice(0, 100), song: s.slice(0, 120), art: art || '' };
+}
+// i nomi delle radio: alcune scritte come si deve (le lettere restano le stesse)
+var LUX_RADIO_NAMES = { 'radio24ilsole24ore': 'Radio 24 · Il Sole 24 Ore', 'radioitaliasolomusicaitaliana': 'Radio Italia · Solo Musica Italiana',
+  'rds100%grandisuccessi': 'RDS 100% Grandi Successi', 'rtl1025': 'RTL 102.5', 'radiokisskiss': 'Radio Kiss Kiss', 'radiofreccia': 'Radiofreccia' };
+var LUX_RADIO_TECH = /\s*[\(\[]\s*(?:\d{2,3}\s*k(?:b(?:it)?(?:ps|\/s)?)?|mp3|aac\+?|he-?aac(?:\s*v?2)?|ogg|opus|flac|hls|hq|lq|hd|low|high|mobile|stereo|mono|(?:mp3|aac\+?|ogg|opus)\s*\d{2,3}\s*k\w*|\d{2,3}\s*k\w*\s*(?:mp3|aac\+?|ogg|opus))\s*[\)\]]/gi;
+var LUX_RADIO_TECH_END = /\s*(?:[-–|:·]\s*)?(?:\d{2,3}\s*kb(?:it)?(?:ps|\/s)?|\d{2,3}k|mp3|aac\+?|he-?aac|ogg|opus|flac)\s*$/i;
+function luxRadioPrettyName(name){
+  var raw = String(name || '').replace(/\s+/g, ' ').trim();
+  if(!raw) return raw;
+  var x = raw.replace(LUX_RADIO_TECH, ' ');
+  for(var i = 0; i < 3 && LUX_RADIO_TECH_END.test(x); i++) x = x.replace(LUX_RADIO_TECH_END, '');
+  x = x.replace(/^[\s★☆✩✪✫✬✭✮✯✰•·*~#=_|>»\-]+|[\s★☆✩✪✫✬✭✮✯✰•·*~#=_|<«\-]+$/g, '').replace(/\s+/g, ' ').trim() || raw;
+  var cur = LUX_RADIO_NAMES[luxRadioNameKey(x)];
+  if(cur) return cur;
+  var c = luxRadioCased(x), words = x.split(' ').length;
+  if(!c.n) return x; // (senza maiuscole e minuscole: giapponese, arabo…)
+  if(c.up === 0 || (c.up === c.n && ((words >= 2 && c.n >= 5) || c.n >= 8))) return luxRadioTitleCase(x, 'name'); // «radio maria», «RADIO MARIA», «RADIOFRECCIA»
+  if(c.up === c.n) return x; // (le sigle: «RDS», «WDR 2», «NRJ»)
+  // un po' maiuscolo e un po' no: le parole tutte minuscole (di 3 lettere o più, non piccole) con la maiuscola
+  return x.split(/(\s+)/).map(function(w, i){
+    if(!w || /^\s+$/.test(w) || /\p{Lu}/u.test(w) || !/\p{Ll}/u.test(w)) return w;
+    var m = /^([^\p{L}\p{N}]*)([\s\S]*?)([^\p{L}\p{N}]*)$/u.exec(w), core = m[2], lc = core.toLowerCase();
+    if(LUX_RADIO_KEEP[lc]) return m[1] + LUX_RADIO_KEEP[lc] + m[3];
+    if(i === 0 || (core.length >= 3 && !LUX_RADIO_SMALL[lc] && !/\d/.test(core) && !/\p{L}\.\p{L}/u.test(core))) return luxRadioCapWord(w, i === 0, 'name');
+    return w;
+  }).join('');
+}
 function luxRadioClean(r){
   var u1 = String((r && r.url_resolved) || '').trim(), u2 = String((r && r.url) || '').trim();
   var url = /^http:/i.test(u1) && /^https:\/\//i.test(u2) && !/\.(pls|m3u|xspf|asx)(?:[?#]|$)/i.test(u2) ? u2 : (u1 || u2); // v282: se l'elenco ha anche l'indirizzo sicuro, quello
@@ -19069,7 +19221,7 @@ function luxRadioClean(r){
   var logo = String(r.favicon || '').trim();
   var st = {
     id: String(r.stationuuid), url: url,
-    name: (String(r.name || '').replace(/\s+/g, ' ').trim() || '—').slice(0, 80),
+    name: (luxRadioPrettyName(r.name) || '—').slice(0, 80), // v297: il nome scritto come si deve
     logo: /^https?:\/\/[^\s"'<>]+$/i.test(logo) ? logo.replace(/^http:/i, 'https:') : '',
     tags: String(r.tags || '').split(',').map(function(x){ return x.trim(); }).filter(function(x){ return x && x.length <= 20; }).slice(0, 2),
     place: String(r.state || '').replace(/\s+/g, ' ').trim().slice(0, 40),
@@ -19077,6 +19229,8 @@ function luxRadioClean(r){
     clicks: Number(r.clickcount) || 0,
     home: luxRadioSiteUrl(r.homepage) // v287: il sito della radio
   };
+  var raw = String(r.name || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+  if(raw && luxRadioNameKey(raw) !== luxRadioNameKey(st.name)) st.raw = raw; // (v297: senza «128k» e simili il nome cambia: quello di prima per le radio nascoste)
   return luxRadioVisible(st) ? st : null; // (v287: le radio nascoste a tutti: solo chi amministra le vede)
 }
 function luxRadioNameKey(name){ return String(name || '').toLowerCase().replace(/[\s\-_.,·|:;()\[\]'"!¡?¿+*\/\\]+/g, ''); }
@@ -19104,6 +19258,7 @@ function luxRadioFind(id){ return LRV.byId[id] || null; }
 function luxRadioFetch(reset){
   if(LRV.q) return luxRadioSearch(LRV.q); // v274: la ricerca è in tutto il mondo (prima il paese scelto)
   if(LRV.tag === 'anime') return luxRadioAnime(); // v285: anime e manga, da tutto il mondo
+  if(luxRadioIsSec(LRV.tag)) return luxRadioSection(LRV.tag); // v297: Notiziari e Relax
   var seq = ++LRV.seq;
   if(reset){ LRV.offset = 0; LRV.list = []; LRV.more = false; }
   LRV.loading = true; LRV.err = false;
@@ -19460,9 +19615,9 @@ function luxRadioNowGot(d, lag, poll){
   var ver = Number(d && d.v) || 0; // v279: la versione di radio-now
   if(ver !== LR.nowVer){ LR.nowVer = ver; luxRadioUi(); } // (l'avviso per chi amministra, se serve)
   var ok = !!d && d.ok !== false;
-  var title = ok ? String(d.title || '').slice(0, 160) : '';
-  var u = { title: title, artist: title ? String(d.artist || '').slice(0, 100) : '', song: title ? String(d.song || '').slice(0, 120) : '',
-    art: title ? luxRadioArtUrl(d.art) : '', album: title ? String(d.album || '').slice(0, 100) : '' };
+  var T = ok ? luxRadioTidyNow(d.title, d.artist, d.song, luxRadioArtUrl(d.art), LR.st ? LR.st.name : '') : { title: '', artist: '', song: '', art: '' }; // v297: il titolo pulito
+  var title = T.title;
+  var u = { title: title, artist: T.artist, song: T.song, art: T.art, album: T.artist ? String(d.album || '').slice(0, 100) : '' };
   u.size = u.art ? Math.min(1200, Math.max(100, Number(d.artSize) || 600)) : 0;
   LR.nowEmpty = title ? 0 : LR.nowEmpty + 1;
   var P = LR.nowPend;
@@ -19643,12 +19798,13 @@ function luxRadioRowHtml(s){
   var sub = (abroad ? [luxRadioFlag(s.cc) + ' ' + luxRadioCountryName(s.cc)] : []).concat(s.tags).concat(s.place ? [s.place] : []).join(' · ');
   return '<button type="button" class="rd-row" data-rd-id="' + escapeHtml(s.id) + '">' + luxRadioLogo(s) +
     '<span class="rd-tx"><span class="rd-nm" dir="auto">' + escapeHtml(s.name) + '</span>' + (s.hid ? '<span class="rd-hidtag">' + escapeHtml(t('radio.hiddenTag')) + '</span>' : '') + // (v287: per chi amministra)
+    '<span class="rd-song" dir="auto"></span>' + // v297: la canzone che suona adesso
     (sub ? '<span class="rd-sub" dir="auto">' + escapeHtml(sub) + '</span>' : '') +
     '<span class="rd-st" dir="auto"></span></span><span class="rd-act" aria-hidden="true"></span></button>';
 }
 function luxRadioCardHtml(s){
   return '<button type="button" class="rd-card" data-rd-id="' + escapeHtml(s.id) + '">' + luxRadioLogo(s, 'big') +
-    '<span class="rd-card-nm" dir="auto">' + escapeHtml(s.name) + '</span><span class="rd-card-st" dir="auto"></span></button>';
+    '<span class="rd-card-nm" dir="auto">' + escapeHtml(s.name) + '</span><span class="rd-card-song" dir="auto"></span><span class="rd-card-st" dir="auto"></span></button>'; // (v297: la canzone)
 }
 function luxRadioStatusText(){
   if(!LR.st) return '';
@@ -19669,7 +19825,7 @@ function luxRadioRenderList(){
   luxRadioGenresPaint();
   luxRadioWhere();
   luxRadioUrl(); // v285: (la sezione Anime e manga ha il suo indirizzo)
-  var q = LRV.q, chips = q ? luxRadioCountryChips(q) : LRV.tag === 'anime' ? luxRadioAnimeHead() : ''; // (v285: la sezione Anime e manga, con il suo titolo)
+  var q = LRV.q, sec = !q && luxRadioIsSec(LRV.tag), chips = q ? luxRadioCountryChips(q) : LRV.tag === 'anime' ? luxRadioAnimeHead() : sec ? luxRadioSecHead(LRV.tag) : ''; // (v285: la sezione Anime e manga, con il suo titolo; v297: Notiziari e Relax)
   if(LRV.err && !LRV.list.length){
     box.innerHTML = chips + '<div class="rd-empty"><p>' + escapeHtml(t('radio.error')) + '</p><button type="button" class="rd-pillbtn" data-rd-retry>' + escapeHtml(t('radio.retry')) + '</button></div>';
     return;
@@ -19677,6 +19833,7 @@ function luxRadioRenderList(){
   if(LRV.loading && !LRV.list.length){ box.innerHTML = chips + luxRadioSkeleton(); return; }
   if(!LRV.list.length){
     if(chips && q){ box.innerHTML = chips; return; } // (hai scritto il nome di un paese: basta il paese da aprire)
+    if(sec){ box.innerHTML = chips + '<div class="rd-empty"><p>' + escapeHtml(t('radio.secNone')) + '</p><button type="button" class="rd-pillbtn" data-rd-retry>' + escapeHtml(t('radio.retry')) + '</button></div>'; return; } // v297
     if(!q && LRV.tag === 'anime'){ box.innerHTML = chips + '<div class="rd-empty"><p>' + escapeHtml(t('radio.animeNone')) + '</p><button type="button" class="rd-pillbtn" data-rd-retry>' + escapeHtml(t('radio.retry')) + '</button></div>'; return; } // v285
     box.innerHTML = '<div class="rd-empty"><p>' + escapeHtml(q ? t('radio.noMatch') : t('radio.none')) + '</p>' +
       (q || LRV.all ? '' : '<button type="button" class="rd-pillbtn" data-rd-world>' + lrIco('globe') + escapeHtml(t('radio.searchAll')) + '</button>') + '</div>';
@@ -19684,6 +19841,7 @@ function luxRadioRenderList(){
   }
   var html = chips;
   if(!q && LRV.tag === 'anime') html += luxRadioAnimeRows(); // v285: il paese scelto, il mondo, J-pop
+  else if(sec) html += luxRadioSecRows(LRV.tag); // v297: le categorie
   else if(q){
     var local = LRV.all ? [] : LRV.list.filter(function(s){ return s.cc === LRV.cc; });
     var world = LRV.all ? LRV.list : LRV.list.filter(function(s){ return s.cc !== LRV.cc; });
@@ -19698,6 +19856,7 @@ function luxRadioRenderList(){
     '<p class="rd-src rd-src2">' + escapeHtml(t('radio.direct')) + ' <a href="termini.html#' + (currentLang === 'it' ? 'radio' : 'en-radio') + '">' + escapeHtml(t('radio.owner')) + '</a></p>'; // v287
   box.innerHTML = html;
   luxRadioPaint();
+  luxRadioRcWatch(); // v297: le copertine delle righe che si vedono
 }
 function luxRadioRenderRecent(){
   var box = document.getElementById('rdRecent');
@@ -19709,6 +19868,7 @@ function luxRadioRenderRecent(){
   box.innerHTML = (fav.length ? '<h3 class="rd-label">' + escapeHtml(t('radio.favs')) + '</h3><div class="rd-cards">' + fav.map(luxRadioCardHtml).join('') + '</div>' : '') +
     (rec.length ? '<h3 class="rd-label">' + escapeHtml(t('radio.recent')) + '</h3><div class="rd-cards">' + rec.map(luxRadioCardHtml).join('') + '</div>' : '');
   luxRadioPaint();
+  luxRadioRcWatch(); // (v297)
 }
 function luxRadioWhere(){
   var el = document.getElementById('rdWhere');
@@ -19750,10 +19910,9 @@ function luxRadioPaint0(){
     el.classList.toggle('is-playing', me && LR.state === 'playing');
     el.classList.toggle('is-paused', me && LR.state === 'paused');
     el.classList.toggle('is-err', me && LR.state === 'error');
-    var name = s ? s.name : '';
-    el.setAttribute('aria-label', (me && (LR.state === 'playing' || LR.state === 'loading') ? t('radio.pauseName') : t('radio.play')).replace('{name}', name));
+    luxRadioRcPaintEl(el, s, me); // v297: la copertina e la canzone (e cosa sente chi usa il lettore di schermo)
     var st = el.querySelector('.rd-st, .rd-card-st');
-    if(st) st.textContent = me ? luxRadioStatusText() : '';
+    if(st) st.textContent = !me ? '' : st.classList.contains('rd-st') && LR.now && LR.state === 'playing' && !LR.needTap ? '' : luxRadioStatusText(); // (v297: nella riga la canzone ha già la sua riga)
     var act = el.querySelector('.rd-act');
     if(act){
       var want = !me ? 'play' : LR.state === 'loading' ? 'spin' : LR.state === 'playing' ? 'eq' : LR.state === 'error' ? 'err' : 'play';
@@ -19895,8 +20054,23 @@ function openLuxRadio(){
   var search = ov.querySelector('#rdSearch');
   search.value = LRV.q;
   ov.addEventListener('click', function(e){
-    var el = e.target.closest('[data-rd-close], [data-rd-id], [data-rd-retry], [data-rd-more], [data-rd-world], [data-rd-tag], [data-rd-cc], [data-rd-toggle], [data-rd-stop], [data-rd-np], [data-rd-dev], [data-dev-here], [data-rd-share-anime]');
+    var el = e.target.closest('[data-rd-close], [data-rd-id], [data-rd-retry], [data-rd-more], [data-rd-world], [data-rd-tag], [data-rd-cc], [data-rd-toggle], [data-rd-stop], [data-rd-np], [data-rd-dev], [data-dev-here], [data-rd-share-anime], [data-rd-jump], [data-rd-gmore]');
     if(!el) return;
+    if(el.hasAttribute('data-rd-jump')){ // v297: una categoria della sezione
+      var gt = document.getElementById('rdSg-' + el.getAttribute('data-rd-jump'));
+      if(gt){ try { gt.scrollIntoView({ block: 'start', behavior: luxCoverReduced() ? 'auto' : 'smooth' }); } catch(e3){ gt.scrollIntoView(); } }
+      var gh = gt && gt.querySelector('.rd-sg-h'); // (il titolo della categoria si accende un attimo: si vede dove si è arrivati)
+      if(gh){ gh.classList.remove('rd-sg-hit'); void gh.offsetWidth; gh.classList.add('rd-sg-hit'); }
+      return;
+    }
+    if(el.hasAttribute('data-rd-gmore')){ // v297: «Altre N» di una categoria
+      var gm = el.getAttribute('data-rd-gmore');
+      (LRV.secOpen || (LRV.secOpen = {}))[gm] = true;
+      luxRadioRenderList();
+      var nx = document.querySelector('#rdSg-' + gm + ' .rd-rows > .rd-row:nth-child(9)');
+      if(nx){ try { nx.focus({ preventScroll: true }); } catch(e4){ nx.focus(); } }
+      return;
+    }
     if(el.hasAttribute('data-rd-share-anime')){ luxRadioShareAnime(); return; } // v285: il link della sezione Anime e manga
     if(el.hasAttribute('data-rd-close')){ closeLuxRadio(); return; }
     if(el.hasAttribute('data-rd-id')){ luxRadioPick(luxRadioFind(el.getAttribute('data-rd-id'))); return; } // (v275: qui, o sul dispositivo che comandi)
@@ -19907,6 +20081,7 @@ function openLuxRadio(){
     if(el.hasAttribute('data-rd-tag')){ // v274: un genere (toccato di nuovo: tutti)
       var g = el.getAttribute('data-rd-tag');
       LRV.tag = g && g !== LRV.tag ? g : '';
+      try { document.getElementById('rdBody').scrollTop = 0; } catch(e5){} // (v297: l'elenco nuovo dall'inizio)
       luxRadioRenderRecent(); luxRadioFetch(true);
       return;
     }
@@ -19955,6 +20130,7 @@ function closeLuxRadio(){
   if(ov) ov.remove();
   document.documentElement.classList.remove('rd-open');
   luxRadioUi();
+  luxRadioRcWatch(); // (v297: restano le schede di Luxtify)
   try { if(LRV.returnFocus && LRV.returnFocus.focus && document.body.contains(LRV.returnFocus)) LRV.returnFocus.focus(); } catch(e){}
 }
 
@@ -20444,7 +20620,7 @@ function luxRadioSave(force){
 function luxRadioForget(){ LRV.savedCore = null; try { sessionStorage.removeItem(LUX_RADIO_LIVE); } catch(e){} }
 function luxRadioCleanSaved(x){
   if(!x || !x.id || !x.name || !/^https?:\/\//i.test(String(x.url || ''))) return null;
-  return { id: String(x.id).slice(0, 64), url: String(x.url), name: String(x.name).slice(0, 80), logo: /^https:\/\/[^\s"'<>]+$/i.test(x.logo || '') ? String(x.logo) : '',
+  return { id: String(x.id).slice(0, 64), url: String(x.url), name: luxRadioPrettyName(x.name).slice(0, 80), logo: /^https:\/\/[^\s"'<>]+$/i.test(x.logo || '') ? String(x.logo) : '',
     tags: Array.isArray(x.tags) ? x.tags.slice(0, 2).map(String) : [], place: String(x.place || '').slice(0, 40), cc: String(x.cc || '').slice(0, 2),
     alts: Array.isArray(x.alts) ? x.alts.filter(function(a){ return a && a.id && /^https?:\/\//i.test(String(a.url || '')); }).slice(0, 4).map(function(a){ return { id: String(a.id), url: String(a.url) }; }) : [],
     home: luxRadioSiteUrl(x.home) }; // (v287)
@@ -20534,7 +20710,7 @@ function luxRadioStored(key, max, alts){
   try {
     var a = JSON.parse(localStorage.getItem(key) || '[]');
     return Array.isArray(a) ? a.filter(function(s){ return s && s.id && s.url && s.name; }).map(function(s){
-      return { id: String(s.id), url: String(s.url), name: String(s.name).slice(0, 80), logo: /^https:\/\//.test(s.logo || '') ? s.logo : '', tags: Array.isArray(s.tags) ? s.tags.slice(0, 2).map(String) : [],
+      return { id: String(s.id), url: String(s.url), name: luxRadioPrettyName(s.name).slice(0, 80), logo: /^https:\/\//.test(s.logo || '') ? s.logo : '', tags: Array.isArray(s.tags) ? s.tags.slice(0, 2).map(String) : [],
         place: String(s.place || '').slice(0, 40), cc: String(s.cc || ''), alts: Array.isArray(s.alts) ? s.alts.filter(function(a){ return a && a.id && a.url; }).slice(0, alts) : [], home: luxRadioSiteUrl(s.home) };
     }).filter(luxRadioVisible).slice(0, max) : []; // (v287: niente radio nascoste a tutti)
   } catch(e){ return []; }
@@ -20635,9 +20811,9 @@ function luxRadioShare0(){
    Radio Browser, poi messe in ordine: prima chi ha nel nome quello che hai scritto). Prima le radio del paese scelto,
    poi «Nel resto del mondo», con la bandiera. Se scrivi il nome di un paese, compare il paese da aprire. I generi si
    toccano sotto la casella. Accenti e maiuscole non contano. */
-var LUX_RADIO_GENRES = [['anime', 'anime'], ['pop', 'pop'], ['rock', 'rock'], // (v285: «anime»: la sezione Anime e manga, vedi luxRadioAnime)
-  ['jazz', 'jazz'], ['classical', 'classical'], ['news', 'news'], ['dance', 'dance'],
-  ['80s', '80s'], ['chill', 'chill'], ['hiphop', 'hip'], ['latin', 'latin']];
+var LUX_RADIO_GENRES = [['anime', 'anime'], ['news', ''], ['relax', ''], ['pop', 'pop'], ['rock', 'rock'], // (v285: «anime»: la sezione Anime e manga, vedi luxRadioAnime; v297: «news» e «relax»: le sezioni Notiziari e Relax)
+  ['jazz', 'jazz'], ['classical', 'classical'], ['dance', 'dance'],
+  ['80s', '80s'], ['hiphop', 'hip'], ['latin', 'latin']];
 function luxRadioGenre(key){ for(var i = 0; i < LUX_RADIO_GENRES.length; i++) if(LUX_RADIO_GENRES[i][0] === key) return LUX_RADIO_GENRES[i]; return null; }
 function luxRadioFold(s){ return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim(); }
 // le parole del nome, con uno spazio davanti (anche «Radio-Jazz», «Jazz.FM», «(Jazz)»)
@@ -20661,7 +20837,7 @@ function luxRadioSearch(q){
     var ok = res.filter(Boolean);
     if(!ok.length){ LRV.err = true; luxRadioRenderList(); return; }
     var rows = [], byTag = {};
-    ok.forEach(function(x){ x.rows.forEach(function(r){ rows.push(r); if(x.k === 'tag') byTag[luxRadioNameKey(r && r.name)] = 1; }); });
+    ok.forEach(function(x){ x.rows.forEach(function(r){ rows.push(r); if(x.k === 'tag') byTag[luxRadioNameKey(luxRadioPrettyName(r && r.name))] = 1; }); }); // (v297: il nome come nell'elenco)
     var list = luxRadioMerge([], rows), fw = luxRadioWords(q);
     // in ordine: il nome uguale; una parola del nome che comincia così; dentro una parola; solo il genere (e a pari merito, le più ascoltate)
     list.forEach(function(s){
@@ -20701,11 +20877,14 @@ function luxRadioGenresPaint(){
   if(!box) return;
   if(!box.firstChild){
     box.innerHTML = [['', t('radio.genreAll')]].concat(LUX_RADIO_GENRES.map(function(g){ return [g[0], t('radio.g.' + g[0])]; })).map(function(g){
-      return '<button type="button" class="rd-chip' + (g[0] === 'anime' ? ' rd-chip-anime' : '') + '" data-rd-tag="' + g[0] + '" aria-pressed="false">' + (g[0] === 'anime' ? '<span aria-hidden="true">🌸</span> ' : '') + escapeHtml(g[1]) + '</button>'; // (v285: anime e manga, in evidenza)
+      var ico = { anime: '🌸', news: '📰', relax: '🌙' }[g[0]] || ''; // (v285: anime e manga, in evidenza; v297: anche Notiziari e Relax)
+      return '<button type="button" class="rd-chip' + (ico ? ' rd-chip-' + g[0] : '') + '" data-rd-tag="' + g[0] + '" aria-pressed="false">' + (ico ? '<span aria-hidden="true">' + ico + '</span> ' : '') + escapeHtml(g[1]) + '</button>';
     }).join('');
   }
   box.hidden = !!LRV.q;
   Array.prototype.forEach.call(box.querySelectorAll('[data-rd-tag]'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-rd-tag') === (LRV.tag || '') ? 'true' : 'false'); });
+  var on = box.querySelector('[aria-pressed="true"]'); // v297: il genere scelto si vede sempre (anche Relax, più in là nella fila)
+  if(on && !box.hidden){ var bl = box.getBoundingClientRect(), br = on.getBoundingClientRect(); if(bl.width && (br.left < bl.left || br.right > bl.right)) box.scrollLeft += (br.left + br.width / 2) - (bl.left + bl.width / 2); }
 }
 
 /* ---- v274: la radio a tutto schermo ----
@@ -21531,6 +21710,7 @@ function luxRadioHome(){
     row.innerHTML = list.map(luxRadioCardHtml).join('');
     sec.classList.remove('hidden');
     luxRadioPaint();
+    luxRadioRcWatch(); // (v297)
   }, function(){});
   if(!row.dataset.rdBound){
     row.dataset.rdBound = '1';
@@ -21543,7 +21723,7 @@ function luxRadioHome(){
     row.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true);
   }
   var all = document.getElementById('luxtifyRadioAll');
-  if(all && !all.dataset.rdBound){ all.dataset.rdBound = '1'; all.addEventListener('click', function(){ if(LRV.tag === 'anime'){ LRV.tag = ''; LRV.list = []; LRV.err = false; } openLuxRadio(); }); } // (v285: «Tutte» del tuo paese: non la sezione Anime e manga)
+  if(all && !all.dataset.rdBound){ all.dataset.rdBound = '1'; all.addEventListener('click', function(){ if(LRV.tag === 'anime' || luxRadioIsSec(LRV.tag)){ LRV.tag = ''; LRV.list = []; LRV.err = false; } openLuxRadio(); }); } // (v285: «Tutte» del tuo paese: non la sezione Anime e manga)
 }
 function luxRadioCloseMenus(){
   try {
@@ -22016,7 +22196,7 @@ function luxRadioUrlParam(){
   if(!document.getElementById('luxRadio') && !(LRN.el && !LRN.closing)) return null;
   var s = luxRadioViewSt();
   if(s && LUX_RADIO_ID_RE.test(String(s.id || ''))) return String(s.id).toLowerCase();
-  return document.getElementById('luxRadio') && LRV.tag === 'anime' && !LRV.q ? 'anime' : ''; // v285: la sezione Anime e manga
+  return document.getElementById('luxRadio') && (LRV.tag === 'anime' || luxRadioIsSec(LRV.tag)) && !LRV.q ? LRV.tag : ''; // v285: la sezione Anime e manga (v297: e Notiziari, Relax)
 }
 function luxRadioUrl(){
   if(!LRV.urlOn) return; // (prima si segue il link con cui si è arrivati)
@@ -22024,7 +22204,7 @@ function luxRadioUrl(){
     var want = luxRadioUrlParam(), sp = new URLSearchParams(window.location.search || ''), has = sp.has('radio'), cur = has ? String(sp.get('radio') || '') : null;
     if(want === null){ if(!has) return; sp.delete('radio'); }
     else {
-      if(has && (cur === want || (!want && cur !== 'anime' && !LUX_RADIO_ID_RE.test(cur)))) return; // (già così; «?radio=1» va bene come «?radio»; il codice si riscrive in minuscolo; v285: «anime» no)
+      if(has && (cur === want || (!want && cur !== 'anime' && !luxRadioIsSec(cur) && !LUX_RADIO_ID_RE.test(cur)))) return; // (già così; «?radio=1» va bene come «?radio»; il codice si riscrive in minuscolo; v285: «anime» no)
       sp.set('radio', want);
     }
     var q = sp.toString().replace(/(^|&)radio=(?=&|$)/, '$1radio'); // «?radio», senza «=»
@@ -22038,7 +22218,8 @@ function luxRadioDeepLink(){
   LRV.deep = null;
   var on = function(){ LRV.urlOn = true; luxRadioUrl(); };
   if(v === null || v === undefined){ on(); return; }
-  if(String(v).toLowerCase() === 'anime'){ LRV.tag = 'anime'; LRV.q = ''; setTimeout(function(){ openLuxRadio(); on(); }, 0); return; } // v285: «?radio=anime»: la sezione Anime e manga
+  var vv = String(v).toLowerCase();
+  if(vv === 'anime' || luxRadioIsSec(vv)){ LRV.tag = vv; LRV.q = ''; setTimeout(function(){ openLuxRadio(); on(); }, 0); return; } // (v297: «?radio=news», «?radio=relax») // v285: «?radio=anime»: la sezione Anime e manga
   if(!LUX_RADIO_ID_RE.test(v)){ setTimeout(function(){ openLuxRadio(); on(); }, 0); return; } // «?radio» (o «?radio=1»): la Radio
   var go = function(s){
     if(!s){ openLuxRadio(); on(); return; } // (la radio non c'è più: la Radio, con le altre)
@@ -22279,6 +22460,7 @@ function luxRadioHomeAnime(){
     row.innerHTML = l.map(luxRadioCardHtml).join('');
     sec.classList.remove('hidden');
     luxRadioPaint();
+    luxRadioRcWatch(); // (v297)
   }, function(){});
 }
 function luxRadioHomeTitles(){
@@ -22309,6 +22491,269 @@ function luxRadioRelang(){
   luxRadioUi();
 }
 
+/* ============ v297: LE COPERTINE DELLE CANZONI NEGLI ELENCHI DELLA RADIO ============
+   Ogni radio dell'elenco (e le schede di «Le tue radio», delle ascoltate di recente e di Luxtify) mostra la copertina
+   della canzone che sta suonando adesso, con il logo della radio piccolo nell'angolo; sotto il nome la canzone
+   («♪ Titolo · Artista»). Le radio che non dicono la canzone (i notiziari, di solito) tengono il loro logo; quelle che
+   dicono il programma: «In onda: …». Si chiede a radio-now (la stessa funzione di «In onda») solo per le righe che si
+   vedono, con la pagina in vista: al massimo 3 alla volta e 80 ogni 10 minuti; la canzone si richiede dopo 90 secondi
+   (fuori dalla finestra della Radio dopo 5 minuti), una radio che non dice niente dopo 10 minuti. Con il risparmio dati o
+   la rete lenta, niente richieste. */
+var LRC = { map: {}, bad: {}, busy: 0, obs: null, tick: null, deb: null, off: false, n: 0, t0: 0 };
+var LUX_RADIO_RC_SEL = '#rdList .rd-row[data-rd-id], #rdRecent .rd-card[data-rd-id], #luxtifyRadioRow .rd-card[data-rd-id], #luxtifyAnimeRow .rd-card[data-rd-id]';
+function luxRadioRcOk(){
+  if(LRC.off || (LR.nowOff && (LR.nowWhy === '404' || LR.nowWhy === '401')) || typeof fetch !== 'function') return false; // (la funzione non c'è, o chiede l'accesso)
+  try { var c = navigator.connection; if(c && (c.saveData || /(?:^|-)2g$/.test(String(c.effectiveType || '')))) return false; } catch(e){}
+  return window.LUX_NET !== 'slow';
+}
+// la canzone chiesta per l'elenco (si mostra per 6 minuti al massimo)
+function luxRadioRcGet(id){ var e = LRC.map[id]; return e && e.title && Date.now() - e.at < 6 * 60e3 ? e : null; }
+// quando richiederla: nella finestra della Radio la canzone dopo 90 secondi; fuori (le schede di Luxtify, che possono restare
+// aperte a lungo) dopo 5 minuti; una radio che non dice niente dopo 10 minuti; se non ha risposto, dopo 5
+function luxRadioRcDue(id, slow){
+  var e = LRC.map[id];
+  if(!e) return true;
+  if(e.busy) return false;
+  return Date.now() - (e.at || 0) > (e.err ? 5 * 60e3 : e.title ? (slow ? 5 * 60e3 : 90e3) : 10 * 60e3);
+}
+// quali righe si vedono (si riguarda a ogni elenco nuovo)
+function luxRadioRcWatch(){
+  if(typeof IntersectionObserver === 'undefined') return;
+  if(!LRC.obs) LRC.obs = new IntersectionObserver(function(list){
+    list.forEach(function(x){ x.target.__rcVis = x.isIntersecting; });
+    clearTimeout(LRC.deb); LRC.deb = setTimeout(luxRadioRcPump, 350); // (le righe passate di corsa, scorrendo: niente)
+  }, { rootMargin: '60px 0px' });
+  LRC.obs.disconnect();
+  var els = document.querySelectorAll(LUX_RADIO_RC_SEL);
+  Array.prototype.forEach.call(els, function(el){ el.__rcVis = false; LRC.obs.observe(el); });
+  if(els.length && !LRC.tick) LRC.tick = setInterval(luxRadioRcTick, 20000);
+}
+function luxRadioRcTick(){
+  if(!document.querySelector(LUX_RADIO_RC_SEL)){ clearInterval(LRC.tick); LRC.tick = null; if(LRC.obs) LRC.obs.disconnect(); return; }
+  luxRadioRcPump();
+  luxRadioPaint(); // (una canzone chiesta più di 6 minuti fa non si mostra più)
+}
+function luxRadioRcPump(){
+  if(document.visibilityState === 'hidden' || !luxRadioRcOk()) return;
+  var now = Date.now();
+  if(now - LRC.t0 > 10 * 60e3){ LRC.t0 = now; LRC.n = 0; }
+  var ov = document.getElementById('luxRadio'), cur = luxRadioViewSt(), ids = [];
+  Array.prototype.forEach.call(document.querySelectorAll(LUX_RADIO_RC_SEL), function(el){ // (dall'alto in basso)
+    var id = el.getAttribute('data-rd-id'), s = luxRadioFind(id);
+    if(!el.__rcVis || !s || (ov && !ov.contains(el)) || ids.indexOf(id) !== -1 || (cur && luxRadioSame(cur, s)) || !luxRadioRcDue(id, !ov)) return; // (con la Radio aperta, quello che c'è sotto non si vede; la radio che suona ha già la sua canzone)
+    ids.push(id);
+  });
+  while(LRC.busy < 3 && LRC.n < 80 && ids.length) luxRadioRcAsk(ids.shift());
+}
+function luxRadioRcAsk(id){
+  var e = LRC.map[id] || (LRC.map[id] = { at: 0 });
+  e.busy = true; LRC.busy++; LRC.n++;
+  var ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  var tm = setTimeout(function(){ try { if(ctl) ctl.abort(); } catch(x){} }, 9000);
+  luxRadioNowFetch(id, '', ctl ? ctl.signal : undefined).then(function(r){
+    if(r.status === 401 || r.status === 403 || r.status === 404) LRC.off = true; // (la funzione non c'è, o chiede l'accesso: basta il logo)
+    if(!r.ok) throw new Error('radio-now ' + r.status);
+    return r.json();
+  }).then(function(d){
+    var s = luxRadioFind(id), ok = !!d && d.ok !== false;
+    var T = ok ? luxRadioTidyNow(d.title, d.artist, d.song, luxRadioArtUrl(d.art), s ? s.name : '') : null;
+    e.title = T ? T.title : ''; e.artist = T ? T.artist : ''; e.song = T ? T.song : ''; e.art = T ? T.art : ''; e.err = false;
+  }).catch(function(){ e.err = true; }).then(function(){
+    clearTimeout(tm); e.busy = false; e.at = Date.now(); LRC.busy--;
+    luxRadioRcTrim();
+    luxRadioPaint();
+    luxRadioRcPump();
+  });
+}
+function luxRadioRcTrim(){
+  var keys = Object.keys(LRC.map);
+  if(keys.length <= 300) return;
+  keys.sort(function(a, b){ return (LRC.map[a].at || 0) - (LRC.map[b].at || 0); }).slice(0, keys.length - 250).forEach(function(k){ if(!LRC.map[k].busy) delete LRC.map[k]; });
+}
+// cosa mostrare per una radio: la canzone della radio che suona (o di quella che comandi da qui), o quella chiesta per l'elenco
+function luxRadioRcInfo(s, me){
+  if(!s) return null;
+  if(me) return LR.now ? { title: LR.now, artist: LR.nowArtist, song: LR.nowSong, art: LR.nowArt, me: true } : null;
+  return luxRadioRcGet(s.id);
+}
+// la riga (o la scheda): la canzone sotto il nome, la copertina al posto del logo, e cosa sente chi usa il lettore di schermo
+function luxRadioRcPaintEl(el, s, me){
+  var I = luxRadioRcInfo(s, me), card = el.classList.contains('rd-card');
+  var art = I && I.art ? (luxRadioArtSized(I.art, 160) || I.art) : '';
+  if(art && LRC.bad[art]) art = '';
+  var label = (me && (LR.state === 'playing' || LR.state === 'loading') ? t('radio.pauseName') : t('radio.play')).replace('{name}', s ? s.name : '');
+  if(I) label += ' · ' + t('radio.onAir') + ': ' + (I.song ? I.song + (I.artist ? ' — ' + I.artist : '') : I.title);
+  if(el.getAttribute('aria-label') !== label) el.setAttribute('aria-label', label);
+  var key = (I ? I.title + '\n' + I.artist + '\n' + I.song : '') + '\n' + (me ? 1 : 0) + '\n' + currentLang;
+  if(el.__rcK !== key){
+    el.__rcK = key;
+    var line = el.querySelector(card ? '.rd-card-song' : '.rd-song');
+    if(line) line.innerHTML = !I || (card && me) ? '' : I.song // (la scheda della radio che suona lo dice già sotto: «In onda: …»)
+      ? '<span class="rd-song-n" aria-hidden="true">♪</span> <span class="rd-song-t">' + escapeHtml(I.song) + '</span>' + (I.artist && !card ? '<span class="rd-song-a"> · ' + escapeHtml(I.artist) + '</span>' : '')
+      : '<span class="rd-song-o">' + escapeHtml(t('radio.onAir')) + ':</span> <span class="rd-song-t">' + escapeHtml(I.title) + '</span>';
+  }
+  luxRadioRcCover(el, art, s);
+}
+function luxRadioRcClear(box){
+  Array.prototype.forEach.call(box.querySelectorAll('.rd-rc-img, .rd-rc-badge'), function(x){ x.remove(); });
+  box.classList.remove('rd-rc');
+}
+// la copertina sopra il logo, dopo averla scaricata (così non si vede mai un quadrato vuoto); il logo nell'angolo
+function luxRadioRcCover(el, art, s){
+  var box = el.querySelector('.rd-logo');
+  if(!box || (box.getAttribute('data-rc') || '') === art) return;
+  box.setAttribute('data-rc', art);
+  if(!art){ luxRadioRcClear(box); return; }
+  var im = new Image();
+  try { im.referrerPolicy = 'no-referrer'; } catch(e){}
+  im.alt = ''; im.className = 'rd-rc-img'; im.decoding = 'async';
+  im.onload = function(){
+    if(box.getAttribute('data-rc') !== art) return;
+    Array.prototype.forEach.call(box.querySelectorAll('.rd-rc-img'), function(x){ x.remove(); });
+    box.appendChild(im);
+    if(!box.querySelector('.rd-rc-badge') && s) box.appendChild(luxRadioRcBadge(s));
+    box.classList.add('rd-rc');
+  };
+  im.onerror = function(){ LRC.bad[art] = 1; if(box.getAttribute('data-rc') === art){ box.setAttribute('data-rc', ''); luxRadioRcClear(box); } };
+  im.src = art;
+}
+function luxRadioRcBadge(s){
+  var b = document.createElement('span'), src = luxRadioLogoSrc(s);
+  b.className = 'rd-rc-badge';
+  b.setAttribute('aria-hidden', 'true');
+  b.style.setProperty('--rd-h', luxRadioHue(s.name));
+  b.innerHTML = '<b>' + escapeHtml(luxRadioInitials(s.name)) + '</b>' + (src ? '<img src="' + escapeHtml(src) + '" alt="" decoding="async" referrerpolicy="no-referrer">' : '');
+  return b;
+}
+document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'visible' && LRC.tick) luxRadioRcPump(); });
+
+/* ============ v297: LE SEZIONI NOTIZIARI E RELAX ============
+   Come Anime e manga (v285): due bottoni in evidenza fra i generi, ognuno con le sue categorie. Notiziari: notizie,
+   parlato e cultura, sport (del paese scelto), poi le notizie dal mondo. Relax: quelle del paese scelto, poi lounge e
+   chill out, smooth jazz, piano e strumentale, lo-fi, ambient, meditazione e natura, per dormire (da tutto il mondo).
+   Ogni radio sta in una categoria sola; in ogni categoria le più ascoltate: 8, poi «Altre N». In alto i bottoni per
+   saltare a una categoria. L'elenco si ricorda 30 minuti (in questa scheda). Gli indirizzi: ?radio=news, ?radio=relax. */
+var LUX_RADIO_SECTIONS = {
+  news: { ico: '📰', groups: [ // (nell'ordine in cui si vedono; «p»: chi prende per prima una radio che sta in più categorie)
+    { k: 'news', ico: '🗞️', local: 1, p: 0, q: [['news', 40], ['@', 30]] }, // («@»: la parola del paese: notizie, noticias, nachrichten…)
+    { k: 'talk', ico: '🎙️', local: 1, p: 2, q: [['talk', 30]] },
+    { k: 'sport', ico: '⚽', local: 1, p: 1, q: [['sport', 30]] },
+    { k: 'world', world: 1, p: 3, q: [['news', 40]] }] },
+  relax: { ico: '🌙', groups: [
+    { k: 'here', ico: '🌙', local: 1, p: 0, q: [['relax', 30], ['lounge', 20]] },
+    { k: 'lounge', ico: '🍸', p: 7, q: [['lounge', 30], ['chill', 30]] },
+    { k: 'jazz', ico: '🎷', p: 5, q: [['smooth jazz', 30]] },
+    { k: 'piano', ico: '🎹', p: 4, q: [['piano', 30]] },
+    { k: 'lofi', ico: '☕', p: 3, q: [['lofi', 30], ['lo-fi', 20]] },
+    { k: 'ambient', ico: '🌌', p: 6, q: [['ambient', 30]] },
+    { k: 'zen', ico: '🧘', p: 2, q: [['meditation', 30]] },
+    { k: 'sleep', ico: '💤', p: 1, q: [['sleep', 30]] }] }
+};
+var LUX_RADIO_NEWS_WORD = { IT: 'notizie', SM: 'notizie', VA: 'notizie', DE: 'nachrichten', AT: 'nachrichten', CH: 'nachrichten', ES: 'noticias', MX: 'noticias',
+  AR: 'noticias', CO: 'noticias', CL: 'noticias', PE: 'noticias', VE: 'noticias', UY: 'noticias', BR: 'noticias', PT: 'noticias', FR: 'info', BE: 'info', RO: 'stiri', RU: 'новости' };
+// un notiziario davvero: non una radio di musica che fra i generi ha anche «news» (succede spesso, anche con le più ascoltate)
+var LUX_RADIO_MUSIC_RE = /(?:^|,)\s*(?:pop|rock|dance|hits?|top ?\d+|charts?|jazz|blues|classical|classica|hip ?hop|rap|r&b|rnb|electronic|edm|house|techno|trance|oldies|\d0s|anni ?\d0|latin|reggae|country|soul|funk|disco|metal|indie|alternative|lounge|chill(?: ?out)?|ambient|italian music|musica italiana|schlager|music|musica|musique|musik)\s*(?=,|$)/i;
+function luxRadioNewsy(r){
+  var tags = String((r && r.tags) || '').toLowerCase();
+  return !LUX_RADIO_MUSIC_RE.test(tags) || /news|notizi|giornal|cronaca|info|nachricht|notic|actualit|talk|sport|parlament|politic|public/i.test(String((r && r.name) || '') + ' ' + tags.split(',')[0]);
+}
+function luxRadioIsSec(k){ return k === 'news' || k === 'relax'; }
+function luxRadioSecDef(k, gk){ var G = (LUX_RADIO_SECTIONS[k] || { groups: [] }).groups; for(var i = 0; i < G.length; i++) if(G[i].k === gk) return G[i]; return null; }
+function luxRadioSecRevive(x){
+  var s = luxRadioCleanSaved(x);
+  if(!s || !luxRadioVisible(s)) return null; // (nascosta a tutti)
+  s.clicks = Number(x.clicks) || 0;
+  return s;
+}
+function luxRadioSecLoad(k){
+  var cc = LRV.all ? '' : (LRV.cc || luxRadioCc()), key = k + '_' + (cc || 'all'), mem = LRV.secP || (LRV.secP = {}), m = mem[key];
+  if(m && Date.now() - m.at < 30 * 60e3) return m.p;
+  try {
+    var c = JSON.parse(sessionStorage.getItem('lux_radio_sec_' + key) || 'null');
+    if(c && Date.now() - (Number(c.t) || 0) < 30 * 60e3 && Array.isArray(c.g)){
+      var g0 = c.g.filter(function(g){ return g && luxRadioSecDef(k, g.k) && Array.isArray(g.list); })
+        .map(function(g){ return { k: g.k, list: g.list.map(luxRadioSecRevive).filter(Boolean) }; }).filter(function(g){ return g.list.length; });
+      if(g0.length){ mem[key] = { at: Number(c.t) || Date.now(), p: Promise.resolve(g0) }; return mem[key].p; }
+    }
+  } catch(e){}
+  var sec = LUX_RADIO_SECTIONS[k], word = cc ? LUX_RADIO_NEWS_WORD[cc] || '' : '', reqs = [];
+  var base = '/json/stations/search?hidebroken=true&order=clickcount&reverse=true';
+  sec.groups.forEach(function(g, gi){
+    if(g.world && !cc) return; // (con «Tutto il mondo» le notizie sono già di tutto il mondo)
+    g.q.forEach(function(q){
+      var tag = q[0] === '@' ? word : q[0];
+      if(tag) reqs.push({ gi: gi, url: base + '&limit=' + q[1] + '&tag=' + encodeURIComponent(tag) + (g.local && cc ? '&countrycode=' + encodeURIComponent(cc) : '') });
+    });
+  });
+  var p = Promise.all(reqs.map(function(r){ return luxRadioApi(r.url).then(function(x){ return Array.isArray(x) ? x : []; }, function(){ return null; }); })).then(function(res){
+    if(!res.some(Boolean)) throw new Error('radio: nessun server risponde');
+    var rows = sec.groups.map(function(){ return []; }), out = sec.groups.map(function(g){ return { k: g.k, list: [] }; }), seen = {};
+    res.forEach(function(x, i){ (x || []).forEach(function(r){ if(r && !LUX_RADIO_ADULT_RE.test(String(r.name || '') + ' ' + String(r.tags || '')) && (k !== 'news' || luxRadioNewsy(r))) rows[reqs[i].gi].push(r); }); }); // (niente radio per adulti; nei Notiziari niente radio di musica)
+    sec.groups.map(function(g, gi){ return gi; }).sort(function(a, b){ return sec.groups[a].p - sec.groups[b].p; }).forEach(function(gi){
+      var g = sec.groups[gi];
+      var list = luxRadioMerge([], rows[gi]).filter(function(s){ return !seen[luxRadioNameKey(s.name)] && !(g.world && s.cc === cc); });
+      list.sort(function(a, b){ return b.clicks - a.clicks; });
+      out[gi].list = list.slice(0, 30);
+      out[gi].list.forEach(function(s){ seen[luxRadioNameKey(s.name)] = 1; });
+    });
+    out = out.filter(function(g){ return g.list.length; });
+    if(!out.length){ delete mem[key]; return out; } // (nessuna: «Riprova» richiede davvero)
+    try { sessionStorage.setItem('lux_radio_sec_' + key, JSON.stringify({ t: Date.now(), g: out })); } catch(e){}
+    return out;
+  });
+  mem[key] = { at: Date.now(), p: p.catch(function(err){ delete mem[key]; throw err; }) }; // (non è andata: al prossimo tentativo si richiede)
+  return mem[key].p;
+}
+// la sezione nella finestra della Radio
+function luxRadioSection(k){
+  var seq = ++LRV.seq, key = k + '_' + (LRV.all ? 'all' : LRV.cc);
+  if(LRV.secK !== key){ LRV.secK = key; LRV.secOpen = {}; }
+  LRV.offset = 0; LRV.more = false; LRV.err = false; LRV.list = []; LRV.loading = true; LRV.secG = null;
+  luxRadioRenderList();
+  return luxRadioSecLoad(k).then(function(groups){
+    if(seq !== LRV.seq) return;
+    LRV.loading = false;
+    LRV.secG = groups.map(function(g){ return { k: g.k, list: g.list.slice() }; });
+    LRV.list = [];
+    LRV.secG.forEach(function(g){ LRV.list = LRV.list.concat(g.list); }); // (⏮ ⏭ scorrono tutta la sezione)
+    luxRadioIndex(LRV.list);
+    luxRadioRenderList();
+  }, function(){
+    if(seq !== LRV.seq) return;
+    LRV.loading = false; LRV.err = true;
+    luxRadioRenderList();
+  });
+}
+function luxRadioSecIco(k, gk){
+  var g = luxRadioSecDef(k, gk) || {};
+  if(g.world) return lrIco('globe');
+  if(g.local && !LRV.all) return '<span class="rd-flag" aria-hidden="true">' + luxRadioFlag(LRV.cc) + '</span>'; // (del paese scelto: la bandiera)
+  return '<span aria-hidden="true">' + (g.ico || '') + '</span>';
+}
+function luxRadioSecTitle(k, gk){ return gk === 'here' ? t(LRV.all ? 'radio.sg.relax' : 'radio.sg.here') : t('radio.sg.' + gk); }
+function luxRadioSecVis(g){ return g.list.filter(luxRadioVisible); }
+function luxRadioSecHead(k){
+  var sec = LUX_RADIO_SECTIONS[k], G = (LRV.secG || []).filter(function(g){ return luxRadioSecVis(g).length; });
+  return '<div class="rd-sec-head rd-sec-' + k + '"><div class="rd-sec-tx"><h3 class="rd-sec-t"><span aria-hidden="true">' + sec.ico + '</span> ' + escapeHtml(t('radio.g.' + k)) + '</h3>' +
+      '<p class="rd-sec-sub">' + escapeHtml(t('radio.' + k + 'Sub')) + '</p></div></div>' +
+    (G.length > 1 ? '<div class="rd-sjumps" role="group" aria-label="' + escapeHtml(t('radio.secJump')) + '">' + G.map(function(g){
+      return '<button type="button" class="rd-sjump" data-rd-jump="' + g.k + '"><span class="rd-sg-i">' + luxRadioSecIco(k, g.k) + '</span>' + escapeHtml(luxRadioSecTitle(k, g.k)) + '</button>';
+    }).join('') + '</div>' : '');
+}
+function luxRadioSecRows(k){
+  var open = LRV.secOpen || {};
+  return (LRV.secG || []).map(function(g){
+    var list = luxRadioSecVis(g);
+    if(!list.length) return '';
+    var n = open[g.k] ? list.length : Math.min(list.length, 8);
+    return '<section class="rd-sg" id="rdSg-' + g.k + '" aria-labelledby="rdSgT-' + g.k + '"><h3 class="rd-sg-h" id="rdSgT-' + g.k + '"><span class="rd-sg-i">' + luxRadioSecIco(k, g.k) + '</span>' +
+      '<span class="rd-sg-t">' + escapeHtml(luxRadioSecTitle(k, g.k)) + '</span><span class="rd-sg-n">' + escapeHtml(luxRadioNum(list.length)) + '</span></h3>' +
+      '<div class="rd-rows">' + list.slice(0, n).map(luxRadioRowHtml).join('') + '</div>' +
+      (n < list.length ? '<div class="rd-morebox rd-sg-more"><button type="button" class="rd-pillbtn" data-rd-gmore="' + g.k + '">' + escapeHtml(t('radio.secMore').replace('{n}', luxRadioNum(list.length - n))) + '</button></div>' : '') +
+      '</section>';
+  }).join('');
+}
+
 /* ============ v287: LA RADIO, VERSIONE DI SICUREZZA ============
    Il «ponte» è spento (LUX_RADIO_BRIDGE, in cima): ogni radio suona dal suo indirizzo originale, l'audio non passa dai
    server del sito. Nella Radio a tutto schermo il sito ufficiale della radio. Le radio nascoste a tutti: la tabella
@@ -22318,7 +22763,7 @@ function luxRadioAdminNow(){ try { return typeof isAdmin === 'function' && !!isA
 // il sito della radio (dall'elenco Radio Browser): solo indirizzi web veri
 function luxRadioSiteUrl(u){ var h = String(u || '').trim(); return /^https?:\/\/[a-z0-9][^\s"'<>]{2,298}$/i.test(h) ? h : ''; }
 function luxRadioSiteName(u){ try { return new URL(u).hostname.replace(/^www\./i, ''); } catch(e){ return String(u || '').replace(/^https?:\/\//i, '').split(/[\/?#]/)[0]; } }
-function luxRadioIsHidden(s){ return !!s && (LRH.ids[String(s.id || '').toLowerCase()] === 1 || (!!s.name && LRH.keys[luxRadioNameKey(s.name)] === 1)); }
+function luxRadioIsHidden(s){ return !!s && (LRH.ids[String(s.id || '').toLowerCase()] === 1 || (!!s.name && LRH.keys[luxRadioNameKey(s.name)] === 1) || (!!s.raw && LRH.keys[luxRadioNameKey(s.raw)] === 1)); }
 // una radio da mostrare? Le nascoste a tutti solo a chi amministra (segnate: «Nascosta a tutti»)
 function luxRadioVisible(s){
   if(!s) return false;
