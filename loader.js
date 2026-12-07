@@ -92,7 +92,7 @@
   // hai visto live sul sito prima di caricare — questo file parte da una
   // copia salvata in sessione e potrebbe non riflettere bump fatti nel
   // frattempo direttamente su GitHub.
-  var V = "295";
+  var V = "296";
 
   // style.css iniettato qui (non più con un <link> scritto a mano in ogni
   // pagina) così la sua versione segue sempre la stessa V di app.js,
@@ -234,7 +234,7 @@
       var k = wide ? Math.min((h - 8) / 1700, w * .44 / 1000) : Math.min((w - 6) / 1000, (h - 300) / 1140, .7);
       var hd = false;
       try { hd = 1000 * k * (window.devicePixelRatio || 1) > 1250 && !(navigator.connection && navigator.connection.saveData) && !(navigator.deviceMemory && navigator.deviceMemory <= 2); } catch (e) {}
-      [hd ? "gotico-portale-hd.webp" : "gotico-portale.webp", "gotico-anta.webp", "gotico-muro.webp", "gotico-anello.webp"].forEach(function (f) { new Image().src = f; });
+      [hd ? "gotico-portale2-hd.webp" : "gotico-portale2.webp", "gotico-anta.webp", "gotico-muro.webp", "gotico-anello.webp"].forEach(function (f) { new Image().src = f; });
     }
   }
 

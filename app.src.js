@@ -1767,7 +1767,7 @@ function luxDoorScale(mode, w, h, uiH, need){
 function luxDoorPortalSrc(k){
   var hd = false;
   try { hd = !luxCoverLite() && LUX_DOOR.w * k * (window.devicePixelRatio || 1) > 1250; } catch(e){}
-  return hd ? 'gotico-portale-hd.webp' : 'gotico-portale.webp';
+  return hd ? 'gotico-portale2-hd.webp' : 'gotico-portale2.webp'; // (v296: il rosone senza i sei anelli)
 }
 function luxDoorFiles(mode, k){
   var f = [luxDoorPortalSrc(k), 'gotico-anta.webp', 'gotico-anello.webp', 'gotico-muro.webp', 'gotico-sala.webp'];
