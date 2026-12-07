@@ -92,7 +92,7 @@
   // hai visto live sul sito prima di caricare — questo file parte da una
   // copia salvata in sessione e potrebbe non riflettere bump fatti nel
   // frattempo direttamente su GitHub.
-  var V = "293";
+  var V = "295";
 
   // style.css iniettato qui (non più con un <link> scritto a mano in ogni
   // pagina) così la sua versione segue sempre la stessa V di app.js,
@@ -229,12 +229,12 @@
     document.documentElement.classList.add("lux-cover-wait");
     // l'immagine della copertina parte subito (non su 2G: lì ha la precedenza app.js)
     if (NET !== "slow" && !/[?&](?:title=|radio(?:[=&]|$)|quiz(?:[=&]|$))/.test(location.search || "")) { // (v288: e dal link del quiz) // v252: dal link di un capitolo si va dritti alle pagine (la copertina, di solito, non c'è; v285: e dal link della Radio, alla Radio)
-      var w = window.innerWidth, h = window.innerHeight;
-      var cinema = w >= 1024 && h >= 560 && w >= h * 1.3; // v244: computer in orizzontale: a tutto schermo
-      var tall = !cinema && ((w >= 900 && h >= 680) || w < h * 1.3);
-      var hd = false; // v244: l'illustrazione in alta definizione dove serve (come luxCoverArtSrc in app.js)
-      try { hd = !tall && w * (window.devicePixelRatio || 1) > 1800 && !(navigator.connection && navigator.connection.saveData) && !(navigator.deviceMemory && navigator.deviceMemory <= 2); } catch (e) {}
-      new Image().src = tall ? "entry-bg-mobile.webp" : (hd ? "entry-bg-desktop-hd.webp" : "entry-bg-desktop.webp");
+      // v294–v295: i disegni del portone gotico (la pietra in alta definizione solo sugli schermi grandi e molto definiti, come luxDoorPortalSrc in app.js)
+      var w = window.innerWidth, h = window.innerHeight, wide = w >= h * 1.12;
+      var k = wide ? Math.min((h - 8) / 1700, w * .44 / 1000) : Math.min((w - 6) / 1000, (h - 300) / 1140, .7);
+      var hd = false;
+      try { hd = 1000 * k * (window.devicePixelRatio || 1) > 1250 && !(navigator.connection && navigator.connection.saveData) && !(navigator.deviceMemory && navigator.deviceMemory <= 2); } catch (e) {}
+      [hd ? "gotico-portale-hd.webp" : "gotico-portale.webp", "gotico-anta.webp", "gotico-muro.webp", "gotico-anello.webp"].forEach(function (f) { new Image().src = f; });
     }
   }
 

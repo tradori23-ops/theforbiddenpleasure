@@ -1603,7 +1603,7 @@ function showEntryModeGate(opts){
   // verticale sui telefoni e sugli schermi più alti che larghi, l'orizzontale sugli altri: se è la stessa
   // della copertina (anche in alta definizione) si usa quella, già scaricata
   var under = !!opts.under && !!luxCoverEl;
-  var art = under ? 'url(porta-sala.webp)' : 'radial-gradient(ellipse 70% 60% at 50% 50%,#2a1c14,#0b0607)'; // v294: sotto il portone la sala di lettura (già scaricata); da sola, la notte (niente da scaricare senza rete)
+  var art = under ? 'url(gotico-sala.webp)' : 'radial-gradient(ellipse 70% 60% at 50% 50%,#2a1c14,#0b0607)'; // v294: sotto il portone la sala di lettura (già scaricata); da sola, la notte (niente da scaricare senza rete)
   var overlay = document.createElement('div');
   overlay.id = 'entryModeGate';
   overlay.setAttribute('role', 'dialog');
@@ -1701,20 +1701,30 @@ function showEntryModeGate(opts){
    v248: la copertina c'è a ogni visita per tutti (con l'account: «Chi sta leggendo?»), e sotto di lei la
    seconda pagina, «online o versione offline?». Anche chi non ha l'account può chiudere l'albo; da ospite
    si legge 45 minuti alla volta, poi l'albo si richiude con un biglietto (vedi luxGuestTick). */
-/* ============ v294: IL PORTONE DELLA BIBLIOTECA ============
-   La copertina dell'albo diventa l'ingresso di una biblioteca inglese, di notte: il portale di pietra (stile Tudor)
-   con lo stemma e «LUX COMICS — THE LITERARY SOCIETY», le lanterne accese, il portone di quercia a due ante (i disegni
-   sono in porta-*.webp, fatti da tools/v294/door_gen.py). Si entra come prima: «Entra» (con l'account), «Accedi» o
-   «Crea account» (la «Tessera dell'Archivio»), «Sfoglia senza account», la scheda del capitolo nuovo; oppure spingendo
-   il portone, col dito o col mouse. Bussando con gli anelli chi non ha l'account trova la Tessera, chi ce l'ha entra.
-   Il portone si apre verso l'interno, si vede la sala di lettura e ci si entra (ci si avvicina fino a passare la
-   soglia), poi c'è il sito. Uscendo dall'account, o con «Chiudi il portone», si esce dalla sala e il portone si
-   richiude. Il capitolo nuovo è una scheda del catalogo (la segnatura 741.5 è quella dei fumetti nella Dewey).
-   Telefono e finestre strette: il portale in alto, la scheda e l'accesso sotto, in colonna. Schermi larghi: il
-   portale al centro, la scheda in basso a sinistra, l'accesso a destra (in arabo e panjabi al contrario), e le
-   finestre accese ai lati se c'è posto. Movimento ridotto: si entra con una dissolvenza. Il resto (una volta al
-   giorno, i 45 minuti da ospite, il link di un capitolo, «Chi sta leggendo?») è come prima. */
-var LUX_DOOR = { w: 1000, h: 1640, show: 1330 }; // il portale disegnato (largo 1000); fin dove si vede sopra i pulsanti, in colonna
+/* ============ v294–v295: IL PORTONE DELLA BIBLIOTECA ============
+   La copertina dell'albo è diventata l'ingresso di una biblioteca inglese, di notte. v295: il portale è in stile
+   gotico vittoriano (l'arco acuto coi conci rossi e chiari, le colonnine di marmo coi capitelli dorati, la fascia
+   «LUX COMICS — THE LITERARY SOCIETY», il timpano coi fioroni e il rosone con lo stemma, i pinnacoli, le lanterne);
+   il portone di quercia ha le cerniere di ferro battuto e gli anelli d'ottone; dietro c'è una sala di lettura gotica
+   (le volte a costoloni, le gallerie, gli scaffali, la grande vetrata colorata, i lampadari). I disegni sono in
+   gotico-*.webp (tools/v295/door_gen.py). Si entra come prima: «Entra» (con l'account), «Accedi» o «Crea account»
+   (la «Tessera dell'Archivio»), «Sfoglia senza account», la scheda del capitolo nuovo; oppure spingendo il portone,
+   col dito o col mouse. Bussando con gli anelli chi non ha l'account trova la Tessera, chi ce l'ha entra.
+   Il portone si apre verso l'interno, si vede la sala di lettura e ci si entra, poi c'è il sito. Uscendo
+   dall'account, o con «Chiudi il portone», si esce dalla sala e il portone si richiude. Il capitolo nuovo è una
+   scheda del catalogo (la segnatura 741.5 è quella dei fumetti nella Dewey).
+   Telefono e finestre strette: il portale in alto, la scheda e l'accesso sotto, in colonna (sui telefoni bassi la
+   scheda si fa più compatta, ma resta). Schermi larghi: il portale al centro, la scheda a sinistra, l'accesso a
+   destra, le finestre accese ai lati se c'è posto. Schermi larghi ma bassi (telefono girato): il portale a sinistra,
+   a tutta altezza, e la scheda e l'accesso a destra. In arabo e panjabi tutto al contrario. Movimento ridotto: si
+   entra con una dissolvenza. Il resto (una volta al giorno, i 45 minuti da ospite, il link di un capitolo, «Chi sta
+   leggendo?») è come prima. */
+// il portale disegnato (largo 1000, alto 1700, in unità del disegno): il vano della porta (dx, dy, dw, dh), dove
+// pendono gli anelli (ring) e dove sta «Bussa al portone» (label), il centro del vano (cy), la pietra (da stoneL a
+// stoneR); in colonna deve vedersi fin sotto «Bussa al portone» (need: unità del disegno + punti dello schermo) o
+// almeno fin sotto gli anelli (needMin)
+var LUX_DOOR = { w: 1000, h: 1700, dx: 300, dy: 850, dw: 400, dh: 770, ring: 1262, label: 1310, cy: 1235, stoneL: 40, stoneR: 960,
+  need: [1310, 30], needMin: [1300, 14] };
 var LUX_DOOR_OPEN = 76;       // gradi: le ante aperte del tutto
 var luxCoverEl = null;        // la copertina (il portone), finché è sullo schermo
 var luxCoverInertList = [];   // le parti del sito rese «inerti» sotto la copertina
@@ -1739,23 +1749,29 @@ function luxCoverWanted(){
 }
 // v242: l'albo richiuso da chi ha l'account (resta così, in questa scheda, finché non rientra)
 function luxCoverLocked(){ try { return sessionStorage.getItem('lux_cover_lock') === '1'; } catch(e){ return false; } }
-// v294: più largo che alto (computer, tablet o telefono girati): il portale al centro, la scheda e l'accesso ai lati
+// più largo che alto (computer, tablet o telefono girati): il portale al centro (o a sinistra), la scheda e l'accesso ai lati
 function luxCoverWide(){ var w = window.innerWidth, h = window.innerHeight; return w >= h * 1.12; }
 function luxCoverMode(){ return luxCoverWide() ? 'wide' : 'tall'; }
-// quanto è grande il portale: k = punti dello schermo per unità del disegno (uiH: l'altezza della colonna dei pulsanti)
-function luxDoorScale(mode, w, h, uiH){
+// v295: in colonna il portale comincia appena sotto la targa; se è piccolo, la cima del timpano sale tra la targa e
+// la lingua (i pinnacoli ai lati restano sotto)
+function luxDoorTop(k){ return Math.max(4, 58 - 170 * k); }
+// quanto è grande il portale: k = punti dello schermo per unità del disegno (uiH: l'altezza della colonna dei pulsanti;
+// need: fin dove deve vedersi il portale sopra la colonna)
+function luxDoorScale(mode, w, h, uiH, need){
   if(mode === 'wide') return Math.max(.12, Math.min((h - 8) / LUX_DOOR.h, w * .44 / LUX_DOOR.w));
-  return Math.max(.14, Math.min((w - 6) / LUX_DOOR.w, (h - 56 - uiH) / LUX_DOOR.show, .7));
+  need = need || LUX_DOOR.need;
+  var kA = (h - uiH - 58 - need[1]) / (need[0] - 170), kB = (h - uiH - 4 - need[1]) / need[0];
+  return Math.max(.14, Math.min((w - 6) / LUX_DOOR.w, kA < .3176 ? kA : kB, .7));
 }
 // la pietra del portale in alta definizione solo dove si vedrebbe la differenza (e non a chi risparmia dati)
 function luxDoorPortalSrc(k){
   var hd = false;
   try { hd = !luxCoverLite() && LUX_DOOR.w * k * (window.devicePixelRatio || 1) > 1250; } catch(e){}
-  return hd ? 'porta-portale-hd.webp' : 'porta-portale.webp';
+  return hd ? 'gotico-portale-hd.webp' : 'gotico-portale.webp';
 }
 function luxDoorFiles(mode, k){
-  var f = [luxDoorPortalSrc(k), 'porta-anta.webp', 'porta-anello.webp', 'porta-muro.webp', 'porta-sala.webp'];
-  if(mode === 'wide') f.push('porta-finestra.webp');
+  var f = [luxDoorPortalSrc(k), 'gotico-anta.webp', 'gotico-anello.webp', 'gotico-muro.webp', 'gotico-sala.webp'];
+  if(mode === 'wide') f.push('gotico-finestra.webp');
   return f;
 }
 // telefoni con poca memoria, rete lenta o risparmio dati: la copertina resta più tranquilla
@@ -1861,20 +1877,20 @@ function luxCoverBuild(){
   el._angle = 0;
   var motes = '';
   for(var i = 0; i < 12; i++){ // il pulviscolo nella luce delle lanterne
-    var lx = i % 2 ? 938 : 62;
-    motes += '<i style="--mx:' + (lx + (Math.random() - .5) * 170).toFixed(0) + ';--my:' + (880 + Math.random() * 280).toFixed(0) + ';--dx:' + ((Math.random() - .5) * 40).toFixed(0) +
+    var lx = i % 2 ? 900 : 100;
+    motes += '<i style="--mx:' + (lx + (Math.random() - .5) * 170).toFixed(0) + ';--my:' + (1060 + Math.random() * 300).toFixed(0) + ';--dx:' + ((Math.random() - .5) * 40).toFixed(0) +
       'px;--t:' + (5 + Math.random() * 5).toFixed(1) + 's;--d:-' + (Math.random() * 9).toFixed(1) + 's"></i>';
   }
   var leaf = function(side){
-    return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="porta-anta.webp" alt="" decoding="async"><img class="lxd-ring" src="porta-anello.webp" alt="" decoding="async"></div><i class="lxd-dim"></i></div>';
+    return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="gotico-anta.webp" alt="" decoding="async"><img class="lxd-ring" src="gotico-anello.webp" alt="" decoding="async"></div><i class="lxd-dim"></i></div>';
   };
   el.innerHTML =
     '<i class="lxd-probe" aria-hidden="true"></i>' +
     '<div class="lxd-scene" aria-hidden="true">' +
       '<div class="lxd-wall"></div><div class="lxd-ground"></div>' +
-      (mode === 'wide' ? '<img class="lxd-win l" src="porta-finestra.webp" alt="" decoding="async"><img class="lxd-win r" src="porta-finestra.webp" alt="" decoding="async">' : '') +
+      (mode === 'wide' ? '<img class="lxd-win l" src="gotico-finestra.webp" alt="" loading="lazy" decoding="async"><img class="lxd-win r" src="gotico-finestra.webp" alt="" loading="lazy" decoding="async">' : '') +
       '<div class="lxd-portal">' +
-        '<img class="lxd-room" src="porta-sala.webp" alt="" decoding="async">' +
+        '<img class="lxd-room" src="gotico-sala.webp" alt="" decoding="async">' +
         '<div class="lxd-doors">' + leaf('l') + leaf('r') + '</div>' +
         '<i class="lxd-seam"></i><i class="lxd-sill"></i>' +
         '<img class="lxd-stone" alt="">' +
@@ -2021,7 +2037,7 @@ function luxCoverBuild(){
     var d = el._drag;
     if(!d || e.pointerId !== d.id) return;
     d.px = d.lx; d.py = d.ly; d.pt = d.lt; d.lx = e.clientX; d.ly = e.clientY; d.lt = performance.now();
-    var half = Math.max(40, (el._k || .4) * 230); // mezzo vano della porta, in punti dello schermo
+    var half = Math.max(40, (el._k || .4) * LUX_DOOR.w * .23); // quanto spingere per aprire del tutto, in punti dello schermo (come nella v294)
     var amt = Math.max(Math.abs(e.clientX - d.x0), (d.y0 - e.clientY) * .7);
     luxDoorAngle(el, d.a0 + amt / half * LUX_DOOR_OPEN * .9);
   });
@@ -2403,46 +2419,73 @@ function luxCoverChNext(el, ms){
     luxCoverChNext(el, 5000);
   }, ms || 5000);
 }
-// v294: dove sta il portale (e tutto quello che gli sta intorno): --k (punti per unità del disegno), --px, --py.
+// v294–v295: dove sta il portale (e tutto quello che gli sta intorno): --k (punti per unità del disegno), --px, --py.
 // In colonna il portale sta sopra la scheda e l'accesso, che coprono solo i gradini e il fondo delle ante; se lo
-// schermo è troppo basso perché si veda bene, prima sparisce la frase in fondo, poi la scheda (mai quella del link
-// di un capitolo, né il biglietto dei 45 minuti)
+// schermo è basso, prima la scheda si fa più compatta, poi sparisce la frase in fondo, poi «Bussa al portone»: la
+// scheda resta sempre (v295). Schermi larghi: il portale al centro, la scheda e l'accesso ai lati; se ai lati non c'è
+// posto senza coprire la pietra (telefono girato, tablet), il portale va a sinistra, a tutta altezza, e la scheda e
+// l'accesso a destra (in arabo e panjabi al contrario)
 function luxCoverPlaceSeal(){
   var el = luxCoverEl;
   if(!el) return;
-  var w = window.innerWidth, h = window.innerHeight, wide = el._mode === 'wide';
-  var st = 0;
-  try { st = parseFloat(getComputedStyle(el.querySelector('.lxd-probe')).paddingTop) || 0; } catch(e){}
-  var ui = el.querySelector('.lxd-ui'), uiH = 0, k;
-  el.classList.remove('lxd-nohint', 'lxc-noblurb');
-  if(wide) k = luxDoorScale('wide', w, h, 0);
-  else {
-    var measure = function(){ uiH = ui.offsetHeight || 260; return luxDoorScale('tall', w, h - st, uiH); };
-    k = measure();
-    if(k < .25){ el.classList.add('lxd-nohint'); k = measure(); }
-    if(k < .25 && !el._arrive && !el._timeout){ el.classList.add('lxc-noblurb'); k = measure(); }
-  }
-  var pw = LUX_DOOR.w * k, ph = LUX_DOOR.h * k, px = (w - pw) / 2, py;
-  if(wide) py = h - ph; // i gradini in fondo allo schermo
-  else { var top = st + 54, room = h - uiH - top - LUX_DOOR.show * k; py = top + Math.max(0, room) * .45; }
-  el._k = k;
+  var w = window.innerWidth, h = window.innerHeight, wide = el._mode === 'wide', rtl = luxIsRtl();
+  var st = 0, sb = 0, sl = 0, sr = 0;
+  try {
+    var pcs = getComputedStyle(el.querySelector('.lxd-probe'));
+    st = parseFloat(pcs.paddingTop) || 0; sb = parseFloat(pcs.paddingBottom) || 0; sl = parseFloat(pcs.paddingLeft) || 0; sr = parseFloat(pcs.paddingRight) || 0;
+  } catch(e){}
+  var ui = el.querySelector('.lxd-ui'), uiH = 0, k, px, py, split = false;
   var set = function(n, v){ el.style.setProperty(n, v); };
+  el.classList.remove('lxd-nohint', 'lxc-noblurb', 'lxd-compact', 'lxd-split', 'lxd-split1');
+  if(wide){
+    k = luxDoorScale('wide', w, h, 0);
+    var col = (w - LUX_DOOR.w * k) / 2 + LUX_DOOR.stoneL * k - 38 - Math.max(sl, sr); // lo spazio ai lati della pietra
+    split = col < 300;
+    if(!split){
+      px = (w - LUX_DOOR.w * k) / 2;
+      set('--lxd-col', Math.round(Math.min(430, col)) + 'px');
+    } else {
+      el.classList.add('lxd-split');
+      k = Math.max(.12, Math.min((h - 8) / LUX_DOOR.h, w * .42 / LUX_DOOR.w));
+      var uil, uir;
+      if(!rtl){ px = sl + 10 - LUX_DOOR.stoneL * k; uil = px + LUX_DOOR.stoneR * k + 16; uir = 14 + sr; }
+      else { px = w - sr - 10 - LUX_DOOR.stoneR * k; uil = 14 + sl; uir = w - px - LUX_DOOR.stoneL * k + 16; }
+      set('--lxd-uil', uil.toFixed(1) + 'px'); set('--lxd-uir', uir.toFixed(1) + 'px');
+      if(w - uil - uir < 540) el.classList.add('lxd-split1'); // poco spazio: in colonna, come sul telefono
+      var avail = h - st - 58 - 10 - sb;
+      uiH = ui.offsetHeight;
+      if(uiH > avail){ el.classList.add('lxd-compact'); uiH = ui.offsetHeight; }
+      if(uiH > avail){ el.classList.add('lxd-nohint'); uiH = ui.offsetHeight; }
+      set('--lxd-uit', (st + 58 + Math.max(0, avail - uiH) * .5).toFixed(1) + 'px'); // in mezzo, sotto la targa
+    }
+    py = h - LUX_DOOR.h * k; // i gradini in fondo allo schermo
+  } else {
+    var need = LUX_DOOR.need;
+    var measure = function(){ uiH = ui.offsetHeight || 260; return luxDoorScale('tall', w, h - st, uiH, need); };
+    k = measure();
+    if(k < .27){ el.classList.add('lxd-compact'); k = measure(); }
+    if(k < .25){ el.classList.add('lxd-nohint'); k = measure(); }
+    if(k < .25){ need = LUX_DOOR.needMin; k = measure(); } // (allora «Bussa al portone» non ci sta: restano gli anelli)
+    var top = luxDoorTop(k), room = h - st - uiH - top - (need[0] * k + need[1]);
+    px = (w - LUX_DOOR.w * k) / 2;
+    py = st + top + Math.max(0, room) * .45;
+  }
+  el._k = k;
   set('--k', k.toFixed(5)); set('--px', px.toFixed(1) + 'px'); set('--py', py.toFixed(1) + 'px'); set('--lxd-uih', uiH + 'px');
   var stone = el.querySelector('.lxd-stone'), src = luxDoorPortalSrc(k);
   if(stone.getAttribute('src') !== src) stone.setAttribute('src', src);
-  if(wide){
-    set('--lxd-col', Math.round(Math.max(230, Math.min(430, px + 150 * k - 30))) + 'px');
+  if(wide && !split){
     // le finestre accese: a metà dello spazio ai lati, se ci stanno senza toccare il portale
-    var ww = 360 * k, side = px + 30 * k;
+    var ww = 360 * k, side = px + LUX_DOOR.stoneL * k;
     el.classList.toggle('lxd-nowin', side < ww * 1.35);
     set('--lxd-wl', (side / 2 - ww / 2).toFixed(1) + 'px'); set('--lxd-wr', (w - side / 2 - ww / 2).toFixed(1) + 'px');
-  }
+  } else el.classList.add('lxd-nowin');
   // entrando: il vano della porta va al centro dello schermo e si ingrandisce finché lo riempie
-  var cx = px + 500 * k, cy = py + 1095 * k, s = Math.max(w / (460 * k), h / (810 * k)) * 1.14;
+  var cx = px + LUX_DOOR.w / 2 * k, cy = py + LUX_DOOR.cy * k, s = Math.max(w / (LUX_DOOR.dw * k), h / (LUX_DOOR.dh * k)) * 1.14;
   set('--lxd-ox', cx.toFixed(1) + 'px'); set('--lxd-oy', cy.toFixed(1) + 'px');
   set('--lxd-tx', (w / 2 - cx).toFixed(1) + 'px'); set('--lxd-ty', (h / 2 - cy).toFixed(1) + 'px'); set('--lxd-s', s.toFixed(3));
   // «Bussa al portone» sotto gli anelli, se non finisce sotto la colonna dei pulsanti
-  el.classList.toggle('lxd-nolabel', !wide && py + 1262 * k + 26 > h - uiH - 4);
+  el.classList.toggle('lxd-nolabel', !wide && py + LUX_DOOR.label * k + 26 > h - uiH - 4);
   luxDoorAngle(el, el._angle || 0);
 }
 
