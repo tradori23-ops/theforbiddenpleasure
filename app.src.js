@@ -1490,6 +1490,21 @@ Object.assign(STR.bn, {"radio.g.relax": "রিল্যাক্স", "radio.ne
 Object.assign(STR.ar, {"radio.g.relax": "استرخاء", "radio.newsSub": "نشرات الأخبار والشؤون الجارية والرياضة والحوارات: من بلدك ومن العالم.", "radio.relaxSub": "موسيقى للاسترخاء أو التركيز أو النوم، مرتبة حسب الأجواء.", "radio.sg.news": "الأخبار", "radio.sg.talk": "حوارات وثقافة", "radio.sg.sport": "الرياضة", "radio.sg.world": "من العالم", "radio.sg.here": "من بلدك", "radio.sg.relax": "موسيقى هادئة", "radio.sg.lounge": "لاونج وتشيل آوت", "radio.sg.jazz": "جاز هادئ", "radio.sg.piano": "بيانو وموسيقى آلية", "radio.sg.lofi": "لو-فاي", "radio.sg.ambient": "أمبيانت", "radio.sg.zen": "تأمل وطبيعة", "radio.sg.sleep": "للنوم", "radio.secMore": "{n} أخرى", "radio.secNone": "لا أجد محطات لهذا القسم الآن: حاول مرة أخرى بعد قليل.", "radio.secJump": "انتقل إلى"});
 Object.assign(STR.pnb, {"radio.g.relax": "سکون", "radio.newsSub": "خبراں دے بلیٹن، تازہ حالات، کھیڈ تے گل بات: تہاڈے ملک توں تے ساری دنیا توں۔", "radio.relaxSub": "آرام، دھیان یا سون لئی موسیقی، موڈ دے حساب نال۔", "radio.sg.news": "خبراں", "radio.sg.talk": "گل بات تے ثقافت", "radio.sg.sport": "کھیڈاں", "radio.sg.world": "دنیا بھر توں", "radio.sg.here": "تہاڈے ملک توں", "radio.sg.relax": "سکون والی موسیقی", "radio.sg.lounge": "لاؤنج تے چِل آؤٹ", "radio.sg.jazz": "سموتھ جاز", "radio.sg.piano": "پیانو تے ساز", "radio.sg.lofi": "لو فائی", "radio.sg.ambient": "ایمبیئنٹ", "radio.sg.zen": "دھیان تے قدرت", "radio.sg.sleep": "سون لئی", "radio.secMore": "{n} ہور", "radio.secNone": "ہُنے ایس حصے دے سٹیشن نہیں لبھ رہے: تھوڑی دیر بعد فیر کوشش کرو۔", "radio.secJump": "ایتھے جاؤ"});
 Object.assign(STR.ro, {"radio.g.relax": "Relaxare", "radio.newsSub": "Buletine de știri, actualitate, sport și dezbateri: din țara ta și din toată lumea.", "radio.relaxSub": "Muzică pentru relaxare, concentrare sau somn, împărțită după atmosferă.", "radio.sg.news": "Știri", "radio.sg.talk": "Dezbateri și cultură", "radio.sg.sport": "Sport", "radio.sg.world": "Din lume", "radio.sg.here": "Din țara ta", "radio.sg.relax": "Muzică relaxantă", "radio.sg.lounge": "Lounge și chill-out", "radio.sg.jazz": "Smooth jazz", "radio.sg.piano": "Pian și instrumental", "radio.sg.lofi": "Lo-fi", "radio.sg.ambient": "Ambient", "radio.sg.zen": "Meditație și natură", "radio.sg.sleep": "Pentru somn", "radio.secMore": "Încă {n}", "radio.secNone": "Acum nu găsesc radiouri pentru această secțiune: încearcă din nou puțin mai târziu.", "radio.secJump": "Mergi la"});
+// v299: il profilo nella Home, i commenti delle radio, le notizie della Radio
+Object.assign(STR.it, {"ig.aria": "Il profilo di LUX COMICS", "ig.works": "opere", "ig.work1": "opera", "ig.followers": "follower", "ig.follower1": "follower", "ig.members": "membri", "ig.member1": "membro", "ig.message": "Messaggio", "ig.myProfile": "Il tuo profilo", "ig.openProfile": "Apri il profilo di {name}", "ig.verified": "Profilo verificato", "ig.bio": "Fumetti originali, manga e graphic novel per un pubblico adulto. E poi la Radio, Luxtify e una community che legge insieme.", "ig.highlights": "Le sezioni del sito", "ig.hl.radio": "Radio", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Schedario", "ig.hl.blog": "Blog", "ig.hl.community": "Community", "ig.hl.news": "Novità", "ig.followed": "Ora segui LUX COMICS.", "ig.unfollowed": "Non segui più LUX COMICS.", "ig.boom": "SBAM!", "cm.title": "Commenti", "cm.login": "Accedi per commentare", "cm.like": "Mi piace", "cm.unlike": "Togli il ♥", "cm.reply": "Rispondi", "cm.delete": "Cancella", "cm.report": "Segnala", "cm.during": "♪ {song}", "cm.cancelReply": "Annulla la risposta", "cm.write": "Scrivi un commento", "cm.placeholder": "Scrivi un commento…", "cm.tip": "Con @nome lo dedichi a qualcuno: riceve l’avviso.", "cm.send": "Invia", "cm.replyTo": "Rispondi a {name}", "cm.replyPh": "Rispondi a {name}…", "cm.withSong": "♪ con la canzone: {song}", "cm.more": "Altri commenti", "cm.empty": "Nessun commento: scrivi tu il primo!", "cm.emptyOut": "Nessun commento, per ora.", "cm.showName": "Quando ascolto, mostra il mio nome", "cm.showNameHint": "Nelle notizie della Radio compare il tuo nome invece di «Qualcuno».", "cm.showNameOn": "Ora le notizie della Radio dicono il tuo nome quando ascolti.", "cm.showNameOff": "Le notizie della Radio diranno «Qualcuno».", "cm.errWords": "Il commento contiene parole che qui non si possono scrivere.", "cm.errFast": "Hai scritto tanti commenti in poco tempo: aspetta un minuto.", "cm.delConfirm": "Cancellare questo commento?", "cm.deleted": "Commento cancellato.", "cm.count1": "1 commento", "cm.countN": "{n} commenti", "rev.title": "Dalla Radio", "rev.listen": "{name} sta ascoltando {radio}", "rev.comment": "{name} ha commentato {radio}", "rev.more": "e altre {n}", "rev.goListen": "Ascolta", "rev.goRead": "Leggi", "rev.toasts": "Avvisi sullo schermo", "rev.none": "Per ora nessuna notizia dalla Radio.", "rev.login": "Accedi per ricevere anche gli avvisi solo per te: risposte, ♥ e dediche.", "notif.radioReply": "ha risposto al tuo commento su {name}", "notif.radioLike": "ha messo ♥ al tuo commento su {name}", "notif.mentionRadio": "ti ha menzionato nei commenti di {name}", "mod.typeRadio": "Commento a una radio"});
+Object.assign(STR.en, {"ig.aria": "The LUX COMICS profile", "ig.works": "works", "ig.work1": "work", "ig.followers": "followers", "ig.follower1": "follower", "ig.members": "members", "ig.member1": "member", "ig.message": "Message", "ig.myProfile": "Your profile", "ig.openProfile": "Open {name}’s profile", "ig.verified": "Verified profile", "ig.bio": "Original comics, manga and graphic novels for a mature audience. Plus the Radio, Luxtify and a community that reads together.", "ig.highlights": "Site sections", "ig.hl.radio": "Radio", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Library", "ig.hl.blog": "Blog", "ig.hl.community": "Community", "ig.hl.news": "What’s new", "ig.followed": "You now follow LUX COMICS.", "ig.unfollowed": "You no longer follow LUX COMICS.", "ig.boom": "POW!", "cm.title": "Comments", "cm.login": "Sign in to comment", "cm.like": "Like", "cm.unlike": "Remove ♥", "cm.reply": "Reply", "cm.delete": "Delete", "cm.report": "Report", "cm.during": "♪ {song}", "cm.cancelReply": "Cancel reply", "cm.write": "Write a comment", "cm.placeholder": "Write a comment…", "cm.tip": "Use @name to dedicate it to someone: they get a notification.", "cm.send": "Send", "cm.replyTo": "Replying to {name}", "cm.replyPh": "Reply to {name}…", "cm.withSong": "♪ with the song: {song}", "cm.more": "More comments", "cm.empty": "No comments yet: write the first one!", "cm.emptyOut": "No comments yet.", "cm.showName": "When I listen, show my name", "cm.showNameHint": "Radio updates show your name instead of “Someone”.", "cm.showNameOn": "Radio updates now show your name when you listen.", "cm.showNameOff": "Radio updates will say “Someone”.", "cm.errWords": "The comment contains words that aren’t allowed here.", "cm.errFast": "You’ve written a lot of comments quickly: wait a minute.", "cm.delConfirm": "Delete this comment?", "cm.deleted": "Comment deleted.", "cm.count1": "1 comment", "cm.countN": "{n} comments", "rev.title": "From the Radio", "rev.listen": "{name} is listening to {radio}", "rev.comment": "{name} commented on {radio}", "rev.more": "and {n} more", "rev.goListen": "Listen", "rev.goRead": "Read", "rev.toasts": "On-screen alerts", "rev.none": "No news from the Radio yet.", "rev.login": "Sign in to also get alerts just for you: replies, ♥ and dedications.", "notif.radioReply": "replied to your comment on {name}", "notif.radioLike": "liked your comment on {name}", "notif.mentionRadio": "mentioned you in the comments of {name}", "mod.typeRadio": "Radio comment"});
+Object.assign(STR.es, {"ig.aria": "El perfil de LUX COMICS", "ig.works": "obras", "ig.work1": "obra", "ig.followers": "seguidores", "ig.follower1": "seguidor", "ig.members": "miembros", "ig.member1": "miembro", "ig.message": "Mensaje", "ig.myProfile": "Tu perfil", "ig.openProfile": "Abrir el perfil de {name}", "ig.verified": "Perfil verificado", "ig.bio": "Cómics originales, manga y novelas gráficas para un público adulto. Y además la Radio, Luxtify y una comunidad que lee unida.", "ig.highlights": "Secciones del sitio", "ig.hl.radio": "Radio", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Archivo", "ig.hl.blog": "Blog", "ig.hl.community": "Comunidad", "ig.hl.news": "Novedades", "ig.followed": "Ahora sigues a LUX COMICS.", "ig.unfollowed": "Ya no sigues a LUX COMICS.", "ig.boom": "¡ZAS!", "cm.title": "Comentarios", "cm.login": "Inicia sesión para comentar", "cm.like": "Me gusta", "cm.unlike": "Quitar ♥", "cm.reply": "Responder", "cm.delete": "Borrar", "cm.report": "Denunciar", "cm.during": "♪ {song}", "cm.cancelReply": "Cancelar respuesta", "cm.write": "Escribe un comentario", "cm.placeholder": "Escribe un comentario…", "cm.tip": "Con @nombre se lo dedicas a alguien: le llega el aviso.", "cm.send": "Enviar", "cm.replyTo": "Respondiendo a {name}", "cm.replyPh": "Responde a {name}…", "cm.withSong": "♪ con la canción: {song}", "cm.more": "Más comentarios", "cm.empty": "Aún no hay comentarios: ¡escribe el primero!", "cm.emptyOut": "Aún no hay comentarios.", "cm.showName": "Cuando escucho, muestra mi nombre", "cm.showNameHint": "Las noticias de la Radio muestran tu nombre en lugar de «Alguien».", "cm.showNameOn": "Ahora las noticias de la Radio muestran tu nombre cuando escuchas.", "cm.showNameOff": "Las noticias de la Radio dirán «Alguien».", "cm.errWords": "El comentario contiene palabras que aquí no se permiten.", "cm.errFast": "Has escrito muchos comentarios seguidos: espera un minuto.", "cm.delConfirm": "¿Borrar este comentario?", "cm.deleted": "Comentario borrado.", "cm.count1": "1 comentario", "cm.countN": "{n} comentarios", "rev.title": "Desde la Radio", "rev.listen": "{name} está escuchando {radio}", "rev.comment": "{name} comentó en {radio}", "rev.more": "y {n} más", "rev.goListen": "Escuchar", "rev.goRead": "Leer", "rev.toasts": "Avisos en pantalla", "rev.none": "Por ahora no hay novedades de la Radio.", "rev.login": "Inicia sesión para recibir también avisos solo para ti: respuestas, ♥ y dedicatorias.", "notif.radioReply": "respondió a tu comentario en {name}", "notif.radioLike": "le dio ♥ a tu comentario en {name}", "notif.mentionRadio": "te mencionó en los comentarios de {name}", "mod.typeRadio": "Comentario en una radio"});
+Object.assign(STR.fr, {"ig.aria": "Le profil de LUX COMICS", "ig.works": "œuvres", "ig.work1": "œuvre", "ig.followers": "abonnés", "ig.follower1": "abonné", "ig.members": "membres", "ig.member1": "membre", "ig.message": "Message", "ig.myProfile": "Votre profil", "ig.openProfile": "Ouvrir le profil de {name}", "ig.verified": "Profil vérifié", "ig.bio": "Bandes dessinées originales, mangas et romans graphiques pour un public adulte. Et aussi la Radio, Luxtify et une communauté qui lit ensemble.", "ig.highlights": "Rubriques du site", "ig.hl.radio": "Radio", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Fichier", "ig.hl.blog": "Blog", "ig.hl.community": "Communauté", "ig.hl.news": "Nouveautés", "ig.followed": "Vous suivez maintenant LUX COMICS.", "ig.unfollowed": "Vous ne suivez plus LUX COMICS.", "ig.boom": "BAM !", "cm.title": "Commentaires", "cm.login": "Connectez-vous pour commenter", "cm.like": "J’aime", "cm.unlike": "Retirer le ♥", "cm.reply": "Répondre", "cm.delete": "Supprimer", "cm.report": "Signaler", "cm.during": "♪ {song}", "cm.cancelReply": "Annuler la réponse", "cm.write": "Écrire un commentaire", "cm.placeholder": "Écrivez un commentaire…", "cm.tip": "Avec @nom, vous le dédiez à quelqu’un : la personne est prévenue.", "cm.send": "Envoyer", "cm.replyTo": "Réponse à {name}", "cm.replyPh": "Répondre à {name}…", "cm.withSong": "♪ avec la chanson : {song}", "cm.more": "Plus de commentaires", "cm.empty": "Pas encore de commentaires : écrivez le premier !", "cm.emptyOut": "Pas encore de commentaires.", "cm.showName": "Quand j’écoute, afficher mon nom", "cm.showNameHint": "Les nouvelles de la Radio affichent votre nom au lieu de « Quelqu’un ».", "cm.showNameOn": "Les nouvelles de la Radio affichent maintenant votre nom quand vous écoutez.", "cm.showNameOff": "Les nouvelles de la Radio diront « Quelqu’un ».", "cm.errWords": "Le commentaire contient des mots interdits ici.", "cm.errFast": "Vous avez écrit beaucoup de commentaires d’un coup : attendez une minute.", "cm.delConfirm": "Supprimer ce commentaire ?", "cm.deleted": "Commentaire supprimé.", "cm.count1": "1 commentaire", "cm.countN": "{n} commentaires", "rev.title": "Côté Radio", "rev.listen": "{name} écoute {radio}", "rev.comment": "{name} a commenté {radio}", "rev.more": "et {n} autres", "rev.goListen": "Écouter", "rev.goRead": "Lire", "rev.toasts": "Alertes à l’écran", "rev.none": "Pas encore de nouvelles de la Radio.", "rev.login": "Connectez-vous pour recevoir aussi vos alertes personnelles : réponses, ♥ et dédicaces.", "notif.radioReply": "a répondu à votre commentaire sur {name}", "notif.radioLike": "a aimé votre commentaire sur {name}", "notif.mentionRadio": "vous a mentionné dans les commentaires de {name}", "mod.typeRadio": "Commentaire sur une radio"});
+Object.assign(STR.de, {"ig.aria": "Das Profil von LUX COMICS", "ig.works": "Werke", "ig.work1": "Werk", "ig.followers": "Follower", "ig.follower1": "Follower", "ig.members": "Mitglieder", "ig.member1": "Mitglied", "ig.message": "Nachricht", "ig.myProfile": "Dein Profil", "ig.openProfile": "Profil von {name} öffnen", "ig.verified": "Verifiziertes Profil", "ig.bio": "Eigene Comics, Manga und Graphic Novels für ein erwachsenes Publikum. Dazu das Radio, Luxtify und eine Community, die gemeinsam liest.", "ig.highlights": "Bereiche der Seite", "ig.hl.radio": "Radio", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Archiv", "ig.hl.blog": "Blog", "ig.hl.community": "Community", "ig.hl.news": "Neuigkeiten", "ig.followed": "Du folgst jetzt LUX COMICS.", "ig.unfollowed": "Du folgst LUX COMICS nicht mehr.", "ig.boom": "WUMMS!", "cm.title": "Kommentare", "cm.login": "Melde dich an, um zu kommentieren", "cm.like": "Gefällt mir", "cm.unlike": "♥ entfernen", "cm.reply": "Antworten", "cm.delete": "Löschen", "cm.report": "Melden", "cm.during": "♪ {song}", "cm.cancelReply": "Antwort abbrechen", "cm.write": "Kommentar schreiben", "cm.placeholder": "Schreib einen Kommentar …", "cm.tip": "Mit @Name widmest du ihn jemandem: Die Person bekommt einen Hinweis.", "cm.send": "Senden", "cm.replyTo": "Antwort an {name}", "cm.replyPh": "Antworte {name} …", "cm.withSong": "♪ zum Song: {song}", "cm.more": "Weitere Kommentare", "cm.empty": "Noch keine Kommentare: Schreib den ersten!", "cm.emptyOut": "Noch keine Kommentare.", "cm.showName": "Beim Hören meinen Namen zeigen", "cm.showNameHint": "In den Radio-Neuigkeiten steht dein Name statt „Jemand“.", "cm.showNameOn": "Die Radio-Neuigkeiten zeigen jetzt deinen Namen, wenn du hörst.", "cm.showNameOff": "Die Radio-Neuigkeiten sagen „Jemand“.", "cm.errWords": "Der Kommentar enthält Wörter, die hier nicht erlaubt sind.", "cm.errFast": "Du hast viele Kommentare in kurzer Zeit geschrieben: Warte eine Minute.", "cm.delConfirm": "Diesen Kommentar löschen?", "cm.deleted": "Kommentar gelöscht.", "cm.count1": "1 Kommentar", "cm.countN": "{n} Kommentare", "rev.title": "Aus dem Radio", "rev.listen": "{name} hört gerade {radio}", "rev.comment": "{name} hat {radio} kommentiert", "rev.more": "und {n} weitere", "rev.goListen": "Hören", "rev.goRead": "Lesen", "rev.toasts": "Hinweise auf dem Bildschirm", "rev.none": "Noch keine Neuigkeiten aus dem Radio.", "rev.login": "Melde dich an, um auch Hinweise nur für dich zu bekommen: Antworten, ♥ und Widmungen.", "notif.radioReply": "hat auf deinen Kommentar zu {name} geantwortet", "notif.radioLike": "gefällt dein Kommentar zu {name}", "notif.mentionRadio": "hat dich in den Kommentaren zu {name} erwähnt", "mod.typeRadio": "Kommentar zu einem Radiosender"});
+Object.assign(STR.pt, {"ig.aria": "O perfil da LUX COMICS", "ig.works": "obras", "ig.work1": "obra", "ig.followers": "seguidores", "ig.follower1": "seguidor", "ig.members": "membros", "ig.member1": "membro", "ig.message": "Mensagem", "ig.myProfile": "Seu perfil", "ig.openProfile": "Abrir o perfil de {name}", "ig.verified": "Perfil verificado", "ig.bio": "Quadrinhos originais, mangás e graphic novels para um público adulto. E ainda a Rádio, o Luxtify e uma comunidade que lê junta.", "ig.highlights": "Seções do site", "ig.hl.radio": "Rádio", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Acervo", "ig.hl.blog": "Blog", "ig.hl.community": "Comunidade", "ig.hl.news": "Novidades", "ig.followed": "Agora você segue a LUX COMICS.", "ig.unfollowed": "Você deixou de seguir a LUX COMICS.", "ig.boom": "POW!", "cm.title": "Comentários", "cm.login": "Entre para comentar", "cm.like": "Curtir", "cm.unlike": "Tirar ♥", "cm.reply": "Responder", "cm.delete": "Apagar", "cm.report": "Denunciar", "cm.during": "♪ {song}", "cm.cancelReply": "Cancelar resposta", "cm.write": "Escreva um comentário", "cm.placeholder": "Escreva um comentário…", "cm.tip": "Com @nome você dedica a alguém: a pessoa recebe o aviso.", "cm.send": "Enviar", "cm.replyTo": "Respondendo a {name}", "cm.replyPh": "Responda a {name}…", "cm.withSong": "♪ com a música: {song}", "cm.more": "Mais comentários", "cm.empty": "Nenhum comentário ainda: escreva o primeiro!", "cm.emptyOut": "Nenhum comentário ainda.", "cm.showName": "Quando ouço, mostrar meu nome", "cm.showNameHint": "As novidades da Rádio mostram seu nome em vez de “Alguém”.", "cm.showNameOn": "Agora as novidades da Rádio mostram seu nome quando você ouve.", "cm.showNameOff": "As novidades da Rádio dirão “Alguém”.", "cm.errWords": "O comentário tem palavras que não são permitidas aqui.", "cm.errFast": "Você escreveu muitos comentários seguidos: espere um minuto.", "cm.delConfirm": "Apagar este comentário?", "cm.deleted": "Comentário apagado.", "cm.count1": "1 comentário", "cm.countN": "{n} comentários", "rev.title": "Da Rádio", "rev.listen": "{name} está ouvindo {radio}", "rev.comment": "{name} comentou em {radio}", "rev.more": "e mais {n}", "rev.goListen": "Ouvir", "rev.goRead": "Ler", "rev.toasts": "Avisos na tela", "rev.none": "Ainda sem novidades da Rádio.", "rev.login": "Entre para receber também avisos só para você: respostas, ♥ e dedicatórias.", "notif.radioReply": "respondeu ao seu comentário em {name}", "notif.radioLike": "curtiu seu comentário em {name}", "notif.mentionRadio": "mencionou você nos comentários de {name}", "mod.typeRadio": "Comentário em uma rádio"});
+Object.assign(STR.ru, {"ig.aria": "Профиль LUX COMICS", "ig.works": "работ", "ig.work1": "работа", "ig.followers": "подписчиков", "ig.follower1": "подписчик", "ig.members": "участников", "ig.member1": "участник", "ig.message": "Написать", "ig.myProfile": "Ваш профиль", "ig.openProfile": "Открыть профиль {name}", "ig.verified": "Подтверждённый профиль", "ig.bio": "Авторские комиксы, манга и графические романы для взрослой аудитории. А ещё Радио, Luxtify и сообщество, которое читает вместе.", "ig.highlights": "Разделы сайта", "ig.hl.radio": "Радио", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Каталог", "ig.hl.blog": "Блог", "ig.hl.community": "Сообщество", "ig.hl.news": "Новое", "ig.followed": "Теперь вы подписаны на LUX COMICS.", "ig.unfollowed": "Вы отписались от LUX COMICS.", "ig.boom": "БАМ!", "cm.title": "Комментарии", "cm.login": "Войдите, чтобы комментировать", "cm.like": "Нравится", "cm.unlike": "Убрать ♥", "cm.reply": "Ответить", "cm.delete": "Удалить", "cm.report": "Пожаловаться", "cm.during": "♪ {song}", "cm.cancelReply": "Отменить ответ", "cm.write": "Напишите комментарий", "cm.placeholder": "Напишите комментарий…", "cm.tip": "С @именем вы посвящаете его кому-то: человек получит уведомление.", "cm.send": "Отправить", "cm.replyTo": "Ответ для {name}", "cm.replyPh": "Ответьте {name}…", "cm.withSong": "♪ к песне: {song}", "cm.more": "Ещё комментарии", "cm.empty": "Комментариев пока нет: напишите первый!", "cm.emptyOut": "Комментариев пока нет.", "cm.showName": "Показывать моё имя, когда я слушаю", "cm.showNameHint": "В новостях Радио будет ваше имя вместо «Кто-то».", "cm.showNameOn": "Теперь в новостях Радио видно ваше имя, когда вы слушаете.", "cm.showNameOff": "В новостях Радио будет «Кто-то».", "cm.errWords": "В комментарии есть слова, которые здесь запрещены.", "cm.errFast": "Вы написали много комментариев подряд: подождите минуту.", "cm.delConfirm": "Удалить этот комментарий?", "cm.deleted": "Комментарий удалён.", "cm.count1": "1 комментарий", "cm.countN": "Комментариев: {n}", "rev.title": "Из Радио", "rev.listen": "{name} слушает {radio}", "rev.comment": "{name} прокомментировал(а) {radio}", "rev.more": "и ещё {n}", "rev.goListen": "Слушать", "rev.goRead": "Читать", "rev.toasts": "Уведомления на экране", "rev.none": "Пока никаких новостей из Радио.", "rev.login": "Войдите, чтобы получать и личные уведомления: ответы, ♥ и посвящения.", "notif.radioReply": "ответил(а) на ваш комментарий к {name}", "notif.radioLike": "поставил(а) ♥ вашему комментарию к {name}", "notif.mentionRadio": "упомянул(а) вас в комментариях к {name}", "mod.typeRadio": "Комментарий к радио"});
+Object.assign(STR.zh, {"ig.aria": "LUX COMICS 的主页", "ig.works": "部作品", "ig.work1": "部作品", "ig.followers": "关注者", "ig.follower1": "关注者", "ig.members": "成员", "ig.member1": "成员", "ig.message": "发消息", "ig.myProfile": "你的主页", "ig.openProfile": "打开 {name} 的主页", "ig.verified": "已认证主页", "ig.bio": "面向成年读者的原创漫画、日漫和图像小说。还有电台、Luxtify 和一起阅读的社区。", "ig.highlights": "网站版块", "ig.hl.radio": "电台", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "书库", "ig.hl.blog": "博客", "ig.hl.community": "社区", "ig.hl.news": "新内容", "ig.followed": "你已关注 LUX COMICS。", "ig.unfollowed": "你已取消关注 LUX COMICS。", "ig.boom": "砰！", "cm.title": "评论", "cm.login": "登录后即可评论", "cm.like": "赞", "cm.unlike": "取消 ♥", "cm.reply": "回复", "cm.delete": "删除", "cm.report": "举报", "cm.during": "♪ {song}", "cm.cancelReply": "取消回复", "cm.write": "写评论", "cm.placeholder": "写评论……", "cm.tip": "用 @名字 献给某人：对方会收到提醒。", "cm.send": "发送", "cm.replyTo": "回复 {name}", "cm.replyPh": "回复 {name}……", "cm.withSong": "♪ 当前歌曲：{song}", "cm.more": "更多评论", "cm.empty": "还没有评论：来写第一条吧！", "cm.emptyOut": "还没有评论。", "cm.showName": "收听时显示我的名字", "cm.showNameHint": "电台动态会显示你的名字，而不是“有人”。", "cm.showNameOn": "现在你收听时，电台动态会显示你的名字。", "cm.showNameOff": "电台动态将显示“有人”。", "cm.errWords": "评论中含有这里不允许的词语。", "cm.errFast": "你短时间内发了很多评论：请等一分钟。", "cm.delConfirm": "删除这条评论？", "cm.deleted": "评论已删除。", "cm.count1": "1 条评论", "cm.countN": "{n} 条评论", "rev.title": "电台动态", "rev.listen": "{name} 正在收听 {radio}", "rev.comment": "{name} 评论了 {radio}", "rev.more": "还有 {n} 条", "rev.goListen": "收听", "rev.goRead": "查看", "rev.toasts": "屏幕提示", "rev.none": "电台暂时没有动态。", "rev.login": "登录后还能收到只给你的提醒：回复、♥ 和献歌。", "notif.radioReply": "回复了你在 {name} 的评论", "notif.radioLike": "赞了你在 {name} 的评论", "notif.mentionRadio": "在 {name} 的评论中提到了你", "mod.typeRadio": "电台评论"});
+Object.assign(STR.ja, {"ig.aria": "LUX COMICS のプロフィール", "ig.works": "作品", "ig.work1": "作品", "ig.followers": "フォロワー", "ig.follower1": "フォロワー", "ig.members": "メンバー", "ig.member1": "メンバー", "ig.message": "メッセージ", "ig.myProfile": "あなたのプロフィール", "ig.openProfile": "{name} のプロフィールを開く", "ig.verified": "認証済みプロフィール", "ig.bio": "大人の読者に向けたオリジナルコミック、マンガ、グラフィックノベル。さらにラジオ、Luxtify、一緒に読むコミュニティも。", "ig.highlights": "サイトのセクション", "ig.hl.radio": "ラジオ", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "書庫", "ig.hl.blog": "ブログ", "ig.hl.community": "コミュニティ", "ig.hl.news": "新着", "ig.followed": "LUX COMICS をフォローしました。", "ig.unfollowed": "LUX COMICS のフォローをやめました。", "ig.boom": "ドーン！", "cm.title": "コメント", "cm.login": "ログインしてコメント", "cm.like": "いいね", "cm.unlike": "♥ を取り消す", "cm.reply": "返信", "cm.delete": "削除", "cm.report": "報告", "cm.during": "♪ {song}", "cm.cancelReply": "返信をやめる", "cm.write": "コメントを書く", "cm.placeholder": "コメントを書く…", "cm.tip": "@名前 で誰かに贈れます。相手にお知らせが届きます。", "cm.send": "送信", "cm.replyTo": "{name} に返信", "cm.replyPh": "{name} に返信…", "cm.withSong": "♪ 曲：{song}", "cm.more": "もっと見る", "cm.empty": "まだコメントはありません。最初の一言をどうぞ！", "cm.emptyOut": "まだコメントはありません。", "cm.showName": "聴いているとき名前を表示", "cm.showNameHint": "ラジオのお知らせで「誰か」ではなくあなたの名前が表示されます。", "cm.showNameOn": "聴いているとき、ラジオのお知らせにあなたの名前が出るようになりました。", "cm.showNameOff": "ラジオのお知らせは「誰か」と表示されます。", "cm.errWords": "ここでは使えない言葉が含まれています。", "cm.errFast": "短い時間にたくさんコメントしました。1分待ってください。", "cm.delConfirm": "このコメントを削除しますか？", "cm.deleted": "コメントを削除しました。", "cm.count1": "コメント 1 件", "cm.countN": "コメント {n} 件", "rev.title": "ラジオから", "rev.listen": "{name} が {radio} を聴いています", "rev.comment": "{name} が {radio} にコメントしました", "rev.more": "ほか {n} 件", "rev.goListen": "聴く", "rev.goRead": "読む", "rev.toasts": "画面のお知らせ", "rev.none": "ラジオからのお知らせはまだありません。", "rev.login": "ログインすると、返信・♥・献辞などあなた宛てのお知らせも届きます。", "notif.radioReply": "が {name} のあなたのコメントに返信しました", "notif.radioLike": "が {name} のあなたのコメントに ♥ しました", "notif.mentionRadio": "が {name} のコメントであなたについて書きました", "mod.typeRadio": "ラジオへのコメント"});
+Object.assign(STR.hi, {"ig.aria": "LUX COMICS की प्रोफ़ाइल", "ig.works": "रचनाएँ", "ig.work1": "रचना", "ig.followers": "फ़ॉलोअर", "ig.follower1": "फ़ॉलोअर", "ig.members": "सदस्य", "ig.member1": "सदस्य", "ig.message": "संदेश", "ig.myProfile": "आपकी प्रोफ़ाइल", "ig.openProfile": "{name} की प्रोफ़ाइल खोलें", "ig.verified": "सत्यापित प्रोफ़ाइल", "ig.bio": "वयस्क पाठकों के लिए मौलिक कॉमिक्स, मंगा और ग्राफ़िक नॉवेल। साथ में रेडियो, Luxtify और साथ पढ़ने वाली कम्युनिटी।", "ig.highlights": "साइट के हिस्से", "ig.hl.radio": "रेडियो", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "संग्रह", "ig.hl.blog": "ब्लॉग", "ig.hl.community": "कम्युनिटी", "ig.hl.news": "नया क्या है", "ig.followed": "अब आप LUX COMICS को फ़ॉलो करते हैं।", "ig.unfollowed": "अब आप LUX COMICS को फ़ॉलो नहीं करते।", "ig.boom": "धमाका!", "cm.title": "टिप्पणियाँ", "cm.login": "टिप्पणी करने के लिए लॉग इन करें", "cm.like": "पसंद", "cm.unlike": "♥ हटाएँ", "cm.reply": "जवाब दें", "cm.delete": "हटाएँ", "cm.report": "रिपोर्ट करें", "cm.during": "♪ {song}", "cm.cancelReply": "जवाब रद्द करें", "cm.write": "टिप्पणी लिखें", "cm.placeholder": "टिप्पणी लिखें…", "cm.tip": "@नाम से किसी को समर्पित करें: उन्हें सूचना मिलेगी।", "cm.send": "भेजें", "cm.replyTo": "{name} को जवाब", "cm.replyPh": "{name} को जवाब दें…", "cm.withSong": "♪ गाने के साथ: {song}", "cm.more": "और टिप्पणियाँ", "cm.empty": "अभी कोई टिप्पणी नहीं: पहली आप लिखें!", "cm.emptyOut": "अभी कोई टिप्पणी नहीं।", "cm.showName": "सुनते समय मेरा नाम दिखाएँ", "cm.showNameHint": "रेडियो की ख़बरों में “कोई” की जगह आपका नाम दिखेगा।", "cm.showNameOn": "अब सुनते समय रेडियो की ख़बरों में आपका नाम दिखेगा।", "cm.showNameOff": "रेडियो की ख़बरों में “कोई” लिखा होगा।", "cm.errWords": "टिप्पणी में ऐसे शब्द हैं जो यहाँ नहीं लिखे जा सकते।", "cm.errFast": "आपने कम समय में बहुत टिप्पणियाँ लिखीं: एक मिनट रुकें।", "cm.delConfirm": "यह टिप्पणी हटाएँ?", "cm.deleted": "टिप्पणी हटा दी गई।", "cm.count1": "1 टिप्पणी", "cm.countN": "{n} टिप्पणियाँ", "rev.title": "रेडियो से", "rev.listen": "{name} {radio} सुन रहे हैं", "rev.comment": "{name} ने {radio} पर टिप्पणी की", "rev.more": "और {n}", "rev.goListen": "सुनें", "rev.goRead": "पढ़ें", "rev.toasts": "स्क्रीन पर सूचना", "rev.none": "अभी रेडियो से कोई ख़बर नहीं।", "rev.login": "लॉग इन करें और सिर्फ़ आपके लिए सूचनाएँ भी पाएँ: जवाब, ♥ और समर्पण।", "notif.radioReply": "ने {name} पर आपकी टिप्पणी का जवाब दिया", "notif.radioLike": "ने {name} पर आपकी टिप्पणी को ♥ दिया", "notif.mentionRadio": "ने {name} की टिप्पणियों में आपका ज़िक्र किया", "mod.typeRadio": "रेडियो पर टिप्पणी"});
+Object.assign(STR.bn, {"ig.aria": "LUX COMICS-এর প্রোফাইল", "ig.works": "রচনা", "ig.work1": "রচনা", "ig.followers": "ফলোয়ার", "ig.follower1": "ফলোয়ার", "ig.members": "সদস্য", "ig.member1": "সদস্য", "ig.message": "মেসেজ", "ig.myProfile": "আপনার প্রোফাইল", "ig.openProfile": "{name}-এর প্রোফাইল খুলুন", "ig.verified": "যাচাই করা প্রোফাইল", "ig.bio": "প্রাপ্তবয়স্ক পাঠকদের জন্য মৌলিক কমিকস, মাঙ্গা ও গ্রাফিক নভেল। সঙ্গে রেডিও, Luxtify আর একসঙ্গে পড়ার কমিউনিটি।", "ig.highlights": "সাইটের বিভাগ", "ig.hl.radio": "রেডিও", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "সংগ্রহ", "ig.hl.blog": "ব্লগ", "ig.hl.community": "কমিউনিটি", "ig.hl.news": "নতুন কী", "ig.followed": "এখন আপনি LUX COMICS অনুসরণ করছেন।", "ig.unfollowed": "আপনি আর LUX COMICS অনুসরণ করছেন না।", "ig.boom": "ধুম!", "cm.title": "মন্তব্য", "cm.login": "মন্তব্য করতে লগ ইন করুন", "cm.like": "ভালো লাগা", "cm.unlike": "♥ সরান", "cm.reply": "উত্তর", "cm.delete": "মুছুন", "cm.report": "রিপোর্ট", "cm.during": "♪ {song}", "cm.cancelReply": "উত্তর বাতিল", "cm.write": "মন্তব্য লিখুন", "cm.placeholder": "মন্তব্য লিখুন…", "cm.tip": "@নাম দিয়ে কাউকে উৎসর্গ করুন: তিনি বার্তা পাবেন।", "cm.send": "পাঠান", "cm.replyTo": "{name}-কে উত্তর", "cm.replyPh": "{name}-কে উত্তর দিন…", "cm.withSong": "♪ গানের সঙ্গে: {song}", "cm.more": "আরও মন্তব্য", "cm.empty": "এখনও কোনো মন্তব্য নেই: প্রথমটি আপনিই লিখুন!", "cm.emptyOut": "এখনও কোনো মন্তব্য নেই।", "cm.showName": "শোনার সময় আমার নাম দেখান", "cm.showNameHint": "রেডিওর খবরে “কেউ”-এর বদলে আপনার নাম দেখাবে।", "cm.showNameOn": "এখন শোনার সময় রেডিওর খবরে আপনার নাম দেখাবে।", "cm.showNameOff": "রেডিওর খবরে “কেউ” লেখা থাকবে।", "cm.errWords": "মন্তব্যে এমন শব্দ আছে যা এখানে লেখা যায় না।", "cm.errFast": "অল্প সময়ে অনেক মন্তব্য লিখেছেন: এক মিনিট অপেক্ষা করুন।", "cm.delConfirm": "এই মন্তব্য মুছবেন?", "cm.deleted": "মন্তব্য মুছে ফেলা হয়েছে।", "cm.count1": "১টি মন্তব্য", "cm.countN": "{n}টি মন্তব্য", "rev.title": "রেডিও থেকে", "rev.listen": "{name} {radio} শুনছেন", "rev.comment": "{name} {radio}-তে মন্তব্য করেছেন", "rev.more": "আরও {n}টি", "rev.goListen": "শুনুন", "rev.goRead": "পড়ুন", "rev.toasts": "স্ক্রিনে বার্তা", "rev.none": "এখনও রেডিও থেকে কোনো খবর নেই।", "rev.login": "লগ ইন করে শুধু আপনার জন্য বার্তাও পান: উত্তর, ♥ আর উৎসর্গ।", "notif.radioReply": "{name}-এ আপনার মন্তব্যের উত্তর দিয়েছেন", "notif.radioLike": "{name}-এ আপনার মন্তব্যে ♥ দিয়েছেন", "notif.mentionRadio": "{name}-এর মন্তব্যে আপনার কথা লিখেছেন", "mod.typeRadio": "রেডিওতে মন্তব্য"});
+Object.assign(STR.ar, {"ig.aria": "الملف الشخصي لـ LUX COMICS", "ig.works": "عملًا", "ig.work1": "عمل", "ig.followers": "متابعًا", "ig.follower1": "متابع", "ig.members": "عضوًا", "ig.member1": "عضو", "ig.message": "رسالة", "ig.myProfile": "ملفك الشخصي", "ig.openProfile": "افتح ملف {name}", "ig.verified": "ملف موثّق", "ig.bio": "قصص مصوّرة أصلية ومانغا وروايات مصوّرة لجمهور بالغ. ومعها الراديو وLuxtify ومجتمع يقرأ معًا.", "ig.highlights": "أقسام الموقع", "ig.hl.radio": "الراديو", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "الفهرس", "ig.hl.blog": "المدونة", "ig.hl.community": "المجتمع", "ig.hl.news": "الجديد", "ig.followed": "أنت الآن تتابع LUX COMICS.", "ig.unfollowed": "لم تعد تتابع LUX COMICS.", "ig.boom": "بوم!", "cm.title": "التعليقات", "cm.login": "سجّل الدخول للتعليق", "cm.like": "إعجاب", "cm.unlike": "إزالة ♥", "cm.reply": "رد", "cm.delete": "حذف", "cm.report": "إبلاغ", "cm.during": "♪ {song}", "cm.cancelReply": "إلغاء الرد", "cm.write": "اكتب تعليقًا", "cm.placeholder": "اكتب تعليقًا…", "cm.tip": "بكتابة @الاسم تهديه لشخص ما: يصله تنبيه.", "cm.send": "إرسال", "cm.replyTo": "رد على {name}", "cm.replyPh": "رد على {name}…", "cm.withSong": "♪ مع الأغنية: {song}", "cm.more": "تعليقات أخرى", "cm.empty": "لا تعليقات بعد: اكتب أول تعليق!", "cm.emptyOut": "لا تعليقات بعد.", "cm.showName": "أظهر اسمي عندما أستمع", "cm.showNameHint": "تظهر في أخبار الراديو باسمك بدل «شخص ما».", "cm.showNameOn": "الآن تُظهر أخبار الراديو اسمك عندما تستمع.", "cm.showNameOff": "ستقول أخبار الراديو «شخص ما».", "cm.errWords": "يحتوي التعليق على كلمات غير مسموح بها هنا.", "cm.errFast": "كتبت تعليقات كثيرة في وقت قصير: انتظر دقيقة.", "cm.delConfirm": "حذف هذا التعليق؟", "cm.deleted": "حُذف التعليق.", "cm.count1": "تعليق واحد", "cm.countN": "التعليقات: {n}", "rev.title": "من الراديو", "rev.listen": "{name} يستمع إلى {radio}", "rev.comment": "علّق {name} على {radio}", "rev.more": "و{n} أخرى", "rev.goListen": "استمع", "rev.goRead": "اقرأ", "rev.toasts": "تنبيهات على الشاشة", "rev.none": "لا أخبار من الراديو بعد.", "rev.login": "سجّل الدخول لتصلك أيضًا تنبيهات خاصة بك: الردود و♥ والإهداءات.", "notif.radioReply": "ردّ على تعليقك في {name}", "notif.radioLike": "أعجب بتعليقك في {name}", "notif.mentionRadio": "أشار إليك في تعليقات {name}", "mod.typeRadio": "تعليق على إذاعة"});
+Object.assign(STR.pnb, {"ig.aria": "LUX COMICS دی پروفائل", "ig.works": "کم", "ig.work1": "کم", "ig.followers": "فالوور", "ig.follower1": "فالوور", "ig.members": "ممبر", "ig.member1": "ممبر", "ig.message": "سنیہا", "ig.myProfile": "تہاڈی پروفائل", "ig.openProfile": "{name} دی پروفائل کھولو", "ig.verified": "تصدیق شدہ پروفائل", "ig.bio": "بالغ پڑھن والیاں لئی اصلی کامکس، مانگا تے گرافک ناول۔ نال ریڈیو، Luxtify تے رل کے پڑھن والی کمیونٹی۔", "ig.highlights": "سائٹ دے حصے", "ig.hl.radio": "ریڈیو", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "ذخیرہ", "ig.hl.blog": "بلاگ", "ig.hl.community": "کمیونٹی", "ig.hl.news": "نواں کی اے", "ig.followed": "ہن تسیں LUX COMICS نوں فالو کردے او۔", "ig.unfollowed": "ہن تسیں LUX COMICS نوں فالو نہیں کردے۔", "ig.boom": "دھم!", "cm.title": "تبصرے", "cm.login": "تبصرہ کرن لئی لاگ ان کرو", "cm.like": "پسند", "cm.unlike": "♥ ہٹاؤ", "cm.reply": "جواب", "cm.delete": "مٹاؤ", "cm.report": "رپورٹ", "cm.during": "♪ {song}", "cm.cancelReply": "جواب رد کرو", "cm.write": "تبصرہ لکھو", "cm.placeholder": "تبصرہ لکھو…", "cm.tip": "@ناں نال کسے نوں دیو: اوہناں نوں اطلاع ملے گی۔", "cm.send": "گھلو", "cm.replyTo": "{name} نوں جواب", "cm.replyPh": "{name} نوں جواب دیو…", "cm.withSong": "♪ گانے نال: {song}", "cm.more": "ہور تبصرے", "cm.empty": "ہلے کوئی تبصرہ نہیں: پہلا تسیں لکھو!", "cm.emptyOut": "ہلے کوئی تبصرہ نہیں۔", "cm.showName": "جدوں سنداں، میرا ناں وکھاؤ", "cm.showNameHint": "ریڈیو دیاں خبراں وچ “کوئی” دی تھاں تہاڈا ناں آوے گا۔", "cm.showNameOn": "ہن سنن ویلے ریڈیو دیاں خبراں وچ تہاڈا ناں آوے گا۔", "cm.showNameOff": "ریڈیو دیاں خبراں “کوئی” آکھن گیاں۔", "cm.errWords": "تبصرے وچ اوہ لفظ نیں جو ایتھے نہیں لکھے جا سکدے۔", "cm.errFast": "تسیں تھوڑے ویلے وچ بہت تبصرے لکھے: اک منٹ رکو۔", "cm.delConfirm": "ایہ تبصرہ مٹانا اے؟", "cm.deleted": "تبصرہ مٹ گیا۔", "cm.count1": "1 تبصرہ", "cm.countN": "{n} تبصرے", "rev.title": "ریڈیو توں", "rev.listen": "{name} {radio} سن رہے نیں", "rev.comment": "{name} نے {radio} تے تبصرہ کیتا", "rev.more": "تے {n} ہور", "rev.goListen": "سنو", "rev.goRead": "پڑھو", "rev.toasts": "سکرین تے اطلاع", "rev.none": "ہلے ریڈیو توں کوئی خبر نہیں۔", "rev.login": "لاگ ان کرو تے صرف تہاڈے لئی اطلاعاں وی لوو: جواب، ♥ تے تحفے۔", "notif.radioReply": "نے {name} تے تہاڈے تبصرے دا جواب دتا", "notif.radioLike": "نے {name} تے تہاڈے تبصرے نوں ♥ دتا", "notif.mentionRadio": "نے {name} دے تبصریاں وچ تہاڈا ذکر کیتا", "mod.typeRadio": "ریڈیو تے تبصرہ"});
+Object.assign(STR.ro, {"ig.aria": "Profilul LUX COMICS", "ig.works": "opere", "ig.work1": "operă", "ig.followers": "urmăritori", "ig.follower1": "urmăritor", "ig.members": "membri", "ig.member1": "membru", "ig.message": "Mesaj", "ig.myProfile": "Profilul tău", "ig.openProfile": "Deschide profilul lui {name}", "ig.verified": "Profil verificat", "ig.bio": "Benzi desenate originale, manga și romane grafice pentru un public adult. Plus Radioul, Luxtify și o comunitate care citește împreună.", "ig.highlights": "Secțiunile site-ului", "ig.hl.radio": "Radio", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Fișier", "ig.hl.blog": "Blog", "ig.hl.community": "Comunitate", "ig.hl.news": "Noutăți", "ig.followed": "Acum urmărești LUX COMICS.", "ig.unfollowed": "Nu mai urmărești LUX COMICS.", "ig.boom": "BUM!", "cm.title": "Comentarii", "cm.login": "Conectează-te ca să comentezi", "cm.like": "Îmi place", "cm.unlike": "Scoate ♥", "cm.reply": "Răspunde", "cm.delete": "Șterge", "cm.report": "Raportează", "cm.during": "♪ {song}", "cm.cancelReply": "Anulează răspunsul", "cm.write": "Scrie un comentariu", "cm.placeholder": "Scrie un comentariu…", "cm.tip": "Cu @nume îl dedici cuiva: primește o notificare.", "cm.send": "Trimite", "cm.replyTo": "Răspuns pentru {name}", "cm.replyPh": "Răspunde-i lui {name}…", "cm.withSong": "♪ cu melodia: {song}", "cm.more": "Mai multe comentarii", "cm.empty": "Niciun comentariu încă: scrie-l tu pe primul!", "cm.emptyOut": "Niciun comentariu încă.", "cm.showName": "Când ascult, arată-mi numele", "cm.showNameHint": "În noutățile Radioului apare numele tău în loc de „Cineva”.", "cm.showNameOn": "Acum noutățile Radioului îți arată numele când asculți.", "cm.showNameOff": "Noutățile Radioului vor spune „Cineva”.", "cm.errWords": "Comentariul conține cuvinte care nu sunt permise aici.", "cm.errFast": "Ai scris multe comentarii în scurt timp: așteaptă un minut.", "cm.delConfirm": "Ștergi acest comentariu?", "cm.deleted": "Comentariu șters.", "cm.count1": "1 comentariu", "cm.countN": "{n} comentarii", "rev.title": "De la Radio", "rev.listen": "{name} ascultă {radio}", "rev.comment": "{name} a comentat la {radio}", "rev.more": "și încă {n}", "rev.goListen": "Ascultă", "rev.goRead": "Citește", "rev.toasts": "Alerte pe ecran", "rev.none": "Deocamdată nicio noutate de la Radio.", "rev.login": "Conectează-te ca să primești și alerte doar pentru tine: răspunsuri, ♥ și dedicații.", "notif.radioReply": "a răspuns la comentariul tău de la {name}", "notif.radioLike": "ți-a dat ♥ la comentariul de la {name}", "notif.mentionRadio": "te-a menționat în comentariile de la {name}", "mod.typeRadio": "Comentariu la un post de radio"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -11519,6 +11534,7 @@ function initAppShell(){
 var homeRailMq = null;
 function setupHomeRail(){
   if(!sideRailPage() || !window.matchMedia || !SUPABASE_URL) return; // v223: anche nelle altre pagine
+  try { luxPfSetup(); } catch(e){ console.warn('[profilo]', e); } // v299: il profilo di LUX COMICS in cima alla Home
   if(window.LUX_NET === 'slow') return;
   setupHomeNowBand(); // v290: «Adesso nell’archivio» anche sugli schermi senza Taccuino
   if(!homeRailMq){
@@ -13015,8 +13031,10 @@ function loadNotifications(){
   var badge = document.getElementById('notifBadge');
   var bellBtn = document.getElementById('btnNotifications');
   if(!isSignedIn()){
-    if(bellBtn) bellBtn.classList.add('hidden');
+    if(bellBtn) bellBtn.classList.toggle('hidden', !luxRevBellOn()); // v299: senza account la campanella c'è per le notizie della Radio
     if(notifPollTimer){ clearInterval(notifPollTimer); notifPollTimer = null; }
+    notifCache = [];
+    updateNotifBadgeFromCache(); renderNotifPanel();
     return Promise.resolve();
   }
   if(bellBtn) bellBtn.classList.remove('hidden');
@@ -13028,7 +13046,7 @@ function loadNotifications(){
       rows = luxNotifSkipOwn(rows); // v272: mai un avviso per un messaggio scritto da me
       notifCache = rows;
       luxLockNotifSeen(rows); // v257: arrivato uno sblocco: si vede subito
-      var unread = rows.filter(function(n){ return !n.read; }).length;
+      var unread = rows.filter(function(n){ return !n.read; }).length + luxRevUnread(); // (v299: anche le notizie della Radio)
       luxAppBadge(unread); // v235: anche sull'icona dell'app
       if(badge){
         if(unread > 0){ badge.textContent = unread > 99 ? '99+' : String(unread); badge.classList.remove('hidden'); }
@@ -13065,11 +13083,13 @@ function renderNotifPanel(){
   var list = document.getElementById('notifList');
   if(!list) return;
   list.innerHTML = '';
-  if(notifCache.length === 0){
+  var mine299 = isSignedIn() ? notifCache : []; // v299: (senza account solo le notizie della Radio)
+  if(mine299.length === 0 && !luxRevBellOn()){
     list.innerHTML = '<div class="notif-empty">' + t('notif.empty') + '</div>';
     return;
   }
-  notifCache.forEach(function(n){
+  if(mine299.length === 0 && isSignedIn()) list.innerHTML = '<div class="notif-empty">' + t('notif.empty') + '</div>';
+  mine299.forEach(function(n){
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'notif-item' + (n.read ? '' : ' unread');
@@ -13085,12 +13105,13 @@ function renderNotifPanel(){
     btn.addEventListener('click', function(){ openNotification(n); });
     list.appendChild(btn);
   });
+  luxRevPanel(list); // v299: «Dalla Radio»
 }
 
 function openNotification(n){
   deleteNotification(n.id);
   document.getElementById('notifPanel').classList.add('hidden');
-  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // v255: il gruppo, il post, il canale
+  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // v255: il gruppo, il post, il canale
   if(n.type === 'dm_message' && n.source_id){
     if(document.getElementById('chatSection')){
       openChatWithUser(n.source_id, true);
@@ -13190,6 +13211,7 @@ function deleteNotification(id){
 }
 
 function deleteAllNotifications(){
+  luxRevSeen(); try { renderNotifPanel(); } catch(e){} // v299: anche le notizie della Radio
   var session = getSession();
   if(!session) return;
   if(notifCache.length === 0) return;
@@ -13211,7 +13233,7 @@ function deleteAllNotifications(){
 }
 
 function updateNotifBadgeFromCache(){
-  var unread = notifCache.filter(function(n){ return !n.read; }).length;
+  var unread = (isSignedIn() ? notifCache.filter(function(n){ return !n.read; }).length : 0) + luxRevUnread(); // (v299: anche le notizie della Radio)
   luxAppBadge(unread); // v235: anche sull'icona dell'app
   var badge = document.getElementById('notifBadge');
   if(!badge) return;
@@ -17040,7 +17062,7 @@ function renderCommunityModeration(){
     .then(function(rows){
       reportsBox.innerHTML = '';
       if(rows.length === 0){ reportsBox.innerHTML = '<p class="form-note">' + t('mod.empty') + '</p>'; return; }
-      rows.forEach(function(rep){ renderModRow(reportsBox, rep.target_type, rep.target_id, rep.reason, rep.id); });
+      rows.forEach(function(rep){ if(rep.target_type === 'radio_comment') luxCmModRow(reportsBox, rep); else renderModRow(reportsBox, rep.target_type, rep.target_id, rep.reason, rep.id); }); // (v299: i commenti alle radio)
     })
     .catch(function(err){ console.warn('Reports load failed:', err); });
 
@@ -19801,7 +19823,7 @@ function luxRadioRowHtml(s){
   return '<button type="button" class="rd-row" data-rd-id="' + escapeHtml(s.id) + '">' + luxRadioLogo(s) +
     '<span class="rd-tx"><span class="rd-nm" dir="auto">' + escapeHtml(s.name) + '</span>' + (s.hid ? '<span class="rd-hidtag">' + escapeHtml(t('radio.hiddenTag')) + '</span>' : '') + // (v287: per chi amministra)
     '<span class="rd-song" dir="auto"></span>' + // v297: la canzone che suona adesso
-    (sub ? '<span class="rd-sub" dir="auto">' + escapeHtml(sub) + '</span>' : '') +
+    '<span class="rd-sub' + (sub ? '' : ' is-cm') + '" dir="auto"' + (sub ? '' : ' hidden') + '><span class="rd-cmn" hidden></span>' + escapeHtml(sub) + '</span>' + // v299: «💬 12»
     '<span class="rd-st" dir="auto"></span></span><span class="rd-act" aria-hidden="true"></span></button>';
 }
 function luxRadioCardHtml(s){
@@ -20932,6 +20954,7 @@ function luxRadioNpHtml(){
           '<div class="rd-np-adm" hidden><button type="button" class="rd-np-hide" data-np-hide></button></div>' + // v287: per chi amministra
           '<p class="rd-np-sleepmsg" hidden></p>' +
           '<div class="rd-np-more">' +
+            luxCmBoxHtml() + // v299: i commenti
             '<section class="rd-np-box rd-np-hist" hidden><h3>' + escapeHtml(t('radio.history')) + '</h3><div class="rd-np-rows"></div></section>' +
             '<section class="rd-np-box rd-np-fr" hidden><h3>' + escapeHtml(t('fr.npTitle')) + '</h3><div class="rd-np-frows"></div></section>' + // v281
             '<section class="rd-np-box rd-np-oth" hidden><h3>' + escapeHtml(t('radio.others')) + '</h3><div class="rd-np-cards"></div></section>' +
@@ -20970,6 +20993,7 @@ function luxRadioNpOpen(from){
   el.innerHTML = luxRadioNpHtml();
   el.addEventListener('click', luxRadioNpClick);
   el.addEventListener('click', luxFrClick); // v281: gli amici in ascolto
+  luxCmWire(el); // v299: i commenti
   el.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !document.getElementById('luxRadio')){ e.stopPropagation(); luxRadioNpMirror(false); luxRadioNpClose(); } });
   el.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG'){ luxRadioExtFail(e.target); e.target.remove(); } }, true);
   el.addEventListener('load', luxRadioExtFit, true); // (v280)
@@ -21143,6 +21167,7 @@ function luxRadioNpPaint0(){
   luxRadioText(el, '.rd-admin', luxRadioAdminText());
   luxRadioNpSrcPaint(el, s); // v287
   luxFrPaintNp(); // v281
+  luxCmNp(el, s); // v299: i commenti di questa radio
 }
 
 /* ---- v275: la radio da un altro dispositivo, come «Ascolta su» di Spotify ----
@@ -22188,7 +22213,7 @@ function luxRadioBridgeUse(){
 var LUX_RADIO_ID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 function luxRadioDeepParam(){
   var q = String(window.location.search || '');
-  try { var sp = new URLSearchParams(q); return sp.has('radio') ? String(sp.get('radio') || '').trim() : null; }
+  try { var sp = new URLSearchParams(q); LRV.deepCm = luxCmIdOk(sp.get('commento')); return sp.has('radio') ? String(sp.get('radio') || '').trim() : null; }
   catch(e){ var m = /[?&]radio(?:=([^&#]*))?(?=&|#|$)/.exec(q); if(!m) return null; try { return decodeURIComponent(m[1] || '').trim(); } catch(e2){ return ''; } }
 }
 // il link di una radio, da condividere
@@ -22204,9 +22229,10 @@ function luxRadioUrl(){
   if(!LRV.urlOn) return; // (prima si segue il link con cui si è arrivati)
   try {
     var want = luxRadioUrlParam(), sp = new URLSearchParams(window.location.search || ''), has = sp.has('radio'), cur = has ? String(sp.get('radio') || '') : null;
-    if(want === null){ if(!has) return; sp.delete('radio'); }
+    var cm = sp.has('commento'); if(cm) sp.delete('commento'); // v299: (il commento del link: mostrato, si toglie)
+    if(want === null){ if(!has && !cm) return; sp.delete('radio'); }
     else {
-      if(has && (cur === want || (!want && cur !== 'anime' && !luxRadioIsSec(cur) && !LUX_RADIO_ID_RE.test(cur)))) return; // (già così; «?radio=1» va bene come «?radio»; il codice si riscrive in minuscolo; v285: «anime» no)
+      if(!cm && has && (cur === want || (!want && cur !== 'anime' && !luxRadioIsSec(cur) && !LUX_RADIO_ID_RE.test(cur)))) return; // (già così; «?radio=1» va bene come «?radio»; il codice si riscrive in minuscolo; v285: «anime» no)
       sp.set('radio', want);
     }
     var q = sp.toString().replace(/(^|&)radio=(?=&|$)/, '$1radio'); // «?radio», senza «=»
@@ -22229,6 +22255,7 @@ function luxRadioDeepLink(){
     var cur = luxRadioViewSt();
     if(!(cur && luxRadioSame(cur, s))){ LRV.deepTap = s.id; luxRadioPick(s); } // (se è già quella, cambiando pagina, resta com'è; v285: se il telefono vuole un tocco, «Tocca ▶ per ascoltare»)
     luxRadioNpOpen();
+    if(LRV.deepCm){ var cm = LRV.deepCm; LRV.deepCm = null; luxCmFocus(cm); } // v299: il commento dell'avviso
     on();
   };
   var s0 = luxRadioFind(v) || (LR.st && String(LR.st.id).toLowerCase() === v.toLowerCase() ? LR.st : null);
@@ -22519,7 +22546,916 @@ function luxRadioRcDue(id, slow){
   return Date.now() - (e.at || 0) > (e.err ? 5 * 60e3 : e.title ? (slow ? 5 * 60e3 : 90e3) : 10 * 60e3);
 }
 // quali righe si vedono (si riguarda a ogni elenco nuovo)
+/* ============ v299: IL PROFILO DI LUX COMICS NELLA HOME (come su Instagram, con un tocco da fumetto) ============
+   In cima alla Home, prima del riquadro del titolo: il monogramma in una stella da fumetto, i numeri (le opere dello
+   schedario, chi segue LUX COMICS, i membri del sito), «Segui» e «Messaggio», e sotto i cerchi delle sezioni (come i
+   «momenti in evidenza»). Seguire LUX COMICS è seguire il profilo di Nox Morningstar (la tabella follows di sempre:
+   Nox riceve l'avviso «ha iniziato a seguirti»). I numeri si chiedono a Supabase (solo quanti sono, non chi) e si
+   aggiornano ogni 5 minuti mentre la pagina si vede. Toccando «Segui»: «SBAM!», e il numero sale. */
+var LUX_OWNER_ID = 'd4a21daf-375a-4129-a9cb-530874a252e3'; // il profilo pubblico di Nox Morningstar (lo stesso di profile.html?user=…)
+var LPF = { owner: null, followers: null, members: null, following: null, me: null, at: 0, busy: false, timer: null, wired: false, boomT: null };
+function luxPfAnon(){ return { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + SUPABASE_ANON_KEY }; }
+// quante righe: Supabase lo dice nell'intestazione («count=exact»), senza mandarle; se non lo dice, si contano
+function luxPfCount(path){
+  var h = Object.assign(luxPfAnon(), { 'Prefer': 'count=exact', 'Range-Unit': 'items', 'Range': '0-0' });
+  var all = function(){
+    return fetch(SUPABASE_URL + '/rest/v1/' + path, { headers: luxPfAnon() })
+      .then(function(r){ return r.ok ? r.json() : null; }).then(function(a){ return Array.isArray(a) ? a.length : null; });
+  };
+  return fetch(SUPABASE_URL + '/rest/v1/' + path, { headers: h }).then(function(r){
+    if(!r.ok) return null;
+    var m = /\/(\d+)\s*$/.exec(r.headers.get('content-range') || '');
+    if(m) return parseInt(m[1], 10);
+    if(/\/\*\s*$/.test(r.headers.get('content-range') || '')) return all(); // (l'intervallo sì, il totale no)
+    return r.json().then(function(a){ return Array.isArray(a) ? a.length : null; });
+  }).catch(function(){ return null; });
+}
+function luxPfNum(n){
+  if(n == null) return '—';
+  try { if(n >= 10000) return new Intl.NumberFormat(luxLocale(), { notation: 'compact', maximumFractionDigits: 1 }).format(n); } catch(e){}
+  return lxnFmt(n);
+}
+function luxPfLoad(){
+  if(LPF.busy || !SUPABASE_URL) return;
+  LPF.busy = true;
+  var me = isSignedIn() ? currentUserId() : null;
+  var owner = fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(LUX_OWNER_ID) + '&select=id,display_name,username,verified', { headers: luxPfAnon() })
+    .then(function(r){ return r.ok ? r.json() : null; }).then(function(a){ return Array.isArray(a) && a[0] ? a[0] : null; }).catch(function(){ return null; });
+  var fol = luxPfCount('follows?followed_id=eq.' + encodeURIComponent(LUX_OWNER_ID) + '&select=follower_id');
+  var mem = luxPfCount('profiles?select=id');
+  var mine = me && me !== LUX_OWNER_ID
+    ? fetch(SUPABASE_URL + '/rest/v1/follows?follower_id=eq.' + encodeURIComponent(me) + '&followed_id=eq.' + encodeURIComponent(LUX_OWNER_ID) + '&select=followed_id', { headers: communityHeaders() })
+        .then(function(r){ return r.ok ? r.json() : null; }).then(function(a){ return Array.isArray(a) ? a.length > 0 : null; }).catch(function(){ return null; })
+    : Promise.resolve(null);
+  Promise.all([owner, fol, mem, mine]).then(function(res){
+    LPF.busy = false; LPF.at = Date.now();
+    if(res[0]) LPF.owner = res[0];
+    if(res[1] != null) LPF.followers = res[1];
+    if(res[2] != null) LPF.members = res[2];
+    if((isSignedIn() ? currentUserId() : null) !== me) return; // si è entrati o usciti nel frattempo: si richiede tutto
+    LPF.me = me;
+    LPF.following = res[3];
+    luxPfPaint();
+  }, function(){ LPF.busy = false; });
+}
+var LUX_PF_HL = [ // i «momenti in evidenza»: le sezioni del sito
+  { k: 'radio', href: '', ico: '<path d="M5 9h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1z"/><path d="M8 9l8-5"/><circle cx="15.5" cy="14" r="2.3"/><path d="M7 12.5h3M7 15.5h3"/>' },
+  { k: 'luxtify', href: 'luxtify.html', ico: '<path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>' },
+  { k: 'library', href: 'schedario.html#library', ico: '<path d="M5 4h4v16H5zM10 4h4v16h-4z"/><path d="M15.5 5.2l3.8-1 3.2 15.5-3.8 1z"/>' },
+  { k: 'blog', href: 'blog.html', ico: '<path d="M20 3c-6 1-11 6-13 13l-2 5 5-2c7-2 12-7 13-13"/><path d="M7 17l4-4"/>' },
+  { k: 'community', href: 'community.html#communitySection', ico: '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.3"/><path d="M16 14.2c2.9.3 5 2.5 5 5.8"/>' },
+  { k: 'news', href: 'novita.html', ico: '<path d="M12 3l2.4 5.6L20 9.3l-4.3 3.9 1.2 6L12 16.2 7.1 19.2l1.2-6L4 9.3l5.6-.7z"/>' }
+];
+// la stella da fumetto (12 punte, un po' storta come se fosse disegnata a mano)
+function luxPfBurst(cls){
+  var pts = [], n = 24;
+  for(var i = 0; i < n; i++){
+    var a = (i / n) * Math.PI * 2 - Math.PI / 2, r = i % 2 ? 40 : (i % 4 === 0 ? 50 : 47);
+    pts.push((50 + Math.cos(a) * r).toFixed(1) + ',' + (50 + Math.sin(a) * r).toFixed(1));
+  }
+  return '<svg class="' + cls + '" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="' + pts.join(' ') + '"/></svg>';
+}
+function luxPfHtml(){
+  var o = LPF.owner || {}, mine = LPF.me && LPF.me === LUX_OWNER_ID;
+  var name = String(o.display_name || 'Nox Morningstar').slice(0, 60), nick = String(o.username || '').replace(/[^A-Za-z0-9_.]/g, '').slice(0, 30);
+  var stat = function(k, n, one, many, href){
+    var lab = t(n === 1 ? one : many);
+    return '<a class="ig-stat" data-ig="' + k + '" href="' + href + '"><b class="ig-num">' + escapeHtml(luxPfNum(n)) + '</b><span class="ig-lab">' + escapeHtml(lab) + '</span></a>';
+  };
+  var works = luxCoverIssueN();
+  var btns = mine
+    ? '<button type="button" class="ig-btn ig-btn-main" data-ig-act="me">' + escapeHtml(t('ig.myProfile')) + '</button>'
+    : '<button type="button" class="ig-btn ig-btn-main' + (LPF.following ? ' is-on' : '') + '" data-ig-act="follow" aria-pressed="' + (LPF.following ? 'true' : 'false') + '">' +
+        escapeHtml(LPF.following ? t('pubProfile.unfollow') : t('pubProfile.follow')) + '</button>' +
+      '<button type="button" class="ig-btn" data-ig-act="msg">' + escapeHtml(t('ig.message')) + '</button>';
+  return '<div class="ig-card">' +
+    '<div class="ig-top">' +
+      '<a class="ig-ava" href="profile.html?user=' + encodeURIComponent(LUX_OWNER_ID) + '" aria-label="' + escapeHtml(t('ig.openProfile').replace('{name}', name)) + '">' +
+        luxPfBurst('ig-burst') + '<img src="logo-sm.webp" alt="" width="192" height="192" decoding="async"></a>' +
+      '<div class="ig-stats">' +
+        stat('works', works || null, 'ig.work1', 'ig.works', 'schedario.html#library') +
+        stat('followers', LPF.followers, 'ig.follower1', 'ig.followers', 'profile.html?user=' + encodeURIComponent(LUX_OWNER_ID)) +
+        stat('members', LPF.members, 'ig.member1', 'ig.members', 'community.html#communitySection') +
+      '</div>' +
+    '</div>' +
+    '<div class="ig-id"><h2 class="ig-name">LUX COMICS<span class="ig-tick" title="' + escapeHtml(t('ig.verified')) + '" aria-label="' + escapeHtml(t('ig.verified')) + '">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 2.2 3.2-.4.9 3.1 2.9 1.5-1 3.1 1 3.1-2.9 1.5-.9 3.1-3.2-.4L12 22l-2.4-2.2-3.2.4-.9-3.1-2.9-1.5 1-3.1-1-3.1 2.9-1.5.9-3.1 3.2.4z"/><path class="ig-tick-v" d="M8 12.3l2.6 2.6L16.2 9.3"/></svg></span></h2>' +
+      '<p class="ig-handle" dir="auto">' + (nick ? '<span dir="ltr">@' + escapeHtml(nick) + '</span> · ' : '') + escapeHtml(name) + '</p>' +
+      '<p class="ig-bio">' + escapeHtml(t('ig.bio')) + '</p></div>' +
+    '<div class="ig-btns">' + btns + '</div>' +
+    '<nav class="ig-hl" aria-label="' + escapeHtml(t('ig.highlights')) + '">' + LUX_PF_HL.map(function(h){
+      return '<a class="ig-hl-i" href="' + (h.href || '#') + '" data-ig-hl="' + h.k + '"><span class="ig-hl-ring">' + luxPfBurst('ig-hl-burst') +
+        '<svg class="ig-hl-ico" viewBox="0 0 24 24" aria-hidden="true">' + h.ico + '</svg></span><span class="ig-hl-t">' + escapeHtml(t('ig.hl.' + h.k)) + '</span></a>';
+    }).join('') + '</nav>' +
+  '</div>';
+}
+function luxPfPaint(){
+  var sec = document.getElementById('luxPfBand');
+  if(!sec) return;
+  var key = [currentLang, LPF.me || '', LPF.following, LPF.followers, LPF.members, luxCoverIssueN(), LPF.owner ? LPF.owner.display_name + '|' + LPF.owner.username : ''].join('#');
+  if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
+  if(sec.getAttribute('data-k') === key) return;
+  sec.setAttribute('data-k', key);
+  sec.setAttribute('aria-label', t('ig.aria'));
+  var boom = sec.querySelector('.ig-boom');
+  sec.innerHTML = luxPfHtml();
+  if(boom) sec.querySelector('.ig-card').appendChild(boom); // (lo «SBAM!» finisce il suo giro)
+}
+function luxPfFollow(btn){
+  if(!isSignedIn()){ openAuth('login'); return; }
+  var uid = currentUserId(), s = getSession();
+  if(!uid || uid === LUX_OWNER_ID || !s) return;
+  if(LPF.me !== uid || LPF.following === null){ luxPfLoad(); return; } // (non si sa ancora se lo segue: prima si chiede)
+  var was = !!LPF.following;
+  btn.disabled = true;
+  var h = { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' };
+  var req = was
+    ? fetch(SUPABASE_URL + '/rest/v1/follows?follower_id=eq.' + encodeURIComponent(uid) + '&followed_id=eq.' + encodeURIComponent(LUX_OWNER_ID), { method: 'DELETE', headers: h })
+    : fetch(SUPABASE_URL + '/rest/v1/follows', { method: 'POST', headers: h, body: JSON.stringify({ follower_id: uid, followed_id: LUX_OWNER_ID }) });
+  req.then(function(r){
+    if(!r.ok && !(r.status === 409 && !was)) throw new Error('follow ' + r.status); // (409: lo seguiva già, da un altro dispositivo)
+    LPF.following = !was;
+    if(r.status !== 409 && LPF.followers != null) LPF.followers = Math.max(0, LPF.followers + (was ? -1 : 1));
+    if(typeof followingCache !== 'undefined' && followingCache){ if(was) followingCache.delete(LUX_OWNER_ID); else followingCache.add(LUX_OWNER_ID); }
+    luxPfPaint();
+    if(!was) luxPfBoom();
+    luxToast(t(was ? 'ig.unfollowed' : 'ig.followed'));
+  }).catch(function(e){
+    btn.disabled = false;
+    console.warn('[profilo] segui:', e);
+    luxToast(t('net.actionFailed'));
+  });
+}
+// «SBAM!»: la stella da fumetto vicino al numero dei follower (senza animazione per chi l'ha spenta nel telefono)
+function luxPfBoom(){
+  var card = document.querySelector('#luxPfBand .ig-card'), st = document.querySelector('#luxPfBand [data-ig="followers"]');
+  if(!card || !st) return;
+  var old = card.querySelector('.ig-boom'); if(old) old.remove();
+  var b = document.createElement('span');
+  b.className = 'ig-boom';
+  b.setAttribute('aria-hidden', 'true');
+  b.innerHTML = luxPfBurst('ig-boom-burst') + '<b>' + escapeHtml(t('ig.boom')) + '</b>';
+  var cr = card.getBoundingClientRect(), sr = st.getBoundingClientRect();
+  b.style.left = Math.round(sr.left - cr.left + sr.width / 2) + 'px';
+  b.style.top = Math.round(sr.top - cr.top + 6) + 'px'; // (sopra il numero, un po' fuori dal riquadro: come una vignetta)
+  card.appendChild(b);
+  st.classList.remove('is-up'); void st.offsetWidth; st.classList.add('is-up');
+  clearTimeout(LPF.boomT);
+  LPF.boomT = setTimeout(function(){ if(b.parentNode) b.parentNode.removeChild(b); }, 1500);
+}
+function luxPfClick(e){
+  var a = e.target && e.target.closest ? e.target.closest('[data-ig-act], [data-ig-hl]') : null;
+  if(!a) return;
+  var act = a.getAttribute('data-ig-act'), hl = a.getAttribute('data-ig-hl');
+  if(hl === 'radio'){ e.preventDefault(); openLuxRadio(); return; }
+  if(!act) return;
+  e.preventDefault();
+  if(act === 'follow') luxPfFollow(a);
+  else if(act === 'msg'){ if(!isSignedIn()){ openAuth('login'); return; } window.location.href = 'chat.html?user=' + encodeURIComponent(LUX_OWNER_ID); }
+  else if(act === 'me') goToOwnProfile();
+}
+function luxPfSetup(){
+  var hero = luxRadioHomeHero();
+  if(!hero || !SUPABASE_URL) return;
+  var sec = document.getElementById('luxPfBand');
+  if(!sec){
+    sec = document.createElement('section');
+    sec.id = 'luxPfBand';
+    sec.className = 'section ig-sec';
+    sec.addEventListener('click', luxPfClick);
+    hero.parentNode.insertBefore(sec, hero);
+  }
+  luxPfPaint();
+  if(!LPF.at || Date.now() - LPF.at > 15000) luxPfLoad();
+  if(LPF.wired) return;
+  LPF.wired = true;
+  LPF.timer = setInterval(function(){
+    if(document.visibilityState === 'hidden' || !document.getElementById('luxPfBand')) return;
+    if((isSignedIn() ? currentUserId() : null) !== LPF.me || Date.now() - LPF.at > 5 * 60000) luxPfLoad(); else luxPfPaint();
+  }, 20000);
+  document.addEventListener('visibilitychange', function(){
+    if(document.visibilityState === 'visible' && document.getElementById('luxPfBand') && Date.now() - LPF.at > 60000) luxPfLoad();
+  });
+}
+
+/* ============ v299: I COMMENTI DELLE RADIO ============
+   Nella radio a tutto schermo, il riquadro «Commenti»: li legge chiunque, li scrive chi ha un account, e si vedono
+   subito. Ogni commento ricorda la canzone che suonava («♪ con …»). Si risponde (le risposte stanno sotto il commento),
+   si mette ♥, si nomina qualcuno con @nome (una dedica: riceve l'avviso). Su un commento degli altri c'è «Segnala»; chi
+   l'ha scritto, e chi amministra, lo cancella. Mentre la radio a tutto schermo è aperta i commenti nuovi arrivano da
+   soli (ogni 20 secondi). Nell'elenco della Radio, sotto le radio che hanno commenti: «💬 12».
+   Sotto i commenti, per chi ha un account, la scelta «Quando ascolto, mostra il mio nome» (le notizie della Radio).
+   Su Supabase: le tabelle del file radio_commenti_v299.sql. Finché non ci sono, il riquadro non si vede. */
+var LCM = { sid: '', items: [], reps: {}, liked: {}, more: false, busy: null, at: 0, off: false, timer: null, reply: null, sending: false,
+  focus: '', counts: {}, cAt: {}, cT: null, cBusy: false, pref: null, prefUid: '', prefBusy: false };
+var LCM_SEL = 'id,station_id,station_name,body,song,parent_id,likes,created_at,user_id,profiles(display_name,avatar_url,username,verified)';
+var LCM_ICO = {
+  heart: function(on){ return '<svg viewBox="0 0 24 24" aria-hidden="true"' + (on ? ' class="f"' : '') + '><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>'; },
+  send: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/><path d="M11.5 13.5L20 4"/></svg>',
+  bubble: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg>'
+};
+function luxCmIdOk(v){ v = String(v || '').trim().toLowerCase(); return LUX_RADIO_ID_RE.test(v) ? v : null; }
+function luxCmHeaders(write){
+  var s = getSession(), tok = isSignedIn() && s && s.access_token ? s.access_token : SUPABASE_ANON_KEY;
+  var h = { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + tok };
+  if(write) h['Content-Type'] = 'application/json';
+  return h;
+}
+// le tabelle non ci sono (ancora) su Supabase: niente commenti (e niente richieste)
+function luxCmMissing(r){
+  if(r && r.status === 404){ if(!LCM.off){ LCM.off = true; luxCmPaint(); luxCmBadges(); } return true; }
+  return false;
+}
+function luxCmFind(id){
+  var c = null;
+  LCM.items.forEach(function(x){ if(x.id === id) c = x; });
+  if(!c) Object.keys(LCM.reps).forEach(function(k){ LCM.reps[k].forEach(function(x){ if(x.id === id) c = x; }); });
+  return c;
+}
+function luxCmName(c){ var p = (c && c.profiles) || {}; return String(p.display_name || '').trim().slice(0, 60) || t('notif.someone'); }
+function luxCmMine(c){ return !!(c && isSignedIn() && c.user_id === currentUserId()); }
+
+/* ---- i dati ---- */
+function luxCmLoad(sid, older){
+  if(LCM.off || !SUPABASE_URL || !sid) return Promise.resolve();
+  if(LCM.busy) return LCM.busy;
+  var before = older && LCM.items.length ? LCM.items[LCM.items.length - 1].created_at : '';
+  var n = older ? 20 : Math.min(60, Math.max(20, LCM.items.length));
+  var me = isSignedIn() ? currentUserId() : '';
+  var url = SUPABASE_URL + '/rest/v1/radio_comments?station_id=eq.' + sid + '&parent_id=is.null&select=' + LCM_SEL +
+    '&order=created_at.desc&limit=' + (n + 1) + (before ? '&created_at=lt.' + encodeURIComponent(before) : '');
+  LCM.busy = fetch(url, { headers: luxCmHeaders() }).then(function(r){
+    if(luxCmMissing(r)) return null;
+    return r.ok ? r.json() : null;
+  }).then(function(rows){
+    if(!Array.isArray(rows) || LCM.sid !== sid) return;
+    var more = rows.length > n;
+    rows = rows.slice(0, n);
+    if(older){
+      LCM.items = LCM.items.concat(rows.filter(function(x){ return !LCM.items.some(function(y){ return y.id === x.id; }); }));
+      LCM.more = more;
+    } else {
+      // i primi arrivano nuovi; quelli più vecchi già aperti con «Altri commenti» restano
+      var last = rows.length ? rows[rows.length - 1].created_at : '';
+      var keep = more && last ? LCM.items.filter(function(y){ return y.created_at < last; }) : [];
+      LCM.items = rows.concat(keep);
+      if(!keep.length) LCM.more = more;
+    }
+    var ids = LCM.items.map(function(x){ return x.id; });
+    var reps = ids.length
+      ? fetch(SUPABASE_URL + '/rest/v1/radio_comments?parent_id=in.(' + ids.join(',') + ')&select=' + LCM_SEL + '&order=created_at.asc&limit=400', { headers: luxCmHeaders() })
+          .then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
+      : Promise.resolve([]);
+    return reps.then(function(rr){
+      if(LCM.sid !== sid) return;
+      if(Array.isArray(rr)){
+        var R = {};
+        rr.forEach(function(x){ (R[x.parent_id] = R[x.parent_id] || []).push(x); });
+        LCM.reps = R;
+      }
+      var all = ids.slice();
+      Object.keys(LCM.reps).forEach(function(k){ LCM.reps[k].forEach(function(x){ all.push(x.id); }); });
+      if(!me || !all.length){ LCM.liked = {}; return; }
+      return fetch(SUPABASE_URL + '/rest/v1/radio_comment_likes?user_id=eq.' + encodeURIComponent(me) + '&comment_id=in.(' + all.join(',') + ')&select=comment_id', { headers: luxCmHeaders() })
+        .then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
+        .then(function(lk){
+          if(!Array.isArray(lk) || LCM.sid !== sid) return;
+          var L = {};
+          lk.forEach(function(x){ L[x.comment_id] = 1; });
+          LCM.liked = L;
+        });
+    });
+  }).catch(function(){}).then(function(){
+    LCM.busy = null;
+    if(LCM.sid === sid){ LCM.at = Date.now(); LCM.counts[sid] = luxCmTotal(); LCM.cAt[sid] = Date.now(); }
+    else if(LCM.sid){ luxCmLoad(LCM.sid); return; } // (intanto la radio è cambiata: ora quella nuova)
+    luxCmPaint();
+  });
+  return LCM.busy;
+}
+function luxCmTotal(){
+  var n = LCM.items.length;
+  Object.keys(LCM.reps).forEach(function(k){ n += LCM.reps[k].length; });
+  return LCM.more ? Math.max(n, LCM.counts[LCM.sid] || 0) : n;
+}
+
+/* ---- il disegno (nella radio a tutto schermo: luxRadioNpPaint0) ---- */
+function luxCmBoxHtml(){
+  return '<section class="rd-np-box rd-np-cm" hidden>' +
+    '<h3><span class="rc-h">' + escapeHtml(t('cm.title')) + '</span><span class="rc-n"></span></h3>' +
+    '<div class="rc-form-w"></div>' +
+    '<ol class="rc-list"></ol>' +
+    '<p class="rc-empty" hidden></p>' +
+    '<button type="button" class="rc-more" data-rc-more hidden></button>' +
+    '<div class="rc-me" hidden></div>' +
+  '</section>';
+}
+function luxCmNp(el, s){
+  var box = el && el.querySelector('.rd-np-cm');
+  if(!box) return;
+  var sid = s ? luxCmIdOk(s.id) : null;
+  if(LCM.off || !sid || !SUPABASE_URL){ box.hidden = true; return; }
+  if(LCM.sid !== sid){
+    LCM.sid = sid; LCM.items = []; LCM.reps = {}; LCM.liked = {}; LCM.more = false; LCM.reply = null; LCM.at = 0;
+    var ta = box.querySelector('.rc-in'); if(ta){ ta.value = ''; luxCmGrow(ta); }
+    luxCmLoad(sid);
+  }
+  luxCmPaint();
+  luxCmTimer();
+}
+function luxCmItemHtml(c, me, rep){
+  var p = c.profiles || {}, name = luxCmName(c), liked = !!LCM.liked[c.id];
+  var ava = /^https:\/\/[^\s"'<>]+$/.test(String(p.avatar_url || '')) ? '<img src="' + escapeHtml(p.avatar_url) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' : '';
+  var prof = 'profile.html?user=' + encodeURIComponent(c.user_id);
+  var acts = '<button type="button" class="rc-like' + (liked ? ' is-on' : '') + '" data-rc-like aria-pressed="' + (liked ? 'true' : 'false') + '" aria-label="' +
+      escapeHtml(t(liked ? 'cm.unlike' : 'cm.like')) + '">' + LCM_ICO.heart(liked) + (c.likes > 0 ? '<span>' + escapeHtml(lxnFmt(c.likes)) + '</span>' : '') + '</button>' +
+    '<button type="button" class="rc-act" data-rc-reply>' + escapeHtml(t('cm.reply')) + '</button>' +
+    (luxCmMine(c) || (me && isAdmin()) ? '<button type="button" class="rc-act" data-rc-del>' + escapeHtml(t('cm.delete')) + '</button>'
+      : me ? '<button type="button" class="rc-act" data-rc-report>' + escapeHtml(t('cm.report')) + '</button>' : '');
+  var reps = !rep && LCM.reps[c.id] && LCM.reps[c.id].length ? '<ol class="rc-reps">' + LCM.reps[c.id].map(function(r){ return luxCmItemHtml(r, me, true); }).join('') + '</ol>' : '';
+  return '<li class="rc-item' + (rep ? ' is-rep' : '') + (LCM.hot === c.id && Date.now() < (LCM.hotUntil || 0) ? ' is-hot' : '') + '" data-rc-id="' + escapeHtml(c.id) + '">' +
+    '<a class="rc-ava" href="' + prof + '" tabindex="-1" aria-hidden="true" style="--rd-h:' + luxRadioHue(name) + '"><b>' + escapeHtml(luxRadioInitials(name)) + '</b>' + ava + '</a>' +
+    '<div class="rc-b">' +
+      '<p class="rc-head"><a class="rc-name" href="' + prof + '" dir="auto">' + escapeHtml(name) + '</a>' +
+        (p.verified ? '<span class="rc-ver" title="' + escapeHtml(t('ig.verified')) + '">✓</span>' : '') +
+        '<time class="rc-when" datetime="' + escapeHtml(String(c.created_at || '')) + '">' + escapeHtml(notifTimeAgo(c.created_at)) + '</time></p>' +
+      (c.song ? '<p class="rc-song" dir="auto">' + escapeHtml(t('cm.during').replace('{song}', String(c.song))) + '</p>' : '') +
+      '<p class="rc-text" dir="auto">' + luxCmText(c.body) + '</p>' +
+      '<p class="rc-acts">' + acts + '</p>' + reps +
+    '</div></li>';
+}
+// il testo: le menzioni (@nome) in evidenza, gli a capo
+function luxCmText(s){
+  return escapeHtml(String(s || '')).replace(/(^|[^A-Za-z0-9_@.])@([A-Za-z0-9][A-Za-z0-9_.]{1,19})/g, '$1<b class="rc-at">@$2</b>').replace(/\n/g, '<br>');
+}
+function luxCmFormHtml(){
+  return '<form class="rc-form" data-rc-form novalidate>' +
+    '<p class="rc-reply" hidden><span class="rc-reply-t" dir="auto"></span><button type="button" class="rc-reply-x" data-rc-noreply aria-label="' + escapeHtml(t('cm.cancelReply')) + '">✕</button></p>' +
+    '<div class="rc-row"><textarea class="rc-in" rows="1" maxlength="300" dir="auto" aria-label="' + escapeHtml(t('cm.write')) + '" placeholder="' + escapeHtml(t('cm.placeholder')) + '"></textarea>' +
+      '<button type="submit" class="rc-send" aria-label="' + escapeHtml(t('cm.send')) + '">' + LCM_ICO.send + '</button></div>' +
+    '<p class="rc-hint"><span class="rc-song-now" dir="auto"></span><span class="rc-count" aria-hidden="true"></span></p>' +
+    '<p class="rc-tip">' + escapeHtml(t('cm.tip')) + '</p>' +
+  '</form>';
+}
+// la canzone a cui resta legato il commento (quella che suona sulla radio che si guarda)
+function luxCmSongNow(){
+  var st = luxRadioViewSt();
+  return luxRadioAsView(function(){
+    if(!(st && LR.st && luxRadioSame(LR.st, st) && LR.now)) return '';
+    return String(LR.nowArtist && LR.nowSong ? LR.nowArtist + ' - ' + LR.nowSong : LR.now).slice(0, 200); // (come si legge a tutto schermo)
+  });
+}
+function luxCmFormState(box){
+  var f = box.querySelector('.rc-form');
+  if(!f) return;
+  var rp = f.querySelector('.rc-reply'), ta = f.querySelector('.rc-in');
+  rp.hidden = !LCM.reply;
+  if(LCM.reply) f.querySelector('.rc-reply-t').textContent = t('cm.replyTo').replace('{name}', LCM.reply.name);
+  ta.placeholder = LCM.reply ? t('cm.replyPh').replace('{name}', LCM.reply.name) : t('cm.placeholder');
+  var song = luxCmSongNow(), sn = f.querySelector('.rc-song-now');
+  var sk = song ? t('cm.withSong').replace('{song}', song) : '';
+  if(sn.textContent !== sk) sn.textContent = sk;
+  var left = 300 - ta.value.length, cn = f.querySelector('.rc-count');
+  cn.textContent = left < 60 ? String(left) : '';
+  var tip = f.querySelector('.rc-tip'); if(tip) tip.hidden = !!ta.value || !!LCM.reply; // (il suggerimento della dedica, finché non si scrive)
+  f.classList.toggle('is-busy', !!LCM.sending);
+}
+function luxCmPaint(){
+  var el = LRN.el, box = el && el.querySelector('.rd-np-cm');
+  if(!box) return;
+  if(LCM.off || !LCM.sid){ box.hidden = true; return; }
+  box.hidden = false;
+  var me = isSignedIn() ? currentUserId() : '';
+  var fw = box.querySelector('.rc-form-w'), fk = (me ? 'in' : 'out') + '|' + currentLang;
+  if(fw.getAttribute('data-k') !== fk){
+    fw.setAttribute('data-k', fk);
+    fw.innerHTML = me ? luxCmFormHtml() : '<button type="button" class="rc-login" data-rc-login>' + LCM_ICO.bubble + '<span>' + escapeHtml(t('cm.login')) + '</span></button>';
+    box.querySelector('.rc-h').textContent = t('cm.title');
+  }
+  luxCmFormState(box);
+  var list = box.querySelector('.rc-list');
+  var key = [currentLang, me, isAdmin() ? 1 : 0, Math.floor(Date.now() / 60000), LCM.items.map(function(c){
+    return c.id + ':' + c.likes + ':' + (LCM.liked[c.id] ? 1 : 0) + ':' + (LCM.reps[c.id] || []).map(function(r){ return r.id + ':' + r.likes + ':' + (LCM.liked[r.id] ? 1 : 0); }).join(',');
+  }).join('|')].join('#');
+  if(list.getAttribute('data-k') !== key){
+    list.setAttribute('data-k', key);
+    list.innerHTML = LCM.items.map(function(c){ return luxCmItemHtml(c, me, false); }).join('');
+  }
+  var n = luxCmTotal();
+  box.querySelector('.rc-n').textContent = n ? String(n) : '';
+  var mb = box.querySelector('.rc-more');
+  mb.hidden = !LCM.more;
+  if(LCM.more && mb.textContent !== t('cm.more')) mb.textContent = t('cm.more');
+  var em = box.querySelector('.rc-empty');
+  em.hidden = !!LCM.items.length || !LCM.at;
+  if(!em.hidden) em.textContent = t(me ? 'cm.empty' : 'cm.emptyOut');
+  luxCmMePaint(box, me);
+  if(LCM.focus) luxCmDoFocus(box);
+}
+// la scelta «Quando ascolto, mostra il mio nome» (le notizie della Radio): solo con l'account
+function luxCmMePaint(box, me){
+  var w = box.querySelector('.rc-me');
+  if(!me){ w.hidden = true; return; }
+  if(LCM.prefUid !== me){ LCM.prefUid = me; LCM.pref = null; luxCmPrefLoad(me); }
+  w.hidden = LCM.pref === null;
+  var k = currentLang + '|' + LCM.pref;
+  if(w.getAttribute('data-k') === k) return;
+  w.setAttribute('data-k', k);
+  w.innerHTML = '<label class="rc-sw"><span class="switch"><input type="checkbox" data-rc-name' + (LCM.pref ? ' checked' : '') + '><span class="slider"></span></span>' +
+    '<span class="rc-sw-t">' + escapeHtml(t('cm.showName')) + '<small>' + escapeHtml(t('cm.showNameHint')) + '</small></span></label>';
+}
+function luxCmPrefLoad(me){
+  if(LCM.prefBusy) return;
+  LCM.prefBusy = true;
+  fetch(SUPABASE_URL + '/rest/v1/radio_prefs?user_id=eq.' + encodeURIComponent(me) + '&select=show_name', { headers: luxCmHeaders() })
+    .then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
+    .then(function(a){
+      LCM.prefBusy = false;
+      if(LCM.prefUid !== me || !Array.isArray(a)) return;
+      LCM.pref = !!(a[0] && a[0].show_name);
+      luxCmPaint();
+    });
+}
+function luxCmPrefSave(on){
+  if(!isSignedIn()) return;
+  var me = currentUserId(), was = LCM.pref;
+  LCM.pref = !!on;
+  luxFrReady().then(function(){
+    return fetch(SUPABASE_URL + '/rest/v1/radio_prefs?on_conflict=user_id', { method: 'POST',
+      headers: Object.assign(luxCmHeaders(true), { 'Prefer': 'resolution=merge-duplicates,return=minimal' }),
+      body: JSON.stringify({ user_id: me, show_name: !!on, updated_at: new Date().toISOString() }) });
+  }).then(function(r){
+    if(!r.ok) throw new Error(r.status);
+    luxToast(t(on ? 'cm.showNameOn' : 'cm.showNameOff'));
+  }).catch(function(){
+    LCM.pref = was;
+    luxToast(t('net.actionFailed'));
+  }).then(function(){ var box = LRN.el && LRN.el.querySelector('.rd-np-cm'); if(box){ box.querySelector('.rc-me').removeAttribute('data-k'); luxCmPaint(); } });
+}
+
+/* ---- le azioni ---- */
+function luxCmGrow(ta){ if(!ta) return; ta.style.height = 'auto'; ta.style.height = Math.min(150, ta.scrollHeight + 2) + 'px'; }
+function luxCmSend(form){
+  if(LCM.sending) return;
+  var ta = form.querySelector('.rc-in'), body = String(ta.value || '').trim();
+  if(!body){ ta.focus(); return; }
+  if(!isSignedIn()){ openAuth('login'); return; }
+  var st = luxRadioViewSt(), sid = st ? luxCmIdOk(st.id) : null;
+  if(!sid || sid !== LCM.sid) return;
+  var song = luxCmSongNow(), sentFor = LCM.sid, parent = LCM.reply ? LCM.reply.id : null;
+  LCM.sending = true;
+  luxCmFormState(form.closest('.rd-np-cm'));
+  luxFrReady().then(function(){
+    return fetch(SUPABASE_URL + '/rest/v1/radio_comments?select=' + LCM_SEL, { method: 'POST',
+      headers: Object.assign(luxCmHeaders(true), { 'Prefer': 'return=representation' }),
+      body: JSON.stringify({ station_id: sid, station_name: String(st.name || '').slice(0, 120) || '—', body: body.slice(0, 300), song: song, parent_id: parent }) });
+  }).then(function(r){
+    if(luxCmMissing(r)) throw { k: 'off' };
+    if(!r.ok) return r.json().catch(function(){ return {}; }).then(function(e){
+      var m = String((e && (e.message || e.msg)) || '');
+      throw { k: /lux_radio_parole/.test(m) ? 'words' : /lux_radio_troppi/.test(m) ? 'fast' : r.status === 401 ? 'auth' : 'net' };
+    });
+    return r.json();
+  }).then(function(rows){
+    var c = Array.isArray(rows) ? rows[0] : null;
+    ta.value = '';
+    luxCmGrow(ta);
+    LCM.reply = null;
+    if(c && LCM.sid === sentFor){
+      if(c.parent_id) (LCM.reps[c.parent_id] = LCM.reps[c.parent_id] || []).push(c);
+      else LCM.items.unshift(c);
+      LCM.counts[sentFor] = (LCM.counts[sentFor] || 0) + 1;
+      LCM.focus = c.id;
+    }
+  }).catch(function(e){
+    var k = e && e.k;
+    if(k === 'auth'){ openAuth('login'); return; }
+    if(k !== 'off') luxToast(t(k === 'words' ? 'cm.errWords' : k === 'fast' ? 'cm.errFast' : 'net.actionFailed'));
+  }).then(function(){
+    LCM.sending = false;
+    luxCmPaint();
+    luxCmBadges();
+  });
+}
+function luxCmLike(id){
+  if(!isSignedIn()){ openAuth('login'); return; }
+  var c = luxCmFind(id);
+  if(!c) return;
+  var on = !LCM.liked[id], me = currentUserId();
+  if(on) LCM.liked[id] = 1; else delete LCM.liked[id];
+  c.likes = Math.max(0, (c.likes || 0) + (on ? 1 : -1));
+  luxCmPaint();
+  luxFrReady().then(function(){
+    return on
+      ? fetch(SUPABASE_URL + '/rest/v1/radio_comment_likes', { method: 'POST', headers: luxCmHeaders(true), body: JSON.stringify({ comment_id: id, user_id: me }) })
+      : fetch(SUPABASE_URL + '/rest/v1/radio_comment_likes?comment_id=eq.' + id + '&user_id=eq.' + encodeURIComponent(me), { method: 'DELETE', headers: luxCmHeaders() });
+  }).then(function(r){
+    if(!r.ok && !(on && r.status === 409)) throw new Error(r.status);
+  }).catch(function(){ // non è andata: com'era prima
+    if(on) delete LCM.liked[id]; else LCM.liked[id] = 1;
+    c.likes = Math.max(0, c.likes + (on ? -1 : 1));
+    luxCmPaint();
+    luxToast(t('net.actionFailed'));
+  });
+}
+function luxCmDel(id){
+  var c = luxCmFind(id);
+  if(!c || !window.confirm(t('cm.delConfirm'))) return;
+  luxFrReady().then(function(){
+    return fetch(SUPABASE_URL + '/rest/v1/radio_comments?id=eq.' + id, { method: 'DELETE', headers: Object.assign(luxCmHeaders(), { 'Prefer': 'return=representation' }) });
+  }).then(function(r){
+    if(!r.ok) throw new Error(r.status);
+    return r.json().catch(function(){ return null; });
+  }).then(function(rows){
+    if(Array.isArray(rows) && !rows.length) throw new Error('niente');
+    var gone = 1 + (LCM.reps[id] ? LCM.reps[id].length : 0);
+    LCM.items = LCM.items.filter(function(x){ return x.id !== id; });
+    delete LCM.reps[id];
+    Object.keys(LCM.reps).forEach(function(k){ LCM.reps[k] = LCM.reps[k].filter(function(x){ return x.id !== id; }); });
+    if(LCM.counts[LCM.sid]) LCM.counts[LCM.sid] = Math.max(0, LCM.counts[LCM.sid] - gone);
+    if(LCM.reply && LCM.reply.id === id) LCM.reply = null;
+    luxCmPaint();
+    luxCmBadges();
+    luxToast(t('cm.deleted'));
+  }).catch(function(){ luxToast(t('net.actionFailed')); });
+}
+function luxCmReply(id){
+  if(!isSignedIn()){ openAuth('login'); return; }
+  var c = luxCmFind(id), box = LRN.el && LRN.el.querySelector('.rd-np-cm');
+  if(!c || !box) return;
+  var p = c.profiles || {}, nick = String(p.username || '').replace(/[^A-Za-z0-9_.]/g, '');
+  LCM.reply = { id: c.parent_id || c.id, name: luxCmName(c) };
+  var ta = box.querySelector('.rc-in');
+  if(!ta) return;
+  if(c.parent_id && nick && !luxCmMine(c) && ta.value.indexOf('@' + nick) === -1) ta.value = '@' + nick + ' ' + ta.value; // (rispondendo a una risposta: a chi)
+  luxCmFormState(box);
+  try { ta.focus({ preventScroll: true }); ta.setSelectionRange(ta.value.length, ta.value.length); } catch(e){ ta.focus(); }
+  try { box.querySelector('.rc-form').scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch(e){}
+}
+function luxCmClick(e){
+  var b = e.target && e.target.closest ? e.target.closest('[data-rc-like], [data-rc-reply], [data-rc-del], [data-rc-report], [data-rc-more], [data-rc-login], [data-rc-noreply]') : null;
+  if(!b || b.disabled) return;
+  var it = b.closest('.rc-item'), id = it ? it.getAttribute('data-rc-id') : '';
+  if(b.hasAttribute('data-rc-login')){ openAuth('login'); return; }
+  if(b.hasAttribute('data-rc-noreply')){ LCM.reply = null; var box = b.closest('.rd-np-cm'); if(box) luxCmFormState(box); return; }
+  if(b.hasAttribute('data-rc-more')){ b.disabled = true; luxCmLoad(LCM.sid, true).then(function(){ b.disabled = false; }); return; }
+  if(b.hasAttribute('data-rc-like')) luxCmLike(id);
+  else if(b.hasAttribute('data-rc-reply')) luxCmReply(id);
+  else if(b.hasAttribute('data-rc-del')) luxCmDel(id);
+  else if(b.hasAttribute('data-rc-report')) reportContent('radio_comment', id);
+}
+function luxCmWire(el){ // (una volta, quando si apre la radio a tutto schermo)
+  el.addEventListener('click', luxCmClick);
+  el.addEventListener('submit', function(e){ var f = e.target && e.target.closest ? e.target.closest('[data-rc-form]') : null; if(!f) return; e.preventDefault(); luxCmSend(f); });
+  el.addEventListener('input', function(e){
+    if(!e.target || !e.target.classList) return;
+    if(e.target.classList.contains('rc-in')){ luxCmGrow(e.target); var box = e.target.closest('.rd-np-cm'); if(box) luxCmFormState(box); }
+  });
+  el.addEventListener('keydown', function(e){ // Invio manda (Maiusc+Invio va a capo), come nei messaggi
+    if(e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.target && e.target.classList && e.target.classList.contains('rc-in')){
+      e.preventDefault();
+      var f = e.target.closest('[data-rc-form]'); if(f) luxCmSend(f);
+    }
+  });
+  el.addEventListener('change', function(e){ if(e.target && e.target.hasAttribute && e.target.hasAttribute('data-rc-name')) luxCmPrefSave(e.target.checked); });
+}
+function luxCmTimer(){
+  if(LCM.timer) return;
+  LCM.timer = setInterval(function(){
+    if(!LRN.el || LRN.closing){ clearInterval(LCM.timer); LCM.timer = null; return; }
+    if(document.visibilityState === 'hidden' || LCM.off || !LCM.sid) return;
+    luxCmLoad(LCM.sid);
+  }, 20000);
+}
+// un commento da mostrare (il link di un avviso: «…&commento=…»): si scorre fin lì e si accende un momento
+function luxCmFocus(id){ LCM.focus = luxCmIdOk(id) || ''; LCM.focusAt = Date.now(); luxCmPaint(); }
+function luxCmDoFocus(box){
+  var it = box.querySelector('.rc-item[data-rc-id="' + LCM.focus + '"]');
+  if(!it){
+    if(LCM.at && !LCM.busy && Date.now() - (LCM.focusAt || 0) > 1500){ // (non c'è più, o è più vecchio: almeno i commenti)
+      LCM.focus = '';
+      try { box.scrollIntoView({ block: 'start', behavior: 'smooth' }); } catch(e){}
+    }
+    return;
+  }
+  LCM.focus = '';
+  LCM.hot = it.getAttribute('data-rc-id'); LCM.hotUntil = Date.now() + 2800; // (resta acceso anche se intanto l'elenco si ridisegna)
+  it.classList.add('is-hot');
+  setTimeout(function(){ try { it.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch(e){ it.scrollIntoView(); } }, 60);
+  setTimeout(function(){ LCM.hot = ''; var h = LRN.el && LRN.el.querySelector('.rc-item.is-hot'); if(h) h.classList.remove('is-hot'); }, 2800);
+}
+
+/* ---- nell'elenco della Radio: «💬 12» sotto le radio che hanno commenti ---- */
+function luxCmCountsSoon(){ clearTimeout(LCM.cT); LCM.cT = setTimeout(luxCmCounts, 450); }
+function luxCmCounts(){
+  if(LCM.off || !SUPABASE_URL || LCM.cBusy) return;
+  var ids = [];
+  Array.prototype.forEach.call(document.querySelectorAll('.rd-row[data-rd-id]'), function(r){
+    var id = luxCmIdOk(r.getAttribute('data-rd-id'));
+    if(id && ids.indexOf(id) === -1 && (LCM.counts[id] === undefined || Date.now() - (LCM.cAt[id] || 0) > 120000)) ids.push(id);
+  });
+  luxCmBadges();
+  if(!ids.length) return;
+  ids = ids.slice(0, 180);
+  LCM.cBusy = true;
+  var parts = [];
+  for(var i = 0; i < ids.length; i += 60) parts.push(ids.slice(i, i + 60));
+  Promise.all(parts.map(function(p){
+    return fetch(SUPABASE_URL + '/rest/v1/radio_comment_counts?station_id=in.(' + p.join(',') + ')&select=station_id,n', { headers: luxCmHeaders() })
+      .then(function(r){ if(luxCmMissing(r)) return null; return r.ok ? r.json() : null; }).catch(function(){ return null; })
+      .then(function(rows){
+        if(!Array.isArray(rows)) return;
+        var now = Date.now();
+        p.forEach(function(id){ LCM.counts[id] = 0; LCM.cAt[id] = now; });
+        rows.forEach(function(x){ var id = luxCmIdOk(x.station_id); if(id) LCM.counts[id] = Number(x.n) || 0; });
+      });
+  })).then(function(){ LCM.cBusy = false; luxCmBadges(); });
+}
+function luxCmBadges(){
+  Array.prototype.forEach.call(document.querySelectorAll('.rd-row[data-rd-id]'), function(r){
+    var b = r.querySelector('.rd-cmn');
+    if(!b) return;
+    var id = luxCmIdOk(r.getAttribute('data-rd-id')), n = !LCM.off && id ? LCM.counts[id] || 0 : 0;
+    var sub = b.parentNode;
+    var txt = n ? '💬 ' + lxnFmt(n) + (sub && !sub.classList.contains('is-cm') ? ' · ' : '') : '';
+    if(b.textContent !== txt) b.textContent = txt;
+    b.hidden = !n;
+    if(sub && sub.classList.contains('is-cm')) sub.hidden = !n;
+    var lab = n ? t(n === 1 ? 'cm.count1' : 'cm.countN').replace('{n}', lxnFmt(n)) : '';
+    if(b.getAttribute('aria-label') !== lab){ if(lab) b.setAttribute('aria-label', lab); else b.removeAttribute('aria-label'); }
+  });
+}
+// per chi amministra: la segnalazione di un commento a una radio (Community › Moderazione): nascondi (cancella) o banna
+function luxCmModRow(box, rep){
+  var s = getSession();
+  if(!s) return;
+  var h = { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' }, c = null;
+  var row = document.createElement('div');
+  row.className = 'admin-row';
+  row.innerHTML = '<div class="info"><div class="t">…</div><div class="m"></div></div>' +
+    '<div class="admin-actions"><button class="btn btn-sm btn-ghost" data-hide>' + escapeHtml(t('mod.hide')) + '</button><button class="btn btn-sm btn-ghost" data-ban>' + escapeHtml(t('mod.ban')) + '</button></div>';
+  box.appendChild(row);
+  var meta = function(){ row.querySelector('.m').textContent = [t('mod.typeRadio'), c ? c.station_name : '', rep.reason || ''].filter(Boolean).join(' · '); };
+  meta();
+  fetch(SUPABASE_URL + '/rest/v1/radio_comments?id=eq.' + encodeURIComponent(rep.target_id) + '&select=id,body,user_id,station_name', { headers: h })
+    .then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; })
+    .then(function(a){ c = Array.isArray(a) && a[0] ? a[0] : null; row.querySelector('.t').textContent = c ? c.body : '—'; meta(); });
+  var done = function(){
+    return fetch(SUPABASE_URL + '/rest/v1/content_reports?id=eq.' + encodeURIComponent(rep.id), { method: 'PATCH', headers: h, body: JSON.stringify({ status: 'reviewed' }) })
+      .catch(function(){}).then(function(){ renderCommunityModeration(); });
+  };
+  row.querySelector('[data-hide]').addEventListener('click', function(){
+    fetch(SUPABASE_URL + '/rest/v1/radio_comments?id=eq.' + encodeURIComponent(rep.target_id), { method: 'DELETE', headers: h }).catch(function(){}).then(done);
+  });
+  row.querySelector('[data-ban]').addEventListener('click', function(){
+    if(!c){ window.alert(t('mod.noUser')); return; }
+    if(!window.confirm(t('mod.banConfirm'))) return;
+    fetch(SUPABASE_URL + '/rest/v1/rpc/admin_ban_and_delete_user', { method: 'POST', headers: h, body: JSON.stringify({ target_user_id: c.user_id, target_reason: c.body || '' }) })
+      .then(function(r){ if(!r.ok) throw new Error('ban'); }).then(done).catch(function(){ window.alert(t('mod.banFailed')); });
+  });
+}
+
+/* ============ v299: LE NOTIZIE DELLA RADIO, PER TUTTI ============
+   Per tutti, anche per chi non ha un account: «🎧 Qualcuno sta ascoltando Radio Blu Notte», «💬 Anna ha commentato Radio
+   Blu Notte». Arrivano nella campanella (che ora c'è anche senza avere fatto l'accesso) e, mentre si è sul sito, con un
+   fumetto in basso (al massimo uno ogni minuto e mezzo; toccandolo si ascolta quella radio, o si aprono i commenti). Le
+   notizie si chiedono a Supabase ogni minuto, mentre la pagina si vede (le ultime 24 ore).
+   «Qualcuno sta ascoltando» lo manda il sito dopo un minuto di ascolto della stessa radio (da questo dispositivo una
+   volta ogni 30 minuti per radio; il server ne tiene una per radio ogni 30 minuti, e al massimo 6 all'ora in tutto). Il
+   nome solo di chi l'ha permesso («Quando ascolto, mostra il mio nome», sotto i commenti); altrimenti «Qualcuno».
+   I fumetti si spengono (su questo dispositivo) con l'interruttore nella campanella. Le radio per adulti non ci sono;
+   quelle nascoste a tutti nemmeno. */
+var LRE = { ev: [], at: 0, busy: false, off: false, timer: null, tick: null, seen: 0, toasted: -1, quiet: false, toastAt: 0,
+  st: {}, stBusy: {}, lis: { id: '', from: 0 }, mine: {}, tEl: null, tT: null, loaded: false };
+function luxRevStore(patch){
+  var o = {};
+  try { o = JSON.parse(localStorage.getItem('lux_radio_ev') || '{}') || {}; } catch(e){}
+  if(patch){ Object.keys(patch).forEach(function(k){ o[k] = patch[k]; }); try { localStorage.setItem('lux_radio_ev', JSON.stringify(o)); } catch(e){} }
+  return o;
+}
+function luxRevBellOn(){ return !!SUPABASE_URL && !LRE.off; }
+// la radio di una notizia: dall'elenco che c'è già, o chiesta una volta a radio-browser (null: non c'è, è per adulti o è nascosta)
+function luxRevStation(id){
+  var s = luxRadioFind(id);
+  if(s) return luxRadioVisible(s) ? s : null;
+  return LRE.st[id];
+}
+function luxRevAdult(s){ return !!s && LUX_RADIO_ADULT_RE.test(String(s.name || '') + ' ' + (Array.isArray(s.tags) ? s.tags.join(' ') : String(s.tags || ''))); }
+function luxRevAsk(){
+  var want = [];
+  LRE.ev.forEach(function(e){ var id = e.station_id; if(!luxRadioFind(id) && LRE.st[id] === undefined && !LRE.stBusy[id] && want.indexOf(id) === -1) want.push(id); });
+  want.slice(0, 6).forEach(function(id){
+    LRE.stBusy[id] = 1;
+    luxRadioApi('/json/stations/byuuid/' + encodeURIComponent(id)).then(function(list){
+      var r = Array.isArray(list) ? list[0] : null;
+      var s = r && !LUX_RADIO_ADULT_RE.test(String(r.name || '') + ' ' + String(r.tags || '')) ? luxRadioClean(r) : null;
+      LRE.st[id] = s || null;
+      if(s) luxRadioIndex([s]);
+    }, function(){ LRE.st[id] = null; }).then(function(){ delete LRE.stBusy[id]; luxRevChanged(); });
+  });
+}
+// le notizie da mostrare: non le proprie; «sta ascoltando» solo con la radio trovata; niente radio per adulti o nascoste
+function luxRevItems(){
+  var me = isSignedIn() ? currentUserId() : '', out = [];
+  LRE.ev.forEach(function(e){
+    if(me && e.actor_id === me) return;
+    if(e.kind === 'listen' && LRE.mine[e.station_id] && Math.abs(new Date(e.created_at).getTime() - LRE.mine[e.station_id]) < 5 * 60000) return; // (la mia, senza nome)
+    var s = luxRevStation(e.station_id);
+    if(s === null || luxRevAdult(s)) return;
+    if(e.kind === 'listen' && !s) return; // (il nome della radio non si sa ancora)
+    out.push({ e: e, s: s || null, radio: (s && s.name) || String(e.station_name || '').slice(0, 120) });
+  });
+  return out;
+}
+function luxRevUnread(){ return luxRevBellOn() ? luxRevItems().filter(function(x){ return x.e.id > LRE.seen; }).length : 0; }
+function luxRevText(x, html){
+  var e = x.e, who = e.actor_name ? String(e.actor_name) : t('notif.someone');
+  var tpl = t(e.kind === 'listen' ? 'rev.listen' : 'rev.comment');
+  if(!html) return tpl.replace('{name}', who).replace('{radio}', x.radio) + (e.kind === 'comment' && e.body ? ': «' + e.body + '»' : '');
+  return escapeHtml(tpl).replace('{name}', '<span class="actor">' + escapeHtml(who) + '</span>').replace('{radio}', '<b class="rev-radio">' + escapeHtml(x.radio) + '</b>') +
+    (e.kind === 'comment' && e.body ? ' <i class="rev-body" dir="auto">«' + escapeHtml(String(e.body)) + '»</i>' : '');
+}
+
+/* ---- le notizie da Supabase ---- */
+function luxRevLoad(){
+  if(LRE.busy || LRE.off || !SUPABASE_URL) return;
+  LRE.busy = true;
+  var since = new Date(Date.now() - 24 * 3600e3).toISOString();
+  fetch(SUPABASE_URL + '/rest/v1/radio_events?select=id,kind,station_id,station_name,actor_id,actor_name,comment_id,body,created_at&created_at=gte.' +
+      encodeURIComponent(since) + '&order=id.desc&limit=30', { headers: luxCmHeaders() })
+    .then(function(r){ if(r.status === 404){ LRE.off = true; return null; } return r.ok ? r.json() : null; }, function(){ return null; })
+    .then(function(rows){
+      LRE.busy = false; LRE.at = Date.now();
+      if(Array.isArray(rows)){
+        LRE.ev = rows.filter(function(e){ return e && e.id && luxCmIdOk(e.station_id) && (e.kind === 'listen' || e.kind === 'comment'); })
+          .map(function(e){ e.id = Number(e.id); e.station_id = luxCmIdOk(e.station_id); return e; });
+        LRE.loaded = true;
+        luxRevAsk();
+      }
+      luxRevChanged();
+    });
+}
+// è cambiato qualcosa: la campanella, il numero, il fumetto
+function luxRevChanged(){
+  var bell = document.getElementById('btnNotifications');
+  if(bell && !isSignedIn()) bell.classList.toggle('hidden', !luxRevBellOn());
+  try { updateNotifBadgeFromCache(); } catch(e){}
+  var p = document.getElementById('notifPanel');
+  var k = luxRevItems().map(function(x){ return x.e.id + ':' + x.radio; }).join('|') + '#' + LRE.seen + '#' + currentLang + '#' + LRE.quiet;
+  if(p && p.getAttribute('data-rev') !== k){ p.setAttribute('data-rev', k); try { renderNotifPanel(); } catch(e){} }
+  luxRevNew();
+}
+// le notizie nuove: un fumetto per la più recente (al primo giro solo se è di pochi minuti fa)
+function luxRevNew(){
+  if(!LRE.loaded) return;
+  var items = luxRevItems();
+  if(!items.length) return;
+  var top = items[0].e.id;
+  if(LRE.toasted < 0){
+    var st = luxRevStore();
+    LRE.toasted = Number(st.toasted) || 0;
+    if(!LRE.toasted){ LRE.toasted = top; luxRevStore({ toasted: top }); if(Date.now() - new Date(items[0].e.created_at).getTime() > 10 * 60000) return; LRE.toasted = top - 1; }
+  }
+  var fresh = items.filter(function(x){ return x.e.id > LRE.toasted; });
+  if(!fresh.length || LRE.quiet || document.visibilityState === 'hidden') return;
+  if(Date.now() - new Date(fresh[0].e.created_at).getTime() > 30 * 60000){ LRE.toasted = fresh[0].e.id; luxRevStore({ toasted: LRE.toasted }); return; } // (notizie vecchie: solo nella campanella)
+  if(Date.now() - LRE.toastAt < 90000) return;
+  var a = document.activeElement;
+  if(a && (a.tagName === 'TEXTAREA' || (a.tagName === 'INPUT' && /^(text|search|email|password)$/i.test(a.type || 'text')))) return; // (mentre si scrive, dopo)
+  LRE.toasted = fresh[0].e.id;
+  luxRevStore({ toasted: LRE.toasted });
+  luxRevToast(fresh[0], fresh.length - 1);
+}
+function luxRevToast(x, others){
+  var el = LRE.tEl;
+  if(!el){
+    el = document.createElement('div');
+    el.id = 'luxRadioToast';
+    el.className = 'rev-toast';
+    el.setAttribute('role', 'status');
+    el.setAttribute('aria-live', 'polite');
+    el.addEventListener('click', function(e){
+      var b = e.target && e.target.closest ? e.target.closest('[data-rev-go], [data-rev-x]') : null;
+      if(!b) return;
+      if(b.hasAttribute('data-rev-x')){ luxRevToastHide(); return; }
+      luxRevGo(Number(b.getAttribute('data-rev-go')));
+    });
+    document.body.appendChild(el);
+    LRE.tEl = el;
+  }
+  if(luxIsRtl()) el.setAttribute('dir', 'rtl'); else el.removeAttribute('dir');
+  var listen = x.e.kind === 'listen';
+  el.innerHTML = '<button type="button" class="rev-t-main" data-rev-go="' + x.e.id + '"><span class="rev-t-ico" aria-hidden="true">' + (listen ? '🎧' : '💬') + '</span>' +
+      '<span class="rev-t-tx">' + luxRevText(x, true) + (others > 0 ? ' <small class="rev-t-more">' + escapeHtml(t('rev.more').replace('{n}', others)) + '</small>' : '') + '</span>' +
+      '<span class="rev-t-go">' + escapeHtml(t(listen ? 'rev.goListen' : 'rev.goRead')) + '</span></button>' +
+    '<button type="button" class="rev-t-x" data-rev-x aria-label="' + escapeHtml(t('share.close')) + '">✕</button>';
+  el.classList.remove('is-on'); void el.offsetWidth; el.classList.add('is-on');
+  LRE.toastAt = Date.now();
+  clearTimeout(LRE.tT);
+  LRE.tT = setTimeout(luxRevToastHide, 8000);
+}
+function luxRevToastHide(){ clearTimeout(LRE.tT); if(LRE.tEl) LRE.tEl.classList.remove('is-on'); }
+// toccando una notizia: quella radio (e, per un commento, il commento)
+function luxRevGo(id){
+  var x = luxRevItems().filter(function(y){ return y.e.id === id; })[0];
+  luxRevToastHide();
+  var p = document.getElementById('notifPanel'); if(p) p.classList.add('hidden');
+  if(!x) return;
+  var e = x.e;
+  var go = function(s){
+    if(!s || !luxRadioVisible(s)){ luxToast(t('fr.goneRadio')); return; }
+    luxRadioIndex([s]);
+    var cur = luxRadioViewSt();
+    if(!(cur && luxRadioSame(cur, s))) luxRadioPick(s);
+    luxRadioNpOpen();
+    if(e.kind === 'comment' && e.comment_id) luxCmFocus(e.comment_id);
+  };
+  if(x.s){ go(x.s); return; }
+  luxRadioApi('/json/stations/byuuid/' + encodeURIComponent(e.station_id)).then(function(list){
+    var r = Array.isArray(list) ? list[0] : null;
+    go(r && !LUX_RADIO_ADULT_RE.test(String(r.name || '') + ' ' + String(r.tags || '')) ? luxRadioClean(r) : null);
+  }, function(){ go(null); });
+}
+// la campanella aperta: le notizie della Radio sono viste
+function luxRevSeen(){
+  var items = luxRevItems();
+  if(!items.length) return;
+  var top = items[0].e.id;
+  if(top <= LRE.seen) return;
+  LRE.seen = top;
+  luxRevStore({ seen: top });
+  try { updateNotifBadgeFromCache(); } catch(e){}
+}
+// nella campanella, dopo gli avvisi personali: «Dalla Radio»
+function luxRevPanel(list){
+  if(!luxRevBellOn()) return;
+  var items = luxRevItems();
+  var head = document.createElement('div');
+  head.className = 'rev-head';
+  head.innerHTML = '<span class="rev-head-t">' + escapeHtml(t('rev.title')) + '</span>' +
+    '<label class="rev-quiet"><span class="switch"><input type="checkbox" data-rev-quiet' + (LRE.quiet ? '' : ' checked') + '><span class="slider"></span></span><span>' + escapeHtml(t('rev.toasts')) + '</span></label>';
+  head.querySelector('[data-rev-quiet]').addEventListener('change', function(e){
+    LRE.quiet = !e.target.checked;
+    luxRevStore({ quiet: LRE.quiet });
+    if(LRE.quiet) luxRevToastHide();
+  });
+  list.appendChild(head);
+  items.slice(0, 12).forEach(function(x){
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'notif-item rev-item' + (x.e.id > LRE.seen ? ' unread' : '');
+    btn.innerHTML = '<span class="rev-ico" aria-hidden="true">' + (x.e.kind === 'listen' ? '🎧' : '💬') + '</span>' + luxRevText(x, true) +
+      '<span class="when">' + notifTimeAgo(x.e.created_at) + '</span>';
+    btn.addEventListener('click', function(){ luxRevGo(x.e.id); });
+    list.appendChild(btn);
+  });
+  if(!items.length){
+    var none = document.createElement('div');
+    none.className = 'notif-empty rev-none';
+    none.textContent = t('rev.none');
+    list.appendChild(none);
+  }
+  if(!isSignedIn()){
+    var hint = document.createElement('button');
+    hint.type = 'button';
+    hint.className = 'rev-login';
+    hint.textContent = t('rev.login');
+    hint.addEventListener('click', function(){ var p = document.getElementById('notifPanel'); if(p) p.classList.add('hidden'); openAuth('login'); });
+    list.appendChild(hint);
+  }
+}
+
+/* ---- «qualcuno sta ascoltando»: dopo un minuto della stessa radio (una volta ogni 30 minuti per radio, da qui) ---- */
+function luxRevTick(){
+  var st = LR.st, now = Date.now();
+  var id = st && LR.state === 'playing' && !LR.needTap && !LR.remote ? luxCmIdOk(st.id) : null;
+  if(!id || luxRevAdult(st)){ LRE.lis = { id: '', from: 0 }; return; }
+  if(LRE.lis.id !== id){ LRE.lis = { id: id, from: now }; return; }
+  if(now - LRE.lis.from < 60000 || LRE.off || !SUPABASE_URL) return;
+  var o = luxRevStore(), lis = o.lis && typeof o.lis === 'object' ? o.lis : {};
+  if(lis[id] && now - lis[id] < 30 * 60000) return;
+  Object.keys(lis).forEach(function(k){ if(now - lis[k] > 30 * 60000) delete lis[k]; });
+  lis[id] = now;
+  luxRevStore({ lis: lis });
+  LRE.mine[id] = now;
+  fetch(SUPABASE_URL + '/rest/v1/rpc/lux_radio_ascolto', { method: 'POST', headers: luxCmHeaders(true), body: JSON.stringify({ p_station: id }) })
+    .then(function(r){ if(r.status === 404) LRE.off = true; else if(r.ok) setTimeout(luxRevLoad, 1500); }, function(){});
+}
+function luxRevInit(){
+  if(LRE.timer || !SUPABASE_URL) return;
+  var o = luxRevStore();
+  LRE.seen = Number(o.seen) || 0;
+  LRE.quiet = !!o.quiet;
+  setTimeout(luxRevLoad, 3500);
+  LRE.timer = setInterval(function(){ if(document.visibilityState !== 'hidden' && !LRE.off) luxRevLoad(); }, 60000);
+  LRE.tick = setInterval(luxRevTick, 15000);
+  document.addEventListener('visibilitychange', function(){
+    if(document.visibilityState === 'visible' && !LRE.off && Date.now() - LRE.at > 45000) luxRevLoad();
+  });
+}
+
 function luxRadioRcWatch(){
+  luxCmCountsSoon(); // v299: «💬 12» sotto le radio con dei commenti
   if(typeof IntersectionObserver === 'undefined') return;
   if(!LRC.obs) LRC.obs = new IntersectionObserver(function(list){
     list.forEach(function(x){ x.target.__rcVis = x.isIntersecting; });
@@ -33421,11 +34357,14 @@ function luxNotifText(n){
     if((m = /^ti ha menzionato nel server «(.*?)»: «([\s\S]*)»$/.exec(msg))) return t('notif.mentionServer').replace('{name}', m[1]) + ex(m[2]);
     if((m = /^ti ha menzionato nei commenti di «(.*?)»: «([\s\S]*)»$/.exec(msg))) return t('notif.mentionComments').replace('{title}', m[1]) + ex(m[2]);
     if((m = /^ti ha menzionato nei commenti del blog «(.*?)»: «([\s\S]*)»$/.exec(msg))) return t('notif.mentionBlog').replace('{title}', m[1]) + ex(m[2]); // v263
+    if((m = /^ti ha menzionato nei commenti della radio «(.*?)»: «([\s\S]*)»$/.exec(msg))) return t('notif.mentionRadio').replace('{name}', m[1]) + ex(m[2]); // v299
     return t('notif.mention');
   }
   if(n.type === 'mention_collab' && (m = /^ti ha messo tra i collaboratori di «([\s\S]*)»$/.exec(msg))) return t('notif.mentionCollab').replace('{title}', m[1]);
   if(n.type === 'group_added' && (m = /^ti ha aggiunto al gruppo «([\s\S]*)»$/.exec(msg))) return t('notif.groupAdded').replace('{name}', m[1]);
   if(n.type === 'donor_unlock') return luxLockNotifText(n); // v257
+  if(n.type === 'radio_reply' && (m = /^ha risposto al tuo commento su «(.*?)»: «([\s\S]*)»$/.exec(msg))) return t('notif.radioReply').replace('{name}', m[1]) + ex(m[2]); // v299
+  if(n.type === 'radio_like' && (m = /^ha messo ♥ al tuo commento su «(.*?)»$/.exec(msg))) return t('notif.radioLike').replace('{name}', m[1]); // v299
   if(n.type === 'blog_comment' && (m = /^ha commentato nel blog: «([\s\S]*)»$/.exec(msg))) return t('notif.blogComment').replace('{title}', m[1]); // v263
   if(n.type === 'group_message') return '— ' + msg.replace(/: 📷 Foto$/, ': 📷 ' + t('chat.photo')).replace(/: 📎 File$/, ': 📎 ' + t('chat.file'));
   return msg;
@@ -33435,6 +34374,7 @@ function luxNotifOpenLink(n){
   var link = String(n.link || '');
   if(!/^[a-z0-9_-]+\.html(\?[^\s#]*)?(#[A-Za-z0-9_-]*)?$/i.test(link)) return false;
   var m;
+  if((m = /^index\.html\?radio=([0-9a-f-]{36})&commento=([0-9a-f-]{36})$/i.exec(link))){ LRV.deep = m[1].toLowerCase(); LRV.deepCm = m[2].toLowerCase(); luxRadioDeepLink(); return true; } // v299: la radio e il commento, qui
   if((m = /^chat\.html\?group=([0-9a-f-]{36})$/i.exec(link))){
     if(document.getElementById('chatBox') && typeof luxGroupOpen === 'function'){ luxGroupOpen(m[1], true); return true; }
     window.location.href = link; return true;
@@ -38537,6 +39477,7 @@ function __appInit(){
   document.getElementById('btnNotifications') && document.getElementById('btnNotifications').addEventListener('click', function(e){
     e.stopPropagation();
     document.getElementById('notifPanel').classList.toggle('hidden');
+    if(!document.getElementById('notifPanel').classList.contains('hidden')) luxRevSeen(); // v299: le notizie della Radio sono viste
   });
   document.getElementById('btnMarkAllRead') && document.getElementById('btnMarkAllRead').addEventListener('click', deleteAllNotifications);
   document.addEventListener('click', function(e){
@@ -38789,11 +39730,13 @@ function __appInit(){
   });
 
   try { luxRadioInit(); } catch(e){ console.warn('radio', e); } // v271: la Radio
+  try { luxRevInit(); } catch(e){ console.warn('[notizie della radio]', e); } // v299
   try { luxV288Init(); } catch(e){ console.warn('[v288]', e); } // v288: il quiz, «Tutti i fumetti», le pagine per Google
   updateSyncStatus();
   checkDeepLinkOnLoad(); // try immediately in case the title is already in local cache
   luxCatalogLoad = fetchCatalogFromSupabase().then(function(items){
     catalogFreshLoaded = true;
+    try { luxPfPaint(); } catch(e){} // v299: il numero delle opere nel profilo
     try { luxStatsRender(); } catch(e){} // v250: le statistiche con il catalogo appena arrivato
     renderCatalog(); renderAdminList(); // disegna sempre — con i dati freschi se la sincronizzazione è riuscita, altrimenti con l'ultima copia salvata, mai col vuoto
     if(!deepLinkChecked) checkDeepLinkOnLoad(); // retry once fresh data has arrived
