@@ -19183,6 +19183,7 @@ function luxRadioTidyNow(raw, artist, song, art, station){
   var junk = isSt(a, 1) ? rs : isSt(s, 1) ? ra : (LUX_RADIO_NOTSONG_RE.test(luxRadioFold(a)) || LUX_RADIO_NOTSONG_RE.test(luxRadioFold(s))) ? raw : null;
   if(junk !== null){ var j = fix(junk); return !j || isSt(j, 1) || LUX_RADIO_WEB_ALL.test(j) ? none : { title: j.slice(0, 160), artist: '', song: '', art: '' }; }
   if(!art){ // senza copertina il catalogo non l'ha trovata: le maiuscole le sistemiamo noi
+    if(k0 > 0 && luxRadioFold(ra) !== luxRadioFold(a) && luxRadioFold(ra).indexOf(luxRadioFold(a)) === 0) a = luxRadioTidyBits(ra); // (v298: «MARCO VENTI FT. NINA VALLI», non solo «Marco Venti»)
     if(luxRadioShout(a) || luxRadioWhisper(a)) a = luxRadioTitleCase(a, 'artist');
     s = luxRadioShout(s) ? luxRadioTitleCase(s, 'song') : luxRadioWhisper(s) ? luxRadioCap1(s) : s;
   }
@@ -19615,10 +19616,11 @@ function luxRadioNowGot(d, lag, poll){
   var ver = Number(d && d.v) || 0; // v279: la versione di radio-now
   if(ver !== LR.nowVer){ LR.nowVer = ver; luxRadioUi(); } // (l'avviso per chi amministra, se serve)
   var ok = !!d && d.ok !== false;
-  var T = ok ? luxRadioTidyNow(d.title, d.artist, d.song, luxRadioArtUrl(d.art), LR.st ? LR.st.name : '') : { title: '', artist: '', song: '', art: '' }; // v297: il titolo pulito
-  var title = T.title;
-  var u = { title: title, artist: T.artist, song: T.song, art: T.art, album: T.artist ? String(d.album || '').slice(0, 100) : '' };
-  u.size = u.art ? Math.min(1200, Math.max(100, Number(d.artSize) || 600)) : 0;
+  var cov = ok ? luxRadioArtUrl(d.art) : '', pic = ok && !cov ? luxRadioArtUrl(d.artistPic) : ''; // v298: senza la copertina del disco, la foto di chi canta (radio-now 297)
+  var T = ok ? luxRadioTidyNow(d.title, d.artist, d.song, cov, LR.st ? LR.st.name : '') : { title: '', artist: '', song: '', art: '' }; // v297: il titolo pulito
+  var title = T.title, art = T.art || (T.artist && T.song ? pic : ''); // (la foto solo per le canzoni: non per la pubblicità o i programmi)
+  var u = { title: title, artist: T.artist, song: T.song, art: art, album: T.art ? String(d.album || '').slice(0, 100) : '' };
+  u.size = u.art ? Math.min(1200, Math.max(100, Number(T.art ? d.artSize : d.artistPicSize) || (T.art ? 600 : 500))) : 0;
   LR.nowEmpty = title ? 0 : LR.nowEmpty + 1;
   var P = LR.nowPend;
   if(P && P.u.title === title){ P.u = u; luxRadioArtPreload(u.art); return; } // la stessa canzone in arrivo, ora con la copertina
@@ -19674,7 +19676,7 @@ window.addEventListener('pageshow', function(){ if(LR.st && LR.state !== 'idle' 
 function luxRadioArtSized(u, n){
   u = String(u || '');
   if(/^https:\/\/[a-z0-9.-]+\.mzstatic\.com\/[^\s"'<>]+\/\d+x\d+bb\.(?:jpg|png|webp)$/i.test(u)) return u.replace(/\/\d+x\d+bb\.(?:jpg|png|webp)$/i, '/' + n + 'x' + n + 'bb.jpg');
-  if(/^https:\/\/[a-z0-9.-]+\.dzcdn\.net\/images\/cover\/[0-9a-f]+\/\d+x\d+-[^\/\s"'<>]+\.jpg$/i.test(u)) return u.replace(/\/\d+x\d+-([^\/]+\.jpg)$/i, '/' + n + 'x' + n + '-$1');
+  if(/^https:\/\/[a-z0-9.-]+\.dzcdn\.net\/images\/(?:cover|artist)\/[0-9a-f]+\/\d+x\d+-[^\/\s"'<>]+\.jpg$/i.test(u)) return u.replace(/\/\d+x\d+-([^\/]+\.jpg)$/i, '/' + n + 'x' + n + '-$1');
   return '';
 }
 function luxRadioArtwork(s, song){
@@ -22556,8 +22558,9 @@ function luxRadioRcAsk(id){
     return r.json();
   }).then(function(d){
     var s = luxRadioFind(id), ok = !!d && d.ok !== false;
-    var T = ok ? luxRadioTidyNow(d.title, d.artist, d.song, luxRadioArtUrl(d.art), s ? s.name : '') : null;
-    e.title = T ? T.title : ''; e.artist = T ? T.artist : ''; e.song = T ? T.song : ''; e.art = T ? T.art : ''; e.err = false;
+    var cov = ok ? luxRadioArtUrl(d.art) : '', pic = ok && !cov ? luxRadioArtUrl(d.artistPic) : ''; // (v298: senza copertina, la foto di chi canta)
+    var T = ok ? luxRadioTidyNow(d.title, d.artist, d.song, cov, s ? s.name : '') : null;
+    e.title = T ? T.title : ''; e.artist = T ? T.artist : ''; e.song = T ? T.song : ''; e.art = T ? (T.art || (T.artist && T.song ? pic : '')) : ''; e.err = false;
   }).catch(function(){ e.err = true; }).then(function(){
     clearTimeout(tm); e.busy = false; e.at = Date.now(); LRC.busy--;
     luxRadioRcTrim();
