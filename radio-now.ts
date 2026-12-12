@@ -1,4 +1,9 @@
-// Edge Function: radio-now  (v287, la Radio)
+// Edge Function: radio-now  (v297, la Radio)
+// v297 · la foto di chi canta: quando la canzone non è nei cataloghi (niente copertina), la funzione cerca su
+// Deezer la foto dell'artista e la manda nel campo nuovo «artistPic» (il sito dalla v298 la mostra al posto
+// della copertina; quello di prima non la usa). Solo se il nome è proprio quello e l'artista ha almeno mille
+// ascoltatori su Deezer (RADIO_PIC_FANS nei Secrets per cambiare il numero): meglio nessuna foto che quella
+// di un omonimo. Deezer non vede chi ascolta: gli arriva solo il nome dell'artista.
 // v287 · versione di sicurezza: il «ponte» (v282) è spento, se non lo accendi tu con il secret RADIO_BRIDGE=1
 // (sconsigliato): l'audio delle radio non passa mai da qui, ogni radio suona dal suo indirizzo originale.
 // Dice che cosa sta suonando adesso una radio: «In onda: Artista — Canzone»,
@@ -78,7 +83,7 @@
 // meno pause). v287: il ponte è spento; RADIO_BRIDGE=1 lo riaccende (sconsigliato).
 
 const UA = 'LuxComicsRadio/1.1 (+https://noxmorningstar.com)';
-const VERSION = 287; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
+const VERSION = 297; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
 // v279: per i siti delle radio e le icone, come un browser (alcuni siti rifiutano i programmi che non conoscono)
 const WEB_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 LuxComicsRadio/1.2';
 const RB_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi; poi le riserve
@@ -93,6 +98,7 @@ const CORS: Record<string, string> = {
 type Now = {
   ok: boolean; title: string; artist: string; song: string; station: string;
   art?: string; artSize?: number; album?: string;
+  artistPic?: string; artistPicSize?: number; // v297: la foto di chi canta (quando la copertina non c'è)
 };
 type Station = { url: string; name: string; favicon: string; home: string; cc: string; t: number; urls: string[]; hls: boolean }; // (v282: urls = gli indirizzi dell'elenco, hls)
 // v280: il sito che la radio indica nella sua diretta («icy-url»), per cercare il logo anche lì
@@ -525,6 +531,59 @@ async function findArt(artist: string, song: string, cc: string, station: string
   artCache.set(key, { v, t: Date.now(), ttl: v ? 7 * 86400e3 : failed ? 600e3 : 12 * 3600e3 });
   trimMap(artCache, 4000);
   return v;
+}
+
+// ---------- v297 · la foto di chi canta (Deezer), quando la canzone non è nei cataloghi ----------
+// Si cerca l'artista com'è scritto (senza «feat. …»): «Simon & Garfunkel», «Mumford & Sons». Se non c'è e sono più
+// artisti insieme («Mahmood & Blanco»), il primo, se il suo nome è lungo almeno 5 lettere («Hall & Oates» no: troppi
+// omonimi). Vale solo un nome identico (senza accenti, maiuscole, punteggiatura) e con almeno PIC_FANS ascoltatori.
+type Pic = { pic: string; size: number; name: string };
+const picCache = new Map<string, { v: Pic | null; t: number; ttl: number }>();
+const PIC_FANS = Number(Deno.env.get('RADIO_PIC_FANS') || 1000);
+const PIC_RE = /^https:\/\/[a-z0-9.-]+\.dzcdn\.net\/images\/artist\/[0-9a-f]{20,}\/\d+x\d+-[^\/\s"'<>]+\.jpg$/i; // (la foto «vuota» di Deezer non ha il codice)
+function picNames(artist: string): string[] {
+  const full = String(artist || '').replace(/\s*[\(\[]?\s*\b(?:feat|ft|featuring|with|con|x|vs)\b\.?\s.*$/i, '').replace(/[\)\]]+$/, '').trim();
+  const out = full ? [full] : [];
+  const first = full.split(/\s*(?:,|;|\/|&|\+|\band\b|\be\b|\by\b|\bet\b|\bund\b)\s*/i)[0].trim();
+  if (first && first !== full && fold(first).replace(/\s/g, '').length >= 5) out.push(first);
+  return out;
+}
+async function searchPic(name: string): Promise<Pic | null> {
+  const base = Deno.env.get('RADIO_DEEZER_BASE') || 'https://api.deezer.com'; // (l'altro indirizzo solo per le prove)
+  const j = await getJson(`${base}/search/artist?q=${encodeURIComponent(name.slice(0, 80))}&limit=10`);
+  if (j?.error) throw new Error('deezer: ' + String(j.error.message || j.error.type || 'errore'));
+  const want = fold(name);
+  let best: { name: string; pic: string; fans: number } | null = null;
+  for (const x of (Array.isArray(j?.data) ? j.data : [])) {
+    const n = String(x?.name || ''), pic = String(x?.picture_big || ''), fans = Number(x?.nb_fan) || 0;
+    if (!want || fold(n) !== want || fans < PIC_FANS || !PIC_RE.test(pic)) continue;
+    if (!best || fans > best.fans) best = { name: n, pic, fans };
+  }
+  return best ? { pic: best.pic, size: 500, name: best.name.slice(0, 100) } : null;
+}
+async function findArtistPic(artist: string, song: string, station: string): Promise<Pic | null> {
+  if (!artist || notMusic(artist, song, station)) return null;
+  const names = picNames(artist);
+  if (!names.length) return null;
+  const key = fold(names[0]);
+  if (key.length < 2) return null;
+  const hit = picCache.get(key);
+  if (hit && Date.now() - hit.t < hit.ttl) return hit.v;
+  let v: Pic | null = null, failed = false;
+  for (const n of names) {
+    try { v = await searchPic(n); } catch (_) { failed = true; }
+    if (v) break;
+  }
+  // trovata: una settimana; non c'è: 12 ore; Deezer non rispondeva: si riprova fra 10 minuti
+  picCache.set(key, { v, t: Date.now(), ttl: v ? 7 * 86400e3 : failed ? 600e3 : 12 * 3600e3 });
+  trimMap(picCache, 4000);
+  return v;
+}
+function withPic(d: Now, p: Pic | null): Now {
+  if (!p) return d;
+  const x: Now = { ...d, artistPic: p.pic, artistPicSize: p.size };
+  if (flatCase(d.artist) && p.name && fold(p.name) === fold(d.artist)) x.artist = p.name; // («VASCO ROSSI»: come lo scrive Deezer; «MAHMOOD & BLANCO» resta com'è)
+  return x;
 }
 
 // ---------- il logo della radio (solo immagini vere, al massimo 1 MB) ----------
@@ -975,10 +1034,11 @@ async function runLive(id: string, st: Station, signal: AbortSignal, send: (o: R
       // la copertina: se arriva entro 1,5 secondi insieme alla canzone; se no prima la canzone e poi la copertina
       let sent = false;
       const quick = setTimeout(() => { sent = true; emit(data); }, 1500);
-      findArt(data.artist, data.song, st.cc, station).catch(() => null).then((a) => {
+      findArt(data.artist, data.song, st.cc, station).catch(() => null).then(async (a) => {
+        const p = a ? null : await findArtistPic(data.artist, data.song, station).catch(() => null); // v297: la foto di chi canta
         clearTimeout(quick);
-        const d2 = withArt(data, a);
-        if (!sent || a) emit(d2);
+        const d2 = a ? withArt(data, a) : withPic(data, p);
+        if (!sent || a || p) emit(d2);
         if (my === gen) nowCache.set(id, { data: d2, t: Date.now() });
       });
     };
@@ -1357,6 +1417,9 @@ Deno.serve(async (req: Request) => {
         if (a.album) data.album = a.album;
         if (a.artist) data.artist = a.artist;
         if (a.song) data.song = a.song;
+      } else { // v297: la foto di chi canta
+        const p = await findArtistPic(data.artist, data.song, data.station || st.name).catch(() => null);
+        if (p) Object.assign(data, withPic(data, p));
       }
     }
     nowCache.set(id, { data, t: Date.now() });
