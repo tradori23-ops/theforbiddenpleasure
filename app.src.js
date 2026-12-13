@@ -1505,6 +1505,21 @@ Object.assign(STR.bn, {"ig.aria": "LUX COMICS-এর প্রোফাইল", 
 Object.assign(STR.ar, {"ig.aria": "الملف الشخصي لـ LUX COMICS", "ig.works": "عملًا", "ig.work1": "عمل", "ig.followers": "متابعًا", "ig.follower1": "متابع", "ig.members": "عضوًا", "ig.member1": "عضو", "ig.message": "رسالة", "ig.myProfile": "ملفك الشخصي", "ig.openProfile": "افتح ملف {name}", "ig.verified": "ملف موثّق", "ig.bio": "قصص مصوّرة أصلية ومانغا وروايات مصوّرة لجمهور بالغ. ومعها الراديو وLuxtify ومجتمع يقرأ معًا.", "ig.highlights": "أقسام الموقع", "ig.hl.radio": "الراديو", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "الفهرس", "ig.hl.blog": "المدونة", "ig.hl.community": "المجتمع", "ig.hl.news": "الجديد", "ig.followed": "أنت الآن تتابع LUX COMICS.", "ig.unfollowed": "لم تعد تتابع LUX COMICS.", "ig.boom": "بوم!", "cm.title": "التعليقات", "cm.login": "سجّل الدخول للتعليق", "cm.like": "إعجاب", "cm.unlike": "إزالة ♥", "cm.reply": "رد", "cm.delete": "حذف", "cm.report": "إبلاغ", "cm.during": "♪ {song}", "cm.cancelReply": "إلغاء الرد", "cm.write": "اكتب تعليقًا", "cm.placeholder": "اكتب تعليقًا…", "cm.tip": "بكتابة @الاسم تهديه لشخص ما: يصله تنبيه.", "cm.send": "إرسال", "cm.replyTo": "رد على {name}", "cm.replyPh": "رد على {name}…", "cm.withSong": "♪ مع الأغنية: {song}", "cm.more": "تعليقات أخرى", "cm.empty": "لا تعليقات بعد: اكتب أول تعليق!", "cm.emptyOut": "لا تعليقات بعد.", "cm.showName": "أظهر اسمي عندما أستمع", "cm.showNameHint": "تظهر في أخبار الراديو باسمك بدل «شخص ما».", "cm.showNameOn": "الآن تُظهر أخبار الراديو اسمك عندما تستمع.", "cm.showNameOff": "ستقول أخبار الراديو «شخص ما».", "cm.errWords": "يحتوي التعليق على كلمات غير مسموح بها هنا.", "cm.errFast": "كتبت تعليقات كثيرة في وقت قصير: انتظر دقيقة.", "cm.delConfirm": "حذف هذا التعليق؟", "cm.deleted": "حُذف التعليق.", "cm.count1": "تعليق واحد", "cm.countN": "التعليقات: {n}", "rev.title": "من الراديو", "rev.listen": "{name} يستمع إلى {radio}", "rev.comment": "علّق {name} على {radio}", "rev.more": "و{n} أخرى", "rev.goListen": "استمع", "rev.goRead": "اقرأ", "rev.toasts": "تنبيهات على الشاشة", "rev.none": "لا أخبار من الراديو بعد.", "rev.login": "سجّل الدخول لتصلك أيضًا تنبيهات خاصة بك: الردود و♥ والإهداءات.", "notif.radioReply": "ردّ على تعليقك في {name}", "notif.radioLike": "أعجب بتعليقك في {name}", "notif.mentionRadio": "أشار إليك في تعليقات {name}", "mod.typeRadio": "تعليق على إذاعة"});
 Object.assign(STR.pnb, {"ig.aria": "LUX COMICS دی پروفائل", "ig.works": "کم", "ig.work1": "کم", "ig.followers": "فالوور", "ig.follower1": "فالوور", "ig.members": "ممبر", "ig.member1": "ممبر", "ig.message": "سنیہا", "ig.myProfile": "تہاڈی پروفائل", "ig.openProfile": "{name} دی پروفائل کھولو", "ig.verified": "تصدیق شدہ پروفائل", "ig.bio": "بالغ پڑھن والیاں لئی اصلی کامکس، مانگا تے گرافک ناول۔ نال ریڈیو، Luxtify تے رل کے پڑھن والی کمیونٹی۔", "ig.highlights": "سائٹ دے حصے", "ig.hl.radio": "ریڈیو", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "ذخیرہ", "ig.hl.blog": "بلاگ", "ig.hl.community": "کمیونٹی", "ig.hl.news": "نواں کی اے", "ig.followed": "ہن تسیں LUX COMICS نوں فالو کردے او۔", "ig.unfollowed": "ہن تسیں LUX COMICS نوں فالو نہیں کردے۔", "ig.boom": "دھم!", "cm.title": "تبصرے", "cm.login": "تبصرہ کرن لئی لاگ ان کرو", "cm.like": "پسند", "cm.unlike": "♥ ہٹاؤ", "cm.reply": "جواب", "cm.delete": "مٹاؤ", "cm.report": "رپورٹ", "cm.during": "♪ {song}", "cm.cancelReply": "جواب رد کرو", "cm.write": "تبصرہ لکھو", "cm.placeholder": "تبصرہ لکھو…", "cm.tip": "@ناں نال کسے نوں دیو: اوہناں نوں اطلاع ملے گی۔", "cm.send": "گھلو", "cm.replyTo": "{name} نوں جواب", "cm.replyPh": "{name} نوں جواب دیو…", "cm.withSong": "♪ گانے نال: {song}", "cm.more": "ہور تبصرے", "cm.empty": "ہلے کوئی تبصرہ نہیں: پہلا تسیں لکھو!", "cm.emptyOut": "ہلے کوئی تبصرہ نہیں۔", "cm.showName": "جدوں سنداں، میرا ناں وکھاؤ", "cm.showNameHint": "ریڈیو دیاں خبراں وچ “کوئی” دی تھاں تہاڈا ناں آوے گا۔", "cm.showNameOn": "ہن سنن ویلے ریڈیو دیاں خبراں وچ تہاڈا ناں آوے گا۔", "cm.showNameOff": "ریڈیو دیاں خبراں “کوئی” آکھن گیاں۔", "cm.errWords": "تبصرے وچ اوہ لفظ نیں جو ایتھے نہیں لکھے جا سکدے۔", "cm.errFast": "تسیں تھوڑے ویلے وچ بہت تبصرے لکھے: اک منٹ رکو۔", "cm.delConfirm": "ایہ تبصرہ مٹانا اے؟", "cm.deleted": "تبصرہ مٹ گیا۔", "cm.count1": "1 تبصرہ", "cm.countN": "{n} تبصرے", "rev.title": "ریڈیو توں", "rev.listen": "{name} {radio} سن رہے نیں", "rev.comment": "{name} نے {radio} تے تبصرہ کیتا", "rev.more": "تے {n} ہور", "rev.goListen": "سنو", "rev.goRead": "پڑھو", "rev.toasts": "سکرین تے اطلاع", "rev.none": "ہلے ریڈیو توں کوئی خبر نہیں۔", "rev.login": "لاگ ان کرو تے صرف تہاڈے لئی اطلاعاں وی لوو: جواب، ♥ تے تحفے۔", "notif.radioReply": "نے {name} تے تہاڈے تبصرے دا جواب دتا", "notif.radioLike": "نے {name} تے تہاڈے تبصرے نوں ♥ دتا", "notif.mentionRadio": "نے {name} دے تبصریاں وچ تہاڈا ذکر کیتا", "mod.typeRadio": "ریڈیو تے تبصرہ"});
 Object.assign(STR.ro, {"ig.aria": "Profilul LUX COMICS", "ig.works": "opere", "ig.work1": "operă", "ig.followers": "urmăritori", "ig.follower1": "urmăritor", "ig.members": "membri", "ig.member1": "membru", "ig.message": "Mesaj", "ig.myProfile": "Profilul tău", "ig.openProfile": "Deschide profilul lui {name}", "ig.verified": "Profil verificat", "ig.bio": "Benzi desenate originale, manga și romane grafice pentru un public adult. Plus Radioul, Luxtify și o comunitate care citește împreună.", "ig.highlights": "Secțiunile site-ului", "ig.hl.radio": "Radio", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Fișier", "ig.hl.blog": "Blog", "ig.hl.community": "Comunitate", "ig.hl.news": "Noutăți", "ig.followed": "Acum urmărești LUX COMICS.", "ig.unfollowed": "Nu mai urmărești LUX COMICS.", "ig.boom": "BUM!", "cm.title": "Comentarii", "cm.login": "Conectează-te ca să comentezi", "cm.like": "Îmi place", "cm.unlike": "Scoate ♥", "cm.reply": "Răspunde", "cm.delete": "Șterge", "cm.report": "Raportează", "cm.during": "♪ {song}", "cm.cancelReply": "Anulează răspunsul", "cm.write": "Scrie un comentariu", "cm.placeholder": "Scrie un comentariu…", "cm.tip": "Cu @nume îl dedici cuiva: primește o notificare.", "cm.send": "Trimite", "cm.replyTo": "Răspuns pentru {name}", "cm.replyPh": "Răspunde-i lui {name}…", "cm.withSong": "♪ cu melodia: {song}", "cm.more": "Mai multe comentarii", "cm.empty": "Niciun comentariu încă: scrie-l tu pe primul!", "cm.emptyOut": "Niciun comentariu încă.", "cm.showName": "Când ascult, arată-mi numele", "cm.showNameHint": "În noutățile Radioului apare numele tău în loc de „Cineva”.", "cm.showNameOn": "Acum noutățile Radioului îți arată numele când asculți.", "cm.showNameOff": "Noutățile Radioului vor spune „Cineva”.", "cm.errWords": "Comentariul conține cuvinte care nu sunt permise aici.", "cm.errFast": "Ai scris multe comentarii în scurt timp: așteaptă un minut.", "cm.delConfirm": "Ștergi acest comentariu?", "cm.deleted": "Comentariu șters.", "cm.count1": "1 comentariu", "cm.countN": "{n} comentarii", "rev.title": "De la Radio", "rev.listen": "{name} ascultă {radio}", "rev.comment": "{name} a comentat la {radio}", "rev.more": "și încă {n}", "rev.goListen": "Ascultă", "rev.goRead": "Citește", "rev.toasts": "Alerte pe ecran", "rev.none": "Deocamdată nicio noutate de la Radio.", "rev.login": "Conectează-te ca să primești și alerte doar pentru tine: răspunsuri, ♥ și dedicații.", "notif.radioReply": "a răspuns la comentariul tău de la {name}", "notif.radioLike": "ți-a dat ♥ la comentariul de la {name}", "notif.mentionRadio": "te-a menționat în comentariile de la {name}", "mod.typeRadio": "Comentariu la un post de radio"});
+// v303: l'altoparlante del portone
+Object.assign(STR.it, {"lxcover.sound": "Suoni del portone"});
+Object.assign(STR.en, {"lxcover.sound": "Door sounds"});
+Object.assign(STR.es, {"lxcover.sound": "Sonidos del portón"});
+Object.assign(STR.fr, {"lxcover.sound": "Sons du portail"});
+Object.assign(STR.de, {"lxcover.sound": "Geräusche des Tors"});
+Object.assign(STR.pt, {"lxcover.sound": "Sons do portão"});
+Object.assign(STR.ru, {"lxcover.sound": "Звуки ворот"});
+Object.assign(STR.zh, {"lxcover.sound": "大门的声音"});
+Object.assign(STR.ja, {"lxcover.sound": "扉の音"});
+Object.assign(STR.hi, {"lxcover.sound": "दरवाज़े की आवाज़ें"});
+Object.assign(STR.bn, {"lxcover.sound": "দরজার শব্দ"});
+Object.assign(STR.ar, {"lxcover.sound": "أصوات البوابة"});
+Object.assign(STR.pnb, {"lxcover.sound": "دروازے دیاں آوازاں"});
+Object.assign(STR.ro, {"lxcover.sound": "Sunetele porții"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1800,8 +1815,9 @@ function luxDoorPortalSrc(k){
   return hd ? 'gotico-portale2-hd.webp' : 'gotico-portale2.webp'; // (v296: il rosone senza i sei anelli)
 }
 function luxDoorFiles(mode, k){
-  var f = [luxDoorPortalSrc(k), 'gotico-anta.webp', 'gotico-anello.webp', 'gotico-muro.webp', 'gotico-sala.webp'];
-  if(mode === 'wide') f.push('gotico-finestra.webp');
+  // v303: il castello diroccato (il muro di pietra, la cima rotta, il muretto davanti, l'edera, l'erba; le finestre medievali)
+  var f = [luxDoorPortalSrc(k), 'gotico-anta.webp', 'gotico-anello.webp', 'gotico-rovina.webp', 'gotico-cresta.webp', 'gotico-edera.webp', 'gotico-erba.webp', 'gotico-sala.webp'];
+  f.push(mode === 'wide' ? 'gotico-finestra2.webp' : 'gotico-rotto.webp');
   return f;
 }
 // telefoni con poca memoria, rete lenta o risparmio dati: la copertina resta più tranquilla
@@ -1842,6 +1858,7 @@ function luxCoverPrefetch(){
   setTimeout(function(){
     var m = luxCoverMode();
     luxDoorFiles(m, luxDoorScale(m, window.innerWidth, window.innerHeight, 300)).forEach(function(s){ new Image().src = s; });
+    luxDoorSoundFetch(); // v303: anche i suoni (così, uscendo dall'account, il portone si richiude col suo colpo)
   }, 6000);
 }
 
@@ -1889,6 +1906,127 @@ function luxDoorKnock(el){
   clearTimeout(el._knockT);
   el._knockT = setTimeout(function(){ el.classList.remove('lxd-knocking'); }, 600);
   try { if(navigator.vibrate) navigator.vibrate([14, 80, 14]); } catch(e){}
+  luxDoorSound('bussa', .8); // v303: i due colpi dell'anello (nel file a 0,19 s e a 0,36 s, come l'animazione)
+}
+
+/* ---- v303: i suoni del portone (Web Audio) ----
+   Quattro file piccoli: si scaricano quando appare il portone (non con la rete lenta né col risparmio dati) e si
+   preparano al primo tocco (i telefoni fanno suonare una pagina solo dopo che la si è toccata). Suonano solo per
+   quello che fa chi visita: bussare, spingere, aprire, richiudere (mai da soli). L'altoparlante in alto li spegne e li
+   riaccende; la scelta resta su questo telefono o computer. Su iPhone, col silenzioso, tacciono.
+   I suoni: registrazioni di porte, cardini e colpi su legno e ferro dei pacchetti «RPG Audio» e «Impact Sounds» di
+   Kenney (kenney.nl, licenza CC0: pubblico dominio), rallentate e con l'eco di una sala (tools/v303/sound_gen2.py). */
+var LUX_DOOR_SOUNDS = { apre: 'gotico-apre.mp3', chiude: 'gotico-chiude.mp3', bussa: 'gotico-bussa.mp3', tonfo: 'gotico-tonfo.mp3' };
+var luxDoorSnd = { ctx: null, master: null, raw: {}, buf: {}, wait: {}, fetched: false };
+function luxDoorSoundAvail(){
+  if(!(window.AudioContext || window.webkitAudioContext) || window.LUX_NET === 'slow') return false;
+  try { if(navigator.connection && navigator.connection.saveData) return false; } catch(e){}
+  return true;
+}
+function luxDoorSoundOn(){ try { return localStorage.getItem('lux_door_sound') !== '0'; } catch(e){ return true; } }
+function luxDoorSoundFetch(){
+  if(luxDoorSnd.fetched || !luxDoorSoundAvail() || !luxDoorSoundOn()) return;
+  luxDoorSnd.fetched = true;
+  Object.keys(LUX_DOOR_SOUNDS).forEach(function(n){
+    if(luxDoorSnd.raw[n]) return; // (già scaricato: per esempio, al secondo tentativo dopo un errore di rete)
+    var src = LUX_DOOR_SOUNDS[n], p;
+    if(src.indexOf('data:') === 0){ // (nell'anteprima il suono è già dentro la pagina)
+      p = new Promise(function(res){
+        var b = atob(src.slice(src.indexOf(',') + 1)), a = new Uint8Array(b.length);
+        for(var i = 0; i < b.length; i++) a[i] = b.charCodeAt(i);
+        res(a.buffer);
+      });
+    } else p = fetch(src).then(function(r){ if(!r.ok) throw new Error('suono ' + r.status); return r.arrayBuffer(); });
+    p.then(function(ab){ if(ab && ab.byteLength){ luxDoorSnd.raw[n] = ab; luxDoorSoundDecode(n); } }).catch(function(){ luxDoorSnd.fetched = false; });
+  });
+}
+// il file diventa suono (una volta sola; chi lo aspetta viene chiamato appena è pronto)
+function luxDoorSoundDecode(n, then){
+  var S = luxDoorSnd;
+  if(S.buf[n]){ if(then) then(S.buf[n]); return; }
+  if(!S.ctx || !S.raw[n]) return;
+  if(S.wait[n]){ if(then) S.wait[n].push(then); return; }
+  S.wait[n] = then ? [then] : [];
+  var ok = function(b){ if(S.buf[n]) return; S.buf[n] = b; var w = S.wait[n] || []; S.wait[n] = null; w.forEach(function(f){ try { f(b); } catch(e){} }); };
+  var ko = function(){ S.wait[n] = null; };
+  try { var pr = S.ctx.decodeAudioData(S.raw[n].slice(0), ok, ko); if(pr && pr.catch) pr.catch(ko); } catch(e){ ko(); } // (Safari vecchio: solo con le funzioni)
+}
+// al primo tocco (e ai successivi, finché il telefono non lo permette): l'audio si accende
+function luxDoorSoundUnlock(){
+  var S = luxDoorSnd, AC = window.AudioContext || window.webkitAudioContext;
+  if(!AC || !luxDoorSoundOn() || !luxDoorSoundAvail()) return;
+  try {
+    if(!S.ctx){
+      S.ctx = new AC();
+      S.master = S.ctx.createGain(); S.master.gain.value = .8; S.master.connect(S.ctx.destination);
+    }
+    if(S.ctx.state !== 'running'){
+      var s = S.ctx.createBufferSource(); s.buffer = S.ctx.createBuffer(1, 1, 22050); s.connect(S.ctx.destination); s.start(0); // (iPhone: un suono muto dentro il tocco)
+      var pr = S.ctx.resume ? S.ctx.resume() : null; // (Safari vecchio: niente promessa)
+      if(pr && pr.catch) pr.catch(function(){});
+    }
+  } catch(e){ return; }
+  luxDoorSoundFetch();
+  Object.keys(S.raw).forEach(function(n){ luxDoorSoundDecode(n); });
+}
+// suona un file: volume (0–1), fra quanti secondi, da che punto del file; se non è pronto in tempo, niente
+function luxDoorSound(name, gain, delay, offset){
+  var S = luxDoorSnd;
+  if(!S.ctx || !luxDoorSoundOn() || document.visibilityState === 'hidden') return null;
+  var h = { src: null, g: null, stopped: false }, asked = performance.now();
+  delay = delay || 0;
+  var go = function(b){
+    if(h.stopped || !S.ctx) return;
+    var late = (performance.now() - asked) / 1000;
+    if(late > delay + .3 || (offset || 0) >= b.duration) return; // (meglio il silenzio che un colpo fuori tempo)
+    try {
+      var src = S.ctx.createBufferSource(), g = S.ctx.createGain();
+      src.buffer = b; g.gain.value = gain == null ? .7 : gain;
+      src.connect(g); g.connect(S.master);
+      src.onended = function(){ try { g.disconnect(); } catch(e){} };
+      src.start(S.ctx.currentTime + Math.max(0, delay - late), offset || 0);
+      h.src = src; h.g = g;
+    } catch(e){}
+  };
+  if(S.buf[name]) go(S.buf[name]); else luxDoorSoundDecode(name, go);
+  return h;
+}
+// dentro il sito, finiti i suoni, l'audio si mette a riposo (non consuma batteria); si risveglia col portone
+function luxDoorSoundRest(){
+  clearTimeout(luxDoorSnd.restT);
+  luxDoorSnd.restT = setTimeout(function(){
+    var c = luxDoorSnd.ctx;
+    if(luxCoverEl || !c || c.state !== 'running' || !c.suspend) return;
+    try { var pr = c.suspend(); if(pr && pr.catch) pr.catch(function(){}); } catch(e){}
+  }, 3500);
+}
+function luxDoorSoundStop(h, ms){
+  if(!h) return;
+  h.stopped = true;
+  var S = luxDoorSnd;
+  if(!h.src || !S.ctx) return;
+  try {
+    var now = S.ctx.currentTime, end = now + (ms || 120) / 1000;
+    h.g.gain.cancelScheduledValues(now); h.g.gain.setValueAtTime(h.g.gain.value, now); h.g.gain.linearRampToValueAtTime(0, end);
+    h.src.stop(end + .02);
+  } catch(e){}
+}
+// l'altoparlante in alto: spegne e riaccende i suoni (acceso: un colpo piano, per sentire che c'è)
+function luxDoorSoundToggle(el){
+  var on = !luxDoorSoundOn();
+  try { localStorage.setItem('lux_door_sound', on ? '1' : '0'); } catch(e){}
+  if(on){ luxDoorSoundUnlock(); luxDoorSound('tonfo', .3); }
+  luxDoorSoundSync(el);
+}
+function luxDoorSoundSync(el){
+  var b = el && el.querySelector('.lxd-snd');
+  if(!b) return;
+  var on = luxDoorSoundOn();
+  b.hidden = !luxDoorSoundAvail();
+  b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  b.classList.toggle('off', !on);
+  b.setAttribute('aria-label', t('lxcover.sound'));
+  b.title = t('lxcover.sound');
 }
 
 function luxCoverBuild(){
@@ -1911,14 +2049,44 @@ function luxCoverBuild(){
     motes += '<i style="--mx:' + (lx + (Math.random() - .5) * 170).toFixed(0) + ';--my:' + (1060 + Math.random() * 300).toFixed(0) + ';--dx:' + ((Math.random() - .5) * 40).toFixed(0) +
       'px;--t:' + (5 + Math.random() * 5).toFixed(1) + 's;--d:-' + (Math.random() * 9).toFixed(1) + 's"></i>';
   }
+  // v303: il cielo (le stelle in tre gruppi che brillano a turno, in unità del disegno: si spostano col portale), le
+  // candele che fluttuano (x e y della cima della candela, altezza, fiamma: '' calda, 'v' viola, 'g' verde; 'w' solo sugli
+  // schermi larghi con le colonne ai lati), le lucciole (dove stanno e il giro che fanno)
+  var wide = mode === 'wide', lite = luxCoverLite();
+  var starSet = function(n){
+    var s = [];
+    for(var i = 0; i < n; i++){
+      var x = wide ? -1900 + Math.random() * 4800 : -120 + Math.random() * 1240, y = -340 + Math.random() * 850, big = Math.random() < .18;
+      s.push('calc(var(--k) * ' + x.toFixed(0) + 'px) calc(var(--k) * ' + y.toFixed(0) + 'px) ' + (big ? '1.5px .5px' : '1px 0') + ' rgba(255,246,222,' + (.45 + Math.random() * .5).toFixed(2) + ')');
+    }
+    return s.join(',');
+  };
+  var sky = '<div class="lxd-sky">' + ['a', 'b', 'c'].map(function(c){ return '<i class="lxd-stars ' + c + '" style="box-shadow:' + starSet(wide ? 24 : 10) + '"></i>'; }).join('') + (wide ? '<i class="lxd-moon"></i>' : '') + '</div>';
+  var CANDLES = [[212, 330, 80, ''], [792, 300, 95, 'v'], [52, 700, 70, ''], [948, 650, 85, 'g']];
+  if(wide) CANDLES = CANDLES.concat([[-150, 470, 90, '', 'w'], [-770, 420, 70, 'v', 'w'], [-330, 330, 60, '', 'w'], [-110, 1170, 75, 'g', 'w'],
+    [1150, 480, 85, '', 'w'], [1770, 400, 75, '', 'w'], [1330, 320, 60, 'v', 'w'], [1110, 1190, 70, '', 'w']]);
+  var candles = CANDLES.map(function(c){
+    return '<i class="lxd-cd' + (c[3] ? ' ' + c[3] : '') + (c[4] ? ' w' : '') + '" style="--cx:' + c[0] + ';--cy:' + c[1] + ';--ch:' + c[2] + ';--fd:' + (5.5 + Math.random() * 3).toFixed(1) + 's;--fdl:-' +
+      (Math.random() * 6).toFixed(1) + 's;--ff:' + (.8 + Math.random() * .7).toFixed(2) + 's;--rot:' + ((Math.random() - .5) * 7).toFixed(1) + 'deg"></i>';
+  }).join('');
+  var flies = '', nf = lite ? 0 : (wide ? 18 : 12);
+  for(var f = 0; f < nf; f++){
+    var low = wide || f % 3 !== 2; // sul telefono un terzo sale lungo i lati, fra l'edera
+    var fx = wide ? -900 + Math.random() * 2800 : (low ? -30 + Math.random() * 1060 : (f % 2 ? -60 + Math.random() * 120 : 940 + Math.random() * 120));
+    var fy = low ? (wide ? 1240 : 1180) + Math.random() * (wide ? 430 : 700) : 450 + Math.random() * 600;
+    flies += '<i style="--fx:' + fx.toFixed(0) + ';--fy:' + fy.toFixed(0) + ';--a:' + ((Math.random() - .5) * 150).toFixed(0) + ';--b:' + (-30 - Math.random() * 100).toFixed(0) +
+      ';--c:' + ((Math.random() - .5) * 150).toFixed(0) + ';--e:' + (-Math.random() * 70).toFixed(0) + ';--t:' + (7 + Math.random() * 6).toFixed(1) + 's;--d:-' + (Math.random() * 10).toFixed(1) +
+      's;--bt:' + (1.8 + Math.random() * 2.4).toFixed(1) + 's"></i>';
+  }
   var leaf = function(side){
     return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="gotico-anta.webp" alt="" decoding="async"><img class="lxd-ring" src="gotico-anello.webp" alt="" decoding="async"></div><i class="lxd-dim"></i></div>';
   };
   el.innerHTML =
     '<i class="lxd-probe" aria-hidden="true"></i>' +
     '<div class="lxd-scene" aria-hidden="true">' +
-      '<div class="lxd-wall"></div><div class="lxd-ground"></div>' +
-      (mode === 'wide' ? '<img class="lxd-win l" src="gotico-finestra.webp" alt="" loading="lazy" decoding="async"><img class="lxd-win r" src="gotico-finestra.webp" alt="" loading="lazy" decoding="async">' : '') +
+      sky + '<div class="lxd-wall"></div><div class="lxd-ground"></div>' + // v303: il cielo, il muro diroccato
+      (wide ? '<img class="lxd-win l" src="gotico-finestra2.webp" alt="" loading="lazy" decoding="async"><i class="lxd-winglow l"></i>' +
+        '<img class="lxd-win r" src="gotico-finestra2.webp" alt="" loading="lazy" decoding="async"><i class="lxd-winglow r"></i>' : '') +
       '<div class="lxd-portal">' +
         '<img class="lxd-room" src="gotico-sala.webp" alt="" decoding="async">' +
         '<div class="lxd-doors">' + leaf('l') + leaf('r') + '</div>' +
@@ -1926,6 +2094,11 @@ function luxCoverBuild(){
         '<img class="lxd-stone" alt="">' +
       '</div>' +
       '<i class="lxd-lamp l"></i><i class="lxd-lamp r"></i><i class="lxd-flood"></i>' +
+      '<img class="lxd-ivy a" src="gotico-edera.webp" alt="" decoding="async"><img class="lxd-ivy b" src="gotico-edera.webp" alt="" decoding="async">' + // v303: l'edera,
+      '<i class="lxd-grass l"></i><i class="lxd-grass r"></i>' + // l'erba alla base,
+      (wide ? '' : '<i class="lxd-front"></i><i class="lxd-frontgrass"></i>') + // sul telefono il muretto rotto davanti,
+      '<div class="lxd-candles">' + candles + '</div>' + // le candele che fluttuano,
+      '<div class="lxd-flies">' + flies + '</div>' + // le lucciole
       '<div class="lxd-motes">' + motes + '</div>' +
       '<i class="lxd-shade"></i>' +
     '</div>' +
@@ -1934,7 +2107,11 @@ function luxCoverBuild(){
     '<div class="lxc-seal-label lxd-knock-label" aria-hidden="true"></div>' +
     '<div class="lxd-top">' +
       '<div class="lxc-issue lxd-plaque"><span class="lxc-issue-n"></span><span class="lxc-issue-m"></span></div>' +
-      '<label class="lxc-lang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg><span class="lxc-lang-code"></span><select id="luxCoverLang"></select></label>' +
+      '<div class="lxd-tools">' + // v303: l'altoparlante (i suoni del portone) e la lingua
+        '<button type="button" class="lxd-snd" data-lxc="sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.6L12.5 5.5v13L7.6 14.5H4z"/>' +
+          '<path class="lxd-snd-on" d="M15.6 9.2a4 4 0 0 1 0 5.6M18.3 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="lxd-snd-off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>' +
+        '<label class="lxc-lang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg><span class="lxc-lang-code"></span><select id="luxCoverLang"></select></label>' +
+      '</div>' +
     '</div>' +
     '<div class="lxd-ui">' +
       '<div class="lxd-col lxd-col-a">' +
@@ -1965,6 +2142,8 @@ function luxCoverBuild(){
     else setLang(sel.value);
   });
 
+  // v303: i suoni del portone si accendono al primo tocco (o tasto) sul portone
+  ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click'].forEach(function(n){ el.addEventListener(n, luxDoorSoundUnlock, { capture: true, passive: true }); });
   el.addEventListener('click', function(e){
     var dot = e.target.closest ? e.target.closest('[data-dot]') : null;
     if(dot && el === luxCoverEl && !el._opening){ luxCoverChGo(el, +dot.getAttribute('data-dot')); return; } // v241: un puntino
@@ -1972,6 +2151,7 @@ function luxCoverBuild(){
     if(!b || el !== luxCoverEl || el._opening) return;
     var act = b.getAttribute('data-lxc');
     if(act === 'luxtify'){ try { sessionStorage.setItem('lux_cover_ok', '1'); } catch(err){} return; } // il link porta a Luxtify
+    if(act === 'sound'){ luxDoorSoundToggle(el); return; } // v303: l'altoparlante
     var go = function(){
       // v242: con l'account si rientra toccando il proprio profilo (o bussando); oppure si cambia account o si esce
       if(el._profile && (act === 'me' || act === 'seal')){ luxCoverOpen(false, false); return; }
@@ -2043,14 +2223,18 @@ function luxCoverBuild(){
     el.classList.remove('lxd-dragging');
     var dt = Math.max(1, d.lt - d.pt), v = Math.hypot(d.lx - d.px, d.ly - d.py) / dt; // punti al millisecondo
     var moved = Math.abs(d.lx - d.x0) + Math.abs(d.ly - d.y0);
+    // v303: ricadendo, il cigolio si ferma e il portone batte (il colpo all'82% dell'animazione 'thud'), più forte se era più aperto
+    var fall = function(ms){ luxDoorSoundStop(el._creak, 140); el._creak = null; luxDoorSound('tonfo', .22 + .4 * Math.min(1, (el._angle || 0) / 30), ms * .82 / 1000); };
     if(!cancel && (el._angle > LUX_DOOR_OPEN * .38 || (v > .55 && el._angle > 8))){
-      if(el._timeout && !el._profile){ luxDoorTween(el, el._angle, 0, 420, 'thud'); luxCoverWall(el); return; } // v252: da ospite non si entra più: il portone ricade e c'è «Crea account»
+      if(el._timeout && !el._profile){ fall(420); luxDoorTween(el, el._angle, 0, 420, 'thud'); luxCoverWall(el); return; } // v252: da ospite non si entra più: il portone ricade e c'è «Crea account»
       luxCoverOpen(!el._profile, true); return; // (con l'account si entra come sé)
     }
     if(!cancel && moved < 8 && !luxCoverReduced()){
+      luxDoorSound('tonfo', .26, (260 + 760 * .82) / 1000);
       luxDoorTween(el, el._angle, 13, 260, 'out', function(){ luxDoorTween(el, 13, 0, 760, 'thud', function(){ luxDoorPeekLater(el, 9000); }); });
       return;
     }
+    if((el._angle || 0) > 2) fall(460); else { luxDoorSoundStop(el._creak, 140); el._creak = null; }
     luxDoorTween(el, el._angle, 0, 460, 'thud', function(){ luxDoorPeekLater(el, 9000); });
   }
   push.addEventListener('pointerdown', function(e){
@@ -2070,6 +2254,8 @@ function luxCoverBuild(){
     var half = Math.max(40, (el._k || .4) * LUX_DOOR.w * .23); // quanto spingere per aprire del tutto, in punti dello schermo (come nella v294)
     var amt = Math.max(Math.abs(e.clientX - d.x0), (d.y0 - e.clientY) * .7);
     luxDoorAngle(el, d.a0 + amt / half * LUX_DOOR_OPEN * .9);
+    // v303: le ante cominciano a muoversi: i cardini cigolano (il cigolio del file d'apertura, senza il chiavistello)
+    if(!d.creak && el._angle > 3){ d.creak = true; luxDoorSoundStop(el._creak, 60); el._creak = luxDoorSound('apre', .6, 0, .12); el._creakT = performance.now(); }
   });
   push.addEventListener('pointerup', function(e){ if(el._drag && e.pointerId === el._drag.id) pushEnd(e, false); });
   push.addEventListener('pointercancel', function(e){ pushEnd(e, true); });
@@ -2183,6 +2369,7 @@ function luxCoverTexts(){
   lx.setAttribute('aria-label', t('lxcover.luxtify'));
   lx.title = t('lxcover.luxtify');
   q('.lxc-hint').textContent = el._timeout ? '' : t(el._profile ? 'lxcover.dragMe' : 'lxcover.drag'); // (col profilo si entra come sé, non come ospite; finito il tempo, niente)
+  luxDoorSoundSync(el); // v303: l'altoparlante (acceso o spento, nella lingua giusta)
   var sel = q('#luxCoverLang');
   sel.value = currentLang;
   sel.setAttribute('aria-label', t('apptu.lang'));
@@ -2551,6 +2738,10 @@ function luxCoverShow(how){
   luxCoverScrollY = window.pageYOffset || 0;
   var el = luxCoverBuild();
   var closing = how === 'close' && !luxCoverReduced();
+  // v303: i suoni del portone si scaricano; uscendo dall'account (si è appena toccato «Esci») l'audio, se il telefono lo
+  // permette, è già acceso: il portone si richiude col suo colpo
+  setTimeout(luxDoorSoundFetch, closing ? 0 : 1200);
+  if(closing){ try { var ua = navigator.userActivation; if(!ua || ua.hasBeenActive) luxDoorSoundUnlock(); } catch(e){} }
   el.classList.add('lxc-anim', 'lxc-instant');
   el.classList.add(closing ? 'lxd-inside' : 'lxc-enter');
   if(closing) el.classList.add('lxd-closing', 'lxd-zoom');
@@ -2585,6 +2776,7 @@ function luxCoverShow(how){
       // si esce dalla sala (all'indietro, fino al portone) e il portone si richiude, con un colpo
       el.classList.remove('lxd-inside', 'lxd-zoom');
       luxCoverLater(620, function(){
+        luxDoorSound('chiude', .78); // v303: le ante che tornano cigolando e il colpo (nel file a 0,861 s, quando batte l'animazione)
         luxDoorTween(el, LUX_DOOR_OPEN, 0, 1050, 'thud', function(){
           el.classList.add('lxd-thud');
           try { if(navigator.vibrate) navigator.vibrate(20); } catch(e){}
@@ -2615,6 +2807,11 @@ function luxCoverOpen(guest, fromDrag, openItem){
   el.classList.remove('lxc-enter', 'lxc-instant', 'lxd-knocking', 'lxd-closing', 'lxd-inside', 'lxd-dragging');
   el.classList.add('lxc-anim');
   document.documentElement.classList.remove('lux-cover-wait');
+  // v303: il chiavistello, i cardini che cigolano, l'eco della sala. Spinto col dito: se il cigolio è appena partito
+  // continua quello, altrimenti riparte dalla seconda metà (le ante sono già socchiuse)
+  if(!fromDrag) luxDoorSound('apre', .72);
+  else if(!el._creak || performance.now() - (el._creakT || 0) > 650){ luxDoorSoundStop(el._creak, 80); luxDoorSound('apre', .66, 0, .45); }
+  el._creak = null;
   if(luxCoverReduced()){
     luxDoorStop(el);
     el.classList.add('lxc-fade');
@@ -2642,6 +2839,7 @@ function luxCoverFinish(guest, openItem){
   luxCoverSetInert(false);
   if(el && el.parentNode) el.parentNode.removeChild(el);
   luxCoverEl = null;
+  luxDoorSoundRest(); // v303: finiti i suoni, l'audio a riposo
   try { luxThemeColor(); } catch(e){} // v254
   document.documentElement.classList.remove('lux-cover-on', 'lux-cover-wait');
   try { sessionStorage.setItem('lux_cover_ok', '1'); sessionStorage.removeItem('lux_cover_lock'); } catch(e){}

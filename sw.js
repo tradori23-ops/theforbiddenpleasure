@@ -26,9 +26,15 @@
    arriva sempre live da Supabase, quindi resta sempre aggiornato
    indipendentemente da questa cache. */
 
+/* v303: niente file vuoti. Il 13 dicembre 2026 GitHub ha mandato per qualche ora molti file vuoti (anche loader.js):
+   salvati qui, il sito restava rotto (pagina bianca, immagini mancanti) finché non si cancellava la cronologia. Ora un
+   file vuoto non si salva e una copia vuota non si usa; se la pagina o loader.js arrivano vuoti si apre la copia salvata;
+   la memoria cambia nome (lux-comics-v6), così quella di prima, forse con dentro file vuoti, si butta da sola; e se la
+   pagina «anticipata» (navigation preload) non arriva entro 4 secondi, la si chiede di nuovo. */
+
 /* v254: le pagine arrivano prima (navigation preload: la rete parte mentre il service worker si sveglia) e
    le notifiche hanno l'icona nuova dell'app e, su Android, il distintivo del sigillo (sagoma bianca). */
-var CACHE_NAME = 'lux-comics-v5';
+var CACHE_NAME = 'lux-comics-v6'; // v303: prima «lux-comics-v5» (poteva avere dentro file vuoti)
 var CORE_ASSETS = [
   './',
   './index.html'
@@ -40,7 +46,22 @@ var VERSIONED_FILES = ['app.js', 'style.css', 'chrome-top.html', 'chrome-footer.
 
 // si salva solo una risposta buona e "diretta": una risposta arrivata dopo un
 // reindirizzamento, usata poi per aprire una pagina, i browser la rifiutano
-function okToSave(res){ return !!(res && res.ok && !res.redirected); }
+// v303: e piena: un file vuoto (GitHub a volte li ha mandati così) non si salva mai
+function emptyBody(res){ return !!res && res.headers.get('content-length') === '0'; }
+function okToSave(res){ return !!(res && res.ok && res.status === 200 && !res.redirected && !emptyBody(res)); }
+// v303: si salva solo dopo aver visto che non è vuota davvero (non sempre il server dice quanto è lunga)
+function saveIfFull(cache, key, res){
+  if(!okToSave(res)) return Promise.resolve(false);
+  return res.clone().arrayBuffer().then(function(b){
+    if(!b || !b.byteLength) return false;
+    return cache.put(key, res).then(function(){ return true; });
+  }).catch(function(){ return false; });
+}
+function isEmptyResponse(res){
+  if(!res || res.status !== 200) return Promise.resolve(false);
+  if(emptyBody(res)) return Promise.resolve(true);
+  return res.clone().arrayBuffer().then(function(b){ return !b || !b.byteLength; }, function(){ return false; });
+}
 
 // loader.js decide quale versione di tutto il resto caricare. Una sua copia
 // salvata non deve MAI chiedere file che non sono salvati (offline sarebbe una
@@ -54,7 +75,7 @@ function saveLoaderCoherently(cache, key, resp){
       var abs = new URL('./' + f + '?v=' + m[1], self.location).href;
       return cache.match(abs).then(function(hit){
         if(hit) return;
-        return fetch(abs).then(function(r){ if(!okToSave(r)) throw new Error('manca ' + f); return cache.put(abs, r); });
+        return fetch(abs).then(function(r){ return saveIfFull(cache, abs, r).then(function(ok){ if(!ok) throw new Error('manca ' + f); }); }); // (v303: mai vuoto)
       });
     })).then(function(){ return cache.put(key, resp); });
   }).catch(function(){ /* manca qualcosa: resta la copia di prima, che è coerente */ });
@@ -68,7 +89,7 @@ function precacheShell(){
       var abs = new URL(u, self.location).href;
       return cache.match(abs).then(function(hit){
         if(hit) return;
-        return fetch(abs).then(function(res){ if(okToSave(res)) return cache.put(abs, res); }).catch(function(){});
+        return fetch(abs).then(function(res){ return saveIfFull(cache, abs, res); }).catch(function(){}); // (v303)
       });
     })).then(function(){
       return fetch('./loader.js').then(function(r){
@@ -84,7 +105,7 @@ self.addEventListener('install', function(event){
     caches.open(CACHE_NAME).then(function(cache){
       // una per una (non addAll): un file che manca o che arriva reindirizzato non blocca gli altri
       return Promise.all(CORE_ASSETS.map(function(u){
-        return fetch(u).then(function(res){ if(okToSave(res)) return cache.put(u, res); }).catch(function(){});
+        return fetch(u).then(function(res){ return saveIfFull(cache, u, res); }).catch(function(){}); // (v303)
       }));
     }).then(function(){
       // qualche secondo di pausa: la pagina che sta aprendo ha la precedenza sulla banda
@@ -167,13 +188,15 @@ function networkOrSavedCopy(net, key, waitMs, isNav){
       caches.open(CACHE_NAME).then(function(cache){ return cache.match(key); }).then(finish, function(){});
     }, waitMs);
     net.then(function(response){
-      clearTimeout(timer);
       // errore del server (per loader.js: qualunque errore) con una copia salvata → la copia
       var bad = !response || (response.type !== 'opaqueredirect' && !response.ok && (!isNav || response.status >= 500));
-      if(!bad) return finish(response);
+      return (bad ? Promise.resolve(false) : isEmptyResponse(response)).then(function(empty){ // v303: vuota = come un errore
+      clearTimeout(timer);
+      if(!bad && !empty) return finish(response);
       caches.open(CACHE_NAME).then(function(cache){ return cache.match(key); })
         .then(function(hit){ finish(hit || response || new Response('', { status: 504, statusText: 'Offline' })); },
               function(){ finish(response || new Response('', { status: 504, statusText: 'Offline' })); });
+      });
     }, function(){
       clearTimeout(timer);
       caches.open(CACHE_NAME).then(function(cache){
@@ -216,12 +239,13 @@ self.addEventListener('fetch', function(event){
     // le pagine si salvano senza "?..." (chat.html?user=X e chat.html sono la stessa pagina)
     var key = isNav ? url.origin + url.pathname : req.url;
     // v254: la pagina già partita mentre il service worker si svegliava (navigation preload), se c'è
-    var net = (isNav && event.preloadResponse) ? Promise.resolve(event.preloadResponse).then(function(r){ return r || fetch(req); }, function(){ return fetch(req); }) : fetch(req);
+    var net = (isNav && event.preloadResponse) ? Promise.race([Promise.resolve(event.preloadResponse), new Promise(function(res){ setTimeout(function(){ res(null); }, 4000); })]) // (v303: al massimo 4 secondi)
+      .then(function(r){ return r || fetch(req); }, function(){ return fetch(req); }) : fetch(req);
     event.waitUntil(net.then(function(response){
       if(!okToSave(response)) return;
       var copy = response.clone();
       return caches.open(CACHE_NAME).then(function(cache){
-        if(isNav) return cache.put(key, copy);
+        if(isNav) return saveIfFull(cache, key, copy); // (v303: mai una pagina vuota)
         // loader.js: qualche secondo perché la pagina scarichi da sé i file della
         // versione nuova, poi si salva solo se sono tutti al loro posto
         return new Promise(function(res){ setTimeout(res, 5000); }).then(function(){ return saveLoaderCoherently(cache, key, copy); });
@@ -239,14 +263,14 @@ self.addEventListener('fetch', function(event){
   event.respondWith(
     caches.open(CACHE_NAME).then(function(cache){
       return cache.match(req).then(function(cached){
+        if(cached && emptyBody(cached)){ cache.delete(req); cached = undefined; } // (v303: una copia vuota non vale)
         if(cached && versioned) return cached; // immutabile: niente da ricontrollare
         var now = Date.now();
         if(cached && lastRevalidated[req.url] && now - lastRevalidated[req.url] < REVALIDATE_EVERY_MS) return cached;
         lastRevalidated[req.url] = now;
         var network = fetch(req).then(function(response){
           if(okToSave(response)){
-            try { cache.put(req, response.clone()); } catch(e){} // vedi nota sopra
-            if(versioned) dropOlderVersions(cache, url);
+            saveIfFull(cache, req, response.clone()).then(function(ok){ if(ok && versioned) dropOlderVersions(cache, url); }); // (v303: mai un file vuoto)
           }
           return response;
         }).catch(function(){
