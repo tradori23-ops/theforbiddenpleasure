@@ -16675,7 +16675,7 @@ function ensureSmallNoxComicStyle(){
   styleEl.textContent =
     '@keyframes smallnoxDotsMove{from{background-position:0 0;}to{background-position:36px 36px;}}' +
     '.smallnox-comic-bg{position:relative;background-image:radial-gradient(circle,rgba(201,162,77,0.18) 1.6px,transparent 1.7px);' +
-    'background-size:18px 18px;animation:smallnoxDotsMove 7s linear infinite;border-radius:14px;' +
+    'background-size:18px 18px;border-radius:14px;' + // v300: i puntini fermi
     'display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px 14px;align-items:start;width:100%;box-sizing:border-box;}' +
     '.smallnox-comic-span{grid-column:1 / -1;}' +
     '.smallnox-updates-box{position:relative;}';
@@ -20022,16 +20022,23 @@ function luxRadioPill0(){
 function luxRadioPillPos(){
   var pill = document.getElementById('luxRadioPill');
   if(!pill) return;
-  var vh = window.innerHeight, vw = document.documentElement.clientWidth, top = vh;
-  var all = document.body.getElementsByTagName('*');
+  var vh = window.innerHeight, vw = document.documentElement.clientWidth, top = vh, seen = [];
+  // v300: si guarda solo cosa c'è nel fondo dello schermo (prima: ogni elemento della pagina, a ogni comparsa della barretta)
+  var all = [];
+  if(document.elementsFromPoint) [0.5, 0.18, 0.82].forEach(function(fx){ all = all.concat(document.elementsFromPoint(Math.round(vw * fx), vh - 2)); });
+  else all = document.body.getElementsByTagName('*');
   for(var i = 0; i < all.length; i++){
-    var el = all[i];
-    if(el === pill || pill.contains(el)) continue;
-    var cs = getComputedStyle(el);
-    if(cs.position !== 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') continue;
-    var r = el.getBoundingClientRect();
-    if(r.height < 24 || r.width < vw * 0.5 || r.bottom < vh - 4 || r.top < vh * 0.55) continue; // solo le barre fisse in fondo allo schermo
-    if(r.top < top) top = r.top;
+    for(var el = all[i]; el && el !== document.body && el !== document.documentElement; el = el.parentElement){
+      if(seen.indexOf(el) !== -1) break;
+      seen.push(el);
+      if(el === pill || pill.contains(el)) break;
+      var cs = getComputedStyle(el);
+      if(cs.position !== 'fixed') continue;
+      if(cs.display === 'none' || cs.visibility === 'hidden') break;
+      var r = el.getBoundingClientRect();
+      if(!(r.height < 24 || r.width < vw * 0.5 || r.bottom < vh - 4 || r.top < vh * 0.55) && r.top < top) top = r.top; // solo le barre fisse in fondo allo schermo
+      break;
+    }
   }
   pill.style.bottom = Math.max(12, Math.round(vh - top + 10)) + 'px';
 }
@@ -20075,6 +20082,7 @@ function openLuxRadio(){
     '<div class="rd-bar" id="rdBar" hidden></div>';
   document.body.appendChild(ov);
   document.documentElement.classList.add('rd-open');
+  luxFxCover('rd', true); // v300: sotto, la pagina si ferma
   var search = ov.querySelector('#rdSearch');
   search.value = LRV.q;
   ov.addEventListener('click', function(e){
@@ -20153,6 +20161,7 @@ function closeLuxRadio(){
   var ov = document.getElementById('luxRadio');
   if(ov) ov.remove();
   document.documentElement.classList.remove('rd-open');
+  luxFxCover('rd', false); // v300
   luxRadioUi();
   luxRadioRcWatch(); // (v297: restano le schede di Luxtify)
   try { if(LRV.returnFocus && LRV.returnFocus.focus && document.body.contains(LRV.returnFocus)) LRV.returnFocus.focus(); } catch(e){}
@@ -20561,6 +20570,7 @@ function luxRadioHomeCard0(){
         '<p class="rd-admin" hidden></p>' +
       '</div>';
   }
+  luxFxWash(sec.querySelector('.rd-home-bg')); // v300
   luxRadioHomePaint(sec);
   luxRadioHomeWatch(sec);
 }
@@ -21005,7 +21015,8 @@ function luxRadioNpOpen(from){
   luxRadioRtPaint(); luxRadioRtLook(); // v275
   luxFrLoad(true); // v281
   el.classList.add('is-in');
-  el.addEventListener('animationend', function(e){ if(e.target === el && e.animationName === 'rd-np-in') el.classList.remove('is-in'); }); // (aperta: niente più cerchio, anche girando il telefono)
+  el.addEventListener('animationend', function(e){ if(e.target === el && e.animationName === 'rd-np-in') el.classList.remove('is-in'); }); // (aperta)
+  luxFxBurst(p.x, p.y, 150); luxFxCover('np', true); // v300: la stella da fumetto dove si è toccato; sotto, la pagina si ferma
   // «indietro» del telefono chiude la radio, non la pagina (non nei Messaggi e nel Blog, che usano già «indietro»)
   LRN.hist = !document.getElementById('chatSection') && !document.getElementById('blogSection');
   if(LRN.hist) try { history.pushState({ luxRadioNp: 1 }, ''); } catch(e){ LRN.hist = false; }
@@ -21021,6 +21032,7 @@ function luxRadioNpClose(fromPop, how){
   clearTimeout(LRN.reopenT); LRN.reopenT = null; // v284: (una riapertura in attesa non serve più)
   if(!el || LRN.closing) return;
   LRN.closing = true;
+  luxFxCover('np', false); // v300: la pagina sotto torna subito
   clearInterval(LRN.sinceT); LRN.sinceT = null;
   luxRadioRtReport(true); // v284: gli altri dispositivi lo sanno subito (chi comanda questo la chiude anche lui)
   var back = LRN.back;
@@ -21112,6 +21124,7 @@ function luxRadioNpPaint0(){
     var box = el.querySelector('.rd-np-pic');
     box.innerHTML = ext ? luxRadioExtImg(s, ext) : pic ? img : luxRadioLogo(s, 'big');
     el.querySelector('.rd-np-bg').innerHTML = img;
+    luxFxWash(el.querySelector('.rd-np-bg')); // v300: la nebbia di colori senza sfocatura da calcolare
     el.querySelector('.rd-np-vinyl').innerHTML = img;
     el.classList.toggle('has-art', !!art);
     if(!first){ box.classList.remove('is-new'); void box.offsetWidth; box.classList.add('is-new'); } // (una canzone o una radio nuova: la copertina si fa notare)
@@ -21922,7 +21935,7 @@ function luxFrProfiles(ids){
     .catch(function(){});
 }
 // si guardano gli amici solo quando si possono vedere: pagina visibile, con la Radio aperta o nella Home
-function luxFrWanted(){ return !!luxFrUid() && !LF.off && document.visibilityState === 'visible' && !!(document.getElementById('luxRadio') || LRN.el || luxRadioHomeHero()); }
+function luxFrWanted(){ return !!luxFrUid() && !LF.off && document.visibilityState === 'visible' && !!(document.getElementById('luxRadio') || LRN.el || luxRadioHomeHero() || document.getElementById('luxtifyRadioSection')); } // (v300: anche in Luxtify)
 function luxFrTick(){ if(luxFrWanted()) luxFrLoad(false); }
 
 /* ---- come si vedono ---- */
@@ -21996,9 +22009,9 @@ function luxFrPaintHome(){
   luxRadioSetHtml(sec, '<div class="section-head"><div><h2>' + escapeHtml(t('fr.homeTitle')) + '</h2></div></div>' +
     '<div class="fr-card"><div class="fr-list">' + rows.map(luxFrRowHtml).join('') + '</div>' + (LF.share !== true ? luxFrSwitchHtml(t('fr.shareMe')) : '') + '</div>');
 }
-function luxFrPaintAll(){ luxFrPaintRadio(); luxFrPaintNp(); luxFrPaintHome(); }
+function luxFrPaintAll(){ luxFrPaintRadio(); luxFrPaintNp(); luxFrPaintHome(); luxFrPaintLx(); } // (v300: anche in Luxtify)
 // la radio è cambiata (luxRadioUi): si dice agli amici (se è acceso) e si ridisegna
-function luxFrSync(){ luxFrPushSoon(); luxFrPaintHome(); luxFrPaintRadio(); }
+function luxFrSync(){ luxFrPushSoon(); luxFrPaintHome(); luxFrPaintRadio(); luxFrPaintLx(); }
 function luxFrClick(e){
   var b = e.target && e.target.closest ? e.target.closest('[data-fr-play], [data-fr-share]') : null;
   if(!b) return;
@@ -23150,7 +23163,7 @@ function luxCmCountsSoon(){ clearTimeout(LCM.cT); LCM.cT = setTimeout(luxCmCount
 function luxCmCounts(){
   if(LCM.off || !SUPABASE_URL || LCM.cBusy) return;
   var ids = [];
-  Array.prototype.forEach.call(document.querySelectorAll('.rd-row[data-rd-id]'), function(r){
+  Array.prototype.forEach.call(document.querySelectorAll('.rd-row[data-rd-id], .rd-card[data-rd-id]'), function(r){ // (v300: anche le schede)
     var id = luxCmIdOk(r.getAttribute('data-rd-id'));
     if(id && ids.indexOf(id) === -1 && (LCM.counts[id] === undefined || Date.now() - (LCM.cAt[id] || 0) > 120000)) ids.push(id);
   });
@@ -23184,6 +23197,7 @@ function luxCmBadges(){
     var lab = n ? t(n === 1 ? 'cm.count1' : 'cm.countN').replace('{n}', lxnFmt(n)) : '';
     if(b.getAttribute('aria-label') !== lab){ if(lab) b.setAttribute('aria-label', lab); else b.removeAttribute('aria-label'); }
   });
+  luxCmCardBadges(); // v300: anche sulle schede (Luxtify, le tue radio, «Altre radio»)
 }
 // per chi amministra: la segnalazione di un commento a una radio (Community › Moderazione): nascondi (cancella) o banna
 function luxCmModRow(box, rep){
@@ -23454,6 +23468,218 @@ function luxRevInit(){
   });
 }
 
+/* ============ v300: UN SITO PIÙ FLUIDO; LA RADIO E LUXTIFY A FUMETTO ============
+   - le finestre a tutto schermo (la Radio a tutto schermo, il lettore di Luxtify) nascono da dove si è toccato, con una
+     stella da fumetto; sotto, la pagina si ferma e non si disegna (non si vede: inutile farla lavorare)
+   - lo sfondo sfocato: la copertina disegnata in 12×12 e ingrandita fa già da nebbia di colori (niente sfocatura da
+     ricalcolare a ogni immagine, che sui telefoni faceva andare a scatti)
+   - le animazioni che girano sempre (il disco, l'equalizzatore, le candele) si fermano quando escono dallo schermo
+   - il lettore di Luxtify si chiude anche trascinandolo in giù, come la Radio */
+var LUX_TAP = { x: 0, y: 0, t: 0, on: false };
+var LUX_OFF = { io: null };
+var LUX_BURST_PTS = (function(){
+  var p = [];
+  for(var i = 0; i < 28; i++){ var a = Math.PI * i / 14 - Math.PI / 2, d = i % 2 ? 33 : 48; p.push((50 + Math.cos(a) * d).toFixed(1) + ',' + (50 + Math.sin(a) * d).toFixed(1)); }
+  return p.join(' ');
+})();
+function luxFxInit(){
+  if(LUX_TAP.on) return;
+  LUX_TAP.on = true;
+  try {
+    document.addEventListener('pointerdown', function(e){ LUX_TAP.x = e.clientX; LUX_TAP.y = e.clientY; LUX_TAP.t = Date.now(); }, { passive: true, capture: true });
+    document.addEventListener('touchstart', function(){}, { passive: true }); // (su iPhone :active, il tasto che si abbassa, vuole un ascoltatore dei tocchi)
+  } catch(e){}
+  luxOffWatch();
+  setInterval(luxOffWatch, 4000);
+}
+function luxFxStill(){ try { return !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); } catch(e){ return false; } }
+// la stella da fumetto (come «SBAM!», senza la scritta) dove si è toccato
+function luxFxBurst(x, y, size){
+  if(luxFxStill() || !document.body) return;
+  var s = size || 150, b = document.createElement('div');
+  b.className = 'lux-burst';
+  b.setAttribute('aria-hidden', 'true');
+  b.style.left = Math.round(x - s / 2) + 'px'; b.style.top = Math.round(y - s / 2) + 'px';
+  b.style.width = s + 'px'; b.style.height = s + 'px';
+  b.innerHTML = '<svg viewBox="0 0 100 100"><polygon points="' + LUX_BURST_PTS + '"/></svg>';
+  document.body.appendChild(b);
+  var done = function(){ if(b.parentNode) b.parentNode.removeChild(b); };
+  b.addEventListener('animationend', done);
+  setTimeout(done, 900);
+}
+// sotto una finestra a tutto schermo la pagina si ferma (k: 'rd' la Radio, 'np' la Radio a tutto schermo, 'mp' il lettore
+// di Luxtify): dopo l'apertura (mentre si apre la pagina sotto si vede ancora), e torna subito quando si chiude
+var LUX_COVER = {};
+function luxFxCover(k, on){
+  clearTimeout(LUX_COVER[k]);
+  var c = 'lux-cover-' + k, h = document.documentElement;
+  if(!on){ h.classList.remove(c); return; }
+  LUX_COVER[k] = setTimeout(function(){ h.classList.add(c); }, 450);
+}
+// lo sfondo sfocato della copertina, senza sfocatura: la copertina in 12×12, ingrandita, è già nebbia di colori
+function luxFxWash(host){
+  if(!host) return;
+  var img = host.querySelector('img');
+  var src = img ? img.getAttribute('src') || '' : '';
+  if(!src){ host._lw = ''; return; }
+  if(host._lw === src && host.querySelector('canvas.lux-wash')) return;
+  host._lw = src;
+  var draw = function(){
+    if(host._lw !== src || !img.naturalWidth || !img.isConnected) return;
+    try {
+      var n = 12, c = document.createElement('canvas');
+      c.width = n; c.height = n;
+      c.className = 'lux-wash';
+      c.setAttribute('aria-hidden', 'true');
+      var x = c.getContext('2d');
+      if(!x) return;
+      if('filter' in x) x.filter = 'saturate(1.5)';
+      var w = img.naturalWidth, h = img.naturalHeight || w, k = Math.min(w, h); // (come object-fit: cover)
+      x.drawImage(img, (w - k) / 2, (h - k) / 2, k, k, 0, 0, n, n);
+      Array.prototype.forEach.call(host.querySelectorAll('canvas.lux-wash'), function(o){ o.parentNode.removeChild(o); });
+      host.appendChild(c);
+    } catch(e){}
+  };
+  if(img.complete && img.naturalWidth) draw();
+  else img.addEventListener('load', draw);
+}
+// le animazioni che girano sempre si fermano quando non si vedono
+function luxOffWatch(){
+  if(!('IntersectionObserver' in window)) return;
+  if(!LUX_OFF.io) LUX_OFF.io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.target.isConnected){ LUX_OFF.io.unobserve(e.target); return; }
+      e.target.classList.toggle('lux-off', !e.isIntersecting);
+    });
+  }, { rootMargin: '80px 0px' });
+  Array.prototype.forEach.call(document.querySelectorAll('#luxRadioHome, .lx-band, .lx-wk, #luxtifyRadioRow, #luxtifyAnimeRow'), function(el){
+    if(el._luxOff) return;
+    el._luxOff = 1;
+    LUX_OFF.io.observe(el);
+  });
+}
+
+/* ---- il lettore di Luxtify ---- */
+// nasce da dove si è toccato (o dalla barretta); sotto, la pagina si ferma
+function luxMpIn(ov, from){
+  if(!ov) return;
+  var vw = window.innerWidth, vh = window.innerHeight, x = vw / 2, y = vh * 0.85, r = null;
+  try { r = from && from.getBoundingClientRect ? from.getBoundingClientRect() : null; } catch(e){ r = null; }
+  if(r && r.width){ x = r.left + r.width / 2; y = r.top + r.height / 2; }
+  else if(Date.now() - LUX_TAP.t < 1500){ x = LUX_TAP.x; y = LUX_TAP.y; }
+  ov.style.setProperty('--mp-x', Math.round(x) + 'px'); ov.style.setProperty('--mp-y', Math.round(y) + 'px');
+  ov.classList.remove('mp-out');
+  if(!luxFxStill()){
+    ov.classList.remove('mp-in'); void ov.offsetWidth; ov.classList.add('mp-in');
+    if(!(r && r.width)) luxFxBurst(x, y, 140);
+  }
+  if(!ov._mpInEnd){
+    ov._mpInEnd = true;
+    ov.addEventListener('animationend', function(e){ if(e.target === ov && e.animationName === 'mp-pop-in') ov.classList.remove('mp-in'); });
+  }
+  luxFxCover('mp', true);
+}
+// si riduce verso la barretta, poi sparisce (then); trascinato in giù sparisce subito
+function luxMpOut(ov, then){
+  luxFxCover('mp', false);
+  if(!ov) return then();
+  ov.classList.remove('mp-in');
+  if(ov._down || luxFxStill() || ov.style.display === 'none'){ ov.classList.remove('mp-out'); then(); return; }
+  ov.style.setProperty('--mp-x', Math.round(window.innerWidth / 2) + 'px');
+  ov.style.setProperty('--mp-y', Math.round(window.innerHeight - 70) + 'px');
+  ov.classList.add('mp-out');
+  var ok = false, fin = function(){
+    if(ok) return;
+    ok = true;
+    ov.removeEventListener('animationend', onEnd);
+    if(ov.classList.contains('mp-out')){ ov.classList.remove('mp-out'); then(); } // (se nel frattempo si è riaperto, resta aperto)
+  };
+  var onEnd = function(e){ if(e.target === ov) fin(); };
+  ov.addEventListener('animationend', onEnd);
+  setTimeout(fin, 420);
+}
+// trascinarlo in giù lo chiude (come la Radio a tutto schermo)
+function luxMpDrag(ov){
+  var d = null;
+  ov.addEventListener('touchstart', function(e){
+    d = null;
+    if(e.touches.length !== 1 || ov.style.display === 'none' || ov.classList.contains('mp-out')) return;
+    var tg = e.target;
+    if(tg && tg.closest && tg.closest('input, textarea, select, .mp-sheet.on, .mp-full:not(.hidden), .mp-lyr, video')) return;
+    var body = ov.querySelector('.mp-body');
+    if(body && body.scrollTop > 2) return;
+    d = { x: e.touches[0].clientX, y: e.touches[0].clientY, dy: 0, on: false };
+  }, { passive: true });
+  ov.addEventListener('touchmove', function(e){
+    if(!d) return;
+    var dx = e.touches[0].clientX - d.x, dy = e.touches[0].clientY - d.y;
+    if(!d.on){
+      if(dy > 10 && dy > Math.abs(dx) * 1.2) d.on = true;
+      else if(Math.abs(dx) > 10 || dy < -10){ d = null; return; }
+      else return;
+    }
+    d.dy = Math.max(0, dy);
+    if(e.cancelable) e.preventDefault();
+    ov.style.transition = 'none';
+    ov.style.transform = 'translateY(' + d.dy + 'px)';
+  }, { passive: false });
+  var end = function(){
+    if(!d || !d.on){ d = null; return; }
+    var dy = d.dy;
+    d = null;
+    if(dy > Math.min(140, window.innerHeight * 0.18)){
+      ov.style.transition = 'transform .24s cubic-bezier(.4,0,.9,.6)';
+      ov.style.transform = 'translateY(102%)';
+      setTimeout(function(){
+        ov._down = true;
+        try { closeMusicPlayer(); } catch(e){}
+        ov._down = false;
+        ov.style.transition = ''; ov.style.transform = '';
+      }, 250);
+    } else { ov.style.transition = 'transform .25s cubic-bezier(.2,.8,.2,1)'; ov.style.transform = ''; }
+  };
+  ov.addEventListener('touchend', end);
+  ov.addEventListener('touchcancel', end);
+}
+
+/* ---- le radio con dei commenti: la nuvoletta «3» sulla copertina, anche nelle schede (Luxtify, le tue radio, «Altre radio») ---- */
+function luxCmCardBadges(){
+  Array.prototype.forEach.call(document.querySelectorAll('.rd-card[data-rd-id]'), function(c){
+    var id = luxCmIdOk(c.getAttribute('data-rd-id')), n = !LCM.off && id ? LCM.counts[id] || 0 : 0;
+    var b = c.querySelector('.rd-ccm');
+    if(!n){ if(b) b.parentNode.removeChild(b); return; }
+    if(!b){
+      b = document.createElement('span');
+      b.className = 'rd-ccm';
+      b.setAttribute('role', 'img');
+      var lg = c.querySelector('.rd-logo');
+      (lg || c).appendChild(b);
+    }
+    var txt = lxnFmt(n), lab = t(n === 1 ? 'cm.count1' : 'cm.countN').replace('{n}', lxnFmt(n));
+    if(b.textContent !== txt) b.textContent = txt;
+    if(b.getAttribute('aria-label') !== lab) b.setAttribute('aria-label', lab);
+  });
+}
+
+/* ---- Luxtify: gli amici in ascolto, sopra la riga delle radio (come nella Home e nella Radio) ---- */
+function luxFrPaintLx(){
+  var anchor = document.getElementById('luxtifyRadioSection'), sec = document.getElementById('luxFriendsLx');
+  var rows = anchor && luxFrUid() && !LF.off ? LF.rows.slice(0, 6) : [];
+  if(!anchor || !rows.length){ if(sec) sec.parentNode.removeChild(sec); return; }
+  if(!sec){
+    sec = document.createElement('div');
+    sec.id = 'luxFriendsLx';
+    sec.className = 'luxtify-section fr-lx-sec';
+    sec.addEventListener('click', luxFrClick);
+    sec.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true); // (resta l'iniziale)
+  }
+  if(sec.nextElementSibling !== anchor || sec.parentNode !== anchor.parentNode) anchor.parentNode.insertBefore(sec, anchor);
+  luxRadioSetHtml(sec, '<div class="luxtify-section-title">' + escapeHtml(t('fr.homeTitle')) + '</div>' +
+    '<div class="fr-card"><div class="fr-list">' + rows.map(luxFrRowHtml).join('') + '</div>' + (LF.share !== true ? luxFrSwitchHtml(t('fr.shareMe')) : '') + '</div>');
+}
+
+// il lettore di Luxtify a fumetto (si aggiunge al suo stile)
+var LUX_MP_COMIC = "/* v300: il lettore a fumetto (come la Radio a tutto schermo): nasce da dove si è toccato, il retino, la copertina come una vignetta, ▶ dorato, i commenti nelle nuvolette */\n.music-player-overlay{transform-origin:var(--mp-x,50%) var(--mp-y,85%);}\n.music-player-overlay.mp-in{animation:mp-pop-in .42s cubic-bezier(.2,.85,.25,1) both;}\n.music-player-overlay.mp-out{animation:mp-pop-out .28s cubic-bezier(.55,0,.75,.2) both;pointer-events:none;}\n@keyframes mp-pop-in{from{opacity:0;transform:scale(.82);}to{opacity:1;transform:none;}}\n@keyframes mp-pop-out{from{opacity:1;transform:none;}to{opacity:0;transform:scale(.86);}}\n.music-player-overlay::before{content:\"\";position:absolute;z-index:1;top:0;right:0;width:min(80vw,480px);height:250px;pointer-events:none;\n  background-image:radial-gradient(rgba(227,194,115,.2) 1.15px,transparent 1.6px);background-size:8px 8px;\n  -webkit-mask-image:radial-gradient(110% 100% at 100% 0,#000 0,rgba(0,0,0,.4) 45%,transparent 72%);mask-image:radial-gradient(110% 100% at 100% 0,#000 0,rgba(0,0,0,.4) 45%,transparent 72%);}\nbody.theme-light .music-player-overlay::before{background-image:radial-gradient(rgba(138,26,44,.16) 1.15px,transparent 1.6px);}\n.music-player-overlay .mp-top,.music-player-overlay .mp-body{z-index:2;}\n.music-player-overlay .mp-cover{border:3px solid var(--cx-ink,#050203);border-radius:14px;box-shadow:7px 7px 0 var(--cx-wine,#6e1423);}\n.music-player-overlay .mp-artist{color:var(--mp-gold);font-style:italic;font-size:17px;}\n.music-player-overlay .mp-like span{font:400 17px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.04em;}\n.music-player-overlay .mp-seek{height:8px;border-radius:5px;border:2px solid var(--cx-ink,#050203);box-sizing:content-box;\n  background:linear-gradient(90deg,var(--cx-gold,#e3c273) var(--p,0%),var(--mp-card2) var(--p,0%));}\n.music-player-overlay .mp-seek::-webkit-slider-thumb{width:18px;height:18px;border:2.5px solid var(--cx-ink,#050203);background:#ffd54a;box-shadow:2px 2px 0 var(--cx-ink,#050203);}\n.music-player-overlay .mp-seek::-moz-range-thumb{width:14px;height:14px;border:2.5px solid var(--cx-ink,#050203);background:#ffd54a;box-shadow:2px 2px 0 var(--cx-ink,#050203);}\n.music-player-overlay .mp-cb.big{background:var(--cx-gold,#e3c273);color:#050203;border:3px solid var(--cx-ink,#050203);box-shadow:4px 4px 0 var(--cx-wine,#6e1423);transition:transform .08s ease,box-shadow .08s ease;}\n.music-player-overlay .mp-cb.big:hover{color:#050203;transform:none;}\n.music-player-overlay .mp-cb.big:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--cx-wine,#6e1423);}\n.music-player-overlay .mp-cb{transition:transform .08s ease;}\n.music-player-overlay .mp-cb:not(.big):active,.music-player-overlay .mp-ib:active{transform:scale(.9);}\n.music-player-overlay .mp-acts{gap:8px;}\n.music-player-overlay .mp-a{padding:7px 13px;border:2px solid var(--cx-edge,rgba(227,194,115,.5));border-radius:20px;background:var(--mp-card);color:var(--mp-ink);\n  font:600 14.5px 'Crimson Pro',Georgia,serif;box-shadow:2px 2px 0 var(--cx-shade,rgba(0,0,0,.6));transition:transform .08s ease,box-shadow .08s ease;}\n.music-player-overlay .mp-a span{font:400 17px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.04em;}\n.music-player-overlay .mp-a.spd{padding:7px 12px;font:400 16px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.04em;}\n.music-player-overlay .mp-a:active{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--cx-shade,rgba(0,0,0,.6));}\n.music-player-overlay .music-player-stats{font-family:'Crimson Pro',Georgia,serif;font-size:14px;font-style:italic;color:var(--mp-past);}\n.music-player-overlay .mp-lyricscard{border:2px solid var(--cx-edge,rgba(227,194,115,.5));box-shadow:4px 4px 0 var(--cx-wine,#6e1423);}\n.music-player-overlay .mp-lhead{font:400 17px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.06em;color:var(--cx-num,#e3c273);}\n.music-player-overlay .mp-sbox{border:2px solid var(--cx-edge,rgba(227,194,115,.5));}\n.music-player-overlay .mp-sbox h3{font:400 23px/1.1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--cx-num,#e3c273);text-shadow:2px 2px 0 var(--cx-numsh,#6e1423);}\n.music-player-overlay .mp-follow{background:var(--cx-gold,#e3c273);color:#050203;border:2px solid #050203;box-shadow:2px 2px 0 #050203;}\n.music-player-overlay .mp-toast{background:#fff3d6;color:#1a1011;border:2px solid #050203;box-shadow:3px 3px 0 #6e1423;font-family:'Crimson Pro',Georgia,serif;font-size:15px;}\n/* i commenti del brano: nuvolette, come quelli della Radio */\n.music-player-overlay .music-player-comment-row{border-bottom:0;padding:8px 0;}\n.music-player-overlay .music-player-comment-row .body{position:relative;display:inline-block;max-width:calc(100% - 8px);margin:6px 0 0 8px;padding:7px 12px 8px;border-radius:15px;\n  background:var(--cx-cream,#fff3d6);color:var(--cx-text,#1a1011);border:2px solid #050203;box-shadow:3px 3px 0 rgba(110,20,35,.92);font-size:16px;line-height:1.38;}\n.music-player-overlay .music-player-comment-row .body::before{content:\"\";position:absolute;left:-7px;top:10px;width:11px;height:11px;background:inherit;border-left:2px solid #050203;border-bottom:2px solid #050203;transform:rotate(45deg);border-bottom-left-radius:2px;}\n.music-player-overlay .music-player-avatar{box-shadow:0 0 0 2px var(--cx-ink,#050203);}\n.music-player-overlay .music-player-comments textarea{border:2px solid var(--cx-edge,rgba(227,194,115,.5));box-shadow:3px 3px 0 var(--cx-shade,rgba(0,0,0,.5));}\n.music-player-overlay .mp-sbtn.p{border-color:#050203;box-shadow:2px 2px 0 #050203;}\n@media (prefers-reduced-motion:reduce){.music-player-overlay.mp-in,.music-player-overlay.mp-out{animation:none;}}\n";
 function luxRadioRcWatch(){
   luxCmCountsSoon(); // v299: «💬 12» sotto le radio con dei commenti
   if(typeof IntersectionObserver === 'undefined') return;
@@ -26487,10 +26713,10 @@ function renderLuxtifyStats(songs, playlists, podcasts){
   var albumCount = {};
   songs.forEach(function(s){ if(s.catalog_id) albumCount[s.catalog_id] = true; });
   var albumTotal = Object.keys(albumCount).length;
-  el.textContent = songs.length + (songs.length === 1 ? ' brano' : ' brani') +
-    ' · ' + albumTotal + (albumTotal === 1 ? ' album' : ' album') +
-    ' · ' + playlists.length + (playlists.length === 1 ? ' playlist' : ' playlist') +
-    ' · ' + podcasts.length + (podcasts.length === 1 ? ' podcast' : ' podcast');
+  // v300: i numeri in Bangers, come nel profilo della Home
+  el.innerHTML = [[songs.length, songs.length === 1 ? 'brano' : 'brani'], [albumTotal, 'album'], [playlists.length, 'playlist'], [podcasts.length, 'podcast']].map(function(x){
+    return '<span class="lx-st"><b class="lx-stn">' + escapeHtml(lxnFmt(x[0])) + '</b><span class="lx-stl">' + escapeHtml(x[1]) + '</span></span>';
+  }).join('');
 }
 
 function renderLuxtifyContinueListening(){
@@ -27218,7 +27444,7 @@ function initLuxtifyMiniBar(){
   bar.addEventListener('click', function(e){
     if(e.target.id === 'luxtifyMiniPlayPause') return; // gestito a parte, non deve riaprire il lettore
     var overlay = document.getElementById('musicPlayerOverlay');
-    if(overlay){ overlay.style.display = ''; bar.classList.add('hidden'); }
+    if(overlay){ overlay.style.display = ''; luxMpIn(overlay, bar); bar.classList.add('hidden'); if(overlay._mpWake) overlay._mpWake(); } // v300: si riapre dalla barretta
   });
   document.getElementById('luxtifyMiniPlayPause').addEventListener('click', function(e){
     e.stopPropagation();
@@ -27370,7 +27596,8 @@ function ensureMusicPlayerStyle(){
       '.mp-lyricscard .mp-expand{display:none;}',
       '.mp-sheet{align-items:center;}.mp-sbox{border-radius:18px;}',
     '}',
-    '@media (prefers-reduced-motion:reduce){.mp-ll,.mp-tint{transition:none;}}'
+    '@media (prefers-reduced-motion:reduce){.mp-ll,.mp-tint{transition:none;}}',
+    LUX_MP_COMIC // v300: il lettore a fumetto
   ].join('');
   document.head.appendChild(styleEl);
 }
@@ -27599,6 +27826,7 @@ function openMusicPlayer(songs, contextLabel, options, startIdx){
     '</div></div>' +
     '<div class="mp-toast" id="mpToast" role="status"></div>';
   document.body.appendChild(overlay);
+  luxMpIn(overlay); luxMpDrag(overlay); // v300: nasce da dove si è toccato; si chiude anche trascinandolo in giù
 
   function $mp(id){ return document.getElementById(id); }
   function mpToast(msg){
@@ -27651,14 +27879,16 @@ function openMusicPlayer(songs, contextLabel, options, startIdx){
     if(!mediaEl) return;
     var dur = mediaEl.duration && isFinite(mediaEl.duration) ? mediaEl.duration : 0;
     var t0 = mediaEl.currentTime || 0;
+    // v300: si cambia solo quello che è cambiato (prima: tutto, a ogni immagine, anche con il lettore chiuso)
+    var pc = (dur ? (t0 / dur * 100) : 0).toFixed(2) + '%', tc = mpFmt(t0), td = mpFmt(dur), ts = tc + '.' + Math.floor((t0 % 1) * 10);
     Array.prototype.forEach.call(overlay.querySelectorAll('.mp-seek'), function(b){
-      b.max = dur || 0;
+      if(b._mx !== dur){ b._mx = dur; b.max = dur || 0; }
       if(!seeking) b.value = t0;
-      b.style.setProperty('--p', (dur ? (t0 / dur * 100) : 0) + '%');
+      if(b._pc !== pc){ b._pc = pc; b.style.setProperty('--p', pc); }
     });
-    Array.prototype.forEach.call(overlay.querySelectorAll('.mp-tcur'), function(e){ e.textContent = mpFmt(t0); });
-    Array.prototype.forEach.call(overlay.querySelectorAll('.mp-tdur'), function(e){ e.textContent = mpFmt(dur); });
-    Array.prototype.forEach.call(overlay.querySelectorAll('.mp-synctime'), function(e){ e.textContent = mpFmt(t0) + '.' + Math.floor((t0 % 1) * 10); });
+    Array.prototype.forEach.call(overlay.querySelectorAll('.mp-tcur'), function(e){ if(e.textContent !== tc) e.textContent = tc; });
+    Array.prototype.forEach.call(overlay.querySelectorAll('.mp-tdur'), function(e){ if(e.textContent !== td) e.textContent = td; });
+    Array.prototype.forEach.call(overlay.querySelectorAll('.mp-synctime'), function(e){ if(e.textContent !== ts) e.textContent = ts; });
   }
   function updatePlayIcon(){
     var playing = mediaEl && !mediaEl.paused;
@@ -27692,11 +27922,17 @@ function openMusicPlayer(songs, contextLabel, options, startIdx){
     });
   }
   function rafLoop(){
-    if(!mediaEl || mediaEl.paused){ rafId = 0; return; }
+    rafId = 0;
+    if(!mediaEl || mediaEl.paused) return;
+    // v300: a ogni immagine solo con il lettore aperto e il testo da cantare (karaoke); il resto si aggiorna 4 volte al
+    // secondo (timeupdate), che per la barra basta e avanza: prima lavorava sempre, anche con il lettore chiuso in basso
+    if(!overlay.isConnected || overlay.style.display === 'none' || document.hidden || lyricsParsed.type !== 'synced') return;
     updateProgress(); updateKaraoke(false);
     rafId = requestAnimationFrame(rafLoop);
   }
   function startLoop(){ if(!rafId) rafId = requestAnimationFrame(rafLoop); }
+  overlay._mpWake = function(){ updateProgress(); updateKaraoke(true); startLoop(); }; // v300: riaperto dalla barretta
+  document.addEventListener('visibilitychange', function mpVis(){ if(!overlay.isConnected){ document.removeEventListener('visibilitychange', mpVis); return; } if(!document.hidden) startLoop(); });
 
   function lyricsBodyHtml(mode){
     if(lyricsParsed.type === 'synced'){
@@ -27855,7 +28091,7 @@ function openMusicPlayer(songs, contextLabel, options, startIdx){
       mediaEl.play().catch(function(){}); // l'autoplay può essere bloccato dal browser, non è un errore da segnalare
     });
     mediaEl.addEventListener('loadedmetadata', function(){ updateProgress(); updateKaraoke(true); });
-    mediaEl.addEventListener('timeupdate', function(){ updateProgress(); updateKaraoke(false); });
+    mediaEl.addEventListener('timeupdate', function(){ updateProgress(); updateKaraoke(false); if(!rafId) startLoop(); }); // (v300: il karaoke riparte se serve)
     mediaEl.addEventListener('seeked', function(){ updateKaraoke(true); });
     mediaEl.addEventListener('play', function(){ updatePlayIcon(); startLoop(); });
     mediaEl.addEventListener('pause', function(){ updatePlayIcon(); updateProgress(); });
@@ -28378,6 +28614,7 @@ function shareSong(song, contextLabel, kind){
 function destroyMusicPlayerOverlay(){
   var overlay = document.getElementById('musicPlayerOverlay');
   if(overlay) overlay.remove();
+  luxFxCover('mp', false); // v300
   if(typeof luxFrSongEnd === 'function') luxFrSongEnd(); // v281
   if('mediaSession' in navigator){
     navigator.mediaSession.metadata = null;
@@ -28404,7 +28641,7 @@ function closeMusicPlayer(){
   var miniBar = document.getElementById('luxtifyMiniBar');
   var mediaEl = document.getElementById('musicPlayerMedia');
   if(miniBar && mediaEl){
-    overlay.style.display = 'none';
+    luxMpOut(overlay, function(){ overlay.style.display = 'none'; }); // v300: si riduce verso la barretta
     updateLuxtifyMiniBar();
     return;
   }
@@ -39341,11 +39578,12 @@ function ensureSectionHeadingStyle(){
     'background-size:200% 100%;' +
     '-webkit-background-clip:text;background-clip:text;' +
     'color:#c9a24d;-webkit-text-fill-color:transparent;' +
-    'animation:sectionHueShift 7s linear infinite;}';
+    '}'; // v300: fermo (il colore che scorreva ridisegnava i titoli 60 volte al secondo)
   document.head.appendChild(styleEl);
 }
 
 function __appInit(){
+  try { luxFxInit(); } catch(e){} // v300: dove si tocca, le animazioni fuori dallo schermo
   try { luxAuthFromHash(); } catch(e){ console.warn('[accesso]', e); } // v242: dal link «nuova password» dell'email si entra già nell'account
   try { luxAppInit(); } catch(e){ console.warn('[app]', e); } // v254: le scorciatoie dell'icona e l'app che si riapre dove eri
   try { luxPromoInit(); } catch(e){ console.warn('[link]', e); } // v251: arrivati da un link (un capitolo, un QR di Instagram)?

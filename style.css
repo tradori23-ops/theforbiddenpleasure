@@ -716,7 +716,7 @@ body.theme-light .hero-bg::after{
 .profile-fb-banner-wrap{position:relative;height:190px;border-radius:16px 16px 0 0;overflow:hidden;
   background:radial-gradient(circle at 25% 15%, rgba(201,162,77,.28), transparent 55%), linear-gradient(155deg, var(--wine-deep) 0%, var(--void) 78%);}
 .profile-fb-banner{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
-.profile-banner-dots{position:absolute;inset:0;background-image:radial-gradient(circle, rgba(201,162,77,.28) 1.6px, transparent 1.7px);background-size:20px 20px;animation:profileDotsMove 9s linear infinite;opacity:.55;pointer-events:none;}
+.profile-banner-dots{position:absolute;inset:0;background-image:radial-gradient(circle, rgba(201,162,77,.28) 1.6px, transparent 1.7px);background-size:20px 20px;opacity:.55;pointer-events:none;} /* v300: i puntini fermi */
 .profile-banner-ink{position:absolute;inset:0;border:3px solid var(--gold);border-radius:16px 16px 0 0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.3);pointer-events:none;}
 
 .profile-avatar-ring{width:92px;height:92px;border-radius:50%;flex-shrink:0;padding:4px;background:var(--void);border:3px solid var(--gold);box-shadow:0 6px 16px rgba(0,0,0,.5);}
@@ -8014,3 +8014,275 @@ html.rd-pill-on body.has-app-tabbar .rev-toast{bottom:calc(var(--sab) + 152px);}
 .rev-item .rev-body{color:var(--parchment-dim);}
 .rev-login{display:block;width:100%;padding:12px 16px;border:0;background:none;cursor:pointer;text-align:start;font:13px/1.45 'Crimson Pro',Georgia,serif;color:var(--gold-bright);text-decoration:underline;}
 body.theme-light .rev-head{background:rgba(138,26,44,.05);}
+
+/* ============ v300: UN SITO PIÙ FLUIDO; LA RADIO E LUXTIFY A FUMETTO ============
+   Più fluido: sotto le finestre a tutto schermo (la Radio, la Radio a tutto schermo, il lettore di Luxtify) la pagina
+   non si disegna e le sue animazioni si fermano (tanto non si vedono); le animazioni che girano sempre (il disco, le
+   candele, l'equalizzatore) si fermano fuori dallo schermo; gli sfondi sfocati sono la copertina disegnata piccolissima
+   e ingrandita (la stessa nebbia di colori, senza una sfocatura da ricalcolare a ogni immagine); le finestre nascono da
+   dove si è toccato, solo con movimenti leggeri (ingrandire e sfumare), e una stella da fumetto.
+   A fumetto, come il profilo nella Home: contorni d'inchiostro, ombre piene, il retino a puntini, i titoli e i numeri
+   in Bangers, le stelle, i commenti nelle nuvolette. Il tema chiaro ha lo stesso fumetto, con l'inchiostro scuro. */
+
+/* ---- 1. la pagina sotto le finestre a tutto schermo: ferma e non disegnata (dopo l'apertura) ---- */
+html.rd-open.lux-cover-rd #app,html.rd-np-on.lux-cover-np #app,html.lux-cover-mp #app{visibility:hidden;}
+html.rd-open.lux-cover-rd #app *,html.rd-np-on.lux-cover-np #app *,html.lux-cover-mp #app *{animation-play-state:paused!important;}
+.lux-off,.lux-off *{animation-play-state:paused!important;} /* (fuori dallo schermo) */
+
+/* ---- 2. i colori del fumetto ---- */
+body{--cx-ink:#050203;--cx-gold:#e3c273;--cx-pow:#ffd54a;--cx-wine:#6e1423;--cx-cream:#fff3d6;--cx-dot:rgba(227,194,115,0.22);
+  --cx-edge:rgba(227,194,115,0.5);--cx-shade:rgba(0,0,0,0.62);--cx-num:#e3c273;--cx-numsh:#6e1423;--cx-text:#1a1011;}
+body.theme-light{--cx-ink:#241a12;--cx-gold:#e9c46a;--cx-wine:#8a1a2c;--cx-cream:#fffdf7;--cx-dot:rgba(138,26,44,0.16);
+  --cx-edge:#241a12;--cx-shade:#241a12;--cx-num:#8a1a2c;--cx-numsh:#e9c46a;--cx-text:#241a12;}
+.rd-np{--cx-ink:#050203;--cx-gold:#e3c273;--cx-wine:#6e1423;--cx-cream:#fff3d6;--cx-dot:rgba(227,194,115,0.2);
+  --cx-edge:rgba(227,194,115,0.5);--cx-shade:rgba(0,0,0,0.62);--cx-num:#e3c273;--cx-numsh:#6e1423;--cx-text:#1a1011;} /* (sempre scura) */
+
+/* la stella da fumetto dove si è toccato */
+.lux-burst{position:fixed;z-index:330;pointer-events:none;animation:lux-burst .52s cubic-bezier(.2,.8,.3,1) both;}
+.lux-burst svg{display:block;width:100%;height:100%;overflow:visible;}
+.lux-burst polygon{fill:#ffd54a;stroke:#050203;stroke-width:3.5;stroke-linejoin:round;}
+@keyframes lux-burst{0%{transform:scale(.18) rotate(-14deg);opacity:1;}55%{opacity:1;}100%{transform:scale(1.22) rotate(8deg);opacity:0;}}
+@keyframes lux-rise{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+/* «tocca ▶ per riprendere»: l'anello che si allarga (prima era un'ombra ridisegnata a ogni immagine) */
+.rd-bbtn.is-tap,.rd-np-play.is-tap{position:relative;animation:none;}
+.rd-bbtn.is-tap::after,.rd-np-play.is-tap::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:2px solid rgba(227,194,115,0.85);pointer-events:none;animation:lux-ring 1.9s ease-out infinite;}
+@keyframes lux-ring{0%{transform:scale(1);opacity:.95;}75%,100%{transform:scale(1.55);opacity:0;}}
+
+/* ---- 3. la Radio ---- */
+.rd-overlay{animation:lux-rise .24s cubic-bezier(.2,.85,.25,1) both;}
+.rd-overlay::before{content:"";position:absolute;z-index:-1;top:0;right:0;width:min(78vw,460px);height:230px;pointer-events:none;
+  background-image:radial-gradient(var(--cx-dot) 1.15px,transparent 1.6px);background-size:8px 8px;
+  -webkit-mask-image:radial-gradient(110% 100% at 100% 0,#000 0,rgba(0,0,0,.4) 45%,transparent 72%);mask-image:radial-gradient(110% 100% at 100% 0,#000 0,rgba(0,0,0,.4) 45%,transparent 72%);}
+[dir="rtl"] .rd-overlay::before,.rd-overlay[dir="rtl"]::before{right:auto;left:0;
+  -webkit-mask-image:radial-gradient(110% 100% at 0 0,#000 0,rgba(0,0,0,.4) 45%,transparent 72%);mask-image:radial-gradient(110% 100% at 0 0,#000 0,rgba(0,0,0,.4) 45%,transparent 72%);}
+.rd-title{gap:11px;margin:0 0 5px;font-family:'Bangers','Impact','Arial Black',sans-serif;font-size:34px;font-weight:400;letter-spacing:.05em;line-height:1;color:var(--cx-gold);
+  text-shadow:-1.5px -1.5px 0 var(--cx-ink),1.5px -1.5px 0 var(--cx-ink),-1.5px 1.5px 0 var(--cx-ink),1.5px 1.5px 0 var(--cx-ink),3px 3px 0 var(--cx-wine);}
+.rd-title .rd-ico{box-sizing:content-box;width:20px;height:20px;padding:5px;border-radius:50%;background:var(--cx-gold);color:var(--cx-ink);border:2px solid var(--cx-ink);box-shadow:2px 2px 0 var(--cx-wine);}
+.rd-x{border:2px solid var(--cx-edge);color:var(--rd-ink);box-shadow:2px 2px 0 var(--cx-shade);transition:transform .08s ease,box-shadow .08s ease;}
+.rd-country select,.rd-search{border:2px solid var(--cx-edge);box-shadow:3px 3px 0 var(--cx-shade);}
+.rd-search:focus-within,.rd-country select:focus-visible{border-color:var(--cx-gold);box-shadow:3px 3px 0 var(--cx-wine);}
+body.theme-light .rd-search:focus-within,body.theme-light .rd-country select:focus-visible{border-color:var(--cx-wine);}
+.rd-genres{padding-bottom:12px;}
+.rd-chip,.rd-sjump,.rd-pillbtn,.rc-more{box-shadow:2px 2px 0 var(--cx-shade);transition:transform .08s ease,box-shadow .08s ease;}
+.rd-chip{border-width:1.5px;}
+.rd-chip[aria-pressed="true"]{border-color:var(--cx-ink);box-shadow:2px 2px 0 var(--cx-ink);}
+body:not(.theme-light) .rd-chip[aria-pressed="true"]{box-shadow:2px 2px 0 var(--cx-wine);}
+.rd-label{margin:20px 2px 10px;font-family:'Bangers','Impact','Arial Black',sans-serif;font-size:19px;font-weight:400;letter-spacing:.06em;line-height:1.1;color:var(--cx-num);text-shadow:1.5px 1.5px 0 var(--cx-numsh);}
+.rd-sg-h{margin:24px 2px 10px;font-family:'Bangers','Impact','Arial Black',sans-serif;font-size:22px;font-weight:400;letter-spacing:.05em;color:var(--cx-num);text-shadow:2px 2px 0 var(--cx-numsh);}
+.rd-sg-n{font:400 15px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.05em;color:var(--rd-dim);text-shadow:none;}
+.rd-sg-i .rd-ico{color:currentColor;}
+@keyframes rd-sg-hit{0%,45%{color:var(--cx-pow);}100%{color:var(--cx-num);}}
+.rd-sec-head,.rd-anime-head{border-width:2px;box-shadow:4px 4px 0 var(--cx-wine);}
+.rd-sec-t,.rd-anime-t{font-family:'Bangers','Impact','Arial Black',sans-serif;font-size:25px;font-weight:400;letter-spacing:.05em;line-height:1.05;text-shadow:2px 2px 0 var(--cx-wine);}
+body.theme-light .rd-sec-t,body.theme-light .rd-anime-t{text-shadow:2px 2px 0 var(--cx-gold);}
+.rd-anime-share{border:2px solid var(--cx-edge);box-shadow:2px 2px 0 var(--cx-shade);}
+/* le righe: la radio che suona è una vignetta; il logo con il contorno, ▶ con l'ombra piena */
+.rd-row{transition:transform .08s ease,background-color .15s ease;}
+.rd-row.is-on{border:1.5px solid var(--cx-edge);box-shadow:4px 4px 0 var(--cx-wine);}
+.rd-row .rd-logo,.fr-row .fr-av,.fr-cov,.rd-bar .rd-logo,.rd-pill .rd-logo{box-shadow:0 0 0 2px var(--cx-ink);}
+.rd-act{border:2px solid var(--cx-ink);box-shadow:2px 2px 0 var(--cx-ink);}
+.rd-row.is-err .rd-act{box-shadow:none;}
+/* le schede (le tue radio, Luxtify, «Altre radio»): la copertina con il contorno d'inchiostro e l'ombra piena */
+.rd-cards{padding:2px 8px 9px 2px;}
+.rd-card .rd-logo{border-color:var(--cx-ink);box-shadow:3px 3px 0 var(--cx-wine);transition:transform .08s ease,box-shadow .08s ease;}
+.rd-card.is-on .rd-logo{border-color:var(--cx-gold);box-shadow:0 0 0 2px var(--cx-ink),3px 3px 0 2px var(--cx-wine);}
+body.theme-light .rd-card.is-on .rd-logo{border-color:var(--cx-gold);}
+/* «💬 3»: una nuvoletta sulla copertina della radio, quando ha dei commenti */
+.rd-ccm{position:absolute;z-index:3;top:5px;left:5px;display:inline-flex;align-items:center;min-width:22px;height:21px;padding:2px 7px 0;justify-content:center;
+  border:1.5px solid #050203;border-radius:11px;background:#fff3d6;color:#1a1011;font:400 14px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.04em;
+  box-shadow:1.5px 1.5px 0 rgba(110,20,35,.95);pointer-events:none;}
+.rd-ccm::after{content:"";position:absolute;left:6px;bottom:-5px;width:7px;height:7px;background:#fff3d6;border-right:1.5px solid #050203;border-bottom:1.5px solid #050203;transform:skewX(-25deg) rotate(45deg);}
+[dir="rtl"] .rd-ccm{left:auto;right:5px;}
+[dir="rtl"] .rd-ccm::after{left:auto;right:6px;}
+/* la barra in basso della Radio e la barretta delle altre pagine */
+.rd-bar{border-top:2px solid var(--cx-edge);}
+.rd-bbtn{border:2px solid var(--cx-ink);box-shadow:2px 2px 0 var(--cx-ink);transition:transform .08s ease,box-shadow .08s ease;}
+.rd-bbtn.ghost{border:1.5px solid var(--cx-edge);box-shadow:2px 2px 0 var(--cx-shade);}
+.rd-bbtn.is-err{box-shadow:none;}
+.rd-pill{border:1.5px solid var(--cx-edge);box-shadow:4px 4px 0 var(--cx-wine);}
+body.theme-light .rd-pill{box-shadow:4px 4px 0 var(--cx-wine);}
+/* gli amici in ascolto */
+.fr-home-sec .fr-card{border:1.5px solid var(--cx-edge);box-shadow:5px 5px 0 var(--cx-wine);}
+/* toccare: il tasto si abbassa subito (si sente che ha preso il tocco) */
+.rd-row:active,.rd-x:active,.rd-chip:active,.rd-sjump:active,.rd-pillbtn:active,.rc-more:active,.rd-anime-share:active{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--cx-shade);}
+.rd-row.is-on:active{box-shadow:2px 2px 0 var(--cx-wine);}
+.rd-row:not(.is-on):active{box-shadow:none;}
+.rd-bbtn:active{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--cx-ink);}
+.rd-card:active .rd-logo{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--cx-wine);}
+
+/* ---- 4. la Radio a tutto schermo ---- */
+.rd-np{transform-origin:var(--rd-x,50%) var(--rd-y,85%);}
+.rd-np.is-in{animation:rd-np-in .42s cubic-bezier(.2,.85,.25,1) both;}
+.rd-np.is-out{animation:rd-np-out .3s cubic-bezier(.55,0,.75,.2) both;pointer-events:none;}
+@keyframes rd-np-in{from{opacity:0;transform:scale(.82);}to{opacity:1;transform:none;}}
+@keyframes rd-np-out{from{opacity:1;transform:none;}to{opacity:0;transform:scale(.86);}}
+.rd-np.is-in .rd-np-art,.rd-np.is-in .rd-np-side{animation:rd-np-rise .5s .08s cubic-bezier(.2,.8,.2,1) both;}
+/* lo sfondo: la copertina in piccolo, ingrandita (niente sfocatura da calcolare), sotto il velo; il retino in alto */
+.rd-np-bg{z-index:0;}
+.rd-np-bg img{display:none;}
+.rd-np-bg .lux-wash{position:absolute;left:-12%;top:-12%;width:124%;height:124%;opacity:.9;}
+.rd-np-bg::before{content:"";position:absolute;z-index:1;top:0;right:0;width:min(80vw,520px);height:min(60vh,420px);
+  background-image:radial-gradient(rgba(227,194,115,.2) 1.2px,transparent 1.7px);background-size:8px 8px;
+  -webkit-mask-image:radial-gradient(110% 100% at 100% 0,#000 0,rgba(0,0,0,.35) 45%,transparent 72%);mask-image:radial-gradient(110% 100% at 100% 0,#000 0,rgba(0,0,0,.35) 45%,transparent 72%);}
+.rd-np[dir="rtl"] .rd-np-bg::before{right:auto;left:0;
+  -webkit-mask-image:radial-gradient(110% 100% at 0 0,#000 0,rgba(0,0,0,.35) 45%,transparent 72%);mask-image:radial-gradient(110% 100% at 0 0,#000 0,rgba(0,0,0,.35) 45%,transparent 72%);}
+/* la copertina: una vignetta con il contorno d'inchiostro e l'ombra vino */
+.rd-np-pic{border-radius:12px;box-shadow:0 0 0 3px #050203,8px 8px 0 3px rgba(110,20,35,.95);}
+.rd-np-play{border:3px solid #050203;box-shadow:4px 4px 0 #6e1423;transition:transform .08s ease,box-shadow .08s ease;}
+.rd-np-play:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #6e1423;}
+.rd-np-play.is-err{box-shadow:none;border-color:var(--rd-err);}
+.rd-np-ib{transition:transform .08s ease,background-color .15s ease;}
+.rd-np-ib:active{transform:scale(.9);}
+.rd-np-line{height:6px;border-radius:4px;box-shadow:0 0 0 1.5px #050203;}
+.rd-np-state{font:400 17px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.08em;color:var(--rd-ink);}
+.rd-np-box{background:rgba(21,12,13,.82);border:1.5px solid rgba(227,194,115,.45);border-radius:16px;box-shadow:4px 4px 0 rgba(110,20,35,.95);}
+.rd-np-box h3{font-family:'Bangers','Impact','Arial Black',sans-serif;font-size:22px;font-weight:400;letter-spacing:.05em;line-height:1.1;color:#e3c273;text-shadow:2px 2px 0 #6e1423;}
+.rd-np-cm .rc-n{font:400 20px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.04em;color:#fff3d6;text-shadow:2px 2px 0 #6e1423;}
+
+/* ---- 5. i commenti: ogni commento è una nuvoletta ---- */
+.rc-text{position:relative;display:inline-block;max-width:calc(100% - 8px);margin:6px 0 0 8px;padding:7px 12px 8px;border-radius:15px;
+  background:var(--cx-cream);color:var(--cx-text);border:2px solid #050203;box-shadow:3px 3px 0 rgba(110,20,35,.92);font-size:16px;line-height:1.38;}
+.rc-text::before{content:"";position:absolute;left:-7px;top:10px;width:11px;height:11px;background:inherit;border-left:2px solid #050203;border-bottom:2px solid #050203;transform:rotate(45deg);border-bottom-left-radius:2px;}
+[dir="rtl"] .rc-text{margin:6px 8px 0 0;}
+[dir="rtl"] .rc-text::before{left:auto;right:-7px;border-left:0;border-bottom:0;border-top:2px solid #050203;border-right:2px solid #050203;border-radius:0 2px 0 0;}
+.rc-at{color:#8a1a2c;font-weight:700;}
+.rc-item.is-rep .rc-text{font-size:15px;padding:6px 11px 7px;}
+.rc-item.is-hot{background:rgba(255,213,74,.16);}
+.rc-item.is-hot .rc-text{background:#ffe9a8;}
+.rc-in{border:2px solid rgba(227,194,115,.45);box-shadow:3px 3px 0 rgba(0,0,0,.5);}
+.rc-in:focus{border-color:#e3c273;box-shadow:3px 3px 0 #6e1423;}
+.rc-like span{font:400 16px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.04em;}
+.rc-login{border-style:solid;border-width:2px;box-shadow:3px 3px 0 rgba(110,20,35,.95);}
+
+/* ---- 6. la Home: «In ascolto» come il profilo (una vignetta con il retino) ---- */
+.rd-home{border:1.5px solid var(--cx-edge);box-shadow:5px 5px 0 var(--cx-wine);}
+.rd-home-bg img{display:none;}
+.rd-home-bg .lux-wash{position:absolute;left:-20%;top:-20%;width:140%;height:140%;opacity:.9;}
+.rd-home-bg::before{content:"";position:absolute;z-index:1;top:0;right:0;width:62%;height:100%;
+  background-image:radial-gradient(var(--cx-dot) 1.1px,transparent 1.55px);background-size:7px 7px;
+  -webkit-mask-image:radial-gradient(110% 100% at 100% 0,#000,transparent 70%);mask-image:radial-gradient(110% 100% at 100% 0,#000,transparent 70%);}
+[dir="rtl"] .rd-home-bg::before{right:auto;left:0;-webkit-mask-image:radial-gradient(110% 100% at 0 0,#000,transparent 70%);mask-image:radial-gradient(110% 100% at 0 0,#000,transparent 70%);}
+.rd-home-sleeve{box-shadow:0 0 0 2px var(--cx-ink),4px 4px 0 2px var(--cx-wine);}
+.rd-home-song{font-weight:700;}
+
+/* ---- 7. Luxtify ---- */
+/* l'intestazione: il logo in una stella, il nome come il titolo di un fumetto, i numeri come nel profilo della Home */
+body.lx-page .lx-brandrow{position:relative;}
+body.lx-page .lx-logo{position:relative;z-index:1;border:2.5px solid var(--cx-ink);}
+body.lx-page .lx-brandrow::before,body.lx-page .lx-brandrow::after{content:"";position:absolute;top:50%;left:-12px;width:76px;height:76px;margin-top:-38px;pointer-events:none;
+  clip-path:polygon(50% 0%,60.6% 10.4%,75% 6.7%,79% 21%,93.3% 25%,89.6% 39.4%,100% 50%,89.6% 60.6%,93.3% 75%,79% 79%,75% 93.3%,60.6% 89.6%,50% 100%,39.4% 89.6%,25% 93.3%,21% 79%,6.7% 75%,10.4% 60.6%,0% 50%,10.4% 39.4%,6.7% 25%,21% 21%,25% 6.7%,39.4% 10.4%);}
+body.lx-page .lx-brandrow::before{background:var(--cx-ink);transform:scale(1.08);}
+body.lx-page .lx-brandrow::after{background:var(--cx-gold);}
+body.lx-page .lx-brandrow>div{min-width:0;padding-inline-start:8px;}
+[dir="rtl"] body.lx-page .lx-brandrow::before,[dir="rtl"] body.lx-page .lx-brandrow::after,body.lx-page[dir="rtl"] .lx-brandrow::before,body.lx-page[dir="rtl"] .lx-brandrow::after{left:auto;right:-12px;}
+/* al telefono i tasti (tema, 18+) in alto a destra: il nome e i numeri prendono tutta la riga */
+@media (max-width:699.98px){
+  body.lx-page .lx-head{position:relative;}
+  body.lx-page .lx-brandrow{flex:1 1 100%;}
+  body.lx-page .lx-tools{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));inset-inline-end:16px;}
+}
+/* telefoni stretti: i tasti scendono accanto a «Notifiche nuova musica» (il nome non ci starebbe accanto) */
+@media (max-width:374.98px){
+  body.lx-page .lx-tools{position:static;order:6;margin-inline-start:auto;}
+  body.lx-page .luxtify-notif-toggle{order:5;flex:1 1 auto;}
+}
+body.lx-page .luxtify-wordmark{text-align:start;font-family:'Bangers','Impact','Arial Black',sans-serif;font-size:36px;font-weight:400;letter-spacing:.05em;line-height:1;
+  background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--cx-gold);-webkit-text-fill-color:currentColor;animation:none;
+  text-shadow:-1.5px -1.5px 0 var(--cx-ink),1.5px -1.5px 0 var(--cx-ink),-1.5px 1.5px 0 var(--cx-ink),1.5px 1.5px 0 var(--cx-ink),4px 4px 0 var(--cx-wine);}
+body.lx-page .luxtify-stats{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:7px;font-family:'Crimson Pro',Georgia,serif;font-size:13px;color:var(--lx-dim);}
+body.lx-page .lx-st{display:flex;flex-direction:column;align-items:center;min-width:0;line-height:1.05;}
+body.lx-page .lx-stn{font:400 24px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.03em;color:var(--cx-num);text-shadow:2px 2px 0 var(--cx-numsh);}
+body.lx-page .lx-stl{margin-top:2px;font-size:12.5px;color:var(--lx-dim);}
+body.lx-page .lx-iconbtn,body.lx-page .lx-adult{border:2px solid var(--cx-edge);box-shadow:2px 2px 0 var(--cx-shade);color:var(--lx-ink);transition:transform .08s ease,box-shadow .08s ease;}
+body.lx-page .luxtify-search{border:2px solid var(--cx-edge);box-shadow:3px 3px 0 var(--cx-shade);}
+body.lx-page .luxtify-search:focus-within{border-color:var(--cx-gold);box-shadow:3px 3px 0 var(--cx-wine);}
+body.lx-page.theme-light .luxtify-search:focus-within{border-color:var(--cx-wine);}
+body.lx-page .luxtify-notif-toggle{font-family:'Crimson Pro',Georgia,serif;font-size:14px;}
+/* i generi */
+body.lx-page .luxtify-chips{padding-bottom:8px;}
+body.lx-page .luxtify-chip{border:1.5px solid var(--cx-edge);box-shadow:2px 2px 0 var(--cx-shade);color:var(--lx-ink);font-size:15px;transition:transform .08s ease,box-shadow .08s ease;}
+body.lx-page .luxtify-chip.active{background:var(--cx-gold);border-color:var(--cx-ink);color:#050203;box-shadow:2px 2px 0 var(--cx-wine);}
+/* i titoli delle sezioni in Bangers, come i numeri del profilo */
+body.lx-page .luxtify-section-title{margin-bottom:12px;font-family:'Bangers','Impact','Arial Black',sans-serif;font-size:22px;font-weight:400;letter-spacing:.05em;line-height:1.1;
+  text-transform:uppercase;color:var(--cx-num);text-shadow:2px 2px 0 var(--cx-numsh);}
+body.lx-page .luxtify-section-title b{color:var(--lx-ink);font-weight:400;}
+body.lx-page .rd-home-title{gap:12px;}
+body.lx-page .rd-home-all{padding:6px 12px 5px;border:2px solid var(--cx-edge);border-radius:14px;background:var(--lx-card);color:var(--lx-ink);text-shadow:none;
+  font:400 15px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.06em;box-shadow:2px 2px 0 var(--cx-shade);transition:transform .08s ease,box-shadow .08s ease;}
+/* «In evidenza»: una vignetta grande, la didascalia gialla, ▶ dorato */
+body.lx-page .lx-hero{border:2px solid var(--cx-edge);border-radius:18px;box-shadow:6px 6px 0 var(--cx-wine);margin-bottom:12px;transition:transform .1s ease,box-shadow .1s ease;}
+body.lx-page .lx-hero::after{content:"";position:absolute;z-index:0;inset:0;pointer-events:none;background-image:radial-gradient(rgba(5,2,3,.5) 1.25px,transparent 1.8px);background-size:7px 7px;
+  -webkit-mask-image:radial-gradient(85% 75% at 100% 0,#000,transparent 66%);mask-image:radial-gradient(85% 75% at 100% 0,#000,transparent 66%);}
+body.lx-page .lx-hero-txt{z-index:1;}
+body.lx-page .lx-hero-kicker{display:inline-block;margin:0 0 8px;padding:4px 9px 3px;background:#ffd54a;color:#050203;border:2px solid #050203;box-shadow:2px 2px 0 #050203;
+  font:400 14px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.07em;opacity:1;transform:rotate(-2deg);transform-origin:left center;}
+body.lx-page .lx-hero-kicker .lx-tag{color:#050203;}
+body.lx-page .lx-hero-title{font-size:24px;text-shadow:2px 2px 0 #050203;}
+body.lx-page .lx-hero-artist{font-family:'Crimson Pro',Georgia,serif;font-size:16px;font-style:italic;opacity:1;color:#ffe3a3;text-shadow:1px 1px 0 #050203;}
+body.lx-page .lx-hero .lx-play{background:#e3c273;color:#050203;border:2.5px solid #050203;box-shadow:3px 3px 0 #050203;}
+/* le copertine: contorno d'inchiostro e ombra piena */
+body.lx-page .lx-cvwrap{box-sizing:border-box;border:2px solid var(--cx-ink);}
+body.lx-page .lx-card .lx-cvwrap,body.lx-page .lx-heart{border-radius:10px;box-shadow:3px 3px 0 var(--cx-wine);transition:transform .08s ease,box-shadow .08s ease;}
+body.lx-page .lx-heart{box-sizing:border-box;border:2px solid var(--cx-ink);}
+body.lx-page .lx-card-title{font-size:15px;}
+body.lx-page .lx-card-sub{font-family:'Crimson Pro',Georgia,serif;font-size:13px;font-style:italic;}
+body.lx-page .luxtify-row{padding-right:8px;padding-bottom:9px;}
+body.lx-page .luxtify-mix-card>div:first-child,body.lx-page .luxtify-mix-card img{box-sizing:border-box;border:2px solid var(--cx-ink);box-shadow:3px 3px 0 var(--cx-wine);}
+body.lx-page #luxtifyCreatePlaylistBtn>div:first-child{border:2px dashed var(--cx-edge)!important;box-shadow:none;}
+body.lx-page .luxtify-artist-card>div:first-child{box-sizing:border-box;border:2px solid var(--cx-ink);box-shadow:0 0 0 2px var(--cx-gold),3px 3px 0 2px var(--cx-wine);}
+body.lx-page .luxtify-mix-card [style*="font-size:10px"],body.lx-page .luxtify-mix-card [style*="font-size:9px"],body.lx-page .luxtify-artist-card [style*="font-size:9px"]{font-size:12.5px!important;line-height:1.25;}
+body.lx-page .luxtify-mix-card [style*="font-size:10px"]{font-size:14px!important;font-weight:700!important;}
+body.lx-page .luxtify-mix-card,body.lx-page #luxtifyMyPlaylistsRow .luxtify-mix-card{width:104px!important;}
+/* la classifica: le righe come vignette, il numero in Bangers */
+body.lx-page .lx-trow{border:1.5px solid var(--cx-edge);box-shadow:3px 3px 0 var(--cx-shade);transition:transform .08s ease,box-shadow .08s ease;}
+body.lx-page .lx-num{width:28px;font:400 25px/1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.02em;color:var(--cx-num);text-shadow:2px 2px 0 var(--cx-numsh);}
+body.lx-page .lx-trow-sub{font-family:'Crimson Pro',Georgia,serif;font-size:14px;font-style:italic;}
+body.lx-page .lx-play{border:2px solid var(--cx-ink);box-shadow:2px 2px 0 var(--cx-ink);}
+body.lx-page .luxtify-inline-card{border:1.5px solid var(--cx-edge);box-shadow:3px 3px 0 var(--cx-wine);}
+/* gli amici in ascolto (come nella Home e nella Radio) */
+body.lx-page .fr-lx-sec{--rd-ink:var(--lx-ink);--rd-dim:var(--lx-dim);--rd-gold:var(--lx-gold);--rd-goldb:var(--lx-goldb);--rd-card:var(--lx-card);--rd-card2:var(--lx-card2);--rd-line:var(--lx-line);}
+body.lx-page .fr-lx-sec .fr-card{padding:6px 6px 4px;border-radius:16px;background:var(--lx-card);border:1.5px solid var(--cx-edge);box-shadow:4px 4px 0 var(--cx-wine);color:var(--lx-ink);}
+body.lx-page .fr-lx-sec .fr-share{margin:6px 6px 0;}
+/* la barretta del brano in ascolto */
+body.lx-page .luxtify-minibar{border:2px solid var(--cx-edge);border-radius:16px;box-shadow:4px 4px 0 var(--cx-wine);}
+body.lx-page .luxtify-minibar:not(.hidden){animation:lux-rise .24s cubic-bezier(.2,.85,.25,1) both;}
+body.lx-page .luxtify-minibar img{box-sizing:border-box;border:2px solid var(--cx-ink);border-radius:8px;}
+body.lx-page .luxtify-minibar-artist{font-family:'Crimson Pro',Georgia,serif;font-size:13px;font-style:italic;}
+body.lx-page .luxtify-minibar button{background:var(--cx-gold);color:#050203;border:2px solid #050203;box-shadow:2px 2px 0 #050203;}
+/* la barra in basso: quella attiva con la stella */
+body.lx-page .luxtify-bottomnav{border-top:2px solid rgba(227,194,115,.5);}
+body.lx-page .luxtify-navitem{color:#b3a587;}
+body.lx-page .luxtify-navitem span{font-family:'Crimson Pro',Georgia,serif;font-size:12.5px;font-weight:600;}
+body.lx-page .luxtify-navitem.active{color:#e3c273;}
+@media (max-width:699.98px){
+  body.lx-page .luxtify-navitem .lx-ico{box-sizing:content-box;padding:6px;margin:-6px;}
+  body.lx-page .luxtify-navitem.active .lx-ico{color:#050203;stroke-width:2;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,3 59.8,13.3 73.5,9.3 76.9,23.1 90.7,26.5 86.7,40.2 97,50 86.7,59.8 90.7,73.5 76.9,76.9 73.5,90.7 59.8,86.7 50,97 40.2,86.7 26.5,90.7 23.1,76.9 9.3,73.5 13.3,59.8 3,50 13.3,40.2 9.3,26.5 23.1,23.1 26.5,9.3 40.2,13.3' fill='%23e3c273' stroke='%23050203' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% 100% no-repeat;}
+}
+@media (min-width:700px){
+  body.lx-page .luxtify-navitem.active{background:#e3c273;color:#050203;border:2px solid #050203;box-shadow:3px 3px 0 #6e1423;}
+  body.lx-page .luxtify-navitem{border:2px solid transparent;}
+}
+@media (min-width:900px){
+  body.lx-page .luxtify-minibar{border-radius:0;border-width:2px 0 0;box-shadow:none;}
+  body.lx-page .luxtify-minibar:not(.hidden){animation:none;}
+}
+@media (min-width:1240px){
+  body.lx-page .lx-now h3{font-family:'Bangers','Impact','Arial Black',sans-serif;font-size:21px;font-weight:400;letter-spacing:.05em;text-transform:uppercase;color:var(--cx-num);text-shadow:2px 2px 0 var(--cx-numsh);}
+  body.lx-page .lx-now-big{box-sizing:border-box;border:3px solid var(--cx-ink);box-shadow:6px 6px 0 var(--cx-wine);}
+  body.lx-page .lx-now-title{font-size:21px;}
+  body.lx-page .lx-now-artist{font-family:'Crimson Pro',Georgia,serif;font-size:15px;font-style:italic;}
+}
+/* toccare in Luxtify: si abbassa subito */
+body.lx-page .lx-iconbtn:active,body.lx-page .lx-adult:active,body.lx-page .luxtify-chip:active,body.lx-page .rd-home-all:active{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--cx-shade);}
+body.lx-page .lx-card:active .lx-cvwrap,body.lx-page .lx-card:active .lx-heart{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--cx-wine);}
+body.lx-page .lx-trow:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--cx-shade);}
+body.lx-page .lx-hero:active{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--cx-wine);}
+
+/* ---- 8. meno movimento ---- */
+@media (prefers-reduced-motion:reduce){
+  .rd-overlay,body.lx-page .luxtify-minibar:not(.hidden),.rd-np.is-in,.rd-np.is-in .rd-np-art,.rd-np.is-in .rd-np-side{animation:none!important;}
+  .lux-burst{display:none;}
+  .rd-bbtn.is-tap::after,.rd-np-play.is-tap::after{animation:none;opacity:.8;}
+  .rd-row,.rd-card .rd-logo,.lx-trow,.lx-card .lx-cvwrap,body.lx-page .lx-hero{transition:none;}
+}

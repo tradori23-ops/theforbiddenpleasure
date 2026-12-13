@@ -13,8 +13,7 @@
 @keyframes brandHueShift{0%{background-position:0% 50%;}100%{background-position:200% 50%;}}
 .topbar .brand .l1{
   background: linear-gradient(90deg, #e07a5f, #f0e4cd 33%, #5dcaa5 66%, #e07a5f);
-  background-size: 200% 100%;
-  animation: brandHueShift 6s linear infinite;
+  background-size: 200% 100%; /* v300: fermo (il colore che scorreva ridisegnava il nome 60 volte al secondo) */
   -webkit-background-clip: text;
   background-clip: text;
   color: #f0e4cd;
@@ -96,16 +95,18 @@
 @keyframes cosmicFlashB{0%,93%,100%{opacity:0;}94%{opacity:0.65;}95%{opacity:0.05;}96%{opacity:0.45;}97%{opacity:0;}}
 @keyframes cosmicFlashC{0%,95%,100%{opacity:0;}96%{opacity:0.6;}97%{opacity:0.05;}98%{opacity:0.4;}99%{opacity:0;}}
 #cosmicLayer{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;}
-#cosmicLayer .c-nebula{position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(70px);opacity:0.4;}
-#cosmicLayer .c-neb-a{background:#d85a30;top:-140px;left:-120px;animation:cosmicDrift1 14s ease-in-out infinite;}
-#cosmicLayer .c-neb-b{background:#1d9e75;bottom:-150px;right:-120px;animation:cosmicDrift2 16s ease-in-out infinite;}
+/* v300: le nebulose disegnate già sfumate (prima: cerchi sfocati di 70px, ricalcolati a ogni immagine mentre si muovono) */
+#cosmicLayer .c-nebula{position:absolute;width:700px;height:700px;opacity:0.4;}
+#cosmicLayer .c-neb-a{background:radial-gradient(closest-side,rgba(216,90,48,1) 0%,rgba(216,90,48,.93) 30%,rgba(216,90,48,.84) 40%,rgba(216,90,48,.69) 50%,rgba(216,90,48,.5) 60%,rgba(216,90,48,.31) 70%,rgba(216,90,48,.16) 80%,rgba(216,90,48,.07) 90%,rgba(216,90,48,0) 100%);top:-280px;left:-260px;animation:cosmicDrift1 14s ease-in-out infinite;}
+#cosmicLayer .c-neb-b{background:radial-gradient(closest-side,rgba(29,158,117,1) 0%,rgba(29,158,117,.93) 30%,rgba(29,158,117,.84) 40%,rgba(29,158,117,.69) 50%,rgba(29,158,117,.5) 60%,rgba(29,158,117,.31) 70%,rgba(29,158,117,.16) 80%,rgba(29,158,117,.07) 90%,rgba(29,158,117,0) 100%);bottom:-290px;right:-260px;animation:cosmicDrift2 16s ease-in-out infinite;}
 #cosmicLayer .c-star{position:absolute;width:2px;height:2px;background:#f0e4cd;border-radius:50%;animation:cosmicTwinkle 4s ease-in-out infinite;}
-#cosmicLayer .c-fog{position:absolute;left:-10%;width:120%;height:200px;background:linear-gradient(180deg,transparent,rgba(240,228,205,0.09),transparent);filter:blur(14px);animation:cosmicFog 26s ease-in-out infinite alternate;}
+#cosmicLayer .c-fog{position:absolute;left:-10%;width:120%;height:200px;background:linear-gradient(180deg,transparent,rgba(240,228,205,0.09),transparent);animation:cosmicFog 26s ease-in-out infinite alternate;}
 #cosmicLayer .c-fog2{animation-duration:32s;animation-direction:alternate-reverse;}
 #cosmicLayer .c-bolt{position:absolute;opacity:0;}
 #cosmicLayer .c-bolt-a{top:8%;left:10%;animation:cosmicFlashA 10s ease-in-out infinite;}
 #cosmicLayer .c-bolt-b{top:14%;right:8%;animation:cosmicFlashB 13s ease-in-out infinite 3s;}
 #cosmicLayer .c-bolt-c{bottom:10%;left:20%;animation:cosmicFlashC 15s ease-in-out infinite 6s;}
+@media (prefers-reduced-motion:reduce){#cosmicLayer *{animation:none!important;}} /* v300 */
 </style>
 <div id="cosmicLayer">
   <div class="c-nebula c-neb-a"></div>
