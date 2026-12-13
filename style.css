@@ -7435,7 +7435,10 @@ html:not(.lux-light) body:not(.theme-light) .lux-brand-logo.lux-logo-dark{displa
    dello schermo per unità, --px e --py l'angolo in alto a sinistra del portale (li calcola luxCoverPlaceSeal). Dentro
    la scena: il muro di mattoni, le finestre (schermi larghi), la sala di lettura, le due ante, la pietra del portale,
    le luci. Sopra: la targa d'ottone col numero, la lingua, gli anelli per bussare; la scheda del catalogo e l'accesso
-   in basso (in colonna o ai lati del portale) o, sugli schermi larghi ma bassi, a destra del portale (lxd-split). */
+   in basso (in colonna o ai lati del portale) o, sugli schermi larghi ma bassi, a destra del portale (lxd-split).
+   v303: un castello gotico diroccato. Il muro di pietra con la cima rotta contro il cielo di notte
+   (stelle, la luna sugli schermi larghi), l'edera, l'erba con i fiori, le finestre medievali con le candele dietro i
+   vetri, le candele che fluttuano (qualcuna viola o verde), le lucciole; sul telefono il muretto rotto davanti. */
 html.lux-cover-wait body::after{content:"";position:fixed;inset:0;z-index:9799;background:radial-gradient(ellipse 70% 60% at 50% 46%,#2a1c14 0%,#140e0b 58%,#0b0706 100%);}
 html.lux-cover-on,html.lux-cover-on body{overflow:hidden;}
 html.lux-cover-on #authModal{z-index:9900;}
@@ -7460,15 +7463,33 @@ html.lux-cover-on #luxToast{z-index:9950;}
 .lxd-zoom .lxd-scene{transform:translate(var(--lxd-tx,0px),var(--lxd-ty,0px)) scale(var(--lxd-s,3));transition:transform .95s cubic-bezier(.6,0,.8,.4);}
 .lxd-opening .lxd-scene,.lxd-zoom .lxd-scene,.lxd-inside .lxd-scene{will-change:transform;}
 .lxd-scene>*{position:absolute;}
-.lxd-wall{inset:0;background:#140d0b url(gotico-muro.webp) calc(var(--px) + var(--k) * 500px) calc(var(--py) + var(--k) * 1620px)/calc(var(--k) * 614px) calc(var(--k) * 614px) repeat;}
+/* v303: il castello diroccato. Il cielo di notte dietro; il muro di pietra (gotico-rovina) comincia dalla cima rotta
+   (gotico-cresta: la forma dei merli spezzati, come maschera), a 210 unità sotto la cima del portale */
+.lxd-sky{inset:0;background:linear-gradient(#080c21 0%,#111634 calc(var(--py) + var(--k) * 160px),#1b1934 calc(var(--py) + var(--k) * 470px),#110d15 calc(var(--py) + var(--k) * 760px));}
+.lxd-stars{position:absolute;left:var(--px);top:var(--py);width:2px;height:2px;margin:-1px 0 0 -1px;border-radius:50%;animation:lxdTwinkle 4.2s ease-in-out infinite alternate;}
+.lxd-stars.b{animation-duration:5.7s;animation-delay:-2.1s;}
+.lxd-stars.c{animation-duration:3.3s;animation-delay:-1.2s;}
+@keyframes lxdTwinkle{0%{opacity:1}100%{opacity:.3}}
+.lxd-moon{position:absolute;left:calc(var(--px) + var(--k) * 1320px);top:calc(var(--py) + var(--k) * 30px);width:calc(var(--k) * 150px);height:calc(var(--k) * 150px);border-radius:50%;transform:rotate(-24deg);
+  box-shadow:inset calc(var(--k) * -32px) calc(var(--k) * -6px) 0 0 #efe2bd,0 0 calc(var(--k) * 80px) calc(var(--k) * 8px) rgba(236,222,180,.12);}
+.lxd-split .lxd-moon,.lxd-nowin .lxd-moon{display:none;}
+.lxd-wall{left:0;right:0;top:calc(var(--py) + var(--k) * 210px);bottom:0;background:#231e1b url(gotico-rovina.webp) calc(var(--px) + var(--k) * 500px) 0/calc(var(--k) * 900px) calc(var(--k) * 900px) repeat;
+  -webkit-mask:url(gotico-cresta.webp) calc(var(--px) - var(--k) * 268px) 0/calc(var(--k) * 1536px) calc(var(--k) * 420px) repeat-x,linear-gradient(#000,#000) 0 calc(var(--k) * 400px)/100% 100% no-repeat;
+  mask:url(gotico-cresta.webp) calc(var(--px) - var(--k) * 268px) 0/calc(var(--k) * 1536px) calc(var(--k) * 420px) repeat-x,linear-gradient(#000,#000) 0 calc(var(--k) * 400px)/100% 100% no-repeat;}
 .lxd-wall::after{content:"";position:absolute;inset:0;background:
-  radial-gradient(ellipse calc(var(--k) * 1500px) calc(var(--k) * 1150px) at calc(var(--px) + var(--k) * 500px) calc(var(--py) + var(--k) * 1150px),rgba(255,168,80,.2),rgba(255,168,80,0) 70%),
-  linear-gradient(rgba(70,95,135,.2),rgba(70,95,135,0) 45%);}
-.lxd-ground{left:0;right:0;top:calc(var(--py) + var(--k) * 1690px);bottom:0;background:linear-gradient(#2c2119,#140e0b 30%,#0a0706);}
+  radial-gradient(ellipse calc(var(--k) * 1500px) calc(var(--k) * 1150px) at calc(var(--px) + var(--k) * 500px) calc(var(--k) * 940px),rgba(255,168,80,.2),rgba(255,168,80,0) 70%),
+  linear-gradient(rgba(110,130,180,.16),rgba(110,130,180,0) calc(var(--k) * 560px)),
+  linear-gradient(rgba(6,4,4,.12),rgba(6,4,4,.42));}
+.lxd-ground{left:0;right:0;top:calc(var(--py) + var(--k) * 1690px);bottom:0;background:linear-gradient(rgba(8,6,5,.5),rgba(8,6,5,.85)),#1d1815 url(gotico-rovina.webp) 0 0/calc(var(--k) * 700px) calc(var(--k) * 300px) repeat;}
 .lxd-win{top:calc(var(--py) + var(--k) * 600px);width:calc(var(--k) * 360px);height:calc(var(--k) * 900px);}
 .lxd-win.l{left:var(--lxd-wl);}
 .lxd-win.r{left:var(--lxd-wr);}
-.lxd-nowin .lxd-win{display:none;}
+.lxd-nowin .lxd-win,.lxd-nowin .lxd-winglow{display:none;}
+/* v303: dietro i vetri le candele tremano */
+.lxd-winglow{top:calc(var(--py) + var(--k) * 580px);width:calc(var(--k) * 520px);height:calc(var(--k) * 980px);margin-left:calc(var(--k) * -80px);pointer-events:none;
+  background:radial-gradient(ellipse 44% 40% at 50% 56%,rgba(255,186,100,.2),rgba(255,160,70,0) 72%);animation:lxdFlicker 4.1s infinite;}
+.lxd-winglow.l{left:var(--lxd-wl);}
+.lxd-winglow.r{left:var(--lxd-wr);animation-delay:-1.7s;}
 .lxd-portal{left:var(--px);top:var(--py);width:calc(var(--k) * 1000px);height:calc(var(--k) * 1700px);}
 .lxd-portal>*{position:absolute;}
 .lxd-room{left:calc(var(--k) * 300px);top:calc(var(--k) * 850px);width:calc(var(--k) * 400px);height:calc(var(--k) * 772px);}
@@ -7496,6 +7517,47 @@ html.lux-cover-on #luxToast{z-index:9950;}
 @keyframes lxdFlicker{0%,100%{opacity:.94}9%{opacity:.8}11%{opacity:1}37%{opacity:.88}39%{opacity:.98}63%{opacity:.84}65%{opacity:1}84%{opacity:.9}}
 .lxd-flood{left:calc(var(--px) + var(--k) * 500px);top:calc(var(--py) + var(--k) * 1235px);width:calc(var(--k) * 1900px);height:calc(var(--k) * 1900px);margin:calc(var(--k) * -950px) 0 0 calc(var(--k) * -950px);
   border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,140,.5),rgba(255,170,80,.16) 45%,rgba(255,170,80,0));mix-blend-mode:screen;opacity:var(--lxd-o);pointer-events:none;}
+/* v303: l'edera che pende dalla cima, l'erba alla base, il muretto rotto davanti (telefono), le candele, le lucciole */
+.lxd-ivy{pointer-events:none;}
+.lxd-ivy.b{transform:scaleX(-1);}
+.lxd-wide .lxd-ivy.a{left:calc(var(--px) + var(--k) * -330px);top:calc(var(--py) + var(--k) * 300px);width:calc(var(--k) * 300px);height:calc(var(--k) * 543px);}
+.lxd-wide .lxd-ivy.b{left:calc(var(--px) + var(--k) * 1040px);top:calc(var(--py) + var(--k) * 310px);width:calc(var(--k) * 280px);height:calc(var(--k) * 507px);}
+.lxd-tall .lxd-ivy.a{left:calc(var(--px) + var(--k) * -150px);top:calc(var(--py) + var(--k) * 290px);width:calc(var(--k) * 270px);height:calc(var(--k) * 489px);}
+.lxd-tall .lxd-ivy.b{left:calc(var(--px) + var(--k) * 880px);top:calc(var(--py) + var(--k) * 300px);width:calc(var(--k) * 270px);height:calc(var(--k) * 489px);}
+.lxd-grass{top:calc(var(--py) + var(--k) * 1545px);height:calc(var(--k) * 165px);background:url(gotico-erba.webp) 0 100%/calc(var(--k) * 930px) 100% repeat-x;pointer-events:none;}
+.lxd-grass.l{left:0;width:calc(var(--px) + var(--k) * 318px);}
+.lxd-grass.r{left:calc(var(--px) + var(--k) * 682px);right:0;background-position:calc(var(--k) * -380px) 100%;}
+.lxd-front{left:0;right:0;top:calc(100% - var(--lxd-uih) - 26px);bottom:0;pointer-events:none;
+  background:radial-gradient(ellipse 62% calc(var(--k) * 700px) at 50% 0,rgba(255,170,90,.16),rgba(255,170,90,0)),#1d1815 url(gotico-rovina.webp) calc(var(--k) * 190px) 0/calc(var(--k) * 1300px) calc(var(--k) * 1300px) repeat;
+  -webkit-mask:url(gotico-rotto.webp) 0 0/calc(var(--k) * 1200px) calc(var(--k) * 150px) repeat-x,linear-gradient(#000,#000) 0 calc(var(--k) * 140px)/100% 100% no-repeat;
+  mask:url(gotico-rotto.webp) 0 0/calc(var(--k) * 1200px) calc(var(--k) * 150px) repeat-x,linear-gradient(#000,#000) 0 calc(var(--k) * 140px)/100% 100% no-repeat;}
+.lxd-frontgrass{left:0;right:0;bottom:0;height:calc(var(--k) * 160px + var(--sb));pointer-events:none;
+  background:url(gotico-erba.webp) calc(var(--k) * 90px) 100%/calc(var(--k) * 860px) calc(var(--k) * 180px) repeat-x;
+  -webkit-mask:linear-gradient(90deg,#000,#000 15%,rgba(0,0,0,.3) 32%,rgba(0,0,0,.3) 68%,#000 85%,#000);mask:linear-gradient(90deg,#000,#000 15%,rgba(0,0,0,.3) 32%,rgba(0,0,0,.3) 68%,#000 85%,#000);} /* (in mezzo, sotto la frase, l'erba quasi non c'è) */
+.lxd-candles,.lxd-flies{inset:0;pointer-events:none;}
+/* la candela: il riquadro è la sua luce; ::before la cera (con una goccia), ::after la fiamma che trema */
+.lxd-cd{position:absolute;left:calc(var(--px) + var(--k) * (var(--cx) - 130) * 1px);top:calc(var(--py) + var(--k) * (var(--cy) - 150) * 1px);width:calc(var(--k) * 260px);height:calc(var(--k) * (var(--ch) + 190) * 1px);
+  background:radial-gradient(circle calc(var(--k) * 104px) at 50% calc(var(--k) * 128px),rgba(255,204,128,.44),rgba(255,180,96,.15) 34%,rgba(255,170,80,0) 100%);
+  animation:lxdFloat var(--fd,7s) ease-in-out var(--fdl,0s) infinite alternate;}
+.lxd-cd::before{content:"";position:absolute;left:50%;top:calc(var(--k) * 150px);width:calc(var(--k) * 20px);height:calc(var(--k) * var(--ch) * 1px);margin-left:calc(var(--k) * -10px);
+  border-radius:calc(var(--k) * 5px) calc(var(--k) * 5px) calc(var(--k) * 3px) calc(var(--k) * 3px);
+  background:radial-gradient(ellipse calc(var(--k) * 6px) calc(var(--k) * 15px) at 28% 0,#fffaf0 62%,rgba(255,250,240,0) 68%),linear-gradient(90deg,#a3906a,#e8dab8 30%,#fff5dc 50%,#d5c39b 76%,#8f7c58);
+  box-shadow:0 calc(var(--k) * 4px) calc(var(--k) * 12px) rgba(0,0,0,.35);}
+.lxd-cd::after{content:"";position:absolute;left:50%;top:calc(var(--k) * 98px);width:calc(var(--k) * 22px);height:calc(var(--k) * 52px);margin-left:calc(var(--k) * -11px);border-radius:50% 50% 50% 50% / 64% 64% 36% 36%;
+  background:radial-gradient(ellipse 50% 58% at 50% 70%,#fffef6 0 26%,#ffe58f 46%,rgba(255,156,52,.92) 68%,rgba(255,120,30,0) 100%);transform-origin:50% 92%;animation:lxdFlame var(--ff,1.2s) ease-in-out infinite alternate;}
+.lxd-cd.v{background:radial-gradient(circle calc(var(--k) * 104px) at 50% calc(var(--k) * 128px),rgba(200,156,255,.44),rgba(160,110,255,.15) 34%,rgba(160,110,255,0) 100%);}
+.lxd-cd.v::after{background:radial-gradient(ellipse 50% 58% at 50% 70%,#fbf4ff 0 22%,#dcb6ff 42%,rgba(150,80,255,.9) 66%,rgba(120,60,255,0) 100%);}
+.lxd-cd.g{background:radial-gradient(circle calc(var(--k) * 104px) at 50% calc(var(--k) * 128px),rgba(130,255,190,.36),rgba(80,220,150,.12) 34%,rgba(80,220,150,0) 100%);}
+.lxd-cd.g::after{background:radial-gradient(ellipse 50% 58% at 50% 70%,#f0fff6 0 22%,#9ff5c8 42%,rgba(40,200,140,.9) 66%,rgba(30,180,120,0) 100%);}
+.lxd-split .lxd-cd.w{display:none;}
+@keyframes lxdFloat{0%{transform:translateY(0) rotate(var(--rot,0deg))}100%{transform:translateY(calc(var(--k) * -28px)) rotate(calc(var(--rot,0deg) * -1))}}
+@keyframes lxdFlame{0%{transform:scale(1,1) skewX(0deg)}35%{transform:scale(.93,1.08) skewX(-3deg)}70%{transform:scale(1.05,.95) skewX(2deg)}100%{transform:scale(.97,1.05) skewX(-1deg)}}
+/* le lucciole: un giro lento, e si accendono e si spengono */
+.lxd-flies i{position:absolute;left:calc(var(--px) + var(--k) * var(--fx) * 1px);top:calc(var(--py) + var(--k) * var(--fy) * 1px);width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;opacity:0;
+  background:radial-gradient(circle,#fdffdc 0 30%,rgba(222,255,132,.88) 50%,rgba(196,255,96,0) 74%);box-shadow:0 0 11px 4px rgba(208,255,120,.4);
+  animation:lxdFly var(--t,9s) ease-in-out var(--d,0s) infinite,lxdBlink var(--bt,2.6s) ease-in-out var(--d,0s) infinite;}
+@keyframes lxdFly{0%,100%{transform:translate(0,0)}25%{transform:translate(calc(var(--k) * var(--a) * 1px),calc(var(--k) * var(--b) * 1px))}50%{transform:translate(calc(var(--k) * var(--c) * 1px),calc(var(--k) * var(--e) * 1px))}75%{transform:translate(calc(var(--k) * var(--a) * -.6px),calc(var(--k) * var(--b) * .4px))}}
+@keyframes lxdBlink{0%,100%{opacity:0}30%{opacity:1}55%{opacity:.3}75%{opacity:.9}}
 .lxd-motes{inset:0;pointer-events:none;}
 .lxd-motes i{position:absolute;left:calc(var(--px) + var(--k) * var(--mx) * 1px);top:calc(var(--py) + var(--k) * var(--my) * 1px);width:3px;height:3px;border-radius:50%;
   background:#ffd890;box-shadow:0 0 6px #ffb860;opacity:0;animation:lxdMote var(--t) linear var(--d) infinite;}
@@ -7503,7 +7565,8 @@ html.lux-cover-on #luxToast{z-index:9950;}
 /* il buio intorno; sotto, più scuro dove stanno la scheda e l'accesso */
 .lxd-shade{inset:0;pointer-events:none;transition:opacity .7s ease;
   background:radial-gradient(ellipse 90% 80% at 50% 44%,rgba(0,0,0,0) 42%,rgba(0,0,0,.7) 100%),
-    linear-gradient(rgba(8,5,4,0) calc(100% - var(--lxd-uih) - 70px),rgba(8,5,4,.86) calc(100% - var(--lxd-uih) + 26px),rgba(8,5,4,.94));}
+    linear-gradient(rgba(8,5,4,0) calc(100% - var(--lxd-uih) - 70px),rgba(8,5,4,.26) calc(100% - var(--lxd-uih) + 26px),rgba(8,5,4,.36));} /* (v303: prima .86 e .94: ora si vede il muretto) */
+.lxd-tall .lxc-guest,.lxd-tall .lxc-who-links,.lxd-tall .lxc-hint,.lxd-split1 .lxc-guest,.lxd-split1 .lxc-hint{text-shadow:0 1px 2px #000,0 0 10px rgba(0,0,0,.95),0 0 3px rgba(0,0,0,.9);}
 .lxd-wide .lxd-shade{background:radial-gradient(ellipse 80% 90% at 50% 40%,rgba(0,0,0,0) 40%,rgba(0,0,0,.72) 100%),linear-gradient(rgba(8,5,4,0) 52%,rgba(8,5,4,.62) 100%);}
 .lxd-opening .lxd-shade{opacity:.25;}
 
@@ -7541,6 +7604,18 @@ html.lux-cover-on #luxToast{z-index:9950;}
 .lxc-lang svg{width:15px;height:15px;flex:none;fill:none;stroke:#e3c273;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
 .lxc-lang select{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;font-size:16px;-webkit-appearance:none;appearance:none;}
 .lxc-lang:focus-within{outline:2px solid #e3c273;outline-offset:2px;}
+/* v303: l'altoparlante (i suoni del portone), accanto alla lingua */
+.lxd-tools{display:flex;align-items:center;gap:8px;}
+.lxd-snd{display:flex;align-items:center;justify-content:center;width:34px;height:34px;flex:none;margin:0;padding:0;border:1px solid rgba(201,162,77,.55);border-radius:50%;background:rgba(11,6,7,.6);color:#e3c273;}
+.lxd-snd svg{width:17px;height:17px;fill:none;stroke:#e3c273;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+.lxd-snd svg path:first-child{fill:rgba(227,194,115,.25);}
+.lxd-snd[hidden],.lxd-snd .lxd-snd-off{display:none;}
+.lxd-snd.off .lxd-snd-on{display:none;}
+.lxd-snd.off .lxd-snd-off{display:inline;}
+.lxd-snd.off{opacity:.78;}
+.lxd-snd:hover{border-color:#c9a24d;}
+.lxd-snd:focus-visible{outline:2px solid #e3c273;outline-offset:2px;}
+@media (pointer:coarse){ .lxd-snd{position:relative;} .lxd-snd::after{content:"";position:absolute;inset:-6px;} }
 
 /* ---- in basso: la scheda del catalogo e l'accesso ---- */
 .lxd-ui{position:absolute;left:0;right:0;bottom:0;transition:opacity .25s ease;}
@@ -7700,9 +7775,11 @@ html.lux-rtl .lxc-blurb-18{right:auto;left:2px;}
 /* telefoni con poca memoria, rete lenta o risparmio dati; e chi ha chiesto meno movimento (si entra con una dissolvenza) */
 .lxc-lite .lxd-motes{display:none;}
 .lxc-lite .lxd-lamp{animation:none;}
+.lxc-lite .lxd-stars,.lxc-lite .lxd-cd,.lxc-lite .lxd-cd::after,.lxc-lite .lxd-winglow{animation:none;} /* v303: le candele ferme, le lucciole non ci sono */
 @media (prefers-reduced-motion:reduce){
   .lxd-lamp{animation:none;}
-  .lxd-motes{display:none;}
+  .lxd-motes,.lxd-flies{display:none;}
+  .lxd-stars,.lxd-cd,.lxd-cd::after,.lxd-winglow{animation:none;}
   .lxd-scene,.lxd-zoom .lxd-scene{transition:none;}
   .lxc-blurb.lxc-blurb-arrive .lxc-blurb-main{animation:none;}
 }
