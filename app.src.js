@@ -1505,21 +1505,6 @@ Object.assign(STR.bn, {"ig.aria": "LUX COMICS-এর প্রোফাইল", 
 Object.assign(STR.ar, {"ig.aria": "الملف الشخصي لـ LUX COMICS", "ig.works": "عملًا", "ig.work1": "عمل", "ig.followers": "متابعًا", "ig.follower1": "متابع", "ig.members": "عضوًا", "ig.member1": "عضو", "ig.message": "رسالة", "ig.myProfile": "ملفك الشخصي", "ig.openProfile": "افتح ملف {name}", "ig.verified": "ملف موثّق", "ig.bio": "قصص مصوّرة أصلية ومانغا وروايات مصوّرة لجمهور بالغ. ومعها الراديو وLuxtify ومجتمع يقرأ معًا.", "ig.highlights": "أقسام الموقع", "ig.hl.radio": "الراديو", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "الفهرس", "ig.hl.blog": "المدونة", "ig.hl.community": "المجتمع", "ig.hl.news": "الجديد", "ig.followed": "أنت الآن تتابع LUX COMICS.", "ig.unfollowed": "لم تعد تتابع LUX COMICS.", "ig.boom": "بوم!", "cm.title": "التعليقات", "cm.login": "سجّل الدخول للتعليق", "cm.like": "إعجاب", "cm.unlike": "إزالة ♥", "cm.reply": "رد", "cm.delete": "حذف", "cm.report": "إبلاغ", "cm.during": "♪ {song}", "cm.cancelReply": "إلغاء الرد", "cm.write": "اكتب تعليقًا", "cm.placeholder": "اكتب تعليقًا…", "cm.tip": "بكتابة @الاسم تهديه لشخص ما: يصله تنبيه.", "cm.send": "إرسال", "cm.replyTo": "رد على {name}", "cm.replyPh": "رد على {name}…", "cm.withSong": "♪ مع الأغنية: {song}", "cm.more": "تعليقات أخرى", "cm.empty": "لا تعليقات بعد: اكتب أول تعليق!", "cm.emptyOut": "لا تعليقات بعد.", "cm.showName": "أظهر اسمي عندما أستمع", "cm.showNameHint": "تظهر في أخبار الراديو باسمك بدل «شخص ما».", "cm.showNameOn": "الآن تُظهر أخبار الراديو اسمك عندما تستمع.", "cm.showNameOff": "ستقول أخبار الراديو «شخص ما».", "cm.errWords": "يحتوي التعليق على كلمات غير مسموح بها هنا.", "cm.errFast": "كتبت تعليقات كثيرة في وقت قصير: انتظر دقيقة.", "cm.delConfirm": "حذف هذا التعليق؟", "cm.deleted": "حُذف التعليق.", "cm.count1": "تعليق واحد", "cm.countN": "التعليقات: {n}", "rev.title": "من الراديو", "rev.listen": "{name} يستمع إلى {radio}", "rev.comment": "علّق {name} على {radio}", "rev.more": "و{n} أخرى", "rev.goListen": "استمع", "rev.goRead": "اقرأ", "rev.toasts": "تنبيهات على الشاشة", "rev.none": "لا أخبار من الراديو بعد.", "rev.login": "سجّل الدخول لتصلك أيضًا تنبيهات خاصة بك: الردود و♥ والإهداءات.", "notif.radioReply": "ردّ على تعليقك في {name}", "notif.radioLike": "أعجب بتعليقك في {name}", "notif.mentionRadio": "أشار إليك في تعليقات {name}", "mod.typeRadio": "تعليق على إذاعة"});
 Object.assign(STR.pnb, {"ig.aria": "LUX COMICS دی پروفائل", "ig.works": "کم", "ig.work1": "کم", "ig.followers": "فالوور", "ig.follower1": "فالوور", "ig.members": "ممبر", "ig.member1": "ممبر", "ig.message": "سنیہا", "ig.myProfile": "تہاڈی پروفائل", "ig.openProfile": "{name} دی پروفائل کھولو", "ig.verified": "تصدیق شدہ پروفائل", "ig.bio": "بالغ پڑھن والیاں لئی اصلی کامکس، مانگا تے گرافک ناول۔ نال ریڈیو، Luxtify تے رل کے پڑھن والی کمیونٹی۔", "ig.highlights": "سائٹ دے حصے", "ig.hl.radio": "ریڈیو", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "ذخیرہ", "ig.hl.blog": "بلاگ", "ig.hl.community": "کمیونٹی", "ig.hl.news": "نواں کی اے", "ig.followed": "ہن تسیں LUX COMICS نوں فالو کردے او۔", "ig.unfollowed": "ہن تسیں LUX COMICS نوں فالو نہیں کردے۔", "ig.boom": "دھم!", "cm.title": "تبصرے", "cm.login": "تبصرہ کرن لئی لاگ ان کرو", "cm.like": "پسند", "cm.unlike": "♥ ہٹاؤ", "cm.reply": "جواب", "cm.delete": "مٹاؤ", "cm.report": "رپورٹ", "cm.during": "♪ {song}", "cm.cancelReply": "جواب رد کرو", "cm.write": "تبصرہ لکھو", "cm.placeholder": "تبصرہ لکھو…", "cm.tip": "@ناں نال کسے نوں دیو: اوہناں نوں اطلاع ملے گی۔", "cm.send": "گھلو", "cm.replyTo": "{name} نوں جواب", "cm.replyPh": "{name} نوں جواب دیو…", "cm.withSong": "♪ گانے نال: {song}", "cm.more": "ہور تبصرے", "cm.empty": "ہلے کوئی تبصرہ نہیں: پہلا تسیں لکھو!", "cm.emptyOut": "ہلے کوئی تبصرہ نہیں۔", "cm.showName": "جدوں سنداں، میرا ناں وکھاؤ", "cm.showNameHint": "ریڈیو دیاں خبراں وچ “کوئی” دی تھاں تہاڈا ناں آوے گا۔", "cm.showNameOn": "ہن سنن ویلے ریڈیو دیاں خبراں وچ تہاڈا ناں آوے گا۔", "cm.showNameOff": "ریڈیو دیاں خبراں “کوئی” آکھن گیاں۔", "cm.errWords": "تبصرے وچ اوہ لفظ نیں جو ایتھے نہیں لکھے جا سکدے۔", "cm.errFast": "تسیں تھوڑے ویلے وچ بہت تبصرے لکھے: اک منٹ رکو۔", "cm.delConfirm": "ایہ تبصرہ مٹانا اے؟", "cm.deleted": "تبصرہ مٹ گیا۔", "cm.count1": "1 تبصرہ", "cm.countN": "{n} تبصرے", "rev.title": "ریڈیو توں", "rev.listen": "{name} {radio} سن رہے نیں", "rev.comment": "{name} نے {radio} تے تبصرہ کیتا", "rev.more": "تے {n} ہور", "rev.goListen": "سنو", "rev.goRead": "پڑھو", "rev.toasts": "سکرین تے اطلاع", "rev.none": "ہلے ریڈیو توں کوئی خبر نہیں۔", "rev.login": "لاگ ان کرو تے صرف تہاڈے لئی اطلاعاں وی لوو: جواب، ♥ تے تحفے۔", "notif.radioReply": "نے {name} تے تہاڈے تبصرے دا جواب دتا", "notif.radioLike": "نے {name} تے تہاڈے تبصرے نوں ♥ دتا", "notif.mentionRadio": "نے {name} دے تبصریاں وچ تہاڈا ذکر کیتا", "mod.typeRadio": "ریڈیو تے تبصرہ"});
 Object.assign(STR.ro, {"ig.aria": "Profilul LUX COMICS", "ig.works": "opere", "ig.work1": "operă", "ig.followers": "urmăritori", "ig.follower1": "urmăritor", "ig.members": "membri", "ig.member1": "membru", "ig.message": "Mesaj", "ig.myProfile": "Profilul tău", "ig.openProfile": "Deschide profilul lui {name}", "ig.verified": "Profil verificat", "ig.bio": "Benzi desenate originale, manga și romane grafice pentru un public adult. Plus Radioul, Luxtify și o comunitate care citește împreună.", "ig.highlights": "Secțiunile site-ului", "ig.hl.radio": "Radio", "ig.hl.luxtify": "Luxtify", "ig.hl.library": "Fișier", "ig.hl.blog": "Blog", "ig.hl.community": "Comunitate", "ig.hl.news": "Noutăți", "ig.followed": "Acum urmărești LUX COMICS.", "ig.unfollowed": "Nu mai urmărești LUX COMICS.", "ig.boom": "BUM!", "cm.title": "Comentarii", "cm.login": "Conectează-te ca să comentezi", "cm.like": "Îmi place", "cm.unlike": "Scoate ♥", "cm.reply": "Răspunde", "cm.delete": "Șterge", "cm.report": "Raportează", "cm.during": "♪ {song}", "cm.cancelReply": "Anulează răspunsul", "cm.write": "Scrie un comentariu", "cm.placeholder": "Scrie un comentariu…", "cm.tip": "Cu @nume îl dedici cuiva: primește o notificare.", "cm.send": "Trimite", "cm.replyTo": "Răspuns pentru {name}", "cm.replyPh": "Răspunde-i lui {name}…", "cm.withSong": "♪ cu melodia: {song}", "cm.more": "Mai multe comentarii", "cm.empty": "Niciun comentariu încă: scrie-l tu pe primul!", "cm.emptyOut": "Niciun comentariu încă.", "cm.showName": "Când ascult, arată-mi numele", "cm.showNameHint": "În noutățile Radioului apare numele tău în loc de „Cineva”.", "cm.showNameOn": "Acum noutățile Radioului îți arată numele când asculți.", "cm.showNameOff": "Noutățile Radioului vor spune „Cineva”.", "cm.errWords": "Comentariul conține cuvinte care nu sunt permise aici.", "cm.errFast": "Ai scris multe comentarii în scurt timp: așteaptă un minut.", "cm.delConfirm": "Ștergi acest comentariu?", "cm.deleted": "Comentariu șters.", "cm.count1": "1 comentariu", "cm.countN": "{n} comentarii", "rev.title": "De la Radio", "rev.listen": "{name} ascultă {radio}", "rev.comment": "{name} a comentat la {radio}", "rev.more": "și încă {n}", "rev.goListen": "Ascultă", "rev.goRead": "Citește", "rev.toasts": "Alerte pe ecran", "rev.none": "Deocamdată nicio noutate de la Radio.", "rev.login": "Conectează-te ca să primești și alerte doar pentru tine: răspunsuri, ♥ și dedicații.", "notif.radioReply": "a răspuns la comentariul tău de la {name}", "notif.radioLike": "ți-a dat ♥ la comentariul de la {name}", "notif.mentionRadio": "te-a menționat în comentariile de la {name}", "mod.typeRadio": "Comentariu la un post de radio"});
-// v301: la Bacheca Instagram
-Object.assign(STR.it, {"ig.hl.bacheca": "Bacheca", "bk.title": "Bacheca", "bk.sub": "I post Instagram di chi è sul sito", "bk.close": "Chiudi la bacheca", "bk.all": "Tutti", "bk.following": "Chi segui", "bk.empty": "Ancora nessun post. Collega il tuo Instagram e inaugura la bacheca!", "bk.emptyFol": "Chi segui non ha ancora post nella bacheca.", "bk.loadErr": "La bacheca non si è caricata.", "bk.retry": "Riprova", "bk.more": "Altri post", "bk.open": "Apri su Instagram", "bk.report": "Segnala", "bk.remove": "Togli dalla bacheca", "bk.removed": "Post tolto dalla bacheca.", "bk.hidden": "Post nascosto a tutti.", "bk.video": "Video", "bk.album": "Album", "bk.gone": "Questo post non è più nella bacheca.", "bk.note": "I post arrivano da Instagram ogni 20 minuti circa; le foto restano su Instagram.", "bk.privacy": "Cosa sa il sito del tuo Instagram", "bk.meTitle": "Il tuo Instagram", "bk.signIn": "Accedi al sito per collegare il tuo Instagram.", "bk.connectTx": "Collega il tuo account Instagram professionale: i tuoi post nuovi arriveranno qui e chi ti segue sul sito riceverà un avviso.", "bk.connect": "Collega Instagram", "bk.proOnly": "Serve un account professionale (Creator o Business): si attiva gratis nelle impostazioni di Instagram.", "bk.connecting": "Ti porto su Instagram…", "bk.notReady": "Il collegamento con Instagram non è ancora attivo. Riprova più avanti.", "bk.needProfile": "Prima completa il tuo profilo sul sito.", "bk.connected": "Collegato", "bk.expired": "Il collegamento è scaduto: ricollega il tuo Instagram.", "bk.reconnect": "Ricollega Instagram", "bk.lastCheck": "ultimo controllo {t}", "bk.destQ": "Nel pop-up della Home, i tuoi post portano a:", "bk.destIg": "il post su Instagram", "bk.destFb": "la tua pagina Facebook", "bk.destPt": "la tua pagina Patreon", "bk.destPh": "Il link della tua pagina", "bk.destFbBad": "Scrivi il link di una pagina Facebook (facebook.com/…).", "bk.destPtBad": "Scrivi il link di una pagina Patreon (patreon.com/…).", "bk.save": "Salva", "bk.saved": "Salvato.", "bk.popup": "Metti i miei post nuovi nel pop-up della Home", "bk.unlink": "Scollega Instagram", "bk.unlinkSure": "Sì, scollega", "bk.unlinkTx": "Scollegando, i tuoi post spariscono dalla bacheca.", "bk.unlinked": "Instagram scollegato: i tuoi post non sono più nella bacheca.", "bk.restore": "Rimetti i post tolti ({n})", "bk.restored": "Post rimessi nella bacheca.", "bk.rOk": "Instagram collegato! I tuoi post sono nella bacheca.", "bk.rNo": "Collegamento annullato.", "bk.rOld": "È passato troppo tempo: riprova a collegare Instagram.", "bk.rErr": "Instagram non ha completato il collegamento. Riprova: serve un account professionale.", "bk.popKick": "Nuovo post!", "bk.popIg": "Guarda su Instagram", "bk.popFb": "Vai su Facebook", "bk.popPt": "Vai su Patreon", "bk.popClose": "Chiudi", "bk.popAria": "Un post nuovo nella bacheca", "bk.nPost": "ha pubblicato un nuovo post su Instagram", "bk.nExpired": "non è più collegato al sito: ricollegalo dalla Bacheca", "bk.pillTitle": "Collegato con Instagram: i suoi post sono nella Bacheca", "bk.editorBtn": "Collega Instagram alla Bacheca", "bk.modType": "Post della Bacheca (Instagram)", "bk.modUnlink": "Scollega l’account"});
-Object.assign(STR.en, {"ig.hl.bacheca": "Board", "bk.title": "Board", "bk.sub": "Instagram posts from people on the site", "bk.close": "Close the board", "bk.all": "All", "bk.following": "Following", "bk.empty": "No posts yet. Connect your Instagram and be the first on the board!", "bk.emptyFol": "The people you follow have no posts on the board yet.", "bk.loadErr": "The board didn’t load.", "bk.retry": "Try again", "bk.more": "More posts", "bk.open": "Open on Instagram", "bk.report": "Report", "bk.remove": "Remove from the board", "bk.removed": "Post removed from the board.", "bk.hidden": "Post hidden from everyone.", "bk.video": "Video", "bk.album": "Album", "bk.gone": "This post is no longer on the board.", "bk.note": "Posts arrive from Instagram about every 20 minutes; the photos stay on Instagram.", "bk.privacy": "What the site knows about your Instagram", "bk.meTitle": "Your Instagram", "bk.signIn": "Sign in to the site to connect your Instagram.", "bk.connectTx": "Connect your professional Instagram account: your new posts will appear here, and the people who follow you on the site will get a notification.", "bk.connect": "Connect Instagram", "bk.proOnly": "You need a professional account (Creator or Business): you can switch for free in Instagram’s settings.", "bk.connecting": "Taking you to Instagram…", "bk.notReady": "The Instagram connection isn’t active yet. Please try again later.", "bk.needProfile": "First complete your profile on the site.", "bk.connected": "Connected", "bk.expired": "The connection has expired: reconnect your Instagram.", "bk.reconnect": "Reconnect Instagram", "bk.lastCheck": "last checked {t}", "bk.destQ": "In the Home pop-up, your posts lead to:", "bk.destIg": "the post on Instagram", "bk.destFb": "your Facebook page", "bk.destPt": "your Patreon page", "bk.destPh": "Your page’s link", "bk.destFbBad": "Enter the link to a Facebook page (facebook.com/…).", "bk.destPtBad": "Enter the link to a Patreon page (patreon.com/…).", "bk.save": "Save", "bk.saved": "Saved.", "bk.popup": "Show my new posts in the Home pop-up", "bk.unlink": "Disconnect Instagram", "bk.unlinkSure": "Yes, disconnect", "bk.unlinkTx": "If you disconnect, your posts disappear from the board.", "bk.unlinked": "Instagram disconnected: your posts are no longer on the board.", "bk.restore": "Restore removed posts ({n})", "bk.restored": "Posts are back on the board.", "bk.rOk": "Instagram connected! Your posts are on the board.", "bk.rNo": "Connection cancelled.", "bk.rOld": "Too much time passed: try connecting Instagram again.", "bk.rErr": "Instagram didn’t complete the connection. Try again: you need a professional account.", "bk.popKick": "New post!", "bk.popIg": "See it on Instagram", "bk.popFb": "Go to Facebook", "bk.popPt": "Go to Patreon", "bk.popClose": "Close", "bk.popAria": "A new post on the board", "bk.nPost": "published a new post on Instagram", "bk.nExpired": "is no longer connected to the site: reconnect it from the Board", "bk.pillTitle": "Connected with Instagram: their posts are on the Board", "bk.editorBtn": "Connect Instagram to the Board", "bk.modType": "Board post (Instagram)", "bk.modUnlink": "Disconnect the account"});
-Object.assign(STR.es, {"ig.hl.bacheca": "Tablón", "bk.title": "Tablón", "bk.sub": "Las publicaciones de Instagram de quienes están en el sitio", "bk.close": "Cerrar el tablón", "bk.all": "Todos", "bk.following": "A quién sigues", "bk.empty": "Todavía no hay publicaciones. ¡Conecta tu Instagram y estrena el tablón!", "bk.emptyFol": "Las personas que sigues aún no tienen publicaciones en el tablón.", "bk.loadErr": "El tablón no se ha cargado.", "bk.retry": "Reintentar", "bk.more": "Más publicaciones", "bk.open": "Abrir en Instagram", "bk.report": "Denunciar", "bk.remove": "Quitar del tablón", "bk.removed": "Publicación quitada del tablón.", "bk.hidden": "Publicación oculta para todos.", "bk.video": "Vídeo", "bk.album": "Álbum", "bk.gone": "Esta publicación ya no está en el tablón.", "bk.note": "Las publicaciones llegan desde Instagram cada 20 minutos aproximadamente; las fotos se quedan en Instagram.", "bk.privacy": "Qué sabe el sitio de tu Instagram", "bk.meTitle": "Tu Instagram", "bk.signIn": "Inicia sesión en el sitio para conectar tu Instagram.", "bk.connectTx": "Conecta tu cuenta profesional de Instagram: tus nuevas publicaciones llegarán aquí y quienes te siguen en el sitio recibirán un aviso.", "bk.connect": "Conectar Instagram", "bk.proOnly": "Necesitas una cuenta profesional (Creador o Empresa): se activa gratis en la configuración de Instagram.", "bk.connecting": "Te llevo a Instagram…", "bk.notReady": "La conexión con Instagram aún no está activa. Inténtalo más tarde.", "bk.needProfile": "Primero completa tu perfil en el sitio.", "bk.connected": "Conectado", "bk.expired": "La conexión ha caducado: vuelve a conectar tu Instagram.", "bk.reconnect": "Volver a conectar Instagram", "bk.lastCheck": "última comprobación {t}", "bk.destQ": "En el pop-up de la página de inicio, tus publicaciones llevan a:", "bk.destIg": "la publicación en Instagram", "bk.destFb": "tu página de Facebook", "bk.destPt": "tu página de Patreon", "bk.destPh": "El enlace de tu página", "bk.destFbBad": "Escribe el enlace de una página de Facebook (facebook.com/…).", "bk.destPtBad": "Escribe el enlace de una página de Patreon (patreon.com/…).", "bk.save": "Guardar", "bk.saved": "Guardado.", "bk.popup": "Mostrar mis nuevas publicaciones en el pop-up de la página de inicio", "bk.unlink": "Desconectar Instagram", "bk.unlinkSure": "Sí, desconectar", "bk.unlinkTx": "Al desconectar, tus publicaciones desaparecen del tablón.", "bk.unlinked": "Instagram desconectado: tus publicaciones ya no están en el tablón.", "bk.restore": "Volver a poner las publicaciones quitadas ({n})", "bk.restored": "Publicaciones de nuevo en el tablón.", "bk.rOk": "¡Instagram conectado! Tus publicaciones están en el tablón.", "bk.rNo": "Conexión cancelada.", "bk.rOld": "Ha pasado demasiado tiempo: vuelve a intentar conectar Instagram.", "bk.rErr": "Instagram no completó la conexión. Inténtalo de nuevo: necesitas una cuenta profesional.", "bk.popKick": "¡Nuevo post!", "bk.popIg": "Ver en Instagram", "bk.popFb": "Ir a Facebook", "bk.popPt": "Ir a Patreon", "bk.popClose": "Cerrar", "bk.popAria": "Una publicación nueva en el tablón", "bk.nPost": "ha publicado algo nuevo en Instagram", "bk.nExpired": "ya no está conectado al sitio: vuelve a conectarlo desde el Tablón", "bk.pillTitle": "Conectado con Instagram: sus publicaciones están en el Tablón", "bk.editorBtn": "Conectar Instagram al Tablón", "bk.modType": "Publicación del Tablón (Instagram)", "bk.modUnlink": "Desconectar la cuenta"});
-Object.assign(STR.fr, {"ig.hl.bacheca": "Tableau", "bk.title": "Tableau", "bk.sub": "Les publications Instagram des membres du site", "bk.close": "Fermer le tableau", "bk.all": "Tous", "bk.following": "Abonnements", "bk.empty": "Aucune publication pour l’instant. Reliez votre Instagram pour inaugurer le tableau !", "bk.emptyFol": "Les personnes que vous suivez n’ont encore aucune publication sur le tableau.", "bk.loadErr": "Le tableau ne s’est pas chargé.", "bk.retry": "Réessayer", "bk.more": "Plus de publications", "bk.open": "Ouvrir sur Instagram", "bk.report": "Signaler", "bk.remove": "Retirer du tableau", "bk.removed": "Publication retirée du tableau.", "bk.hidden": "Publication masquée pour tout le monde.", "bk.video": "Vidéo", "bk.album": "Album", "bk.gone": "Cette publication n’est plus sur le tableau.", "bk.note": "Les publications arrivent d’Instagram toutes les 20 minutes environ ; les photos restent sur Instagram.", "bk.privacy": "Ce que le site sait de votre Instagram", "bk.meTitle": "Votre Instagram", "bk.signIn": "Connectez-vous au site pour relier votre Instagram.", "bk.connectTx": "Reliez votre compte Instagram professionnel : vos nouvelles publications arriveront ici et les personnes qui vous suivent sur le site recevront une notification.", "bk.connect": "Relier Instagram", "bk.proOnly": "Il faut un compte professionnel (Créateur ou Entreprise) : il s’active gratuitement dans les paramètres d’Instagram.", "bk.connecting": "Direction Instagram…", "bk.notReady": "La connexion avec Instagram n’est pas encore active. Réessayez plus tard.", "bk.needProfile": "Complétez d’abord votre profil sur le site.", "bk.connected": "Relié", "bk.expired": "La connexion a expiré : reliez à nouveau votre Instagram.", "bk.reconnect": "Relier à nouveau Instagram", "bk.lastCheck": "dernière vérification {t}", "bk.destQ": "Dans le pop-up de l’accueil, vos publications mènent à :", "bk.destIg": "la publication sur Instagram", "bk.destFb": "votre page Facebook", "bk.destPt": "votre page Patreon", "bk.destPh": "Le lien de votre page", "bk.destFbBad": "Saisissez le lien d’une page Facebook (facebook.com/…).", "bk.destPtBad": "Saisissez le lien d’une page Patreon (patreon.com/…).", "bk.save": "Enregistrer", "bk.saved": "Enregistré.", "bk.popup": "Afficher mes nouvelles publications dans le pop-up de l’accueil", "bk.unlink": "Délier Instagram", "bk.unlinkSure": "Oui, délier", "bk.unlinkTx": "En déliant, vos publications disparaissent du tableau.", "bk.unlinked": "Instagram délié : vos publications ne sont plus sur le tableau.", "bk.restore": "Remettre les publications retirées ({n})", "bk.restored": "Publications remises sur le tableau.", "bk.rOk": "Instagram relié ! Vos publications sont sur le tableau.", "bk.rNo": "Connexion annulée.", "bk.rOld": "Trop de temps s’est écoulé : réessayez de relier Instagram.", "bk.rErr": "Instagram n’a pas terminé la connexion. Réessayez : il faut un compte professionnel.", "bk.popKick": "Nouveau post !", "bk.popIg": "Voir sur Instagram", "bk.popFb": "Aller sur Facebook", "bk.popPt": "Aller sur Patreon", "bk.popClose": "Fermer", "bk.popAria": "Une nouvelle publication sur le tableau", "bk.nPost": "a publié un nouveau post sur Instagram", "bk.nExpired": "n’est plus relié au site : reliez-le à nouveau depuis le Tableau", "bk.pillTitle": "Relié à Instagram : ses publications sont sur le Tableau", "bk.editorBtn": "Relier Instagram au Tableau", "bk.modType": "Publication du Tableau (Instagram)", "bk.modUnlink": "Délier le compte"});
-Object.assign(STR.de, {"ig.hl.bacheca": "Pinnwand", "bk.title": "Pinnwand", "bk.sub": "Die Instagram-Posts der Leute auf der Seite", "bk.close": "Pinnwand schließen", "bk.all": "Alle", "bk.following": "Gefolgt", "bk.empty": "Noch keine Posts. Verbinde dein Instagram und eröffne die Pinnwand!", "bk.emptyFol": "Die Leute, denen du folgst, haben noch keine Posts auf der Pinnwand.", "bk.loadErr": "Die Pinnwand wurde nicht geladen.", "bk.retry": "Erneut versuchen", "bk.more": "Mehr Posts", "bk.open": "Auf Instagram öffnen", "bk.report": "Melden", "bk.remove": "Von der Pinnwand nehmen", "bk.removed": "Post von der Pinnwand genommen.", "bk.hidden": "Post für alle ausgeblendet.", "bk.video": "Video", "bk.album": "Album", "bk.gone": "Dieser Post ist nicht mehr auf der Pinnwand.", "bk.note": "Die Posts kommen etwa alle 20 Minuten von Instagram; die Fotos bleiben auf Instagram.", "bk.privacy": "Was die Seite über dein Instagram weiß", "bk.meTitle": "Dein Instagram", "bk.signIn": "Melde dich auf der Seite an, um dein Instagram zu verbinden.", "bk.connectTx": "Verbinde dein professionelles Instagram-Konto: Deine neuen Posts erscheinen hier, und wer dir auf der Seite folgt, bekommt eine Benachrichtigung.", "bk.connect": "Instagram verbinden", "bk.proOnly": "Du brauchst ein professionelles Konto (Creator oder Business): Es lässt sich kostenlos in den Instagram-Einstellungen aktivieren.", "bk.connecting": "Weiter zu Instagram…", "bk.notReady": "Die Verbindung mit Instagram ist noch nicht aktiv. Versuch es später noch einmal.", "bk.needProfile": "Vervollständige zuerst dein Profil auf der Seite.", "bk.connected": "Verbunden", "bk.expired": "Die Verbindung ist abgelaufen: Verbinde dein Instagram neu.", "bk.reconnect": "Instagram neu verbinden", "bk.lastCheck": "zuletzt geprüft {t}", "bk.destQ": "Im Pop-up der Startseite führen deine Posts zu:", "bk.destIg": "den Post auf Instagram", "bk.destFb": "deine Facebook-Seite", "bk.destPt": "deine Patreon-Seite", "bk.destPh": "Der Link zu deiner Seite", "bk.destFbBad": "Gib den Link zu einer Facebook-Seite ein (facebook.com/…).", "bk.destPtBad": "Gib den Link zu einer Patreon-Seite ein (patreon.com/…).", "bk.save": "Speichern", "bk.saved": "Gespeichert.", "bk.popup": "Meine neuen Posts im Pop-up der Startseite zeigen", "bk.unlink": "Instagram trennen", "bk.unlinkSure": "Ja, trennen", "bk.unlinkTx": "Wenn du trennst, verschwinden deine Posts von der Pinnwand.", "bk.unlinked": "Instagram getrennt: Deine Posts sind nicht mehr auf der Pinnwand.", "bk.restore": "Entfernte Posts zurückholen ({n})", "bk.restored": "Posts wieder auf der Pinnwand.", "bk.rOk": "Instagram verbunden! Deine Posts sind auf der Pinnwand.", "bk.rNo": "Verbindung abgebrochen.", "bk.rOld": "Es ist zu viel Zeit vergangen: Versuch noch einmal, Instagram zu verbinden.", "bk.rErr": "Instagram hat die Verbindung nicht abgeschlossen. Versuch es noch einmal: Du brauchst ein professionelles Konto.", "bk.popKick": "Neuer Post!", "bk.popIg": "Auf Instagram ansehen", "bk.popFb": "Zu Facebook", "bk.popPt": "Zu Patreon", "bk.popClose": "Schließen", "bk.popAria": "Ein neuer Post auf der Pinnwand", "bk.nPost": "hat einen neuen Post auf Instagram veröffentlicht", "bk.nExpired": "ist nicht mehr mit der Seite verbunden: Verbinde es neu über die Pinnwand", "bk.pillTitle": "Mit Instagram verbunden: Die Posts sind auf der Pinnwand", "bk.editorBtn": "Instagram mit der Pinnwand verbinden", "bk.modType": "Pinnwand-Post (Instagram)", "bk.modUnlink": "Konto trennen"});
-Object.assign(STR.pt, {"ig.hl.bacheca": "Mural", "bk.title": "Mural", "bk.sub": "Os posts do Instagram de quem está no site", "bk.close": "Fechar o mural", "bk.all": "Todos", "bk.following": "Quem você segue", "bk.empty": "Ainda não há posts. Conecte seu Instagram e estreie o mural!", "bk.emptyFol": "Quem você segue ainda não tem posts no mural.", "bk.loadErr": "O mural não carregou.", "bk.retry": "Tentar de novo", "bk.more": "Mais posts", "bk.open": "Abrir no Instagram", "bk.report": "Denunciar", "bk.remove": "Tirar do mural", "bk.removed": "Post tirado do mural.", "bk.hidden": "Post ocultado para todos.", "bk.video": "Vídeo", "bk.album": "Álbum", "bk.gone": "Este post não está mais no mural.", "bk.note": "Os posts chegam do Instagram a cada 20 minutos, mais ou menos; as fotos ficam no Instagram.", "bk.privacy": "O que o site sabe do seu Instagram", "bk.meTitle": "Seu Instagram", "bk.signIn": "Entre no site para conectar seu Instagram.", "bk.connectTx": "Conecte sua conta profissional do Instagram: seus novos posts vão aparecer aqui e quem segue você no site vai receber um aviso.", "bk.connect": "Conectar Instagram", "bk.proOnly": "É preciso uma conta profissional (Criador ou Empresa): ela é ativada de graça nas configurações do Instagram.", "bk.connecting": "Levando você ao Instagram…", "bk.notReady": "A conexão com o Instagram ainda não está ativa. Tente mais tarde.", "bk.needProfile": "Primeiro complete seu perfil no site.", "bk.connected": "Conectado", "bk.expired": "A conexão expirou: conecte seu Instagram de novo.", "bk.reconnect": "Conectar o Instagram de novo", "bk.lastCheck": "última verificação {t}", "bk.destQ": "No pop-up da página inicial, seus posts levam a:", "bk.destIg": "o post no Instagram", "bk.destFb": "sua página do Facebook", "bk.destPt": "sua página do Patreon", "bk.destPh": "O link da sua página", "bk.destFbBad": "Escreva o link de uma página do Facebook (facebook.com/…).", "bk.destPtBad": "Escreva o link de uma página do Patreon (patreon.com/…).", "bk.save": "Salvar", "bk.saved": "Salvo.", "bk.popup": "Mostrar meus posts novos no pop-up da página inicial", "bk.unlink": "Desconectar o Instagram", "bk.unlinkSure": "Sim, desconectar", "bk.unlinkTx": "Ao desconectar, seus posts somem do mural.", "bk.unlinked": "Instagram desconectado: seus posts não estão mais no mural.", "bk.restore": "Recolocar os posts tirados ({n})", "bk.restored": "Posts de volta no mural.", "bk.rOk": "Instagram conectado! Seus posts estão no mural.", "bk.rNo": "Conexão cancelada.", "bk.rOld": "Passou tempo demais: tente conectar o Instagram de novo.", "bk.rErr": "O Instagram não concluiu a conexão. Tente de novo: é preciso uma conta profissional.", "bk.popKick": "Post novo!", "bk.popIg": "Ver no Instagram", "bk.popFb": "Ir ao Facebook", "bk.popPt": "Ir ao Patreon", "bk.popClose": "Fechar", "bk.popAria": "Um post novo no mural", "bk.nPost": "publicou um post novo no Instagram", "bk.nExpired": "não está mais conectado ao site: conecte de novo pelo Mural", "bk.pillTitle": "Conectado ao Instagram: os posts estão no Mural", "bk.editorBtn": "Conectar o Instagram ao Mural", "bk.modType": "Post do Mural (Instagram)", "bk.modUnlink": "Desconectar a conta"});
-Object.assign(STR.ru, {"ig.hl.bacheca": "Доска", "bk.title": "Доска", "bk.sub": "Посты в Instagram участников сайта", "bk.close": "Закрыть доску", "bk.all": "Все", "bk.following": "Подписки", "bk.empty": "Постов пока нет. Подключите свой Instagram и откройте доску первыми!", "bk.emptyFol": "У тех, на кого вы подписаны, пока нет постов на доске.", "bk.loadErr": "Доска не загрузилась.", "bk.retry": "Повторить", "bk.more": "Ещё посты", "bk.open": "Открыть в Instagram", "bk.report": "Пожаловаться", "bk.remove": "Убрать с доски", "bk.removed": "Пост убран с доски.", "bk.hidden": "Пост скрыт для всех.", "bk.video": "Видео", "bk.album": "Альбом", "bk.gone": "Этого поста больше нет на доске.", "bk.note": "Посты приходят из Instagram примерно каждые 20 минут; фотографии остаются в Instagram.", "bk.privacy": "Что сайт знает о вашем Instagram", "bk.meTitle": "Ваш Instagram", "bk.signIn": "Войдите на сайт, чтобы подключить свой Instagram.", "bk.connectTx": "Подключите профессиональный аккаунт Instagram: ваши новые посты появятся здесь, а ваши подписчики на сайте получат уведомление.", "bk.connect": "Подключить Instagram", "bk.proOnly": "Нужен профессиональный аккаунт (автора или бизнес-аккаунт): его можно бесплатно включить в настройках Instagram.", "bk.connecting": "Переходим в Instagram…", "bk.notReady": "Подключение к Instagram пока не работает. Попробуйте позже.", "bk.needProfile": "Сначала заполните свой профиль на сайте.", "bk.connected": "Подключён", "bk.expired": "Подключение истекло: подключите Instagram заново.", "bk.reconnect": "Подключить Instagram заново", "bk.lastCheck": "последняя проверка: {t}", "bk.destQ": "Во всплывающем окне на главной ваши посты ведут на:", "bk.destIg": "пост в Instagram", "bk.destFb": "вашу страницу в Facebook", "bk.destPt": "вашу страницу в Patreon", "bk.destPh": "Ссылка на вашу страницу", "bk.destFbBad": "Введите ссылку на страницу Facebook (facebook.com/…).", "bk.destPtBad": "Введите ссылку на страницу Patreon (patreon.com/…).", "bk.save": "Сохранить", "bk.saved": "Сохранено.", "bk.popup": "Показывать мои новые посты во всплывающем окне на главной", "bk.unlink": "Отключить Instagram", "bk.unlinkSure": "Да, отключить", "bk.unlinkTx": "После отключения ваши посты исчезнут с доски.", "bk.unlinked": "Instagram отключён: ваших постов больше нет на доске.", "bk.restore": "Вернуть убранные посты ({n})", "bk.restored": "Посты снова на доске.", "bk.rOk": "Instagram подключён! Ваши посты на доске.", "bk.rNo": "Подключение отменено.", "bk.rOld": "Прошло слишком много времени: попробуйте подключить Instagram ещё раз.", "bk.rErr": "Instagram не завершил подключение. Попробуйте ещё раз: нужен профессиональный аккаунт.", "bk.popKick": "Новый пост!", "bk.popIg": "Смотреть в Instagram", "bk.popFb": "Перейти в Facebook", "bk.popPt": "Перейти в Patreon", "bk.popClose": "Закрыть", "bk.popAria": "Новый пост на доске", "bk.nPost": "опубликовал(а) новый пост в Instagram", "bk.nExpired": "больше не подключён к сайту: подключите его заново на Доске", "bk.pillTitle": "Подключён к Instagram: посты есть на Доске", "bk.editorBtn": "Подключить Instagram к Доске", "bk.modType": "Пост на Доске (Instagram)", "bk.modUnlink": "Отключить аккаунт"});
-Object.assign(STR.zh, {"ig.hl.bacheca": "展示墙", "bk.title": "展示墙", "bk.sub": "本站成员的 Instagram 帖子", "bk.close": "关闭展示墙", "bk.all": "全部", "bk.following": "我关注的", "bk.empty": "还没有帖子。连接你的 Instagram，成为第一个吧！", "bk.emptyFol": "你关注的人还没有帖子。", "bk.loadErr": "展示墙没有加载出来。", "bk.retry": "重试", "bk.more": "更多帖子", "bk.open": "在 Instagram 打开", "bk.report": "举报", "bk.remove": "从展示墙移除", "bk.removed": "帖子已从展示墙移除。", "bk.hidden": "帖子已对所有人隐藏。", "bk.video": "视频", "bk.album": "相册", "bk.gone": "这条帖子已不在展示墙上。", "bk.note": "帖子大约每 20 分钟从 Instagram 同步一次；照片仍保存在 Instagram 上。", "bk.privacy": "本站会知道你的 Instagram 的哪些信息", "bk.meTitle": "你的 Instagram", "bk.signIn": "登录本站即可连接你的 Instagram。", "bk.connectTx": "连接你的 Instagram 专业账号：你的新帖子会出现在这里，本站关注你的人会收到通知。", "bk.connect": "连接 Instagram", "bk.proOnly": "需要专业账号（创作者或商家）：可在 Instagram 设置中免费开通。", "bk.connecting": "正在前往 Instagram…", "bk.notReady": "Instagram 连接功能尚未开放，请稍后再试。", "bk.needProfile": "请先完善你在本站的个人资料。", "bk.connected": "已连接", "bk.expired": "连接已过期：请重新连接你的 Instagram。", "bk.reconnect": "重新连接 Instagram", "bk.lastCheck": "最后检查：{t}", "bk.destQ": "在首页弹窗中，你的帖子会跳转到：", "bk.destIg": "Instagram 上的帖子", "bk.destFb": "你的 Facebook 主页", "bk.destPt": "你的 Patreon 主页", "bk.destPh": "你的主页链接", "bk.destFbBad": "请填写 Facebook 主页的链接（facebook.com/…）。", "bk.destPtBad": "请填写 Patreon 主页的链接（patreon.com/…）。", "bk.save": "保存", "bk.saved": "已保存。", "bk.popup": "在首页弹窗中展示我的新帖子", "bk.unlink": "断开 Instagram", "bk.unlinkSure": "是的，断开", "bk.unlinkTx": "断开后，你的帖子会从展示墙上消失。", "bk.unlinked": "Instagram 已断开：你的帖子已不在展示墙上。", "bk.restore": "恢复已移除的帖子（{n}）", "bk.restored": "帖子已回到展示墙。", "bk.rOk": "Instagram 已连接！你的帖子已在展示墙上。", "bk.rNo": "已取消连接。", "bk.rOld": "等待时间过长：请重新连接 Instagram。", "bk.rErr": "Instagram 没有完成连接。请重试：需要专业账号。", "bk.popKick": "新帖子！", "bk.popIg": "在 Instagram 查看", "bk.popFb": "前往 Facebook", "bk.popPt": "前往 Patreon", "bk.popClose": "关闭", "bk.popAria": "展示墙上有新帖子", "bk.nPost": "在 Instagram 发布了新帖子", "bk.nExpired": "已不再连接到本站：请在展示墙重新连接", "bk.pillTitle": "已连接 Instagram：帖子在展示墙上", "bk.editorBtn": "将 Instagram 连接到展示墙", "bk.modType": "展示墙帖子（Instagram）", "bk.modUnlink": "断开该账号"});
-Object.assign(STR.ja, {"ig.hl.bacheca": "ボード", "bk.title": "ボード", "bk.sub": "サイトのメンバーの Instagram 投稿", "bk.close": "ボードを閉じる", "bk.all": "すべて", "bk.following": "フォロー中", "bk.empty": "まだ投稿がありません。Instagram を連携して、ボードの最初の投稿をしましょう！", "bk.emptyFol": "フォロー中の人の投稿はまだありません。", "bk.loadErr": "ボードを読み込めませんでした。", "bk.retry": "再試行", "bk.more": "さらに表示", "bk.open": "Instagram で開く", "bk.report": "通報する", "bk.remove": "ボードから外す", "bk.removed": "投稿をボードから外しました。", "bk.hidden": "投稿を全員に非表示にしました。", "bk.video": "動画", "bk.album": "アルバム", "bk.gone": "この投稿はもうボードにありません。", "bk.note": "投稿は約20分ごとに Instagram から届きます。写真は Instagram に残ります。", "bk.privacy": "サイトがあなたの Instagram について知ること", "bk.meTitle": "あなたの Instagram", "bk.signIn": "Instagram を連携するには、サイトにログインしてください。", "bk.connectTx": "Instagram のプロアカウントを連携すると、新しい投稿がここに表示され、サイトであなたをフォローしている人に通知が届きます。", "bk.connect": "Instagram を連携", "bk.proOnly": "プロアカウント（クリエイターまたはビジネス）が必要です。Instagram の設定から無料で切り替えられます。", "bk.connecting": "Instagram に移動しています…", "bk.notReady": "Instagram との連携はまだ有効になっていません。後でもう一度お試しください。", "bk.needProfile": "先にサイトのプロフィールを完成させてください。", "bk.connected": "連携済み", "bk.expired": "連携の期限が切れました。Instagram をもう一度連携してください。", "bk.reconnect": "Instagram を再連携", "bk.lastCheck": "最終確認：{t}", "bk.destQ": "ホームのポップアップで、あなたの投稿のリンク先：", "bk.destIg": "Instagram の投稿", "bk.destFb": "あなたの Facebook ページ", "bk.destPt": "あなたの Patreon ページ", "bk.destPh": "あなたのページのリンク", "bk.destFbBad": "Facebook ページのリンクを入力してください（facebook.com/…）。", "bk.destPtBad": "Patreon ページのリンクを入力してください（patreon.com/…）。", "bk.save": "保存", "bk.saved": "保存しました。", "bk.popup": "新しい投稿をホームのポップアップに表示する", "bk.unlink": "Instagram の連携を解除", "bk.unlinkSure": "はい、解除します", "bk.unlinkTx": "連携を解除すると、あなたの投稿はボードから消えます。", "bk.unlinked": "Instagram の連携を解除しました。あなたの投稿はボードから消えました。", "bk.restore": "外した投稿を戻す（{n}）", "bk.restored": "投稿をボードに戻しました。", "bk.rOk": "Instagram を連携しました！あなたの投稿はボードにあります。", "bk.rNo": "連携をキャンセルしました。", "bk.rOld": "時間が経ちすぎました。もう一度 Instagram を連携してください。", "bk.rErr": "Instagram の連携が完了しませんでした。もう一度お試しください。プロアカウントが必要です。", "bk.popKick": "新着投稿！", "bk.popIg": "Instagram で見る", "bk.popFb": "Facebook へ", "bk.popPt": "Patreon へ", "bk.popClose": "閉じる", "bk.popAria": "ボードに新しい投稿", "bk.nPost": "が Instagram に新しい投稿をしました", "bk.nExpired": "はサイトとの連携が切れました。ボードから再連携してください", "bk.pillTitle": "Instagram と連携済み：投稿はボードにあります", "bk.editorBtn": "Instagram をボードに連携", "bk.modType": "ボードの投稿（Instagram）", "bk.modUnlink": "アカウントの連携を解除"});
-Object.assign(STR.hi, {"ig.hl.bacheca": "बोर्ड", "bk.title": "बोर्ड", "bk.sub": "साइट पर मौजूद लोगों की Instagram पोस्ट", "bk.close": "बोर्ड बंद करें", "bk.all": "सभी", "bk.following": "जिन्हें आप फ़ॉलो करते हैं", "bk.empty": "अभी कोई पोस्ट नहीं है। अपना Instagram जोड़ें और बोर्ड की शुरुआत करें!", "bk.emptyFol": "जिन्हें आप फ़ॉलो करते हैं, उनकी अभी बोर्ड पर कोई पोस्ट नहीं है।", "bk.loadErr": "बोर्ड लोड नहीं हुआ।", "bk.retry": "फिर से कोशिश करें", "bk.more": "और पोस्ट", "bk.open": "Instagram पर खोलें", "bk.report": "रिपोर्ट करें", "bk.remove": "बोर्ड से हटाएँ", "bk.removed": "पोस्ट बोर्ड से हटा दी गई।", "bk.hidden": "पोस्ट सबसे छिपा दी गई।", "bk.video": "वीडियो", "bk.album": "एल्बम", "bk.gone": "यह पोस्ट अब बोर्ड पर नहीं है।", "bk.note": "पोस्ट लगभग हर 20 मिनट में Instagram से आती हैं; तस्वीरें Instagram पर ही रहती हैं।", "bk.privacy": "साइट आपके Instagram के बारे में क्या जानती है", "bk.meTitle": "आपका Instagram", "bk.signIn": "अपना Instagram जोड़ने के लिए साइट में लॉग इन करें।", "bk.connectTx": "अपना प्रोफ़ेशनल Instagram अकाउंट जोड़ें: आपकी नई पोस्ट यहाँ दिखेंगी और साइट पर आपको फ़ॉलो करने वालों को सूचना मिलेगी।", "bk.connect": "Instagram जोड़ें", "bk.proOnly": "प्रोफ़ेशनल अकाउंट (क्रिएटर या बिज़नेस) चाहिए: इसे Instagram की सेटिंग्स में मुफ़्त में चालू किया जा सकता है।", "bk.connecting": "आपको Instagram पर ले जा रहे हैं…", "bk.notReady": "Instagram से जुड़ना अभी चालू नहीं है। बाद में फिर कोशिश करें।", "bk.needProfile": "पहले साइट पर अपनी प्रोफ़ाइल पूरी करें।", "bk.connected": "जुड़ा है", "bk.expired": "जुड़ाव की अवधि ख़त्म हो गई: अपना Instagram फिर से जोड़ें।", "bk.reconnect": "Instagram फिर से जोड़ें", "bk.lastCheck": "आख़िरी जाँच: {t}", "bk.destQ": "होम के पॉप-अप में आपकी पोस्ट यहाँ ले जाती हैं:", "bk.destIg": "Instagram पर पोस्ट", "bk.destFb": "आपका Facebook पेज", "bk.destPt": "आपका Patreon पेज", "bk.destPh": "आपके पेज का लिंक", "bk.destFbBad": "किसी Facebook पेज का लिंक लिखें (facebook.com/…)।", "bk.destPtBad": "किसी Patreon पेज का लिंक लिखें (patreon.com/…)।", "bk.save": "सहेजें", "bk.saved": "सहेज लिया।", "bk.popup": "मेरी नई पोस्ट होम के पॉप-अप में दिखाएँ", "bk.unlink": "Instagram हटाएँ", "bk.unlinkSure": "हाँ, हटाएँ", "bk.unlinkTx": "हटाने पर आपकी पोस्ट बोर्ड से गायब हो जाएँगी।", "bk.unlinked": "Instagram हटा दिया गया: आपकी पोस्ट अब बोर्ड पर नहीं हैं।", "bk.restore": "हटाई गई पोस्ट वापस लाएँ ({n})", "bk.restored": "पोस्ट फिर से बोर्ड पर हैं।", "bk.rOk": "Instagram जुड़ गया! आपकी पोस्ट बोर्ड पर हैं।", "bk.rNo": "जोड़ना रद्द किया गया।", "bk.rOld": "बहुत समय बीत गया: Instagram फिर से जोड़ने की कोशिश करें।", "bk.rErr": "Instagram ने जोड़ना पूरा नहीं किया। फिर कोशिश करें: प्रोफ़ेशनल अकाउंट चाहिए।", "bk.popKick": "नई पोस्ट!", "bk.popIg": "Instagram पर देखें", "bk.popFb": "Facebook पर जाएँ", "bk.popPt": "Patreon पर जाएँ", "bk.popClose": "बंद करें", "bk.popAria": "बोर्ड पर नई पोस्ट", "bk.nPost": "ने Instagram पर नई पोस्ट डाली", "bk.nExpired": "अब साइट से जुड़ा नहीं है: बोर्ड से इसे फिर से जोड़ें", "bk.pillTitle": "Instagram से जुड़ा: पोस्ट बोर्ड पर हैं", "bk.editorBtn": "Instagram को बोर्ड से जोड़ें", "bk.modType": "बोर्ड की पोस्ट (Instagram)", "bk.modUnlink": "अकाउंट हटाएँ"});
-Object.assign(STR.bn, {"ig.hl.bacheca": "বোর্ড", "bk.title": "বোর্ড", "bk.sub": "সাইটের সদস্যদের Instagram পোস্ট", "bk.close": "বোর্ড বন্ধ করুন", "bk.all": "সব", "bk.following": "যাদের অনুসরণ করেন", "bk.empty": "এখনও কোনো পোস্ট নেই। আপনার Instagram যুক্ত করুন আর বোর্ডের শুরুটা করুন!", "bk.emptyFol": "আপনি যাদের অনুসরণ করেন, তাদের এখনও বোর্ডে কোনো পোস্ট নেই।", "bk.loadErr": "বোর্ড লোড হয়নি।", "bk.retry": "আবার চেষ্টা করুন", "bk.more": "আরও পোস্ট", "bk.open": "Instagram-এ খুলুন", "bk.report": "রিপোর্ট করুন", "bk.remove": "বোর্ড থেকে সরান", "bk.removed": "পোস্টটি বোর্ড থেকে সরানো হয়েছে।", "bk.hidden": "পোস্টটি সবার কাছ থেকে লুকানো হয়েছে।", "bk.video": "ভিডিও", "bk.album": "অ্যালবাম", "bk.gone": "এই পোস্টটি আর বোর্ডে নেই।", "bk.note": "পোস্ট প্রায় প্রতি ২০ মিনিটে Instagram থেকে আসে; ছবিগুলো Instagram-এই থাকে।", "bk.privacy": "সাইট আপনার Instagram সম্পর্কে কী জানে", "bk.meTitle": "আপনার Instagram", "bk.signIn": "আপনার Instagram যুক্ত করতে সাইটে লগ ইন করুন।", "bk.connectTx": "আপনার প্রফেশনাল Instagram অ্যাকাউন্ট যুক্ত করুন: আপনার নতুন পোস্ট এখানে আসবে আর সাইটে যারা আপনাকে অনুসরণ করে তারা একটি বিজ্ঞপ্তি পাবে।", "bk.connect": "Instagram যুক্ত করুন", "bk.proOnly": "একটি প্রফেশনাল অ্যাকাউন্ট (ক্রিয়েটর বা বিজনেস) লাগবে: Instagram-এর সেটিংসে বিনামূল্যে চালু করা যায়।", "bk.connecting": "আপনাকে Instagram-এ নিয়ে যাচ্ছি…", "bk.notReady": "Instagram-এর সঙ্গে সংযোগ এখনও চালু হয়নি। পরে আবার চেষ্টা করুন।", "bk.needProfile": "আগে সাইটে আপনার প্রোফাইল সম্পূর্ণ করুন।", "bk.connected": "যুক্ত", "bk.expired": "সংযোগের মেয়াদ শেষ: আপনার Instagram আবার যুক্ত করুন।", "bk.reconnect": "Instagram আবার যুক্ত করুন", "bk.lastCheck": "শেষ যাচাই: {t}", "bk.destQ": "হোমের পপ-আপে আপনার পোস্ট নিয়ে যায়:", "bk.destIg": "Instagram-এর পোস্ট", "bk.destFb": "আপনার Facebook পেজ", "bk.destPt": "আপনার Patreon পেজ", "bk.destPh": "আপনার পেজের লিংক", "bk.destFbBad": "একটি Facebook পেজের লিংক লিখুন (facebook.com/…)।", "bk.destPtBad": "একটি Patreon পেজের লিংক লিখুন (patreon.com/…)।", "bk.save": "সংরক্ষণ করুন", "bk.saved": "সংরক্ষিত।", "bk.popup": "আমার নতুন পোস্ট হোমের পপ-আপে দেখান", "bk.unlink": "Instagram বিচ্ছিন্ন করুন", "bk.unlinkSure": "হ্যাঁ, বিচ্ছিন্ন করুন", "bk.unlinkTx": "বিচ্ছিন্ন করলে আপনার পোস্টগুলো বোর্ড থেকে মুছে যাবে।", "bk.unlinked": "Instagram বিচ্ছিন্ন হয়েছে: আপনার পোস্ট আর বোর্ডে নেই।", "bk.restore": "সরানো পোস্ট ফিরিয়ে আনুন ({n})", "bk.restored": "পোস্টগুলো আবার বোর্ডে।", "bk.rOk": "Instagram যুক্ত হয়েছে! আপনার পোস্ট বোর্ডে আছে।", "bk.rNo": "সংযোগ বাতিল হয়েছে।", "bk.rOld": "অনেক সময় পেরিয়ে গেছে: আবার Instagram যুক্ত করার চেষ্টা করুন।", "bk.rErr": "Instagram সংযোগ সম্পূর্ণ করেনি। আবার চেষ্টা করুন: প্রফেশনাল অ্যাকাউন্ট লাগবে।", "bk.popKick": "নতুন পোস্ট!", "bk.popIg": "Instagram-এ দেখুন", "bk.popFb": "Facebook-এ যান", "bk.popPt": "Patreon-এ যান", "bk.popClose": "বন্ধ করুন", "bk.popAria": "বোর্ডে নতুন পোস্ট", "bk.nPost": "Instagram-এ নতুন পোস্ট দিয়েছেন", "bk.nExpired": "আর সাইটের সঙ্গে যুক্ত নেই: বোর্ড থেকে আবার যুক্ত করুন", "bk.pillTitle": "Instagram-এর সঙ্গে যুক্ত: পোস্ট বোর্ডে আছে", "bk.editorBtn": "Instagram বোর্ডের সঙ্গে যুক্ত করুন", "bk.modType": "বোর্ডের পোস্ট (Instagram)", "bk.modUnlink": "অ্যাকাউন্ট বিচ্ছিন্ন করুন"});
-Object.assign(STR.ar, {"ig.hl.bacheca": "اللوحة", "bk.title": "اللوحة", "bk.sub": "منشورات Instagram لأعضاء الموقع", "bk.close": "إغلاق اللوحة", "bk.all": "الكل", "bk.following": "من تتابعهم", "bk.empty": "لا توجد منشورات بعد. اربط حسابك على Instagram وافتتح اللوحة!", "bk.emptyFol": "لا توجد بعد منشورات لمن تتابعهم على اللوحة.", "bk.loadErr": "لم يتم تحميل اللوحة.", "bk.retry": "أعد المحاولة", "bk.more": "المزيد من المنشورات", "bk.open": "افتح على Instagram", "bk.report": "إبلاغ", "bk.remove": "إزالة من اللوحة", "bk.removed": "تمت إزالة المنشور من اللوحة.", "bk.hidden": "تم إخفاء المنشور عن الجميع.", "bk.video": "فيديو", "bk.album": "ألبوم", "bk.gone": "هذا المنشور لم يعد على اللوحة.", "bk.note": "تصل المنشورات من Instagram كل 20 دقيقة تقريبًا؛ وتبقى الصور على Instagram.", "bk.privacy": "ما الذي يعرفه الموقع عن حسابك على Instagram", "bk.meTitle": "حسابك على Instagram", "bk.signIn": "سجّل الدخول إلى الموقع لربط حسابك على Instagram.", "bk.connectTx": "اربط حسابك الاحترافي على Instagram: ستظهر منشوراتك الجديدة هنا، وسيصل إشعار إلى من يتابعونك على الموقع.", "bk.connect": "ربط Instagram", "bk.proOnly": "تحتاج إلى حساب احترافي (صانع محتوى أو نشاط تجاري): يمكن تفعيله مجانًا من إعدادات Instagram.", "bk.connecting": "جارٍ الانتقال إلى Instagram…", "bk.notReady": "الربط مع Instagram غير مفعّل بعد. حاول لاحقًا.", "bk.needProfile": "أكمل ملفك الشخصي على الموقع أولًا.", "bk.connected": "مرتبط", "bk.expired": "انتهت صلاحية الربط: أعد ربط حسابك على Instagram.", "bk.reconnect": "إعادة ربط Instagram", "bk.lastCheck": "آخر فحص: {t}", "bk.destQ": "في النافذة المنبثقة على الصفحة الرئيسية، تؤدي منشوراتك إلى:", "bk.destIg": "المنشور على Instagram", "bk.destFb": "صفحتك على Facebook", "bk.destPt": "صفحتك على Patreon", "bk.destPh": "رابط صفحتك", "bk.destFbBad": "اكتب رابط صفحة على Facebook ‏(facebook.com/…).", "bk.destPtBad": "اكتب رابط صفحة على Patreon ‏(patreon.com/…).", "bk.save": "حفظ", "bk.saved": "تم الحفظ.", "bk.popup": "اعرض منشوراتي الجديدة في النافذة المنبثقة على الصفحة الرئيسية", "bk.unlink": "إلغاء ربط Instagram", "bk.unlinkSure": "نعم، ألغِ الربط", "bk.unlinkTx": "عند إلغاء الربط تختفي منشوراتك من اللوحة.", "bk.unlinked": "تم إلغاء ربط Instagram: لم تعد منشوراتك على اللوحة.", "bk.restore": "إعادة المنشورات المُزالة ({n})", "bk.restored": "عادت المنشورات إلى اللوحة.", "bk.rOk": "تم ربط Instagram! منشوراتك على اللوحة.", "bk.rNo": "تم إلغاء الربط.", "bk.rOld": "مضى وقت طويل: حاول ربط Instagram مرة أخرى.", "bk.rErr": "لم يُكمل Instagram الربط. حاول مرة أخرى: تحتاج إلى حساب احترافي.", "bk.popKick": "منشور جديد!", "bk.popIg": "شاهده على Instagram", "bk.popFb": "انتقل إلى Facebook", "bk.popPt": "انتقل إلى Patreon", "bk.popClose": "إغلاق", "bk.popAria": "منشور جديد على اللوحة", "bk.nPost": "نشر منشورًا جديدًا على Instagram", "bk.nExpired": "لم يعد مرتبطًا بالموقع: أعد ربطه من اللوحة", "bk.pillTitle": "مرتبط بـ Instagram: منشورات هذا الحساب على اللوحة", "bk.editorBtn": "اربط Instagram باللوحة", "bk.modType": "منشور على اللوحة (Instagram)", "bk.modUnlink": "إلغاء ربط الحساب"});
-Object.assign(STR.pnb, {"ig.hl.bacheca": "بورڈ", "bk.title": "بورڈ", "bk.sub": "سائٹ اُتے موجود لوکاں دیاں Instagram پوسٹاں", "bk.close": "بورڈ بند کرو", "bk.all": "سارے", "bk.following": "جنہاں نوں تسیں فالو کردے او", "bk.empty": "حالے کوئی پوسٹ نہیں۔ اپنا Instagram جوڑو تے بورڈ دی شروعات کرو!", "bk.emptyFol": "جنہاں نوں تسیں فالو کردے او، اوہناں دی حالے بورڈ اُتے کوئی پوسٹ نہیں۔", "bk.loadErr": "بورڈ لوڈ نہیں ہویا۔", "bk.retry": "فیر کوشش کرو", "bk.more": "ہور پوسٹاں", "bk.open": "Instagram اُتے کھولو", "bk.report": "رپورٹ کرو", "bk.remove": "بورڈ توں ہٹاؤ", "bk.removed": "پوسٹ بورڈ توں ہٹا دتی گئی۔", "bk.hidden": "پوسٹ سب توں لُکا دتی گئی۔", "bk.video": "ویڈیو", "bk.album": "البم", "bk.gone": "ایہہ پوسٹ ہُن بورڈ اُتے نہیں۔", "bk.note": "پوسٹاں تقریباً ہر 20 منٹ بعد Instagram توں آندیاں نیں؛ تصویراں Instagram اُتے ای رہندیاں نیں۔", "bk.privacy": "سائٹ تہاڈے Instagram بارے کیہ جاندی اے", "bk.meTitle": "تہاڈا Instagram", "bk.signIn": "اپنا Instagram جوڑن لئی سائٹ وچ لاگ اِن کرو۔", "bk.connectTx": "اپنا پروفیشنل Instagram اکاؤنٹ جوڑو: تہاڈیاں نویاں پوسٹاں ایتھے آؤن گیاں تے سائٹ اُتے تہانوں فالو کرن والیاں نوں اطلاع ملے گی۔", "bk.connect": "Instagram جوڑو", "bk.proOnly": "پروفیشنل اکاؤنٹ (کریئیٹر یا بزنس) چاہیدا اے: ایہہ Instagram دیاں سیٹنگاں وچ مفت چالو ہو جاندا اے۔", "bk.connecting": "تہانوں Instagram اُتے لے جا رہے آں…", "bk.notReady": "Instagram نال جوڑ حالے چالو نہیں۔ بعد وچ فیر کوشش کرو۔", "bk.needProfile": "پہلاں سائٹ اُتے اپنی پروفائل پوری کرو۔", "bk.connected": "جُڑیا ہویا", "bk.expired": "جوڑ دی میعاد مُک گئی: اپنا Instagram فیر جوڑو۔", "bk.reconnect": "Instagram فیر جوڑو", "bk.lastCheck": "آخری جانچ: {t}", "bk.destQ": "ہوم دے پاپ اَپ وچ تہاڈیاں پوسٹاں ایتھے لے جاندیاں نیں:", "bk.destIg": "Instagram اُتے پوسٹ", "bk.destFb": "تہاڈا Facebook پیج", "bk.destPt": "تہاڈا Patreon پیج", "bk.destPh": "تہاڈے پیج دا لنک", "bk.destFbBad": "کسے Facebook پیج دا لنک لکھو (facebook.com/…)۔", "bk.destPtBad": "کسے Patreon پیج دا لنک لکھو (patreon.com/…)۔", "bk.save": "محفوظ کرو", "bk.saved": "محفوظ ہو گیا۔", "bk.popup": "میریاں نویاں پوسٹاں ہوم دے پاپ اَپ وچ وکھاؤ", "bk.unlink": "Instagram وکھ کرو", "bk.unlinkSure": "ہاں، وکھ کرو", "bk.unlinkTx": "وکھ کرن نال تہاڈیاں پوسٹاں بورڈ توں غائب ہو جان گیاں۔", "bk.unlinked": "Instagram وکھ ہو گیا: تہاڈیاں پوسٹاں ہُن بورڈ اُتے نہیں۔", "bk.restore": "ہٹائیاں پوسٹاں واپس لیاؤ ({n})", "bk.restored": "پوسٹاں فیر بورڈ اُتے آ گئیاں۔", "bk.rOk": "Instagram جُڑ گیا! تہاڈیاں پوسٹاں بورڈ اُتے نیں۔", "bk.rNo": "جوڑنا رد ہو گیا۔", "bk.rOld": "بہت ویلا لنگھ گیا: فیر Instagram جوڑن دی کوشش کرو۔", "bk.rErr": "Instagram نے جوڑ پورا نہیں کیتا۔ فیر کوشش کرو: پروفیشنل اکاؤنٹ چاہیدا اے۔", "bk.popKick": "نویں پوسٹ!", "bk.popIg": "Instagram اُتے ویکھو", "bk.popFb": "Facebook اُتے جاؤ", "bk.popPt": "Patreon اُتے جاؤ", "bk.popClose": "بند کرو", "bk.popAria": "بورڈ اُتے نویں پوسٹ", "bk.nPost": "نے Instagram اُتے نویں پوسٹ پائی اے", "bk.nExpired": "ہُن سائٹ نال جُڑیا ہویا نہیں: بورڈ توں فیر جوڑو", "bk.pillTitle": "Instagram نال جُڑیا: پوسٹاں بورڈ اُتے نیں", "bk.editorBtn": "Instagram نوں بورڈ نال جوڑو", "bk.modType": "بورڈ دی پوسٹ (Instagram)", "bk.modUnlink": "اکاؤنٹ وکھ کرو"});
-Object.assign(STR.ro, {"ig.hl.bacheca": "Panou", "bk.title": "Panou", "bk.sub": "Postările de Instagram ale celor de pe site", "bk.close": "Închide panoul", "bk.all": "Toate", "bk.following": "Pe cine urmărești", "bk.empty": "Încă nu sunt postări. Conectează-ți Instagramul și inaugurează panoul!", "bk.emptyFol": "Cei pe care îi urmărești nu au încă postări pe panou.", "bk.loadErr": "Panoul nu s-a încărcat.", "bk.retry": "Reîncearcă", "bk.more": "Mai multe postări", "bk.open": "Deschide pe Instagram", "bk.report": "Raportează", "bk.remove": "Scoate de pe panou", "bk.removed": "Postarea a fost scoasă de pe panou.", "bk.hidden": "Postarea a fost ascunsă pentru toți.", "bk.video": "Video", "bk.album": "Album", "bk.gone": "Această postare nu mai este pe panou.", "bk.note": "Postările vin de pe Instagram cam la fiecare 20 de minute; fotografiile rămân pe Instagram.", "bk.privacy": "Ce știe site-ul despre Instagramul tău", "bk.meTitle": "Instagramul tău", "bk.signIn": "Conectează-te pe site ca să-ți legi Instagramul.", "bk.connectTx": "Conectează-ți contul profesional de Instagram: postările tale noi vor apărea aici, iar cei care te urmăresc pe site vor primi o notificare.", "bk.connect": "Conectează Instagram", "bk.proOnly": "Ai nevoie de un cont profesional (Creator sau Business): se activează gratuit din setările Instagram.", "bk.connecting": "Te duc pe Instagram…", "bk.notReady": "Legătura cu Instagram nu este încă activă. Încearcă mai târziu.", "bk.needProfile": "Mai întâi completează-ți profilul de pe site.", "bk.connected": "Conectat", "bk.expired": "Legătura a expirat: conectează-ți din nou Instagramul.", "bk.reconnect": "Reconectează Instagram", "bk.lastCheck": "ultima verificare: {t}", "bk.destQ": "În fereastra de pe pagina principală, postările tale duc la:", "bk.destIg": "postarea de pe Instagram", "bk.destFb": "pagina ta de Facebook", "bk.destPt": "pagina ta de Patreon", "bk.destPh": "Linkul paginii tale", "bk.destFbBad": "Scrie linkul unei pagini de Facebook (facebook.com/…).", "bk.destPtBad": "Scrie linkul unei pagini de Patreon (patreon.com/…).", "bk.save": "Salvează", "bk.saved": "Salvat.", "bk.popup": "Arată postările mele noi în fereastra de pe pagina principală", "bk.unlink": "Deconectează Instagram", "bk.unlinkSure": "Da, deconectează", "bk.unlinkTx": "Dacă deconectezi, postările tale dispar de pe panou.", "bk.unlinked": "Instagram deconectat: postările tale nu mai sunt pe panou.", "bk.restore": "Pune înapoi postările scoase ({n})", "bk.restored": "Postările sunt din nou pe panou.", "bk.rOk": "Instagram conectat! Postările tale sunt pe panou.", "bk.rNo": "Conectare anulată.", "bk.rOld": "A trecut prea mult timp: încearcă din nou să conectezi Instagram.", "bk.rErr": "Instagram nu a finalizat conectarea. Încearcă din nou: ai nevoie de un cont profesional.", "bk.popKick": "Postare nouă!", "bk.popIg": "Vezi pe Instagram", "bk.popFb": "Mergi pe Facebook", "bk.popPt": "Mergi pe Patreon", "bk.popClose": "Închide", "bk.popAria": "O postare nouă pe panou", "bk.nPost": "a publicat o postare nouă pe Instagram", "bk.nExpired": "nu mai este conectat la site: reconectează-l din Panou", "bk.pillTitle": "Conectat cu Instagram: postările sunt pe Panou", "bk.editorBtn": "Conectează Instagram la Panou", "bk.modType": "Postare de pe Panou (Instagram)", "bk.modUnlink": "Deconectează contul"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -12079,7 +12064,7 @@ function renderChatInfo(otherUserId){
     var socialDefs = [['social_instagram', 'Instagram'], ['social_twitter', 'X'], ['social_tiktok', 'TikTok'], ['social_website', t('profile.website')]];
     var socials = socialDefs.filter(function(s){ return p[s[0]]; }).map(function(s){
       var raw = String(p[s[0]]);
-      var href = luxBkSocialHref(s[0], raw); // v301: «@nome» porta al profilo su quel social
+      var href = luxSocialHref(s[0], raw); // v302: «@nome» porta al profilo su quel social
       return '<a class="chat-info-tag" href="' + escapeHtml(href) + '" target="_blank" rel="noopener">' + escapeHtml(s[1]) + '</a>';
     }).join('');
     var favChars = (p.favorite_characters || []).map(function(f){ return '<span class="chat-info-tag">' + escapeHtml(f) + '</span>'; }).join('');
@@ -12674,7 +12659,6 @@ function populateProfileForm(){
   document.getElementById('fGender').value = p.gender || '';
   document.getElementById('profileBannerImg').src = p.banner_url || '';
   document.getElementById('fSocialInstagram').value = p.social_instagram || '';
-  try { luxBkEditorBtn(); } catch(e){} // v301: «Collega Instagram alla Bacheca»
   document.getElementById('fSocialTwitter').value = p.social_twitter || '';
   document.getElementById('fSocialTiktok').value = p.social_tiktok || '';
   document.getElementById('fSocialWebsite').value = p.social_website || '';
@@ -13127,7 +13111,7 @@ function renderNotifPanel(){
 function openNotification(n){
   deleteNotification(n.id);
   document.getElementById('notifPanel').classList.add('hidden');
-  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like|ig_post|ig_expired)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // (v301: la bacheca) // v255: il gruppo, il post, il canale
+  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // v255: il gruppo, il post, il canale
   if(n.type === 'dm_message' && n.source_id){
     if(document.getElementById('chatSection')){
       openChatWithUser(n.source_id, true);
@@ -14937,11 +14921,10 @@ function renderPublicProfilePage(){
       ];
       var socialsHtml = socialDefs.filter(function(s){ return p[s.key]; }).map(function(s){
         var raw = p[s.key];
-        var href = luxBkSocialHref(s.key, raw); // v301: «@nome» porta al profilo su quel social
+        var href = luxSocialHref(s.key, raw); // v302: «@nome» porta al profilo su quel social
         return '<a class="pub-profile-social-pill" href="' + escapeHtml(href) + '" target="_blank" rel="noopener">' + escapeHtml(s.label) + '</a>';
       }).join('');
       document.getElementById('pubProfileSocials').innerHTML = socialsHtml;
-      try { luxBkProfilePill(userId); } catch(e){} // v301: l'Instagram collegato («@nome ✓»)
 
       var metaParts = [];
       document.getElementById('pubProfileName').insertAdjacentHTML('beforeend', verifiedBadge('verified.commenter', !!p.verified)); // v260: accanto al nome, come nel resto del sito
@@ -17079,7 +17062,7 @@ function renderCommunityModeration(){
     .then(function(rows){
       reportsBox.innerHTML = '';
       if(rows.length === 0){ reportsBox.innerHTML = '<p class="form-note">' + t('mod.empty') + '</p>'; return; }
-      rows.forEach(function(rep){ if(rep.target_type === 'radio_comment') luxCmModRow(reportsBox, rep); else if(rep.target_type === 'ig_post') luxBkModRow(reportsBox, rep); /* v301 */ else renderModRow(reportsBox, rep.target_type, rep.target_id, rep.reason, rep.id); }); // (v299: i commenti alle radio)
+      rows.forEach(function(rep){ if(rep.target_type === 'radio_comment') luxCmModRow(reportsBox, rep); else renderModRow(reportsBox, rep.target_type, rep.target_id, rep.reason, rep.id); }); // (v299: i commenti alle radio)
     })
     .catch(function(err){ console.warn('Reports load failed:', err); });
 
@@ -22630,7 +22613,6 @@ function luxPfLoad(){
 }
 var LUX_PF_HL = [ // i «momenti in evidenza»: le sezioni del sito
   { k: 'radio', href: '', ico: '<path d="M5 9h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1z"/><path d="M8 9l8-5"/><circle cx="15.5" cy="14" r="2.3"/><path d="M7 12.5h3M7 15.5h3"/>' },
-  { k: 'bacheca', href: 'index.html?bacheca=1', ico: '<path d="M4 8h3.2l1.6-2.2h6.4L16.8 8H20a1 1 0 0 1 1 1v9.2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.4" r="3.6"/>' }, // v301: la Bacheca Instagram
   { k: 'luxtify', href: 'luxtify.html', ico: '<path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>' },
   { k: 'library', href: 'schedario.html#library', ico: '<path d="M5 4h4v16H5zM10 4h4v16h-4z"/><path d="M15.5 5.2l3.8-1 3.2 15.5-3.8 1z"/>' },
   { k: 'blog', href: 'blog.html', ico: '<path d="M20 3c-6 1-11 6-13 13l-2 5 5-2c7-2 12-7 13-13"/><path d="M7 17l4-4"/>' },
@@ -22675,7 +22657,7 @@ function luxPfHtml(){
       '<p class="ig-bio">' + escapeHtml(t('ig.bio')) + '</p></div>' +
     '<div class="ig-btns">' + btns + '</div>' +
     '<nav class="ig-hl" aria-label="' + escapeHtml(t('ig.highlights')) + '">' + LUX_PF_HL.map(function(h){
-      return '<a class="ig-hl-i' + luxBkHlCls(h.k) + '" href="' + (h.href || '#') + '" data-ig-hl="' + h.k + '"><span class="ig-hl-ring">' + luxPfBurst('ig-hl-burst') +
+      return '<a class="ig-hl-i" href="' + (h.href || '#') + '" data-ig-hl="' + h.k + '"><span class="ig-hl-ring">' + luxPfBurst('ig-hl-burst') +
         '<svg class="ig-hl-ico" viewBox="0 0 24 24" aria-hidden="true">' + h.ico + '</svg></span><span class="ig-hl-t">' + escapeHtml(t('ig.hl.' + h.k)) + '</span></a>';
     }).join('') + '</nav>' +
   '</div>';
@@ -22683,7 +22665,7 @@ function luxPfHtml(){
 function luxPfPaint(){
   var sec = document.getElementById('luxPfBand');
   if(!sec) return;
-  var key = [currentLang, LPF.me || '', LPF.following, LPF.followers, LPF.members, luxCoverIssueN(), LPF.owner ? LPF.owner.display_name + '|' + LPF.owner.username : '', LBK.fresh ? 'bk' : ''].join('#'); // (v301: il cerchio «Bacheca»)
+  var key = [currentLang, LPF.me || '', LPF.following, LPF.followers, LPF.members, luxCoverIssueN(), LPF.owner ? LPF.owner.display_name + '|' + LPF.owner.username : ''].join('#');
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
   if(sec.getAttribute('data-k') === key) return;
   sec.setAttribute('data-k', key);
@@ -22739,7 +22721,6 @@ function luxPfClick(e){
   if(!a) return;
   var act = a.getAttribute('data-ig-act'), hl = a.getAttribute('data-ig-hl');
   if(hl === 'radio'){ e.preventDefault(); openLuxRadio(); return; }
-  if(hl === 'bacheca'){ e.preventDefault(); luxBkOpen(); return; } // v301
   if(!act) return;
   e.preventDefault();
   if(act === 'follow') luxPfFollow(a);
@@ -23219,690 +23200,19 @@ function luxCmBadges(){
   luxCmCardBadges(); // v300: anche sulle schede (Luxtify, le tue radio, «Altre radio»)
 }
 // per chi amministra: la segnalazione di un commento a una radio (Community › Moderazione): nascondi (cancella) o banna
-/* ============ v301: LA BACHECA INSTAGRAM ============
-   Chi ha un account Instagram professionale (Creator o Business) lo collega con «Collega Instagram»: la funzione
-   ig-auth porta su Instagram e, al ritorno, salva l'account (la chiave per leggere i post la vede solo il server).
-   Ogni 20 minuti il server (ig-poll) mette nella bacheca i post nuovi: subito visibili a tutti, con «Segnala»; chi li
-   ha pubblicati li può togliere, chi amministra li può nascondere. Un post nuovo avvisa chi segue quella persona sul
-   sito (la campanella e, a chi le ha accese, le notifiche del telefono).
-   Nella Home, un pop-up mette in evidenza per qualche secondo un post nuovo (delle ultime 48 ore, una volta sola):
-   toccandolo si va dove ha scelto chi l'ha pubblicato (il post su Instagram, la sua pagina Facebook o Patreon).
-   La bacheca si apre dai cerchi in cima alla Home («Bacheca»), dagli avvisi, dal profilo («Collega Instagram alla
-   Bacheca») e con «?bacheca» nell'indirizzo («?bacheca=<post>»: quel post, in evidenza). Il logo di Instagram non si
-   disegna: un'icona generica (una macchina fotografica). */
-var LBK = { posts: [], acc: {}, prof: {}, at: 0, more: false, busy: false, err: false, filter: 'all', fol: null, focus: null,
-  mine: undefined, mineHidden: 0, mineBusy: false, mineFor: null, notReady: false, conn: false, sure: null,
-  hist: false, skipPop: false, back: null, popWired: false, popDone: false, popT: null, popTries: 0, fresh: false, gen: 0 };
-var LUX_BK_COLS = 'id,user_id,media_type,permalink,caption,thumb_url,posted_at,hidden';
-var LUX_BK_ACOLS = 'user_id,ig_username,account_type,ig_avatar,dest_kind,dest_url,popup,status,connected_at,checked_at';
-var LUX_BK_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-var LUX_BK_PERMA = /^https:\/\/(www\.)?instagram\.com\/[A-Za-z0-9_.\/?=&%-]+$/;
-var LUX_BK_FB = /^https:\/\/([a-z0-9-]+\.)?(facebook\.com|fb\.com|fb\.me)(\/|$)/i;
-var LUX_BK_PT = /^https:\/\/([a-z0-9-]+\.)?patreon\.com(\/|$)/i;
-var LUX_BK_NICK = /^[A-Za-z0-9._]{1,30}$/;
-var LUX_BK_ICO = {
-  cam: '<path d="M4 8h3.2l1.6-2.2h6.4L16.8 8H20a1 1 0 0 1 1 1v9.2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.4" r="3.6"/><path d="M17.6 10.6h.01"/>',
-  x: '<path d="M6 6l12 12M18 6L6 18"/>',
-  out: '<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
-  flag: '<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>',
-  play: '<path d="M8 5.5v13l10.5-6.5z"/>',
-  album: '<rect x="7.5" y="7.5" width="12.5" height="12.5" rx="2"/><path d="M4 16.5V5a1 1 0 0 1 1-1h11.5"/>',
-  off: '<path d="M3 3l18 18"/><path d="M10.6 6.1A9.6 9.6 0 0 1 12 6c5 0 9 6 9 6a16 16 0 0 1-3 3.6M6.4 7.6A16 16 0 0 0 3 12s4 6 9 6a8.6 8.6 0 0 0 4-1"/>',
-  check: '<path d="M5 12.5l4.2 4.2L19 7"/>'
-};
-function luxBkIco(n){ return '<svg class="bk-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + LUX_BK_ICO[n] + '</svg>'; }
-function luxBkGet(path){
-  return fetch(SUPABASE_URL + '/rest/v1/' + path, { headers: communityHeaders() })
-    .then(function(r){ if(!r.ok) throw new Error('bacheca ' + r.status); return r.json(); })
-    .then(function(a){ return Array.isArray(a) ? a : []; });
-}
-// scrivere (con la chiave della persona, rinnovata se serve)
-function luxBkSend(path, method, body, prefer){
-  return Promise.resolve(refreshSessionIfNeeded()).catch(function(){}).then(function(){
-    var s = getSession();
-    if(!s || !s.access_token) throw new Error('login');
-    var h = { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json', 'Prefer': prefer || 'return=minimal' };
-    return fetch(SUPABASE_URL + '/rest/v1/' + path, { method: method, headers: h, body: body === undefined ? undefined : JSON.stringify(body) });
-  }).then(function(r){
-    if(!r.ok) throw new Error('bacheca ' + r.status);
-    return r.status === 204 ? null : r.json().catch(function(){ return null; });
-  });
-}
-function luxBkPostOk(p){
-  return !!(p && LUX_BK_ID.test(String(p.id || '')) && LUX_BK_ID.test(String(p.user_id || '')) && LUX_BK_PERMA.test(String(p.permalink || '')) && String(p.permalink).length <= 300);
-}
-function luxBkUrlOk(u){ u = String(u || ''); return /^https:\/\//i.test(u) && u.length <= 2000 && !/[\s"'<>\\]/.test(u); }
-function luxBkName(uid){
-  var p = LBK.prof[uid] || {}, a = LBK.acc[uid] || {};
-  return String(p.display_name || p.username || a.ig_username || t('notif.someone')).slice(0, 60);
-}
-function luxBkNick(uid){ var a = LBK.acc[uid] || {}; return LUX_BK_NICK.test(String(a.ig_username || '')) ? a.ig_username : ''; }
-// dove porta il post nel pop-up: il post su Instagram, oppure la pagina Facebook o Patreon scelta da chi l'ha pubblicato
-function luxBkDest(p, a){
-  var k = a && a.dest_kind, u = String((a && a.dest_url) || '');
-  if(k === 'facebook' && LUX_BK_FB.test(u) && luxBkUrlOk(u) && u.length <= 300) return { href: u, kind: 'facebook' };
-  if(k === 'patreon' && LUX_BK_PT.test(u) && luxBkUrlOk(u) && u.length <= 300) return { href: u, kind: 'patreon' };
-  return { href: p.permalink, kind: 'instagram' };
-}
-// chi sono gli autori: il nome Instagram e le scelte (ig_accounts), il nome e la foto sul sito (profiles)
-function luxBkPeople(ids){
-  var need = [];
-  ids.forEach(function(id){ if(LUX_BK_ID.test(String(id || '')) && !LBK.acc[id] && need.indexOf(id) === -1) need.push(id); });
-  if(!need.length) return Promise.resolve();
-  var list = need.map(encodeURIComponent).join(',');
-  return Promise.all([
-    luxBkGet('ig_accounts?select=' + LUX_BK_ACOLS + '&user_id=in.(' + list + ')').catch(function(){ return []; }),
-    luxBkGet('profiles?select=id,display_name,username,avatar_url,verified&id=in.(' + list + ')').catch(function(){ return []; })
-  ]).then(function(res){
-    res[0].forEach(function(a){ if(a && a.user_id) LBK.acc[a.user_id] = a; });
-    res[1].forEach(function(p){ if(p && p.id) LBK.prof[p.id] = p; });
-    need.forEach(function(id){ if(!LBK.acc[id]) LBK.acc[id] = { user_id: id, ig_username: '', gone: true }; });
-  });
-}
-function luxBkFollowing(){
-  if(!isSignedIn()) return Promise.resolve([]);
-  var me = currentUserId();
-  if(LBK.fol && LBK.fol.me === me && Date.now() - LBK.fol.at < 120000) return Promise.resolve(LBK.fol.ids);
-  return luxBkGet('follows?follower_id=eq.' + encodeURIComponent(me) + '&select=followed_id&limit=150').then(function(a){
-    var ids = a.map(function(r){ return String(r.followed_id || ''); }).filter(function(id){ return LUX_BK_ID.test(id); });
-    LBK.fol = { me: me, at: Date.now(), ids: ids };
-    return ids;
-  });
-}
-// i post (24 alla volta, dal più nuovo)
-function luxBkLoad(reset){
-  if(!SUPABASE_URL) return Promise.resolve();
-  if(reset){ LBK.posts = []; LBK.more = false; LBK.err = false; LBK.gen++; }
-  else if(LBK.busy) return Promise.resolve();
-  var gen = LBK.gen, filter = LBK.filter;
-  LBK.busy = true;
-  luxBkPaintList();
-  var last = LBK.posts.length ? LBK.posts[LBK.posts.length - 1].posted_at : '';
-  return (filter === 'fol' ? luxBkFollowing() : Promise.resolve(null)).then(function(ids){
-    if(ids && !ids.length) return [];
-    return luxBkGet('ig_posts?select=' + LUX_BK_COLS + '&hidden=is.false&order=posted_at.desc,id.desc&limit=24' +
-      (last ? '&posted_at=lt.' + encodeURIComponent(last) : '') + (ids ? '&user_id=in.(' + ids.map(encodeURIComponent).join(',') + ')' : ''));
-  }).then(function(rows){
-    if(gen !== LBK.gen) return null;
-    LBK.more = rows.length === 24; // (ne sono arrivati 24: forse ce ne sono altri)
-    rows = rows.filter(luxBkPostOk);
-    var have = {};
-    LBK.posts.forEach(function(p){ have[p.id] = 1; });
-    LBK.posts = LBK.posts.concat(rows.filter(function(p){ return !have[p.id]; }));
-    return luxBkPeople(rows.map(function(p){ return p.user_id; }));
-  }).then(function(){
-    if(gen !== LBK.gen) return;
-    LBK.busy = false; LBK.err = false; LBK.at = Date.now();
-    luxBkPaintList();
-    luxBkFocus();
-  }, function(e){
-    if(gen !== LBK.gen) return;
-    LBK.busy = false; LBK.err = true;
-    console.warn('[bacheca]', e);
-    luxBkPaintList();
-  });
-}
-// il post di un avviso (o di un link): in evidenza; se non è tra quelli caricati, si chiede da solo
-function luxBkFocus(){
-  var id = LBK.focus;
-  if(!id || LBK.busy || !document.getElementById('luxBk')) return;
-  var show = function(){
-    var el = document.getElementById('bk-' + id);
-    if(!el) return;
-    LBK.focus = null;
-    try { el.scrollIntoView({ block: 'center', behavior: luxCoverReduced() ? 'auto' : 'smooth' }); } catch(e){ el.scrollIntoView(); }
-    el.classList.remove('is-focus'); void el.offsetWidth; el.classList.add('is-focus');
-    var a = el.querySelector('.bk-pic');
-    if(a){ try { a.focus({ preventScroll: true }); } catch(e2){} }
-  };
-  if(document.getElementById('bk-' + id)){ show(); return; }
-  LBK.focus = null;
-  luxBkGet('ig_posts?id=eq.' + encodeURIComponent(id) + '&select=' + LUX_BK_COLS).then(function(a){
-    var p = a[0];
-    if(!luxBkPostOk(p) || p.hidden){ luxToast(t('bk.gone')); return; }
-    return luxBkPeople([p.user_id]).then(function(){
-      if(!LBK.posts.some(function(x){ return x.id === p.id; })) LBK.posts.unshift(p);
-      luxBkPaintList();
-      LBK.focus = p.id;
-      show();
-    });
-  }).catch(function(){ luxToast(t('bk.gone')); });
-}
-function luxBkCard(p, me, admin){
-  var a = LBK.acc[p.user_id] || {}, pr = LBK.prof[p.user_id] || {}, nick = luxBkNick(p.user_id), name = luxBkName(p.user_id);
-  var thumb = luxBkUrlOk(p.thumb_url) ? p.thumb_url : '';
-  var av = luxBkUrlOk(pr.avatar_url) ? pr.avatar_url : (luxBkUrlOk(a.ig_avatar) ? a.ig_avatar : avatarInitialsDataUri(name, p.user_id));
-  var cap = String(p.caption || '').replace(/\s+/g, ' ').trim();
-  var kind = p.media_type === 'VIDEO' ? '<span class="bk-kind">' + luxBkIco('play') + '<span>' + escapeHtml(t('bk.video')) + '</span></span>'
-    : p.media_type === 'CAROUSEL_ALBUM' ? '<span class="bk-kind">' + luxBkIco('album') + '<span>' + escapeHtml(t('bk.album')) + '</span></span>' : '';
-  var d = luxBkDest(p, a), mine = me && me === p.user_id;
-  var dest = d.kind !== 'instagram' ? '<a class="bk-dest" href="' + escapeHtml(d.href) + '" target="_blank" rel="noopener noreferrer">' + (d.kind === 'facebook' ? 'Facebook' : 'Patreon') + luxBkIco('out') + '</a>' : '';
-  var acts = '<a class="bk-act" href="' + escapeHtml(p.permalink) + '" target="_blank" rel="noopener noreferrer" title="' + escapeHtml(t('bk.open')) + '" aria-label="' + escapeHtml(t('bk.open')) + '">' + luxBkIco('out') + '</a>' +
-    (mine ? '<button type="button" class="bk-act" data-bk-remove="' + p.id + '" title="' + escapeHtml(t('bk.remove')) + '" aria-label="' + escapeHtml(t('bk.remove')) + '">' + luxBkIco('off') + '</button>'
-      : '<button type="button" class="bk-act" data-bk-report="' + p.id + '" title="' + escapeHtml(t('bk.report')) + '" aria-label="' + escapeHtml(t('bk.report')) + '">' + luxBkIco('flag') + '</button>') +
-    (admin && !mine ? '<button type="button" class="bk-act bk-act-adm" data-bk-hide="' + p.id + '" title="' + escapeHtml(t('mod.hide')) + '" aria-label="' + escapeHtml(t('mod.hide')) + '">' + luxBkIco('off') + '</button>' : '');
-  return '<article class="bk-card" id="bk-' + p.id + '" data-bk-id="' + p.id + '">' +
-    '<a class="bk-pic' + (thumb ? '' : ' is-empty') + '" href="' + escapeHtml(p.permalink) + '" target="_blank" rel="noopener noreferrer" aria-label="' + escapeHtml(t('bk.open') + ': ' + (cap ? Array.from(cap).slice(0, 80).join('') : name)) + '">' +
-      (thumb ? '<img src="' + escapeHtml(thumb) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' : '') +
-      '<span class="bk-pic-ph" aria-hidden="true">' + luxBkIco('cam') + '</span>' + kind + '</a>' +
-    '<div class="bk-meta">' +
-      '<a class="bk-who" href="profile.html?user=' + encodeURIComponent(p.user_id) + '"><img class="bk-av" src="' + escapeHtml(av) + '" alt="" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-n="' + escapeHtml(name) + '" data-u="' + p.user_id + '">' +
-        '<span class="bk-name" dir="auto">' + escapeHtml(name) + '</span>' + (pr.verified ? verifiedBadge('verified.commenter', true) : '') + '</a>' +
-      (nick ? '<a class="bk-nick" href="https://www.instagram.com/' + nick + '/" target="_blank" rel="noopener noreferrer" dir="ltr">@' + nick + '</a>' : '') +
-      (cap ? '<p class="bk-cap" dir="auto">' + escapeHtml(Array.from(cap).slice(0, 300).join('')) + '</p>' : '') +
-      '<div class="bk-foot"><time datetime="' + escapeHtml(String(p.posted_at || '')) + '">' + escapeHtml(notifTimeAgo(p.posted_at)) + '</time>' + dest + '<span class="bk-acts">' + acts + '</span></div>' +
-    '</div></article>';
-}
-function luxBkPaintList(){
-  var box = document.getElementById('bkList'), foot = document.getElementById('bkFoot');
-  if(!box || !foot) return;
-  var me = isSignedIn() ? currentUserId() : null, admin = isAdmin();
-  if(!LBK.posts.length){
-    box.classList.add('is-empty');
-    if(LBK.busy) box.innerHTML = '<p class="bk-wait">' + luxBkIco('cam') + '<span>…</span></p>';
-    else if(LBK.err) box.innerHTML = '<div class="bk-empty"><p>' + escapeHtml(t('bk.loadErr')) + '</p><button type="button" class="bk-btn" data-bk-retry>' + escapeHtml(t('bk.retry')) + '</button></div>';
-    else box.innerHTML = '<div class="bk-empty"><span class="bk-empty-art" aria-hidden="true">' + luxPfBurst('bk-empty-burst') + luxBkIco('cam') + '</span><p>' + escapeHtml(t(LBK.filter === 'fol' ? 'bk.emptyFol' : 'bk.empty')) + '</p></div>';
-    foot.innerHTML = '';
-    return;
-  }
-  box.classList.remove('is-empty');
-  box.innerHTML = LBK.posts.map(function(p){ return luxBkCard(p, me, admin); }).join('');
-  foot.innerHTML = LBK.busy ? '<p class="bk-wait">…</p>' : LBK.err ? '<button type="button" class="bk-btn" data-bk-retry-more>' + escapeHtml(t('bk.retry')) + '</button>'
-    : LBK.more ? '<button type="button" class="bk-btn" data-bk-more>' + escapeHtml(t('bk.more')) + '</button>' : '';
-}
-function luxBkPaintTabs(){
-  var el = document.getElementById('bkTabs');
-  if(!el) return;
-  el.hidden = !isSignedIn();
-  if(el.hidden){ if(LBK.filter !== 'all'){ LBK.filter = 'all'; luxBkLoad(true); } return; }
-  el.innerHTML = [['all', 'bk.all'], ['fol', 'bk.following']].map(function(x){
-    return '<button type="button" class="bk-tab" data-bk-filter="' + x[0] + '" aria-pressed="' + (LBK.filter === x[0] ? 'true' : 'false') + '">' + escapeHtml(t(x[1])) + '</button>';
-  }).join('');
-}
-// «Il tuo Instagram»: collega, scegli dove porta il pop-up, scollega
-function luxBkLoadMine(){
-  var me = isSignedIn() ? currentUserId() : null;
-  if(!me){ LBK.mine = null; LBK.mineFor = null; luxBkPaintMe(); return Promise.resolve(); }
-  if(LBK.mineBusy) return Promise.resolve();
-  LBK.mineBusy = true;
-  return Promise.all([
-    luxBkGet('ig_accounts?select=' + LUX_BK_ACOLS + '&user_id=eq.' + encodeURIComponent(me)),
-    luxBkGet('ig_posts?select=id&user_id=eq.' + encodeURIComponent(me) + '&hidden=is.true&limit=50').catch(function(){ return []; })
-  ]).then(function(res){
-    LBK.mineBusy = false;
-    if((isSignedIn() ? currentUserId() : null) !== me) return;
-    LBK.mine = res[0][0] || null; LBK.mineFor = me; LBK.mineHidden = res[1].length;
-    if(LBK.mine) LBK.acc[me] = LBK.mine;
-    luxBkPaintMe();
-  }, function(e){ LBK.mineBusy = false; console.warn('[bacheca] il tuo Instagram:', e); });
-}
-function luxBkPaintMe(){
-  var el = document.getElementById('bkMe');
-  if(!el) return;
-  var h = '<h3 class="bk-me-t" id="bkMeT">' + luxBkIco('cam') + '<span>' + escapeHtml(t('bk.meTitle')) + '</span></h3>';
-  if(!isSignedIn()){
-    el.innerHTML = h + '<p class="bk-me-tx">' + escapeHtml(t('bk.signIn')) + '</p><div class="bk-me-row"><button type="button" class="bk-btn bk-btn-main" data-bk-login>' + escapeHtml(t('nav.login')) + '</button></div>';
-    return;
-  }
-  var me = currentUserId(), m = LBK.mineFor === me ? LBK.mine : undefined;
-  if(m === undefined){ el.innerHTML = h + '<p class="bk-wait">…</p>'; return; }
-  if(!m){
-    el.innerHTML = h + '<p class="bk-me-tx">' + escapeHtml(t('bk.connectTx')) + '</p>' +
-      (LBK.notReady ? '<p class="bk-me-warn" role="status">' + escapeHtml(t('bk.notReady')) + '</p>' : '') +
-      '<div class="bk-me-row"><button type="button" class="bk-btn bk-btn-main bk-btn-ig" data-bk-connect' + (LBK.conn ? ' disabled' : '') + '>' + luxBkIco('cam') +
-      '<span>' + escapeHtml(t(LBK.conn ? 'bk.connecting' : 'bk.connect')) + '</span></button></div>' +
-      '<p class="bk-me-small">' + escapeHtml(t('bk.proOnly')) + '</p>';
-    return;
-  }
-  var nick = LUX_BK_NICK.test(String(m.ig_username || '')) ? m.ig_username : '', av = luxBkUrlOk(m.ig_avatar) ? m.ig_avatar : '';
-  var kind = m.dest_kind === 'facebook' || m.dest_kind === 'patreon' ? m.dest_kind : 'instagram';
-  var radio = function(k, key){
-    return '<label class="bk-dk"><input type="radio" name="bkDest" value="' + k + '"' + (kind === k ? ' checked' : '') + '><span>' + escapeHtml(t(key)) + '</span></label>';
-  };
-  var sure = LBK.sure && Date.now() - LBK.sure < 6000;
-  el.innerHTML = h +
-    '<div class="bk-me-acc">' + (av ? '<img class="bk-me-av" src="' + escapeHtml(av) + '" alt="" width="44" height="44" referrerpolicy="no-referrer" decoding="async">' : '<span class="bk-me-av is-ph">' + luxBkIco('cam') + '</span>') +
-      '<div class="bk-me-id"><a class="bk-me-nick" href="https://www.instagram.com/' + nick + '/" target="_blank" rel="noopener noreferrer" dir="ltr">@' + escapeHtml(nick) + '</a>' +
-      (m.status === 'expired' ? '<span class="bk-me-st is-bad">' + escapeHtml(t('bk.expired')) + '</span>'
-        : '<span class="bk-me-st">' + luxBkIco('check') + escapeHtml(t('bk.connected')) + (m.checked_at ? ' · ' + escapeHtml(t('bk.lastCheck').replace('{t}', notifTimeAgo(m.checked_at))) : '') + '</span>') +
-      '</div></div>' +
-    (m.status === 'expired' ? '<div class="bk-me-row"><button type="button" class="bk-btn bk-btn-main bk-btn-ig" data-bk-connect' + (LBK.conn ? ' disabled' : '') + '>' + luxBkIco('cam') + '<span>' + escapeHtml(t(LBK.conn ? 'bk.connecting' : 'bk.reconnect')) + '</span></button></div>' : '') +
-    '<fieldset class="bk-me-dest"><legend>' + escapeHtml(t('bk.destQ')) + '</legend>' + radio('instagram', 'bk.destIg') + radio('facebook', 'bk.destFb') + radio('patreon', 'bk.destPt') +
-      '<div class="bk-me-url"' + (kind === 'instagram' ? ' hidden' : '') + '><input type="url" id="bkDestUrl" inputmode="url" autocomplete="url" spellcheck="false" dir="ltr" maxlength="300" placeholder="' + escapeHtml(t('bk.destPh')) + '" value="' + escapeHtml(kind === 'instagram' ? '' : String(m.dest_url || '')) + '" aria-label="' + escapeHtml(t('bk.destPh')) + '">' +
-      '<button type="button" class="bk-btn" data-bk-save>' + escapeHtml(t('bk.save')) + '</button></div>' +
-      '<p class="bk-me-err" id="bkDestErr" role="alert" hidden></p></fieldset>' +
-    '<label class="bk-me-pop"><input type="checkbox" id="bkPopup"' + (m.popup !== false ? ' checked' : '') + '><span>' + escapeHtml(t('bk.popup')) + '</span></label>' +
-    (LBK.mineHidden ? '<div class="bk-me-row"><button type="button" class="bk-btn" data-bk-restore>' + escapeHtml(t('bk.restore').replace('{n}', lxnFmt(LBK.mineHidden))) + '</button></div>' : '') +
-    '<div class="bk-me-row bk-me-end"><button type="button" class="bk-btn bk-btn-bad" data-bk-unlink>' + escapeHtml(t(sure ? 'bk.unlinkSure' : 'bk.unlink')) + '</button>' +
-      (sure ? '<span class="bk-me-small" role="status">' + escapeHtml(t('bk.unlinkTx')) + '</span>' : '') + '</div>';
-}
-function luxBkConnect(){
-  if(!isSignedIn()){ openAuth('login'); return; }
-  if(LBK.conn) return;
-  LBK.conn = true; LBK.notReady = false;
-  luxBkPaintMe();
-  var stop = function(msg){ LBK.conn = false; luxBkPaintMe(); if(msg) luxToast(msg); };
-  Promise.resolve(refreshSessionIfNeeded()).catch(function(){}).then(function(){
-    var s = getSession();
-    if(!s || !s.access_token) return { status: 401, j: {} };
-    return fetch(SUPABASE_URL + '/functions/v1/ig-auth', {
-      method: 'POST',
-      headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'start' })
-    }).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return { status: r.status, ok: r.ok, j: j || {} }; }); });
-  }).then(function(x){
-    var u = x.j && typeof x.j.url === 'string' ? x.j.url : '';
-    if(x.ok && u.indexOf('https://www.instagram.com/oauth/authorize?') === 0 && luxBkUrlOk(u)){ window.location.href = u; return; } // (si torna qui da Instagram: ?bacheca=1&ig=…)
-    if(x.status === 401){ stop(); openAuth('login'); return; }
-    if(x.status === 409){ stop(t('bk.needProfile')); return; }
-    if(x.status === 503 || x.status === 404){ LBK.notReady = true; stop(); return; } // (le chiavi di Meta non ci sono ancora, o la funzione non è installata)
-    stop(t('net.actionFailed'));
-  }).catch(function(e){ console.warn('[bacheca] collega:', e); stop(t('net.actionFailed')); });
-}
-function luxBkUnlink(){
-  if(!LBK.sure || Date.now() - LBK.sure > 6000){ LBK.sure = Date.now(); luxBkPaintMe(); setTimeout(function(){ if(LBK.sure && Date.now() - LBK.sure >= 6000){ LBK.sure = null; luxBkPaintMe(); } }, 6100); return; }
-  LBK.sure = null;
-  var me = currentUserId();
-  luxBkSend('ig_accounts?user_id=eq.' + encodeURIComponent(me) + '&select=user_id', 'DELETE', undefined, 'return=representation').then(function(rows){
-    if(!Array.isArray(rows) || !rows[0]) throw new Error('niente');
-    LBK.mine = null; LBK.mineHidden = 0; delete LBK.acc[me];
-    LBK.posts = LBK.posts.filter(function(p){ return p.user_id !== me; });
-    luxBkPaintMe(); luxBkPaintList();
-    luxToast(t('bk.unlinked'));
-  }).catch(function(e){ console.warn('[bacheca] scollega:', e); luxBkPaintMe(); luxToast(t('net.actionFailed')); });
-}
-function luxBkSaveDest(){
-  var m = LBK.mine, ov = document.getElementById('luxBk');
-  if(!m || !ov) return;
-  var pick = ov.querySelector('input[name="bkDest"]:checked'), kind = pick ? pick.value : 'instagram';
-  var inp = document.getElementById('bkDestUrl'), err = document.getElementById('bkDestErr');
-  var url = inp ? String(inp.value || '').trim() : '';
-  if(url && !/^https?:\/\//i.test(url)) url = 'https://' + url.replace(/^\/+/, '');
-  url = url.replace(/^http:\/\//i, 'https://');
-  var bad = kind === 'facebook' ? !(LUX_BK_FB.test(url) && luxBkUrlOk(url) && url.length <= 300) : kind === 'patreon' ? !(LUX_BK_PT.test(url) && luxBkUrlOk(url) && url.length <= 300) : false;
-  if(err){ err.hidden = !bad; err.textContent = bad ? t(kind === 'facebook' ? 'bk.destFbBad' : 'bk.destPtBad') : ''; }
-  if(bad){ if(inp) inp.focus(); return; }
-  var body = { dest_kind: kind, dest_url: kind === 'instagram' ? null : url };
-  luxBkSend('ig_accounts?user_id=eq.' + encodeURIComponent(m.user_id) + '&select=user_id,dest_kind,dest_url', 'PATCH', body, 'return=representation').then(function(rows){
-    if(!Array.isArray(rows) || !rows[0]) throw new Error('niente');
-    m.dest_kind = kind; m.dest_url = body.dest_url;
-    luxBkPaintMe(); luxBkPaintList();
-    luxToast(t('bk.saved'));
-  }).catch(function(e){ console.warn('[bacheca] dove porta:', e); luxToast(t('net.actionFailed')); });
-}
-function luxBkSetPopup(on){
-  var m = LBK.mine;
-  if(!m) return;
-  luxBkSend('ig_accounts?user_id=eq.' + encodeURIComponent(m.user_id) + '&select=user_id,popup', 'PATCH', { popup: !!on }, 'return=representation').then(function(rows){
-    if(!Array.isArray(rows) || !rows[0]) throw new Error('niente');
-    m.popup = !!on;
-    luxToast(t('bk.saved'));
-  }).catch(function(e){ console.warn('[bacheca] pop-up:', e); luxBkPaintMe(); luxToast(t('net.actionFailed')); });
-}
-function luxBkHidePost(id, own){
-  luxBkSend('ig_posts?id=eq.' + encodeURIComponent(id), 'PATCH', { hidden: true }, 'return=representation').then(function(rows){
-    if(!Array.isArray(rows) || !rows[0]) throw new Error('niente');
-    LBK.posts = LBK.posts.filter(function(p){ return p.id !== id; });
-    if(own) LBK.mineHidden++;
-    luxBkPaintList(); if(own) luxBkPaintMe();
-    luxToast(t(own ? 'bk.removed' : 'bk.hidden'));
-  }).catch(function(e){ console.warn('[bacheca] togli:', e); luxToast(t('net.actionFailed')); });
-}
-function luxBkRestore(){
-  var me = currentUserId();
-  luxBkSend('ig_posts?user_id=eq.' + encodeURIComponent(me) + '&hidden=is.true', 'PATCH', { hidden: false }).then(function(){
-    LBK.mineHidden = 0;
-    luxBkPaintMe(); luxBkLoad(true);
-    luxToast(t('bk.restored'));
-  }).catch(function(e){ console.warn('[bacheca] rimetti:', e); luxToast(t('net.actionFailed')); });
-}
-function luxBkClick(e){
-  var el = e.target && e.target.closest ? e.target.closest('[data-bk-close], [data-bk-filter], [data-bk-more], [data-bk-retry], [data-bk-retry-more], [data-bk-login], [data-bk-connect], [data-bk-unlink], [data-bk-save], [data-bk-report], [data-bk-remove], [data-bk-hide], [data-bk-restore]') : null;
-  if(!el) return;
-  if(el.hasAttribute('data-bk-close')){ luxBkClose(false); return; }
-  if(el.hasAttribute('data-bk-filter')){
-    var f = el.getAttribute('data-bk-filter') === 'fol' ? 'fol' : 'all';
-    if(f === LBK.filter) return;
-    LBK.filter = f; luxBkPaintTabs(); luxBkLoad(true);
-    return;
-  }
-  if(el.hasAttribute('data-bk-more') || el.hasAttribute('data-bk-retry-more')){ LBK.err = false; luxBkLoad(false); return; }
-  if(el.hasAttribute('data-bk-retry')){ luxBkLoad(true); return; }
-  if(el.hasAttribute('data-bk-login')){ openAuth('login'); return; }
-  if(el.hasAttribute('data-bk-connect')){ luxBkConnect(); return; }
-  if(el.hasAttribute('data-bk-unlink')){ luxBkUnlink(); return; }
-  if(el.hasAttribute('data-bk-save')){ luxBkSaveDest(); return; }
-  if(el.hasAttribute('data-bk-restore')){ luxBkRestore(); return; }
-  var id = String(el.getAttribute('data-bk-report') || el.getAttribute('data-bk-remove') || el.getAttribute('data-bk-hide') || '');
-  if(!LUX_BK_ID.test(id)) return;
-  if(el.hasAttribute('data-bk-report')){ reportContent('ig_post', id); return; }
-  luxBkHidePost(id, el.hasAttribute('data-bk-remove'));
-}
-function luxBkChange(e){
-  var el = e.target;
-  if(!el) return;
-  if(el.name === 'bkDest'){
-    var box = document.querySelector('#luxBk .bk-me-url'), err = document.getElementById('bkDestErr');
-    if(err) err.hidden = true;
-    if(box) box.hidden = el.value === 'instagram';
-    if(el.value === 'instagram'){ if(LBK.mine && LBK.mine.dest_kind !== 'instagram') luxBkSaveDest(); return; }
-    var inp = document.getElementById('bkDestUrl');
-    if(inp){
-      if(LBK.mine && LBK.mine.dest_kind === el.value) inp.value = LBK.mine.dest_url || '';
-      else inp.value = '';
-      try { inp.focus(); } catch(e2){}
-    }
-    return;
-  }
-  if(el.id === 'bkPopup') luxBkSetPopup(el.checked);
-}
-// l'indirizzo con (o senza) «?bacheca=1»; «ig» (il ritorno da Instagram) si toglie sempre
-function luxBkUrl(on){
-  var sp;
-  try { sp = new URLSearchParams(window.location.search || ''); } catch(e){ sp = new URLSearchParams(''); }
-  sp.delete('bacheca'); sp.delete('ig');
-  if(on) sp.set('bacheca', '1');
-  var q = sp.toString();
-  return String(window.location.pathname || '/') + (q ? '?' + q : '') + String(window.location.hash || '');
-}
-function luxBkOpen(focusId){
-  if(!SUPABASE_URL) return;
-  if(focusId && LUX_BK_ID.test(String(focusId))) LBK.focus = String(focusId).toLowerCase();
-  var ov = document.getElementById('luxBk');
-  if(ov){ luxBkFocus(); return; }
-  luxBkPopHide(true);
-  LBK.back = document.activeElement;
-  ov = document.createElement('div');
-  ov.id = 'luxBk';
-  ov.className = 'bk-overlay';
-  ov.setAttribute('role', 'dialog');
-  ov.setAttribute('aria-modal', 'true');
-  ov.setAttribute('aria-labelledby', 'bkTitle');
-  if(luxIsRtl()) ov.setAttribute('dir', 'rtl');
-  ov.innerHTML =
-    '<header class="bk-head">' +
-      '<button type="button" class="bk-x" data-bk-close aria-label="' + escapeHtml(t('bk.close')) + '">' + luxBkIco('x') + '</button>' +
-      '<div class="bk-head-tx"><h2 class="bk-title" id="bkTitle"><span class="bk-title-ico">' + luxBkIco('cam') + '</span><span>' + escapeHtml(t('bk.title')) + '</span></h2>' +
-      '<p class="bk-sub">' + escapeHtml(t('bk.sub')) + '</p></div>' +
-    '</header>' +
-    '<div class="bk-body" id="bkBody"><div class="bk-wrap">' +
-      '<section class="bk-me" id="bkMe" aria-labelledby="bkMeT"></section>' +
-      '<div class="bk-tabs" id="bkTabs" role="group" aria-label="' + escapeHtml(t('bk.title')) + '" hidden></div>' +
-      '<div class="bk-grid" id="bkList"></div>' +
-      '<div class="bk-more" id="bkFoot"></div>' +
-      '<p class="bk-note">' + escapeHtml(t('bk.note')) + ' <a href="privacy.html#instagram">' + escapeHtml(t('bk.privacy')) + '</a></p>' +
-    '</div></div>';
-  document.body.appendChild(ov);
-  document.documentElement.classList.add('bk-open');
-  luxFxCover('bk', true); // (sotto, la pagina si ferma)
-  ov.addEventListener('click', luxBkClick);
-  ov.addEventListener('change', luxBkChange);
-  ov.addEventListener('keydown', function(e){
-    if(e.key === 'Escape'){ e.stopPropagation(); luxBkClose(false); return; }
-    if(e.key === 'Enter' && e.target && e.target.id === 'bkDestUrl'){ e.preventDefault(); luxBkSaveDest(); }
-  });
-  ov.addEventListener('error', function(e){ // una foto che Instagram non dà più (il link scade): il riquadro con la macchina fotografica
-    var im = e.target;
-    if(!im || im.tagName !== 'IMG') return;
-    var pic = im.closest('.bk-pic');
-    if(pic){ pic.classList.add('is-empty'); im.remove(); return; }
-    if(im.classList.contains('bk-av')){ if(!/^data:/.test(im.getAttribute('src') || '')) im.src = avatarInitialsDataUri(im.getAttribute('data-n') || '?', im.getAttribute('data-u') || ''); return; }
-    if(im.classList.contains('bk-me-av')) im.remove();
-  }, true);
-  // «indietro» del telefono chiude la bacheca, non la pagina (non nella chat, che usa «indietro» per sé)
-  var url = luxBkUrl(false);
-  LBK.hist = !document.getElementById('chatSection');
-  if(LBK.hist){
-    luxAppSetUrl(url);
-    try { history.pushState({ luxBk: 1 }, ''); } catch(e){ LBK.hist = false; }
-  }
-  luxAppSetUrl(luxBkUrl(true));
-  if(isSignedIn() && LBK.mineFor !== currentUserId()) LBK.mine = undefined;
-  luxBkPaintMe(); luxBkPaintTabs();
-  luxBkLoadMine();
-  try { localStorage.setItem('lux_bk_visto', String(Date.now())); } catch(e5){} // (vista: il cerchio «Bacheca» si riaccende solo con un post più nuovo)
-  if(LBK.fresh){ LBK.fresh = false; try { luxPfPaint(); } catch(e4){} } // (il cerchio «Bacheca» in cima alla Home si spegne)
-  if(!LBK.posts.length || LBK.err || Date.now() - LBK.at > 60000) luxBkLoad(true);
-  else { luxBkPaintList(); luxBkFocus(); }
-  var x = ov.querySelector('[data-bk-close]');
-  if(x){ try { x.focus({ preventScroll: true }); } catch(e3){ x.focus(); } }
-}
-function luxBkClose(fromPop){
-  var ov = document.getElementById('luxBk');
-  if(!ov) return;
-  ov.remove();
-  document.documentElement.classList.remove('bk-open');
-  luxFxCover('bk', false);
-  LBK.sure = null;
-  luxAppSetUrl(luxBkUrl(false));
-  if(LBK.hist){
-    LBK.hist = false;
-    if(!fromPop && history.state && history.state.luxBk){ LBK.skipPop = true; try { history.back(); } catch(e){ LBK.skipPop = false; } }
-  }
-  try { if(LBK.back && LBK.back.focus && document.body.contains(LBK.back)) LBK.back.focus(); } catch(e2){}
-}
-window.addEventListener('popstate', function(){
-  if(LBK.skipPop){ LBK.skipPop = false; return; }
-  if(document.getElementById('luxBk')) luxBkClose(true);
-});
-// tornando da Instagram (?ig=…): com'è andata
-function luxBkResult(r){
-  var k = { collegato: 'bk.rOk', annullato: 'bk.rNo', scaduto: 'bk.rOld', errore: 'bk.rErr' }[r];
-  if(!k) return;
-  if(r === 'collegato'){ LBK.mine = undefined; LBK.mineFor = null; LBK.at = 0; }
-  setTimeout(function(){ luxToast(t(k)); }, 300);
-}
-// arrivati con «?bacheca»: dritti alla bacheca, senza la copertina (come i link della Radio)
-function luxBkArrive(){
-  if(navigator.onLine === false) return false;
-  try { if(typeof luxCoverBot === 'function' && luxCoverBot()) return false; } catch(e){}
-  try { if(typeof luxGuestExpired === 'function' && luxGuestExpired()) return false; } catch(e){}
-  try { if(sessionStorage.getItem('lux_cover_lock') === '1') return false; sessionStorage.setItem('lux_cover_ok', '1'); } catch(e){ return false; }
-  return true;
-}
-function luxBkInit(){
-  if(!SUPABASE_URL) return;
-  var sp = null;
-  try { sp = new URLSearchParams(window.location.search || ''); } catch(e){ return; }
-  if(sp.has('bacheca')){
-    var v = String(sp.get('bacheca') || ''), r = String(sp.get('ig') || '');
-    if(r) luxBkResult(r);
-    setTimeout(function(){ luxBkOpen(LUX_BK_ID.test(v) ? v : null); }, 0);
-  } else luxBkPopInit();
-  luxBkEditorBtn();
-}
-
-/* ---- il pop-up della Home: un post nuovo, per qualche secondo ---- */
-function luxBkSeen(){ try { var a = JSON.parse(localStorage.getItem('lux_bk_seen') || '[]'); return Array.isArray(a) ? a : []; } catch(e){ return []; } }
-function luxBkSeeAdd(id){
-  var a = luxBkSeen().filter(function(x){ return x !== id; });
-  a.unshift(id);
-  try { localStorage.setItem('lux_bk_seen', JSON.stringify(a.slice(0, 60))); } catch(e){}
-}
-function luxBkVisto(){ try { return +(localStorage.getItem('lux_bk_visto') || 0) || 0; } catch(e){ return 0; } }
-function luxBkPopInit(){
-  if(LBK.popWired || !luxRadioHomeHero()) return;
-  LBK.popWired = true;
-  var shown = false;
-  try { shown = sessionStorage.getItem('lux_bk_pop') === '1'; } catch(e){}
-  LBK.popDone = shown; // (il pop-up una volta per visita; il cerchio «Bacheca» si controlla sempre)
-  LBK.popT = setTimeout(luxBkPopLoad, shown ? 1500 : 4000);
-}
-function luxBkPopBlocked(){
-  var c = document.documentElement.classList;
-  if(c.contains('rd-open') || c.contains('rd-np-on') || c.contains('lzm-on') || c.contains('bk-open') || c.contains('lsr-on') || c.contains('lux-cover-on') || c.contains('lux-cover-mp') || c.contains('lux-arrive-wait')) return true;
-  if(document.visibilityState === 'hidden') return true;
-  // (né sopra la campanella aperta, il menu, il foglio «Tu», una finestra o un fumetto della Radio)
-  return !!document.querySelector('#notifPanel:not(.hidden), #mainNavDropdown.open, #appTuSheet.open, .modal-backdrop:not(.hidden), .rev-toast.is-on');
-}
-function luxBkPopLoad(){
-  LBK.popT = null;
-  if(!luxRadioHomeHero() || document.getElementById('luxBkPop')) return;
-  var since = new Date(Date.now() - 48 * 3600000).toISOString();
-  luxBkGet('ig_posts?select=' + LUX_BK_COLS + '&hidden=is.false&posted_at=gt.' + encodeURIComponent(since) + '&order=posted_at.desc&limit=12').then(function(rows){
-    rows = rows.filter(luxBkPostOk);
-    return luxBkPeople(rows.map(function(p){ return p.user_id; })).then(function(){ return rows; });
-  }).then(function(rows){
-    var seen = luxBkSeen(), me = isSignedIn() ? currentUserId() : null, visto = luxBkVisto();
-    var news = rows.filter(function(p){ var a = LBK.acc[p.user_id]; return a && !a.gone && p.user_id !== me && Date.parse(p.posted_at) > visto; });
-    if(news.length && !LBK.fresh && !document.getElementById('luxBk')){ LBK.fresh = true; try { luxPfPaint(); } catch(e){} } // (il cerchio «Bacheca» in cima alla Home: c'è qualcosa di nuovo dall'ultima volta)
-    if(LBK.popDone) return;
-    var fresh = rows.filter(function(p){ var a = LBK.acc[p.user_id]; return a && !a.gone && a.popup !== false && p.user_id !== me && seen.indexOf(p.id) === -1; });
-    if(!fresh.length) return;
-    var go = function(){
-      if(!luxRadioHomeHero() || document.getElementById('luxBkPop')) return;
-      if(luxBkPopBlocked()){ if(++LBK.popTries < 8) LBK.popT = setTimeout(go, 8000); return; }
-      luxBkPopShow(fresh[0]);
-    };
-    go();
-  }).catch(function(e){ console.warn('[bacheca] pop-up:', e); });
-}
-function luxBkPopShow(p){
-  var a = LBK.acc[p.user_id] || {}, d = luxBkDest(p, a), nick = luxBkNick(p.user_id), name = luxBkName(p.user_id);
-  var thumb = luxBkUrlOk(p.thumb_url) ? p.thumb_url : '', cap = String(p.caption || '').replace(/\s+/g, ' ').trim();
-  var go = d.kind === 'facebook' ? 'bk.popFb' : d.kind === 'patreon' ? 'bk.popPt' : 'bk.popIg';
-  var el = document.createElement('aside');
-  el.id = 'luxBkPop';
-  el.className = 'bk-pop';
-  el.setAttribute('aria-label', t('bk.popAria'));
-  if(luxIsRtl()) el.setAttribute('dir', 'rtl');
-  el.innerHTML =
-    '<a class="bk-pop-card" href="' + escapeHtml(d.href) + '" target="_blank" rel="noopener noreferrer">' +
-      '<span class="bk-pop-pic' + (thumb ? '' : ' is-empty') + '">' + (thumb ? '<img src="' + escapeHtml(thumb) + '" alt="" decoding="async" referrerpolicy="no-referrer">' : '') + luxBkIco('cam') + '</span>' +
-      '<span class="bk-pop-tx"><span class="bk-pop-who"><b dir="auto">' + escapeHtml(name) + '</b>' + (nick ? ' <span dir="ltr">@' + nick + '</span>' : '') + '</span>' +
-        (cap ? '<span class="bk-pop-cap" dir="auto">' + escapeHtml(Array.from(cap).slice(0, 140).join('')) + '</span>' : '') +
-        '<span class="bk-pop-go">' + escapeHtml(t(go)) + luxBkIco('out') + '</span></span>' +
-    '</a>' +
-    '<span class="bk-pop-kick" aria-hidden="true"><b>' + escapeHtml(t('bk.popKick')) + '</b></span>' +
-    '<button type="button" class="bk-pop-x" aria-label="' + escapeHtml(t('bk.popClose')) + '">' + luxBkIco('x') + '</button>' +
-    '<span class="bk-pop-time" aria-hidden="true"><i></i></span>';
-  // sotto la barra in alto (al telefono); al computer, in alto a destra (si rimisura se la barra cambia altezza)
-  var place = function(){
-    if(!el.parentNode && el._placed) return;
-    el._placed = true;
-    var tb = document.querySelector('.topbar'), r = tb ? tb.getBoundingClientRect() : null;
-    if(r && r.width > 320 && r.bottom > 0 && r.bottom < 180){ el.classList.remove('is-side'); el.style.top = Math.round(r.bottom + 10) + 'px'; }
-    else { el.classList.add('is-side'); el.style.top = ''; }
-  };
-  place();
-  el._place = place;
-  window.addEventListener('resize', place);
-  setTimeout(place, 400); setTimeout(place, 1500);
-  document.body.appendChild(el);
-  luxBkSeeAdd(p.id);
-  try { sessionStorage.setItem('lux_bk_pop', '1'); } catch(e){}
-  var left = 8000, from = Date.now(), hold = false;
-  var tick = function(){ clearTimeout(el._t); from = Date.now(); el._t = setTimeout(function(){ luxBkPopHide(false); }, left); };
-  var pause = function(){ if(hold) return; hold = true; clearTimeout(el._t); left = Math.max(0, left - (Date.now() - from)); el.classList.add('is-held'); };
-  var play = function(){ // (si riparte con almeno 3 secondi, e la barra del tempo da capo)
-    if(!hold) return;
-    hold = false; el.classList.remove('is-held');
-    left = Math.max(left, 3000);
-    var bar = el.querySelector('.bk-pop-time i');
-    if(bar){ var nb = document.createElement('i'); nb.style.animationDuration = left + 'ms'; bar.parentNode.replaceChild(nb, bar); }
-    tick();
-  };
-  el.addEventListener('pointerenter', pause);
-  el.addEventListener('pointerleave', play);
-  el.addEventListener('focusin', pause);
-  el.addEventListener('focusout', function(e){ if(!el.contains(e.relatedTarget)) play(); });
-  el.querySelector('.bk-pop-x').addEventListener('click', function(){ luxBkPopHide(false); });
-  el.querySelector('.bk-pop-card').addEventListener('click', function(){ setTimeout(function(){ luxBkPopHide(true); }, 0); });
-  el.addEventListener('error', function(e){ var im = e.target; if(im && im.tagName === 'IMG'){ var pic = im.closest('.bk-pop-pic'); if(pic) pic.classList.add('is-empty'); im.remove(); } }, true);
-  void el.offsetWidth;
-  el.classList.add('is-on');
-  tick();
-}
-function luxBkPopHide(now){
-  clearTimeout(LBK.popT); LBK.popT = null;
-  var el = document.getElementById('luxBkPop');
-  if(!el) return;
-  clearTimeout(el._t);
-  if(el._place) window.removeEventListener('resize', el._place);
-  if(now || luxCoverReduced()){ el.remove(); return; }
-  el.classList.remove('is-on');
-  el.classList.add('is-out');
-  setTimeout(function(){ if(el.parentNode) el.remove(); }, 400);
-}
-// il cerchio «Bacheca» in cima alla Home: acceso quando c'è un post nuovo da vedere
-function luxBkHlCls(k){ return k === 'bacheca' && LBK.fresh ? ' is-new' : ''; }
-
-/* ---- nel profilo: «@nome ✓» (l'Instagram collegato) e, modificando il profilo, «Collega Instagram alla Bacheca» ---- */
-function luxBkProfilePill(userId){
-  var box = document.getElementById('pubProfileSocials');
-  if(!box || !SUPABASE_URL || !LUX_BK_ID.test(String(userId || ''))) return;
-  box.setAttribute('data-bk-user', userId);
-  luxBkGet('ig_accounts?user_id=eq.' + encodeURIComponent(userId) + '&select=ig_username,status').then(function(a){
-    var acc = a[0], nick = acc && LUX_BK_NICK.test(String(acc.ig_username || '')) ? acc.ig_username : '';
-    if(!nick || box.getAttribute('data-bk-user') !== userId || box.querySelector('.bk-pill')) return;
-    Array.prototype.forEach.call(box.querySelectorAll('.pub-profile-social-pill'), function(el){ // (al posto del link scritto a mano)
-      if(el.textContent.trim() === 'Instagram' || /instagram\.com/i.test(el.getAttribute('href') || '')) el.remove();
-    });
-    box.insertAdjacentHTML('afterbegin', '<a class="pub-profile-social-pill bk-pill" href="https://www.instagram.com/' + nick + '/" target="_blank" rel="noopener noreferrer" title="' + escapeHtml(t('bk.pillTitle')) + '">' +
-      luxBkIco('cam') + '<span dir="ltr">@' + nick + '</span>' + luxBkIco('check') + '</a>');
-  }).catch(function(){});
-}
-// i social scritti a mano nel profilo: «@nome» (o «nome») porta al profilo su quel social (prima a «https://nome»); un link resta com'è
-function luxBkSocialHref(key, raw){
+// v302: i social scritti a mano nel profilo: «@nome» (o «nome») porta al profilo su quel social (prima a «https://nome»); un link resta com'è
+function luxSocialHref(key, raw){
   raw = String(raw || '').trim();
   if(/^https?:\/\//i.test(raw)) return raw;
   var h = raw.replace(/^@+/, ''), base = { social_instagram: 'https://www.instagram.com/', social_twitter: 'https://x.com/', social_tiktok: 'https://www.tiktok.com/@' }[key];
   if(base && h.indexOf('/') === -1 && /^[A-Za-z0-9._-]{1,40}$/.test(h)) return base + h + (key === 'social_instagram' ? '/' : '');
   return 'https://' + h;
 }
-function luxBkEditorBtn(){
-  var inp = document.getElementById('fSocialInstagram');
-  if(!inp || inp.type === 'url' || document.getElementById('bkEditorBtn') || !SUPABASE_URL) return; // (in Amministra è il link dei personaggi)
-  var b = document.createElement('button');
-  b.type = 'button';
-  b.id = 'bkEditorBtn';
-  b.className = 'bk-edbtn';
-  b.innerHTML = luxBkIco('cam') + '<span data-i18n="bk.editorBtn">' + escapeHtml(t('bk.editorBtn')) + '</span>';
-  b.addEventListener('click', function(){
-    var md = document.getElementById('profileModal');
-    if(md && !md.classList.contains('hidden') && typeof closeProfileModal === 'function') closeProfileModal();
-    luxBkOpen();
-  });
-  (inp.closest('.profile-social-grid') || inp).insertAdjacentElement('afterend', b);
+// v302: la Bacheca Instagram non c'è più: via dal browser i suoi promemoria (il pop-up già visto, i post già visti)
+function luxBkForget(){
+  try { localStorage.removeItem('lux_bk_visto'); localStorage.removeItem('lux_bk_seen'); } catch(e){}
+  try { sessionStorage.removeItem('lux_bk_pop'); } catch(e){}
 }
-
-/* ---- moderazione: un post della bacheca segnalato ---- */
-function luxBkModRow(box, rep){
-  var s = getSession();
-  if(!s) return;
-  var h = { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' }, p = null, a = null;
-  var row = document.createElement('div');
-  row.className = 'admin-row';
-  row.innerHTML = '<div class="info"><div class="t">…</div><div class="m"></div></div>' +
-    '<div class="admin-actions"><a class="btn btn-sm btn-ghost" data-open target="_blank" rel="noopener noreferrer" hidden>' + escapeHtml(t('bk.open')) + '</a>' +
-    '<button class="btn btn-sm btn-ghost" data-hide>' + escapeHtml(t('mod.hide')) + '</button><button class="btn btn-sm btn-ghost" data-unlink>' + escapeHtml(t('bk.modUnlink')) + '</button></div>';
-  box.appendChild(row);
-  var meta = function(){ row.querySelector('.m').textContent = [t('bk.modType'), a && a.ig_username ? '@' + a.ig_username : '', rep.reason || ''].filter(Boolean).join(' · '); };
-  meta();
-  fetch(SUPABASE_URL + '/rest/v1/ig_posts?id=eq.' + encodeURIComponent(rep.target_id) + '&select=id,user_id,caption,permalink,hidden', { headers: h })
-    .then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; })
-    .then(function(x){
-      p = Array.isArray(x) && x[0] ? x[0] : null;
-      row.querySelector('.t').textContent = p ? (String(p.caption || '').slice(0, 300) || '📷') : '—';
-      var op = row.querySelector('[data-open]');
-      if(p && LUX_BK_PERMA.test(String(p.permalink || ''))){ op.href = p.permalink; op.hidden = false; }
-      if(!p) return;
-      return fetch(SUPABASE_URL + '/rest/v1/ig_accounts?user_id=eq.' + encodeURIComponent(p.user_id) + '&select=ig_username', { headers: h })
-        .then(function(r){ return r.ok ? r.json() : []; }).then(function(y){ a = Array.isArray(y) && y[0] ? y[0] : null; meta(); });
-    }).catch(function(){});
-  var done = function(){
-    return fetch(SUPABASE_URL + '/rest/v1/content_reports?id=eq.' + encodeURIComponent(rep.id), { method: 'PATCH', headers: h, body: JSON.stringify({ status: 'reviewed' }) })
-      .catch(function(){}).then(function(){ renderCommunityModeration(); });
-  };
-  row.querySelector('[data-hide]').addEventListener('click', function(){
-    fetch(SUPABASE_URL + '/rest/v1/ig_posts?id=eq.' + encodeURIComponent(rep.target_id), { method: 'PATCH', headers: h, body: JSON.stringify({ hidden: true }) }).catch(function(){}).then(done);
-  });
-  row.querySelector('[data-unlink]').addEventListener('click', function(){
-    if(!p){ done(); return; }
-    fetch(SUPABASE_URL + '/rest/v1/ig_accounts?user_id=eq.' + encodeURIComponent(p.user_id), { method: 'DELETE', headers: h }).catch(function(){}).then(done);
-  });
-}
-
 function luxCmModRow(box, rep){
   var s = getSession();
   if(!s) return;
@@ -32297,7 +31607,7 @@ function luxPromoInit(){
   luxPromoAdminDevice();
   var p = null, c = '';
   try { p = new URLSearchParams(window.location.search); c = String(p.get('da') || '').trim().toLowerCase(); } catch(e){ return; }
-  if(p.get('title') || c || (p.has('radio') && luxRadioArrive()) || (p.has('quiz') && luxCqArrive()) || (p.has('bacheca') && luxBkArrive())) luxArrive.viaLink = true; // (v301: anche il link della Bacheca) // (v288: anche dal link del quiz) // (v285: anche dal link della Radio, o di una radio: dritti lì, senza la copertina)
+  if(p.get('title') || c || (p.has('radio') && luxRadioArrive()) || (p.has('quiz') && luxCqArrive())) luxArrive.viaLink = true; // (v288: anche dal link del quiz) // (v285: anche dal link della Radio, o di una radio: dritti lì, senza la copertina)
   if(!c) return;
   if(luxPromoOk(c)){ luxLSJ(LUX_PROMO_KEY, { c: c, t: Date.now() }); luxPromoCount('open', c); }
   // il codice sparisce dall'indirizzo (resta il capitolo): ricaricando o ricondividendo l'indirizzo non si conta di nuovo
@@ -35306,8 +34616,6 @@ function luxNotifText(n){
   if(n.type === 'radio_reply' && (m = /^ha risposto al tuo commento su «(.*?)»: «([\s\S]*)»$/.exec(msg))) return t('notif.radioReply').replace('{name}', m[1]) + ex(m[2]); // v299
   if(n.type === 'radio_like' && (m = /^ha messo ♥ al tuo commento su «(.*?)»$/.exec(msg))) return t('notif.radioLike').replace('{name}', m[1]); // v299
   if(n.type === 'blog_comment' && (m = /^ha commentato nel blog: «([\s\S]*)»$/.exec(msg))) return t('notif.blogComment').replace('{title}', m[1]); // v263
-  if(n.type === 'ig_post') return t('bk.nPost'); // v301
-  if(n.type === 'ig_expired') return t('bk.nExpired'); // v301
   if(n.type === 'group_message') return '— ' + msg.replace(/: 📷 Foto$/, ': 📷 ' + t('chat.photo')).replace(/: 📎 File$/, ': 📎 ' + t('chat.file'));
   return msg;
 }
@@ -35317,7 +34625,6 @@ function luxNotifOpenLink(n){
   if(!/^[a-z0-9_-]+\.html(\?[^\s#]*)?(#[A-Za-z0-9_-]*)?$/i.test(link)) return false;
   var m;
   if((m = /^index\.html\?radio=([0-9a-f-]{36})&commento=([0-9a-f-]{36})$/i.exec(link))){ LRV.deep = m[1].toLowerCase(); LRV.deepCm = m[2].toLowerCase(); luxRadioDeepLink(); return true; } // v299: la radio e il commento, qui
-  if((m = /^index\.html\?bacheca=([0-9a-f-]{36}|1)$/i.exec(link))){ luxBkOpen(m[1] === '1' ? null : m[1].toLowerCase()); return true; } // v301: la bacheca (e il post), qui
   if((m = /^chat\.html\?group=([0-9a-f-]{36})$/i.exec(link))){
     if(document.getElementById('chatBox') && typeof luxGroupOpen === 'function'){ luxGroupOpen(m[1], true); return true; }
     window.location.href = link; return true;
@@ -40294,7 +39601,7 @@ function __appInit(){
   try { luxAppInit(); } catch(e){ console.warn('[app]', e); } // v254: le scorciatoie dell'icona e l'app che si riapre dove eri
   try { luxPromoInit(); } catch(e){ console.warn('[link]', e); } // v251: arrivati da un link (un capitolo, un QR di Instagram)?
   try { luxArriveDirectInit(); } catch(e){ console.warn('[link]', e); } // v252: dal QR dritti alle pagine, senza copertina
-  try { luxBkInit(); } catch(e){ console.warn('[bacheca]', e); } // v301: la Bacheca Instagram («?bacheca»), il pop-up della Home
+  luxBkForget(); // v302: via i promemoria della Bacheca
   document.querySelectorAll('.seal-img[data-size="sm"]').forEach(function(img){ img.src = LOGO_SM; });
   document.querySelectorAll('.seal-img[data-size="lg"]').forEach(function(img){ img.src = LOGO_LG; });
   makeHeaderLogoClickable();
