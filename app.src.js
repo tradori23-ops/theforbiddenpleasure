@@ -1520,6 +1520,21 @@ Object.assign(STR.bn, {"lxcover.sound": "দরজার শব্দ"});
 Object.assign(STR.ar, {"lxcover.sound": "أصوات البوابة"});
 Object.assign(STR.pnb, {"lxcover.sound": "دروازے دیاں آوازاں"});
 Object.assign(STR.ro, {"lxcover.sound": "Sunetele porții"});
+// v304: il castello che risponde e il Natale
+Object.assign(STR.it, {"lxcover.decorate": "Decora il castello", "xmas.pick": "Scegli una decorazione e tocca il castello: la vedrà chiunque.", "xmas.left": "Oggi puoi appenderne ancora {n}.", "xmas.limit": "Per oggi hai appeso le tue 3 decorazioni: domani potrai appenderne altre.", "xmas.login": "Accedi per appendere la tua decorazione: la vedrà chiunque.", "xmas.done": "Fatto", "xmas.saved": "Appesa! Ora la vede chiunque.", "xmas.err": "Non è stato possibile: riprova tra poco.", "xmas.notHere": "Qui no: scegli un punto del muro, non il portone, il cartello o lo stemma.", "xmas.by": "Appesa da {name}", "xmas.remove": "Togli", "xmas.removed": "Decorazione tolta.", "ig.hl.xmas": "Natale", "xmas.k.rossa": "Pallina rossa", "xmas.k.oro": "Pallina d’oro", "xmas.k.blu": "Pallina blu", "xmas.k.stella": "Stella", "xmas.k.fiocco": "Fiocco", "xmas.k.campana": "Campanella", "xmas.k.bastone": "Bastoncino di zucchero", "xmas.k.pupazzo": "Pupazzo di neve"});
+Object.assign(STR.en, {"lxcover.decorate": "Decorate the castle", "xmas.pick": "Pick a decoration and tap the castle: everyone will see it.", "xmas.left": "You can hang {n} more today.", "xmas.limit": "You’ve hung your 3 decorations for today: you can hang more tomorrow.", "xmas.login": "Sign in to hang your decoration: everyone will see it.", "xmas.done": "Done", "xmas.saved": "Hung! Now everyone can see it.", "xmas.err": "That didn’t work: try again in a moment.", "xmas.notHere": "Not here: pick a spot on the wall, not the door, the sign or the crest.", "xmas.by": "Hung by {name}", "xmas.remove": "Remove", "xmas.removed": "Decoration removed.", "ig.hl.xmas": "Christmas", "xmas.k.rossa": "Red bauble", "xmas.k.oro": "Gold bauble", "xmas.k.blu": "Blue bauble", "xmas.k.stella": "Star", "xmas.k.fiocco": "Bow", "xmas.k.campana": "Bell", "xmas.k.bastone": "Candy cane", "xmas.k.pupazzo": "Snowman"});
+Object.assign(STR.es, {"lxcover.decorate": "Decora el castillo", "xmas.pick": "Elige un adorno y toca el castillo: lo verá todo el mundo.", "xmas.left": "Hoy puedes colgar {n} más.", "xmas.limit": "Hoy ya colgaste tus 3 adornos: mañana podrás colgar más.", "xmas.login": "Accede para colgar tu adorno: lo verá todo el mundo.", "xmas.done": "Listo", "xmas.saved": "¡Colgado! Ahora lo ve todo el mundo.", "xmas.err": "No ha sido posible: inténtalo de nuevo en un momento.", "xmas.notHere": "Aquí no: elige un punto del muro, no el portón, el letrero ni el escudo.", "xmas.by": "Colgado por {name}", "xmas.remove": "Quitar", "xmas.removed": "Adorno quitado.", "ig.hl.xmas": "Navidad", "xmas.k.rossa": "Bola roja", "xmas.k.oro": "Bola dorada", "xmas.k.blu": "Bola azul", "xmas.k.stella": "Estrella", "xmas.k.fiocco": "Lazo", "xmas.k.campana": "Campanita", "xmas.k.bastone": "Bastón de caramelo", "xmas.k.pupazzo": "Muñeco de nieve"});
+Object.assign(STR.fr, {"lxcover.decorate": "Décorer le château", "xmas.pick": "Choisissez une décoration et touchez le château : tout le monde la verra.", "xmas.left": "Vous pouvez encore en accrocher {n} aujourd’hui.", "xmas.limit": "Vous avez accroché vos 3 décorations du jour : vous pourrez en accrocher d’autres demain.", "xmas.login": "Connectez-vous pour accrocher votre décoration : tout le monde la verra.", "xmas.done": "Terminé", "xmas.saved": "Accrochée ! Tout le monde la voit maintenant.", "xmas.err": "Ça n’a pas marché : réessayez dans un instant.", "xmas.notHere": "Pas ici : choisissez un endroit du mur, pas le portail, l’enseigne ni le blason.", "xmas.by": "Accrochée par {name}", "xmas.remove": "Retirer", "xmas.removed": "Décoration retirée.", "ig.hl.xmas": "Noël", "xmas.k.rossa": "Boule rouge", "xmas.k.oro": "Boule dorée", "xmas.k.blu": "Boule bleue", "xmas.k.stella": "Étoile", "xmas.k.fiocco": "Nœud", "xmas.k.campana": "Clochette", "xmas.k.bastone": "Sucre d’orge", "xmas.k.pupazzo": "Bonhomme de neige"});
+Object.assign(STR.de, {"lxcover.decorate": "Schmücke das Schloss", "xmas.pick": "Wähle eine Dekoration und tippe auf das Schloss: Alle werden sie sehen.", "xmas.left": "Heute kannst du noch {n} aufhängen.", "xmas.limit": "Du hast heute deine 3 Dekorationen aufgehängt: Morgen kannst du weitere aufhängen.", "xmas.login": "Melde dich an, um deine Dekoration aufzuhängen: Alle werden sie sehen.", "xmas.done": "Fertig", "xmas.saved": "Aufgehängt! Jetzt sehen sie alle.", "xmas.err": "Das hat nicht geklappt: Versuch es gleich noch einmal.", "xmas.notHere": "Nicht hier: Wähle eine Stelle an der Mauer, nicht das Tor, das Schild oder das Wappen.", "xmas.by": "Aufgehängt von {name}", "xmas.remove": "Entfernen", "xmas.removed": "Dekoration entfernt.", "ig.hl.xmas": "Weihnachten", "xmas.k.rossa": "Rote Kugel", "xmas.k.oro": "Goldene Kugel", "xmas.k.blu": "Blaue Kugel", "xmas.k.stella": "Stern", "xmas.k.fiocco": "Schleife", "xmas.k.campana": "Glöckchen", "xmas.k.bastone": "Zuckerstange", "xmas.k.pupazzo": "Schneemann"});
+Object.assign(STR.pt, {"lxcover.decorate": "Decore o castelo", "xmas.pick": "Escolha um enfeite e toque no castelo: qualquer pessoa vai ver.", "xmas.left": "Hoje você ainda pode pendurar {n}.", "xmas.limit": "Hoje você já pendurou seus 3 enfeites: amanhã poderá pendurar mais.", "xmas.login": "Entre para pendurar seu enfeite: qualquer pessoa vai ver.", "xmas.done": "Pronto", "xmas.saved": "Pendurado! Agora qualquer pessoa pode ver.", "xmas.err": "Não deu certo: tente de novo daqui a pouco.", "xmas.notHere": "Aqui não: escolha um ponto do muro, não o portão, a placa ou o brasão.", "xmas.by": "Pendurado por {name}", "xmas.remove": "Tirar", "xmas.removed": "Enfeite retirado.", "ig.hl.xmas": "Natal", "xmas.k.rossa": "Bola vermelha", "xmas.k.oro": "Bola dourada", "xmas.k.blu": "Bola azul", "xmas.k.stella": "Estrela", "xmas.k.fiocco": "Laço", "xmas.k.campana": "Sininho", "xmas.k.bastone": "Bengala doce", "xmas.k.pupazzo": "Boneco de neve"});
+Object.assign(STR.ru, {"lxcover.decorate": "Украсить замок", "xmas.pick": "Выберите украшение и коснитесь замка: его увидят все.", "xmas.left": "Сегодня можно повесить ещё {n}.", "xmas.limit": "Сегодня вы уже повесили 3 украшения: завтра можно будет повесить ещё.", "xmas.login": "Войдите, чтобы повесить украшение: его увидят все.", "xmas.done": "Готово", "xmas.saved": "Повешено! Теперь его видят все.", "xmas.err": "Не получилось: попробуйте ещё раз чуть позже.", "xmas.notHere": "Здесь нельзя: выберите место на стене, а не на воротах, вывеске или гербе.", "xmas.by": "Украшение от {name}", "xmas.remove": "Убрать", "xmas.removed": "Украшение убрано.", "ig.hl.xmas": "Рождество", "xmas.k.rossa": "Красный шар", "xmas.k.oro": "Золотой шар", "xmas.k.blu": "Синий шар", "xmas.k.stella": "Звезда", "xmas.k.fiocco": "Бант", "xmas.k.campana": "Колокольчик", "xmas.k.bastone": "Карамельная трость", "xmas.k.pupazzo": "Снеговик"});
+Object.assign(STR.zh, {"lxcover.decorate": "装饰城堡", "xmas.pick": "选一个装饰，再点一下城堡：所有人都能看到。", "xmas.left": "今天还可以挂 {n} 个。", "xmas.limit": "今天的 3 个装饰已经挂完了，明天可以再挂。", "xmas.login": "登录后挂上你的装饰：所有人都能看到。", "xmas.done": "完成", "xmas.saved": "挂好了！现在所有人都能看到。", "xmas.err": "没有成功，请稍后再试。", "xmas.notHere": "这里不行：请选墙上的位置，不要选大门、招牌或徽章。", "xmas.by": "{name} 挂的", "xmas.remove": "取下", "xmas.removed": "装饰已取下。", "ig.hl.xmas": "圣诞", "xmas.k.rossa": "红色彩球", "xmas.k.oro": "金色彩球", "xmas.k.blu": "蓝色彩球", "xmas.k.stella": "星星", "xmas.k.fiocco": "蝴蝶结", "xmas.k.campana": "小铃铛", "xmas.k.bastone": "拐杖糖", "xmas.k.pupazzo": "雪人"});
+Object.assign(STR.ja, {"lxcover.decorate": "お城を飾る", "xmas.pick": "飾りを選んでお城をタップ：みんなに見えます。", "xmas.left": "今日はあと {n} 個飾れます。", "xmas.limit": "今日の飾り3個はもう使いました。明日また飾れます。", "xmas.login": "ログインして飾りをつけましょう：みんなに見えます。", "xmas.done": "完了", "xmas.saved": "飾りました！みんなに見えています。", "xmas.err": "うまくいきませんでした。少ししてからもう一度お試しください。", "xmas.notHere": "ここは不可：扉・看板・紋章ではなく、壁を選んでください。", "xmas.by": "{name}さんの飾り", "xmas.remove": "外す", "xmas.removed": "飾りを外しました。", "ig.hl.xmas": "クリスマス", "xmas.k.rossa": "赤いオーナメント", "xmas.k.oro": "金のオーナメント", "xmas.k.blu": "青いオーナメント", "xmas.k.stella": "星", "xmas.k.fiocco": "リボン", "xmas.k.campana": "ベル", "xmas.k.bastone": "キャンディケイン", "xmas.k.pupazzo": "雪だるま"});
+Object.assign(STR.hi, {"lxcover.decorate": "किले को सजाएँ", "xmas.pick": "कोई सजावट चुनें और किले पर टैप करें: सब उसे देखेंगे।", "xmas.left": "आज आप {n} और लटका सकते हैं।", "xmas.limit": "आज की आपकी 3 सजावटें लग चुकी हैं: कल और लटका सकते हैं।", "xmas.login": "अपनी सजावट लटकाने के लिए लॉग इन करें: सब उसे देखेंगे।", "xmas.done": "हो गया", "xmas.saved": "लग गई! अब सब उसे देख सकते हैं।", "xmas.err": "नहीं हो पाया: थोड़ी देर में फिर कोशिश करें।", "xmas.notHere": "यहाँ नहीं: दीवार पर कोई जगह चुनें, दरवाज़ा, बोर्ड या चिह्न नहीं।", "xmas.by": "{name} की सजावट", "xmas.remove": "हटाएँ", "xmas.removed": "सजावट हटा दी गई।", "ig.hl.xmas": "क्रिसमस", "xmas.k.rossa": "लाल गेंद", "xmas.k.oro": "सुनहरी गेंद", "xmas.k.blu": "नीली गेंद", "xmas.k.stella": "तारा", "xmas.k.fiocco": "रिबन", "xmas.k.campana": "घंटी", "xmas.k.bastone": "कैंडी केन", "xmas.k.pupazzo": "स्नोमैन"});
+Object.assign(STR.bn, {"lxcover.decorate": "দুর্গ সাজান", "xmas.pick": "একটা সাজসজ্জা বেছে দুর্গে ট্যাপ করুন: সবাই দেখতে পাবে।", "xmas.left": "আজ আরও {n}টি ঝোলাতে পারবেন।", "xmas.limit": "আজকের ৩টি সাজসজ্জা ঝোলানো হয়ে গেছে: কাল আবার পারবেন।", "xmas.login": "আপনার সাজসজ্জা ঝোলাতে লগ ইন করুন: সবাই দেখতে পাবে।", "xmas.done": "হয়ে গেছে", "xmas.saved": "ঝোলানো হলো! এখন সবাই দেখছে।", "xmas.err": "হলো না: একটু পরে আবার চেষ্টা করুন।", "xmas.notHere": "এখানে না: দেয়ালে কোনো জায়গা বাছুন, দরজা, সাইনবোর্ড বা প্রতীক নয়।", "xmas.by": "{name}-এর সাজসজ্জা", "xmas.remove": "সরান", "xmas.removed": "সাজসজ্জা সরানো হয়েছে।", "ig.hl.xmas": "বড়দিন", "xmas.k.rossa": "লাল বল", "xmas.k.oro": "সোনালি বল", "xmas.k.blu": "নীল বল", "xmas.k.stella": "তারা", "xmas.k.fiocco": "ফিতে", "xmas.k.campana": "ঘণ্টি", "xmas.k.bastone": "ক্যান্ডি কেন", "xmas.k.pupazzo": "তুষারমানব"});
+Object.assign(STR.ar, {"lxcover.decorate": "زيّن القلعة", "xmas.pick": "اختر زينة ثم المس القلعة: سيراها الجميع.", "xmas.left": "يمكنك اليوم تعليق {n} أخرى.", "xmas.limit": "علّقت زيناتك الثلاث لهذا اليوم: يمكنك تعليق المزيد غدًا.", "xmas.login": "سجّل الدخول لتعليق زينتك: سيراها الجميع.", "xmas.done": "تم", "xmas.saved": "عُلّقت! الآن يراها الجميع.", "xmas.err": "لم ينجح ذلك: حاول مجددًا بعد قليل.", "xmas.notHere": "ليس هنا: اختر مكانًا على الجدار، لا البوابة ولا اللافتة ولا الشعار.", "xmas.by": "زينة من {name}", "xmas.remove": "إزالة", "xmas.removed": "أُزيلت الزينة.", "ig.hl.xmas": "عيد الميلاد", "xmas.k.rossa": "كرة حمراء", "xmas.k.oro": "كرة ذهبية", "xmas.k.blu": "كرة زرقاء", "xmas.k.stella": "نجمة", "xmas.k.fiocco": "شريطة", "xmas.k.campana": "جرس", "xmas.k.bastone": "عصا الحلوى", "xmas.k.pupazzo": "رجل الثلج"});
+Object.assign(STR.pnb, {"lxcover.decorate": "قلعے نوں سجاؤ", "xmas.pick": "کوئی سجاوٹ چنو تے قلعے تے ٹیپ کرو: سارے ویکھن گے۔", "xmas.left": "اج تسیں {n} ہور ٹنگ سکدے او۔", "xmas.limit": "اج دیاں تہاڈیاں 3 سجاوٹاں ٹنگیاں گئیاں نیں: کل ہور ٹنگ سکو گے۔", "xmas.login": "اپنی سجاوٹ ٹنگن لئی لاگ ان کرو: سارے ویکھن گے۔", "xmas.done": "ہو گیا", "xmas.saved": "ٹنگ دتی! ہن سارے ویکھ رہے نیں۔", "xmas.err": "نہیں ہو سکیا: تھوڑی دیر بعد فیر کوشش کرو۔", "xmas.notHere": "ایتھے نہیں: کندھ تے کوئی جگہ چنو، دروازہ، بورڈ یا نشان نہیں۔", "xmas.by": "{name} دی سجاوٹ", "xmas.remove": "ہٹاؤ", "xmas.removed": "سجاوٹ ہٹا دتی گئی۔", "ig.hl.xmas": "کرسمس", "xmas.k.rossa": "لال گیند", "xmas.k.oro": "سنہری گیند", "xmas.k.blu": "نیلی گیند", "xmas.k.stella": "تارا", "xmas.k.fiocco": "ربن", "xmas.k.campana": "گھنٹی", "xmas.k.bastone": "کینڈی کین", "xmas.k.pupazzo": "برف دا بندہ"});
+Object.assign(STR.ro, {"lxcover.decorate": "Decorează castelul", "xmas.pick": "Alege o decorațiune și atinge castelul: o va vedea toată lumea.", "xmas.left": "Azi mai poți agăța {n}.", "xmas.limit": "Ți-ai agățat cele 3 decorațiuni de azi: mâine poți agăța altele.", "xmas.login": "Conectează-te ca să-ți agăți decorațiunea: o va vedea toată lumea.", "xmas.done": "Gata", "xmas.saved": "Agățată! Acum o vede toată lumea.", "xmas.err": "Nu a mers: încearcă din nou peste puțin timp.", "xmas.notHere": "Aici nu: alege un loc pe zid, nu poarta, firma sau blazonul.", "xmas.by": "Agățată de {name}", "xmas.remove": "Scoate", "xmas.removed": "Decorațiune scoasă.", "ig.hl.xmas": "Crăciun", "xmas.k.rossa": "Glob roșu", "xmas.k.oro": "Glob auriu", "xmas.k.blu": "Glob albastru", "xmas.k.stella": "Stea", "xmas.k.fiocco": "Fundă", "xmas.k.campana": "Clopoțel", "xmas.k.bastone": "Baston de zahăr", "xmas.k.pupazzo": "Om de zăpadă"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1917,19 +1932,22 @@ function luxDoorKnock(el){
    I suoni: registrazioni di porte, cardini e colpi su legno e ferro dei pacchetti «RPG Audio» e «Impact Sounds» di
    Kenney (kenney.nl, licenza CC0: pubblico dominio), rallentate e con l'eco di una sala (tools/v303/sound_gen2.py). */
 var LUX_DOOR_SOUNDS = { apre: 'gotico-apre.mp3', chiude: 'gotico-chiude.mp3', bussa: 'gotico-bussa.mp3', tonfo: 'gotico-tonfo.mp3' };
-var luxDoorSnd = { ctx: null, master: null, raw: {}, buf: {}, wait: {}, fetched: false };
+// v304: i suoni del castello che risponde (si scaricano al primo tocco: servono solo a chi gioca con candele, vetri, gufo, decorazioni)
+var LUX_DOOR_SOUNDS_MORE = { soffio: 'gotico-soffio.mp3', accendi: 'gotico-accendi.mp3', vetro: 'gotico-vetro.mp3', ripara: 'gotico-ripara.mp3', gufo: 'gotico-gufo.mp3', addobbo: 'gotico-addobbo.mp3' };
+var luxDoorSnd = { ctx: null, master: null, raw: {}, buf: {}, wait: {}, fetched: false, fetchedMore: false };
 function luxDoorSoundAvail(){
   if(!(window.AudioContext || window.webkitAudioContext) || window.LUX_NET === 'slow') return false;
   try { if(navigator.connection && navigator.connection.saveData) return false; } catch(e){}
   return true;
 }
 function luxDoorSoundOn(){ try { return localStorage.getItem('lux_door_sound') !== '0'; } catch(e){ return true; } }
-function luxDoorSoundFetch(){
-  if(luxDoorSnd.fetched || !luxDoorSoundAvail() || !luxDoorSoundOn()) return;
-  luxDoorSnd.fetched = true;
-  Object.keys(LUX_DOOR_SOUNDS).forEach(function(n){
+function luxDoorSoundFetch(more){
+  var flag = more ? 'fetchedMore' : 'fetched', map = more ? LUX_DOOR_SOUNDS_MORE : LUX_DOOR_SOUNDS; // (v304: i suoni del portone, o quelli in più)
+  if(luxDoorSnd[flag] || !luxDoorSoundAvail() || !luxDoorSoundOn()) return;
+  luxDoorSnd[flag] = true;
+  Object.keys(map).forEach(function(n){
     if(luxDoorSnd.raw[n]) return; // (già scaricato: per esempio, al secondo tentativo dopo un errore di rete)
-    var src = LUX_DOOR_SOUNDS[n], p;
+    var src = map[n], p;
     if(src.indexOf('data:') === 0){ // (nell'anteprima il suono è già dentro la pagina)
       p = new Promise(function(res){
         var b = atob(src.slice(src.indexOf(',') + 1)), a = new Uint8Array(b.length);
@@ -1937,7 +1955,7 @@ function luxDoorSoundFetch(){
         res(a.buffer);
       });
     } else p = fetch(src).then(function(r){ if(!r.ok) throw new Error('suono ' + r.status); return r.arrayBuffer(); });
-    p.then(function(ab){ if(ab && ab.byteLength){ luxDoorSnd.raw[n] = ab; luxDoorSoundDecode(n); } }).catch(function(){ luxDoorSnd.fetched = false; });
+    p.then(function(ab){ if(ab && ab.byteLength){ luxDoorSnd.raw[n] = ab; luxDoorSoundDecode(n); } }).catch(function(){ luxDoorSnd[flag] = false; });
   });
 }
 // il file diventa suono (una volta sola; chi lo aspetta viene chiamato appena è pronto)
@@ -1967,6 +1985,7 @@ function luxDoorSoundUnlock(){
     }
   } catch(e){ return; }
   luxDoorSoundFetch();
+  luxDoorSoundFetch(true); // v304
   Object.keys(S.raw).forEach(function(n){ luxDoorSoundDecode(n); });
 }
 // suona un file: volume (0–1), fra quanti secondi, da che punto del file; se non è pronto in tempo, niente
@@ -2029,11 +2048,610 @@ function luxDoorSoundSync(el){
   b.title = t('lxcover.sound');
 }
 
+/* ============ v304: il castello che risponde ============
+   Le candele: toccandole si spengono (un soffio) o si riaccendono (il fiammifero); trascinandole si spostano (non sul
+   portone, che si spinge). I vetri: toccando una finestra (schermi larghi) o una lanterna, il vetro si rompe e i pezzi
+   cadono; dopo tre secondi si ripara da solo: i pezzi risalgono al loro posto, con un luccichio. Il gufo sul cartello
+   LUX COMICS sbatte le palpebre e gira la testa; toccandolo bubola e vola via, poi torna; ogni tanto fa un giro da solo.
+   Nel cielo passano i pipistrelli. Chi ha chiesto meno movimento: niente voli, niente pipistrelli (le candele e i vetri
+   rispondono lo stesso). A Natale il gufo ha il cappello (vedi luxXmas…). */
+var LUX_GLASS = { // la forma del vetro della finestra (gotico-finestra2.webp, 432×1080): per le crepe
+  poly: '44,1025 44,420 45,391 49,363 56,335 65,308 77,282 90,257 107,233 125,211 145,191 167,173 191,157 216,143 241,157 265,173 287,191 307,211 325,233 342,257 355,282 367,308 376,335 383,363 387,391 388,420 388,1025'
+};
+var LUX_OWL = { x: 744, y: 458, w: 92, h: 110 }; // il gufo, seduto sul bordo del cartello (in unità del disegno)
+function luxOwlSvg(){
+  return '<svg class="lxd-owl-sit" viewBox="0 0 100 120" aria-hidden="true">' +
+    '<path d="M50 16C27 16 17 38 19 64C21 92 34 114 50 114C66 114 79 92 81 64C83 38 73 16 50 16Z" fill="#3b3029"/>' +
+    '<path d="M50 54C38 54 31 67 32 82C33 98 41 109 50 109C59 109 67 98 68 82C69 67 62 54 50 54Z" fill="#5d4c3e"/>' +
+    '<path d="M41 66l4 3 4-3M51 66l4 3 4-3M37 76l4 3 4-3M47 76l4 3 4-3M57 76l4 3 4-3M41 86l4 3 4-3M51 86l4 3 4-3M45 96l4 3 4-3" fill="none" stroke="#3b3029" stroke-width="1.6" stroke-linecap="round"/>' +
+    '<path d="M24 58C19 80 26 101 41 109M76 58C81 80 74 101 59 109" fill="none" stroke="#28201b" stroke-width="5" stroke-linecap="round"/>' +
+    '<g class="lxd-ow-head">' +
+      '<path d="M28 31L21 8L41 22ZM72 31L79 8L59 22Z" fill="#3b3029"/>' +
+      '<path d="M50 22C34 22 24 32 24 44C24 56 36 62 50 58C64 62 76 56 76 44C76 32 66 22 50 22Z" fill="#6b5948"/>' +
+      '<g class="lxd-ow-eyes"><circle cx="38" cy="42" r="10" fill="#f7c14a"/><circle cx="62" cy="42" r="10" fill="#f7c14a"/>' +
+        '<circle cx="38" cy="43" r="5" fill="#140d08"/><circle cx="62" cy="43" r="5" fill="#140d08"/><circle cx="35.6" cy="40" r="1.8" fill="#fff8e6"/><circle cx="59.6" cy="40" r="1.8" fill="#fff8e6"/></g>' +
+      '<path d="M27 33Q38 27 48 36M73 33Q62 27 52 36" fill="none" stroke="#28201b" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M46 49L54 49L50 59Z" fill="#d6a640"/>' +
+      '<g class="lxd-ow-hat"><path d="M29 27Q44 -3 83 4L75 31Z" fill="#b3141f"/><path d="M38 14Q50 4 70 6" fill="none" stroke="#d63a44" stroke-width="3" stroke-linecap="round" opacity=".7"/>' +
+        '<path d="M26 28Q50 17 77 31" fill="none" stroke="#f4efe4" stroke-width="7" stroke-linecap="round"/><circle cx="85" cy="5" r="6.5" fill="#f4efe4"/></g>' +
+    '</g>' +
+    '<path d="M40 111v6M44 112v5M56 112v5M60 111v6" stroke="#c9a24d" stroke-width="2.6" stroke-linecap="round"/>' +
+  '</svg>' +
+  '<svg class="lxd-owl-fly" viewBox="0 0 160 100" aria-hidden="true">' +
+    '<g class="lxd-of-wl"><path d="M72 46C55 27 29 23 5 36C21 38 33 45 43 55C53 51 63 53 72 58Z" fill="#33291f"/><path d="M60 40C48 34 34 33 20 37" fill="none" stroke="#4a3d31" stroke-width="2"/></g>' +
+    '<g class="lxd-of-wr"><path d="M88 46C105 27 131 23 155 36C139 38 127 45 117 55C107 51 97 53 88 58Z" fill="#33291f"/><path d="M100 40C112 34 126 33 140 37" fill="none" stroke="#4a3d31" stroke-width="2"/></g>' +
+    '<ellipse cx="80" cy="54" rx="13" ry="20" fill="#3b3029"/><ellipse cx="80" cy="58" rx="8" ry="13" fill="#5d4c3e"/>' +
+    '<circle cx="80" cy="34" r="12" fill="#3b3029"/><circle cx="75" cy="33" r="3.4" fill="#f7c14a"/><circle cx="85" cy="33" r="3.4" fill="#f7c14a"/>' +
+    '<path d="M78 37L82 37L80 41Z" fill="#d6a640"/>' +
+    '<g class="lxd-ow-hat"><path d="M70 26Q79 10 95 15L90 28Z" fill="#b3141f"/><path d="M69 27Q80 22 91 28" fill="none" stroke="#f4efe4" stroke-width="4" stroke-linecap="round"/><circle cx="96" cy="15" r="3.6" fill="#f4efe4"/></g>' +
+  '</svg>';
+}
+function luxBatSvg(){
+  return '<svg viewBox="0 0 64 32" aria-hidden="true"><g class="lxd-bt-wl"><path d="M30 14C24 6 14 4 2 8C7 10 9 14 8 18C12 16 16 17 18 21C21 18 25 18 28 20Z"/></g>' +
+    '<g class="lxd-bt-wr"><path d="M34 14C40 6 50 4 62 8C57 10 55 14 56 18C52 16 48 17 46 21C43 18 39 18 36 20Z"/></g>' +
+    '<ellipse cx="32" cy="17" rx="4" ry="6"/><path d="M29 12L30 7L32 11L34 7L35 12Z"/></svg>';
+}
+// la scena: il portale in punti dello schermo (k, px, py li mette luxCoverPlaceSeal)
+function luxCastleGeo(el){
+  var s = el.style;
+  return { k: el._k || .4, px: parseFloat(s.getPropertyValue('--px')) || 0, py: parseFloat(s.getPropertyValue('--py')) || 0 };
+}
+function luxCastleCalm(el){ return luxCoverReduced() || el.classList.contains('lxc-lite'); }
+
+// ---- le candele ----
+function luxCandleToggle(cd){
+  var out = !cd.classList.contains('out');
+  cd.classList.toggle('out', out);
+  cd.classList.remove('puff', 'lit'); void cd.offsetWidth;
+  cd.classList.add(out ? 'puff' : 'lit');
+  luxDoorSound(out ? 'soffio' : 'accendi', out ? .6 : .5);
+}
+function luxCandleDrop(el, d, cancel){
+  var cd = d.cd;
+  cd.classList.remove('lxd-cd-drag');
+  if(!d.moved){ if(!cancel) luxCandleToggle(cd); return; }
+  var g = luxCastleGeo(el), cx = +cd.style.getPropertyValue('--cx'), cy = +cd.style.getPropertyValue('--cy');
+  // dentro lo schermo, con la fiamma che si vede; non sul portone (lì si spinge)
+  cx = Math.max((14 - g.px) / g.k, Math.min((window.innerWidth - 14 - g.px) / g.k, cx));
+  cy = Math.max((64 - g.py) / g.k, Math.min((window.innerHeight - 40 - g.py) / g.k, cy));
+  if(cx > 285 && cx < 715 && cy > 820 && cy < 1640) cx = cx < 500 ? 285 : 715;
+  cd.style.setProperty('--cx', cx.toFixed(0)); cd.style.setProperty('--cy', cy.toFixed(0));
+}
+
+// ---- i vetri: si rompono e si riparano ----
+function luxGlassCracks(lx, ly, rnd){
+  // le crepe: raggi spezzati dal punto colpito, e due giri che li uniscono
+  var rays = [], lines = '', holes = '', n = 9, i, j;
+  for(i = 0; i < n; i++){
+    var a = (i / n) * Math.PI * 2 + rnd() * .5, x = lx, y = ly, pts = [[x, y]], len = 70 + rnd() * 240;
+    for(j = 0; j < 6; j++){
+      a += (rnd() - .5) * .5;
+      x += Math.cos(a) * len / 6; y += Math.sin(a) * len / 6;
+      pts.push([x, y]);
+    }
+    rays.push(pts);
+    lines += '<polyline points="' + pts.map(function(p){ return p[0].toFixed(0) + ',' + p[1].toFixed(0); }).join(' ') + '"/>';
+  }
+  [1, 3].forEach(function(step){
+    var ring = rays.map(function(r){ return r[Math.min(r.length - 1, step)]; });
+    lines += '<polyline points="' + ring.concat([ring[0]]).map(function(p){ return p[0].toFixed(0) + ',' + p[1].toFixed(0); }).join(' ') + '"/>';
+  });
+  // i buchi: fra due raggi vicini, dove i pezzi sono caduti
+  for(i = 0; i < n; i += 3){
+    var r1 = rays[i], r2 = rays[(i + 1) % n];
+    holes += '<polygon points="' + [r1[0], r1[2], r2[2]].map(function(p){ return p[0].toFixed(0) + ',' + p[1].toFixed(0); }).join(' ') + '"/>';
+  }
+  return { lines: lines, holes: holes };
+}
+function luxGlassBreak(el, kind, side, ev){
+  el._broken = el._broken || {};
+  var key = kind + side;
+  if(el._broken[key] || el._opening) return;
+  el._broken[key] = true;
+  var seed = Date.now() % 9973, rnd = function(){ seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+  var box = document.createElement('div');
+  box.className = 'lxd-crack ' + kind + ' ' + side;
+  var lx, ly, vb, clip, W, H;
+  if(kind === 'win'){
+    var img = el.querySelector('.lxd-win.' + side), r = img.getBoundingClientRect();
+    W = 432; H = 1080;
+    lx = Math.max(70, Math.min(362, (ev.clientX - r.left) / r.width * W)); ly = Math.max(230, Math.min(990, (ev.clientY - r.top) / r.height * H));
+    vb = '0 0 432 1080'; clip = LUX_GLASS.poly;
+  } else {
+    W = 60; H = 80; lx = 30 + (Math.random() - .5) * 14; ly = 42 + (Math.random() - .5) * 18;
+    vb = '0 0 60 80'; clip = '4,6 56,6 56,76 4,76';
+  }
+  var cr = kind === 'win' ? luxGlassCracks(lx, ly, rnd) : (function(){
+    var l = '', a0 = rnd() * 6.28;
+    for(var i = 0; i < 6; i++){ var a = a0 + i * 1.05, x2 = lx + Math.cos(a) * (14 + rnd() * 22), y2 = ly + Math.sin(a) * (16 + rnd() * 26); l += '<polyline points="' + lx.toFixed(0) + ',' + ly.toFixed(0) + ' ' + x2.toFixed(0) + ',' + y2.toFixed(0) + '"/>'; }
+    return { lines: l, holes: '<polygon points="' + [lx, ly, lx + 9, ly + 14, lx - 7, ly + 12].map(function(v){ return v.toFixed(0); }).join(',') + '"/>' };
+  })();
+  var id = 'lxdg' + key + seed;
+  var shards = '';
+  var nsh = kind === 'win' ? 12 : 6;
+  for(var i = 0; i < nsh; i++){
+    var sx = lx + (rnd() - .5) * (kind === 'win' ? 90 : 18), sy = ly + (rnd() - .5) * (kind === 'win' ? 90 : 18);
+    var p = [[rnd() * 40, rnd() * 15], [60 + rnd() * 40, rnd() * 40], [rnd() * 70, 60 + rnd() * 40]].map(function(q){ return q[0].toFixed(0) + '% ' + q[1].toFixed(0) + '%'; }).join(',');
+    var tint = rnd() < .14 ? ' red' : (rnd() < .12 ? ' blue' : '');
+    shards += '<i class="lxd-shard' + tint + '" style="left:' + (sx / W * 100).toFixed(1) + '%;top:' + (sy / H * 100).toFixed(1) + '%;--sw:' + (kind === 'win' ? 22 + rnd() * 26 : 7 + rnd() * 7).toFixed(0) +
+      ';--dx:' + ((rnd() - .5) * (kind === 'win' ? 160 : 50)).toFixed(0) + ';--dy:' + ((kind === 'win' ? 420 : 160) + rnd() * (kind === 'win' ? 420 : 120)).toFixed(0) + ';--rot:' + ((rnd() - .5) * 900).toFixed(0) +
+      'deg;--t:' + (1.0 + rnd() * .6).toFixed(2) + 's;clip-path:polygon(' + p + ')"></i>';
+  }
+  box.innerHTML = '<svg viewBox="' + vb + '" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="' + id + '"><polygon points="' + clip + '"/></clipPath></defs>' +
+    '<g clip-path="url(#' + id + ')"><g class="lxd-holes">' + cr.holes + '</g><g class="lxd-lines-dk">' + cr.lines + '</g><g class="lxd-lines">' + cr.lines + '</g></g>' +
+    '<circle class="lxd-mendflash" cx="' + lx.toFixed(0) + '" cy="' + ly.toFixed(0) + '" r="' + (kind === 'win' ? 60 : 16) + '"/></svg>' + shards;
+  el.querySelector('.lxd-scene').insertBefore(box, el.querySelector('.lxd-shade'));
+  var glow = kind === 'win' ? el.querySelector('.lxd-winglow.' + side) : el.querySelector('.lxd-lamp.' + side);
+  if(glow) glow.classList.add('lxd-dark');
+  luxDoorSound('vetro', kind === 'win' ? .75 : .45);
+  try { if(navigator.vibrate) navigator.vibrate(18); } catch(e){}
+  box._t1 = setTimeout(function(){ // tre secondi dopo: si ripara da solo
+    if(!box.parentNode) return;
+    box.classList.add('mend');
+    luxDoorSound('ripara', kind === 'win' ? .55 : .4);
+    if(glow) glow.classList.remove('lxd-dark');
+    box._t2 = setTimeout(function(){ if(box.parentNode) box.parentNode.removeChild(box); el._broken[key] = false; }, 1400);
+  }, 3200);
+}
+
+// ---- il gufo e i pipistrelli ----
+function luxOwlFly(el, spoken){
+  var owl = el.querySelector('.lxd-owl');
+  if(!owl || owl._flying || el._opening) return;
+  if(spoken) luxDoorSound('gufo', .7);
+  if(luxCastleCalm(el) || !owl.animate){ owl.classList.remove('lxd-ow-hoot'); void owl.offsetWidth; owl.classList.add('lxd-ow-hoot'); return; } // (meno movimento: bubola e basta)
+  owl._flying = true;
+  var r = owl.getBoundingClientRect(), W = window.innerWidth;
+  var toRight = r.left + r.width / 2 < W / 2, dx = toRight ? W - r.left + 60 : -r.right - 60, up = -(r.top + r.height + 40);
+  // via: un arco che sale, con un po' d'onda; ritorno: dall'altra parte, giù fino al cartello
+  var outP = function(t){ return 'translate(' + (dx * t).toFixed(1) + 'px,' + (up * Math.pow(t, .8) * .9 - Math.sin(t * Math.PI) * 30 + Math.sin(t * Math.PI * 3) * 8).toFixed(1) + 'px)'; };
+  var inP = function(t){ var u = 1 - t; return 'translate(' + (-dx * u).toFixed(1) + 'px,' + (up * Math.pow(u, .8) * .9 - Math.sin(t * Math.PI) * 24).toFixed(1) + 'px)'; };
+  var kf = [], back = [], i;
+  for(i = 0; i <= 10; i++){ kf.push({ transform: outP(i / 10) }); back.push({ transform: inP(i / 10) }); }
+  back.push({ transform: 'translate(0px,-6px)' }, { transform: 'translate(0px,0px)' });
+  owl.classList.add('flying');
+  var a = owl.animate(kf, { duration: 2300, easing: 'cubic-bezier(.3,.1,.6,1)', fill: 'forwards' });
+  a.onfinish = function(){
+    if(el !== luxCoverEl){ owl._flying = false; return; }
+    owl.style.opacity = '0';
+    el._owlT = setTimeout(function(){
+      if(el !== luxCoverEl || !owl.isConnected){ owl._flying = false; return; }
+      owl.style.opacity = '';
+      var b = owl.animate(back, { duration: 2600, easing: 'cubic-bezier(.2,.6,.4,1)', fill: 'forwards' });
+      b.onfinish = function(){ owl.classList.remove('flying'); owl._flying = false; try { a.cancel(); b.cancel(); } catch(e){} };
+    }, 4200 + Math.random() * 3000);
+  };
+}
+function luxOwlLater(el){
+  clearTimeout(el._owlAuto);
+  if(luxCastleCalm(el)) return;
+  el._owlAuto = setTimeout(function(){
+    if(el !== luxCoverEl) return;
+    if(!el._opening && !el._deco && document.visibilityState !== 'hidden') luxOwlFly(el, false);
+    luxOwlLater(el);
+  }, 38000 + Math.random() * 30000);
+}
+function luxBatsLater(el){
+  clearTimeout(el._batT);
+  if(luxCastleCalm(el)) return;
+  el._batT = setTimeout(function(){
+    if(el !== luxCoverEl) return;
+    if(!el._opening && document.visibilityState !== 'hidden') luxBatsFly(el);
+    luxBatsLater(el);
+  }, 9000 + Math.random() * 9000);
+}
+function luxBatsFly(el){
+  var box = el.querySelector('.lxd-bats');
+  if(!box || !box.animate) return;
+  var g = luxCastleGeo(el), W = window.innerWidth, skyB = Math.max(80, Math.min(window.innerHeight * .4, g.py + g.k * 330)); // (sopra i merli: davanti al muro scuro non si vedrebbero)
+  var ltr = Math.random() < .5, n = 2 + Math.floor(Math.random() * 3), y0 = 18 + Math.random() * Math.max(16, skyB - 95);
+  for(var i = 0; i < n; i++){
+    var b = document.createElement('i');
+    b.className = 'lxd-bat';
+    var s = (.7 + Math.random() * .5) * Math.max(.7, Math.min(1.3, g.k / .4));
+    b.style.cssText = 'top:' + (y0 + (Math.random() - .5) * 50).toFixed(0) + 'px;width:' + (44 * s).toFixed(0) + 'px;--bw:' + (1.6 + Math.random() * 1.2).toFixed(2) + 's;--bf:' + (.15 + Math.random() * .06).toFixed(2) + 's';
+    b.innerHTML = '<i class="lxd-bat-b">' + luxBatSvg() + '</i>';
+    box.appendChild(b);
+    var from = ltr ? -80 : W + 40, to = ltr ? W + 60 : -100, dur = 5200 + Math.random() * 2600;
+    var a = b.animate([{ transform: 'translateX(' + from + 'px)' }, { transform: 'translateX(' + to + 'px)' }], { duration: dur, delay: i * (180 + Math.random() * 260), easing: 'linear', fill: 'both' });
+    a.onfinish = (function(x){ return function(){ if(x.parentNode) x.parentNode.removeChild(x); }; })(b);
+  }
+}
+
+// ---- tutto quello che si tocca nella scena ----
+function luxCastleWire(el){
+  var scene = el.querySelector('.lxd-scene'), drag = null;
+  scene.addEventListener('pointerdown', function(e){
+    if(el._opening || el.classList.contains('lxc-anim') || el._deco || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    var hit = e.target.closest ? e.target.closest('.lxd-cd-hit, .lxd-win, .lxd-lamphit, .lxd-owl') : null;
+    if(!hit) return;
+    if(hit.classList.contains('lxd-cd-hit')){
+      var cd = hit.parentNode;
+      e.preventDefault();
+      try { hit.setPointerCapture(e.pointerId); } catch(err){}
+      drag = { cd: cd, id: e.pointerId, x0: e.clientX, y0: e.clientY, cx: +cd.style.getPropertyValue('--cx'), cy: +cd.style.getPropertyValue('--cy'), moved: false };
+      return;
+    }
+    hit._down = { x: e.clientX, y: e.clientY, t: performance.now() };
+  });
+  scene.addEventListener('pointermove', function(e){
+    if(!drag || e.pointerId !== drag.id) return;
+    var dx = e.clientX - drag.x0, dy = e.clientY - drag.y0;
+    if(!drag.moved && Math.abs(dx) + Math.abs(dy) < 7) return;
+    if(!drag.moved){ drag.moved = true; drag.cd.classList.add('lxd-cd-drag'); }
+    var k = el._k || .4;
+    drag.cd.style.setProperty('--cx', (drag.cx + dx / k).toFixed(0));
+    drag.cd.style.setProperty('--cy', (drag.cy + dy / k).toFixed(0));
+  });
+  scene.addEventListener('pointerup', function(e){
+    if(drag && e.pointerId === drag.id){ luxCandleDrop(el, drag, false); drag = null; return; }
+    var hit = e.target.closest ? e.target.closest('.lxd-win, .lxd-lamphit, .lxd-owl') : null;
+    if(!hit || !hit._down || el._opening || el._deco) return;
+    var d = hit._down; hit._down = null;
+    if(Math.abs(e.clientX - d.x) + Math.abs(e.clientY - d.y) > 12) return; // (era uno strisciare, non un tocco)
+    if(hit.classList.contains('lxd-owl')){ luxOwlFly(el, true); return; }
+    var side = hit.classList.contains('l') ? 'l' : 'r';
+    luxGlassBreak(el, hit.classList.contains('lxd-win') ? 'win' : 'lamp', side, e);
+  });
+  scene.addEventListener('pointercancel', function(e){ if(drag && e.pointerId === drag.id){ luxCandleDrop(el, drag, true); drag = null; } });
+  luxOwlLater(el);
+  luxBatsLater(el);
+}
+
+/* ============ v304: Natale (dal 1° dicembre al 6 gennaio) ============
+   Sul castello: la neve sui merli e per terra, la neve che cade, la ghirlanda con le lucine sull'arco del portale, le
+   corone sulle ante, le palline sull'edera, il cappello al gufo. E le decorazioni di chi legge: «Decora il castello»
+   (l'alberello in alto, accanto all'altoparlante; o il cerchio «Natale» nella Home): si sceglie una decorazione e si
+   tocca il castello. Chi ha un account ne appende fino a 3 al giorno e le vedono tutti (tabella lux_decor su Supabase:
+   la legge chiunque, la scrive chi ha un account; ognuno toglie le sue, chi amministra qualsiasi). Non si appende sul
+   portone (si apre), sul cartello e sullo stemma. Nel sito: la ghirlanda in alto e la neve che cade.
+   Con ?natale=1 o ?natale=0 nell'indirizzo si prova anche fuori stagione; con ?decora=1 si apre subito il castello da decorare. */
+function luxXmasOn(){
+  try { var m = /[?&]natale=([01])/.exec(window.location.search || ''); if(m) return m[1] === '1'; } catch(e){}
+  var d = new Date();
+  return d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() <= 6);
+}
+var LUX_DECO_KINDS = ['rossa', 'oro', 'blu', 'stella', 'fiocco', 'campana', 'bastone', 'pupazzo'];
+var LUX_DECO_NO = [[285, 835, 715, 1635], [130, 550, 870, 700], [320, 110, 680, 470]]; // il portone, il cartello, lo stemma (x0, y0, x1, y1)
+var LUX_DECO_SEL = 'id,kind,x,y,user_id,created_at,profiles(display_name)';
+var LXDECO = { items: [], key: '', at: 0, off: false, busy: null, kind: 'rossa', timer: 0, pending: false, fromSite: false, bubT: 0 };
+function luxDecoForbidden(x, y){
+  return LUX_DECO_NO.some(function(r){ return x >= r[0] && x <= r[2] && y >= r[1] && y <= r[3]; });
+}
+// i disegni delle decorazioni (simboli SVG: si appendono dal gancio in alto, a metà)
+function luxDecoDefs(){
+  var hook = function(y){ return '<path d="M20 0V' + y + '" stroke="#c9a24d" stroke-width="1.3"/>'; };
+  var ball = function(g){ return hook(9) + '<rect x="15" y="8" width="10" height="6" rx="1.5" fill="url(#lxdg-cap)"/><circle cx="20" cy="31" r="15" fill="url(#' + g + ')"/>' +
+    '<path d="M6 29q14 7 28 0" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="2"/><ellipse cx="14" cy="24" rx="3.6" ry="6" fill="#fff" opacity=".42" transform="rotate(-28 14 24)"/>'; };
+  return '<svg class="lxd-decodefs" width="0" height="0" aria-hidden="true" focusable="false"><defs>' +
+    '<radialGradient id="lxdg-r" cx=".35" cy=".32" r=".75"><stop offset="0" stop-color="#ff8f8f"/><stop offset=".45" stop-color="#c8161f"/><stop offset="1" stop-color="#5c0710"/></radialGradient>' +
+    '<radialGradient id="lxdg-o" cx=".35" cy=".32" r=".75"><stop offset="0" stop-color="#fff3c2"/><stop offset=".45" stop-color="#e0b040"/><stop offset="1" stop-color="#7a5410"/></radialGradient>' +
+    '<radialGradient id="lxdg-b" cx=".35" cy=".32" r=".75"><stop offset="0" stop-color="#bfe0ff"/><stop offset=".45" stop-color="#2d63c8"/><stop offset="1" stop-color="#0f2459"/></radialGradient>' +
+    '<linearGradient id="lxdg-cap" x1="0" x2="1"><stop offset="0" stop-color="#8a6416"/><stop offset=".5" stop-color="#f1d27a"/><stop offset="1" stop-color="#8a6416"/></linearGradient>' +
+    '<symbol id="lxdk-rossa" viewBox="0 0 40 52">' + ball('lxdg-r') + '</symbol>' +
+    '<symbol id="lxdk-oro" viewBox="0 0 40 52">' + ball('lxdg-o') + '</symbol>' +
+    '<symbol id="lxdk-blu" viewBox="0 0 40 52">' + ball('lxdg-b') + '</symbol>' +
+    '<symbol id="lxdk-stella" viewBox="0 0 40 52">' + hook(12) + '<path d="M20 12L24.7 24.5L38 25L27.6 33.3L31.2 46L20 38.6L8.8 46L12.4 33.3L2 25L15.3 24.5Z" fill="url(#lxdg-o)" stroke="#8a6416" stroke-width="1.1" stroke-linejoin="round"/></symbol>' +
+    '<symbol id="lxdk-fiocco" viewBox="0 0 40 52">' + hook(19) + '<path d="M18 25L11 45L15.5 42L18.5 47ZM22 25L29 45L24.5 42L21.5 47Z" fill="#a50f18"/>' +
+      '<path d="M20 22C12 11 2 13 4 22C5 31 13 29 20 24ZM20 22C28 11 38 13 36 22C35 31 27 29 20 24Z" fill="#d11a24" stroke="#7a0c14" stroke-width="1"/><circle cx="20" cy="23" r="3.8" fill="#a50f18"/></symbol>' +
+    '<symbol id="lxdk-campana" viewBox="0 0 40 52">' + hook(8) + '<path d="M13 12Q20 5 27 12" fill="none" stroke="#d11a24" stroke-width="3.2" stroke-linecap="round"/>' +
+      '<path d="M20 11C11 11 9 21 9 30C9 36 6 39 4 41H36C34 39 31 36 31 30C31 21 29 11 20 11Z" fill="url(#lxdg-o)" stroke="#8a6416" stroke-width="1.1"/><circle cx="20" cy="44" r="3.4" fill="#a67c1d"/></symbol>' +
+    '<symbol id="lxdk-bastone" viewBox="0 0 40 52">' + hook(10) + '<path d="M24 49V20a6.5 6.5 0 0 0-13 0" fill="none" stroke="#fbfaf7" stroke-width="6.5" stroke-linecap="round"/>' +
+      '<path d="M24 49V20a6.5 6.5 0 0 0-13 0" fill="none" stroke="#d1121e" stroke-width="6.5" stroke-dasharray="3.5 4.5" stroke-linecap="butt"/></symbol>' +
+    '<symbol id="lxdk-pupazzo" viewBox="0 0 40 52"><path d="M20 -1V3" stroke="#c9a24d" stroke-width="1.3"/><rect x="15" y="2" width="10" height="8" rx="1" fill="#1d1c24"/><rect x="12" y="9" width="16" height="3" rx="1" fill="#1d1c24"/>' +
+      '<circle cx="20" cy="39" r="11" fill="#f6f8fc" stroke="#c9d3e2" stroke-width="1"/><circle cx="20" cy="21" r="8.5" fill="#f6f8fc" stroke="#c9d3e2" stroke-width="1"/>' +
+      '<circle cx="17" cy="19.5" r="1.2" fill="#1d1c24"/><circle cx="23" cy="19.5" r="1.2" fill="#1d1c24"/><path d="M20 22L27 23.6L20 24.8Z" fill="#f08a24"/>' +
+      '<path d="M12 28Q20 32 28 28L28 31Q20 35 12 31Z" fill="#d11a24"/><path d="M24 31L26 38L23 37Z" fill="#d11a24"/><circle cx="20" cy="37" r="1.2" fill="#1d1c24"/><circle cx="20" cy="42" r="1.2" fill="#1d1c24"/></symbol>' +
+  '</defs></svg>';
+}
+// la corona sulle ante (si apre con loro)
+function luxWreathSvg(){
+  var berries = '', lights = '', i;
+  [30, 150, 210, 330, 90].forEach(function(a){
+    var r = a * Math.PI / 180, x = 50 + Math.cos(r) * 32, y = 48 + Math.sin(r) * 32;
+    berries += '<circle cx="' + (x - 2.4).toFixed(1) + '" cy="' + y.toFixed(1) + '" r="2.7" fill="#d1121e"/><circle cx="' + (x + 2.4).toFixed(1) + '" cy="' + (y + 1).toFixed(1) + '" r="2.5" fill="#b30f19"/><circle cx="' + x.toFixed(1) + '" cy="' + (y - 2.6).toFixed(1) + '" r="2.4" fill="#e42530"/>';
+  });
+  for(i = 0; i < 10; i++){
+    var a = i / 10 * Math.PI * 2 + .3, x = 50 + Math.cos(a) * 32, y = 48 + Math.sin(a) * 32;
+    lights += '<circle class="wl b' + (i % 2) + '" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="1.9" fill="' + (i % 3 ? '#ffe08a' : '#fff6dc') + '"/>';
+  }
+  return '<svg class="lxd-wreath" viewBox="0 0 100 100" aria-hidden="true">' +
+    '<circle cx="50" cy="48" r="32" fill="none" stroke="#163a22" stroke-width="20"/>' +
+    '<circle cx="50" cy="48" r="32" fill="none" stroke="#2a6e40" stroke-width="13" stroke-dasharray="2.4 5" stroke-linecap="round"/>' +
+    '<circle cx="50" cy="48" r="39" fill="none" stroke="#245f37" stroke-width="6" stroke-dasharray="1.4 6" stroke-linecap="round"/>' +
+    '<circle cx="50" cy="48" r="25" fill="none" stroke="#245f37" stroke-width="5" stroke-dasharray="1.4 5" stroke-linecap="round"/>' +
+    berries + lights +
+    '<path d="M47 80L39 97L44 94L47 99ZM53 80L61 97L56 94L53 99Z" fill="#a50f18"/>' +
+    '<path d="M50 79C42 70 31 72 33 80C35 89 44 86 50 82ZM50 79C58 70 69 72 67 80C65 89 56 86 50 82Z" fill="#d11a24" stroke="#7a0c14" stroke-width="1"/><circle cx="50" cy="80.5" r="3.6" fill="#a50f18"/>' +
+  '</svg>';
+}
+// la ghirlanda sull'arco del portale, con le lucine (sopra il portale, in unità del disegno)
+function luxGarlandSvg(){
+  var P = 'M193 1150A455 455 0 0 1 500 720A455 455 0 0 1 807 1150'; // (a metà dei conci dell'arco, sotto il cartello)
+  var L = [[194,1122],[201,1066],[215,1011],[235,959],[262,909],[295,863],[333,822],[376,785],[423,755],[474,730],[526,730],[577,755],[624,785],[667,822],[705,863],[738,909],[765,959],[785,1011],[799,1066],[806,1122]];
+  var C = ['#ff4d4d', '#ffd24d', '#58d68d', '#6ab7ff', '#fff4dc'];
+  var bulbs = L.map(function(p, i){
+    var c = C[i % C.length];
+    return '<g class="gb b' + (i % 3) + '"><circle cx="' + p[0] + '" cy="' + (p[1] + 14) + '" r="17" fill="' + c + '" class="gh"/><path d="M' + (p[0] - 4) + ' ' + (p[1] + 1) + 'h8v6h-8z" fill="#3b3a32"/>' +
+      '<ellipse cx="' + p[0] + '" cy="' + (p[1] + 14) + '" rx="6.5" ry="9" fill="' + c + '"/></g>';
+  }).join('');
+  var bow = function(x, y, s){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')"><path d="M-3 4L-11 26L-6 23L-3 28ZM3 4L11 26L6 23L3 28Z" fill="#a50f18"/>' +
+      '<path d="M0 2C-9 -10 -21 -8 -19 2C-17 12 -8 10 0 6ZM0 2C9 -10 21 -8 19 2C17 12 8 10 0 6Z" fill="#d11a24" stroke="#7a0c14" stroke-width="1.2"/><circle cx="0" cy="3.5" r="4.4" fill="#a50f18"/></g>';
+  };
+  return '<svg class="lxd-garland" viewBox="0 0 1000 1700" aria-hidden="true">' +
+    '<path d="' + P + '" fill="none" stroke="#12301d" stroke-width="32" stroke-linecap="round"/>' +
+    '<path d="' + P + '" fill="none" stroke="#24603a" stroke-width="22" stroke-dasharray="3 8" stroke-linecap="round"/>' +
+    '<path d="' + P + '" fill="none" stroke="#347f4c" stroke-width="11" stroke-dasharray="2 10" stroke-dashoffset="5" stroke-linecap="round"/>' +
+    bulbs + bow(500, 722, 1.25) + bow(197, 1150, 1.05) + bow(803, 1150, 1.05) +
+  '</svg>';
+}
+// le palline sull'edera (sono mie, non si toccano): dove pende l'edera, schermi larghi e telefono
+var LUX_IVY_BALLS = { wide: [[-262, 500, 'rossa'], [-176, 640, 'oro'], [-96, 520, 'rossa'], [1110, 520, 'oro'], [1196, 660, 'rossa'], [1268, 488, 'blu']],
+  tall: [[-52, 540, 'rossa'], [58, 470, 'oro'], [938, 470, 'oro'], [1030, 600, 'rossa']] };
+function luxDecoItemHtml(d, fixed){
+  var sw = (2.4 + (Math.abs(d.x * 7 + d.y * 3) % 17) / 10).toFixed(1);
+  return '<i class="lxd-dc k-' + d.kind + (d.fresh ? ' fresh' : '') + (fixed ? ' fixed' : '') + '"' + (fixed ? '' : ' data-id="' + escapeHtml(String(d.id)) + '"') +
+    ' style="--dx:' + d.x + ';--dy:' + d.y + ';--sw:' + sw + 's"><svg viewBox="0 0 40 52"><use href="#lxdk-' + d.kind + '"/></svg></i>';
+}
+// il castello a Natale (dentro luxCoverBuild): i pezzi della scena e il pannello «Decora»
+function luxXmasScene(mode){
+  return {
+    sky: '<i class="lxd-snowcap"></i>',
+    garland: luxGarlandSvg(),
+    ivy: '<div class="lxd-ivyballs">' + LUX_IVY_BALLS[mode === 'wide' ? 'wide' : 'tall'].map(function(b){ return luxDecoItemHtml({ x: b[0], y: b[1], kind: b[2] }, true); }).join('') + '</div>',
+    ground: '<i class="lxd-snowground"></i>',
+    fall: '<div class="lxd-snowfall"><i class="a"></i><i class="b"></i></div>'
+  };
+}
+function luxDecoUiHtml(){
+  return luxDecoDefs() +
+    '<div class="lxd-deco-layer" hidden></div>' +
+    '<div class="lxd-deco-top" hidden><p class="lxd-deco-tip" role="status"></p><p class="lxd-deco-left"></p></div>' +
+    '<div class="lxd-deco-tray" hidden><div class="lxd-deco-kinds">' + LUX_DECO_KINDS.map(function(k, i){
+      return '<button type="button" class="lxd-deco-k" data-kind="' + k + '" aria-pressed="' + (i ? 'false' : 'true') + '"><svg viewBox="0 0 40 52" aria-hidden="true"><use href="#lxdk-' + k + '"/></svg></button>';
+    }).join('') + '</div>' +
+    '<div class="lxd-deco-login"><button type="button" class="lxc-btn lxc-primary" data-lxc="login"></button><button type="button" class="lxc-btn lxc-ghost" data-lxc="register"></button></div>' +
+    '<button type="button" class="lxd-deco-done"></button></div>' +
+    '<div class="lxd-deco-bub" hidden><span></span><button type="button" class="lxd-deco-rm"></button></div>';
+}
+
+// ---- le decorazioni di chi legge ----
+function luxDecoSeasonStart(){
+  var d = new Date(), y = d.getMonth() === 0 ? d.getFullYear() - 1 : d.getFullYear();
+  return new Date(Date.UTC(y, 10, 30, 23, 0, 0)).toISOString(); // (il 1° dicembre, a Roma)
+}
+// la tabella delle decorazioni non c'è (ancora) su Supabase: via «Decora il castello» e il cerchio «Natale»; chi stava decorando torna indietro
+function luxDecoGone(quiet){
+  LXDECO.off = true;
+  Array.prototype.forEach.call(document.querySelectorAll('[data-ig-hl="xmas"]'), function(a){ if(a.parentNode) a.parentNode.removeChild(a); });
+  var el = luxCoverEl;
+  if(!el) return;
+  var xb = el.querySelector('.lxd-xbtn');
+  if(xb) xb.hidden = true;
+  if(el._deco){ luxDecoStop(el); if(!quiet) luxToast(t('xmas.err')); }
+}
+// nella Home, col cerchio «Natale»: c'è la tabella? (una richiesta piccolissima; se manca, il cerchio se ne va)
+function luxDecoProbe(n){
+  if(LXDECO.off || !SUPABASE_URL) return;
+  if(!document.querySelector('[data-ig-hl="xmas"]')){ n = n || 0; if(n < 3) setTimeout(function(){ luxDecoProbe(n + 1); }, 2500); return; } // (la Home può comparire un po' dopo)
+  fetch(SUPABASE_URL + '/rest/v1/lux_decor?select=id&limit=1', { headers: luxCmHeaders() })
+    .then(function(r){ if(r.status === 404) luxDecoGone(); }).catch(function(){});
+}
+function luxDecoLoad(force){
+  if(LXDECO.off || !SUPABASE_URL || !luxXmasOn()) return Promise.resolve();
+  if(LXDECO.busy) return LXDECO.busy;
+  if(!force && LXDECO.at && Date.now() - LXDECO.at < 20000){ luxDecoPaint(); return Promise.resolve(); }
+  var url = SUPABASE_URL + '/rest/v1/lux_decor?select=' + LUX_DECO_SEL + '&created_at=gte.' + encodeURIComponent(luxDecoSeasonStart()) + '&order=created_at.desc&limit=150';
+  LXDECO.busy = fetch(url, { headers: luxCmHeaders() }).then(function(r){
+    if(r.status === 404){ luxDecoGone(); return null; } // (la tabella non c'è ancora su Supabase: niente «Decora»)
+    return r.ok ? r.json() : null;
+  }).then(function(rows){
+    if(Array.isArray(rows)){
+      var tmp = LXDECO.items.filter(function(d){ return String(d.id).indexOf('tmp') === 0; });
+      LXDECO.items = tmp.concat(rows.filter(function(d){ return d && LUX_DECO_KINDS.indexOf(d.kind) !== -1 && isFinite(d.x) && isFinite(d.y); }));
+      LXDECO.at = Date.now();
+    }
+  }).catch(function(){}).then(function(){ LXDECO.busy = null; luxDecoPaint(); if(luxCoverEl) luxDecoSync(luxCoverEl); });
+  return LXDECO.busy;
+}
+function luxDecoPaint(){
+  var el = luxCoverEl, box = el && el.querySelector('.lxd-decos');
+  if(!box) return;
+  var list = LXDECO.items.slice(0, 150), key = list.map(function(d){ return d.id; }).join(',');
+  var xb = el.querySelector('.lxd-xbtn');
+  if(xb) xb.hidden = LXDECO.off;
+  if(key === box.getAttribute('data-k')) return;
+  box.setAttribute('data-k', key);
+  box.innerHTML = list.slice().reverse().map(function(d){ return luxDecoItemHtml(d, false); }).join(''); // (le più nuove davanti)
+  list.forEach(function(d){ d.fresh = false; });
+}
+function luxDecoLeft(){
+  if(!isSignedIn()) return 0;
+  var me = currentUserId(), since = Date.now() - 864e5;
+  return Math.max(0, 3 - LXDECO.items.filter(function(d){ return d.user_id === me && new Date(d.created_at).getTime() > since; }).length);
+}
+function luxDecoSync(el){
+  if(!el || !el.querySelector('.lxd-deco-tray')) return;
+  var q = function(s){ return el.querySelector(s); }, signed = isSignedIn(), left = luxDecoLeft();
+  q('.lxd-deco-tip').textContent = !signed ? t('xmas.login') : (left > 0 ? t('xmas.pick') : t('xmas.limit'));
+  q('.lxd-deco-left').textContent = signed && left > 0 ? t('xmas.left').replace('{n}', String(left)) : '';
+  q('.lxd-deco-kinds').hidden = !signed;
+  q('.lxd-deco-login').hidden = signed;
+  q('.lxd-deco-login [data-lxc="login"]').textContent = t('nav.login');
+  q('.lxd-deco-login [data-lxc="register"]').textContent = t('lxcover.signup');
+  q('.lxd-deco-done').textContent = t('xmas.done');
+  Array.prototype.forEach.call(el.querySelectorAll('.lxd-deco-k'), function(b){
+    var k = b.getAttribute('data-kind');
+    b.setAttribute('aria-label', t('xmas.k.' + k)); b.title = t('xmas.k.' + k);
+    b.setAttribute('aria-pressed', k === LXDECO.kind ? 'true' : 'false');
+    b.disabled = signed && left <= 0;
+  });
+  var xb = q('.lxd-xbtn');
+  if(xb){ xb.setAttribute('aria-label', t('lxcover.decorate')); xb.title = t('lxcover.decorate'); xb.hidden = LXDECO.off; }
+  if(el._deco){ // (mentre si decora, i messaggi compaiono sotto la striscia in alto, non sopra: vedi #luxToast nello stile)
+    var tb = q('.lxd-deco-top').getBoundingClientRect().bottom;
+    if(tb > 0) document.documentElement.style.setProperty('--lxd-deco-h', Math.round(tb) + 'px');
+  }
+}
+function luxDecoStart(el){
+  if(!el || !luxXmasOn() || LXDECO.off || el._opening || !el.querySelector('.lxd-deco-tray')) return;
+  el._deco = true;
+  el.classList.add('lxd-decorating');
+  clearTimeout(el._peekT); luxDoorStop(el); luxDoorAngle(el, 0);
+  luxCoverCard(false);
+  ['.lxd-deco-layer', '.lxd-deco-top', '.lxd-deco-tray'].forEach(function(s){ el.querySelector(s).hidden = false; });
+  luxDecoSync(el);
+  luxDecoLoad(true);
+  clearInterval(LXDECO.timer);
+  LXDECO.timer = setInterval(function(){ if(el === luxCoverEl && el._deco && document.visibilityState !== 'hidden') luxDecoLoad(true); }, 20000);
+  var b = el.querySelector(isSignedIn() ? '.lxd-deco-k[aria-pressed="true"]' : '.lxd-deco-login [data-lxc="login"]');
+  try { if(b) b.focus({ preventScroll: true }); } catch(e){}
+}
+function luxDecoStop(el){
+  if(!el || !el._deco) return;
+  el._deco = false;
+  el.classList.remove('lxd-decorating');
+  ['.lxd-deco-layer', '.lxd-deco-top', '.lxd-deco-tray', '.lxd-deco-bub'].forEach(function(s){ var x = el.querySelector(s); if(x) x.hidden = true; });
+  clearInterval(LXDECO.timer);
+  if(LXDECO.fromSite){ LXDECO.fromSite = false; luxCoverOpen(!isSignedIn(), false); return; } // (arrivati dalla Home: si torna dentro)
+  luxDoorPeekLater(el, 6000);
+  var x = el.querySelector('.lxd-xbtn');
+  try { if(x) x.focus({ preventScroll: true }); } catch(e){}
+}
+function luxDecoNear(el, cx, cy){
+  var best = null, bd = 28 * 28;
+  Array.prototype.forEach.call(el.querySelectorAll('.lxd-decos .lxd-dc'), function(n){
+    var r = n.getBoundingClientRect(), mx = r.left + r.width / 2, my = r.top + r.height * .62, d = (mx - cx) * (mx - cx) + (my - cy) * (my - cy);
+    if(d < bd){ bd = d; best = n; }
+  });
+  return best;
+}
+function luxDecoTap(el, e){
+  var g = luxCastleGeo(el), near = luxDecoNear(el, e.clientX, e.clientY);
+  if(near){ luxDecoBubble(el, near, e.clientX, e.clientY); return; } // (una già appesa: chi l'ha appesa, e «Togli» se è tua)
+  el.querySelector('.lxd-deco-bub').hidden = true;
+  if(!isSignedIn()){ luxToast(t('xmas.login')); return; }
+  luxDecoPlace(el, LXDECO.kind, (e.clientX - g.px) / g.k, (e.clientY - g.py) / g.k);
+}
+function luxDecoPlace(el, kind, x, y){
+  x = Math.round(x); y = Math.round(y);
+  if(x < -1900 || x > 2900 || y < -300 || y > 1750) return;
+  if(luxDecoForbidden(x, y)){ luxToast(t('xmas.notHere')); return; }
+  if(luxDecoLeft() <= 0){ luxToast(t('xmas.limit')); luxDecoSync(el); return; }
+  var tmp = { id: 'tmp' + Date.now(), kind: kind, x: x, y: y, user_id: currentUserId(), created_at: new Date().toISOString(), profiles: { display_name: luxCoverName() }, fresh: true };
+  LXDECO.items.unshift(tmp);
+  luxDecoPaint(); luxDecoSync(el);
+  luxDoorSound('addobbo', .6);
+  var drop = function(msg){
+    var i = LXDECO.items.indexOf(tmp);
+    if(i !== -1) LXDECO.items.splice(i, 1);
+    luxDecoPaint(); luxDecoSync(luxCoverEl);
+    luxToast(t(/troppe/.test(msg) ? 'xmas.limit' : /portone/.test(msg) ? 'xmas.notHere' : 'xmas.err'));
+  };
+  fetch(SUPABASE_URL + '/rest/v1/lux_decor?select=' + LUX_DECO_SEL, { method: 'POST', headers: Object.assign(luxCmHeaders(true), { 'Prefer': 'return=representation' }),
+    body: JSON.stringify({ kind: kind, x: x, y: y }) })
+    .then(function(r){ return r.json().catch(function(){ return null; }).then(function(j){ return { ok: r.ok, status: r.status, j: j }; }); })
+    .then(function(res){
+      if(!res.ok || !Array.isArray(res.j) || !res.j[0]){
+        drop(String((res.j && (res.j.message || res.j.details || res.j.hint)) || ''));
+        if(res.status === 404) luxDecoGone(true);
+        return;
+      }
+      var i = LXDECO.items.indexOf(tmp), row = res.j[0];
+      row.fresh = false;
+      if(i !== -1) LXDECO.items[i] = row; else LXDECO.items.unshift(row);
+      luxDecoPaint(); luxDecoSync(luxCoverEl);
+      luxToast(t('xmas.saved'));
+    }).catch(function(){ drop(''); });
+}
+// con la tastiera (o un lettore di schermo): la decorazione scelta va in un posto libero, a caso, sul muro che si vede
+function luxDecoPlaceRandom(el, kind){
+  var g = luxCastleGeo(el), W = window.innerWidth, H = window.innerHeight;
+  for(var i = 0; i < 40; i++){
+    var x = ((16 + Math.random() * (W - 32)) - g.px) / g.k, y = ((90 + Math.random() * Math.max(60, H - 260)) - g.py) / g.k;
+    if(!luxDecoForbidden(x, y) && y > -300 && y < 1750){ luxDecoPlace(el, kind, x, y); return; }
+  }
+}
+function luxDecoBubble(el, node, cx, cy){
+  var id = node.getAttribute('data-id'), d = null;
+  LXDECO.items.forEach(function(x){ if(String(x.id) === id) d = x; });
+  if(!d) return;
+  var b = el.querySelector('.lxd-deco-bub'), name = (d.profiles && d.profiles.display_name) || t('notif.someone');
+  b.querySelector('span').textContent = t('xmas.by').replace('{name}', name);
+  var rm = b.querySelector('.lxd-deco-rm'), mine = isSignedIn() && (d.user_id === currentUserId() || isAdmin()) && id.indexOf('tmp') !== 0;
+  rm.hidden = !mine; rm.textContent = t('xmas.remove'); rm.setAttribute('data-id', id);
+  b.hidden = false;
+  var W = window.innerWidth, bw = Math.min(280, W - 24);
+  b.style.maxWidth = bw + 'px';
+  b.style.left = Math.round(Math.max(12, Math.min(W - bw - 12, cx - bw / 2))) + 'px';
+  b.style.top = Math.round(Math.max(70, cy - 78)) + 'px';
+  clearTimeout(LXDECO.bubT);
+  LXDECO.bubT = setTimeout(function(){ b.hidden = true; }, 4500);
+}
+function luxDecoRemove(el, id){
+  el.querySelector('.lxd-deco-bub').hidden = true;
+  fetch(SUPABASE_URL + '/rest/v1/lux_decor?id=eq.' + encodeURIComponent(id), { method: 'DELETE', headers: Object.assign(luxCmHeaders(), { 'Prefer': 'return=representation' }) })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(rows){
+      if(!Array.isArray(rows) || !rows.length){ luxToast(t('xmas.err')); return; }
+      LXDECO.items = LXDECO.items.filter(function(x){ return String(x.id) !== String(id); });
+      luxDecoPaint(); luxDecoSync(luxCoverEl);
+      luxToast(t('xmas.removed'));
+    }).catch(function(){ luxToast(t('xmas.err')); });
+}
+function luxDecoWire(el){
+  el.querySelector('.lxd-deco-layer').addEventListener('click', function(e){ if(el._deco && el === luxCoverEl) luxDecoTap(el, e); });
+  el.querySelector('.lxd-deco-kinds').addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.lxd-deco-k') : null;
+    if(!b || b.disabled) return;
+    LXDECO.kind = b.getAttribute('data-kind');
+    luxDecoSync(el);
+    if(e.detail === 0 && isSignedIn()) luxDecoPlaceRandom(el, LXDECO.kind); // (dalla tastiera: la appende subito)
+  });
+  el.querySelector('.lxd-deco-done').addEventListener('click', function(){ luxDecoStop(el); });
+  el.querySelector('.lxd-deco-rm').addEventListener('click', function(e){ luxDecoRemove(el, e.currentTarget.getAttribute('data-id')); });
+  el.addEventListener('keydown', function(e){ if(e.key === 'Escape' && el._deco){ e.preventDefault(); luxDecoStop(el); } });
+}
+// dal cerchio «Natale» nella Home: il portone si richiude (si esce dalla sala) e si decora; con «Fatto» si torna dentro
+function luxXmasOpen(){
+  if(LXDECO.off){ luxToast(t('xmas.err')); return; }
+  if(luxCoverEl){ luxDecoStart(luxCoverEl); return; }
+  if(luxCoverSkipPage() || luxCoverBot()) return;
+  LXDECO.pending = true; LXDECO.fromSite = true;
+  try { luxDoorSoundUnlock(); luxCoverShow('close'); if(luxCoverEl) luxCoverEl._decoTrip = true; }
+  catch(e){ LXDECO.pending = false; LXDECO.fromSite = false; console.warn('[natale]', e); }
+}
+function luxXmasAfterShow(el){
+  if(!LXDECO.pending || el !== luxCoverEl) return;
+  LXDECO.pending = false;
+  if(LXDECO.off){ LXDECO.fromSite = false; luxToast(t('xmas.err')); luxCoverOpen(!isSignedIn(), false); return; } // (la tabella non c'è: si torna dentro)
+  luxDecoStart(el);
+}
+
+// ---- nel sito: la ghirlanda in alto e la neve che cade (sullo strato fisso delle stelle) ----
+var LUX_PF_XMAS = { k: 'xmas', href: '#', ico: '<path d="M12 2.6l3.4 4.9h-2l3.6 5h-2.2l3.4 4.8H5.8l3.4-4.8H7l3.6-5h-2z"/><path d="M12 17.3V21"/>' };
+function luxXmasSite(){
+  if(!luxXmasOn() || document.getElementById('luxXmasTop') || !document.body) return;
+  // il link «…/?decora=1» (da condividere): si apre subito il castello da decorare
+  if(/[?&]decora=1/.test(window.location.search || '')) setTimeout(function(){ if(luxCoverEl) luxDecoStart(luxCoverEl); else luxXmasOpen(); }, 1800);
+  if(document.getElementById('luxtifySection') || document.getElementById('statusSection')) return; // (Luxtify e la pagina di stato restano come sono)
+  var g = document.createElement('div');
+  g.id = 'luxXmasTop';
+  g.setAttribute('aria-hidden', 'true');
+  g.innerHTML = '<i class="g"></i><i class="l a"></i><i class="l b"></i>';
+  document.body.appendChild(g);
+  var cl = document.getElementById('cosmicLayer');
+  if(cl && !cl.querySelector('.c-snow')){ var s = document.createElement('div'); s.className = 'c-snow'; cl.appendChild(s); }
+  document.documentElement.classList.add('lux-xmas');
+  setTimeout(luxDecoProbe, 1500);
+}
+
 function luxCoverBuild(){
   var mode = luxCoverMode();
   var el = document.createElement('div');
   el.id = 'luxCover';
-  el.className = 'lux-cover lxd lxd-' + mode + (luxCoverLite() ? ' lxc-lite' : '');
+  el.className = 'lux-cover lxd lxd-' + mode + (luxCoverLite() ? ' lxc-lite' : '') + (luxXmasOn() ? ' lxd-xmas' : ''); // (v304: a Natale, .lxd-xmas)
   el._profile = isSignedIn(); // v242: chi ha l'account vede «Chi sta leggendo?» al posto di «Accedi»
   if(el._profile) el.classList.add('lxc-profile');
   el._timeout = !el._profile && luxGuestOut(); // v248: finiti i 45 minuti da ospite: il biglietto al posto del capitolo nuovo
@@ -2053,6 +2671,7 @@ function luxCoverBuild(){
   // candele che fluttuano (x e y della cima della candela, altezza, fiamma: '' calda, 'v' viola, 'g' verde; 'w' solo sugli
   // schermi larghi con le colonne ai lati), le lucciole (dove stanno e il giro che fanno)
   var wide = mode === 'wide', lite = luxCoverLite();
+  var xm = luxXmasOn() ? luxXmasScene(mode) : null; // v304: Natale
   var starSet = function(n){
     var s = [];
     for(var i = 0; i < n; i++){
@@ -2067,7 +2686,7 @@ function luxCoverBuild(){
     [1150, 480, 85, '', 'w'], [1770, 400, 75, '', 'w'], [1330, 320, 60, 'v', 'w'], [1110, 1190, 70, '', 'w']]);
   var candles = CANDLES.map(function(c){
     return '<i class="lxd-cd' + (c[3] ? ' ' + c[3] : '') + (c[4] ? ' w' : '') + '" style="--cx:' + c[0] + ';--cy:' + c[1] + ';--ch:' + c[2] + ';--fd:' + (5.5 + Math.random() * 3).toFixed(1) + 's;--fdl:-' +
-      (Math.random() * 6).toFixed(1) + 's;--ff:' + (.8 + Math.random() * .7).toFixed(2) + 's;--rot:' + ((Math.random() - .5) * 7).toFixed(1) + 'deg"></i>';
+      (Math.random() * 6).toFixed(1) + 's;--ff:' + (.8 + Math.random() * .7).toFixed(2) + 's;--rot:' + ((Math.random() - .5) * 7).toFixed(1) + 'deg"><b class="lxd-cd-glow"></b><b class="lxd-cd-hit"></b><b class="lxd-cd-smoke"></b></i>'; // (v304: la luce, dove si tocca, il fumo)
   }).join('');
   var flies = '', nf = lite ? 0 : (wide ? 18 : 12);
   for(var f = 0; f < nf; f++){
@@ -2079,12 +2698,12 @@ function luxCoverBuild(){
       's;--bt:' + (1.8 + Math.random() * 2.4).toFixed(1) + 's"></i>';
   }
   var leaf = function(side){
-    return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="gotico-anta.webp" alt="" decoding="async"><img class="lxd-ring" src="gotico-anello.webp" alt="" decoding="async"></div><i class="lxd-dim"></i></div>';
+    return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="gotico-anta.webp" alt="" decoding="async"><img class="lxd-ring" src="gotico-anello.webp" alt="" decoding="async">' + (xm ? luxWreathSvg() : '') + '</div><i class="lxd-dim"></i></div>'; // (v304: a Natale, la corona)
   };
   el.innerHTML =
     '<i class="lxd-probe" aria-hidden="true"></i>' +
     '<div class="lxd-scene" aria-hidden="true">' +
-      sky + '<div class="lxd-wall"></div><div class="lxd-ground"></div>' + // v303: il cielo, il muro diroccato
+      sky + '<div class="lxd-wall"></div>' + (xm ? xm.sky : '') + '<div class="lxd-ground"></div>' + // v303: il cielo, il muro diroccato (v304: a Natale la neve sui merli)
       (wide ? '<img class="lxd-win l" src="gotico-finestra2.webp" alt="" loading="lazy" decoding="async"><i class="lxd-winglow l"></i>' +
         '<img class="lxd-win r" src="gotico-finestra2.webp" alt="" loading="lazy" decoding="async"><i class="lxd-winglow r"></i>' : '') +
       '<div class="lxd-portal">' +
@@ -2093,12 +2712,19 @@ function luxCoverBuild(){
         '<i class="lxd-seam"></i><i class="lxd-sill"></i>' +
         '<img class="lxd-stone" alt="">' +
       '</div>' +
+      (xm ? xm.garland : '') + // (v304: a Natale la ghirlanda sull'arco)
       '<i class="lxd-lamp l"></i><i class="lxd-lamp r"></i><i class="lxd-flood"></i>' +
       '<img class="lxd-ivy a" src="gotico-edera.webp" alt="" decoding="async"><img class="lxd-ivy b" src="gotico-edera.webp" alt="" decoding="async">' + // v303: l'edera,
+      (xm ? xm.ivy : '') + (xm && wide ? xm.ground : '') + // (v304: a Natale le palline sull'edera, la neve per terra)
       '<i class="lxd-grass l"></i><i class="lxd-grass r"></i>' + // l'erba alla base,
-      (wide ? '' : '<i class="lxd-front"></i><i class="lxd-frontgrass"></i>') + // sul telefono il muretto rotto davanti,
+      (wide ? '' : '<i class="lxd-front"></i>' + (xm ? xm.ground : '') + '<i class="lxd-frontgrass"></i>') + // sul telefono il muretto rotto davanti,
+      (xm ? '<div class="lxd-decos"></div>' : '') + // v304: le decorazioni di chi legge,
+      '<b class="lxd-lamphit l"></b><b class="lxd-lamphit r"></b>' + // le lanterne (il vetro si rompe),
+      '<div class="lxd-owl">' + luxOwlSvg() + '</div>' + // il gufo sul cartello,
       '<div class="lxd-candles">' + candles + '</div>' + // le candele che fluttuano,
+      '<div class="lxd-bats"></div>' + // i pipistrelli,
       '<div class="lxd-flies">' + flies + '</div>' + // le lucciole
+      (xm ? xm.fall : '') + // (v304: e la neve che cade)
       '<div class="lxd-motes">' + motes + '</div>' +
       '<i class="lxd-shade"></i>' +
     '</div>' +
@@ -2108,6 +2734,7 @@ function luxCoverBuild(){
     '<div class="lxd-top">' +
       '<div class="lxc-issue lxd-plaque"><span class="lxc-issue-n"></span><span class="lxc-issue-m"></span></div>' +
       '<div class="lxd-tools">' + // v303: l'altoparlante (i suoni del portone) e la lingua
+        (xm ? '<button type="button" class="lxd-xbtn" data-lxc="decorate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l3.4 4.9h-2l3.6 5h-2.2l3.4 4.8H5.8l3.4-4.8H7l3.6-5h-2z"/><path d="M12 17.3V21"/></svg></button>' : '') + // (v304: «Decora il castello»)
         '<button type="button" class="lxd-snd" data-lxc="sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.6L12.5 5.5v13L7.6 14.5H4z"/>' +
           '<path class="lxd-snd-on" d="M15.6 9.2a4 4 0 0 1 0 5.6M18.3 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="lxd-snd-off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>' +
         '<label class="lxc-lang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg><span class="lxc-lang-code"></span><select id="luxCoverLang"></select></label>' +
@@ -2131,7 +2758,7 @@ function luxCoverBuild(){
         '<div class="lxc-who-links"><button type="button" data-lxc="switch"></button><span aria-hidden="true">·</span><button type="button" data-lxc="logout"></button></div>' +
         '<p class="lxc-hint" aria-hidden="true"></p>' +
       '</div>' +
-    '</div>';
+    '</div>' + (xm ? luxDecoUiHtml() : ''); // (v304: a Natale il pannello «Decora»)
 
   // la lingua: come il selettore principale (così si aggiornano anche quello di lato e quello in «Tu»)
   var sel = el.querySelector('#luxCoverLang');
@@ -2152,6 +2779,7 @@ function luxCoverBuild(){
     var act = b.getAttribute('data-lxc');
     if(act === 'luxtify'){ try { sessionStorage.setItem('lux_cover_ok', '1'); } catch(err){} return; } // il link porta a Luxtify
     if(act === 'sound'){ luxDoorSoundToggle(el); return; } // v303: l'altoparlante
+    if(act === 'decorate'){ luxDecoStart(el); return; } // v304: «Decora il castello»
     var go = function(){
       // v242: con l'account si rientra toccando il proprio profilo (o bussando); oppure si cambia account o si esce
       if(el._profile && (act === 'me' || act === 'seal')){ luxCoverOpen(false, false); return; }
@@ -2273,6 +2901,8 @@ function luxCoverBuild(){
     if(el._drag || el._opening || el.classList.contains('lxc-anim')) return;
     luxDoorTween(el, el._angle || 0, 0, 520, 'thud', function(){ luxDoorPeekLater(el, 9000); });
   });
+  luxCastleWire(el); // v304: candele, vetri, gufo, pipistrelli
+  if(xm) luxDecoWire(el); // (e a Natale il pannello «Decora»)
   return el;
 }
 
@@ -2370,6 +3000,7 @@ function luxCoverTexts(){
   lx.title = t('lxcover.luxtify');
   q('.lxc-hint').textContent = el._timeout ? '' : t(el._profile ? 'lxcover.dragMe' : 'lxcover.drag'); // (col profilo si entra come sé, non come ospite; finito il tempo, niente)
   luxDoorSoundSync(el); // v303: l'altoparlante (acceso o spento, nella lingua giusta)
+  luxDecoSync(el); // v304: il pannello «Decora», nella lingua giusta
   var sel = q('#luxCoverLang');
   sel.value = currentLang;
   sel.setAttribute('aria-label', t('apptu.lang'));
@@ -2741,6 +3372,7 @@ function luxCoverShow(how){
   // v303: i suoni del portone si scaricano; uscendo dall'account (si è appena toccato «Esci») l'audio, se il telefono lo
   // permette, è già acceso: il portone si richiude col suo colpo
   setTimeout(luxDoorSoundFetch, closing ? 0 : 1200);
+  if(luxXmasOn()) setTimeout(function(){ if(el === luxCoverEl) luxDecoLoad(); }, closing ? 300 : 1500); // v304: le decorazioni di chi legge
   if(closing){ try { var ua = navigator.userActivation; if(!ua || ua.hasBeenActive) luxDoorSoundUnlock(); } catch(e){} }
   el.classList.add('lxc-anim', 'lxc-instant');
   el.classList.add(closing ? 'lxd-inside' : 'lxc-enter');
@@ -2770,6 +3402,7 @@ function luxCoverShow(how){
           document.documentElement.classList.remove('lux-cover-wait');
           el.classList.remove('lxc-anim');
           luxDoorPeekLater(el, 2600);
+          luxXmasAfterShow(el); // v304: arrivati dal cerchio «Natale»: si decora
         });
         return;
       }
@@ -2786,6 +3419,7 @@ function luxCoverShow(how){
             var b = el.querySelector(el._profile ? '[data-lxc="me"]' : '[data-lxc="' + (el._timeout ? 'register' : 'login') + '"]'); // (v252: dopo i 45 minuti, «Crea account»)
             try { if(b) b.focus({ preventScroll: true }); } catch(e){}
             luxDoorPeekLater(el, 8000);
+            luxXmasAfterShow(el); // v304
           });
         });
       });
@@ -2803,6 +3437,8 @@ function luxCoverOpen(guest, fromDrag, openItem){
   el._opening = true;
   luxCoverClearTimers();
   clearTimeout(el._peekT);
+  clearTimeout(el._owlAuto); clearTimeout(el._batT); // v304
+  if(el._deco){ el._deco = false; el.classList.remove('lxd-decorating'); clearInterval(LXDECO.timer); }
   luxCoverCard(false);
   el.classList.remove('lxc-enter', 'lxc-instant', 'lxd-knocking', 'lxd-closing', 'lxd-inside', 'lxd-dragging');
   el.classList.add('lxc-anim');
@@ -2835,7 +3471,8 @@ function luxCoverOpen(guest, fromDrag, openItem){
 function luxCoverFinish(guest, openItem){
   var el = luxCoverEl;
   luxCoverClearTimers();
-  if(el){ clearTimeout(el._peekT); clearTimeout(el._chTimer); clearTimeout(el._chT); clearTimeout(el._knockT); luxDoorStop(el); }
+  if(el){ clearTimeout(el._peekT); clearTimeout(el._chTimer); clearTimeout(el._chT); clearTimeout(el._knockT); clearTimeout(el._owlT); clearTimeout(el._owlAuto); clearTimeout(el._batT); luxDoorStop(el); }
+  clearInterval(LXDECO.timer); // v304
   luxCoverSetInert(false);
   if(el && el.parentNode) el.parentNode.removeChild(el);
   luxCoverEl = null;
@@ -2843,7 +3480,7 @@ function luxCoverFinish(guest, openItem){
   try { luxThemeColor(); } catch(e){} // v254
   document.documentElement.classList.remove('lux-cover-on', 'lux-cover-wait');
   try { sessionStorage.setItem('lux_cover_ok', '1'); sessionStorage.removeItem('lux_cover_lock'); } catch(e){}
-  luxCoverMarkToday(); luxCountEvent('cover_entered'); // v288: aperta oggi (fino a domani niente copertina); per le Statistiche, il numero di chi entra
+  luxCoverMarkToday(); if(!(el && el._decoTrip)) luxCountEvent('cover_entered'); // (v304: chi esce solo per decorare non conta come entrata) // v288: aperta oggi (fino a domani niente copertina); per le Statistiche, il numero di chi entra
   try { luxGuestAfterOpen(guest); } catch(e){} // v248: da ospite parte (o riparte) il tempo; con l'account non c'è
   try { if(luxCoverScrollY) window.scrollTo(0, luxCoverScrollY); } catch(e){}
   if(!openItem){ try { openItem = luxArriveTake(); } catch(e){} } // v251: arrivati dal link di un capitolo: qualunque sia il modo di aprire l'albo, si va lì
@@ -2868,6 +3505,7 @@ function luxCoverName(){
 
 // dopo l'accesso (anche da un'altra scheda): la copertina si apre
 function luxCoverAfterAuth(){
+  if(luxCoverEl && luxCoverEl._deco && isSignedIn()){ luxCoverCard(false); luxDecoSync(luxCoverEl); luxDecoLoad(true); return; } // v304: si stava decorando: si continua
   if(luxCoverEl && isSignedIn() && !luxCoverEl._profile) luxCoverOpen(false, false); // (la copertina col profilo si apre solo toccandolo)
 }
 // uscendo dall'account: la copertina si richiude sopra il sito
@@ -22854,7 +23492,7 @@ function luxPfHtml(){
       '<p class="ig-handle" dir="auto">' + (nick ? '<span dir="ltr">@' + escapeHtml(nick) + '</span> · ' : '') + escapeHtml(name) + '</p>' +
       '<p class="ig-bio">' + escapeHtml(t('ig.bio')) + '</p></div>' +
     '<div class="ig-btns">' + btns + '</div>' +
-    '<nav class="ig-hl" aria-label="' + escapeHtml(t('ig.highlights')) + '">' + LUX_PF_HL.map(function(h){
+    '<nav class="ig-hl" aria-label="' + escapeHtml(t('ig.highlights')) + '">' + (luxXmasOn() && !LXDECO.off ? [LUX_PF_XMAS].concat(LUX_PF_HL) : LUX_PF_HL).map(function(h){ // (v304: a Natale, per primo «Natale»; non se manca la tabella delle decorazioni)
       return '<a class="ig-hl-i" href="' + (h.href || '#') + '" data-ig-hl="' + h.k + '"><span class="ig-hl-ring">' + luxPfBurst('ig-hl-burst') +
         '<svg class="ig-hl-ico" viewBox="0 0 24 24" aria-hidden="true">' + h.ico + '</svg></span><span class="ig-hl-t">' + escapeHtml(t('ig.hl.' + h.k)) + '</span></a>';
     }).join('') + '</nav>' +
@@ -22919,6 +23557,7 @@ function luxPfClick(e){
   if(!a) return;
   var act = a.getAttribute('data-ig-act'), hl = a.getAttribute('data-ig-hl');
   if(hl === 'radio'){ e.preventDefault(); openLuxRadio(); return; }
+  if(hl === 'xmas'){ e.preventDefault(); luxXmasOpen(); return; } // v304: si esce a decorare il castello
   if(!act) return;
   e.preventDefault();
   if(act === 'follow') luxPfFollow(a);
@@ -39852,6 +40491,7 @@ function __appInit(){
   document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'visible') refreshSessionIfNeeded(); });
 
   renderCartCount();
+  try { luxXmasSite(); } catch(e){ console.warn('[natale]', e); } // v304: la ghirlanda in alto e la neve
   fetchSocialLinks();
   fetchCharacterImages();
   var annLoad = fetchAnnouncements();
