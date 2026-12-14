@@ -7974,6 +7974,14 @@ body.theme-light .ig-hl-i[data-ig-hl="xmas"] .ig-hl-ico{background:#eaf6ee;strok
   .lxd-dc,.lxd-dc.fresh,.lxd-garland .gb,.lxd-wreath .wl,.lxd-cd.lit::after,.lxd-ow-head,.lxd-ow-eyes,.lxd-shard,.lxd-crack.mend .lxd-shard,.lxd-cd.puff .lxd-cd-smoke,#luxXmasTop .l,#cosmicLayer .c-snow{animation:none;}
   .lxd-shard{opacity:0;}
 }
+/* ============ v305: la Radio dal 2G al 5G ============ */
+/* a tutto schermo, sotto «In diretta»: «Versione leggera · 32 kbps» (la rete è lenta: suona la versione più leggera della
+   radio). Davanti, le tacche del segnale: due piene e la terza appena accennata. */
+.rd-np-q{display:flex;align-items:center;gap:6px;margin:6px 0 0;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--rd-gold,#c9a24d);}
+.rd-np-q::before{content:"";flex:none;width:10px;height:8px;background:currentColor;
+  -webkit-mask:linear-gradient(#000,#000) 0 100%/2px 3px no-repeat,linear-gradient(#000,#000) 4px 100%/2px 5px no-repeat,linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)) 8px 100%/2px 8px no-repeat;
+  mask:linear-gradient(#000,#000) 0 100%/2px 3px no-repeat,linear-gradient(#000,#000) 4px 100%/2px 5px no-repeat,linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)) 8px 100%/2px 8px no-repeat;}
+@media (max-width:720px){ .rd-np-q{font-size:12px;} }
 /* ============ v297: LA RADIO — le copertine delle canzoni negli elenchi, i titoli puliti, Notiziari e Relax ============
    Nell'elenco: la copertina della canzone al posto del logo (il logo piccolo nell'angolo, con un anello del colore dello
    sfondo), sotto il nome la canzone in chiaro e chi la canta più tenue. Le sezioni Notiziari (azzurro carta di giornale)

@@ -1535,6 +1535,21 @@ Object.assign(STR.bn, {"lxcover.decorate": "দুর্গ সাজান", "x
 Object.assign(STR.ar, {"lxcover.decorate": "زيّن القلعة", "xmas.pick": "اختر زينة ثم المس القلعة: سيراها الجميع.", "xmas.left": "يمكنك اليوم تعليق {n} أخرى.", "xmas.limit": "علّقت زيناتك الثلاث لهذا اليوم: يمكنك تعليق المزيد غدًا.", "xmas.login": "سجّل الدخول لتعليق زينتك: سيراها الجميع.", "xmas.done": "تم", "xmas.saved": "عُلّقت! الآن يراها الجميع.", "xmas.err": "لم ينجح ذلك: حاول مجددًا بعد قليل.", "xmas.notHere": "ليس هنا: اختر مكانًا على الجدار، لا البوابة ولا اللافتة ولا الشعار.", "xmas.by": "زينة من {name}", "xmas.remove": "إزالة", "xmas.removed": "أُزيلت الزينة.", "ig.hl.xmas": "عيد الميلاد", "xmas.k.rossa": "كرة حمراء", "xmas.k.oro": "كرة ذهبية", "xmas.k.blu": "كرة زرقاء", "xmas.k.stella": "نجمة", "xmas.k.fiocco": "شريطة", "xmas.k.campana": "جرس", "xmas.k.bastone": "عصا الحلوى", "xmas.k.pupazzo": "رجل الثلج"});
 Object.assign(STR.pnb, {"lxcover.decorate": "قلعے نوں سجاؤ", "xmas.pick": "کوئی سجاوٹ چنو تے قلعے تے ٹیپ کرو: سارے ویکھن گے۔", "xmas.left": "اج تسیں {n} ہور ٹنگ سکدے او۔", "xmas.limit": "اج دیاں تہاڈیاں 3 سجاوٹاں ٹنگیاں گئیاں نیں: کل ہور ٹنگ سکو گے۔", "xmas.login": "اپنی سجاوٹ ٹنگن لئی لاگ ان کرو: سارے ویکھن گے۔", "xmas.done": "ہو گیا", "xmas.saved": "ٹنگ دتی! ہن سارے ویکھ رہے نیں۔", "xmas.err": "نہیں ہو سکیا: تھوڑی دیر بعد فیر کوشش کرو۔", "xmas.notHere": "ایتھے نہیں: کندھ تے کوئی جگہ چنو، دروازہ، بورڈ یا نشان نہیں۔", "xmas.by": "{name} دی سجاوٹ", "xmas.remove": "ہٹاؤ", "xmas.removed": "سجاوٹ ہٹا دتی گئی۔", "ig.hl.xmas": "کرسمس", "xmas.k.rossa": "لال گیند", "xmas.k.oro": "سنہری گیند", "xmas.k.blu": "نیلی گیند", "xmas.k.stella": "تارا", "xmas.k.fiocco": "ربن", "xmas.k.campana": "گھنٹی", "xmas.k.bastone": "کینڈی کین", "xmas.k.pupazzo": "برف دا بندہ"});
 Object.assign(STR.ro, {"lxcover.decorate": "Decorează castelul", "xmas.pick": "Alege o decorațiune și atinge castelul: o va vedea toată lumea.", "xmas.left": "Azi mai poți agăța {n}.", "xmas.limit": "Ți-ai agățat cele 3 decorațiuni de azi: mâine poți agăța altele.", "xmas.login": "Conectează-te ca să-ți agăți decorațiunea: o va vedea toată lumea.", "xmas.done": "Gata", "xmas.saved": "Agățată! Acum o vede toată lumea.", "xmas.err": "Nu a mers: încearcă din nou peste puțin timp.", "xmas.notHere": "Aici nu: alege un loc pe zid, nu poarta, firma sau blazonul.", "xmas.by": "Agățată de {name}", "xmas.remove": "Scoate", "xmas.removed": "Decorațiune scoasă.", "ig.hl.xmas": "Crăciun", "xmas.k.rossa": "Glob roșu", "xmas.k.oro": "Glob auriu", "xmas.k.blu": "Glob albastru", "xmas.k.stella": "Stea", "xmas.k.fiocco": "Fundă", "xmas.k.campana": "Clopoțel", "xmas.k.bastone": "Baston de zahăr", "xmas.k.pupazzo": "Om de zăpadă"});
+// v305: la Radio dal 2G al 5G
+Object.assign(STR.it, {"radio.connectingSlow": "Rete lenta: mi collego…", "radio.offline": "Senza rete: riparte appena torna", "radio.qLight": "Versione leggera · {kbps} kbps", "radio.qLighter": "La rete è lenta: passo alla versione leggera di questa radio.", "radio.qNoLight": "Questa radio non ha una versione più leggera: con questa rete può fermarsi ogni tanto."});
+Object.assign(STR.en, {"radio.connectingSlow": "Slow network: connecting…", "radio.offline": "No network: it’ll resume as soon as it’s back", "radio.qLight": "Light version · {kbps} kbps", "radio.qLighter": "The network is slow: switching to this station’s light version.", "radio.qNoLight": "This station has no lighter version: on this network it may pause now and then."});
+Object.assign(STR.es, {"radio.connectingSlow": "Red lenta: conectando…", "radio.offline": "Sin conexión: vuelve a sonar en cuanto regrese", "radio.qLight": "Versión ligera · {kbps} kbps", "radio.qLighter": "La red va lenta: paso a la versión ligera de esta radio.", "radio.qNoLight": "Esta radio no tiene una versión más ligera: con esta red puede pararse de vez en cuando."});
+Object.assign(STR.fr, {"radio.connectingSlow": "Réseau lent : connexion…", "radio.offline": "Pas de réseau : elle reprend dès son retour", "radio.qLight": "Version légère · {kbps} kbps", "radio.qLighter": "Le réseau est lent : je passe à la version légère de cette radio.", "radio.qNoLight": "Cette radio n’a pas de version plus légère : avec ce réseau, elle peut s’arrêter de temps en temps."});
+Object.assign(STR.de, {"radio.connectingSlow": "Langsames Netz: verbinde…", "radio.offline": "Kein Netz: läuft weiter, sobald es zurück ist", "radio.qLight": "Leichte Version · {kbps} kbps", "radio.qLighter": "Das Netz ist langsam: Ich wechsle zur leichten Version dieses Senders.", "radio.qNoLight": "Dieser Sender hat keine leichtere Version: Mit diesem Netz kann er ab und zu stocken."});
+Object.assign(STR.pt, {"radio.connectingSlow": "Rede lenta: conectando…", "radio.offline": "Sem rede: volta a tocar assim que ela voltar", "radio.qLight": "Versão leve · {kbps} kbps", "radio.qLighter": "A rede está lenta: passo para a versão leve desta rádio.", "radio.qNoLight": "Esta rádio não tem uma versão mais leve: com esta rede, pode parar de vez em quando."});
+Object.assign(STR.ru, {"radio.connectingSlow": "Медленная сеть: подключение…", "radio.offline": "Нет сети: продолжит, как только она появится", "radio.qLight": "Лёгкая версия · {kbps} кбит/с", "radio.qLighter": "Сеть медленная: переключаюсь на лёгкую версию этой станции.", "radio.qNoLight": "У этой станции нет более лёгкой версии: при такой сети она может иногда прерываться."});
+Object.assign(STR.zh, {"radio.connectingSlow": "网络较慢：正在连接…", "radio.offline": "没有网络：恢复后会自动继续播放", "radio.qLight": "轻量版 · {kbps} kbps", "radio.qLighter": "网络较慢：正在切换到这个电台的轻量版。", "radio.qNoLight": "这个电台没有更轻量的版本：在当前网络下可能会偶尔中断。"});
+Object.assign(STR.ja, {"radio.connectingSlow": "回線が遅いため接続中…", "radio.offline": "ネットワークなし：戻りしだい再開します", "radio.qLight": "軽量版 · {kbps} kbps", "radio.qLighter": "回線が遅いので、この局の軽量版に切り替えます。", "radio.qNoLight": "この局にはこれ以上軽い版がありません。この回線では時々止まることがあります。"});
+Object.assign(STR.hi, {"radio.connectingSlow": "धीमा नेटवर्क: जुड़ रहे हैं…", "radio.offline": "नेटवर्क नहीं है: लौटते ही फिर चलेगा", "radio.qLight": "हल्का संस्करण · {kbps} kbps", "radio.qLighter": "नेटवर्क धीमा है: इस स्टेशन के हल्के संस्करण पर जा रहे हैं।", "radio.qNoLight": "इस स्टेशन का कोई और हल्का संस्करण नहीं है: इस नेटवर्क पर यह बीच-बीच में रुक सकता है।"});
+Object.assign(STR.bn, {"radio.connectingSlow": "ধীর নেটওয়ার্ক: সংযোগ হচ্ছে…", "radio.offline": "নেটওয়ার্ক নেই: ফিরলেই আবার চলবে", "radio.qLight": "হালকা সংস্করণ · {kbps} kbps", "radio.qLighter": "নেটওয়ার্ক ধীর: এই স্টেশনের হালকা সংস্করণে যাচ্ছি।", "radio.qNoLight": "এই স্টেশনের আর হালকা কোনো সংস্করণ নেই: এই নেটওয়ার্কে মাঝে মাঝে থেমে যেতে পারে।"});
+Object.assign(STR.ar, {"radio.connectingSlow": "الشبكة بطيئة: جارٍ الاتصال…", "radio.offline": "لا توجد شبكة: سيعود البث فور عودتها", "radio.qLight": "نسخة خفيفة · {kbps} kbps", "radio.qLighter": "الشبكة بطيئة: أنتقل إلى النسخة الخفيفة من هذه المحطة.", "radio.qNoLight": "لا توجد نسخة أخف لهذه المحطة: مع هذه الشبكة قد تتوقف من حين لآخر."});
+Object.assign(STR.pnb, {"radio.connectingSlow": "نیٹ ورک ہولی اے: جڑ رہے آں…", "radio.offline": "نیٹ ورک نہیں: واپس آندے ای فیر چلے گی", "radio.qLight": "ہلکا ورژن · {kbps} kbps", "radio.qLighter": "نیٹ ورک ہولی اے: ایس سٹیشن دے ہلکے ورژن تے جا رہے آں۔", "radio.qNoLight": "ایس سٹیشن دا کوئی ہور ہلکا ورژن نہیں: ایس نیٹ ورک تے ایہ کدی کدی رک سکدی اے۔"});
+Object.assign(STR.ro, {"radio.connectingSlow": "Rețea lentă: mă conectez…", "radio.offline": "Fără rețea: pornește din nou imediat ce revine", "radio.qLight": "Versiune ușoară · {kbps} kbps", "radio.qLighter": "Rețeaua e lentă: trec la versiunea ușoară a acestui post.", "radio.qNoLight": "Acest post nu are o versiune mai ușoară: cu rețeaua asta se poate opri din când în când."});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -19902,7 +19917,7 @@ function luxRadioApi(path){
     if(k >= list.length) return Promise.reject(new Error('radio: nessun server risponde'));
     var srv = list[k++];
     var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
-    var timer = setTimeout(function(){ if(ctrl) ctrl.abort(); }, 6000);
+    var timer = setTimeout(function(){ if(ctrl) ctrl.abort(); }, luxRadioWaitMs(6000)); // (v305: con la rete lenta, più pazienza)
     return fetch('https://' + srv + '.api.radio-browser.info' + path, ctrl ? { signal: ctrl.signal } : undefined).then(function(r){
       clearTimeout(timer);
       if(!r.ok) throw new Error('radio ' + r.status);
@@ -20086,6 +20101,7 @@ function luxRadioClean(r){
     place: String(r.state || '').replace(/\s+/g, ' ').trim().slice(0, 40),
     cc: String(r.countrycode || '').toUpperCase(), alts: [],
     clicks: Number(r.clickcount) || 0,
+    br: Math.max(0, Math.min(2000, Number(r.bitrate) || 0)), codec: String(r.codec || '').toUpperCase().replace(/[^A-Z0-9+.\- ]/g, '').slice(0, 12), // v305: la qualità (kbps) e il formato
     home: luxRadioSiteUrl(r.homepage) // v287: il sito della radio
   };
   var raw = String(r.name || '').replace(/\s+/g, ' ').trim().slice(0, 80);
@@ -20105,9 +20121,9 @@ function luxRadioMerge(list, rows){
     if(have.id === s.id || have.url === s.url || have.alts.some(function(a){ return a.url === s.url; })) return;
     if(!have.logo && s.logo) have.logo = s.logo;
     if(/^http:/i.test(have.url) && /^https:/i.test(s.url) && LR.st !== have){
-      have.alts.unshift({ id: have.id, url: have.url }); have.id = s.id; have.url = s.url; // prima l'indirizzo sicuro (https)
-    } else have.alts.push({ id: s.id, url: s.url });
-    if(have.alts.length > 4) have.alts.length = 4;
+      have.alts.unshift({ id: have.id, url: have.url, br: have.br || 0, codec: have.codec || '' }); have.id = s.id; have.url = s.url; have.br = s.br; have.codec = s.codec; // prima l'indirizzo sicuro (https)
+    } else have.alts.push({ id: s.id, url: s.url, br: s.br || 0, codec: s.codec || '' }); // (v305: con la qualità)
+    if(have.alts.length > 6) have.alts.length = 6;
   });
   return list;
 }
@@ -20122,14 +20138,15 @@ function luxRadioFetch(reset){
   if(reset){ LRV.offset = 0; LRV.list = []; LRV.more = false; }
   LRV.loading = true; LRV.err = false;
   luxRadioRenderList();
-  var p = ['hidebroken=true', 'order=clickcount', 'reverse=true', 'limit=' + LUX_RADIO_PAGE, 'offset=' + LRV.offset];
+  var lim = luxRadioPageN(); // (v305: con la rete lenta, 20 radio per volta)
+  var p = ['hidebroken=true', 'order=clickcount', 'reverse=true', 'limit=' + lim, 'offset=' + LRV.offset];
   if(!LRV.all) p.push('countrycode=' + encodeURIComponent(LRV.cc));
   var g = luxRadioGenre(LRV.tag);
   if(g) p.push('tag=' + encodeURIComponent(g[1])); // v274: un genere
   return luxRadioApi('/json/stations/search?' + p.join('&')).then(function(rows){
     if(seq !== LRV.seq) return;
     rows = Array.isArray(rows) ? rows : [];
-    LRV.more = rows.length >= LUX_RADIO_PAGE;
+    LRV.more = rows.length >= lim;
     LRV.offset += rows.length;
     luxRadioMerge(LRV.list, rows);
     luxRadioIndex(LRV.list);
@@ -20154,6 +20171,7 @@ function luxRadioAudio(){
   a.addEventListener('playing', function(){
     clearTimeout(LR.loadTimer);
     if(!LR.st) return;
+    if(luxRadioQPlaying()) return; // v305: suona (dopo una fermata, quanto è durata); se si è appena passati a un'altra versione, questo «playing» non conta
     if(LR.mode !== 'direct') luxRadioFixSet(LR.st.id, LR.mode, LR.fixUrl); // v282: il modo che funziona, per la prossima volta
     if(Date.now() - LR.okAt > 60000) LR.retries = 0; // suona da un po': si torna a poter riattaccare
     LR.okAt = Date.now();
@@ -20165,7 +20183,8 @@ function luxRadioAudio(){
     luxRadioNowStart(); // v280: «in diretta» (se non è già collegata: di solito lo è già, dalla scelta della radio)
     luxRadioPrefetchSoon(); // v280: le copertine delle radio prima e dopo
   });
-  a.addEventListener('waiting', function(){ if(LR.st && LR.state === 'playing'){ LR.state = 'loading'; luxRadioUi(); } });
+  a.addEventListener('waiting', function(){ if(LR.st && LR.state === 'playing'){ luxRadioQStall(true); LR.state = 'loading'; luxRadioUi(); } }); // (v305: una fermata)
+  a.addEventListener('progress', function(){ luxRadioQProg(Date.now()); }); // v305: i dati arrivano (anche piano)
   a.addEventListener('pause', function(){
     // solo una pausa decisa dal telefono mentre suonava (cuffie staccate, una chiamata…); le altre le ha già sistemate il sito
     if(LRV.leaving || !LR.st || LR.switching || LR.state !== 'playing' || !a.paused) return; // (v273: cambiando pagina no)
@@ -20206,7 +20225,13 @@ function luxRadioStart(id, url){
   else a.src = luxRadioSrc(url);
   LR.switching = false;
   clearTimeout(LR.loadTimer);
-  LR.loadTimer = setTimeout(function(){ if(LR.playId === id && LR.tryN === n && LR.state === 'loading') luxRadioFail(); }, LR.mode === 'bridge' ? 20000 : luxRadioLikelyFail(url) ? 6000 : 12000); // (v282: prima 15 s)
+  luxRadioQAttempt(); // v305
+  var waitMs = luxRadioWaitMs(LR.mode === 'bridge' ? 20000 : luxRadioLikelyFail(url) ? 6000 : 12000); // (v282: prima 15 s; v305: con la rete lenta, più pazienza)
+  LR.loadTimer = setTimeout(function again(){
+    if(LR.playId !== id || LR.tryN !== n || LR.state !== 'loading') return;
+    if(!LRQ.extended && LRQ.progAt > LRQ.startAt && Date.now() - LRQ.progAt < 4000){ LRQ.extended = true; LR.loadTimer = setTimeout(again, waitMs); return; } // v305: i dati arrivano, piano: ancora un po'
+    LRQ.slow = LRQ.progAt > LRQ.startAt; luxRadioFail(); // (v305: i dati arrivavano, troppo piano; se non è arrivato niente, non è la rete lenta)
+  }, waitMs);
   if(hls){ luxRadioHlsPlay(a, id, url, n); return; }
   var p = null;
   try { p = a.play(); } catch(e){}
@@ -20238,7 +20263,7 @@ function luxRadioPlay(s){
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
   luxRadioModeFor(s); // v282: il modo che ha funzionato l'ultima volta (diretto, indirizzo sicuro, ponte)
   luxRadioIndex([s]);
-  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+  luxRadioQStart(); // v305: la versione adatta alla rete
   luxRadioNowStart(); // v280: la canzone si chiede subito, mentre la radio si collega (prima: solo dopo che suonava)
   luxRadioApi('/json/url/' + encodeURIComponent(s.id)).catch(function(){}); // conta l'ascolto nell'elenco, come chiede Radio Browser
   luxRadioRemember(s);
@@ -20249,6 +20274,11 @@ function luxRadioPlay(s){
 function luxRadioFail(){
   if(!LR.st || LR.seeking) return; // (v282: radio-now sta già cercando)
   clearTimeout(LR.loadTimer);
+  var slow = LRQ.slow; LRQ.slow = false; // v305
+  if(luxRadioQOffline()) return; // v305: senza rete si aspetta che torni (niente altri indirizzi, niente «non si sente»)
+  if(luxRadioQDead(slow)) return; // v305: suonava da poco e non arriva niente: è la rete (una galleria), si riprova lo stesso indirizzo
+  if(!slow && LR.state === 'loading' && LR.audio && LR.audio.error) LRQ.bad[luxRadioSrc(luxRadioCurUrl())] = 1; // v305: questo indirizzo dà errore
+  if(slow && LR.state === 'loading' && luxRadioQSlowStart()) return; // v305: partiva troppo piano: la versione più leggera
   var s = LR.st;
   if(LR.state === 'playing' && LR.retries < 3){
     LR.retries++;
@@ -20258,7 +20288,7 @@ function luxRadioFail(){
     setTimeout(function(){ if(LR.st === s && LR.playId === pid && LR.state === 'loading') luxRadioResume(); }, 1500);
     return;
   }
-  if(LR.mode === 'direct' && s.alts && LR.alt + 1 < s.alts.length){ LR.alt++; luxRadioStart(s.alts[LR.alt].id, s.alts[LR.alt].url); luxRadioUi(); return; } // un altro indirizzo della stessa radio
+  if(LR.mode === 'direct' && ++LRQ.tries <= 6){ var nx = luxRadioBestAlt(s, LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()); if(nx !== null){ LR.alt = nx; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } } // un altro indirizzo della stessa radio (v305: il prossimo adatto alla rete, fra quelli non ancora provati)
   if(!LR.hlsJs && luxRadioIsHls(luxRadioCurUrl()) && luxRadioK().hls && luxRadioK().mse){ LR.hlsJs = true; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } // v282: l'HLS del browser non va: con hls.js
   if(!LR.findDone){ luxRadioSeek(); return; } // v282: nessun indirizzo va: si chiede a radio-now
   if(LUX_RADIO_BRIDGE && LR.mode === 'fix' && LR.bridgeOk){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; } // (v282: l'indirizzo sicuro non va: il ponte)
@@ -20269,6 +20299,7 @@ function luxRadioGiveUp(){
   if(!LR.st) return;
   if(LR.mode !== 'direct') luxRadioFixDrop(LR.st.id);
   LR.state = 'error'; LR.seeking = false;
+  luxRadioQStop(); // v305
   clearTimeout(LR.loadTimer);
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.switching = true;
@@ -20285,6 +20316,7 @@ function luxRadioPause(){
   clearTimeout(LR.loadTimer);
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.seeking = false; // (v282)
+  luxRadioQStop(); // v305
   LR.switching = true;
   luxRadioDetach(); // (v282)
   try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){} // in pausa non scarica niente: alla ripresa si torna in diretta
@@ -20298,7 +20330,7 @@ function luxRadioResume(auto){
   LR.auto = auto === true;
   if(!LR.auto){ LR.needTap = false; luxRadioTapOff(); }
   luxRadioStopSongs();
-  luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); // (v282: nel modo che funziona)
+  luxRadioQResume(); // (v282: nel modo che funziona; v305: e nella versione adatta alla rete di adesso)
   luxRadioNowStart(); // (v280)
   luxRadioUi();
   luxRadioMediaMeta();
@@ -20309,6 +20341,7 @@ function luxRadioStop(quiet){
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.st = null; LR.playId = ''; LR.state = 'idle'; luxRadioNowReset();
   LR.seeking = false; LR.mode = 'direct'; LR.fixUrl = ''; // (v282)
+  luxRadioQStop(); // v305
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
   LR.sleepAt = 0; LR.sleepMin = 0; clearInterval(LRV.sleepT); LRV.sleepT = null; // (v274: spenta, il timer non serve più)
   if(LR.audio){
@@ -20326,6 +20359,462 @@ function luxRadioStop(quiet){
   luxRadioForget(); // v273: spenta, non riparte più cambiando pagina
   luxRadioUi();
 }
+
+/* ============ v305: LA RADIO DAL 2G AL 5G ============
+   Con qualsiasi rete la radio deve suonare senza fermarsi.
+   1. La rete si stima prima di partire (navigator.connection dove c'è, cioè Android; sull'iPhone il tempo che ha impiegato
+      ad arrivare la pagina, come fa già loader.js) e si corregge ascoltando: se la radio si ferma ad aspettare, la rete è
+      più lenta di quanto sembrava, e il sito se lo ricorda per mezz'ora (con quella rete).
+   2. Molte radio sono nell'elenco di Radio Browser più volte, in qualità diverse (32, 64, 128, 320 kbps…): con la rete
+      lenta si sceglie la più bella fra quelle che ci stanno; se nell'elenco non ce n'è una abbastanza leggera, la si
+      chiede a Radio Browser (una richiesta piccola) mentre la radio parte. Se suonando si ferma due volte in due minuti
+      (o per più di 6 secondi), passa da sola alla versione più leggera.
+   3. Se si blocca (cambio di rete, una galleria…), si riattacca da sola; senza rete aspetta e riparte appena torna. Una
+      fermata senza dati (una galleria) non è una rete lenta: non si cambia versione, e per due minuti si riprova la stessa.
+   Con la rete lenta, poi, la radio lascia la banda alla musica: copertine piccole (o niente), niente loghi delle altre
+   radio negli elenchi mentre suona, niente canzoni delle altre radio, elenchi di 20 radio invece di 40, più pazienza.
+   I livelli: 0 lentissima (GPRS, fino a 40 kbps), 1 lenta (2G/EDGE, fino a 72), 2 media (3G, fino a 136), 3 veloce. */
+var LUX_RADIO_CAP = [40, 72, 136, 0];
+var LUX_RADIO_STUCK = [30000, 22000, 15000, 10000]; // ferma, senza suono (anche se arriva qualche dato) per così tanto: ci si ricollega
+var LRQ = { lvl: -1, vars: {}, found: {}, warned: {}, bad: {}, tries: 0, stalls: [], reco: [], stallT0: 0, stepAt: 0, look: '', ct: -1, ctAt: 0, progAt: 0,
+  startAt: 0, playAt: 0, played: false, extended: false, slow: false, off: false, cleanAt: 0, upAt: 0, dog: null, chgT: null, buf: [], stallNet: false, capEst: 0,
+  prog0: 0, endMax: -1, okSrc: '', okAt: 0, waitT: null, cum: 0, earlyT: null, hist: [], hushT: null, firstT: null, fromDead: false, nextDead: false };
+function luxRadioNetKey(){ try { var c = navigator.connection; return String((c && c.type) || 'x').slice(0, 12); } catch(e){ return 'x'; } }
+// la rete secondo il telefono (o secondo il tempo della pagina, dove il telefono non lo dice)
+function luxRadioApiLvl(){
+  var lvl = 3;
+  try {
+    var c = navigator.connection;
+    if(c && (c.effectiveType || typeof c.downlink === 'number')){
+      var et = String(c.effectiveType || ''), dl = typeof c.downlink === 'number' ? c.downlink : 0, rtt = typeof c.rtt === 'number' ? c.rtt : 0;
+      if(et === 'slow-2g' || (dl > 0 && dl < 0.1) || rtt >= 2000) lvl = 0;
+      else if(et === '2g' || (dl > 0 && dl < 0.3) || rtt >= 1200) lvl = 1;
+      else if(et === '3g' || (dl > 0 && dl < 1.2) || rtt >= 400) lvl = 2;
+    } else if(window.LUX_NET === 'slow') lvl = 1;
+    else if(window.LUX_NET === 'mid') lvl = 2;
+    if(c && c.saveData) lvl = Math.min(lvl, 2); // (risparmio dati: mai più di 128 kbps)
+  } catch(e){}
+  return lvl;
+}
+// quello che si è visto ascoltando, con questa rete, nell'ultima mezz'ora
+function luxRadioMem(){
+  try {
+    var m = JSON.parse(localStorage.getItem('lux_radio_net') || 'null'), age = m ? Date.now() - Number(m.at) : -1;
+    if(m && m.k === luxRadioNetKey() && age >= 0 && age < 30 * 60e3 && m.lvl >= 0 && m.lvl <= 3) return m;
+  } catch(e){}
+  return null;
+}
+function luxRadioMemSet(lvl){ try { localStorage.setItem('lux_radio_net', JSON.stringify({ lvl: Math.max(0, Math.min(3, lvl | 0)), at: Date.now(), k: luxRadioNetKey() })); } catch(e){} }
+function luxRadioLvl(){
+  if(typeof window.LUX_RADIO_LVL === 'number' && window.LUX_RADIO_LVL >= 0 && window.LUX_RADIO_LVL <= 3) return window.LUX_RADIO_LVL; // (per le prove)
+  var api = luxRadioApiLvl(), m = luxRadioMem();
+  return m ? Math.min(api, m.lvl) : api;
+}
+function luxRadioLvlFor(br){ return br <= 40 ? 0 : br <= 72 ? 1 : br <= 136 ? 2 : 3; }
+// il livello per una banda misurata (kbps): il più alto la cui versione ci sta con un po' di margine
+function luxRadioLvlCap(kbps){ var k = kbps * 0.85; return k >= 200 ? 3 : k >= 136 ? 2 : k >= 72 ? 1 : 0; } // (48 kbps → 0: la versione da 32; 110 → 1: quella da 64)
+function luxRadioWaitMs(ms){ var l = LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl(); return Math.round(ms * [2.5, 2, 1.3, 1][l]); }
+function luxRadioPageN(){ return luxRadioLvl() <= 1 ? 20 : LUX_RADIO_PAGE; }
+function luxRadioSlowNow(){ return !!LR.st && (LR.state === 'playing' || LR.state === 'loading') && (LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()) <= 1; }
+
+/* ---- le versioni di una radio: -1 quella principale, 0… le altre (s.alts) ---- */
+function luxRadioCands(s){
+  var out = [{ i: -1, id: s.id, url: s.url, br: Number(s.br) || 0, codec: String(s.codec || '') }];
+  (s.alts || []).forEach(function(a, i){ out.push({ i: i, id: a.id, url: a.url, br: Number(a.br) || 0, codec: String(a.codec || '') }); });
+  return out;
+}
+function luxRadioCand(s, i){ var c = luxRadioCands(s); for(var k = 0; k < c.length; k++) if(c[k].i === i) return c[k]; return c[0]; }
+function luxRadioAac(c){ return /AAC/.test(c.codec) ? 1 : 0; } // (a parità di kbps l'AAC suona meglio)
+function luxRadioFits(s, i, lvl){ var cap = LUX_RADIO_CAP[lvl], c = luxRadioCand(s, i); return !cap || (c.br > 0 && c.br <= cap); }
+// la versione da ascoltare con questa rete (all: anche quelle già provate, ma mai quelle che hanno dato errore)
+function luxRadioBestAlt(s, lvl, all){
+  var cap = LUX_RADIO_CAP[lvl], c0 = luxRadioCands(s), c = c0.filter(function(x){ var u = luxRadioSrc(x.url); return !LRQ.bad[u] && (all || !LR.tried[u]); });
+  if(!c.length){ if(!all) return null; c = c0; }
+  if(!cap) return c[0].i; // (rete veloce: come prima, nell'ordine dell'elenco)
+  var fit = c.filter(function(x){ return x.br > 0 && x.br <= cap; });
+  if(fit.length){ fit.sort(function(a, b){ return (b.br - a.br) || (luxRadioAac(b) - luxRadioAac(a)) || (a.i - b.i); }); return fit[0].i; }
+  var known = c.filter(function(x){ return x.br > 0; }).sort(function(a, b){ return (a.br - b.br) || (luxRadioAac(b) - luxRadioAac(a)) || (a.i - b.i); });
+  if(known.length && (!c[0].br || known[0].br < c[0].br)) return known[0].i; // (nessuna ci sta: la più leggera che si conosce)
+  return c[0].i;
+}
+// le altre versioni della stessa radio (lo stesso nome, lo stesso paese), chieste a Radio Browser una volta sola per
+// pagina: quelle trovate restano in LRQ.found e si rimettono nella radio anche se l'elenco intanto è stato ricaricato
+function luxRadioVariants(s){
+  if(!s || !s.id) return Promise.resolve(0);
+  if(LRQ.found[s.id]) return Promise.resolve(luxRadioVarAdd(s, LRQ.found[s.id]));
+  if(LRQ.vars[s.id]) return LRQ.vars[s.id].then(function(){ return luxRadioVarAdd(s, LRQ.found[s.id] || []); });
+  var key = luxRadioNameKey(s.name), id0 = s.id, u0 = luxRadioSrc(s.url);
+  var q = ['name=' + encodeURIComponent(String(s.name || '').slice(0, 60)), 'hidebroken=true', 'order=clickcount', 'reverse=true', 'limit=40'];
+  if(s.cc) q.push('countrycode=' + encodeURIComponent(s.cc));
+  var p = luxRadioApi('/json/stations/search?' + q.join('&')).then(function(rows){
+    var seen = {}, fresh = [];
+    (Array.isArray(rows) ? rows : []).forEach(function(r){
+      if(r && String(r.stationuuid) === id0){ // (la radio stessa: la sua qualità, se non si sapeva)
+        if(!s.br) s.br = Math.max(0, Math.min(2000, Number(r.bitrate) || 0));
+        if(!s.codec) s.codec = String(r.codec || '').toUpperCase().replace(/[^A-Z0-9+.\- ]/g, '').slice(0, 12);
+        return;
+      }
+      var c = luxRadioClean(r);
+      if(!c || !(c.br > 0) || luxRadioNameKey(c.name) !== key || seen[c.id] || seen[luxRadioSrc(c.url)] || luxRadioSrc(c.url) === u0) return;
+      seen[c.id] = 1; seen[luxRadioSrc(c.url)] = 1;
+      fresh.push({ id: c.id, url: c.url, br: c.br, codec: c.codec });
+    });
+    LRQ.found[id0] = fresh;
+    return luxRadioVarAdd(s, fresh);
+  }, function(){ LRQ.found[id0] = []; return 0; });
+  LRQ.vars[id0] = p;
+  return p;
+}
+// le versioni trovate, dentro la radio (quelle che mancano; al massimo 6, prima le più leggere: sono quelle che servono)
+function luxRadioVarAdd(s, list){
+  var have = {}, added = 0;
+  luxRadioCands(s).forEach(function(c){ have[c.id] = 1; have[luxRadioSrc(c.url)] = 1; });
+  (list || []).filter(function(v){ return !have[v.id] && !have[luxRadioSrc(v.url)]; }).sort(function(a, b){ return a.br - b.br; }).forEach(function(v0){
+    var v = { id: v0.id, url: v0.url, br: v0.br, codec: v0.codec };
+    if(s.alts.length < 6){ s.alts.push(v); added++; return; }
+    var worst = -1; // (posto finito: al posto della più pesante, se questa è più leggera; mai quella che suona)
+    s.alts.forEach(function(a, i){ if(!(LR.st === s && i === LR.alt) && (Number(a.br) || 999) > v.br && (worst < 0 || (Number(a.br) || 999) > (Number(s.alts[worst].br) || 999))) worst = i; });
+    if(worst >= 0){ s.alts[worst] = v; added++; }
+  });
+  return added;
+}
+
+/* ---- partire, ripartire ---- */
+function luxRadioQStart(){
+  var s = LR.st;
+  if(!s) return;
+  LRQ.lvl = luxRadioLvl(); LRQ.bad = {}; LRQ.tries = 0; LRQ.stalls = []; LRQ.reco = []; LRQ.stepAt = 0; LRQ.look = ''; LRQ.off = false;
+  LRQ.cleanAt = LRQ.upAt = Date.now();
+  if(LRQ.found[s.id]) luxRadioVarAdd(s, LRQ.found[s.id]); // (le versioni trovate prima, in questa pagina)
+  if(LR.mode === 'direct'){ var i = luxRadioBestAlt(s, LRQ.lvl, true); if(i !== null) LR.alt = i; }
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+  // le altre versioni non si conoscono e la rete non è veloce: le si chiede intanto (una richiesta piccola), e appena si sa
+  // quanto porta la rete si passa a quella giusta, se la radio non è ancora partita (o si ferma)
+  if(LR.mode === 'direct' && LRQ.lvl <= 2 && !LRQ.found[s.id] && (!luxRadioFits(s, LR.alt, LRQ.lvl) || (luxRadioCand(s, LR.alt).br || 128) > LUX_RADIO_CAP[1])){
+    luxRadioVariants(s).then(function(){ luxRadioQEarly(s, LR.tryN); });
+  }
+}
+/* la radio sta partendo e le versioni si conoscono: se quella che parte non va bene per la rete, subito un'altra. La rete è
+   quella del livello e, appena si vede (2 secondi da quando arrivano i dati), quella che porta davvero: la musica arrivata
+   (secondi) per la qualità, diviso il tempo (solo per scendere: col GPRS, 1 secondo di una da 128 in 3 secondi → 43 kbps →
+   quella da 32) */
+function luxRadioQEarly(s, n){
+  if(LR.st !== s || LR.mode !== 'direct' || LR.tryN !== n || LRQ.look === s.id) return; // (un altro tentativo, o la rete già misurata che aspetta le versioni: decide lei)
+  if(!(LR.state === 'loading' || (LR.state === 'playing' && LRQ.stallT0))) return; // (suona bene: si resta così; se si fermerà, la versione leggera è pronta)
+  var lv = LRQ.lvl, T = luxRadioDataS(Date.now()), e = LR.audio ? luxRadioSpanS(LR.audio) : -1, br = luxRadioCand(s, LR.alt).br || 128;
+  var seen = LRQ.prog0 && T >= 2 && e > 0 && !luxRadioIsHls(luxRadioCurUrl());
+  if(seen) lv = Math.min(lv, luxRadioLvlCap(e * br / T / 0.85)); // (nei primi secondi la rete si vede un po' più lenta del vero (la richiesta delle versioni, il collegamento): senza il margine)
+  var j = luxRadioBestAlt(s, lv, true);
+  if(j !== null && j !== LR.alt && luxRadioFits(s, j, lv)){
+    if(lv < LRQ.lvl){ luxRadioMemSet(lv); LRQ.lvl = lv; }
+    LR.alt = j; LRQ.stepAt = Date.now(); luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi();
+    return;
+  }
+  if(!seen && LR.state === 'loading'){ clearTimeout(LRQ.earlyT); LRQ.earlyT = setTimeout(function(){ luxRadioQEarly(s, n); }, 700); } // (la rete non si vede ancora: si riguarda fra poco)
+}
+// ripartire (▶ dopo la pausa, la diretta interrotta): se la rete è cambiata intanto, la versione adatta a quella di adesso
+function luxRadioQResume(){
+  var s = LR.st;
+  if(!s) return;
+  var lvl = luxRadioLvl();
+  if(LR.mode === 'direct' && (lvl !== LRQ.lvl || LRQ.bad[luxRadioSrc(luxRadioCurUrl())])){ var i = luxRadioBestAlt(s, lvl, true); if(i !== null) LR.alt = i; }
+  LRQ.nextDead = LRQ.off; // (si riparte dopo «senza rete»: il tempo per partire non dice com'è la rete)
+  LRQ.lvl = lvl; LRQ.stalls = []; LRQ.reco = []; LRQ.off = false; LRQ.cleanAt = Date.now();
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+}
+// all'avvio di ogni tentativo (da luxRadioStart)
+function luxRadioQAttempt(){
+  LRQ.startAt = Date.now(); LRQ.playAt = 0; LRQ.played = false; LRQ.extended = false; LRQ.slow = false; LRQ.stallT0 = 0; LRQ.ct = -1; LRQ.ctAt = Date.now(); LRQ.progAt = 0; LRQ.buf = []; LRQ.capEst = 0;
+  LRQ.prog0 = 0; LRQ.endMax = -1; LRQ.cum = 0; LRQ.hist = []; clearTimeout(LRQ.waitT); clearTimeout(LRQ.firstT);
+  LRQ.fromDead = LRQ.nextDead; LRQ.nextDead = false; // (un tentativo dopo una galleria o senza rete: il tempo per partire non dice com'è la rete)
+  luxRadioDogOn();
+}
+function luxRadioQStop(){ LRQ.look = ''; LRQ.stallT0 = 0; LRQ.off = false; clearTimeout(LRQ.waitT); clearTimeout(LRQ.earlyT); clearTimeout(LRQ.hushT); clearTimeout(LRQ.firstT); luxRadioDogOff(); }
+// arrivano dati (l'evento «progress», o la musica scaricata che si allunga): quando il primo, quando l'ultimo
+function luxRadioQProg(now){ LRQ.progAt = now; if(!LRQ.prog0) LRQ.prog0 = now; }
+/* da quanti secondi arrivano i dati di questo tentativo, più o meno. Il browser se ne accorge in ritardo (la prima volta
+   che dice «progress» può essere anche 7 secondi dopo i primi dati, con la rete lenta: prima deve capire che musica è):
+   si conta da 3 secondi prima di allora, ma mai da prima che il tentativo cominciasse (più un secondo per collegarsi). Così
+   non conta né il tempo per collegarsi né una galleria (i dati che non arrivano) */
+function luxRadioDataS(now){ return (now - Math.max(LRQ.startAt + 1000, LRQ.prog0 ? LRQ.prog0 - 3000 : 0)) / 1000; }
+// suona (la prima volta in questo tentativo, o dopo una fermata). true: si è appena passati a un'altra versione (che si
+// sta collegando): l'evento «playing» di quella di prima non conta più
+function luxRadioQPlaying(){
+  var now = Date.now(), first = !LRQ.played, n0 = LR.tryN;
+  LRQ.played = true; LRQ.playAt = now; LRQ.off = false; LRQ.tries = 0;
+  luxRadioQStall(false);
+  if(LR.tryN !== n0) return true;
+  if(!first || !LR.st || LR.mode !== 'direct') return false;
+  var T = (now - LRQ.startAt) / 1000 - 1, cur = luxRadioCand(LR.st, LR.alt), br = cur.br || 128;
+  if(T <= 3 || br <= LUX_RADIO_CAP[0] || LRQ.fromDead) return false; // (partita presto; già la più leggera; dopo una galleria il tempo non dice niente)
+  if(!LRQ.found[LR.st.id]) luxRadioVariants(LR.st); // (le versioni leggere, intanto: potrebbero servire)
+  clearTimeout(LRQ.firstT); LRQ.firstT = setTimeout(function(){ luxRadioQFirst(n0, now, T, br, 0); }, 500); // (la musica pronta, il browser la dice giusta solo un attimo dopo)
+  return LR.tryN !== n0;
+}
+/* è partita piano: quanto porta la rete, dalla musica pronta quando ha cominciato a suonare (secondi) per la qualità,
+   diviso il tempo che ci è voluto (meno un secondo per collegarsi). Il browser prima di suonare scarica anche un po' di
+   più di quello che dice (per capire che musica è: con Chrome circa il doppio), perciò la stima si corregge (× 1,6). Se la
+   rete porta meno dell'80% di quanto serve, si fermerebbe fra pochi secondi: subito la versione che ci sta (col GPRS, una
+   da 128 parte dopo 10 secondi con 2 secondi pronti: 2 × 128 / 9 × 1,6 = 45 kbps → quella da 32). La musica pronta il
+   browser la dice giusta solo un attimo dopo (quando comincia a suonare a volte dice 0,4 secondi, poi 2,3): si guarda
+   mezzo secondo dopo, e se non la dice ancora si riguarda (fino a 3 volte, ogni mezzo secondo) */
+function luxRadioQFirst(n0, t0, T, br, k){
+  if(LR.tryN !== n0 || !LR.st || LR.mode !== 'direct' || !LRQ.played) return;
+  var a = LR.audio, A = a ? luxRadioAheadS(a) : -1;
+  if(!(A > 0.3)){ if(k < 3){ clearTimeout(LRQ.firstT); LRQ.firstT = setTimeout(function(){ luxRadioQFirst(n0, t0, T, br, k + 1); }, 500); } return; }
+  A += (Date.now() - t0) / 1000; // (quella pronta quando ha cominciato: intanto ne ha suonata un po')
+  var est = A * br / T * 1.6;
+  if(est < br * 0.8){ LRQ.capEst = est; luxRadioStepDown(est, true); }
+}
+// la diretta parte troppo piano (LR.loadTimer): se c'è, la versione più leggera, e la rete si ricorda più lenta
+function luxRadioQSlowStart(){
+  var s = LR.st;
+  if(!s || LR.mode !== 'direct') return false;
+  var cur = luxRadioCand(s, LR.alt);
+  luxRadioMemSet(Math.min(LRQ.lvl, Math.max(0, luxRadioLvlFor(cur.br || 128) - 1)));
+  LRQ.lvl = luxRadioLvl();
+  var c = luxRadioCands(s).filter(function(x){ return x.i !== cur.i && x.br > 0 && x.br < (cur.br || 128) * 0.85 && !LRQ.bad[luxRadioSrc(x.url)] && !LR.tried[luxRadioSrc(x.url)]; });
+  if(!c.length) return false;
+  c.sort(function(a, b){ return (b.br - a.br) || (luxRadioAac(b) - luxRadioAac(a)); });
+  var fit = c.filter(function(x){ return luxRadioFits(s, x.i, LRQ.lvl); });
+  LR.alt = (fit[0] || c[c.length - 1]).i; LRQ.stepAt = Date.now();
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi();
+  return true;
+}
+/* suonava da poco con questo indirizzo e adesso non arriva niente, né dati né un errore della radio: è la rete (una
+   galleria, un ascensore), non la radio. Non si cambia versione e non si rinuncia: si riprova lo stesso indirizzo, con
+   calma (non più di uno ogni 3 secondi), per due minuti; poi come sempre (gli altri indirizzi, poi «non si sente») */
+function luxRadioQDead(slow){
+  var s = LR.st, now = Date.now();
+  if(slow || !s || LR.state !== 'loading' || (LR.audio && LR.audio.error) || LRQ.progAt > LRQ.startAt) return false;
+  if(!LRQ.okSrc || luxRadioSrc(luxRadioCurUrl()) !== LRQ.okSrc || now - LRQ.okAt > 120000) return false;
+  var pid = LR.playId, n = LR.tryN;
+  clearTimeout(LR.loadTimer); clearTimeout(LRQ.waitT);
+  LRQ.waitT = setTimeout(function(){ if(LR.st === s && LR.playId === pid && LR.tryN === n && LR.state === 'loading'){ LRQ.nextDead = true; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); } }, Math.max(500, 3000 - (now - LRQ.startAt)));
+  return true;
+}
+// senza rete: non si cambia indirizzo e non si rinuncia, si aspetta (il telefono avvisa con «online»)
+function luxRadioQOffline(){
+  if(navigator.onLine !== false || !LR.st) return false;
+  clearTimeout(LR.loadTimer);
+  LRQ.off = true; LR.state = 'loading';
+  luxRadioUi();
+  return true;
+}
+
+/* ---- mentre suona: le fermate, il passaggio alla versione leggera ---- */
+/* una fermata conta solo se è della rete: la musica scaricata in anticipo era finita (un telefono lento o occupato può
+   fermarsi un attimo con la musica già lì: non è colpa della rete, e non si cambia versione) */
+function luxRadioQStall(on){
+  var now = Date.now();
+  if(on){
+    if(!LRQ.stallT0 && LRQ.played){
+      LRQ.stallT0 = now; LRQ.stallNet = LR.audio ? luxRadioAheadS(LR.audio) < 0.5 : true;
+      // quanto portava la rete (se arrivavano dati: se no non è la banda, è la diretta caduta; non con l'HLS, che arriva a
+      // pezzi da qualche secondo)
+      LRQ.cum = 0;
+      if(LRQ.stallNet && now - LRQ.progAt < 3000 && !luxRadioIsHls(luxRadioCurUrl())){
+        var r = luxRadioRate(now), cur = luxRadioCand(LR.st, LR.alt);
+        LRQ.cum = r;
+        if(r > 0 && r < 0.95) LRQ.capEst = Math.max(8, (cur.br || 128) * r);
+        if(r > 0 && r < 0.8) luxRadioQCheck(); // (porta molto meno di quanto serve: si cambia subito, senza aspettare che riparta)
+      }
+    }
+    return;
+  }
+  if(!LRQ.stallT0) return;
+  if(LRQ.stallNet && now - LRQ.stallT0 >= 300){ LRQ.stalls.push([now, now - LRQ.stallT0]); LRQ.cleanAt = now; }
+  LRQ.stallT0 = 0;
+  luxRadioQCheck();
+}
+function luxRadioQCheck(){
+  var now = Date.now();
+  if(now - LRQ.stepAt < 15000) return; // (appena cambiata: la si lascia partire)
+  LRQ.stalls = LRQ.stalls.filter(function(x){ return now - x[0] < 120000; });
+  var tot = LRQ.stallT0 && LRQ.stallNet ? now - LRQ.stallT0 : 0;
+  LRQ.stalls.forEach(function(x){ tot += x[1]; });
+  var far = LRQ.cum > 0 && LRQ.cum < 0.9; // (la rete porta meno di quanto serve, misurato: non serve aspettare la seconda)
+  var nst = LRQ.stalls.length + (LRQ.stallT0 && LRQ.stallNet ? 1 : 0); // (le fermate della rete, anche quella di adesso)
+  if(LRQ.stalls.length >= 2 || tot >= 6000 || (far && nst >= 1)) luxRadioStepDown(LRQ.capEst || 0);
+}
+// si smette di scaricare la versione che suona (resta «Rete lenta: mi collego…»), mentre si cercano le versioni leggere
+function luxRadioHush(cap){
+  var a = LR.audio;
+  if(cap > 0) LRQ.lvl = Math.min(LRQ.lvl < 0 ? 3 : LRQ.lvl, luxRadioLvlCap(cap));
+  clearTimeout(LR.loadTimer);
+  LR.tryN = (LR.tryN || 0) + 1; // (gli eventi e i tempi di questo tentativo non contano più)
+  LR.state = 'loading'; LRQ.played = false; LRQ.stallT0 = 0;
+  LR.switching = true;
+  luxRadioDetach();
+  try { a.pause(); a.removeAttribute('src'); a.load(); } catch(e){}
+  LR.switching = false;
+  luxRadioUi();
+}
+function luxRadioQWarn(s){ if(s && !LRQ.warned[s.id]){ LRQ.warned[s.id] = 1; luxToast(t('radio.qNoLight')); } }
+// cap: la banda misurata (kbps), se si sa: allora si va dritti alla versione che ci sta (non solo un gradino più giù).
+// quiet: è solo una misura (la radio non si è ancora fermata): se non c'è una versione più leggera non si avvisa
+function luxRadioStepDown(cap, quiet){
+  var s = LR.st;
+  if(!s || LR.mode !== 'direct' || LRQ.look === s.id) return false;
+  if(LRQ.found[s.id]) luxRadioVarAdd(s, LRQ.found[s.id]);
+  var cur = luxRadioCand(s, LR.alt), br = cur.br || 128;
+  var c = luxRadioCands(s).filter(function(x){ return x.i !== cur.i && x.br > 0 && x.br < br * 0.85 && !LRQ.bad[luxRadioSrc(x.url)]; });
+  if(!c.length){
+    if(!LRQ.found[s.id]){ // (le versioni leggere non si conoscono ancora: si chiedono, poi si riprova)
+      LRQ.look = s.id;
+      var stuck = LRQ.stallT0 && LR.audio && luxRadioAheadS(LR.audio) < 0.5; // (ferma ad aspettare: non si sente niente comunque)
+      var hush = LR.mode === 'direct' && ((cap > 0 && cap < br * 0.5) || stuck); // (questa versione si fermerebbe comunque, o è già ferma: intanto ruberebbe la banda alla richiesta)
+      if(hush) luxRadioHush(cap);
+      var n1 = LR.tryN;
+      if(hush){ // (se la richiesta tarda (Radio Browser lento), dopo 6 secondi intanto si riprende la musica di prima)
+        clearTimeout(LRQ.hushT);
+        LRQ.hushT = setTimeout(function(){ if(LRQ.look === s.id && LR.st === s && LR.tryN === n1 && LR.state === 'loading'){ hush = false; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); n1 = LR.tryN; } }, 6000);
+      }
+      luxRadioVariants(s).then(function(){
+        clearTimeout(LRQ.hushT);
+        if(LRQ.look !== s.id) return;
+        LRQ.look = '';
+        if(LR.st !== s || LR.tryN !== n1 || !(LR.state === 'playing' || LR.state === 'loading')) return; // (intanto è partito un altro tentativo: ha già deciso qualcun altro)
+        if(!luxRadioStepDown(cap, quiet) && hush) luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); // (nessuna versione leggera: si riprende quella di prima)
+      });
+      return true;
+    }
+    if(!quiet) luxRadioQWarn(s);
+    LRQ.stalls = []; // (si avvisa una volta; si riparla solo con altre fermate)
+    return false;
+  }
+  c.sort(function(a, b){ return (b.br - a.br) || (luxRadioAac(b) - luxRadioAac(a)) || (a.i - b.i); });
+  var nx = c[0];
+  if(cap > 0){ var fit = c.filter(function(x){ return x.br <= cap * 0.85; }); nx = fit[0] || c[c.length - 1]; } // (la più bella che ci sta; se nessuna, la più leggera)
+  luxRadioMemSet(cap > 0 ? Math.min(luxRadioLvlCap(cap), luxRadioLvlFor(nx.br)) : luxRadioLvlFor(nx.br)); LRQ.lvl = luxRadioLvl();
+  LR.alt = nx.i; LRQ.stepAt = Date.now(); LRQ.stalls = []; LRQ.reco = [];
+  luxToast(t('radio.qLighter'));
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+  luxRadioUi();
+  return true;
+}
+// bloccata: ci si ricollega. Se arrivava qualcosa ma non abbastanza, la seconda volta in tre minuti la versione più
+// leggera, se c'è; se non arrivava niente (dead: una galleria, la diretta caduta) non è la banda: si riprova la stessa
+function luxRadioQReco(dead){
+  var now = Date.now();
+  LRQ.reco = LRQ.reco.filter(function(x){ return now - x < 180000; });
+  if(!dead){ LRQ.reco.push(now); if(LRQ.reco.length >= 2 && now - LRQ.stepAt > 15000 && luxRadioStepDown()) return; }
+  LRQ.nextDead = !!dead;
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+  luxRadioUi();
+}
+function luxRadioDogOn(){ if(!LRQ.dog) LRQ.dog = setInterval(luxRadioDogTick, 1000); }
+// quanta musica è già scaricata e non ancora suonata (secondi); fin dove arriva la musica scaricata (secondi)
+function luxRadioAheadS(a){ try { return a.buffered && a.buffered.length ? a.buffered.end(a.buffered.length - 1) - a.currentTime : -1; } catch(e){ return -1; } }
+function luxRadioEndS(a){ try { return a.buffered && a.buffered.length ? a.buffered.end(a.buffered.length - 1) : -1; } catch(e){ return -1; } }
+function luxRadioSpanS(a){ try { return a.buffered && a.buffered.length ? a.buffered.end(a.buffered.length - 1) - a.buffered.start(0) : -1; } catch(e){ return -1; } }
+// la storia di quello che arriva: [quando, secondi di musica arrivati], una volta al secondo, gli ultimi 60 secondi
+function luxRadioHistAdd(now, a){
+  var e = luxRadioSpanS(a), h = LRQ.hist;
+  if(e < 0 || (h.length && now - h[h.length - 1][0] < 900)) return;
+  h.push([now, e]);
+  while(h.length > 2 && now - h[0][0] > 60000) h.shift();
+}
+/* quanto porta la rete, in parti di quanto serve (1 = quanto serve; 0 = non si sa ancora): sugli ultimi 60 secondi (almeno
+   10), più precisa perché la musica arriva a blocchi di 1-2 secondi; ma se negli ultimi 6 secondi è crollata (meno della
+   metà), conta quella di adesso (dal 4G al GPRS: sui 60 secondi 0,87, sugli ultimi 6 0,37 → 0,37) */
+function luxRadioRate(now){
+  var h = LRQ.hist;
+  if(h.length < 2) return 0;
+  var z = h[h.length - 1], f = h[0], span = z[0] - f[0];
+  if(span < 6000) return 0;
+  var rl = (z[1] - f[1]) / (span / 1000), k = h.length - 1;
+  if(span < 10000){ return span >= 6000 && rl < 0.5 ? Math.max(0.01, rl) : 0; } // (6-10 secondi: si crede solo a una rete che porta meno della metà)
+  while(k > 0 && z[0] - h[k - 1][0] <= 6500) k--;
+  var sp = z[0] - h[k][0], rs = sp >= 4500 ? (z[1] - h[k][1]) / (sp / 1000) : rl;
+  return Math.max(0.01, rs < rl * 0.5 ? rs : rl);
+}
+/* quanto porta la rete, mentre la radio suona: di quanti secondi di musica avanza in un secondo la musica scaricata (1 =
+   quanto serve). Il browser la aggiunge a blocchi (anche di 2 secondi alla volta), perciò si guarda su 9-12 secondi. Se è
+   molto meno di quanto serve (sotto 0,6) e la musica pronta è poca, la radio si fermerebbe presto: si passa subito alla
+   versione che ci sta (per esempio: 0,37 con una radio da 128 kbps → la rete ne porta circa 48 → quella da 32). */
+function luxRadioQRate(a, now){
+  if(!LRQ.played || a.paused || !(LR.state === 'playing' || LR.state === 'loading')) return;
+  if(now - LRQ.progAt > 3000){ LRQ.buf = []; return; } // (niente dati da 3 secondi: non è la banda, è la diretta caduta o una galleria; ci pensa il cane da guardia)
+  var e = luxRadioEndS(a);
+  if(e < 0) return;
+  LRQ.buf.push([now, e]);
+  while(LRQ.buf.length && now - LRQ.buf[0][0] > 12000) LRQ.buf.shift();
+  var f = LRQ.buf[0], span = now - f[0];
+  if(span < 6000 || now - LRQ.stepAt < 8000) return;
+  var ratio = (e - f[1]) / (span / 1000), ah = e - (a.currentTime || 0);
+  if(ratio >= (span < 9000 ? 0.45 : 0.6) || ah > 3) return; // (con meno di 9 secondi di misure, solo se porta meno del 45%)
+  var r = luxRadioRate(now); if(!(r > 0) || r > ratio) r = ratio; // (la storia dice di più, se dice meno: col crollo di adesso)
+  var cur = luxRadioCand(LR.st, LR.alt), cap = Math.max(8, (cur.br || 128) * Math.max(0.1, r));
+  LRQ.buf = [];
+  if(!luxRadioStepDown(cap, true)) luxRadioMemSet(Math.min(LRQ.lvl, luxRadioLvlCap(cap))); // (nessuna versione più leggera: almeno la prossima volta si sa)
+}
+function luxRadioDogOff(){ clearInterval(LRQ.dog); LRQ.dog = null; }
+function luxRadioDogTick(){
+  var a = LR.audio, now = Date.now();
+  if(!a || !LR.st || !(LR.state === 'playing' || LR.state === 'loading')){ if(!LR.st || LR.state === 'idle' || LR.state === 'error') luxRadioDogOff(); return; }
+  if(LR.seeking || LR.needTap || LR.mode === 'bridge' || LRV.leaving) return;
+  if(navigator.onLine === false){ if(!LRQ.off){ LRQ.off = true; LR.state = 'loading'; clearTimeout(LR.loadTimer); luxRadioUi(); } return; }
+  if(LRQ.off){ LRQ.off = false; luxRadioQResume(); luxRadioUi(); return; } // (la rete è tornata e l'evento «online» non è arrivato)
+  var ct = a.currentTime || 0, e = luxRadioEndS(a);
+  if(e >= 0 && e > LRQ.endMax + 0.05){ luxRadioQProg(now); LRQ.endMax = e; } // (la musica scaricata si allunga: arrivano dati, anche se l'evento «progress» non c'è)
+  luxRadioHistAdd(now, a);
+  if(LRQ.played && now - LRQ.progAt < 2500){ LRQ.okSrc = luxRadioSrc(luxRadioCurUrl()); LRQ.okAt = now; } // (questo indirizzo porta musica: se poi non arriva niente, è la rete)
+  luxRadioQRate(a, now);
+  if(ct !== LRQ.ct){
+    LRQ.ct = ct; LRQ.ctAt = now;
+    // cinque minuti senza fermarsi, sotto il livello che dice il telefono: la prossima volta si prova un gradino più su
+    if(LRQ.played && !LRQ.stallT0 && now - LRQ.cleanAt > 5 * 60e3 && now - LRQ.upAt > 5 * 60e3 && LRQ.lvl < luxRadioApiLvl()){ LRQ.upAt = now; luxRadioMemSet(LRQ.lvl + 1); }
+    return;
+  }
+  if(!LRQ.played) return; // (non è ancora partita: ci pensa LR.loadTimer)
+  var dead = LRQ.lvl <= 1 ? 8000 : 6000;
+  if(LRQ.stallT0 && now - LRQ.stallT0 > 500 && now - LRQ.progAt > (LRQ.lvl <= 1 ? 7000 : 4000)){ luxRadioQReco(true); return; } // (ferma, e niente dati da 4 secondi (7 con la rete lenta): la diretta è caduta, ci si ricollega subito)
+  if(now - LRQ.ctAt > dead && now - Math.max(LRQ.progAt, LRQ.ctAt) > dead){ luxRadioQReco(true); return; } // (ferma e niente dati da 6 secondi, comunque)
+  if(LRQ.stallT0 && now - LRQ.stallT0 > 4000){ LRQ.stallNet = true; luxRadioQCheck(); } // (ferma da più di 4 secondi, coi dati che arrivano piano: è la rete)
+  if(now - LRQ.ctAt > (LUX_RADIO_STUCK[LRQ.lvl] || 10000)) luxRadioQReco(); // (ferma da troppo, comunque)
+}
+// la rete del telefono cambia (Android): se peggiora sotto la versione che suona, subito quella leggera
+function luxRadioNetChange(){
+  if(!LR.st || !(LR.state === 'playing' || LR.state === 'loading') || LR.mode !== 'direct') return;
+  var lvl = luxRadioApiLvl(), cap = LUX_RADIO_CAP[lvl], cur = luxRadioCand(LR.st, LR.alt);
+  if(cap && (cur.br || 128) > cap){ luxRadioMemSet(lvl); LRQ.lvl = luxRadioLvl(); LRQ.stepAt = 0; luxRadioStepDown(cap / 0.85, true); } // (dritti a una versione che ci sta)
+}
+try { var luxRadioNc = navigator.connection; if(luxRadioNc && luxRadioNc.addEventListener) luxRadioNc.addEventListener('change', function(){ clearTimeout(LRQ.chgT); LRQ.chgT = setTimeout(luxRadioNetChange, 2500); }); } catch(e){}
+window.addEventListener('offline', function(){ if(LR.st && (LR.state === 'playing' || LR.state === 'loading')){ LRQ.off = true; LR.state = 'loading'; clearTimeout(LR.loadTimer); luxRadioUi(); } }); // (si dice subito: «Senza rete: riparte appena torna»)
+window.addEventListener('online', function(){
+  if(!LRQ.off) return;
+  LRQ.off = false;
+  if(LR.st && (LR.state === 'playing' || LR.state === 'loading')){ LR.retries = 0; luxRadioQResume(); luxRadioUi(); }
+});
+
+/* ---- quello che si vede ---- */
+function luxRadioLoadText(){
+  if(LRQ.off) return t('radio.offline');
+  if(LR.seeking) return t('radio.finding');
+  return t(luxRadioSlowNow() ? 'radio.connectingSlow' : 'radio.connecting');
+}
+// a tutto schermo: «Versione leggera · 32 kbps» quando suona una versione più leggera di quella principale
+function luxRadioQPaint(el){
+  var x = el.querySelector('.rd-np-q');
+  if(!x) return;
+  var s = LR.st, txt = '';
+  if(s && LR.state === 'playing' && LR.mode === 'direct' && LR.alt >= 0){
+    var cur = luxRadioCand(s, LR.alt), top = 0;
+    luxRadioCands(s).forEach(function(c){ if(c.br > top) top = c.br; });
+    if(cur.br > 0 && cur.br <= 72 && top > cur.br) txt = t('radio.qLight').replace('{kbps}', String(cur.br));
+  }
+  if(x.textContent !== txt) x.textContent = txt;
+  x.hidden = !txt;
+}
+// con la rete lenta: le copertine piccole (o niente), per lasciare la banda alla musica
+function luxRadioArtLite(u){
+  if(!u || !luxRadioSlowNow()) return u;
+  if((LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()) === 0) return '';
+  return luxRadioArtSized(u, 160) || '';
+}
+// una versione salvata sul telefono (le recenti, «Le tue radio», la radio che suonava): solo quello che serve
+function luxRadioAltClean(a){ return { id: String(a.id).slice(0, 64), url: String(a.url), br: Math.max(0, Math.min(2000, Number(a.br) || 0)), codec: String(a.codec || '').slice(0, 12) }; }
 
 /* ---- «In onda»: chi sta cantando (funzione radio-now su Supabase) ----
    v280: «in diretta»: mentre la radio suona, il sito resta collegato a radio-now e la funzione manda la canzone appena la
@@ -20451,7 +20940,7 @@ function luxRadioAhead(){
 }
 // la copertina grande per la Radio a tutto schermo (1000 px sugli schermi che ne hanno bisogno; iTunes e Deezer le danno)
 function luxRadioArtBig(u){
-  if(!u || !/^https:/.test(u)) return u;
+  if(!u || !/^https:/.test(u) || (LR.st && (LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()) <= 2)) return u; // (v305: con il 3G o meno, niente copertine da 1000 px)
   var px = Math.max(screen.width || 0, screen.height || 0) * (window.devicePixelRatio || 1);
   return (px >= 1400 && luxRadioArtSized(u, 1000)) || u;
 }
@@ -20479,6 +20968,7 @@ function luxRadioNowGot(d, lag, poll){
   var title = T.title, art = T.art || (T.artist && T.song ? pic : ''); // (la foto solo per le canzoni: non per la pubblicità o i programmi)
   var u = { title: title, artist: T.artist, song: T.song, art: art, album: T.art ? String(d.album || '').slice(0, 100) : '' };
   u.size = u.art ? Math.min(1200, Math.max(100, Number(T.art ? d.artSize : d.artistPicSize) || (T.art ? 600 : 500))) : 0;
+  var lite = luxRadioArtLite(u.art); if(lite !== u.art){ u.art = lite; u.size = lite ? 160 : 0; } // v305: con la rete lenta, la copertina piccola (o niente)
   LR.nowEmpty = title ? 0 : LR.nowEmpty + 1;
   var P = LR.nowPend;
   if(P && P.u.title === title){ P.u = u; luxRadioArtPreload(u.art); return; } // la stessa canzone in arrivo, ora con la copertina
@@ -20510,7 +21000,7 @@ function luxRadioPrefetchSoon(){
   clearTimeout(LRV.preT);
   LRV.preT = setTimeout(function(){
     var s = LR.st, q = luxRadioQueue(), i = -1;
-    if(!s || q.length < 2) return;
+    if(!s || q.length < 2 || luxRadioSlowNow()) return; // (v305: con la rete lenta no)
     q.forEach(function(x, j){ if(i < 0 && luxRadioSame(x, s)) i = j; });
     [1, -1].forEach(function(d){
       var n = q[(i + d + q.length) % q.length];
@@ -20546,7 +21036,7 @@ function luxRadioArtwork(s, song){
     if(type) a.type = type;
     list.push(a);
   };
-  if(song && /^https:/.test(LR.nowArt)){
+  if(song && /^https:/.test(LR.nowArt) && !luxRadioSlowNow()){ // (v305: con la rete lenta, allo schermo bloccato la copertina della radio, già pronta)
     var a512 = luxRadioArtSized(LR.nowArt, 512);
     if(a512){ add(a512, 512, 0, 'image/jpeg'); add(luxRadioArtSized(LR.nowArt, 256), 256, 0, 'image/jpeg'); }
     else { var n = LR.nowArtSize || 600; add(LR.nowArt, n, 0, 'image/jpeg'); }
@@ -20597,11 +21087,11 @@ function luxRadioMediaMeta(){
 }
 
 /* ---- ascoltate di recente (solo su questo telefono) ---- */
-function luxRadioRecent(){ return luxRadioStored('lux_radio_recent', 8, 2); }
+function luxRadioRecent(){ return luxRadioStored('lux_radio_recent', 8, 6); } // (v305: tutte le versioni)
 function luxRadioRemember(s){
   var k = luxRadioNameKey(s.name);
   var a = luxRadioRecent().filter(function(x){ return x.id !== s.id && luxRadioNameKey(x.name) !== k; });
-  a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', alts: (s.alts || []).slice(0, 2) });
+  a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', br: s.br || 0, codec: s.codec || '', alts: (s.alts || []).slice(0, 6) });
   try { localStorage.setItem('lux_radio_recent', JSON.stringify(a.slice(0, 8))); } catch(e){}
 }
 
@@ -20645,6 +21135,7 @@ function luxRadioLogoNote(id, ok){
 function luxRadioLogoSrc(s){
   var own = luxRadioOwnLogo(s); // v282: Radio Manila, Torino International
   if(own) return own;
+  if(luxRadioSlowNow() && !luxRadioSame(s, LR.st)) return ''; // v305: con la rete lenta, mentre suona, le iniziali al posto dei loghi delle altre radio
   if(s.id && !LR.nowOff && luxRadioLogoKnown(s.id) === 1) return luxRadioLogoProxy(s);
   return s.logo || '';
 }
@@ -20668,7 +21159,8 @@ function luxRadioCardHtml(s){
 }
 function luxRadioStatusText(){
   if(!LR.st) return '';
-  if(LR.state === 'loading') return t(LR.seeking ? 'radio.finding' : 'radio.connecting'); // (v282: «Cerco un altro modo per ascoltarla…»)
+  if(LRQ.off && LR.state === 'playing') return t('radio.offline'); // v305
+  if(LR.state === 'loading') return luxRadioLoadText(); // (v282: «Cerco un altro modo per ascoltarla…»; v305: «Rete lenta: mi collego…», «Senza rete…»)
   if(LR.needTap) return luxRadioTapText();
   if(LR.state === 'paused') return t('radio.paused');
   if(LR.state === 'error') return t('radio.cantPlay');
@@ -21416,7 +21908,7 @@ function luxRadioHomePaint(sec){
   var st = LR.state, playing = st === 'playing' || st === 'loading';
   ['playing', 'loading', 'paused', 'error'].forEach(function(k){ box.classList.toggle('is-' + k, st === k); });
   box.classList.toggle('is-tap', !!LR.needTap);
-  var label = st === 'loading' ? t('radio.connecting') : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : LR.now ? t('radio.onAir') : t('radio.live');
+  var label = st === 'loading' ? luxRadioLoadText() : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : LR.now ? t('radio.onAir') : t('radio.live');
   luxRadioText(box, '.rd-home-st', label);
   luxRadioText(box, '.rd-home-song', LR.now ? (LR.nowSong || LR.now) : s.name);
   luxRadioText(box, '.rd-home-artist', LR.now ? LR.nowArtist : s.tags.concat(s.place ? [s.place] : []).join(' · '));
@@ -21476,7 +21968,7 @@ function luxRadioSave(force){
   try {
     var s = LR.st;
     var d = { v: 1, on: LR.state === 'playing' || LR.state === 'loading' || !!LR.needTap,
-      st: { id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', alts: (s.alts || []).slice(0, 4) },
+      st: { id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', br: s.br || 0, codec: s.codec || '', alts: (s.alts || []).slice(0, 6) },
       alt: LR.alt, now: LR.now, ar: LR.nowArtist, so: LR.nowSong, art: /^https:/.test(LR.nowArt) ? LR.nowArt : '', asz: LR.nowArtSize, al: LR.nowAlbum,
       nat: LR.nowAt || 0, nk: !!LR.nowKnown, sl: LR.sleepAt || 0, slm: LR.sleepMin || 0,
       h: (LR.hist || []).slice(0, 20).map(function(x){ return { id: x.id, t: x.t, a: x.a, s: x.s, art: x.art, at: x.at }; }) };
@@ -21492,7 +21984,8 @@ function luxRadioCleanSaved(x){
   if(!x || !x.id || !x.name || !/^https?:\/\//i.test(String(x.url || ''))) return null;
   return { id: String(x.id).slice(0, 64), url: String(x.url), name: luxRadioPrettyName(x.name).slice(0, 80), logo: /^https:\/\/[^\s"'<>]+$/i.test(x.logo || '') ? String(x.logo) : '',
     tags: Array.isArray(x.tags) ? x.tags.slice(0, 2).map(String) : [], place: String(x.place || '').slice(0, 40), cc: String(x.cc || '').slice(0, 2),
-    alts: Array.isArray(x.alts) ? x.alts.filter(function(a){ return a && a.id && /^https?:\/\//i.test(String(a.url || '')); }).slice(0, 4).map(function(a){ return { id: String(a.id), url: String(a.url) }; }) : [],
+    br: Math.max(0, Math.min(2000, Number(x.br) || 0)), codec: String(x.codec || '').slice(0, 12), // (v305)
+    alts: Array.isArray(x.alts) ? x.alts.filter(function(a){ return a && a.id && /^https?:\/\//i.test(String(a.url || '')); }).slice(0, 6).map(luxRadioAltClean) : [],
     home: luxRadioSiteUrl(x.home) }; // (v287)
 }
 function luxRadioRestore(){
@@ -21527,6 +22020,7 @@ function luxRadioReset(){
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.st = null; LR.playId = ''; LR.state = 'idle'; luxRadioNowReset();
   LR.seeking = false; LR.mode = 'direct'; LR.fixUrl = ''; // (v282)
+  luxRadioQStop(); // v305
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
   if(LR.audio){
     LR.switching = true;
@@ -21581,20 +22075,21 @@ function luxRadioStored(key, max, alts){
     var a = JSON.parse(localStorage.getItem(key) || '[]');
     return Array.isArray(a) ? a.filter(function(s){ return s && s.id && s.url && s.name; }).map(function(s){
       return { id: String(s.id), url: String(s.url), name: luxRadioPrettyName(s.name).slice(0, 80), logo: /^https:\/\//.test(s.logo || '') ? s.logo : '', tags: Array.isArray(s.tags) ? s.tags.slice(0, 2).map(String) : [],
-        place: String(s.place || '').slice(0, 40), cc: String(s.cc || ''), alts: Array.isArray(s.alts) ? s.alts.filter(function(a){ return a && a.id && a.url; }).slice(0, alts) : [], home: luxRadioSiteUrl(s.home) };
+        place: String(s.place || '').slice(0, 40), cc: String(s.cc || ''), br: Math.max(0, Math.min(2000, Number(s.br) || 0)), codec: String(s.codec || '').slice(0, 12), // (v305: la qualità)
+        alts: Array.isArray(s.alts) ? s.alts.filter(function(a){ return a && a.id && a.url; }).slice(0, alts).map(luxRadioAltClean) : [], home: luxRadioSiteUrl(s.home) };
     }).filter(luxRadioVisible).slice(0, max) : []; // (v287: niente radio nascoste a tutti)
   } catch(e){ return []; }
 }
 
 /* ---- v274: «Le tue radio» (il cuore) ---- */
-function luxRadioFavs(){ return luxRadioStored('lux_radio_fav', 40, 4); }
+function luxRadioFavs(){ return luxRadioStored('lux_radio_fav', 40, 6); } // (v305: tutte le versioni)
 function luxRadioSame(a, b){ return !!(a && b && (a.id === b.id || luxRadioNameKey(a.name) === luxRadioNameKey(b.name))); }
 function luxRadioIsFav(s){ return !!s && luxRadioFavs().some(function(x){ return luxRadioSame(x, s); }); }
 function luxRadioToggleFav(s){
   if(!s) return;
   var a = luxRadioFavs(), had = a.some(function(x){ return luxRadioSame(x, s); });
   a = a.filter(function(x){ return !luxRadioSame(x, s); });
-  if(!had) a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', alts: (s.alts || []).slice(0, 4) });
+  if(!had) a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', br: s.br || 0, codec: s.codec || '', alts: (s.alts || []).slice(0, 6) });
   try { localStorage.setItem('lux_radio_fav', JSON.stringify(a.slice(0, 40))); } catch(e){}
   if(typeof luxToast === 'function') luxToast(t(had ? 'radio.favRemoved' : 'radio.favAdded'));
   luxRadioRenderRecent();
@@ -21787,7 +22282,8 @@ function luxRadioNpHtml(){
           '<div class="rd-np-head"><div class="rd-np-tx"><h2 class="rd-np-song" dir="auto"></h2><p class="rd-np-artist" dir="auto"></p></div>' +
             b('rd-np-fav', 'data-np-fav aria-pressed="false"', t('radio.fav'), LR_NP.heart(false)) + '</div>' +
           '<div class="rd-np-live"><span class="rd-np-line" aria-hidden="true"></span>' +
-            '<p class="rd-np-meta"><span class="rd-np-dot" aria-hidden="true"></span><span class="rd-np-state" dir="auto"></span><span class="rd-np-since" dir="auto"></span></p></div>' +
+            '<p class="rd-np-meta"><span class="rd-np-dot" aria-hidden="true"></span><span class="rd-np-state" dir="auto"></span><span class="rd-np-since" dir="auto"></span></p>' +
+            '<p class="rd-np-q" dir="auto" hidden></p></div>' + // v305: «Versione leggera · 32 kbps»
           '<div class="rd-np-ctl">' +
             '<button type="button" class="rd-np-ib rd-np-sleep" data-np-sleep aria-label="' + escapeHtml(t('radio.sleep')) + '">' + LR_NP.moon + '<small></small></button>' +
             b('rd-np-step', 'data-np-prev', t('radio.prevSt'), LR_NP.prev) +
@@ -21971,8 +22467,9 @@ function luxRadioNpPaint0(){
   luxRadioText(el, '.rd-np-st', s.name);
   luxRadioText(el, '.rd-np-song', LR.now ? (LR.nowSong || LR.now) : s.name);
   luxRadioText(el, '.rd-np-artist', LR.now ? LR.nowArtist : [s.cc ? luxRadioFlag(s.cc) + ' ' + luxRadioCountryName(s.cc) : '', s.place].filter(Boolean).join(' · '));
-  luxRadioText(el, '.rd-np-state', st === 'loading' ? t('radio.connecting') : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : t('radio.live'));
+  luxRadioText(el, '.rd-np-state', st === 'loading' ? luxRadioLoadText() : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : t('radio.live'));
   luxRadioText(el, '.rd-np-since', st === 'playing' ? luxRadioSince() : '');
+  luxRadioQPaint(el); // v305
   var b = el.querySelector('.rd-np-play'), k = st === 'loading' ? 'spin' : playing ? 'pause' : 'play';
   if(b.getAttribute('data-k') !== k){ b.setAttribute('data-k', k); b.innerHTML = k === 'spin' ? '<span class="rd-spin"></span>' : lrIco(k, true); }
   b.setAttribute('aria-label', playing ? t('radio.pause') : t('radio.resume'));
@@ -22202,7 +22699,7 @@ function luxRadioRtHello(){
   luxRadioRtCast({ k: 'hi', from: luxRadioDevId(), d: luxRadioDevInfo() });
   luxRadioRtReport(true);
 }
-function luxRadioRtClean(x){ return x ? { id: x.id, url: x.url, name: x.name, logo: x.logo || '', tags: (x.tags || []).slice(0, 2), place: x.place || '', cc: x.cc || '', alts: (x.alts || []).slice(0, 2), home: x.home || '' } : null; }
+function luxRadioRtClean(x){ return x ? { id: x.id, url: x.url, name: x.name, logo: x.logo || '', tags: (x.tags || []).slice(0, 2), place: x.place || '', cc: x.cc || '', br: x.br || 0, codec: x.codec || '', alts: (x.alts || []).slice(0, 6), home: x.home || '' } : null; } // (v305: con la qualità)
 function luxRadioRtArt(u){ u = String(u || ''); return /^https:\/\/[^\s"'<>]+$/i.test(u) || (/^data:image\/(?:png|jpeg|webp|svg\+xml)[;,]/i.test(u) && u.length < 40000) ? u : ''; }
 function luxRadioRtState(){
   var s = LR.st, now = Date.now(), q = s ? luxRadioQueue() : [];
@@ -23000,7 +23497,9 @@ function luxRadioHlsPlay(a, id, url, n){
   luxRadioHlsLib().then(function(Hls){
     if(LR.playId !== id || LR.tryN !== n || LR.state !== 'loading') return;
     if(!Hls.isSupported()){ luxRadioFail(); return; }
-    var h = new Hls({ enableWorker: true, lowLatencyMode: false, backBufferLength: 30, maxBufferLength: 30 });
+    var ql = LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl();
+    var h = new Hls({ enableWorker: true, lowLatencyMode: false, backBufferLength: 30, maxBufferLength: 30, // (v305: parte dalla qualità adatta alla rete, e con la rete lenta aspetta di più)
+      abrEwmaDefaultEstimate: [40e3, 100e3, 600e3, 5e5][ql], manifestLoadingTimeOut: luxRadioWaitMs(10000), levelLoadingTimeOut: luxRadioWaitMs(10000), fragLoadingTimeOut: luxRadioWaitMs(20000) });
     LR.hls = h;
     h.on(Hls.Events.ERROR, function(ev, data){ if(data && data.fatal && LR.hls === h){ luxRadioDetach(); if(LR.playId === id && LR.tryN === n) luxRadioFail(); } });
     h.on(Hls.Events.MANIFEST_PARSED, function(){
@@ -23382,6 +23881,7 @@ var LUX_RADIO_RC_SEL = '#rdList .rd-row[data-rd-id], #rdRecent .rd-card[data-rd-
 function luxRadioRcOk(){
   if(LRC.off || (LR.nowOff && (LR.nowWhy === '404' || LR.nowWhy === '401')) || typeof fetch !== 'function') return false; // (la funzione non c'è, o chiede l'accesso)
   try { var c = navigator.connection; if(c && (c.saveData || /(?:^|-)2g$/.test(String(c.effectiveType || '')))) return false; } catch(e){}
+  if(luxRadioLvl() <= 1) return false; // v305
   return window.LUX_NET !== 'slow';
 }
 // la canzone chiesta per l'elenco (si mostra per 6 minuti al massimo)
