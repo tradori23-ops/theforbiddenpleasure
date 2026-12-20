@@ -8572,3 +8572,11 @@ body.lx-page .lx-hero:active{transform:translate(2px,2px);box-shadow:3px 3px 0 v
 .lxd.lxd-t-natale .lxd-ow-hat{display:inline}
 .lxd.lxd-t-capodanno .lxd-ow-party,.lxd.lxd-t-halloween .lxd-ow-witch{display:inline}
 .lxd.lxd-xoff .lxd-wreath,.lxd.lxd-xoff:not(.lxd-decorating) .lxd-decos,.lxd.lxd-xoff [data-lxc="decorate"]{display:none}
+/* v307: il portone dentro l'arco. Dalla v306 il portale è disegnato (sotto) e non c'è più la sua immagine di pietra sopra le ante:
+   le ante e la sala dietro si vedono solo dentro il vano ad arco acuto del disegno (centro 500, imposta 1135, mezza luce 200,
+   raggio 303, in unità del portale 1000×1700; un'unità più largo, contro le cuciture). Prima gli angoli in alto del rettangolo
+   delle ante (e un pezzo degli scaffali della sala) coprivano la pietra dell'arco */
+.lxd-portal{-webkit-clip-path:polygon(29.9% 100%,29.9% 66.765%,29.989% 65.397%,30.256% 64.037%,30.699% 62.693%,31.315% 61.373%,32.101% 60.084%,33.052% 58.835%,34.163% 57.632%,35.428% 56.483%,36.837% 55.394%,38.385% 54.371%,40.061% 53.422%,41.855% 52.55%,43.758% 51.762%,45.757% 51.061%,47.842% 50.453%,50% 49.94%,52.158% 50.453%,54.243% 51.061%,56.242% 51.762%,58.145% 52.55%,59.939% 53.422%,61.615% 54.371%,63.163% 55.394%,64.572% 56.483%,65.837% 57.632%,66.948% 58.835%,67.899% 60.084%,68.685% 61.373%,69.301% 62.693%,69.744% 64.037%,70.011% 65.397%,70.1% 66.765%,70.1% 100%);clip-path:polygon(29.9% 100%,29.9% 66.765%,29.989% 65.397%,30.256% 64.037%,30.699% 62.693%,31.315% 61.373%,32.101% 60.084%,33.052% 58.835%,34.163% 57.632%,35.428% 56.483%,36.837% 55.394%,38.385% 54.371%,40.061% 53.422%,41.855% 52.55%,43.758% 51.762%,45.757% 51.061%,47.842% 50.453%,50% 49.94%,52.158% 50.453%,54.243% 51.061%,56.242% 51.762%,58.145% 52.55%,59.939% 53.422%,61.615% 54.371%,63.163% 55.394%,64.572% 56.483%,65.837% 57.632%,66.948% 58.835%,67.899% 60.084%,68.685% 61.373%,69.301% 62.693%,69.744% 64.037%,70.011% 65.397%,70.1% 66.765%,70.1% 100%)}
+/* e con le ante chiuse, nelle due piccole lune fra le ante e l'arco non si vedono gli scaffali della sala: la sala compare appena le
+   ante si muovono (--lxd-o: quanto sono aperte, da 0 a 1) */
+.lxd-room{opacity:calc(var(--lxd-o,0) * 8)}
