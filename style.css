@@ -7537,7 +7537,6 @@ html.lux-cover-on #luxToast{z-index:9950;}
 .lxd-candles,.lxd-flies{inset:0;pointer-events:none;}
 /* la candela: il riquadro è la sua luce; ::before la cera (con una goccia), ::after la fiamma che trema */
 .lxd-cd{position:absolute;left:calc(var(--px) + var(--k) * (var(--cx) - 130) * 1px);top:calc(var(--py) + var(--k) * (var(--cy) - 150) * 1px);width:calc(var(--k) * 260px);height:calc(var(--k) * (var(--ch) + 190) * 1px);
-  background:radial-gradient(circle calc(var(--k) * 104px) at 50% calc(var(--k) * 128px),rgba(255,204,128,.44),rgba(255,180,96,.15) 34%,rgba(255,170,80,0) 100%);
   animation:lxdFloat var(--fd,7s) ease-in-out var(--fdl,0s) infinite alternate;}
 .lxd-cd::before{content:"";position:absolute;left:50%;top:calc(var(--k) * 150px);width:calc(var(--k) * 20px);height:calc(var(--k) * var(--ch) * 1px);margin-left:calc(var(--k) * -10px);
   border-radius:calc(var(--k) * 5px) calc(var(--k) * 5px) calc(var(--k) * 3px) calc(var(--k) * 3px);
@@ -7545,9 +7544,7 @@ html.lux-cover-on #luxToast{z-index:9950;}
   box-shadow:0 calc(var(--k) * 4px) calc(var(--k) * 12px) rgba(0,0,0,.35);}
 .lxd-cd::after{content:"";position:absolute;left:50%;top:calc(var(--k) * 98px);width:calc(var(--k) * 22px);height:calc(var(--k) * 52px);margin-left:calc(var(--k) * -11px);border-radius:50% 50% 50% 50% / 64% 64% 36% 36%;
   background:radial-gradient(ellipse 50% 58% at 50% 70%,#fffef6 0 26%,#ffe58f 46%,rgba(255,156,52,.92) 68%,rgba(255,120,30,0) 100%);transform-origin:50% 92%;animation:lxdFlame var(--ff,1.2s) ease-in-out infinite alternate;}
-.lxd-cd.v{background:radial-gradient(circle calc(var(--k) * 104px) at 50% calc(var(--k) * 128px),rgba(200,156,255,.44),rgba(160,110,255,.15) 34%,rgba(160,110,255,0) 100%);}
 .lxd-cd.v::after{background:radial-gradient(ellipse 50% 58% at 50% 70%,#fbf4ff 0 22%,#dcb6ff 42%,rgba(150,80,255,.9) 66%,rgba(120,60,255,0) 100%);}
-.lxd-cd.g{background:radial-gradient(circle calc(var(--k) * 104px) at 50% calc(var(--k) * 128px),rgba(130,255,190,.36),rgba(80,220,150,.12) 34%,rgba(80,220,150,0) 100%);}
 .lxd-cd.g::after{background:radial-gradient(ellipse 50% 58% at 50% 70%,#f0fff6 0 22%,#9ff5c8 42%,rgba(40,200,140,.9) 66%,rgba(30,180,120,0) 100%);}
 .lxd-split .lxd-cd.w{display:none;}
 @keyframes lxdFloat{0%{transform:translateY(0) rotate(var(--rot,0deg))}100%{transform:translateY(calc(var(--k) * -28px)) rotate(calc(var(--rot,0deg) * -1))}}
@@ -7809,6 +7806,182 @@ html.lux-rtl .lxd-compact .lxc-blurb-dots{right:auto;left:6px;}
   .lxd-tall .lxd-ui{gap:9px 12px;}
   .lxd-tall .lxc-btn{min-height:44px;}
 }
+/* ============ v304: il castello che risponde (candele, vetri, gufo, pipistrelli) e il Natale ============
+   Vedi luxCastleWire e luxXmas… in app.js. Le candele: la luce sta in .lxd-cd-glow (si spegne con la fiamma); si
+   toccano e si trascinano da .lxd-cd-hit. I vetri rotti: .lxd-crack (le crepe in SVG, i pezzi .lxd-shard che cadono e,
+   con .mend, risalgono). Il gufo sul cartello, i pipistrelli nel cielo. A Natale: .lxd-xmas sul portone. */
+.lxd-cd-glow{position:absolute;inset:0;z-index:-1;transition:opacity .35s ease;
+  background:radial-gradient(circle calc(var(--k) * 104px) at 50% calc(var(--k) * 128px),rgba(255,204,128,.44),rgba(255,180,96,.15) 34%,rgba(255,170,80,0) 100%);}
+.lxd-cd.v .lxd-cd-glow{background:radial-gradient(circle calc(var(--k) * 104px) at 50% calc(var(--k) * 128px),rgba(200,156,255,.44),rgba(160,110,255,.15) 34%,rgba(160,110,255,0) 100%);}
+.lxd-cd.g .lxd-cd-glow{background:radial-gradient(circle calc(var(--k) * 104px) at 50% calc(var(--k) * 128px),rgba(130,255,190,.36),rgba(80,220,150,.12) 34%,rgba(80,220,150,0) 100%);}
+.lxd-cd-hit{position:absolute;left:50%;top:calc(var(--k) * 90px);width:max(44px,calc(var(--k) * 92px));height:max(50px,calc(var(--k) * (var(--ch) + 70) * 1px));transform:translateX(-50%);pointer-events:auto;cursor:pointer;touch-action:none;}
+.lxd-cd-drag{animation-play-state:paused;}
+.lxd-cd-drag .lxd-cd-hit{cursor:grabbing;}
+.lxd-cd::after{transition:opacity .25s ease;}
+.lxd-cd.out::after,.lxd-cd.out .lxd-cd-glow{opacity:0;}
+.lxd-cd.lit::after{animation:lxdLight .5s ease-out,lxdFlame var(--ff,1.2s) ease-in-out .5s infinite alternate;}
+@keyframes lxdLight{0%{transform:scale(.1,.1);opacity:.2}55%{transform:scale(1.25,1.35);opacity:1}100%{transform:scale(1,1);opacity:1}}
+.lxd-cd-smoke{position:absolute;left:50%;top:calc(var(--k) * 38px);width:calc(var(--k) * 44px);height:calc(var(--k) * 96px);margin-left:calc(var(--k) * -22px);opacity:0;pointer-events:none;
+  background:radial-gradient(ellipse 30% 22% at 50% 82%,rgba(205,205,215,.55),rgba(205,205,215,0)),radial-gradient(ellipse 34% 20% at 40% 50%,rgba(195,195,205,.38),rgba(195,195,205,0)),
+    radial-gradient(ellipse 30% 18% at 62% 18%,rgba(185,185,195,.24),rgba(185,185,195,0));}
+.lxd-cd.puff .lxd-cd-smoke{animation:lxdSmoke 1.9s ease-out forwards;}
+@keyframes lxdSmoke{0%{opacity:0;transform:translateY(calc(var(--k) * 24px)) scale(.6)}18%{opacity:1}100%{opacity:0;transform:translateY(calc(var(--k) * -70px)) scale(1.6,1.9)}}
+
+/* i vetri: le finestre e le lanterne si toccano; rotti, si riparano da soli */
+.lxd-win{cursor:pointer;}
+.lxd-lamphit{position:absolute;top:calc(var(--py) + var(--k) * 1040px);width:max(40px,calc(var(--k) * 110px));height:calc(var(--k) * 200px);transform:translateX(-50%);pointer-events:auto;cursor:pointer;}
+.lxd-lamphit.l{left:calc(var(--px) + var(--k) * 100px);}
+.lxd-lamphit.r{left:calc(var(--px) + var(--k) * 900px);}
+.lxd-lamp.lxd-dark{opacity:0!important;animation:none;transition:opacity .12s ease;}
+.lxd-winglow.lxd-dark{opacity:.12!important;animation:none;transition:opacity .2s ease;}
+.lxd-crack{position:absolute;pointer-events:none;}
+.lxd-crack.win{top:calc(var(--py) + var(--k) * 600px);width:calc(var(--k) * 360px);height:calc(var(--k) * 900px);}
+.lxd-crack.win.l{left:var(--lxd-wl);}
+.lxd-crack.win.r{left:var(--lxd-wr);}
+.lxd-crack.lamp{top:calc(var(--py) + var(--k) * 1108px);width:calc(var(--k) * 60px);height:calc(var(--k) * 80px);}
+.lxd-crack.lamp.l{left:calc(var(--px) + var(--k) * 70px);}
+.lxd-crack.lamp.r{left:calc(var(--px) + var(--k) * 870px);}
+.lxd-crack svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;}
+.lxd-crack svg g{transition:opacity 1s ease;}
+.lxd-crack .lxd-holes polygon{fill:rgba(14,9,7,.9);}
+.lxd-crack .lxd-lines-dk polyline{fill:none;stroke:rgba(24,14,8,.6);stroke-width:4.5;stroke-linejoin:round;stroke-linecap:round;}
+.lxd-crack .lxd-lines polyline{fill:none;stroke:rgba(255,250,236,.92);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;transition:stroke .4s ease;}
+.lxd-crack.lamp .lxd-lines-dk polyline{stroke-width:2.6;}
+.lxd-crack.lamp .lxd-lines polyline{stroke-width:1.1;}
+.lxd-crack.mend .lxd-holes,.lxd-crack.mend .lxd-lines-dk,.lxd-crack.mend .lxd-lines{opacity:0;}
+.lxd-crack.mend .lxd-lines polyline{stroke:#ffe08a;}
+.lxd-mendflash{fill:rgba(255,226,150,0);transform-box:fill-box;transform-origin:center;}
+.lxd-crack.mend .lxd-mendflash{animation:lxdMend 1.15s ease-out forwards;}
+@keyframes lxdMend{0%{fill:rgba(255,226,150,0);transform:scale(.2)}35%{fill:rgba(255,226,150,.55)}100%{fill:rgba(255,226,150,0);transform:scale(2.6)}}
+.lxd-shard{position:absolute;width:calc(var(--k) * var(--sw) * 1px);height:calc(var(--k) * var(--sw) * 1px);margin:calc(var(--k) * var(--sw) * -.5px) 0 0 calc(var(--k) * var(--sw) * -.5px);
+  background:linear-gradient(135deg,rgba(255,238,196,.96),rgba(236,160,70,.86) 60%,rgba(170,90,30,.8));animation:lxdShard var(--t,1.2s) cubic-bezier(.45,0,.85,.5) forwards;}
+.lxd-shard.red{background:linear-gradient(135deg,rgba(255,170,170,.95),rgba(170,30,40,.86));}
+.lxd-shard.blue{background:linear-gradient(135deg,rgba(190,210,255,.95),rgba(40,70,160,.86));}
+@keyframes lxdShard{0%{transform:translate(0,0) rotate(0deg);opacity:1}85%{opacity:1}100%{transform:translate(calc(var(--k) * var(--dx) * 1px),calc(var(--k) * var(--dy) * 1px)) rotate(var(--rot));opacity:0}}
+.lxd-crack.mend .lxd-shard{animation:lxdShardBack .95s cubic-bezier(.2,.7,.3,1) forwards;}
+@keyframes lxdShardBack{0%{transform:translate(calc(var(--k) * var(--dx) * 1px),calc(var(--k) * var(--dy) * 1px)) rotate(var(--rot));opacity:0}30%{opacity:1}85%{opacity:1}100%{transform:translate(0,0) rotate(0deg);opacity:0}}
+
+/* il gufo sul cartello: sbatte le palpebre, gira la testa; toccandolo bubola e vola */
+.lxd-owl{position:absolute;left:calc(var(--px) + var(--k) * 744px);top:calc(var(--py) + var(--k) * 458px);width:calc(var(--k) * 92px);height:calc(var(--k) * 110px);pointer-events:auto;cursor:pointer;touch-action:manipulation;}
+.lxd-owl::before{content:"";position:absolute;inset:-9px;}
+.lxd-owl svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;}
+.lxd-owl-fly{display:none;}
+.lxd-owl.flying .lxd-owl-sit{display:none;}
+.lxd-owl.flying .lxd-owl-fly{display:block;left:-35%;width:170%;top:4%;height:88%;}
+.lxd-ow-eyes{transform-origin:50px 42px;animation:lxdOwlBlink 5.3s infinite;}
+@keyframes lxdOwlBlink{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}97%{transform:scaleY(1)}}
+.lxd-ow-head{transform-origin:50px 56px;animation:lxdOwlLook 13s ease-in-out infinite;}
+@keyframes lxdOwlLook{0%,28%,100%{transform:rotate(0deg)}34%,48%{transform:rotate(-13deg)}55%,68%{transform:rotate(11deg)}74%{transform:rotate(0deg)}}
+.lxd-owl.lxd-ow-hoot .lxd-ow-head{animation:lxdOwlHoot .45s ease-in-out 4;}
+@keyframes lxdOwlHoot{0%,100%{transform:none}45%{transform:translateY(2px) scale(1.05,.95)}}
+.lxd-ow-hat{display:none;}
+.lxd-xmas .lxd-ow-hat{display:inline;}
+.lxd-of-wl{transform-origin:74px 50px;animation:lxdFlapL .34s ease-in-out infinite alternate;}
+.lxd-of-wr{transform-origin:86px 50px;animation:lxdFlapR .34s ease-in-out infinite alternate;}
+@keyframes lxdFlapL{from{transform:rotate(16deg)}to{transform:rotate(-28deg)}}
+@keyframes lxdFlapR{from{transform:rotate(-16deg)}to{transform:rotate(28deg)}}
+/* i pipistrelli */
+.lxd-bats{inset:0;pointer-events:none;overflow:hidden;}
+.lxd-bat{position:absolute;left:0;display:block;}
+.lxd-bat-b{display:block;animation:lxdBatBob var(--bw,2s) ease-in-out infinite alternate;}
+.lxd-bat svg{display:block;width:100%;height:auto;fill:#0c0910;overflow:visible;filter:drop-shadow(0 0 1.5px rgba(205,210,255,.5));} /* (un filo di luna sul bordo: si vedono contro il cielo) */
+@keyframes lxdBatBob{from{transform:translateY(-10px)}to{transform:translateY(12px)}}
+.lxd-bt-wl{transform-origin:30px 15px;animation:lxdBatL var(--bf,.17s) ease-in-out infinite alternate;}
+.lxd-bt-wr{transform-origin:34px 15px;animation:lxdBatR var(--bf,.17s) ease-in-out infinite alternate;}
+@keyframes lxdBatL{from{transform:rotate(-32deg)}to{transform:rotate(26deg)}}
+@keyframes lxdBatR{from{transform:rotate(32deg)}to{transform:rotate(-26deg)}}
+
+/* ---- Natale sul castello ---- */
+.lxd-snowcap{left:0;right:0;top:calc(var(--py) + var(--k) * 210px);height:calc(var(--k) * 420px);pointer-events:none;
+  background:url(gotico-neve.webp) calc(var(--px) - var(--k) * 268px) 0/calc(var(--k) * 1536px) calc(var(--k) * 420px) repeat-x;}
+.lxd-garland{left:var(--px);top:var(--py);width:calc(var(--k) * 1000px);height:calc(var(--k) * 1700px);pointer-events:none;overflow:visible;}
+.lxd-garland .gb,.lxd-wreath .wl,#luxXmasTop .l{animation:lxdBulb 2.4s ease-in-out infinite;}
+.lxd-garland .gb.b1,.lxd-wreath .wl.b1{animation-delay:-.8s;}
+.lxd-garland .gb.b2{animation-delay:-1.6s;}
+.lxd-garland .gh{opacity:.3;}
+@keyframes lxdBulb{0%,100%{opacity:1}50%{opacity:.35}}
+.lxd-wreath{position:absolute;left:calc(var(--k) * 30px);top:calc(var(--k) * 128px);width:calc(var(--k) * 146px);height:calc(var(--k) * 146px);pointer-events:none;}
+.lxd-decos,.lxd-ivyballs{inset:0;pointer-events:none;}
+.lxd-dc{position:absolute;left:calc(var(--px) + var(--k) * (var(--dx) - 28) * 1px);top:calc(var(--py) + var(--k) * var(--dy) * 1px);width:calc(var(--k) * 56px);height:calc(var(--k) * 73px);
+  transform-origin:50% 0;animation:lxdSway var(--sw,3s) ease-in-out infinite alternate;}
+.lxd-dc svg{display:block;width:100%;height:100%;overflow:visible;}
+.lxd-decos.many .lxd-dc{animation:none;}
+.lxd-dc.fresh,.lxd-decos.many .lxd-dc.fresh{animation:lxdDecoIn .6s cubic-bezier(.2,1.4,.4,1),lxdSway var(--sw,3s) ease-in-out .6s infinite alternate;}
+@keyframes lxdSway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+@keyframes lxdDecoIn{from{transform:translateY(calc(var(--k) * -70px)) scale(.4);opacity:0}to{transform:none;opacity:1}}
+.lxd-snowground{left:0;right:0;pointer-events:none;background:url(gotico-cumulo.webp) 0 0/calc(var(--k) * 1100px) 100% repeat-x;}
+.lxd-wide .lxd-snowground{top:calc(var(--py) + var(--k) * 1615px);height:calc(var(--k) * 128px);}
+.lxd-tall .lxd-snowground{bottom:0;height:calc(var(--k) * 110px + var(--sb));}
+.lxd-snowfall{inset:0;pointer-events:none;overflow:hidden;}
+.lxd-snowfall i,#cosmicLayer .c-snow{position:absolute;left:0;right:0;top:-220px;height:calc(100% + 220px);background-size:180px 220px;animation:lxdSnow 15s linear infinite;
+  background-image:radial-gradient(circle at 12% 18%,rgba(255,255,255,.9) 0 1.6px,rgba(255,255,255,0) 2.6px),radial-gradient(circle at 47% 62%,rgba(255,255,255,.75) 0 1.2px,rgba(255,255,255,0) 2.2px),
+    radial-gradient(circle at 78% 35%,rgba(255,255,255,.85) 0 2px,rgba(255,255,255,0) 3px),radial-gradient(circle at 30% 88%,rgba(255,255,255,.6) 0 1px,rgba(255,255,255,0) 2px),
+    radial-gradient(circle at 90% 80%,rgba(255,255,255,.7) 0 1.4px,rgba(255,255,255,0) 2.4px);}
+.lxd-snowfall i.b{top:-330px;height:calc(100% + 330px);background-size:260px 330px;opacity:.55;animation:lxdSnowB 24s linear infinite;}
+@keyframes lxdSnow{from{transform:translateY(0)}to{transform:translateY(220px)}}
+@keyframes lxdSnowB{from{transform:translateY(0)}to{transform:translateY(330px)}}
+/* «Decora il castello»: l'alberello accanto all'altoparlante, il pannello in basso, il testo in alto */
+.lxd-xbtn{display:flex;align-items:center;justify-content:center;width:34px;height:34px;flex:none;margin:0;padding:0;border:1px solid rgba(201,162,77,.55);border-radius:50%;background:rgba(11,6,7,.6);color:#e3c273;}
+.lxd-xbtn svg{width:18px;height:18px;fill:rgba(88,214,141,.25);stroke:#7ee0a5;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;}
+.lxd-xbtn[hidden]{display:none;}
+.lxd-xbtn:hover{border-color:#c9a24d;}
+.lxd-xbtn:focus-visible{outline:2px solid #e3c273;outline-offset:2px;}
+@media (pointer:coarse){ .lxd-xbtn{position:relative;} .lxd-xbtn::after{content:"";position:absolute;inset:-6px;} }
+.lxd-decodefs{position:absolute;width:0;height:0;overflow:hidden;}
+.lxd-deco-layer{position:absolute;inset:0;cursor:crosshair;touch-action:manipulation;}
+.lxd-deco-layer[hidden],.lxd-deco-top[hidden],.lxd-deco-tray[hidden],.lxd-deco-bub[hidden],.lxd-deco-rm[hidden],.lxd-deco-login[hidden],.lxd-deco-kinds[hidden]{display:none;}
+.lxd-decorating .lxd-ui,.lxd-decorating .lxd-top,.lxd-decorating .lxd-knock-label{opacity:0;pointer-events:none;}
+.lxd-decorating .lxd-push,.lxd-decorating .lxd-knock{pointer-events:none;}
+.lxd-decorating .lxd-shade{opacity:.55;}
+html:has(#luxCover.lxd-decorating) #luxToast{top:calc(var(--lxd-deco-h, 96px) + 10px);} /* (mentre si decora: i messaggi sotto la striscia in alto) */
+.lxd-deco-top{position:absolute;left:0;right:0;top:0;padding:calc(12px + var(--st)) calc(16px + var(--se)) 0 calc(16px + var(--sl));text-align:center;pointer-events:none;}
+.lxd-deco-tip{display:inline-block;margin:0;padding:9px 16px;max-width:520px;border-radius:14px;background:rgba(11,6,7,.8);border:1px solid rgba(201,162,77,.55);color:#f6ead0;font:600 16px/1.3 'Crimson Pro',Georgia,serif;}
+.lxd-deco-left{margin:7px 0 0;font:700 10.5px/1.3 'Space Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#e3c273;text-shadow:0 1px 3px #000,0 0 8px #000;}
+.lxd-deco-left:empty{display:none;}
+.lxd-deco-tray{position:absolute;left:50%;bottom:calc(12px + var(--sb));transform:translateX(-50%);width:min(560px,calc(100% - 24px));display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;
+  padding:10px 12px;border-radius:18px;background:rgba(11,6,7,.88);border:1px solid rgba(201,162,77,.55);box-shadow:0 12px 30px rgba(0,0,0,.55);}
+.lxd-deco-kinds{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:100%;}
+@media (max-width:560px){ .lxd-deco-kinds{display:grid;grid-template-columns:repeat(4,48px);justify-content:center;} } /* (sul telefono: due file da quattro) */
+.lxd-deco-k{width:48px;height:54px;margin:0;padding:4px 8px;border-radius:12px;border:1px solid rgba(201,162,77,.35);background:rgba(255,255,255,.04);}
+.lxd-deco-k svg{display:block;width:100%;height:100%;overflow:visible;}
+.lxd-deco-k[aria-pressed="true"]{border-color:#e3c273;background:rgba(227,194,115,.18);box-shadow:0 0 0 2px rgba(227,194,115,.35);}
+.lxd-deco-k:disabled{opacity:.35;cursor:not-allowed;}
+.lxd-deco-k:focus-visible,.lxd-deco-done:focus-visible,.lxd-deco-rm:focus-visible{outline:2px solid #e3c273;outline-offset:2px;}
+.lxd-deco-login{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;}
+.lxd-deco-done{min-height:44px;margin:0;padding:0 28px;border-radius:14px;border:1px solid #c9a24d;background:#6e1423;color:#f6ead0;font:600 17px/1 'Crimson Pro',Georgia,serif;}
+.lxd-deco-bub{position:absolute;display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:12px;background:#f6eed6;color:#2a1d12;box-shadow:0 8px 22px rgba(0,0,0,.5);font:600 15px/1.25 'Crimson Pro',Georgia,serif;}
+.lxd-deco-rm{flex:none;margin:0;padding:6px 12px;min-height:36px;border-radius:9px;border:0;background:#6e1423;color:#f6ead0;font:600 14px/1 'Crimson Pro',Georgia,serif;}
+
+/* ---- Natale nel sito: la ghirlanda in alto, la neve dietro le pagine ---- */
+#luxXmasTop{position:fixed;left:0;right:0;top:var(--sat,0px);height:22px;z-index:101;pointer-events:none;}
+#luxXmasTop i{position:absolute;inset:0;background-repeat:repeat-x;background-size:150px 22px;}
+#luxXmasTop .g{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22150%22 height=%2222%22 viewBox=%220 0 150 22%22%3E%3Cpath d=%22M0 3Q75 24 150 3%22 fill=%22none%22 stroke=%22%23123a22%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 3Q75 24 150 3%22 fill=%22none%22 stroke=%22%232c7343%22 stroke-width=%225%22 stroke-dasharray=%221.6 3.2%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 2Q75 23 150 2%22 fill=%22none%22 stroke=%22%233f9a5b%22 stroke-width=%222%22 stroke-dasharray=%221 4%22/%3E%3Ccircle cx=%2272%22 cy=%2214.2%22 r=%221.9%22 fill=%22%23d1121e%22/%3E%3Ccircle cx=%2276%22 cy=%2214.6%22 r=%221.7%22 fill=%22%23e42530%22/%3E%3Ccircle cx=%2274%22 cy=%2212.6%22 r=%221.6%22 fill=%22%23b30f19%22/%3E%3Cpath d=%22M0 0v4M150 0v4%22 stroke=%22%237a5a2a%22 stroke-width=%222%22/%3E%3C/svg%3E");}
+#luxXmasTop .l.a{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22150%22 height=%2222%22 viewBox=%220 0 150 22%22%3E%3Ccircle cx=%2225.0%22 cy=%2213.9%22 r=%224.4%22 fill=%22%23ff4d4d%22 opacity=%22.35%22/%3E%3Crect x=%2223.7%22 y=%229.9%22 width=%222.6%22 height=%222.4%22 fill=%22%232e2b24%22/%3E%3Cellipse cx=%2225.0%22 cy=%2213.7%22 rx=%222.2%22 ry=%223%22 fill=%22%23ff4d4d%22/%3E%3Ccircle cx=%2275.0%22 cy=%2218.6%22 r=%224.4%22 fill=%22%23ffd24d%22 opacity=%22.35%22/%3E%3Crect x=%2273.7%22 y=%2214.6%22 width=%222.6%22 height=%222.4%22 fill=%22%232e2b24%22/%3E%3Cellipse cx=%2275.0%22 cy=%2218.4%22 rx=%222.2%22 ry=%223%22 fill=%22%23ffd24d%22/%3E%3Ccircle cx=%22125.0%22 cy=%2213.9%22 r=%224.4%22 fill=%22%236ab7ff%22 opacity=%22.35%22/%3E%3Crect x=%22123.7%22 y=%229.9%22 width=%222.6%22 height=%222.4%22 fill=%22%232e2b24%22/%3E%3Cellipse cx=%22125.0%22 cy=%2213.7%22 rx=%222.2%22 ry=%223%22 fill=%22%236ab7ff%22/%3E%3C/svg%3E");}
+#luxXmasTop .l.b{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22150%22 height=%2222%22 viewBox=%220 0 150 22%22%3E%3Ccircle cx=%2250.0%22 cy=%2217.4%22 r=%224.4%22 fill=%22%2358d68d%22 opacity=%22.35%22/%3E%3Crect x=%2248.7%22 y=%2213.4%22 width=%222.6%22 height=%222.4%22 fill=%22%232e2b24%22/%3E%3Cellipse cx=%2250.0%22 cy=%2217.2%22 rx=%222.2%22 ry=%223%22 fill=%22%2358d68d%22/%3E%3Ccircle cx=%22100.0%22 cy=%2217.4%22 r=%224.4%22 fill=%22%23fff4dc%22 opacity=%22.35%22/%3E%3Crect x=%2298.7%22 y=%2213.4%22 width=%222.6%22 height=%222.4%22 fill=%22%232e2b24%22/%3E%3Cellipse cx=%22100.0%22 cy=%2217.2%22 rx=%222.2%22 ry=%223%22 fill=%22%23fff4dc%22/%3E%3C/svg%3E");animation-delay:-1.2s;}
+html.lux-cover-on #luxXmasTop{display:none;}
+#cosmicLayer .c-snow{opacity:.75;}
+body.theme-light #cosmicLayer .c-snow{opacity:.5;filter:invert(.55) sepia(.2);}
+@media (max-width:700px){ #luxXmasTop{height:18px;} #luxXmasTop i{background-size:120px 18px;} }
+.ig-hl-i[data-ig-hl="xmas"] .ig-hl-burst polygon{stroke:#d8263a;}
+.ig-hl-i[data-ig-hl="xmas"] .ig-hl-ico{background:#123a22;stroke:#f1d27a;fill:rgba(241,210,122,.16);}
+body.theme-light .ig-hl-i[data-ig-hl="xmas"] .ig-hl-ico{background:#eaf6ee;stroke:#1d6b3a;}
+
+/* poca memoria, rete lenta o meno movimento: niente pipistrelli né voli, la neve ferma, le lucine accese fisse */
+.lxc-lite .lxd-snowfall,.lxc-lite .lxd-bats{display:none;}
+.lxc-lite .lxd-dc,.lxc-lite .lxd-garland .gb,.lxc-lite .lxd-wreath .wl,.lxc-lite .lxd-cd.lit::after,.lxc-lite .lxd-ow-head,.lxc-lite .lxd-ow-eyes{animation:none;}
+@media (prefers-reduced-motion:reduce){
+  .lxd-snowfall,.lxd-bats{display:none;}
+  .lxd-dc,.lxd-dc.fresh,.lxd-garland .gb,.lxd-wreath .wl,.lxd-cd.lit::after,.lxd-ow-head,.lxd-ow-eyes,.lxd-shard,.lxd-crack.mend .lxd-shard,.lxd-cd.puff .lxd-cd-smoke,#luxXmasTop .l,#cosmicLayer .c-snow{animation:none;}
+  .lxd-shard{opacity:0;}
+}
+/* ============ v305: la Radio dal 2G al 5G ============ */
+/* a tutto schermo, sotto «In diretta»: «Versione leggera · 32 kbps» (la rete è lenta: suona la versione più leggera della
+   radio). Davanti, le tacche del segnale: due piene e la terza appena accennata. */
+.rd-np-q{display:flex;align-items:center;gap:6px;margin:6px 0 0;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--rd-gold,#c9a24d);}
+.rd-np-q::before{content:"";flex:none;width:10px;height:8px;background:currentColor;
+  -webkit-mask:linear-gradient(#000,#000) 0 100%/2px 3px no-repeat,linear-gradient(#000,#000) 4px 100%/2px 5px no-repeat,linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)) 8px 100%/2px 8px no-repeat;
+  mask:linear-gradient(#000,#000) 0 100%/2px 3px no-repeat,linear-gradient(#000,#000) 4px 100%/2px 5px no-repeat,linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)) 8px 100%/2px 8px no-repeat;}
+@media (max-width:720px){ .rd-np-q{font-size:12px;} }
 /* ============ v297: LA RADIO — le copertine delle canzoni negli elenchi, i titoli puliti, Notiziari e Relax ============
    Nell'elenco: la copertina della canzone al posto del logo (il logo piccolo nell'angolo, con un anello del colore dello
    sfondo), sotto il nome la canzone in chiaro e chi la canta più tenue. Le sezioni Notiziari (azzurro carta di giornale)
@@ -8363,3 +8536,39 @@ body.lx-page .lx-hero:active{transform:translate(2px,2px);box-shadow:3px 3px 0 v
   .rd-bbtn.is-tap::after,.rd-np-play.is-tap::after{animation:none;opacity:.8;}
   .rd-row,.rd-card .rd-logo,.lx-trow,.lx-card .lx-cvwrap,body.lx-page .lx-hero{transition:none;}
 }
+/* ============ v306: il nuovo ingresso (il castello disegnato dal vivo, il pannello di chi amministra) ============ */
+.lxd-cv{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.lxd-cv.f{pointer-events:none}
+.lxd-ajarlight{position:absolute;left:calc(var(--k) * 484px);top:calc(var(--k) * 1110px);width:calc(var(--k) * 32px);height:calc(var(--k) * 512px);background:linear-gradient(90deg,transparent,rgba(255,206,130,.85),transparent);opacity:0;transition:opacity .45s;pointer-events:none}
+.lxd.lxd-ajar .lxd-ajarlight{opacity:1}
+.lxd-ibtn{display:flex;align-items:center;justify-content:center;width:34px;height:34px;flex:none;margin:0;padding:0;border:1px solid rgba(201,162,77,.55);border-radius:50%;background:rgba(11,6,7,.6);color:#e3c273;cursor:pointer}
+.lxd-ibtn:hover{border-color:#c9a24d}
+.lxd-ibtn:focus-visible{outline:2px solid #e3c273;outline-offset:2px}
+@media (pointer:coarse){.lxd-ibtn{position:relative}.lxd-ibtn::after{content:"";position:absolute;inset:-6px}}
+.lxd-ibtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.lxd-ing{position:absolute;top:0;right:0;bottom:0;width:min(380px,100%);z-index:30;overflow-y:auto;box-sizing:border-box;padding:max(16px,env(safe-area-inset-top,0px)) max(18px,env(safe-area-inset-right,0px)) 24px 18px;background:rgba(16,12,16,.95);border-left:1px solid rgba(201,162,77,.35);color:#f3ead6;font-family:'Crimson Pro',Georgia,serif;text-align:left}
+.lxd-ing[hidden]{display:none}
+.lxd-ing h2{font:700 18px/1.2 Cinzel,serif;letter-spacing:.06em;color:#e3c273;margin:8px 0 4px}
+.lxd-ing h3{font:700 12px Cinzel,serif;letter-spacing:.14em;color:#e3cf9f;margin:16px 0 8px;text-transform:uppercase}
+.lxd-ing-who{display:inline-flex;align-items:center;gap:6px;font:400 11px Cinzel,serif;letter-spacing:.14em;color:#e3c273;border:1px solid rgba(201,162,77,.35);border-radius:999px;padding:4px 10px;text-transform:uppercase}
+.lxd-ing-who svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8}
+.lxd-ing-lead{color:#c9bda3;margin:8px 0 4px;font-size:16px;line-height:1.4}
+.lxd-ing-chips{display:flex;flex-wrap:wrap;gap:7px}
+.lxd-ing-chips button{min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid rgba(201,162,77,.3);background:#221c25;color:#f3ead6;font:400 16px 'Crimson Pro',Georgia,serif;cursor:pointer}
+.lxd-ing-chips button[aria-pressed="true"]{background:#3a2a1c;border-color:#d8b25f;color:#fff3d6}
+.lxd-ing-auto{color:#c9bda3;font-size:14px;margin:14px 0 0}
+.lxd-ing-row{display:flex;gap:10px;margin-top:16px}
+.lxd-ing-save{flex:1;min-height:46px;border-radius:10px;border:1px solid #c98a8a;background:#7b1d2b;color:#f6ead2;font:600 17px 'Crimson Pro',Georgia,serif;cursor:pointer}
+.lxd-ing-save:disabled{opacity:.6}
+.lxd-ing-cancel{min-height:46px;padding:0 16px;border-radius:10px;border:1px solid rgba(201,162,77,.45);background:transparent;color:#f3e3c0;font:400 16px 'Crimson Pro',Georgia,serif;cursor:pointer}
+.lxd-ing-x{position:absolute;right:max(12px,env(safe-area-inset-right,0px));top:max(12px,env(safe-area-inset-top,0px));width:40px;height:40px;border-radius:50%;border:1px solid rgba(201,162,77,.45);background:transparent;color:#e3c273;display:grid;place-items:center;cursor:pointer}
+.lxd-ing-x svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+.lxd-ing button:focus-visible{outline:2px solid #f0d48c;outline-offset:2px}
+@media (max-width:700px){.lxd-ing{top:auto;left:0;width:100%;max-height:80%;border-left:0;border-top:1px solid rgba(201,162,77,.35);border-radius:16px 16px 0 0}}
+/* v306: il cappello del gufo segue il tema (Natale: Babbo Natale; Capodanno: la festa; Halloween: la strega). A dicembre, con un
+   tema che non è delle feste d'inverno, le corone sulle ante, le decorazioni di chi legge e «Decora» si nascondono */
+.lxd-ow-party,.lxd-ow-witch{display:none}
+.lxd[class*="lxd-t-"] .lxd-ow-hat{display:none}
+.lxd.lxd-t-natale .lxd-ow-hat{display:inline}
+.lxd.lxd-t-capodanno .lxd-ow-party,.lxd.lxd-t-halloween .lxd-ow-witch{display:inline}
+.lxd.lxd-xoff .lxd-wreath,.lxd.lxd-xoff:not(.lxd-decorating) .lxd-decos,.lxd.lxd-xoff [data-lxc="decorate"]{display:none}

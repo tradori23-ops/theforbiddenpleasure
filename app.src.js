@@ -1520,6 +1520,38 @@ Object.assign(STR.bn, {"lxcover.sound": "দরজার শব্দ"});
 Object.assign(STR.ar, {"lxcover.sound": "أصوات البوابة"});
 Object.assign(STR.pnb, {"lxcover.sound": "دروازے دیاں آوازاں"});
 Object.assign(STR.ro, {"lxcover.sound": "Sunetele porții"});
+// v304: il castello che risponde e il Natale
+Object.assign(STR.it, {"lxcover.decorate": "Decora il castello", "xmas.pick": "Scegli una decorazione e tocca il castello: la vedrà chiunque.", "xmas.left": "Oggi puoi appenderne ancora {n}.", "xmas.limit": "Per oggi hai appeso le tue 3 decorazioni: domani potrai appenderne altre.", "xmas.login": "Accedi per appendere la tua decorazione: la vedrà chiunque.", "xmas.done": "Fatto", "xmas.saved": "Appesa! Ora la vede chiunque.", "xmas.err": "Non è stato possibile: riprova tra poco.", "xmas.notHere": "Qui no: scegli un punto del muro, non il portone, il cartello o lo stemma.", "xmas.by": "Appesa da {name}", "xmas.remove": "Togli", "xmas.removed": "Decorazione tolta.", "ig.hl.xmas": "Natale", "xmas.k.rossa": "Pallina rossa", "xmas.k.oro": "Pallina d’oro", "xmas.k.blu": "Pallina blu", "xmas.k.stella": "Stella", "xmas.k.fiocco": "Fiocco", "xmas.k.campana": "Campanella", "xmas.k.bastone": "Bastoncino di zucchero", "xmas.k.pupazzo": "Pupazzo di neve"});
+Object.assign(STR.en, {"lxcover.decorate": "Decorate the castle", "xmas.pick": "Pick a decoration and tap the castle: everyone will see it.", "xmas.left": "You can hang {n} more today.", "xmas.limit": "You’ve hung your 3 decorations for today: you can hang more tomorrow.", "xmas.login": "Sign in to hang your decoration: everyone will see it.", "xmas.done": "Done", "xmas.saved": "Hung! Now everyone can see it.", "xmas.err": "That didn’t work: try again in a moment.", "xmas.notHere": "Not here: pick a spot on the wall, not the door, the sign or the crest.", "xmas.by": "Hung by {name}", "xmas.remove": "Remove", "xmas.removed": "Decoration removed.", "ig.hl.xmas": "Christmas", "xmas.k.rossa": "Red bauble", "xmas.k.oro": "Gold bauble", "xmas.k.blu": "Blue bauble", "xmas.k.stella": "Star", "xmas.k.fiocco": "Bow", "xmas.k.campana": "Bell", "xmas.k.bastone": "Candy cane", "xmas.k.pupazzo": "Snowman"});
+Object.assign(STR.es, {"lxcover.decorate": "Decora el castillo", "xmas.pick": "Elige un adorno y toca el castillo: lo verá todo el mundo.", "xmas.left": "Hoy puedes colgar {n} más.", "xmas.limit": "Hoy ya colgaste tus 3 adornos: mañana podrás colgar más.", "xmas.login": "Accede para colgar tu adorno: lo verá todo el mundo.", "xmas.done": "Listo", "xmas.saved": "¡Colgado! Ahora lo ve todo el mundo.", "xmas.err": "No ha sido posible: inténtalo de nuevo en un momento.", "xmas.notHere": "Aquí no: elige un punto del muro, no el portón, el letrero ni el escudo.", "xmas.by": "Colgado por {name}", "xmas.remove": "Quitar", "xmas.removed": "Adorno quitado.", "ig.hl.xmas": "Navidad", "xmas.k.rossa": "Bola roja", "xmas.k.oro": "Bola dorada", "xmas.k.blu": "Bola azul", "xmas.k.stella": "Estrella", "xmas.k.fiocco": "Lazo", "xmas.k.campana": "Campanita", "xmas.k.bastone": "Bastón de caramelo", "xmas.k.pupazzo": "Muñeco de nieve"});
+Object.assign(STR.fr, {"lxcover.decorate": "Décorer le château", "xmas.pick": "Choisissez une décoration et touchez le château : tout le monde la verra.", "xmas.left": "Vous pouvez encore en accrocher {n} aujourd’hui.", "xmas.limit": "Vous avez accroché vos 3 décorations du jour : vous pourrez en accrocher d’autres demain.", "xmas.login": "Connectez-vous pour accrocher votre décoration : tout le monde la verra.", "xmas.done": "Terminé", "xmas.saved": "Accrochée ! Tout le monde la voit maintenant.", "xmas.err": "Ça n’a pas marché : réessayez dans un instant.", "xmas.notHere": "Pas ici : choisissez un endroit du mur, pas le portail, l’enseigne ni le blason.", "xmas.by": "Accrochée par {name}", "xmas.remove": "Retirer", "xmas.removed": "Décoration retirée.", "ig.hl.xmas": "Noël", "xmas.k.rossa": "Boule rouge", "xmas.k.oro": "Boule dorée", "xmas.k.blu": "Boule bleue", "xmas.k.stella": "Étoile", "xmas.k.fiocco": "Nœud", "xmas.k.campana": "Clochette", "xmas.k.bastone": "Sucre d’orge", "xmas.k.pupazzo": "Bonhomme de neige"});
+Object.assign(STR.de, {"lxcover.decorate": "Schmücke das Schloss", "xmas.pick": "Wähle eine Dekoration und tippe auf das Schloss: Alle werden sie sehen.", "xmas.left": "Heute kannst du noch {n} aufhängen.", "xmas.limit": "Du hast heute deine 3 Dekorationen aufgehängt: Morgen kannst du weitere aufhängen.", "xmas.login": "Melde dich an, um deine Dekoration aufzuhängen: Alle werden sie sehen.", "xmas.done": "Fertig", "xmas.saved": "Aufgehängt! Jetzt sehen sie alle.", "xmas.err": "Das hat nicht geklappt: Versuch es gleich noch einmal.", "xmas.notHere": "Nicht hier: Wähle eine Stelle an der Mauer, nicht das Tor, das Schild oder das Wappen.", "xmas.by": "Aufgehängt von {name}", "xmas.remove": "Entfernen", "xmas.removed": "Dekoration entfernt.", "ig.hl.xmas": "Weihnachten", "xmas.k.rossa": "Rote Kugel", "xmas.k.oro": "Goldene Kugel", "xmas.k.blu": "Blaue Kugel", "xmas.k.stella": "Stern", "xmas.k.fiocco": "Schleife", "xmas.k.campana": "Glöckchen", "xmas.k.bastone": "Zuckerstange", "xmas.k.pupazzo": "Schneemann"});
+Object.assign(STR.pt, {"lxcover.decorate": "Decore o castelo", "xmas.pick": "Escolha um enfeite e toque no castelo: qualquer pessoa vai ver.", "xmas.left": "Hoje você ainda pode pendurar {n}.", "xmas.limit": "Hoje você já pendurou seus 3 enfeites: amanhã poderá pendurar mais.", "xmas.login": "Entre para pendurar seu enfeite: qualquer pessoa vai ver.", "xmas.done": "Pronto", "xmas.saved": "Pendurado! Agora qualquer pessoa pode ver.", "xmas.err": "Não deu certo: tente de novo daqui a pouco.", "xmas.notHere": "Aqui não: escolha um ponto do muro, não o portão, a placa ou o brasão.", "xmas.by": "Pendurado por {name}", "xmas.remove": "Tirar", "xmas.removed": "Enfeite retirado.", "ig.hl.xmas": "Natal", "xmas.k.rossa": "Bola vermelha", "xmas.k.oro": "Bola dourada", "xmas.k.blu": "Bola azul", "xmas.k.stella": "Estrela", "xmas.k.fiocco": "Laço", "xmas.k.campana": "Sininho", "xmas.k.bastone": "Bengala doce", "xmas.k.pupazzo": "Boneco de neve"});
+Object.assign(STR.ru, {"lxcover.decorate": "Украсить замок", "xmas.pick": "Выберите украшение и коснитесь замка: его увидят все.", "xmas.left": "Сегодня можно повесить ещё {n}.", "xmas.limit": "Сегодня вы уже повесили 3 украшения: завтра можно будет повесить ещё.", "xmas.login": "Войдите, чтобы повесить украшение: его увидят все.", "xmas.done": "Готово", "xmas.saved": "Повешено! Теперь его видят все.", "xmas.err": "Не получилось: попробуйте ещё раз чуть позже.", "xmas.notHere": "Здесь нельзя: выберите место на стене, а не на воротах, вывеске или гербе.", "xmas.by": "Украшение от {name}", "xmas.remove": "Убрать", "xmas.removed": "Украшение убрано.", "ig.hl.xmas": "Рождество", "xmas.k.rossa": "Красный шар", "xmas.k.oro": "Золотой шар", "xmas.k.blu": "Синий шар", "xmas.k.stella": "Звезда", "xmas.k.fiocco": "Бант", "xmas.k.campana": "Колокольчик", "xmas.k.bastone": "Карамельная трость", "xmas.k.pupazzo": "Снеговик"});
+Object.assign(STR.zh, {"lxcover.decorate": "装饰城堡", "xmas.pick": "选一个装饰，再点一下城堡：所有人都能看到。", "xmas.left": "今天还可以挂 {n} 个。", "xmas.limit": "今天的 3 个装饰已经挂完了，明天可以再挂。", "xmas.login": "登录后挂上你的装饰：所有人都能看到。", "xmas.done": "完成", "xmas.saved": "挂好了！现在所有人都能看到。", "xmas.err": "没有成功，请稍后再试。", "xmas.notHere": "这里不行：请选墙上的位置，不要选大门、招牌或徽章。", "xmas.by": "{name} 挂的", "xmas.remove": "取下", "xmas.removed": "装饰已取下。", "ig.hl.xmas": "圣诞", "xmas.k.rossa": "红色彩球", "xmas.k.oro": "金色彩球", "xmas.k.blu": "蓝色彩球", "xmas.k.stella": "星星", "xmas.k.fiocco": "蝴蝶结", "xmas.k.campana": "小铃铛", "xmas.k.bastone": "拐杖糖", "xmas.k.pupazzo": "雪人"});
+Object.assign(STR.ja, {"lxcover.decorate": "お城を飾る", "xmas.pick": "飾りを選んでお城をタップ：みんなに見えます。", "xmas.left": "今日はあと {n} 個飾れます。", "xmas.limit": "今日の飾り3個はもう使いました。明日また飾れます。", "xmas.login": "ログインして飾りをつけましょう：みんなに見えます。", "xmas.done": "完了", "xmas.saved": "飾りました！みんなに見えています。", "xmas.err": "うまくいきませんでした。少ししてからもう一度お試しください。", "xmas.notHere": "ここは不可：扉・看板・紋章ではなく、壁を選んでください。", "xmas.by": "{name}さんの飾り", "xmas.remove": "外す", "xmas.removed": "飾りを外しました。", "ig.hl.xmas": "クリスマス", "xmas.k.rossa": "赤いオーナメント", "xmas.k.oro": "金のオーナメント", "xmas.k.blu": "青いオーナメント", "xmas.k.stella": "星", "xmas.k.fiocco": "リボン", "xmas.k.campana": "ベル", "xmas.k.bastone": "キャンディケイン", "xmas.k.pupazzo": "雪だるま"});
+Object.assign(STR.hi, {"lxcover.decorate": "किले को सजाएँ", "xmas.pick": "कोई सजावट चुनें और किले पर टैप करें: सब उसे देखेंगे।", "xmas.left": "आज आप {n} और लटका सकते हैं।", "xmas.limit": "आज की आपकी 3 सजावटें लग चुकी हैं: कल और लटका सकते हैं।", "xmas.login": "अपनी सजावट लटकाने के लिए लॉग इन करें: सब उसे देखेंगे।", "xmas.done": "हो गया", "xmas.saved": "लग गई! अब सब उसे देख सकते हैं।", "xmas.err": "नहीं हो पाया: थोड़ी देर में फिर कोशिश करें।", "xmas.notHere": "यहाँ नहीं: दीवार पर कोई जगह चुनें, दरवाज़ा, बोर्ड या चिह्न नहीं।", "xmas.by": "{name} की सजावट", "xmas.remove": "हटाएँ", "xmas.removed": "सजावट हटा दी गई।", "ig.hl.xmas": "क्रिसमस", "xmas.k.rossa": "लाल गेंद", "xmas.k.oro": "सुनहरी गेंद", "xmas.k.blu": "नीली गेंद", "xmas.k.stella": "तारा", "xmas.k.fiocco": "रिबन", "xmas.k.campana": "घंटी", "xmas.k.bastone": "कैंडी केन", "xmas.k.pupazzo": "स्नोमैन"});
+Object.assign(STR.bn, {"lxcover.decorate": "দুর্গ সাজান", "xmas.pick": "একটা সাজসজ্জা বেছে দুর্গে ট্যাপ করুন: সবাই দেখতে পাবে।", "xmas.left": "আজ আরও {n}টি ঝোলাতে পারবেন।", "xmas.limit": "আজকের ৩টি সাজসজ্জা ঝোলানো হয়ে গেছে: কাল আবার পারবেন।", "xmas.login": "আপনার সাজসজ্জা ঝোলাতে লগ ইন করুন: সবাই দেখতে পাবে।", "xmas.done": "হয়ে গেছে", "xmas.saved": "ঝোলানো হলো! এখন সবাই দেখছে।", "xmas.err": "হলো না: একটু পরে আবার চেষ্টা করুন।", "xmas.notHere": "এখানে না: দেয়ালে কোনো জায়গা বাছুন, দরজা, সাইনবোর্ড বা প্রতীক নয়।", "xmas.by": "{name}-এর সাজসজ্জা", "xmas.remove": "সরান", "xmas.removed": "সাজসজ্জা সরানো হয়েছে।", "ig.hl.xmas": "বড়দিন", "xmas.k.rossa": "লাল বল", "xmas.k.oro": "সোনালি বল", "xmas.k.blu": "নীল বল", "xmas.k.stella": "তারা", "xmas.k.fiocco": "ফিতে", "xmas.k.campana": "ঘণ্টি", "xmas.k.bastone": "ক্যান্ডি কেন", "xmas.k.pupazzo": "তুষারমানব"});
+Object.assign(STR.ar, {"lxcover.decorate": "زيّن القلعة", "xmas.pick": "اختر زينة ثم المس القلعة: سيراها الجميع.", "xmas.left": "يمكنك اليوم تعليق {n} أخرى.", "xmas.limit": "علّقت زيناتك الثلاث لهذا اليوم: يمكنك تعليق المزيد غدًا.", "xmas.login": "سجّل الدخول لتعليق زينتك: سيراها الجميع.", "xmas.done": "تم", "xmas.saved": "عُلّقت! الآن يراها الجميع.", "xmas.err": "لم ينجح ذلك: حاول مجددًا بعد قليل.", "xmas.notHere": "ليس هنا: اختر مكانًا على الجدار، لا البوابة ولا اللافتة ولا الشعار.", "xmas.by": "زينة من {name}", "xmas.remove": "إزالة", "xmas.removed": "أُزيلت الزينة.", "ig.hl.xmas": "عيد الميلاد", "xmas.k.rossa": "كرة حمراء", "xmas.k.oro": "كرة ذهبية", "xmas.k.blu": "كرة زرقاء", "xmas.k.stella": "نجمة", "xmas.k.fiocco": "شريطة", "xmas.k.campana": "جرس", "xmas.k.bastone": "عصا الحلوى", "xmas.k.pupazzo": "رجل الثلج"});
+Object.assign(STR.pnb, {"lxcover.decorate": "قلعے نوں سجاؤ", "xmas.pick": "کوئی سجاوٹ چنو تے قلعے تے ٹیپ کرو: سارے ویکھن گے۔", "xmas.left": "اج تسیں {n} ہور ٹنگ سکدے او۔", "xmas.limit": "اج دیاں تہاڈیاں 3 سجاوٹاں ٹنگیاں گئیاں نیں: کل ہور ٹنگ سکو گے۔", "xmas.login": "اپنی سجاوٹ ٹنگن لئی لاگ ان کرو: سارے ویکھن گے۔", "xmas.done": "ہو گیا", "xmas.saved": "ٹنگ دتی! ہن سارے ویکھ رہے نیں۔", "xmas.err": "نہیں ہو سکیا: تھوڑی دیر بعد فیر کوشش کرو۔", "xmas.notHere": "ایتھے نہیں: کندھ تے کوئی جگہ چنو، دروازہ، بورڈ یا نشان نہیں۔", "xmas.by": "{name} دی سجاوٹ", "xmas.remove": "ہٹاؤ", "xmas.removed": "سجاوٹ ہٹا دتی گئی۔", "ig.hl.xmas": "کرسمس", "xmas.k.rossa": "لال گیند", "xmas.k.oro": "سنہری گیند", "xmas.k.blu": "نیلی گیند", "xmas.k.stella": "تارا", "xmas.k.fiocco": "ربن", "xmas.k.campana": "گھنٹی", "xmas.k.bastone": "کینڈی کین", "xmas.k.pupazzo": "برف دا بندہ"});
+Object.assign(STR.ro, {"lxcover.decorate": "Decorează castelul", "xmas.pick": "Alege o decorațiune și atinge castelul: o va vedea toată lumea.", "xmas.left": "Azi mai poți agăța {n}.", "xmas.limit": "Ți-ai agățat cele 3 decorațiuni de azi: mâine poți agăța altele.", "xmas.login": "Conectează-te ca să-ți agăți decorațiunea: o va vedea toată lumea.", "xmas.done": "Gata", "xmas.saved": "Agățată! Acum o vede toată lumea.", "xmas.err": "Nu a mers: încearcă din nou peste puțin timp.", "xmas.notHere": "Aici nu: alege un loc pe zid, nu poarta, firma sau blazonul.", "xmas.by": "Agățată de {name}", "xmas.remove": "Scoate", "xmas.removed": "Decorațiune scoasă.", "ig.hl.xmas": "Crăciun", "xmas.k.rossa": "Glob roșu", "xmas.k.oro": "Glob auriu", "xmas.k.blu": "Glob albastru", "xmas.k.stella": "Stea", "xmas.k.fiocco": "Fundă", "xmas.k.campana": "Clopoțel", "xmas.k.bastone": "Baston de zahăr", "xmas.k.pupazzo": "Om de zăpadă"});
+// v305: la Radio dal 2G al 5G
+Object.assign(STR.it, {"radio.connectingSlow": "Rete lenta: mi collego…", "radio.offline": "Senza rete: riparte appena torna", "radio.qLight": "Versione leggera · {kbps} kbps", "radio.qLighter": "La rete è lenta: passo alla versione leggera di questa radio.", "radio.qNoLight": "Questa radio non ha una versione più leggera: con questa rete può fermarsi ogni tanto."});
+Object.assign(STR.en, {"radio.connectingSlow": "Slow network: connecting…", "radio.offline": "No network: it’ll resume as soon as it’s back", "radio.qLight": "Light version · {kbps} kbps", "radio.qLighter": "The network is slow: switching to this station’s light version.", "radio.qNoLight": "This station has no lighter version: on this network it may pause now and then."});
+Object.assign(STR.es, {"radio.connectingSlow": "Red lenta: conectando…", "radio.offline": "Sin conexión: vuelve a sonar en cuanto regrese", "radio.qLight": "Versión ligera · {kbps} kbps", "radio.qLighter": "La red va lenta: paso a la versión ligera de esta radio.", "radio.qNoLight": "Esta radio no tiene una versión más ligera: con esta red puede pararse de vez en cuando."});
+Object.assign(STR.fr, {"radio.connectingSlow": "Réseau lent : connexion…", "radio.offline": "Pas de réseau : elle reprend dès son retour", "radio.qLight": "Version légère · {kbps} kbps", "radio.qLighter": "Le réseau est lent : je passe à la version légère de cette radio.", "radio.qNoLight": "Cette radio n’a pas de version plus légère : avec ce réseau, elle peut s’arrêter de temps en temps."});
+Object.assign(STR.de, {"radio.connectingSlow": "Langsames Netz: verbinde…", "radio.offline": "Kein Netz: läuft weiter, sobald es zurück ist", "radio.qLight": "Leichte Version · {kbps} kbps", "radio.qLighter": "Das Netz ist langsam: Ich wechsle zur leichten Version dieses Senders.", "radio.qNoLight": "Dieser Sender hat keine leichtere Version: Mit diesem Netz kann er ab und zu stocken."});
+Object.assign(STR.pt, {"radio.connectingSlow": "Rede lenta: conectando…", "radio.offline": "Sem rede: volta a tocar assim que ela voltar", "radio.qLight": "Versão leve · {kbps} kbps", "radio.qLighter": "A rede está lenta: passo para a versão leve desta rádio.", "radio.qNoLight": "Esta rádio não tem uma versão mais leve: com esta rede, pode parar de vez em quando."});
+Object.assign(STR.ru, {"radio.connectingSlow": "Медленная сеть: подключение…", "radio.offline": "Нет сети: продолжит, как только она появится", "radio.qLight": "Лёгкая версия · {kbps} кбит/с", "radio.qLighter": "Сеть медленная: переключаюсь на лёгкую версию этой станции.", "radio.qNoLight": "У этой станции нет более лёгкой версии: при такой сети она может иногда прерываться."});
+Object.assign(STR.zh, {"radio.connectingSlow": "网络较慢：正在连接…", "radio.offline": "没有网络：恢复后会自动继续播放", "radio.qLight": "轻量版 · {kbps} kbps", "radio.qLighter": "网络较慢：正在切换到这个电台的轻量版。", "radio.qNoLight": "这个电台没有更轻量的版本：在当前网络下可能会偶尔中断。"});
+Object.assign(STR.ja, {"radio.connectingSlow": "回線が遅いため接続中…", "radio.offline": "ネットワークなし：戻りしだい再開します", "radio.qLight": "軽量版 · {kbps} kbps", "radio.qLighter": "回線が遅いので、この局の軽量版に切り替えます。", "radio.qNoLight": "この局にはこれ以上軽い版がありません。この回線では時々止まることがあります。"});
+Object.assign(STR.hi, {"radio.connectingSlow": "धीमा नेटवर्क: जुड़ रहे हैं…", "radio.offline": "नेटवर्क नहीं है: लौटते ही फिर चलेगा", "radio.qLight": "हल्का संस्करण · {kbps} kbps", "radio.qLighter": "नेटवर्क धीमा है: इस स्टेशन के हल्के संस्करण पर जा रहे हैं।", "radio.qNoLight": "इस स्टेशन का कोई और हल्का संस्करण नहीं है: इस नेटवर्क पर यह बीच-बीच में रुक सकता है।"});
+Object.assign(STR.bn, {"radio.connectingSlow": "ধীর নেটওয়ার্ক: সংযোগ হচ্ছে…", "radio.offline": "নেটওয়ার্ক নেই: ফিরলেই আবার চলবে", "radio.qLight": "হালকা সংস্করণ · {kbps} kbps", "radio.qLighter": "নেটওয়ার্ক ধীর: এই স্টেশনের হালকা সংস্করণে যাচ্ছি।", "radio.qNoLight": "এই স্টেশনের আর হালকা কোনো সংস্করণ নেই: এই নেটওয়ার্কে মাঝে মাঝে থেমে যেতে পারে।"});
+Object.assign(STR.ar, {"radio.connectingSlow": "الشبكة بطيئة: جارٍ الاتصال…", "radio.offline": "لا توجد شبكة: سيعود البث فور عودتها", "radio.qLight": "نسخة خفيفة · {kbps} kbps", "radio.qLighter": "الشبكة بطيئة: أنتقل إلى النسخة الخفيفة من هذه المحطة.", "radio.qNoLight": "لا توجد نسخة أخف لهذه المحطة: مع هذه الشبكة قد تتوقف من حين لآخر."});
+Object.assign(STR.pnb, {"radio.connectingSlow": "نیٹ ورک ہولی اے: جڑ رہے آں…", "radio.offline": "نیٹ ورک نہیں: واپس آندے ای فیر چلے گی", "radio.qLight": "ہلکا ورژن · {kbps} kbps", "radio.qLighter": "نیٹ ورک ہولی اے: ایس سٹیشن دے ہلکے ورژن تے جا رہے آں۔", "radio.qNoLight": "ایس سٹیشن دا کوئی ہور ہلکا ورژن نہیں: ایس نیٹ ورک تے ایہ کدی کدی رک سکدی اے۔"});
+Object.assign(STR.ro, {"radio.connectingSlow": "Rețea lentă: mă conectez…", "radio.offline": "Fără rețea: pornește din nou imediat ce revine", "radio.qLight": "Versiune ușoară · {kbps} kbps", "radio.qLighter": "Rețeaua e lentă: trec la versiunea ușoară a acestui post.", "radio.qNoLight": "Acest post nu are o versiune mai ușoară: cu rețeaua asta se poate opri din când în când."});
+// v306: il pannello dell'ingresso (chi amministra)
+Object.assign(STR.it, {"ing.btn": "L'ingresso del sito", "ing.who": "Solo per chi amministra", "ing.title": "L'ingresso del sito", "ing.lead": "Quello che scegli qui lo vede chiunque arrivi al portone. Con «Automatico» il castello segue da solo il calendario, il tempo vero e l'ora di chi visita.", "ing.close": "Chiudi", "ing.g.tema": "Tema", "ing.g.meteo": "Meteo", "ing.g.stagione": "Stagione", "ing.g.ora": "Ora del giorno", "ing.tema.auto": "Automatico", "ing.tema.nessuno": "Nessuno", "ing.tema.natale": "Natale", "ing.tema.capodanno": "Capodanno", "ing.tema.befana": "Befana", "ing.tema.sanvalentino": "San Valentino", "ing.tema.carnevale": "Carnevale", "ing.tema.pasqua": "Pasqua", "ing.tema.halloween": "Halloween", "ing.meteo.auto": "Automatico", "ing.meteo.sereno": "Sereno", "ing.meteo.nuvole": "Nuvole", "ing.meteo.pioggia": "Pioggia", "ing.meteo.temporale": "Temporale", "ing.meteo.neve": "Neve", "ing.meteo.vento": "Vento", "ing.meteo.nebbia": "Nebbia", "ing.stagione.auto": "Automatica", "ing.stagione.primavera": "Primavera", "ing.stagione.estate": "Estate", "ing.stagione.autunno": "Autunno", "ing.stagione.inverno": "Inverno", "ing.ora.auto": "Automatica", "ing.ora.alba": "Alba", "ing.ora.giorno": "Giorno", "ing.ora.tramonto": "Tramonto", "ing.ora.notte": "Notte", "ing.autoNow": "Adesso «Automatico» vuol dire: {x}.", "ing.save": "Salva per chi visita", "ing.cancel": "Annulla", "ing.saved": "Salvato: da adesso chiunque arrivi vede questo ingresso.", "ing.err": "Non si è salvato: riprova tra poco.", "ing.nosql": "Manca la tabella su Supabase: prima va eseguito il file ingresso_v306.sql."});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1816,9 +1848,7 @@ function luxDoorPortalSrc(k){
 }
 function luxDoorFiles(mode, k){
   // v303: il castello diroccato (il muro di pietra, la cima rotta, il muretto davanti, l'edera, l'erba; le finestre medievali)
-  var f = [luxDoorPortalSrc(k), 'gotico-anta.webp', 'gotico-anello.webp', 'gotico-rovina.webp', 'gotico-cresta.webp', 'gotico-edera.webp', 'gotico-erba.webp', 'gotico-sala.webp'];
-  f.push(mode === 'wide' ? 'gotico-finestra2.webp' : 'gotico-rotto.webp');
-  return f;
+  return ['gotico-anta.webp', 'gotico-anello.webp', 'gotico-sala.webp', 'ingresso-stemma.webp']; // (v306: il castello ora è disegnato dal vivo)
 }
 // telefoni con poca memoria, rete lenta o risparmio dati: la copertina resta più tranquilla
 function luxCoverLite(){
@@ -1917,19 +1947,22 @@ function luxDoorKnock(el){
    I suoni: registrazioni di porte, cardini e colpi su legno e ferro dei pacchetti «RPG Audio» e «Impact Sounds» di
    Kenney (kenney.nl, licenza CC0: pubblico dominio), rallentate e con l'eco di una sala (tools/v303/sound_gen2.py). */
 var LUX_DOOR_SOUNDS = { apre: 'gotico-apre.mp3', chiude: 'gotico-chiude.mp3', bussa: 'gotico-bussa.mp3', tonfo: 'gotico-tonfo.mp3' };
-var luxDoorSnd = { ctx: null, master: null, raw: {}, buf: {}, wait: {}, fetched: false };
+// v304: i suoni del castello che risponde (si scaricano al primo tocco: servono solo a chi gioca con candele, vetri, gufo, decorazioni)
+var LUX_DOOR_SOUNDS_MORE = { soffio: 'gotico-soffio.mp3', accendi: 'gotico-accendi.mp3', vetro: 'gotico-vetro.mp3', ripara: 'gotico-ripara.mp3', gufo: 'gotico-gufo.mp3', addobbo: 'gotico-addobbo.mp3' };
+var luxDoorSnd = { ctx: null, master: null, raw: {}, buf: {}, wait: {}, fetched: false, fetchedMore: false };
 function luxDoorSoundAvail(){
   if(!(window.AudioContext || window.webkitAudioContext) || window.LUX_NET === 'slow') return false;
   try { if(navigator.connection && navigator.connection.saveData) return false; } catch(e){}
   return true;
 }
 function luxDoorSoundOn(){ try { return localStorage.getItem('lux_door_sound') !== '0'; } catch(e){ return true; } }
-function luxDoorSoundFetch(){
-  if(luxDoorSnd.fetched || !luxDoorSoundAvail() || !luxDoorSoundOn()) return;
-  luxDoorSnd.fetched = true;
-  Object.keys(LUX_DOOR_SOUNDS).forEach(function(n){
+function luxDoorSoundFetch(more){
+  var flag = more ? 'fetchedMore' : 'fetched', map = more ? LUX_DOOR_SOUNDS_MORE : LUX_DOOR_SOUNDS; // (v304: i suoni del portone, o quelli in più)
+  if(luxDoorSnd[flag] || !luxDoorSoundAvail() || !luxDoorSoundOn()) return;
+  luxDoorSnd[flag] = true;
+  Object.keys(map).forEach(function(n){
     if(luxDoorSnd.raw[n]) return; // (già scaricato: per esempio, al secondo tentativo dopo un errore di rete)
-    var src = LUX_DOOR_SOUNDS[n], p;
+    var src = map[n], p;
     if(src.indexOf('data:') === 0){ // (nell'anteprima il suono è già dentro la pagina)
       p = new Promise(function(res){
         var b = atob(src.slice(src.indexOf(',') + 1)), a = new Uint8Array(b.length);
@@ -1937,7 +1970,7 @@ function luxDoorSoundFetch(){
         res(a.buffer);
       });
     } else p = fetch(src).then(function(r){ if(!r.ok) throw new Error('suono ' + r.status); return r.arrayBuffer(); });
-    p.then(function(ab){ if(ab && ab.byteLength){ luxDoorSnd.raw[n] = ab; luxDoorSoundDecode(n); } }).catch(function(){ luxDoorSnd.fetched = false; });
+    p.then(function(ab){ if(ab && ab.byteLength){ luxDoorSnd.raw[n] = ab; luxDoorSoundDecode(n); } }).catch(function(){ luxDoorSnd[flag] = false; });
   });
 }
 // il file diventa suono (una volta sola; chi lo aspetta viene chiamato appena è pronto)
@@ -1967,6 +2000,7 @@ function luxDoorSoundUnlock(){
     }
   } catch(e){ return; }
   luxDoorSoundFetch();
+  luxDoorSoundFetch(true); // v304
   Object.keys(S.raw).forEach(function(n){ luxDoorSoundDecode(n); });
 }
 // suona un file: volume (0–1), fra quanti secondi, da che punto del file; se non è pronto in tempo, niente
@@ -2013,6 +2047,7 @@ function luxDoorSoundStop(h, ms){
 }
 // l'altoparlante in alto: spegne e riaccende i suoni (acceso: un colpo piano, per sentire che c'è)
 function luxDoorSoundToggle(el){
+  setTimeout(luxIngSoundSync, 0); // v306: anche i suoni del castello (pioggia, vento, campane, tuoni)
   var on = !luxDoorSoundOn();
   try { localStorage.setItem('lux_door_sound', on ? '1' : '0'); } catch(e){}
   if(on){ luxDoorSoundUnlock(); luxDoorSound('tonfo', .3); }
@@ -2029,11 +2064,2629 @@ function luxDoorSoundSync(el){
   b.title = t('lxcover.sound');
 }
 
+/* ============ v304: il castello che risponde ============
+   Le candele: toccandole si spengono (un soffio) o si riaccendono (il fiammifero); trascinandole si spostano (non sul
+   portone, che si spinge). I vetri: toccando una finestra (schermi larghi) o una lanterna, il vetro si rompe e i pezzi
+   cadono; dopo tre secondi si ripara da solo: i pezzi risalgono al loro posto, con un luccichio. Il gufo sul cartello
+   LUX COMICS sbatte le palpebre e gira la testa; toccandolo bubola e vola via, poi torna; ogni tanto fa un giro da solo.
+   Nel cielo passano i pipistrelli. Chi ha chiesto meno movimento: niente voli, niente pipistrelli (le candele e i vetri
+   rispondono lo stesso). A Natale il gufo ha il cappello (vedi luxXmas…). */
+var LUX_GLASS = { // la forma del vetro della finestra (gotico-finestra2.webp, 432×1080): per le crepe
+  poly: '44,1025 44,420 45,391 49,363 56,335 65,308 77,282 90,257 107,233 125,211 145,191 167,173 191,157 216,143 241,157 265,173 287,191 307,211 325,233 342,257 355,282 367,308 376,335 383,363 387,391 388,420 388,1025'
+};
+var LUX_OWL = { x: 744, y: 458, w: 92, h: 110 }; // il gufo, seduto sul bordo del cartello (in unità del disegno)
+function luxOwlSvg(){
+  return '<svg class="lxd-owl-sit" viewBox="0 0 100 120" aria-hidden="true">' +
+    '<path d="M50 16C27 16 17 38 19 64C21 92 34 114 50 114C66 114 79 92 81 64C83 38 73 16 50 16Z" fill="#3b3029"/>' +
+    '<path d="M50 54C38 54 31 67 32 82C33 98 41 109 50 109C59 109 67 98 68 82C69 67 62 54 50 54Z" fill="#5d4c3e"/>' +
+    '<path d="M41 66l4 3 4-3M51 66l4 3 4-3M37 76l4 3 4-3M47 76l4 3 4-3M57 76l4 3 4-3M41 86l4 3 4-3M51 86l4 3 4-3M45 96l4 3 4-3" fill="none" stroke="#3b3029" stroke-width="1.6" stroke-linecap="round"/>' +
+    '<path d="M24 58C19 80 26 101 41 109M76 58C81 80 74 101 59 109" fill="none" stroke="#28201b" stroke-width="5" stroke-linecap="round"/>' +
+    '<g class="lxd-ow-head">' +
+      '<path d="M28 31L21 8L41 22ZM72 31L79 8L59 22Z" fill="#3b3029"/>' +
+      '<path d="M50 22C34 22 24 32 24 44C24 56 36 62 50 58C64 62 76 56 76 44C76 32 66 22 50 22Z" fill="#6b5948"/>' +
+      '<g class="lxd-ow-eyes"><circle cx="38" cy="42" r="10" fill="#f7c14a"/><circle cx="62" cy="42" r="10" fill="#f7c14a"/>' +
+        '<circle cx="38" cy="43" r="5" fill="#140d08"/><circle cx="62" cy="43" r="5" fill="#140d08"/><circle cx="35.6" cy="40" r="1.8" fill="#fff8e6"/><circle cx="59.6" cy="40" r="1.8" fill="#fff8e6"/></g>' +
+      '<path d="M27 33Q38 27 48 36M73 33Q62 27 52 36" fill="none" stroke="#28201b" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M46 49L54 49L50 59Z" fill="#d6a640"/>' +
+      '<g class="lxd-ow-hat"><path d="M29 27Q44 -3 83 4L75 31Z" fill="#b3141f"/><path d="M38 14Q50 4 70 6" fill="none" stroke="#d63a44" stroke-width="3" stroke-linecap="round" opacity=".7"/>' +
+        '<path d="M26 28Q50 17 77 31" fill="none" stroke="#f4efe4" stroke-width="7" stroke-linecap="round"/><circle cx="85" cy="5" r="6.5" fill="#f4efe4"/></g>' +
+      '<g class="lxd-ow-party"><path d="M37 27L57 2.5L66 26Z" fill="#7b3fa0"/><path d="M41.5 21.5L63.5 19.5M47 14.6L61.6 13.4M52.3 8.2L59.6 7.6" stroke="#f1c40f" stroke-width="2.6" stroke-linecap="round"/>' +
+        '<path d="M35 27.5Q51 22 68 26.5" fill="none" stroke="#f1c40f" stroke-width="3.4" stroke-linecap="round"/><circle cx="57" cy="4.6" r="4.6" fill="#f1c40f"/><path d="M57 4.6l-5-3M57 4.6l5-3.6M57 4.6l1 5.6" stroke="#e8459a" stroke-width="1.6" stroke-linecap="round"/></g>' +
+      '<g class="lxd-ow-witch"><path d="M20 30Q50 19 82 29Q60 33 50 33Q36 33 20 30Z" fill="#1d1622"/><path d="M36 27Q42 17 46 9Q50 1 62 3Q55 6 55 13Q57 21 64 27Z" fill="#231b2a"/>' +
+        '<path d="M37.5 25Q50 21.5 63.5 25" fill="none" stroke="#7d3fa8" stroke-width="3.6"/><rect x="47" y="21.6" width="6" height="5.4" rx="1" fill="none" stroke="#e0a83c" stroke-width="1.5"/></g>' +
+    '</g>' +
+    '<path d="M40 111v6M44 112v5M56 112v5M60 111v6" stroke="#c9a24d" stroke-width="2.6" stroke-linecap="round"/>' +
+  '</svg>' +
+  '<svg class="lxd-owl-fly" viewBox="0 0 160 100" aria-hidden="true">' +
+    '<g class="lxd-of-wl"><path d="M72 46C55 27 29 23 5 36C21 38 33 45 43 55C53 51 63 53 72 58Z" fill="#33291f"/><path d="M60 40C48 34 34 33 20 37" fill="none" stroke="#4a3d31" stroke-width="2"/></g>' +
+    '<g class="lxd-of-wr"><path d="M88 46C105 27 131 23 155 36C139 38 127 45 117 55C107 51 97 53 88 58Z" fill="#33291f"/><path d="M100 40C112 34 126 33 140 37" fill="none" stroke="#4a3d31" stroke-width="2"/></g>' +
+    '<ellipse cx="80" cy="54" rx="13" ry="20" fill="#3b3029"/><ellipse cx="80" cy="58" rx="8" ry="13" fill="#5d4c3e"/>' +
+    '<circle cx="80" cy="34" r="12" fill="#3b3029"/><circle cx="75" cy="33" r="3.4" fill="#f7c14a"/><circle cx="85" cy="33" r="3.4" fill="#f7c14a"/>' +
+    '<path d="M78 37L82 37L80 41Z" fill="#d6a640"/>' +
+    '<g class="lxd-ow-hat"><path d="M70 26Q79 10 95 15L90 28Z" fill="#b3141f"/><path d="M69 27Q80 22 91 28" fill="none" stroke="#f4efe4" stroke-width="4" stroke-linecap="round"/><circle cx="96" cy="15" r="3.6" fill="#f4efe4"/></g>' +
+  '</svg>';
+}
+function luxBatSvg(){
+  return '<svg viewBox="0 0 64 32" aria-hidden="true"><g class="lxd-bt-wl"><path d="M30 14C24 6 14 4 2 8C7 10 9 14 8 18C12 16 16 17 18 21C21 18 25 18 28 20Z"/></g>' +
+    '<g class="lxd-bt-wr"><path d="M34 14C40 6 50 4 62 8C57 10 55 14 56 18C52 16 48 17 46 21C43 18 39 18 36 20Z"/></g>' +
+    '<ellipse cx="32" cy="17" rx="4" ry="6"/><path d="M29 12L30 7L32 11L34 7L35 12Z"/></svg>';
+}
+// la scena: il portale in punti dello schermo (k, px, py li mette luxCoverPlaceSeal)
+function luxCastleGeo(el){
+  var s = el.style;
+  return { k: el._k || .4, px: parseFloat(s.getPropertyValue('--px')) || 0, py: parseFloat(s.getPropertyValue('--py')) || 0 };
+}
+function luxCastleCalm(el){ return luxCoverReduced() || el.classList.contains('lxc-lite'); }
+
+// ---- le candele ----
+function luxCandleToggle(cd){
+  var out = !cd.classList.contains('out');
+  cd.classList.toggle('out', out);
+  cd.classList.remove('puff', 'lit'); void cd.offsetWidth;
+  cd.classList.add(out ? 'puff' : 'lit');
+  luxDoorSound(out ? 'soffio' : 'accendi', out ? .6 : .5);
+}
+function luxCandleDrop(el, d, cancel){
+  var cd = d.cd;
+  cd.classList.remove('lxd-cd-drag');
+  if(!d.moved){ if(!cancel) luxCandleToggle(cd); return; }
+  var g = luxCastleGeo(el), cx = +cd.style.getPropertyValue('--cx'), cy = +cd.style.getPropertyValue('--cy');
+  // dentro lo schermo, con la fiamma che si vede; non sul portone (lì si spinge)
+  cx = Math.max((14 - g.px) / g.k, Math.min((window.innerWidth - 14 - g.px) / g.k, cx));
+  cy = Math.max((64 - g.py) / g.k, Math.min((window.innerHeight - 40 - g.py) / g.k, cy));
+  if(cx > 285 && cx < 715 && cy > 820 && cy < 1640) cx = cx < 500 ? 285 : 715;
+  cd.style.setProperty('--cx', cx.toFixed(0)); cd.style.setProperty('--cy', cy.toFixed(0));
+}
+
+// ---- i vetri: si rompono e si riparano ----
+function luxGlassCracks(lx, ly, rnd){
+  // le crepe: raggi spezzati dal punto colpito, e due giri che li uniscono
+  var rays = [], lines = '', holes = '', n = 9, i, j;
+  for(i = 0; i < n; i++){
+    var a = (i / n) * Math.PI * 2 + rnd() * .5, x = lx, y = ly, pts = [[x, y]], len = 70 + rnd() * 240;
+    for(j = 0; j < 6; j++){
+      a += (rnd() - .5) * .5;
+      x += Math.cos(a) * len / 6; y += Math.sin(a) * len / 6;
+      pts.push([x, y]);
+    }
+    rays.push(pts);
+    lines += '<polyline points="' + pts.map(function(p){ return p[0].toFixed(0) + ',' + p[1].toFixed(0); }).join(' ') + '"/>';
+  }
+  [1, 3].forEach(function(step){
+    var ring = rays.map(function(r){ return r[Math.min(r.length - 1, step)]; });
+    lines += '<polyline points="' + ring.concat([ring[0]]).map(function(p){ return p[0].toFixed(0) + ',' + p[1].toFixed(0); }).join(' ') + '"/>';
+  });
+  // i buchi: fra due raggi vicini, dove i pezzi sono caduti
+  for(i = 0; i < n; i += 3){
+    var r1 = rays[i], r2 = rays[(i + 1) % n];
+    holes += '<polygon points="' + [r1[0], r1[2], r2[2]].map(function(p){ return p[0].toFixed(0) + ',' + p[1].toFixed(0); }).join(' ') + '"/>';
+  }
+  return { lines: lines, holes: holes };
+}
+function luxGlassBreak(el, kind, side, ev){
+  el._broken = el._broken || {};
+  var key = kind + side;
+  if(el._broken[key] || el._opening) return;
+  el._broken[key] = true;
+  var seed = Date.now() % 9973, rnd = function(){ seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+  var box = document.createElement('div');
+  box.className = 'lxd-crack ' + kind + ' ' + side;
+  var lx, ly, vb, clip, W, H;
+  if(kind === 'win'){
+    var img = el.querySelector('.lxd-win.' + side), r = img.getBoundingClientRect();
+    W = 432; H = 1080;
+    lx = Math.max(70, Math.min(362, (ev.clientX - r.left) / r.width * W)); ly = Math.max(230, Math.min(990, (ev.clientY - r.top) / r.height * H));
+    vb = '0 0 432 1080'; clip = LUX_GLASS.poly;
+  } else {
+    W = 60; H = 80; lx = 30 + (Math.random() - .5) * 14; ly = 42 + (Math.random() - .5) * 18;
+    vb = '0 0 60 80'; clip = '4,6 56,6 56,76 4,76';
+  }
+  var cr = kind === 'win' ? luxGlassCracks(lx, ly, rnd) : (function(){
+    var l = '', a0 = rnd() * 6.28;
+    for(var i = 0; i < 6; i++){ var a = a0 + i * 1.05, x2 = lx + Math.cos(a) * (14 + rnd() * 22), y2 = ly + Math.sin(a) * (16 + rnd() * 26); l += '<polyline points="' + lx.toFixed(0) + ',' + ly.toFixed(0) + ' ' + x2.toFixed(0) + ',' + y2.toFixed(0) + '"/>'; }
+    return { lines: l, holes: '<polygon points="' + [lx, ly, lx + 9, ly + 14, lx - 7, ly + 12].map(function(v){ return v.toFixed(0); }).join(',') + '"/>' };
+  })();
+  var id = 'lxdg' + key + seed;
+  var shards = '';
+  var nsh = kind === 'win' ? 12 : 6;
+  for(var i = 0; i < nsh; i++){
+    var sx = lx + (rnd() - .5) * (kind === 'win' ? 90 : 18), sy = ly + (rnd() - .5) * (kind === 'win' ? 90 : 18);
+    var p = [[rnd() * 40, rnd() * 15], [60 + rnd() * 40, rnd() * 40], [rnd() * 70, 60 + rnd() * 40]].map(function(q){ return q[0].toFixed(0) + '% ' + q[1].toFixed(0) + '%'; }).join(',');
+    var tint = rnd() < .14 ? ' red' : (rnd() < .12 ? ' blue' : '');
+    shards += '<i class="lxd-shard' + tint + '" style="left:' + (sx / W * 100).toFixed(1) + '%;top:' + (sy / H * 100).toFixed(1) + '%;--sw:' + (kind === 'win' ? 22 + rnd() * 26 : 7 + rnd() * 7).toFixed(0) +
+      ';--dx:' + ((rnd() - .5) * (kind === 'win' ? 160 : 50)).toFixed(0) + ';--dy:' + ((kind === 'win' ? 420 : 160) + rnd() * (kind === 'win' ? 420 : 120)).toFixed(0) + ';--rot:' + ((rnd() - .5) * 900).toFixed(0) +
+      'deg;--t:' + (1.0 + rnd() * .6).toFixed(2) + 's;clip-path:polygon(' + p + ')"></i>';
+  }
+  box.innerHTML = '<svg viewBox="' + vb + '" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="' + id + '"><polygon points="' + clip + '"/></clipPath></defs>' +
+    '<g clip-path="url(#' + id + ')"><g class="lxd-holes">' + cr.holes + '</g><g class="lxd-lines-dk">' + cr.lines + '</g><g class="lxd-lines">' + cr.lines + '</g></g>' +
+    '<circle class="lxd-mendflash" cx="' + lx.toFixed(0) + '" cy="' + ly.toFixed(0) + '" r="' + (kind === 'win' ? 60 : 16) + '"/></svg>' + shards;
+  el.querySelector('.lxd-scene').insertBefore(box, el.querySelector('.lxd-shade'));
+  var glow = kind === 'win' ? el.querySelector('.lxd-winglow.' + side) : el.querySelector('.lxd-lamp.' + side);
+  if(glow) glow.classList.add('lxd-dark');
+  luxDoorSound('vetro', kind === 'win' ? .75 : .45);
+  try { if(navigator.vibrate) navigator.vibrate(18); } catch(e){}
+  box._t1 = setTimeout(function(){ // tre secondi dopo: si ripara da solo
+    if(!box.parentNode) return;
+    box.classList.add('mend');
+    luxDoorSound('ripara', kind === 'win' ? .55 : .4);
+    if(glow) glow.classList.remove('lxd-dark');
+    box._t2 = setTimeout(function(){ if(box.parentNode) box.parentNode.removeChild(box); el._broken[key] = false; }, 1400);
+  }, 3200);
+}
+
+// ---- il gufo e i pipistrelli ----
+function luxOwlFly(el, spoken){
+  var owl = el.querySelector('.lxd-owl');
+  if(!owl || owl._flying || el._opening) return;
+  if(spoken) luxDoorSound('gufo', .7);
+  if(luxCastleCalm(el) || !owl.animate){ owl.classList.remove('lxd-ow-hoot'); void owl.offsetWidth; owl.classList.add('lxd-ow-hoot'); return; } // (meno movimento: bubola e basta)
+  owl._flying = true;
+  var r = owl.getBoundingClientRect(), W = window.innerWidth;
+  var toRight = r.left + r.width / 2 < W / 2, dx = toRight ? W - r.left + 60 : -r.right - 60, up = -(r.top + r.height + 40);
+  // via: un arco che sale, con un po' d'onda; ritorno: dall'altra parte, giù fino al cartello
+  var outP = function(t){ return 'translate(' + (dx * t).toFixed(1) + 'px,' + (up * Math.pow(t, .8) * .9 - Math.sin(t * Math.PI) * 30 + Math.sin(t * Math.PI * 3) * 8).toFixed(1) + 'px)'; };
+  var inP = function(t){ var u = 1 - t; return 'translate(' + (-dx * u).toFixed(1) + 'px,' + (up * Math.pow(u, .8) * .9 - Math.sin(t * Math.PI) * 24).toFixed(1) + 'px)'; };
+  var kf = [], back = [], i;
+  for(i = 0; i <= 10; i++){ kf.push({ transform: outP(i / 10) }); back.push({ transform: inP(i / 10) }); }
+  back.push({ transform: 'translate(0px,-6px)' }, { transform: 'translate(0px,0px)' });
+  owl.classList.add('flying');
+  var a = owl.animate(kf, { duration: 2300, easing: 'cubic-bezier(.3,.1,.6,1)', fill: 'forwards' });
+  a.onfinish = function(){
+    if(el !== luxCoverEl){ owl._flying = false; return; }
+    owl.style.opacity = '0';
+    el._owlT = setTimeout(function(){
+      if(el !== luxCoverEl || !owl.isConnected){ owl._flying = false; return; }
+      owl.style.opacity = '';
+      var b = owl.animate(back, { duration: 2600, easing: 'cubic-bezier(.2,.6,.4,1)', fill: 'forwards' });
+      b.onfinish = function(){ owl.classList.remove('flying'); owl._flying = false; try { a.cancel(); b.cancel(); } catch(e){} };
+    }, 4200 + Math.random() * 3000);
+  };
+}
+function luxOwlLater(el){
+  clearTimeout(el._owlAuto);
+  if(luxCastleCalm(el)) return;
+  el._owlAuto = setTimeout(function(){
+    if(el !== luxCoverEl) return;
+    if(!el._opening && !el._deco && document.visibilityState !== 'hidden') luxOwlFly(el, false);
+    luxOwlLater(el);
+  }, 38000 + Math.random() * 30000);
+}
+function luxBatsLater(el){
+  clearTimeout(el._batT);
+  if(luxCastleCalm(el)) return;
+  el._batT = setTimeout(function(){
+    if(el !== luxCoverEl) return;
+    if(!el._opening && document.visibilityState !== 'hidden') luxBatsFly(el);
+    luxBatsLater(el);
+  }, 9000 + Math.random() * 9000);
+}
+function luxBatsFly(el){
+  var box = el.querySelector('.lxd-bats');
+  if(!box || !box.animate) return;
+  var g = luxCastleGeo(el), W = window.innerWidth, skyB = Math.max(80, Math.min(window.innerHeight * .4, g.py + g.k * 330)); // (sopra i merli: davanti al muro scuro non si vedrebbero)
+  var ltr = Math.random() < .5, n = 2 + Math.floor(Math.random() * 3), y0 = 18 + Math.random() * Math.max(16, skyB - 95);
+  for(var i = 0; i < n; i++){
+    var b = document.createElement('i');
+    b.className = 'lxd-bat';
+    var s = (.7 + Math.random() * .5) * Math.max(.7, Math.min(1.3, g.k / .4));
+    b.style.cssText = 'top:' + (y0 + (Math.random() - .5) * 50).toFixed(0) + 'px;width:' + (44 * s).toFixed(0) + 'px;--bw:' + (1.6 + Math.random() * 1.2).toFixed(2) + 's;--bf:' + (.15 + Math.random() * .06).toFixed(2) + 's';
+    b.innerHTML = '<i class="lxd-bat-b">' + luxBatSvg() + '</i>';
+    box.appendChild(b);
+    var from = ltr ? -80 : W + 40, to = ltr ? W + 60 : -100, dur = 5200 + Math.random() * 2600;
+    var a = b.animate([{ transform: 'translateX(' + from + 'px)' }, { transform: 'translateX(' + to + 'px)' }], { duration: dur, delay: i * (180 + Math.random() * 260), easing: 'linear', fill: 'both' });
+    a.onfinish = (function(x){ return function(){ if(x.parentNode) x.parentNode.removeChild(x); }; })(b);
+  }
+}
+
+// ---- tutto quello che si tocca nella scena ----
+function luxCastleWire(el){
+  var scene = el.querySelector('.lxd-scene'), drag = null;
+  scene.addEventListener('pointerdown', function(e){
+    if(el._opening || el.classList.contains('lxc-anim') || el._deco || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    var hit = e.target.closest ? e.target.closest('.lxd-cd-hit, .lxd-win, .lxd-lamphit, .lxd-owl') : null;
+    if(!hit) return;
+    if(hit.classList.contains('lxd-cd-hit')){
+      var cd = hit.parentNode;
+      e.preventDefault();
+      try { hit.setPointerCapture(e.pointerId); } catch(err){}
+      drag = { cd: cd, id: e.pointerId, x0: e.clientX, y0: e.clientY, cx: +cd.style.getPropertyValue('--cx'), cy: +cd.style.getPropertyValue('--cy'), moved: false };
+      return;
+    }
+    hit._down = { x: e.clientX, y: e.clientY, t: performance.now() };
+  });
+  scene.addEventListener('pointermove', function(e){
+    if(!drag || e.pointerId !== drag.id) return;
+    var dx = e.clientX - drag.x0, dy = e.clientY - drag.y0;
+    if(!drag.moved && Math.abs(dx) + Math.abs(dy) < 7) return;
+    if(!drag.moved){ drag.moved = true; drag.cd.classList.add('lxd-cd-drag'); }
+    var k = el._k || .4;
+    drag.cd.style.setProperty('--cx', (drag.cx + dx / k).toFixed(0));
+    drag.cd.style.setProperty('--cy', (drag.cy + dy / k).toFixed(0));
+  });
+  scene.addEventListener('pointerup', function(e){
+    if(drag && e.pointerId === drag.id){ luxCandleDrop(el, drag, false); drag = null; return; }
+    var hit = e.target.closest ? e.target.closest('.lxd-win, .lxd-lamphit, .lxd-owl') : null;
+    if(!hit || !hit._down || el._opening || el._deco) return;
+    var d = hit._down; hit._down = null;
+    if(Math.abs(e.clientX - d.x) + Math.abs(e.clientY - d.y) > 12) return; // (era uno strisciare, non un tocco)
+    if(hit.classList.contains('lxd-owl')){ luxOwlFly(el, true); return; }
+    var side = hit.classList.contains('l') ? 'l' : 'r';
+    luxGlassBreak(el, hit.classList.contains('lxd-win') ? 'win' : 'lamp', side, e);
+  });
+  scene.addEventListener('pointercancel', function(e){ if(drag && e.pointerId === drag.id){ luxCandleDrop(el, drag, true); drag = null; } });
+  luxOwlLater(el);
+  luxBatsLater(el);
+}
+
+/* ============ v304: Natale (dal 1° dicembre al 6 gennaio) ============
+   Sul castello: la neve sui merli e per terra, la neve che cade, la ghirlanda con le lucine sull'arco del portale, le
+   corone sulle ante, le palline sull'edera, il cappello al gufo. E le decorazioni di chi legge: «Decora il castello»
+   (l'alberello in alto, accanto all'altoparlante; o il cerchio «Natale» nella Home): si sceglie una decorazione e si
+   tocca il castello. Chi ha un account ne appende fino a 3 al giorno e le vedono tutti (tabella lux_decor su Supabase:
+   la legge chiunque, la scrive chi ha un account; ognuno toglie le sue, chi amministra qualsiasi). Non si appende sul
+   portone (si apre), sul cartello e sullo stemma. Nel sito: la ghirlanda in alto e la neve che cade.
+   Con ?natale=1 o ?natale=0 nell'indirizzo si prova anche fuori stagione; con ?decora=1 si apre subito il castello da decorare. */
+function luxXmasOn(){
+  try { var m = /[?&]natale=([01])/.exec(window.location.search || ''); if(m) return m[1] === '1'; } catch(e){}
+  var d = new Date();
+  return d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() <= 6);
+}
+var LUX_DECO_KINDS = ['rossa', 'oro', 'blu', 'stella', 'fiocco', 'campana', 'bastone', 'pupazzo'];
+var LUX_DECO_NO = [[285, 835, 715, 1635], [130, 550, 870, 700], [300, 140, 700, 545]]; // il portone, il cartello, il rosone (x0, y0, x1, y1) (v306: il rosone al posto dello stemma)
+var LUX_DECO_SEL = 'id,kind,x,y,user_id,created_at,profiles(display_name)';
+var LXDECO = { items: [], key: '', at: 0, off: false, busy: null, kind: 'rossa', timer: 0, pending: false, fromSite: false, bubT: 0 };
+function luxDecoForbidden(x, y){
+  return LUX_DECO_NO.some(function(r){ return x >= r[0] && x <= r[2] && y >= r[1] && y <= r[3]; });
+}
+// i disegni delle decorazioni (simboli SVG: si appendono dal gancio in alto, a metà)
+function luxDecoDefs(){
+  var hook = function(y){ return '<path d="M20 0V' + y + '" stroke="#c9a24d" stroke-width="1.3"/>'; };
+  var ball = function(g){ return hook(9) + '<rect x="15" y="8" width="10" height="6" rx="1.5" fill="url(#lxdg-cap)"/><circle cx="20" cy="31" r="15" fill="url(#' + g + ')"/>' +
+    '<path d="M6 29q14 7 28 0" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="2"/><ellipse cx="14" cy="24" rx="3.6" ry="6" fill="#fff" opacity=".42" transform="rotate(-28 14 24)"/>'; };
+  return '<svg class="lxd-decodefs" width="0" height="0" aria-hidden="true" focusable="false"><defs>' +
+    '<radialGradient id="lxdg-r" cx=".35" cy=".32" r=".75"><stop offset="0" stop-color="#ff8f8f"/><stop offset=".45" stop-color="#c8161f"/><stop offset="1" stop-color="#5c0710"/></radialGradient>' +
+    '<radialGradient id="lxdg-o" cx=".35" cy=".32" r=".75"><stop offset="0" stop-color="#fff3c2"/><stop offset=".45" stop-color="#e0b040"/><stop offset="1" stop-color="#7a5410"/></radialGradient>' +
+    '<radialGradient id="lxdg-b" cx=".35" cy=".32" r=".75"><stop offset="0" stop-color="#bfe0ff"/><stop offset=".45" stop-color="#2d63c8"/><stop offset="1" stop-color="#0f2459"/></radialGradient>' +
+    '<linearGradient id="lxdg-cap" x1="0" x2="1"><stop offset="0" stop-color="#8a6416"/><stop offset=".5" stop-color="#f1d27a"/><stop offset="1" stop-color="#8a6416"/></linearGradient>' +
+    '<symbol id="lxdk-rossa" viewBox="0 0 40 52">' + ball('lxdg-r') + '</symbol>' +
+    '<symbol id="lxdk-oro" viewBox="0 0 40 52">' + ball('lxdg-o') + '</symbol>' +
+    '<symbol id="lxdk-blu" viewBox="0 0 40 52">' + ball('lxdg-b') + '</symbol>' +
+    '<symbol id="lxdk-stella" viewBox="0 0 40 52">' + hook(12) + '<path d="M20 12L24.7 24.5L38 25L27.6 33.3L31.2 46L20 38.6L8.8 46L12.4 33.3L2 25L15.3 24.5Z" fill="url(#lxdg-o)" stroke="#8a6416" stroke-width="1.1" stroke-linejoin="round"/></symbol>' +
+    '<symbol id="lxdk-fiocco" viewBox="0 0 40 52">' + hook(19) + '<path d="M18 25L11 45L15.5 42L18.5 47ZM22 25L29 45L24.5 42L21.5 47Z" fill="#a50f18"/>' +
+      '<path d="M20 22C12 11 2 13 4 22C5 31 13 29 20 24ZM20 22C28 11 38 13 36 22C35 31 27 29 20 24Z" fill="#d11a24" stroke="#7a0c14" stroke-width="1"/><circle cx="20" cy="23" r="3.8" fill="#a50f18"/></symbol>' +
+    '<symbol id="lxdk-campana" viewBox="0 0 40 52">' + hook(8) + '<path d="M13 12Q20 5 27 12" fill="none" stroke="#d11a24" stroke-width="3.2" stroke-linecap="round"/>' +
+      '<path d="M20 11C11 11 9 21 9 30C9 36 6 39 4 41H36C34 39 31 36 31 30C31 21 29 11 20 11Z" fill="url(#lxdg-o)" stroke="#8a6416" stroke-width="1.1"/><circle cx="20" cy="44" r="3.4" fill="#a67c1d"/></symbol>' +
+    '<symbol id="lxdk-bastone" viewBox="0 0 40 52">' + hook(10) + '<path d="M24 49V20a6.5 6.5 0 0 0-13 0" fill="none" stroke="#fbfaf7" stroke-width="6.5" stroke-linecap="round"/>' +
+      '<path d="M24 49V20a6.5 6.5 0 0 0-13 0" fill="none" stroke="#d1121e" stroke-width="6.5" stroke-dasharray="3.5 4.5" stroke-linecap="butt"/></symbol>' +
+    '<symbol id="lxdk-pupazzo" viewBox="0 0 40 52"><path d="M20 -1V3" stroke="#c9a24d" stroke-width="1.3"/><rect x="15" y="2" width="10" height="8" rx="1" fill="#1d1c24"/><rect x="12" y="9" width="16" height="3" rx="1" fill="#1d1c24"/>' +
+      '<circle cx="20" cy="39" r="11" fill="#f6f8fc" stroke="#c9d3e2" stroke-width="1"/><circle cx="20" cy="21" r="8.5" fill="#f6f8fc" stroke="#c9d3e2" stroke-width="1"/>' +
+      '<circle cx="17" cy="19.5" r="1.2" fill="#1d1c24"/><circle cx="23" cy="19.5" r="1.2" fill="#1d1c24"/><path d="M20 22L27 23.6L20 24.8Z" fill="#f08a24"/>' +
+      '<path d="M12 28Q20 32 28 28L28 31Q20 35 12 31Z" fill="#d11a24"/><path d="M24 31L26 38L23 37Z" fill="#d11a24"/><circle cx="20" cy="37" r="1.2" fill="#1d1c24"/><circle cx="20" cy="42" r="1.2" fill="#1d1c24"/></symbol>' +
+  '</defs></svg>';
+}
+// la corona sulle ante (si apre con loro)
+function luxWreathSvg(){
+  var berries = '', lights = '', i;
+  [30, 150, 210, 330, 90].forEach(function(a){
+    var r = a * Math.PI / 180, x = 50 + Math.cos(r) * 32, y = 48 + Math.sin(r) * 32;
+    berries += '<circle cx="' + (x - 2.4).toFixed(1) + '" cy="' + y.toFixed(1) + '" r="2.7" fill="#d1121e"/><circle cx="' + (x + 2.4).toFixed(1) + '" cy="' + (y + 1).toFixed(1) + '" r="2.5" fill="#b30f19"/><circle cx="' + x.toFixed(1) + '" cy="' + (y - 2.6).toFixed(1) + '" r="2.4" fill="#e42530"/>';
+  });
+  for(i = 0; i < 10; i++){
+    var a = i / 10 * Math.PI * 2 + .3, x = 50 + Math.cos(a) * 32, y = 48 + Math.sin(a) * 32;
+    lights += '<circle class="wl b' + (i % 2) + '" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="1.9" fill="' + (i % 3 ? '#ffe08a' : '#fff6dc') + '"/>';
+  }
+  return '<svg class="lxd-wreath" viewBox="0 0 100 100" aria-hidden="true">' +
+    '<circle cx="50" cy="48" r="32" fill="none" stroke="#163a22" stroke-width="20"/>' +
+    '<circle cx="50" cy="48" r="32" fill="none" stroke="#2a6e40" stroke-width="13" stroke-dasharray="2.4 5" stroke-linecap="round"/>' +
+    '<circle cx="50" cy="48" r="39" fill="none" stroke="#245f37" stroke-width="6" stroke-dasharray="1.4 6" stroke-linecap="round"/>' +
+    '<circle cx="50" cy="48" r="25" fill="none" stroke="#245f37" stroke-width="5" stroke-dasharray="1.4 5" stroke-linecap="round"/>' +
+    berries + lights +
+    '<path d="M47 80L39 97L44 94L47 99ZM53 80L61 97L56 94L53 99Z" fill="#a50f18"/>' +
+    '<path d="M50 79C42 70 31 72 33 80C35 89 44 86 50 82ZM50 79C58 70 69 72 67 80C65 89 56 86 50 82Z" fill="#d11a24" stroke="#7a0c14" stroke-width="1"/><circle cx="50" cy="80.5" r="3.6" fill="#a50f18"/>' +
+  '</svg>';
+}
+// la ghirlanda sull'arco del portale, con le lucine (sopra il portale, in unità del disegno)
+function luxGarlandSvg(){
+  var P = 'M193 1150A455 455 0 0 1 500 720A455 455 0 0 1 807 1150'; // (a metà dei conci dell'arco, sotto il cartello)
+  var L = [[194,1122],[201,1066],[215,1011],[235,959],[262,909],[295,863],[333,822],[376,785],[423,755],[474,730],[526,730],[577,755],[624,785],[667,822],[705,863],[738,909],[765,959],[785,1011],[799,1066],[806,1122]];
+  var C = ['#ff4d4d', '#ffd24d', '#58d68d', '#6ab7ff', '#fff4dc'];
+  var bulbs = L.map(function(p, i){
+    var c = C[i % C.length];
+    return '<g class="gb b' + (i % 3) + '"><circle cx="' + p[0] + '" cy="' + (p[1] + 14) + '" r="17" fill="' + c + '" class="gh"/><path d="M' + (p[0] - 4) + ' ' + (p[1] + 1) + 'h8v6h-8z" fill="#3b3a32"/>' +
+      '<ellipse cx="' + p[0] + '" cy="' + (p[1] + 14) + '" rx="6.5" ry="9" fill="' + c + '"/></g>';
+  }).join('');
+  var bow = function(x, y, s){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')"><path d="M-3 4L-11 26L-6 23L-3 28ZM3 4L11 26L6 23L3 28Z" fill="#a50f18"/>' +
+      '<path d="M0 2C-9 -10 -21 -8 -19 2C-17 12 -8 10 0 6ZM0 2C9 -10 21 -8 19 2C17 12 8 10 0 6Z" fill="#d11a24" stroke="#7a0c14" stroke-width="1.2"/><circle cx="0" cy="3.5" r="4.4" fill="#a50f18"/></g>';
+  };
+  return '<svg class="lxd-garland" viewBox="0 0 1000 1700" aria-hidden="true">' +
+    '<path d="' + P + '" fill="none" stroke="#12301d" stroke-width="32" stroke-linecap="round"/>' +
+    '<path d="' + P + '" fill="none" stroke="#24603a" stroke-width="22" stroke-dasharray="3 8" stroke-linecap="round"/>' +
+    '<path d="' + P + '" fill="none" stroke="#347f4c" stroke-width="11" stroke-dasharray="2 10" stroke-dashoffset="5" stroke-linecap="round"/>' +
+    bulbs + bow(500, 722, 1.25) + bow(197, 1150, 1.05) + bow(803, 1150, 1.05) +
+  '</svg>';
+}
+// le palline sull'edera (sono mie, non si toccano): dove pende l'edera, schermi larghi e telefono
+var LUX_IVY_BALLS = { wide: [[-262, 500, 'rossa'], [-176, 640, 'oro'], [-96, 520, 'rossa'], [1110, 520, 'oro'], [1196, 660, 'rossa'], [1268, 488, 'blu']],
+  tall: [[-52, 540, 'rossa'], [58, 470, 'oro'], [938, 470, 'oro'], [1030, 600, 'rossa']] };
+function luxDecoItemHtml(d, fixed){
+  var sw = (2.4 + (Math.abs(d.x * 7 + d.y * 3) % 17) / 10).toFixed(1);
+  return '<i class="lxd-dc k-' + d.kind + (d.fresh ? ' fresh' : '') + (fixed ? ' fixed' : '') + '"' + (fixed ? '' : ' data-id="' + escapeHtml(String(d.id)) + '"') +
+    ' style="--dx:' + d.x + ';--dy:' + d.y + ';--sw:' + sw + 's"><svg viewBox="0 0 40 52"><use href="#lxdk-' + d.kind + '"/></svg></i>';
+}
+// il castello a Natale (dentro luxCoverBuild): i pezzi della scena e il pannello «Decora»
+function luxXmasScene(mode){
+  return {
+    sky: '<i class="lxd-snowcap"></i>',
+    garland: luxGarlandSvg(),
+    ivy: '<div class="lxd-ivyballs">' + LUX_IVY_BALLS[mode === 'wide' ? 'wide' : 'tall'].map(function(b){ return luxDecoItemHtml({ x: b[0], y: b[1], kind: b[2] }, true); }).join('') + '</div>',
+    ground: '<i class="lxd-snowground"></i>',
+    fall: '<div class="lxd-snowfall"><i class="a"></i><i class="b"></i></div>'
+  };
+}
+function luxDecoUiHtml(){
+  return luxDecoDefs() +
+    '<div class="lxd-deco-layer" hidden></div>' +
+    '<div class="lxd-deco-top" hidden><p class="lxd-deco-tip" role="status"></p><p class="lxd-deco-left"></p></div>' +
+    '<div class="lxd-deco-tray" hidden><div class="lxd-deco-kinds">' + LUX_DECO_KINDS.map(function(k, i){
+      return '<button type="button" class="lxd-deco-k" data-kind="' + k + '" aria-pressed="' + (i ? 'false' : 'true') + '"><svg viewBox="0 0 40 52" aria-hidden="true"><use href="#lxdk-' + k + '"/></svg></button>';
+    }).join('') + '</div>' +
+    '<div class="lxd-deco-login"><button type="button" class="lxc-btn lxc-primary" data-lxc="login"></button><button type="button" class="lxc-btn lxc-ghost" data-lxc="register"></button></div>' +
+    '<button type="button" class="lxd-deco-done"></button></div>' +
+    '<div class="lxd-deco-bub" hidden><span></span><button type="button" class="lxd-deco-rm"></button></div>';
+}
+
+// ---- le decorazioni di chi legge ----
+function luxDecoSeasonStart(){
+  var d = new Date(), y = d.getMonth() === 0 ? d.getFullYear() - 1 : d.getFullYear();
+  return new Date(Date.UTC(y, 10, 30, 23, 0, 0)).toISOString(); // (il 1° dicembre, a Roma)
+}
+// la tabella delle decorazioni non c'è (ancora) su Supabase: via «Decora il castello» e il cerchio «Natale»; chi stava decorando torna indietro
+function luxDecoGone(quiet){
+  LXDECO.off = true;
+  Array.prototype.forEach.call(document.querySelectorAll('[data-ig-hl="xmas"]'), function(a){ if(a.parentNode) a.parentNode.removeChild(a); });
+  var el = luxCoverEl;
+  if(!el) return;
+  var xb = el.querySelector('.lxd-xbtn');
+  if(xb) xb.hidden = true;
+  if(el._deco){ luxDecoStop(el); if(!quiet) luxToast(t('xmas.err')); }
+}
+// nella Home, col cerchio «Natale»: c'è la tabella? (una richiesta piccolissima; se manca, il cerchio se ne va)
+function luxDecoProbe(n){
+  if(LXDECO.off || !SUPABASE_URL) return;
+  if(!document.querySelector('[data-ig-hl="xmas"]')){ n = n || 0; if(n < 3) setTimeout(function(){ luxDecoProbe(n + 1); }, 2500); return; } // (la Home può comparire un po' dopo)
+  fetch(SUPABASE_URL + '/rest/v1/lux_decor?select=id&limit=1', { headers: luxCmHeaders() })
+    .then(function(r){ if(r.status === 404) luxDecoGone(); }).catch(function(){});
+}
+function luxDecoLoad(force){
+  if(LXDECO.off || !SUPABASE_URL || !luxXmasOn()) return Promise.resolve();
+  if(LXDECO.busy) return LXDECO.busy;
+  if(!force && LXDECO.at && Date.now() - LXDECO.at < 20000){ luxDecoPaint(); return Promise.resolve(); }
+  var url = SUPABASE_URL + '/rest/v1/lux_decor?select=' + LUX_DECO_SEL + '&created_at=gte.' + encodeURIComponent(luxDecoSeasonStart()) + '&order=created_at.desc&limit=150';
+  LXDECO.busy = fetch(url, { headers: luxCmHeaders() }).then(function(r){
+    if(r.status === 404){ luxDecoGone(); return null; } // (la tabella non c'è ancora su Supabase: niente «Decora»)
+    return r.ok ? r.json() : null;
+  }).then(function(rows){
+    if(Array.isArray(rows)){
+      var tmp = LXDECO.items.filter(function(d){ return String(d.id).indexOf('tmp') === 0; });
+      LXDECO.items = tmp.concat(rows.filter(function(d){ return d && LUX_DECO_KINDS.indexOf(d.kind) !== -1 && isFinite(d.x) && isFinite(d.y); }));
+      LXDECO.at = Date.now();
+    }
+  }).catch(function(){}).then(function(){ LXDECO.busy = null; luxDecoPaint(); if(luxCoverEl) luxDecoSync(luxCoverEl); });
+  return LXDECO.busy;
+}
+function luxDecoPaint(){
+  var el = luxCoverEl, box = el && el.querySelector('.lxd-decos');
+  if(!box) return;
+  var list = LXDECO.items.slice(0, 150), key = list.map(function(d){ return d.id; }).join(',');
+  var xb = el.querySelector('.lxd-xbtn');
+  if(xb) xb.hidden = LXDECO.off;
+  if(key === box.getAttribute('data-k')) return;
+  box.setAttribute('data-k', key);
+  box.innerHTML = list.slice().reverse().map(function(d){ return luxDecoItemHtml(d, false); }).join(''); // (le più nuove davanti)
+  list.forEach(function(d){ d.fresh = false; });
+}
+function luxDecoLeft(){
+  if(!isSignedIn()) return 0;
+  var me = currentUserId(), since = Date.now() - 864e5;
+  return Math.max(0, 3 - LXDECO.items.filter(function(d){ return d.user_id === me && new Date(d.created_at).getTime() > since; }).length);
+}
+function luxDecoSync(el){
+  if(!el || !el.querySelector('.lxd-deco-tray')) return;
+  var q = function(s){ return el.querySelector(s); }, signed = isSignedIn(), left = luxDecoLeft();
+  q('.lxd-deco-tip').textContent = !signed ? t('xmas.login') : (left > 0 ? t('xmas.pick') : t('xmas.limit'));
+  q('.lxd-deco-left').textContent = signed && left > 0 ? t('xmas.left').replace('{n}', String(left)) : '';
+  q('.lxd-deco-kinds').hidden = !signed;
+  q('.lxd-deco-login').hidden = signed;
+  q('.lxd-deco-login [data-lxc="login"]').textContent = t('nav.login');
+  q('.lxd-deco-login [data-lxc="register"]').textContent = t('lxcover.signup');
+  q('.lxd-deco-done').textContent = t('xmas.done');
+  Array.prototype.forEach.call(el.querySelectorAll('.lxd-deco-k'), function(b){
+    var k = b.getAttribute('data-kind');
+    b.setAttribute('aria-label', t('xmas.k.' + k)); b.title = t('xmas.k.' + k);
+    b.setAttribute('aria-pressed', k === LXDECO.kind ? 'true' : 'false');
+    b.disabled = signed && left <= 0;
+  });
+  var xb = q('.lxd-xbtn');
+  if(xb){ xb.setAttribute('aria-label', t('lxcover.decorate')); xb.title = t('lxcover.decorate'); xb.hidden = LXDECO.off; }
+  if(el._deco){ // (mentre si decora, i messaggi compaiono sotto la striscia in alto, non sopra: vedi #luxToast nello stile)
+    var tb = q('.lxd-deco-top').getBoundingClientRect().bottom;
+    if(tb > 0) document.documentElement.style.setProperty('--lxd-deco-h', Math.round(tb) + 'px');
+  }
+}
+function luxDecoStart(el){
+  if(!el || !luxXmasOn() || LXDECO.off || el._opening || !el.querySelector('.lxd-deco-tray')) return;
+  el._deco = true;
+  el.classList.add('lxd-decorating');
+  clearTimeout(el._peekT); luxDoorStop(el); luxDoorAngle(el, 0);
+  luxCoverCard(false);
+  ['.lxd-deco-layer', '.lxd-deco-top', '.lxd-deco-tray'].forEach(function(s){ el.querySelector(s).hidden = false; });
+  luxDecoSync(el);
+  luxDecoLoad(true);
+  clearInterval(LXDECO.timer);
+  LXDECO.timer = setInterval(function(){ if(el === luxCoverEl && el._deco && document.visibilityState !== 'hidden') luxDecoLoad(true); }, 20000);
+  var b = el.querySelector(isSignedIn() ? '.lxd-deco-k[aria-pressed="true"]' : '.lxd-deco-login [data-lxc="login"]');
+  try { if(b) b.focus({ preventScroll: true }); } catch(e){}
+}
+function luxDecoStop(el){
+  if(!el || !el._deco) return;
+  el._deco = false;
+  el.classList.remove('lxd-decorating');
+  ['.lxd-deco-layer', '.lxd-deco-top', '.lxd-deco-tray', '.lxd-deco-bub'].forEach(function(s){ var x = el.querySelector(s); if(x) x.hidden = true; });
+  clearInterval(LXDECO.timer);
+  if(LXDECO.fromSite){ LXDECO.fromSite = false; luxCoverOpen(!isSignedIn(), false); return; } // (arrivati dalla Home: si torna dentro)
+  luxDoorPeekLater(el, 6000);
+  var x = el.querySelector('.lxd-xbtn');
+  try { if(x) x.focus({ preventScroll: true }); } catch(e){}
+}
+function luxDecoNear(el, cx, cy){
+  var best = null, bd = 28 * 28;
+  Array.prototype.forEach.call(el.querySelectorAll('.lxd-decos .lxd-dc'), function(n){
+    var r = n.getBoundingClientRect(), mx = r.left + r.width / 2, my = r.top + r.height * .62, d = (mx - cx) * (mx - cx) + (my - cy) * (my - cy);
+    if(d < bd){ bd = d; best = n; }
+  });
+  return best;
+}
+function luxDecoTap(el, e){
+  var g = luxCastleGeo(el), near = luxDecoNear(el, e.clientX, e.clientY);
+  if(near){ luxDecoBubble(el, near, e.clientX, e.clientY); return; } // (una già appesa: chi l'ha appesa, e «Togli» se è tua)
+  el.querySelector('.lxd-deco-bub').hidden = true;
+  if(!isSignedIn()){ luxToast(t('xmas.login')); return; }
+  luxDecoPlace(el, LXDECO.kind, (e.clientX - g.px) / g.k, (e.clientY - g.py) / g.k);
+}
+function luxDecoPlace(el, kind, x, y){
+  x = Math.round(x); y = Math.round(y);
+  if(x < -1900 || x > 2900 || y < -300 || y > 1750) return;
+  if(luxDecoForbidden(x, y)){ luxToast(t('xmas.notHere')); return; }
+  if(luxDecoLeft() <= 0){ luxToast(t('xmas.limit')); luxDecoSync(el); return; }
+  var tmp = { id: 'tmp' + Date.now(), kind: kind, x: x, y: y, user_id: currentUserId(), created_at: new Date().toISOString(), profiles: { display_name: luxCoverName() }, fresh: true };
+  LXDECO.items.unshift(tmp);
+  luxDecoPaint(); luxDecoSync(el);
+  luxDoorSound('addobbo', .6);
+  var drop = function(msg){
+    var i = LXDECO.items.indexOf(tmp);
+    if(i !== -1) LXDECO.items.splice(i, 1);
+    luxDecoPaint(); luxDecoSync(luxCoverEl);
+    luxToast(t(/troppe/.test(msg) ? 'xmas.limit' : /portone/.test(msg) ? 'xmas.notHere' : 'xmas.err'));
+  };
+  fetch(SUPABASE_URL + '/rest/v1/lux_decor?select=' + LUX_DECO_SEL, { method: 'POST', headers: Object.assign(luxCmHeaders(true), { 'Prefer': 'return=representation' }),
+    body: JSON.stringify({ kind: kind, x: x, y: y }) })
+    .then(function(r){ return r.json().catch(function(){ return null; }).then(function(j){ return { ok: r.ok, status: r.status, j: j }; }); })
+    .then(function(res){
+      if(!res.ok || !Array.isArray(res.j) || !res.j[0]){
+        drop(String((res.j && (res.j.message || res.j.details || res.j.hint)) || ''));
+        if(res.status === 404) luxDecoGone(true);
+        return;
+      }
+      var i = LXDECO.items.indexOf(tmp), row = res.j[0];
+      row.fresh = false;
+      if(i !== -1) LXDECO.items[i] = row; else LXDECO.items.unshift(row);
+      luxDecoPaint(); luxDecoSync(luxCoverEl);
+      luxToast(t('xmas.saved'));
+    }).catch(function(){ drop(''); });
+}
+// con la tastiera (o un lettore di schermo): la decorazione scelta va in un posto libero, a caso, sul muro che si vede
+function luxDecoPlaceRandom(el, kind){
+  var g = luxCastleGeo(el), W = window.innerWidth, H = window.innerHeight;
+  for(var i = 0; i < 40; i++){
+    var x = ((16 + Math.random() * (W - 32)) - g.px) / g.k, y = ((90 + Math.random() * Math.max(60, H - 260)) - g.py) / g.k;
+    if(!luxDecoForbidden(x, y) && y > -300 && y < 1750){ luxDecoPlace(el, kind, x, y); return; }
+  }
+}
+function luxDecoBubble(el, node, cx, cy){
+  var id = node.getAttribute('data-id'), d = null;
+  LXDECO.items.forEach(function(x){ if(String(x.id) === id) d = x; });
+  if(!d) return;
+  var b = el.querySelector('.lxd-deco-bub'), name = (d.profiles && d.profiles.display_name) || t('notif.someone');
+  b.querySelector('span').textContent = t('xmas.by').replace('{name}', name);
+  var rm = b.querySelector('.lxd-deco-rm'), mine = isSignedIn() && (d.user_id === currentUserId() || isAdmin()) && id.indexOf('tmp') !== 0;
+  rm.hidden = !mine; rm.textContent = t('xmas.remove'); rm.setAttribute('data-id', id);
+  b.hidden = false;
+  var W = window.innerWidth, bw = Math.min(280, W - 24);
+  b.style.maxWidth = bw + 'px';
+  b.style.left = Math.round(Math.max(12, Math.min(W - bw - 12, cx - bw / 2))) + 'px';
+  b.style.top = Math.round(Math.max(70, cy - 78)) + 'px';
+  clearTimeout(LXDECO.bubT);
+  LXDECO.bubT = setTimeout(function(){ b.hidden = true; }, 4500);
+}
+function luxDecoRemove(el, id){
+  el.querySelector('.lxd-deco-bub').hidden = true;
+  fetch(SUPABASE_URL + '/rest/v1/lux_decor?id=eq.' + encodeURIComponent(id), { method: 'DELETE', headers: Object.assign(luxCmHeaders(), { 'Prefer': 'return=representation' }) })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(rows){
+      if(!Array.isArray(rows) || !rows.length){ luxToast(t('xmas.err')); return; }
+      LXDECO.items = LXDECO.items.filter(function(x){ return String(x.id) !== String(id); });
+      luxDecoPaint(); luxDecoSync(luxCoverEl);
+      luxToast(t('xmas.removed'));
+    }).catch(function(){ luxToast(t('xmas.err')); });
+}
+function luxDecoWire(el){
+  el.querySelector('.lxd-deco-layer').addEventListener('click', function(e){ if(el._deco && el === luxCoverEl) luxDecoTap(el, e); });
+  el.querySelector('.lxd-deco-kinds').addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.lxd-deco-k') : null;
+    if(!b || b.disabled) return;
+    LXDECO.kind = b.getAttribute('data-kind');
+    luxDecoSync(el);
+    if(e.detail === 0 && isSignedIn()) luxDecoPlaceRandom(el, LXDECO.kind); // (dalla tastiera: la appende subito)
+  });
+  el.querySelector('.lxd-deco-done').addEventListener('click', function(){ luxDecoStop(el); });
+  el.querySelector('.lxd-deco-rm').addEventListener('click', function(e){ luxDecoRemove(el, e.currentTarget.getAttribute('data-id')); });
+  el.addEventListener('keydown', function(e){ if(e.key === 'Escape' && el._deco){ e.preventDefault(); luxDecoStop(el); } });
+}
+// dal cerchio «Natale» nella Home: il portone si richiude (si esce dalla sala) e si decora; con «Fatto» si torna dentro
+function luxXmasOpen(){
+  if(LXDECO.off){ luxToast(t('xmas.err')); return; }
+  if(luxCoverEl){ luxDecoStart(luxCoverEl); return; }
+  if(luxCoverSkipPage() || luxCoverBot()) return;
+  LXDECO.pending = true; LXDECO.fromSite = true;
+  try { luxDoorSoundUnlock(); luxCoverShow('close'); if(luxCoverEl) luxCoverEl._decoTrip = true; }
+  catch(e){ LXDECO.pending = false; LXDECO.fromSite = false; console.warn('[natale]', e); }
+}
+function luxXmasAfterShow(el){
+  if(!LXDECO.pending || el !== luxCoverEl) return;
+  LXDECO.pending = false;
+  if(LXDECO.off){ LXDECO.fromSite = false; luxToast(t('xmas.err')); luxCoverOpen(!isSignedIn(), false); return; } // (la tabella non c'è: si torna dentro)
+  luxDecoStart(el);
+}
+
+// ---- nel sito: la ghirlanda in alto e la neve che cade (sullo strato fisso delle stelle) ----
+var LUX_PF_XMAS = { k: 'xmas', href: '#', ico: '<path d="M12 2.6l3.4 4.9h-2l3.6 5h-2.2l3.4 4.8H5.8l3.4-4.8H7l3.6-5h-2z"/><path d="M12 17.3V21"/>' };
+function luxXmasSite(){
+  if(!luxXmasOn() || document.getElementById('luxXmasTop') || !document.body) return;
+  // il link «…/?decora=1» (da condividere): si apre subito il castello da decorare
+  if(/[?&]decora=1/.test(window.location.search || '')) setTimeout(function(){ if(luxCoverEl) luxDecoStart(luxCoverEl); else luxXmasOpen(); }, 1800);
+  if(document.getElementById('luxtifySection') || document.getElementById('statusSection')) return; // (Luxtify e la pagina di stato restano come sono)
+  var g = document.createElement('div');
+  g.id = 'luxXmasTop';
+  g.setAttribute('aria-hidden', 'true');
+  g.innerHTML = '<i class="g"></i><i class="l a"></i><i class="l b"></i>';
+  document.body.appendChild(g);
+  var cl = document.getElementById('cosmicLayer');
+  if(cl && !cl.querySelector('.c-snow')){ var s = document.createElement('div'); s.className = 'c-snow'; cl.appendChild(s); }
+  document.documentElement.classList.add('lux-xmas');
+  setTimeout(luxDecoProbe, 1500);
+}
+
+// ======== v306: LuxIngresso, il motore del nuovo ingresso ========
+/* LUX COMICS · l'ingresso (proposta v306): il castello in stile Notre-Dame, il cielo, il meteo, le stagioni, i temi.
+   Tutto disegnato qui (canvas), niente immagini da scaricare tranne le ante del portone e lo stemma.
+   Unità del disegno come il portale del sito: 1000×1700, la porta in (300, 850) larga 400 e alta 770. */
+(function (G) {
+  'use strict';
+  var LX = G.LuxIngresso = G.LuxIngresso || {};
+  var util = LX.util = {};
+
+  // numeri a caso ma sempre gli stessi (lo stesso seme, lo stesso castello)
+  util.rng = function (seed) {
+    var s = (seed >>> 0) || 1;
+    return function () { s ^= s << 13; s >>>= 0; s ^= s >> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; };
+  };
+  util.clamp = function (v, a, b) { return v < a ? a : v > b ? b : v; };
+  util.lerp = function (a, b, t) { return a + (b - a) * t; };
+  util.smooth = function (t) { t = util.clamp(t, 0, 1); return t * t * (3 - 2 * t); };
+  util.hex = function (c) {
+    c = c.replace('#', '');
+    if (c.length === 3) c = c[0] + c[0] + c[1] + c[1] + c[2] + c[2];
+    return [parseInt(c.slice(0, 2), 16), parseInt(c.slice(2, 4), 16), parseInt(c.slice(4, 6), 16)];
+  };
+  util.rgb = function (a, al) {
+    var r = Math.round(util.clamp(a[0], 0, 255)), g = Math.round(util.clamp(a[1], 0, 255)), b = Math.round(util.clamp(a[2], 0, 255));
+    return al === undefined ? 'rgb(' + r + ',' + g + ',' + b + ')' : 'rgba(' + r + ',' + g + ',' + b + ',' + al + ')';
+  };
+  util.mixc = function (a, b, t) { return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]; };
+  util.mul = function (a, f) { return [a[0] * f, a[1] * f, a[2] * f]; };
+  util.canvas = function (w, h) {
+    var c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); return c;
+  };
+
+  // rumore liscio che si ripete (per la grana della pietra, le nuvole, la nebbia)
+  util.noise = function (size, cells, oct, seed, lo, hi) {
+    var c = util.canvas(size, size), x = c.getContext('2d'), img = x.createImageData(size, size), d = img.data;
+    var r = util.rng(seed), grids = [], o, i, j;
+    for (o = 0; o < oct; o++) { var n = cells << o, g = new Float32Array(n * n); for (i = 0; i < n * n; i++) g[i] = r(); grids.push([n, g]); }
+    for (j = 0; j < size; j++) for (i = 0; i < size; i++) {
+      var v = 0, amp = 1, tot = 0;
+      for (o = 0; o < oct; o++) {
+        var N = grids[o][0], gg = grids[o][1], fx = i * N / size, fy = j * N / size, x0 = Math.floor(fx), y0 = Math.floor(fy);
+        var tx = fx - x0, ty = fy - y0; tx = tx * tx * (3 - 2 * tx); ty = ty * ty * (3 - 2 * ty);
+        var a = gg[(y0 % N) * N + x0 % N], b = gg[(y0 % N) * N + (x0 + 1) % N], cc = gg[((y0 + 1) % N) * N + x0 % N], dd = gg[((y0 + 1) % N) * N + (x0 + 1) % N];
+        v += amp * ((a * (1 - tx) + b * tx) * (1 - ty) + (cc * (1 - tx) + dd * tx) * ty); tot += amp; amp *= 0.5;
+      }
+      v = lo + (hi - lo) * (v / tot);
+      var p = (j * size + i) * 4; d[p] = d[p + 1] = d[p + 2] = v; d[p + 3] = 255;
+    }
+    x.putImageData(img, 0, 0);
+    return c;
+  };
+
+  // l'arco a sesto acuto: centro cx, imposta yb, mezza luce hw, raggio r (r ≥ hw; r = 2·hw è l'arco «equilatero»)
+  util.arch = function (x, cx, yb, hw, r, close) {
+    r = Math.max(r, hw + 0.001);
+    var d = Math.acos((r - hw) / r);
+    x.moveTo(cx - hw, yb);
+    x.arc(cx - hw + r, yb, r, Math.PI, Math.PI + d, false);
+    x.arc(cx + hw - r, yb, r, -d, 0, false);
+    if (close) x.closePath();
+  };
+  util.archH = function (hw, r) { r = Math.max(r, hw + 0.001); return Math.sqrt(r * r - (r - hw) * (r - hw)); };
+
+  // la data: Pasqua (calendario gregoriano), le feste, la stagione, la fase della luna
+  util.easter = function (Y) {
+    var a = Y % 19, b = Math.floor(Y / 100), c = Y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25),
+      g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4,
+      l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451), M = Math.floor((h + l - 7 * m + 114) / 31),
+      D = ((h + l - 7 * m + 114) % 31) + 1;
+    return new Date(Y, M - 1, D);
+  };
+  function dayNo(d) { return Math.floor(new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime() / 864e5); }
+  util.autoTheme = function (now) {
+    var m = now.getMonth() + 1, d = now.getDate(), Y = now.getFullYear(), t = dayNo(now), e = dayNo(util.easter(Y));
+    if ((m === 12 && d === 31) || (m === 1 && d === 1)) return 'capodanno';
+    if (m === 1 && d >= 2 && d <= 6) return 'befana';
+    if (m === 12) return 'natale';
+    if (m === 2 && d >= 10 && d <= 15) return 'sanvalentino';
+    if (t >= e - 52 && t <= e - 47) return 'carnevale';
+    if (t >= e - 7 && t <= e + 1) return 'pasqua';
+    if ((m === 10 && d >= 25) || (m === 11 && d === 1)) return 'halloween';
+    return 'nessuno';
+  };
+  // il luogo per il sole: quello del meteo della Home, se c'è; se no l'Italia (latitudine 42) e il meridiano del fuso orario
+  util.geo = function (g, now) {
+    if (g && isFinite(g.lat) && isFinite(g.lon)) return { lat: +g.lat, lon: +g.lon };
+    var y = now.getFullYear(), std = Math.max(new Date(y, 0, 1).getTimezoneOffset(), new Date(y, 6, 1).getTimezoneOffset()); // (l'ora solare, senza l'ora legale)
+    return { lat: 42, lon: -std / 4 };
+  };
+  // le stagioni come le dice il calendario (inverno da dicembre a febbraio...); nell'emisfero sud al contrario
+  util.autoSeason = function (now, g) {
+    var m = now.getMonth(); if (g && g.lat < 0) m = (m + 6) % 12;
+    return m === 11 || m <= 1 ? 'inverno' : m <= 4 ? 'primavera' : m <= 7 ? 'estate' : 'autunno';
+  };
+  // l'alba e il tramonto veri di oggi (l'equazione dell'alba: precisa a qualche minuto), in millisecondi
+  util.sun = function (now, g) {
+    var R = Math.PI / 180, noon = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12);
+    var n = Math.ceil(noon.getTime() / 864e5 + 2440587.5 - 2451545.0 + 0.0008), J = n - g.lon / 360;
+    var M = (357.5291 + 0.98560028 * J) % 360, C = 1.9148 * Math.sin(M * R) + 0.02 * Math.sin(2 * M * R) + 0.0003 * Math.sin(3 * M * R);
+    var L = (M + C + 180 + 102.9372) % 360, T = 2451545.0 + J + 0.0053 * Math.sin(M * R) - 0.0069 * Math.sin(2 * L * R);
+    var sd = Math.sin(L * R) * Math.sin(23.4397 * R), cd = Math.cos(Math.asin(sd));
+    var cw = (Math.sin(-0.833 * R) - Math.sin(g.lat * R) * sd) / (Math.cos(g.lat * R) * cd);
+    if (cw > 1) return { polar: 'notte' }; if (cw < -1) return { polar: 'giorno' };
+    var w = Math.acos(cw) / R / 360, ms = function (j) { return (j - 2440587.5) * 864e5; };
+    return { rise: ms(T - w), set: ms(T + w) };
+  };
+  util.autoTod = function (now, g) {
+    var s = util.sun(now, g || util.geo(null, now)), t = now.getTime(), m = 60000;
+    if (s.polar) return s.polar;
+    if (t < s.rise - 45 * m) return 'notte';
+    if (t < s.rise + 50 * m) return 'alba';
+    if (t < s.set - 55 * m) return 'giorno';
+    if (t < s.set + 40 * m) return 'tramonto';
+    return 'notte';
+  };
+  util.moonPhase = function (now) { // 0 = luna nuova, 0.5 = piena
+    var syn = 29.530588853, ref = Date.UTC(2000, 0, 6, 18, 14) / 864e5;
+    var p = ((now.getTime() / 864e5 - ref) / syn) % 1; return p < 0 ? p + 1 : p;
+  };
+
+  // la posizione del portale sullo schermo (come il sito: largo = portale al centro alto quanto lo schermo)
+  LX.layout = function (w, h) {
+    var wide = w >= h * 1.12, k, ox, oy;
+    if (wide) {
+      k = Math.max(0.12, Math.min((h - 8) / 1700, w * 0.44 / 1000));
+      ox = (w - 1000 * k) / 2; oy = h - 4 - 1700 * k;
+    } else {
+      k = Math.max(0.14, Math.min((w - 6) / 1000, (h - 230) / 1500, 0.7));
+      ox = (w - 1000 * k) / 2; oy = h - 200 - 1660 * k;
+    }
+    return { w: w, h: h, k: k, ox: ox, oy: oy, wide: wide,
+      x0: -ox / k, x1: (w - ox) / k, y0: -oy / k, y1: (h - oy) / k };
+  };
+})(window);
+
+/* La facciata: rosone, portale con le statue, galleria con la targa, torri con le celle campanarie, vetrate come
+   quelle di Notre-Dame, doccioni, pinnacoli. Disegnata in unità del disegno (ctx già scalato), luce applicata dopo. */
+(function (G) {
+  'use strict';
+  var LX = G.LuxIngresso, U = LX.util;
+  var TEX = null;
+  function tex() {
+    if (!TEX) TEX = { grain: U.noise(256, 10, 4, 11, 168, 255), mottle: U.noise(256, 3, 4, 23, 150, 255) };
+    return TEX;
+  }
+
+  // ---------------------------------------------------------------- la pietra
+  var STONE = U.hex('#cbbb9b');
+  function tone(R, f) { var v = 1 + (R() - 0.5) * f; return U.rgb(U.mul(STONE, v)); }
+  // un muro di conci: file di blocchi, ogni blocco appena diverso, i giunti di malta, il filo di luce in alto
+  function blocks(x, X, Y, W, H, R, rh) {
+    rh = rh || 34;
+    x.save(); x.beginPath(); x.rect(X, Y, W, H); x.clip();
+    x.fillStyle = U.rgb(STONE); x.fillRect(X, Y, W, H);
+    var row = 0;
+    for (var y = Y - (Y % rh); y < Y + H; y += rh, row++) {
+      var xx = X - R() * 80;
+      while (xx < X + W) {
+        var bw = 46 + R() * 70;
+        x.fillStyle = tone(R, 0.2); x.fillRect(xx, y, bw, rh);
+        x.fillStyle = 'rgba(255,248,230,0.22)'; x.fillRect(xx, y + 1, bw, 1.6);        // il filo di luce
+        x.fillStyle = 'rgba(40,30,20,0.42)'; x.fillRect(xx, y + rh - 1.8, bw, 1.8);     // il giunto sotto
+        x.fillRect(xx + bw - 1.4, y, 1.4, rh);                                         // il giunto accanto
+        if (R() < 0.12) { x.fillStyle = 'rgba(60,48,32,0.16)'; x.fillRect(xx + R() * bw * 0.6, y + R() * rh * 0.5, 4 + R() * 16, 2 + R() * 7); } // una scheggia
+        xx += bw;
+      }
+    }
+    x.restore();
+  }
+  // la grana su tutto (moltiplica), le macchie di umido e le colature sotto i cornicioni
+  function grain(x, V) {
+    var T = tex();
+    x.save(); x.globalCompositeOperation = 'multiply';
+    var p = x.createPattern(T.grain, 'repeat'); x.fillStyle = p; x.globalAlpha = 0.55; x.fillRect(V.x0 - 10, V.y0 - 10, V.x1 - V.x0 + 20, V.y1 - V.y0 + 20);
+    var q = x.createPattern(T.mottle, 'repeat'); if (q.setTransform) q.setTransform(new DOMMatrix().scale(5));
+    x.fillStyle = q; x.globalAlpha = 0.42; x.fillRect(V.x0 - 10, V.y0 - 10, V.x1 - V.x0 + 20, V.y1 - V.y0 + 20);
+    x.restore();
+  }
+  function streaks(x, X, Y, W, len, R, n) {
+    for (var i = 0; i < n; i++) {
+      var sx = X + R() * W, l = len * (0.3 + R()), g = x.createLinearGradient(0, Y, 0, Y + l);
+      g.addColorStop(0, 'rgba(52,42,30,' + (0.10 + R() * 0.16) + ')'); g.addColorStop(1, 'rgba(52,42,30,0)');
+      x.fillStyle = g; x.fillRect(sx, Y, 1.5 + R() * 4, l);
+    }
+  }
+  // il cornicione: il piano in alto (luce), la faccia, il sottosquadro scuro, l'ombra portata sotto
+  function cornice(x, X1, X2, Y, h, out, R) {
+    var g = x.createLinearGradient(0, Y, 0, Y + h);
+    g.addColorStop(0, '#efe4c9'); g.addColorStop(0.28, '#d6c7a7'); g.addColorStop(0.62, '#b4a483'); g.addColorStop(1, '#5d5141');
+    x.fillStyle = g; x.fillRect(X1, Y, X2 - X1, h);
+    var s = x.createLinearGradient(0, Y + h, 0, Y + h + h * 1.4);
+    s.addColorStop(0, 'rgba(25,18,10,0.45)'); s.addColorStop(1, 'rgba(25,18,10,0)');
+    x.fillStyle = s; x.fillRect(X1, Y + h, X2 - X1, h * 1.4);
+    if (R) streaks(x, X1, Y + h, X2 - X1, 120, R, Math.round((X2 - X1) / 18));
+    if (out) (out.ledges || out).push({ x1: X1, x2: X2, y: Y, d: 1 });
+  }
+  // un pilastro/contrafforte: luce a sinistra, ombra a destra
+  var PIERS = [];
+  function pier(x, X, Y, W, H, R) {
+    PIERS.push([X, Y, W, H]);
+    blocks(x, X, Y, W, H, R, 30);
+    var g = x.createLinearGradient(X, 0, X + W, 0);
+    g.addColorStop(0, 'rgba(255,250,235,0.28)'); g.addColorStop(0.18, 'rgba(255,250,235,0)'); g.addColorStop(0.72, 'rgba(30,22,12,0)'); g.addColorStop(1, 'rgba(30,22,12,0.42)');
+    x.fillStyle = g; x.fillRect(X, Y, W, H);
+  }
+  // la colonnina (fusto tondo)
+  function colonnette(x, X, Y, W, H) {
+    var g = x.createLinearGradient(X, 0, X + W, 0);
+    g.addColorStop(0, '#7d6f58'); g.addColorStop(0.35, '#f3e9d0'); g.addColorStop(0.6, '#cbbb9b'); g.addColorStop(1, '#4e4434');
+    x.fillStyle = g; x.fillRect(X, Y, W, H);
+    x.fillStyle = '#e8dcc0'; x.fillRect(X - W * 0.35, Y - 7, W * 1.7, 7); x.fillRect(X - W * 0.35, Y + H, W * 1.7, 7); // capitello e base
+    x.fillStyle = 'rgba(30,22,12,0.35)'; x.fillRect(X - W * 0.35, Y, W * 1.7, 3);
+  }
+  // il pinnacolo: la guglietta con i gattoni (le foglie a uncino) e il fiore in cima
+  function pinnacle(x, cx, yb, w, h, out, R) {
+    var top = yb - h;
+    x.beginPath(); x.moveTo(cx - w / 2, yb); x.lineTo(cx, top); x.lineTo(cx + w / 2, yb); x.closePath();
+    var g = x.createLinearGradient(cx - w / 2, 0, cx + w / 2, 0);
+    g.addColorStop(0, '#efe3c6'); g.addColorStop(0.5, '#c6b694'); g.addColorStop(1, '#5e5241');
+    x.fillStyle = g; x.fill();
+    x.fillStyle = '#d8c9a8';
+    for (var i = 1; i < 7; i++) { // i gattoni
+      var t = i / 7, yy = yb - h * t, hw = w / 2 * (1 - t);
+      x.beginPath(); x.arc(cx - hw - 3, yy, 4.2, 0, Math.PI * 2); x.fill();
+      x.beginPath(); x.arc(cx + hw + 3, yy, 4.2, 0, Math.PI * 2); x.fill();
+      if (out) (out.ledges || out).push({ x1: cx - hw - 6, x2: cx - hw + 1, y: yy - 3, d: 0.25 }, { x1: cx + hw - 1, x2: cx + hw + 6, y: yy - 3, d: 0.25 });
+    }
+    x.beginPath(); x.arc(cx, top - 6, 7, 0, Math.PI * 2); x.fill(); // il fiore
+    x.beginPath(); x.moveTo(cx - 9, top - 4); x.quadraticCurveTo(cx, top - 26, cx + 9, top - 4); x.fill();
+  }
+  // la balaustra traforata (quadrilobi): i fori lasciano vedere il cielo
+  function balustrade(x, X1, X2, Y, h, out) {
+    var g = x.createLinearGradient(0, Y, 0, Y + h);
+    g.addColorStop(0, '#e9dcbe'); g.addColorStop(1, '#a9997a');
+    x.fillStyle = g; x.fillRect(X1, Y, X2 - X1, h);
+    x.save(); x.globalCompositeOperation = 'destination-out';
+    var step = h * 1.05, r = h * 0.2;
+    for (var cx = X1 + step / 2; cx < X2 - step / 3; cx += step) {
+      var cy = Y + h * 0.55;
+      x.beginPath();
+      x.arc(cx - r * 0.7, cy, r, 0, Math.PI * 2); x.arc(cx + r * 0.7, cy, r, 0, Math.PI * 2);
+      x.moveTo(cx + r, cy - r * 0.7); x.arc(cx, cy - r * 0.7, r, 0, Math.PI * 2); x.moveTo(cx + r, cy + r * 0.7); x.arc(cx, cy + r * 0.7, r, 0, Math.PI * 2);
+      x.fill();
+    }
+    x.restore();
+    x.fillStyle = '#f1e7cd'; x.fillRect(X1, Y - 5, X2 - X1, 6); x.fillStyle = 'rgba(30,22,12,0.4)'; x.fillRect(X1, Y + h - 2, X2 - X1, 3);
+    if (out) (out.ledges || out).push({ x1: X1, x2: X2, y: Y - 5, d: 0.8 });
+  }
+
+  // ---------------------------------------------------------------- le statue
+  var ROBE = ['#cdbd9c', '#c4b392', '#d4c5a6'];
+  function statue(x, cx, yb, h, R, kind, out) {
+    var w = h * 0.28, head = h * 0.085, top = yb - h;
+    x.save();
+    // il piedistallo
+    x.fillStyle = '#b8a888'; x.fillRect(cx - w * 0.62, yb - h * 0.05, w * 1.24, h * 0.05);
+    x.fillStyle = 'rgba(20,14,8,0.4)'; x.fillRect(cx - w * 0.62, yb - 2, w * 1.24, 2);
+    var by = yb - h * 0.05;
+    // la veste: si allarga verso il basso, pieghe verticali
+    x.beginPath();
+    x.moveTo(cx - w * 0.32, top + head * 2.2);
+    x.quadraticCurveTo(cx - w * 0.55, top + h * 0.5, cx - w * 0.52, by);
+    x.lineTo(cx + w * 0.52, by);
+    x.quadraticCurveTo(cx + w * 0.55, top + h * 0.5, cx + w * 0.32, top + head * 2.2);
+    x.closePath();
+    var g = x.createLinearGradient(cx - w * 0.55, 0, cx + w * 0.55, 0);
+    g.addColorStop(0, '#f2e7cb'); g.addColorStop(0.45, ROBE[Math.floor(R() * 3)]); g.addColorStop(1, '#5a4e3d');
+    x.fillStyle = g; x.fill();
+    x.strokeStyle = 'rgba(50,38,24,0.38)'; x.lineWidth = 1.3;
+    for (var i = 0; i < 6; i++) { // le pieghe
+      var fx = cx - w * 0.36 + w * 0.72 * (i + 0.5) / 6 + (R() - 0.5) * 3;
+      x.beginPath(); x.moveTo(fx, top + h * (0.34 + R() * 0.1)); x.quadraticCurveTo(fx + (R() - 0.5) * 6, top + h * 0.7, fx + (R() - 0.5) * 5, by - 1); x.stroke();
+    }
+    // le braccia e il libro (o lo scettro) davanti al petto
+    x.fillStyle = '#bdac8b';
+    x.beginPath(); x.ellipse(cx, top + h * 0.38, w * 0.3, h * 0.05, 0, 0, Math.PI * 2); x.fill();
+    if (kind === 'king') { x.fillStyle = '#8d7d60'; x.fillRect(cx + w * 0.12, top + h * 0.22, 2.4, h * 0.42); }
+    else { x.fillStyle = '#a3936f'; x.fillRect(cx - w * 0.16, top + h * 0.33, w * 0.32, h * 0.08); x.fillStyle = 'rgba(30,22,12,0.35)'; x.fillRect(cx - w * 0.16, top + h * 0.40, w * 0.32, 1.4); }
+    // le spalle e la testa
+    x.fillStyle = '#d2c3a3';
+    x.beginPath(); x.ellipse(cx, top + head * 2.5, w * 0.34, head * 0.8, 0, 0, Math.PI * 2); x.fill();
+    var hg = x.createRadialGradient(cx - head * 0.35, top + head * 1.05, 1, cx, top + head * 1.3, head * 1.2);
+    hg.addColorStop(0, '#f4ead0'); hg.addColorStop(1, '#8e7f63');
+    x.fillStyle = hg; x.beginPath(); x.ellipse(cx, top + head * 1.3, head * 0.78, head, 0, 0, Math.PI * 2); x.fill();
+    if (kind === 'king') { // la corona
+      x.fillStyle = '#d9cba9'; x.beginPath(); x.moveTo(cx - head * 0.8, top + head * 0.55);
+      for (var c = 0; c <= 4; c++) x.lineTo(cx - head * 0.8 + head * 0.4 * c, top + (c % 2 ? -head * 0.15 : head * 0.2));
+      x.lineTo(cx + head * 0.8, top + head * 0.55); x.closePath(); x.fill();
+    } else if (kind === 'saint') { // l'aureola
+      x.strokeStyle = 'rgba(240,230,205,0.85)'; x.lineWidth = 2.2; x.beginPath(); x.arc(cx, top + head * 1.15, head * 1.25, Math.PI * 1.05, Math.PI * 1.95); x.stroke();
+    }
+    x.restore();
+    if (out) (out.ledges || out).push({ x1: cx - head * 0.8, x2: cx + head * 0.8, y: top + head * 0.25, d: 0.35 }, { x1: cx - w * 0.6, x2: cx + w * 0.6, y: yb - h * 0.05, d: 0.5 });
+  }
+  // la nicchia con l'archetto trilobato
+  function niche(x, cx, yb, w, h) {
+    x.save();
+    x.beginPath(); x.moveTo(cx - w / 2, yb); x.lineTo(cx - w / 2, yb - h + w * 0.55); U.arch(x, cx, yb - h + w * 0.55, w / 2, w * 0.62); x.lineTo(cx + w / 2, yb); x.closePath();
+    var g = x.createLinearGradient(0, yb - h, 0, yb);
+    g.addColorStop(0, '#2a241c'); g.addColorStop(0.5, '#4b4234'); g.addColorStop(1, '#2f281f');
+    x.fillStyle = g; x.fill();
+    x.strokeStyle = '#e6d9bb'; x.lineWidth = 3; x.stroke();
+    x.restore();
+  }
+
+  // ---------------------------------------------------------------- le vetrate (come quelle di Notre-Dame)
+  var GLASS = { blue: '#17378f', blue2: '#0f2a73', blue3: '#2a55b8', red: '#9c1424', red2: '#c0242f', gold: '#e2a52b', green: '#2f7a3c', white: '#e9e2c6', purple: '#5b2a7a', flesh: '#d9a77c' };
+  function lead(x, w) { x.strokeStyle = '#100c08'; x.lineWidth = w || 1.6; x.lineJoin = 'round'; x.stroke(); }
+  // una scenetta dentro il medaglione: due o tre figure fatte di pezzi di vetro
+  function scene(x, cx, cy, r, R) {
+    var n = 1 + Math.floor(R() * 3), cols = [GLASS.green, GLASS.gold, GLASS.white, GLASS.purple, GLASS.blue3];
+    for (var i = 0; i < n; i++) {
+      var fx = cx + (i - (n - 1) / 2) * r * 0.62, fh = r * (1.05 + R() * 0.25), fw = r * 0.34;
+      x.beginPath(); x.moveTo(fx - fw / 2, cy + r * 0.7); x.lineTo(fx - fw * 0.3, cy - fh * 0.2); x.lineTo(fx + fw * 0.3, cy - fh * 0.2); x.lineTo(fx + fw / 2, cy + r * 0.7); x.closePath();
+      x.fillStyle = cols[Math.floor(R() * cols.length)]; x.fill(); lead(x, 1.1);
+      x.beginPath(); x.arc(fx, cy - fh * 0.36, r * 0.13, 0, Math.PI * 2); x.fillStyle = GLASS.flesh; x.fill(); lead(x, 1);
+      if (R() < 0.6) { x.beginPath(); x.arc(fx, cy - fh * 0.36, r * 0.21, Math.PI, 0); x.strokeStyle = GLASS.gold; x.lineWidth = 2.2; x.stroke(); }
+    }
+    x.beginPath(); x.rect(cx - r, cy + r * 0.62, r * 2, r * 0.5); x.fillStyle = GLASS.green; x.fill(); lead(x, 1);
+  }
+  // il fondo blu a losanghe, ogni pezzo appena diverso
+  function lozenges(x, X, Y, W, H, s, R) {
+    for (var yy = Y - s; yy < Y + H + s; yy += s) for (var xx = X - s; xx < X + W + s; xx += s) {
+      var o = ((Math.round((yy - Y) / s)) % 2) * s / 2;
+      x.beginPath(); x.moveTo(xx + o, yy - s / 2); x.lineTo(xx + o + s / 2, yy); x.lineTo(xx + o, yy + s / 2); x.lineTo(xx + o - s / 2, yy); x.closePath();
+      var v = R(); x.fillStyle = v < 0.08 ? GLASS.red : v < 0.5 ? GLASS.blue : v < 0.85 ? GLASS.blue2 : GLASS.blue3; x.fill(); lead(x, 1);
+      if (v > 0.93) { x.beginPath(); x.arc(xx + o, yy, s * 0.12, 0, Math.PI * 2); x.fillStyle = GLASS.gold; x.fill(); }
+    }
+  }
+  // una lancetta di vetro (dentro la sua forma): bordo, medaglioni con le scene, armatura di ferro
+  function lancetGlass(x, X, Y, W, H, r, R) {
+    var cx = X + W / 2, ys = Y + U.archH(W / 2, r);
+    x.save();
+    x.beginPath(); U.arch(x, cx, ys, W / 2, r); x.lineTo(X + W, Y + H); x.lineTo(X, Y + H); x.closePath(); x.clip();
+    lozenges(x, X, Y, W, H, W * 0.16, R);
+    var b = W * 0.1; // il bordo a scacchi rossi e blu con le perline
+    for (var yy = Y; yy < Y + H; yy += b * 1.2) {
+      x.fillStyle = (Math.round((yy - Y) / b / 1.2) % 2) ? GLASS.red : GLASS.blue3;
+      x.fillRect(X, yy, b, b * 1.2); x.fillRect(X + W - b, yy, b, b * 1.2);
+      x.fillStyle = GLASS.white; x.beginPath(); x.arc(X + b / 2, yy + b * 0.6, b * 0.16, 0, Math.PI * 2); x.arc(X + W - b / 2, yy + b * 0.6, b * 0.16, 0, Math.PI * 2); x.fill();
+    }
+    x.beginPath(); x.rect(X, Y, b, H); x.rect(X + W - b, Y, b, H); lead(x, 1.2);
+    var mr = (W - 2 * b) * 0.42, step = mr * 2.55;
+    for (var my = ys + mr * 0.8; my + mr < Y + H - b; my += step) { // i medaglioni
+      x.beginPath(); x.arc(cx, my, mr + 3.4, 0, Math.PI * 2); x.fillStyle = GLASS.white; x.fill(); lead(x, 1.2);
+      x.beginPath(); x.arc(cx, my, mr, 0, Math.PI * 2); x.fillStyle = R() < 0.5 ? GLASS.red : GLASS.red2; x.fill(); lead(x, 1.4);
+      x.save(); x.beginPath(); x.arc(cx, my, mr - 1, 0, Math.PI * 2); x.clip(); scene(x, cx, my, mr * 0.9, R); x.restore();
+      var q = my + step / 2; // tra un medaglione e l'altro, un quadrilobo d'oro
+      if (q + mr * 0.4 < Y + H - b) { x.beginPath(); for (var a = 0; a < 4; a++) { var ang = a * Math.PI / 2; x.moveTo(cx + Math.cos(ang) * mr * 0.32 + mr * 0.17, q + Math.sin(ang) * mr * 0.32); x.arc(cx + Math.cos(ang) * mr * 0.32, q + Math.sin(ang) * mr * 0.32, mr * 0.17, 0, Math.PI * 2); } x.fillStyle = GLASS.gold; x.fill(); lead(x, 1); }
+      x.fillStyle = '#16110c'; x.fillRect(X, my - 2, W, 4); // l'armatura di ferro
+    }
+    x.beginPath(); x.arc(cx, Y + U.archH(W / 2, r) * 0.55, W * 0.16, 0, Math.PI * 2); x.fillStyle = GLASS.gold; x.fill(); lead(x, 1.2); // la rosetta in punta
+    x.restore();
+  }
+  function oculus(x, ocx, ocy, ocr) {
+    x.save(); x.beginPath(); x.arc(ocx, ocy, ocr, 0, Math.PI * 2); x.clip(); x.fillStyle = GLASS.blue; x.fillRect(ocx - ocr, ocy - ocr, ocr * 2, ocr * 2);
+    for (var p = 0; p < 6; p++) { var pa = p / 6 * Math.PI * 2; x.beginPath(); x.arc(ocx + Math.cos(pa) * ocr * 0.55, ocy + Math.sin(pa) * ocr * 0.55, ocr * 0.33, 0, Math.PI * 2); x.fillStyle = p % 2 ? GLASS.red : GLASS.gold; x.fill(); lead(x, 1.2); }
+    x.beginPath(); x.arc(ocx, ocy, ocr * 0.25, 0, Math.PI * 2); x.fillStyle = GLASS.white; x.fill(); lead(x, 1.2);
+    x.restore();
+  }
+  // la cornice di pietra di una finestra: strombatura a gradini, il davanzale (dove si posa la neve)
+  function lancetFrame(x, X, Y, W, H, r, out) {
+    var cx = X + W / 2;
+    for (var i = 3; i >= 1; i--) {
+      var e = i * 7, rr = r + e, ys = Y + U.archH(W / 2, r) - 0;
+      x.beginPath(); U.arch(x, cx, ys, W / 2 + e, rr); x.lineTo(X + W + e, Y + H + 2); x.lineTo(X - e, Y + H + 2); x.closePath();
+      x.fillStyle = i === 3 ? '#e4d7b8' : i === 2 ? '#a39373' : '#ccbc9c'; x.fill();
+    }
+    x.fillStyle = 'rgba(25,18,10,0.55)'; x.fillRect(X - 2, Y + H - 1, W + 4, 4);
+    cornice(x, X - 26, X + W + 26, Y + H + 2, 14, out);
+  }
+
+  // il rosone: lo stemma al centro, 12 petali, 24 medaglioni, la corona di trilobi, il telaio di pietra
+  function rose(x, cx, cy, Rr, R, stemma, mode) {
+    var r0 = Rr * 0.25, r1 = Rr * 0.58, r2 = Rr * 0.85, i, a;
+    if (mode !== 'stone') {
+    x.save();
+    x.beginPath(); x.arc(cx, cy, Rr, 0, Math.PI * 2); x.clip();
+    x.fillStyle = GLASS.blue2; x.fillRect(cx - Rr, cy - Rr, Rr * 2, Rr * 2);
+    // anello esterno: 24 trilobi rossi su blu
+    for (i = 0; i < 24; i++) {
+      a = (i + 0.5) / 24 * Math.PI * 2; var px = cx + Math.cos(a) * (r2 + Rr) / 2, py = cy + Math.sin(a) * (r2 + Rr) / 2, rs = (Rr - r2) * 0.36;
+      x.beginPath(); for (var t = 0; t < 3; t++) { var b = a + t * Math.PI * 2 / 3; x.moveTo(px + Math.cos(b) * rs * 0.55 + rs * 0.55, py + Math.sin(b) * rs * 0.55); x.arc(px + Math.cos(b) * rs * 0.55, py + Math.sin(b) * rs * 0.55, rs * 0.55, 0, Math.PI * 2); }
+      x.fillStyle = i % 2 ? GLASS.red : GLASS.gold; x.fill(); lead(x, 1.1);
+    }
+    // anello dei 24 medaglioni
+    for (i = 0; i < 24; i++) {
+      a = i / 24 * Math.PI * 2; var mx = cx + Math.cos(a) * (r1 + r2) / 2, my = cy + Math.sin(a) * (r1 + r2) / 2, mr = (r2 - r1) * 0.42;
+      x.beginPath(); x.arc(mx, my, mr + 2.6, 0, Math.PI * 2); x.fillStyle = GLASS.white; x.fill(); lead(x, 1);
+      x.beginPath(); x.arc(mx, my, mr, 0, Math.PI * 2); x.fillStyle = i % 3 === 0 ? GLASS.green : i % 3 === 1 ? GLASS.red : GLASS.purple; x.fill(); lead(x, 1.2);
+      x.save(); x.beginPath(); x.arc(mx, my, mr - 1, 0, Math.PI * 2); x.clip(); scene(x, mx, my, mr * 0.85, R); x.restore();
+    }
+    // i 12 petali: lancette che partono dal centro
+    for (i = 0; i < 12; i++) {
+      a = (i + 0.5) / 12 * Math.PI * 2;
+      x.save(); x.translate(cx, cy); x.rotate(a + Math.PI / 2);
+      var pw = (r1 - r0) * 0.26, pl = r1 - r0 - 8;
+      x.beginPath(); x.moveTo(-pw, -r0 - 4); x.lineTo(-pw, -r0 - pl * 0.6); U.arch(x, 0, -r0 - pl * 0.6, pw, pw * 1.6); x.lineTo(pw, -r0 - 4); x.closePath();
+      x.fillStyle = i % 2 ? GLASS.red2 : GLASS.blue3; x.fill(); lead(x, 1.2);
+      x.beginPath(); x.arc(0, -r0 - pl * 0.42, pw * 0.62, 0, Math.PI * 2); x.fillStyle = i % 2 ? GLASS.gold : GLASS.red; x.fill(); lead(x, 1);
+      x.beginPath(); x.arc(0, -r0 - pl * 0.42, pw * 0.3, 0, Math.PI * 2); x.fillStyle = GLASS.white; x.fill(); lead(x, 1);
+      for (var s = 1; s < 4; s++) { x.beginPath(); x.moveTo(-pw, -r0 - pl * s * 0.2); x.lineTo(pw, -r0 - pl * s * 0.2); lead(x, 1); }
+      x.restore();
+    }
+    // il centro: lo stemma della casata (o un fiore di vetro, se l'immagine non c'è)
+    x.beginPath(); x.arc(cx, cy, r0, 0, Math.PI * 2); x.fillStyle = '#221b16'; x.fill();
+    if (stemma && stemma.complete && stemma.naturalWidth) x.drawImage(stemma, cx - r0, cy - r0, r0 * 2, r0 * 2);
+    x.restore();
+    }
+    if (mode === 'glass') return;
+    // il traforo di pietra sopra il vetro
+    x.save();
+    function ring(r, w) { x.beginPath(); x.arc(cx, cy, r, 0, Math.PI * 2); x.strokeStyle = '#dccfb0'; x.lineWidth = w; x.stroke(); x.beginPath(); x.arc(cx, cy, r + w * 0.25, 0.15 * Math.PI, 0.85 * Math.PI); x.strokeStyle = 'rgba(30,22,12,0.5)'; x.lineWidth = w * 0.35; x.stroke(); }
+    ring(r0, 7); ring(r1, 9); ring(r2, 8);
+    x.strokeStyle = '#d9cbac'; x.lineWidth = 6;
+    for (i = 0; i < 12; i++) { a = i / 12 * Math.PI * 2; x.beginPath(); x.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0); x.lineTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1); x.stroke(); }
+    x.lineWidth = 5;
+    for (i = 0; i < 24; i++) { a = (i + 0.5) / 24 * Math.PI * 2; x.beginPath(); x.moveTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1); x.lineTo(cx + Math.cos(a) * r2, cy + Math.sin(a) * r2); x.stroke(); x.beginPath(); x.moveTo(cx + Math.cos(a) * r2, cy + Math.sin(a) * r2); x.lineTo(cx + Math.cos(a) * Rr, cy + Math.sin(a) * Rr); x.stroke(); }
+    // il telaio: tre anelli di modanatura, il più esterno con le perline
+    var fr = [[Rr + 6, 12, '#e8dcbf'], [Rr + 17, 10, '#9f8f70'], [Rr + 28, 13, '#d4c5a5']];
+    fr.forEach(function (f) { x.beginPath(); x.arc(cx, cy, f[0], 0, Math.PI * 2); x.strokeStyle = f[2]; x.lineWidth = f[1]; x.stroke(); });
+    x.fillStyle = '#f0e5ca';
+    for (i = 0; i < 48; i++) { a = i / 48 * Math.PI * 2; x.beginPath(); x.arc(cx + Math.cos(a) * (Rr + 28), cy + Math.sin(a) * (Rr + 28), 3.4, 0, Math.PI * 2); x.fill(); }
+    var sh = x.createRadialGradient(cx, cy, Rr - 4, cx, cy, Rr + 40); sh.addColorStop(0, 'rgba(20,14,8,0)'); sh.addColorStop(0.5, 'rgba(20,14,8,0)'); sh.addColorStop(1, 'rgba(20,14,8,0.25)');
+    x.fillStyle = sh; x.beginPath(); x.arc(cx, cy, Rr + 40, 0, Math.PI * 2); x.fill();
+    x.restore();
+  }
+
+  // ---------------------------------------------------------------- il doccione (la bestia di pietra che sputa l'acqua)
+  function gargoyle(x, X, Y, dir, s, out) {
+    x.save(); x.translate(X, Y); x.scale(dir * s, s);
+    x.beginPath();
+    x.moveTo(0, -14); x.lineTo(34, -20); x.quadraticCurveTo(52, -30, 66, -22); // il collo e la testa
+    x.lineTo(78, -24); x.lineTo(84, -16); x.lineTo(72, -12); x.lineTo(80, -6); x.lineTo(66, -4); // le fauci aperte
+    x.quadraticCurveTo(48, 4, 30, 6); x.lineTo(0, 10); x.closePath();
+    var g = x.createLinearGradient(0, -30, 0, 10); g.addColorStop(0, '#e6d9bb'); g.addColorStop(1, '#5c503e');
+    x.fillStyle = g; x.fill();
+    x.fillStyle = '#3a3026'; x.beginPath(); x.arc(58, -20, 2.4, 0, Math.PI * 2); x.fill(); // l'occhio
+    x.beginPath(); x.moveTo(44, -22); x.lineTo(50, -36); x.lineTo(54, -22); x.fillStyle = '#d2c4a4'; x.fill(); // il corno
+    x.restore();
+    out.spouts.push({ x: X + dir * 80 * s, y: Y - 9 * s, dir: dir });
+    out.gargs.push({ x: X + dir * 45 * s, y: Y - 10 * s, r: 48 * s });
+  }
+  // la chimera seduta sulla balaustra (come la «Stryge»): ali chiuse, il mento sulle mani
+  function chimera(x, X, Y, dir, s) {
+    x.save(); x.translate(X, Y); x.scale(dir * s, s);
+    x.beginPath();
+    x.moveTo(-16, 0); x.lineTo(-14, -26); x.quadraticCurveTo(-18, -48, -6, -58); // la schiena e l'ala
+    x.lineTo(-10, -74); x.lineTo(2, -62); x.quadraticCurveTo(10, -66, 16, -60); // le corna e la testa
+    x.lineTo(24, -54); x.lineTo(18, -46); x.quadraticCurveTo(12, -40, 14, -30); x.lineTo(18, 0); x.closePath();
+    var g = x.createLinearGradient(-18, 0, 24, 0); g.addColorStop(0, '#5d5140'); g.addColorStop(0.6, '#c8b896'); g.addColorStop(1, '#e8dcbf');
+    x.fillStyle = g; x.fill();
+    x.restore();
+  }
+
+  // ---------------------------------------------------------------- le parti grandi
+  function tower(x, X, W, V, R, out, A, side) {
+    var top = 230, G0 = 1625;
+    pier(x, X, top + 40, W, G0 - top - 40, R);
+    // i contrafforti agli angoli, con le riseghe
+    [X - 6, X + W - 44].forEach(function (bx) { pier(x, bx, top + 40, 50, G0 - top - 40, R); [560, 1000, 1400].forEach(function (yy) { cornice(x, bx - 4, bx + 54, yy, 12, out); }); });
+    // la cima: balaustra traforata, pinnacoli agli angoli, chimere
+    cornice(x, X - 14, X + W + 14, top + 40, 18, out, R);
+    balustrade(x, X - 10, X + W + 10, top, 40, out);
+    pinnacle(x, X + 20, top, 34, 120, out); pinnacle(x, X + W - 20, top, 34, 120, out);
+    chimera(x, X + 70, top - 4, 1, 0.9); chimera(x, X + W - 70, top - 4, -1, 0.9);
+    // la cella campanaria: due lancette altissime con le persiane (abat-son)
+    var bw = (W - 150) / 2, by = 330, bh = 220;
+    [X + 62, X + 62 + bw + 26].forEach(function (lx, j) {
+      lancetFrame(x, lx, by, bw, bh, bw * 0.9, out);
+      x.save();
+      x.beginPath(); U.arch(x, lx + bw / 2, by + U.archH(bw / 2, bw * 0.9), bw / 2, bw * 0.9); x.lineTo(lx + bw, by + bh); x.lineTo(lx, by + bh); x.closePath();
+      x.fillStyle = '#140f0c'; x.fill(); x.clip();
+      // la campana dietro le persiane
+      var bcx = lx + bw / 2, bcy = by + 52;
+      var bg = x.createLinearGradient(bcx - 26, 0, bcx + 26, 0); bg.addColorStop(0, '#3b2a16'); bg.addColorStop(0.4, '#8a6a3a'); bg.addColorStop(1, '#2a1d10');
+      x.fillStyle = bg; x.beginPath(); x.moveTo(bcx - 12, bcy - 26); x.quadraticCurveTo(bcx - 16, bcy + 6, bcx - 28, bcy + 30); x.lineTo(bcx + 28, bcy + 30); x.quadraticCurveTo(bcx + 16, bcy + 6, bcx + 12, bcy - 26); x.closePath(); x.fill();
+      for (var ly = by + 70; ly < by + bh; ly += 15) { // le persiane di legno inclinate
+        var lg = x.createLinearGradient(0, ly, 0, ly + 11); lg.addColorStop(0, '#6b5a45'); lg.addColorStop(1, '#2c231a');
+        x.fillStyle = lg; x.fillRect(lx, ly, bw, 11);
+      }
+      x.restore();
+      out.bells.push({ x: bcx, y: bcy, r: 60, side: side, j: j });
+    });
+    // la galleria delle statue (alla stessa altezza della targa)
+    cornice(x, X - 14, X + W + 14, 568, 14, out, R);
+    var nW = W / 4;
+    for (var n = 0; n < 4; n++) { var ncx = X + nW * (n + 0.5); niche(x, ncx, 694, nW - 16, 112); statue(x, ncx, 692, 96, R, 'king', out); }
+    cornice(x, X - 14, X + W + 14, 698, 16, out, R);
+    // le vetrate grandi: due lancette e un oculo sotto un arco (come le finestre gemelle di Notre-Dame)
+    var gw = (W - 170) / 2, gy = 820, gh = 560, ghood = W - 90;
+    x.save();
+    x.beginPath(); U.arch(x, X + W / 2, gy + 10, ghood / 2, ghood * 0.62); x.lineTo(X + W / 2 + ghood / 2, gy + 10); x.closePath();
+    x.fillStyle = '#b3a383'; x.fill(); x.strokeStyle = '#e8dcbf'; x.lineWidth = 8; x.stroke(); x.restore();
+    var ocx = X + W / 2, ocy = gy - 60, ocr = 46;
+    x.beginPath(); x.arc(ocx, ocy, ocr + 10, 0, Math.PI * 2); x.fillStyle = '#e3d6b7'; x.fill();
+    oculus(x, ocx, ocy, ocr);
+    out.glass.push({ kind: 'oculus', x: ocx, y: ocy, r: ocr });
+    [X + 70, X + 70 + gw + 30].forEach(function (lx) {
+      lancetFrame(x, lx, gy, gw, gh, gw * 0.95, out);
+      lancetGlass(x, lx, gy, gw, gh, gw * 0.95, U.rng(5000 + out.glass.length));
+      out.glass.push({ kind: 'lancet', x: lx, y: gy, w: gw, h: gh, r: gw * 0.95 });
+    });
+    colonnette(x, X + 70 + gw + 9, gy + 120, 12, gh - 120);
+    // il doccione sul contrafforte esterno
+    gargoyle(x, side < 0 ? X - 6 : X + W + 6, 556, side, 0.95, out);
+    // lo zoccolo
+    cornice(x, X - 14, X + W + 14, 1440, 16, out, R);
+    blocks(x, X - 10, 1456, W + 20, G0 - 1456, R, 42);
+    // i piccioni sul cornicione della galleria
+    out.perches.push({ x1: X + 20, x2: X + W - 20, y: 568 }, { x1: X + 20, x2: X + W - 20, y: 698 });
+  }
+
+  function sideWall(x, X1, X2, V, R, out, side) {
+    var top = 640, G0 = 1625;
+    if (X2 - X1 < 10) return;
+    blocks(x, X1, top, X2 - X1, G0 - top, R);
+    balustrade(x, X1, X2, top - 34, 34, out);
+    // le campate: contrafforte, finestra alta, contrafforte
+    var bay = 330, start = side < 0 ? X2 : X1;
+    for (var i = 0; i < 8; i++) {
+      var bx = side < 0 ? start - (i + 1) * bay : start + i * bay;
+      if (bx > X2 || bx + bay < X1) continue;
+      var px = side < 0 ? bx : bx + bay - 56;
+      pier(x, px, top - 40, 56, G0 - top + 40, R);
+      pinnacle(x, px + 28, top - 40, 40, 140, out);
+      gargoyle(x, px + (side < 0 ? 0 : 56), top + 30, side, 0.85, out);
+      var wx = side < 0 ? bx + 90 : bx + 50, ww = 150;
+      lancetFrame(x, wx, 820, ww, 560, ww * 0.9, out);
+      lancetGlass(x, wx, 820, ww, 560, ww * 0.9, U.rng(5000 + out.glass.length));
+      out.glass.push({ kind: 'lancet', x: wx, y: 820, w: ww, h: 560, r: ww * 0.9 });
+    }
+    cornice(x, X1, X2, top - 2, 16, out, R);
+    cornice(x, X1, X2, 1440, 16, out, R);
+  }
+
+  function portal(x, R, out, A) {
+    var G0 = 1625;
+    // il muro della facciata centrale
+    blocks(x, 0, 40, 1000, G0 - 40, R);
+    // in cima: la grande galleria (archetti traforati) e la balaustra
+    balustrade(x, 20, 980, 30, 40, out);
+    x.save();
+    for (var i = 0; i < 12; i++) { // gli archetti altissimi
+      var ax = 60 + i * 73.3, aw = 54;
+      x.beginPath(); x.moveTo(ax, 132); x.lineTo(ax, 104); U.arch(x, ax + aw / 2, 104, aw / 2, aw * 0.75); x.lineTo(ax + aw, 132); x.closePath();
+      x.fillStyle = '#1c1612'; x.fill(); x.strokeStyle = '#e2d5b6'; x.lineWidth = 3.5; x.stroke();
+    }
+    x.restore();
+    cornice(x, 10, 990, 70, 12, out, R);
+    cornice(x, 10, 990, 132, 14, out, R);
+    // il rosone nel suo riquadro, con i trafori ciechi negli angoli
+    var cx = 500, cy = 342, Rr = 188;
+    x.fillStyle = '#b9a989'; x.fillRect(cx - Rr - 46, cy - Rr - 38, (Rr + 46) * 2, (Rr + 38) * 2 - 4);
+    x.strokeStyle = '#e8dcbf'; x.lineWidth = 6; x.strokeRect(cx - Rr - 46, cy - Rr - 38, (Rr + 46) * 2, (Rr + 38) * 2 - 4);
+    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(function (s) { // i trilobi negli angoli
+      var tx = cx + s[0] * (Rr + 18), ty = cy + s[1] * (Rr + 8);
+      x.beginPath(); x.arc(tx, ty, 17, 0, Math.PI * 2); x.fillStyle = '#3a3128'; x.fill(); x.strokeStyle = '#e3d6b8'; x.lineWidth = 3; x.stroke();
+    });
+    rose(x, cx, cy, Rr, U.rng(5000 + out.glass.length), A.stemma, 'both');
+    out.rose = { x: cx, y: cy, r: Rr };
+    out.glass.push({ kind: 'rose', x: cx, y: cy, r: Rr });
+    // le lancette cieche ai lati del rosone e i contrafforti con i pinnacoli
+    [[58, 150], [818, 150]].forEach(function (b) {
+      for (var j = 0; j < 2; j++) { var lx = b[0] + 4 + j * 64; x.save(); x.beginPath(); U.arch(x, lx + 24, 210, 24, 38); x.lineTo(lx + 48, 520); x.lineTo(lx, 520); x.closePath(); x.fillStyle = '#4a4034'; x.fill(); x.strokeStyle = '#e6d9bb'; x.lineWidth = 3; x.stroke(); x.restore(); }
+    });
+    pier(x, 0, 0, 52, 1625, R); pier(x, 948, 0, 52, 1625, R);
+    pinnacle(x, 26, 40, 46, 150, out); pinnacle(x, 974, 40, 46, 150, out);
+    // la galleria della Vergine (balaustra) sotto il rosone
+    cornice(x, -6, 1006, 540, 14, out, R);
+    balustrade(x, 20, 980, 554, 22, null);
+    // il fregio con la targa e le statue ai lati
+    x.fillStyle = '#9f8f6f'; x.fillRect(52, 576, 896, 124);
+    [[94], [906]].forEach(function (s) { niche(x, s[0], 694, 78, 112); statue(x, s[0], 692, 98, R, 'king', out); });
+    cornice(x, -6, 1006, 700, 16, out, R);
+    out.perches.push({ x1: 70, x2: 930, y: 540 }, { x1: 30, x2: 970, y: 700 });
+    // il portale: gli archivolti (toro, statuine, gola, foglie, cappello con i gattoni) e gli stipiti strombati
+    var ys = 1135, hw = 200, r = 303;
+    var rings = [
+      [168, '#d9cbab', 'hood'], [140, '#5b4f3f', 'gola'], [112, '#cdbd9d', 'figs'], [84, '#3f362b', 'gola'], [56, '#d3c4a4', 'figs'], [28, '#4a4033', 'toro'], [0, '#c4b494', 'toro']
+    ];
+    rings.forEach(function (rg) {
+      var o = rg[0];
+      x.beginPath(); U.arch(x, 500, ys, hw + o + 28, r + o + 28); x.lineTo(500 + hw + o + 28, 1580); x.lineTo(500 - hw - o - 28, 1580); x.closePath();
+      x.fillStyle = rg[1]; x.fill();
+      x.save(); x.beginPath(); U.arch(x, 500, ys, hw + o + 27, r + o + 27); x.lineTo(500 + hw + o + 27, 1580); x.moveTo(500 - hw - o - 27, 1580); x.lineTo(500 - hw - o - 27, ys);
+      x.strokeStyle = 'rgba(14,9,5,0.55)'; x.lineWidth = 4; x.stroke(); x.restore();
+      if (rg[2] === 'figs') { // le statuine lungo l'arco
+        var rr = r + o + 14, hh = hw + o + 14, d = Math.acos((rr - hh) / rr), n = 9;
+        for (var s = 0; s < 2; s++) for (var k = 0; k < n; k++) {
+          var t = (k + 0.5) / n, ang = s === 0 ? Math.PI + d * t : -d * (1 - t), ccx = s === 0 ? 500 - hh + rr : 500 + hh - rr;
+          var fx = ccx + Math.cos(ang) * rr, fy = ys + Math.sin(ang) * rr;
+          x.save(); x.translate(fx, fy); x.rotate(ang + Math.PI / 2 + (s === 0 ? 0 : 0));
+          x.fillStyle = '#efe3c6'; x.beginPath(); x.ellipse(0, 0, 7, 11, 0, 0, Math.PI * 2); x.fill();
+          x.fillStyle = 'rgba(40,30,20,0.5)'; x.beginPath(); x.ellipse(2, 3, 5, 8, 0, 0, Math.PI * 2); x.fill();
+          x.fillStyle = '#e2d5b7'; x.beginPath(); x.arc(0, -11, 4.5, 0, Math.PI * 2); x.fill();
+          x.restore();
+        }
+        for (var yy = ys + 30; yy < 1560; yy += 46) { // e sugli stipiti
+          [500 - hw - o - 14, 500 + hw + o + 14].forEach(function (sx) { x.fillStyle = '#efe3c6'; x.beginPath(); x.ellipse(sx, yy, 7, 12, 0, 0, Math.PI * 2); x.fill(); x.fillStyle = 'rgba(40,30,20,0.45)'; x.beginPath(); x.ellipse(sx + 2, yy + 3, 5, 9, 0, 0, Math.PI * 2); x.fill(); });
+        }
+      } else if (rg[2] === 'toro') {
+        x.save(); x.beginPath(); U.arch(x, 500, ys, hw + o + 14, r + o + 14); x.lineTo(500 + hw + o + 14, 1580); x.moveTo(500 - hw - o - 14, 1580); x.lineTo(500 - hw - o - 14, ys);
+        x.strokeStyle = 'rgba(255,248,228,0.55)'; x.lineWidth = 5; x.stroke(); x.restore();
+      } else if (rg[2] === 'hood') { // il cappello con i gattoni e il fiore in cima
+        x.save(); x.beginPath(); U.arch(x, 500, ys, hw + o + 28, r + o + 28); x.strokeStyle = '#efe4c8'; x.lineWidth = 6; x.stroke(); x.restore();
+        var rh = r + o + 30, hh2 = hw + o + 30, dd = Math.acos((rh - hh2) / rh);
+        for (var s2 = 0; s2 < 2; s2++) for (var q = 1; q < 10; q++) {
+          var tt = q / 10, an = s2 === 0 ? Math.PI + dd * tt : -dd * (1 - tt), c2 = s2 === 0 ? 500 - hh2 + rh : 500 + hh2 - rh;
+          x.fillStyle = '#e4d7b8'; x.beginPath(); x.arc(c2 + Math.cos(an) * (rh + 6), ys + Math.sin(an) * (rh + 6), 6.5, 0, Math.PI * 2); x.fill();
+        }
+        var apex = ys - U.archH(hw + o + 28, r + o + 28);
+        x.fillStyle = '#ecdfc2'; x.beginPath(); x.arc(500, apex - 12, 11, 0, Math.PI * 2); x.fill();
+        x.beginPath(); x.moveTo(486, apex - 8); x.quadraticCurveTo(500, apex - 44, 514, apex - 8); x.fill();
+      }
+    });
+    // l'ombra dentro la strombatura (più scuro verso la porta)
+    var sg = x.createRadialGradient(500, 1240, 160, 500, 1200, 420); sg.addColorStop(0, 'rgba(15,10,6,0.5)'); sg.addColorStop(1, 'rgba(15,10,6,0)');
+    x.fillStyle = sg; x.beginPath(); U.arch(x, 500, ys, hw + 196, r + 196); x.lineTo(500 + hw + 196, 1580); x.lineTo(500 - hw - 196, 1580); x.closePath(); x.fill();
+    // le grandi statue sugli stipiti
+    [[228, 'saint'], [772, 'saint']].forEach(function (s) {
+      var bg = x.createLinearGradient(s[0] - 62, 0, s[0] + 62, 0); bg.addColorStop(0, 'rgba(12,8,5,0)'); bg.addColorStop(0.5, 'rgba(12,8,5,0.62)'); bg.addColorStop(1, 'rgba(12,8,5,0)');
+      x.fillStyle = bg; x.beginPath(); x.moveTo(s[0] - 62, 1452); x.lineTo(s[0] - 62, 1150); U.arch(x, s[0], 1150, 62, 80); x.lineTo(s[0] + 62, 1452); x.closePath(); x.fill();
+      x.fillStyle = '#d6c7a6'; x.beginPath(); x.moveTo(s[0] - 56, 1118); U.arch(x, s[0], 1118, 56, 74); x.lineTo(s[0] + 56, 1118); x.closePath(); x.fill(); // il baldacchino
+      statue(x, s[0], 1430, 330, R, s[1], out); x.fillStyle = '#d8c9a9'; x.fillRect(s[0] - 40, 1430, 80, 22); x.fillStyle = 'rgba(20,14,8,0.45)'; x.fillRect(s[0] - 40, 1450, 80, 3); });
+    [[150], [850]].forEach(function (s) { colonnette(x, s[0] - 7, 1150, 14, 420); });
+    // il vano della porta (le ante le mette il sito sopra) e la soglia
+    x.beginPath(); U.arch(x, 500, ys, hw, r); x.lineTo(700, 1620); x.lineTo(300, 1620); x.closePath();
+    x.fillStyle = '#0d0907'; x.fill();
+    cornice(x, -6, 1006, 1566, 14, out, R);
+    blocks(x, 0, 1580, 1000, 45, R, 45);
+    // le lanterne ai lati del portale
+    [[118, 1150], [882, 1150]].forEach(function (l) {
+      x.fillStyle = '#1b1612'; x.fillRect(l[0] - 3, l[1] - 40, 6, 40); x.fillRect(l[0] - 22, l[1] - 4, 44, 6);
+      x.beginPath(); x.moveTo(l[0] - 18, l[1]); x.lineTo(l[0] + 18, l[1]); x.lineTo(l[0] + 14, l[1] + 58); x.lineTo(l[0] - 14, l[1] + 58); x.closePath();
+      x.fillStyle = '#ffcf7a'; x.fill(); x.strokeStyle = '#1b1612'; x.lineWidth = 4; x.stroke();
+      x.beginPath(); x.moveTo(l[0] - 20, l[1]); x.lineTo(l[0], l[1] - 22); x.lineTo(l[0] + 20, l[1]); x.closePath(); x.fillStyle = '#1b1612'; x.fill();
+      x.fillRect(l[0] - 16, l[1] + 56, 32, 7);
+      out.lamps.push({ x: l[0], y: l[1] + 30, r: 360 });
+    });
+  }
+
+  function sign(x, P) {
+    var X = 150, Y = 590, W = 700, H = 96;
+    x.save();
+    x.fillStyle = 'rgba(10,8,6,0.45)'; x.fillRect(X + 6, Y + 8, W, H);
+    var g = x.createLinearGradient(0, Y, 0, Y + H); g.addColorStop(0, '#24232c'); g.addColorStop(1, '#14131a');
+    x.fillStyle = g; x.fillRect(X, Y, W, H);
+    x.strokeStyle = '#b8954d'; x.lineWidth = 4; x.strokeRect(X + 7, Y + 7, W - 14, H - 14);
+    x.strokeStyle = 'rgba(184,149,77,0.55)'; x.lineWidth = 1.5; x.strokeRect(X + 14, Y + 14, W - 28, H - 28);
+    var gold = x.createLinearGradient(0, Y + 18, 0, Y + 70); gold.addColorStop(0, '#f6dc8e'); gold.addColorStop(0.55, '#d2a54e'); gold.addColorStop(1, '#a87b31');
+    x.fillStyle = gold; x.textAlign = 'center'; x.textBaseline = 'alphabetic';
+    x.font = '700 52px LuxCinzel, Cinzel, Georgia, serif';
+    if (x.letterSpacing !== undefined) x.letterSpacing = '4px';
+    x.fillText('LUX COMICS', 500, Y + 60);
+    x.font = '400 17px LuxCinzel, Cinzel, Georgia, serif';
+    if (x.letterSpacing !== undefined) x.letterSpacing = '7px';
+    x.fillText('THE LITERARY SOCIETY', 500, Y + 83);
+    if (x.letterSpacing !== undefined) x.letterSpacing = '0px';
+    [X + 44, X + W - 44].forEach(function (sx) { x.save(); x.translate(sx, Y + 50); x.beginPath(); for (var i = 0; i < 8; i++) { var a = i * Math.PI / 4, r = i % 2 ? 4 : 13; x.lineTo(Math.cos(a) * r, Math.sin(a) * r); } x.closePath(); x.fill(); x.restore(); });
+    x.restore();
+  }
+  // il sagrato: le lastre di pietra, il gradino davanti alla porta
+  function ground(x, V, R, P) {
+    var G0 = 1625, Y1 = V.y1 + 4;
+    var g = x.createLinearGradient(0, G0, 0, Y1); g.addColorStop(0, '#8d8068'); g.addColorStop(1, '#5f5546');
+    x.fillStyle = g; x.fillRect(V.x0 - 10, G0, V.x1 - V.x0 + 20, Y1 - G0);
+    x.strokeStyle = 'rgba(30,22,14,0.45)'; x.lineWidth = 1.6;
+    for (var yy = G0 + 14, n = 0; yy < Y1; yy += 14 + n * 6, n++) { x.beginPath(); x.moveTo(V.x0 - 10, yy); x.lineTo(V.x1 + 10, yy); x.stroke(); }
+    for (var xx = Math.floor(V.x0 / 90) * 90; xx < V.x1; xx += 90) { x.beginPath(); x.moveTo(xx, G0); x.lineTo(500 + (xx - 500) * 1.35, Y1); x.stroke(); }
+    x.fillStyle = '#b3a385'; x.fillRect(270, 1618, 460, 10); x.fillStyle = 'rgba(20,14,8,0.45)'; x.fillRect(270, 1627, 460, 3);
+  }
+
+  // ---------------------------------------------------------------- la luce: notte, alba, giorno, tramonto; il cielo coperto
+  var LIGHT = {
+    notte: { amb: '#28325a', key: [170, 190, 240], keyA: 0.10, warm: 0.6, moon: 1, flood: 1 },
+    alba: { amb: '#c9b6b0', key: [255, 196, 160], keyA: 0.2, warm: 0.3, sunX: 1 },
+    giorno: { amb: '#f2ece0', key: [255, 246, 222], keyA: 0.22, warm: 0.0, sunX: 1 },
+    tramonto: { amb: '#bd9a88', key: [255, 160, 96], keyA: 0.26, warm: 0.45, sunX: -1, flood: 0 }
+  };
+  LX.LIGHT = LIGHT;
+  function light(x, V, P, out) {
+    var L = LIGHT[P.tod] || LIGHT.notte, W = V.x1 - V.x0 + 40, H = V.y1 - V.y0 + 40;
+    x.save();
+    x.globalCompositeOperation = 'source-atop';
+    // il cielo coperto spegne i contrasti
+    if (P.overcast > 0) { x.globalCompositeOperation = 'source-atop'; x.fillStyle = 'rgba(120,124,130,' + (0.22 * P.overcast) + ')'; x.fillRect(V.x0 - 20, V.y0 - 20, W, H); }
+    if (L.flood) { // di notte: pietra × luce (il cielo, i fari dal sagrato, le lanterne): la facciata dorata contro il cielo blu
+      var lm = U.canvas(x.canvas.width, x.canvas.height), m = lm.getContext('2d'); m.setTransform(x.getTransform());
+      m.fillStyle = L.amb; m.fillRect(V.x0 - 20, V.y0 - 20, W, H);
+      m.globalCompositeOperation = 'lighter';
+      var fl = (P.overcast > 0.9 ? 0.5 : 1);
+      var fg = m.createLinearGradient(0, 1700, 0, -60);
+      fg.addColorStop(0, 'rgba(255,170,90,' + 0.62 * fl + ')'); fg.addColorStop(0.4, 'rgba(240,160,90,' + 0.42 * fl + ')'); fg.addColorStop(1, 'rgba(220,150,95,' + 0.16 * fl + ')');
+      m.fillStyle = fg; m.fillRect(V.x0 - 20, V.y0 - 20, W, H);
+      (out.piers || []).forEach(function (pr) {
+        var cx = pr[0] + pr[2] / 2, cg = m.createLinearGradient(0, 1625, 0, 120);
+        cg.addColorStop(0, 'rgba(255,200,130,' + 0.4 * fl + ')'); cg.addColorStop(1, 'rgba(255,200,130,0)');
+        m.fillStyle = cg; m.beginPath(); m.moveTo(cx - 40, 1625); m.lineTo(cx - 110, 120); m.lineTo(cx + 110, 120); m.lineTo(cx + 40, 1625); m.closePath(); m.fill();
+      });
+      if (L.moon && P.overcast < 0.6) { var mg = m.createLinearGradient(V.x1, V.y0, V.x0, V.y1); mg.addColorStop(0, 'rgba(120,140,200,0.35)'); mg.addColorStop(1, 'rgba(0,0,0,0)'); m.fillStyle = mg; m.fillRect(V.x0 - 20, V.y0 - 20, W, H); }
+      out.lamps.forEach(function (l) { var g = m.createRadialGradient(l.x, l.y, 8, l.x, l.y, l.r); g.addColorStop(0, 'rgba(255,200,120,0.9)'); g.addColorStop(0.4, 'rgba(255,170,90,0.25)'); g.addColorStop(1, 'rgba(255,160,80,0)'); m.fillStyle = g; m.fillRect(l.x - l.r, l.y - l.r, l.r * 2, l.r * 2); });
+      x.save(); x.setTransform(1, 0, 0, 1, 0, 0); x.globalCompositeOperation = 'multiply'; x.drawImage(lm, 0, 0); x.restore();
+    } else { x.globalCompositeOperation = 'multiply'; x.fillStyle = L.amb; x.fillRect(V.x0 - 20, V.y0 - 20, W, H); }
+    // la luce principale: dall'alto a sinistra di giorno, bassa e calda all'alba e al tramonto
+    x.globalCompositeOperation = 'soft-light';
+    var kg = P.tod === 'tramonto' ? x.createLinearGradient(V.x1, 0, V.x0, 0) : x.createLinearGradient(V.x0, V.y0, V.x1, V.y1);
+    var ka = L.keyA * (1 - 0.7 * P.overcast);
+    kg.addColorStop(0, U.rgb(L.key, ka * 2.2)); kg.addColorStop(0.6, U.rgb(L.key, ka * 0.6)); kg.addColorStop(1, 'rgba(0,0,0,' + ka + ')');
+    x.fillStyle = kg; x.fillRect(V.x0 - 20, V.y0 - 20, W, H);
+    // bagnato: la pietra più scura
+    if (P.wet > 0) { x.globalCompositeOperation = 'multiply'; x.fillStyle = 'rgba(150,145,140,' + (0.55 * P.wet) + ')'; x.fillRect(V.x0 - 20, V.y0 - 20, W, H); }
+    // di notte la luna (da destra, fredda) e il riverbero colorato delle vetrate sulla pietra intorno
+    if (P.tod === 'notte' || P.tod === 'tramonto') {
+      x.globalCompositeOperation = 'screen';
+      out.glass.forEach(function (gl) {
+        var cx = gl.kind === 'lancet' ? gl.x + gl.w / 2 : gl.x, cy = gl.kind === 'lancet' ? gl.y + gl.h * 0.55 : gl.y, rr = gl.kind === 'lancet' ? gl.h * 0.75 : gl.r * 2.2;
+        var g = x.createRadialGradient(cx, cy, rr * 0.2, cx, cy, rr);
+        g.addColorStop(0, 'rgba(90,70,170,0.22)'); g.addColorStop(0.5, 'rgba(150,40,70,0.08)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+        x.fillStyle = g; x.fillRect(cx - rr, cy - rr, rr * 2, rr * 2);
+      });
+    }
+    if (L.sunX && P.overcast < 0.7) { // le ombre portate dei contrafforti (il sole di lato)
+      x.globalCompositeOperation = 'multiply';
+      (out.piers || []).forEach(function (pr) {
+        var sx = L.sunX > 0 ? pr[0] + pr[2] : pr[0], sw = 46 * (1 - P.overcast), g = x.createLinearGradient(sx, 0, sx + L.sunX * sw, 0);
+        g.addColorStop(0, 'rgba(70,60,80,0.55)'); g.addColorStop(1, 'rgba(70,60,80,0)');
+        x.fillStyle = g; x.fillRect(Math.min(sx, sx + L.sunX * sw), pr[1], sw, pr[3]);
+      });
+    }
+    x.globalCompositeOperation = 'screen';
+    // le lanterne (calde) e il chiarore del portale
+    if (L.warm > 0) out.lamps.forEach(function (l) {
+      var g = x.createRadialGradient(l.x, l.y, 10, l.x, l.y, l.r);
+      g.addColorStop(0, 'rgba(255,190,110,' + (0.42 * L.warm) + ')'); g.addColorStop(0.35, 'rgba(255,160,80,' + (0.16 * L.warm) + ')'); g.addColorStop(1, 'rgba(255,150,70,0)');
+      x.fillStyle = g; x.fillRect(l.x - l.r, l.y - l.r, l.r * 2, l.r * 2);
+    });
+    x.restore();
+  }
+
+  function dayGlass(x, P, out) {
+    if (P.tod === 'notte') return;
+    var dark = P.tod === 'tramonto' ? 0.45 : 0.55;
+    out.glass.forEach(function (g) {
+      x.save(); x.beginPath();
+      if (g.kind === 'lancet') { U.arch(x, g.x + g.w / 2, g.y + U.archH(g.w / 2, g.r), g.w / 2, g.r); x.lineTo(g.x + g.w, g.y + g.h); x.lineTo(g.x, g.y + g.h); x.closePath(); }
+      else x.arc(g.x, g.y, g.r, 0, Math.PI * 2);
+      x.clip();
+      x.globalCompositeOperation = 'multiply'; x.fillStyle = 'rgba(40,46,70,' + dark + ')'; x.fill();
+      x.globalCompositeOperation = 'screen';
+      var top = g.kind === 'lancet' ? g.y : g.y - g.r, bot = g.kind === 'lancet' ? g.y + g.h : g.y + g.r;
+      var rg = x.createLinearGradient(0, top, 0, bot); rg.addColorStop(0, 'rgba(190,210,235,0.32)'); rg.addColorStop(0.45, 'rgba(190,210,235,0.06)'); rg.addColorStop(1, 'rgba(190,210,235,0.14)');
+      x.fillStyle = rg; x.fill();
+      x.restore();
+    });
+  }
+  // ---------------------------------------------------------------- la neve posata (sui cornicioni, le statue, i davanzali)
+  function snow(x, V, P, out) {
+    if (!(P.snow > 0)) return;
+    var R = U.rng(77), L = P.tod === 'giorno' ? '#f7f9fc' : P.tod === 'notte' ? '#9eabcf' : '#e3d3d6';
+    x.save();
+    out.ledges.forEach(function (l) {
+      var w = l.x2 - l.x1; if (w <= 0) return;
+      var t = (5 + 9 * l.d) * P.snow, n = Math.max(2, Math.round(w / 14));
+      x.beginPath(); x.moveTo(l.x1 - 1, l.y + 1);
+      for (var i = 0; i <= n; i++) { var px = l.x1 + w * i / n, bump = Math.sin(i / n * Math.PI); x.lineTo(px, l.y - t * (0.55 + 0.45 * bump) - R() * t * 0.25); }
+      x.lineTo(l.x2 + 1, l.y + 1);
+      // qua e là la neve sborda un po'
+      x.closePath();
+      var g = x.createLinearGradient(0, l.y - t, 0, l.y + 2); g.addColorStop(0, L); g.addColorStop(1, 'rgba(150,170,210,0.9)');
+      x.fillStyle = g; x.fill();
+      if (l.d >= 0.8 && R() < 0.5 * P.snow) { // un ghiacciolo
+        for (var k = 0; k < 3; k++) { var ix = l.x1 + R() * w, il = 6 + R() * 22; x.beginPath(); x.moveTo(ix - 2, l.y + 1); x.lineTo(ix, l.y + il); x.lineTo(ix + 2, l.y + 1); x.fillStyle = 'rgba(220,232,250,0.8)'; x.fill(); }
+      }
+    });
+    // per terra
+    var gy = 1625, Y1 = V.y1 + 4;
+    var gg = x.createLinearGradient(0, gy - 6, 0, Y1); gg.addColorStop(0, L); gg.addColorStop(1, P.tod === 'notte' ? 'rgba(92,104,140,1)' : 'rgba(160,178,215,1)');
+    x.fillStyle = gg; x.beginPath(); x.moveTo(V.x0 - 10, Y1);
+    for (var xx = V.x0 - 10; xx <= V.x1 + 10; xx += 30) x.lineTo(xx, gy - 4 - 6 * P.snow - Math.sin(xx * 0.013) * 5 * P.snow - R() * 3);
+    x.lineTo(V.x1 + 10, Y1); x.closePath(); x.globalAlpha = Math.min(1, 0.4 + P.snow); x.fill();
+    x.restore();
+  }
+
+  // l'acqua: i riflessi delle luci sul selciato bagnato
+  function wetGround(x, V, P, out) {
+    if (!(P.wet > 0)) return;
+    x.save(); x.globalCompositeOperation = 'lighter';
+    var warm = (LIGHT[P.tod] || LIGHT.notte).warm;
+    out.lamps.forEach(function (l) {
+      var g = x.createLinearGradient(0, 1625, 0, V.y1); g.addColorStop(0, 'rgba(255,190,110,' + (0.35 * P.wet * Math.max(warm, 0.2)) + ')'); g.addColorStop(1, 'rgba(255,190,110,0)');
+      x.fillStyle = g; x.fillRect(l.x - 14, 1625, 28, V.y1 - 1625);
+    });
+    var sky = x.createLinearGradient(0, 1625, 0, V.y1); sky.addColorStop(0, 'rgba(170,190,220,' + (0.16 * P.wet) + ')'); sky.addColorStop(1, 'rgba(170,190,220,0)');
+    x.fillStyle = sky; x.fillRect(V.x0, 1625, V.x1 - V.x0, V.y1 - 1625);
+    x.restore();
+  }
+
+  // ---------------------------------------------------------------- tutto insieme
+  LX.drawFacade = function (cv, V, P, A) {
+    var x = cv.getContext('2d'), dpr = V.dpr;
+    x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
+    x.setTransform(dpr * V.k, 0, 0, dpr * V.k, dpr * V.ox, dpr * V.oy);
+    PIERS = [];
+    var R = U.rng(1163), out = { ledges: [], spouts: [], gargs: [], perches: [], glass: [], lamps: [], bells: [], rose: null, towers: [] };
+    var TW = 420, gap = 12;
+    // dietro: i muri laterali; poi le torri; poi la facciata centrale; davanti il sagrato
+    sideWall(x, V.x0 - 20, -gap - TW, V, R, out, -1);
+    sideWall(x, 1000 + gap + TW, V.x1 + 20, V, R, out, 1);
+    if (V.x0 < -gap) { tower(x, -gap - TW, TW, V, R, out, A, -1); out.towers.push([-gap - TW, -gap]); }
+    if (V.x1 > 1000 + gap) { tower(x, 1000 + gap, TW, V, R, out, A, 1); out.towers.push([1000 + gap, 1000 + gap + TW]); }
+    portal(x, R, out, A);
+    ground(x, V, R, P);
+    var mask = U.canvas(cv.width, cv.height); mask.getContext('2d').drawImage(cv, 0, 0);
+    grain(x, V);
+    light(x, V, P, out);
+    dayGlass(x, P, out);
+    sign(x, P);
+    x.save(); x.setTransform(1, 0, 0, 1, 0, 0); x.globalCompositeOperation = 'destination-in'; x.drawImage(mask, 0, 0); x.restore();
+    x.setTransform(dpr * V.k, 0, 0, dpr * V.k, dpr * V.ox, dpr * V.oy);
+    snow(x, V, P, out);
+    wetGround(x, V, P, out);
+    out.piers = PIERS;
+    return out;
+  };
+
+  // le vetrate da sole (accese da dentro): un secondo strato per la luce colorata della notte e per i tocchi
+  LX.drawGlassGlow = function (cv, V, out, A) {
+    var x = cv.getContext('2d'), dpr = V.dpr;
+    x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
+    x.setTransform(dpr * V.k, 0, 0, dpr * V.k, dpr * V.ox, dpr * V.oy);
+    out.glass.forEach(function (g, i) {
+      var RR = U.rng(5000 + i);
+      if (g.kind === 'rose') { rose(x, g.x, g.y, g.r, RR, A.stemma, 'glass'); x.save(); x.globalCompositeOperation = 'destination-out'; rose(x, g.x, g.y, g.r, RR, null, 'stone'); x.restore(); }
+      else if (g.kind === 'lancet') lancetGlass(x, g.x, g.y, g.w, g.h, g.r, RR);
+      else oculus(x, g.x, g.y, g.r);
+    });
+  };
+})(window);
+
+/* Il cielo e il meteo che si muovono (stelle, luna con la fase vera, sole, nuvole, pioggia con gli schizzi e i
+   doccioni che buttano acqua, temporale con i fulmini, neve, vento con foglie e petali, nebbia) e la scena intera. */
+(function (G) {
+  'use strict';
+  var LX = G.LuxIngresso, U = LX.util;
+
+  // ---------------------------------------------------------------- che tempo fa: i numeri di ogni meteo
+  var WX = {
+    sereno: { cloud: 0.12, dark: 0, rain: 0, snow: 0, wind: 0.15, fog: 0, over: 0 },
+    nuvole: { cloud: 0.7, dark: 0.25, rain: 0, snow: 0, wind: 0.3, fog: 0, over: 0.45 },
+    pioggia: { cloud: 1, dark: 0.55, rain: 1, snow: 0, wind: 0.35, fog: 0.25, over: 0.85, wet: 1 },
+    temporale: { cloud: 1, dark: 0.85, rain: 1.6, snow: 0, wind: 0.8, fog: 0.15, over: 1, wet: 1, bolt: 1 },
+    neve: { cloud: 0.95, dark: 0.3, rain: 0, snow: 1, wind: 0.2, fog: 0.15, over: 0.7, lying: 1 },
+    vento: { cloud: 0.45, dark: 0.1, rain: 0, snow: 0, wind: 1.6, fog: 0, over: 0.25, leaves: 1 },
+    nebbia: { cloud: 0.5, dark: 0.2, rain: 0, snow: 0, wind: 0.08, fog: 1, over: 0.75 }
+  };
+  LX.WX = WX;
+  var SKY = { // [in alto, all'orizzonte]
+    notte: ['#050a1d', '#1a2556'], alba: ['#33457a', '#f3ad8c'], giorno: ['#2f6fc4', '#b9d6f0'], tramonto: ['#262857', '#f28a48']
+  };
+  var GREY = { notte: ['#0c0f18', '#262a36'], alba: ['#5c5f6e', '#a99a96'], giorno: ['#7d8794', '#c3c9d1'], tramonto: ['#3d3a4a', '#a3786a'] };
+
+  // ---------------------------------------------------------------- le nuvole (una striscia larga che si ripete)
+  function cloudStrip(w, h, cover, tod, dark, seed) {
+    var c = U.canvas(w, h), x = c.getContext('2d'), R = U.rng(seed), n = Math.round(10 + cover * 60);
+    var lit = tod === 'notte' ? [70, 80, 110] : tod === 'giorno' ? [255, 255, 255] : tod === 'alba' ? [255, 206, 190] : [255, 170, 120];
+    var sh = tod === 'notte' ? [12, 14, 26] : [110, 115, 130];
+    lit = U.mixc(lit, [120, 124, 132], dark * 0.75); sh = U.mixc(sh, [30, 32, 40], dark);
+    for (var i = 0; i < n; i++) {
+      var cx = R() * w, cy = h * (0.25 + R() * 0.5), s = h * (0.12 + R() * 0.22) * (0.6 + cover * 0.6), puffs = 5 + Math.floor(R() * 7);
+      for (var p = 0; p < puffs; p++) {
+        var px = cx + (R() - 0.5) * s * 3.2, py = cy + (R() - 0.5) * s * 0.7, r = s * (0.5 + R() * 0.7);
+        [px - w, px, px + w].forEach(function (qx) { // si ripete ai bordi
+          if (qx + r < 0 || qx - r > w) return;
+          var g = x.createRadialGradient(qx - r * 0.2, py - r * 0.35, r * 0.1, qx, py, r);
+          g.addColorStop(0, U.rgb(lit, 0.55 + cover * 0.3)); g.addColorStop(0.55, U.rgb(U.mixc(lit, sh, 0.45), 0.4 + cover * 0.3)); g.addColorStop(1, U.rgb(sh, 0));
+          x.fillStyle = g; x.beginPath(); x.arc(qx, py, r, 0, Math.PI * 2); x.fill();
+        });
+      }
+    }
+    return c;
+  }
+  // la luna, con la sua fase (illuminata la parte giusta) e i «mari»
+  function moonSprite(size, phase) {
+    var c = U.canvas(size * 3, size * 3), x = c.getContext('2d'), m = size * 1.5, r = size * 0.5;
+    var halo = x.createRadialGradient(m, m, r * 0.9, m, m, size * 1.5); halo.addColorStop(0, 'rgba(210,220,255,0.35)'); halo.addColorStop(1, 'rgba(210,220,255,0)');
+    x.fillStyle = halo; x.fillRect(0, 0, size * 3, size * 3);
+    var d = U.canvas(size, size), y = d.getContext('2d');
+    var g = y.createRadialGradient(r * 0.8, r * 0.75, r * 0.1, r, r, r); g.addColorStop(0, '#fbf7e8'); g.addColorStop(1, '#cfcab8');
+    y.fillStyle = g; y.beginPath(); y.arc(r, r, r, 0, Math.PI * 2); y.fill();
+    var R = U.rng(29); y.globalCompositeOperation = 'multiply';
+    for (var i = 0; i < 14; i++) { var mx = r + (R() - 0.5) * r * 1.3, my = r + (R() - 0.5) * r * 1.3, mr = r * (0.08 + R() * 0.25); var mg = y.createRadialGradient(mx, my, 0, mx, my, mr); mg.addColorStop(0, 'rgba(150,150,140,0.55)'); mg.addColorStop(1, 'rgba(150,150,140,0)'); y.fillStyle = mg; y.beginPath(); y.arc(mx, my, mr, 0, Math.PI * 2); y.fill(); }
+    // l'ombra della fase: un'ellisse che scorre
+    y.globalCompositeOperation = 'source-atop';
+    var k = Math.cos(phase * Math.PI * 2), waxing = phase < 0.5;
+    y.fillStyle = 'rgba(8,12,30,0.93)'; y.beginPath();
+    if (waxing) { y.arc(r, r, r, Math.PI / 2, Math.PI * 1.5, false); y.ellipse(r, r, Math.abs(k) * r, r, 0, -Math.PI / 2, Math.PI / 2, k < 0); }
+    else { y.arc(r, r, r, -Math.PI / 2, Math.PI / 2, false); y.ellipse(r, r, Math.abs(k) * r, r, 0, Math.PI / 2, Math.PI * 1.5, k < 0); }
+    y.fill();
+    x.drawImage(d, m - r, m - r);
+    return c;
+  }
+  function flakeSprite(s, blur) {
+    var c = U.canvas(s, s), x = c.getContext('2d'), g = x.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+    g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(blur ? 0.25 : 0.55, 'rgba(250,252,255,' + (blur ? 0.55 : 0.95) + ')'); g.addColorStop(1, 'rgba(250,252,255,0)');
+    x.fillStyle = g; x.fillRect(0, 0, s, s); return c;
+  }
+  function leafSprite(col, kind) {
+    var c = U.canvas(40, 40), x = c.getContext('2d'); x.translate(20, 20);
+    if (kind === 'petal') { x.fillStyle = col; x.beginPath(); x.ellipse(0, 0, 8, 12, 0, 0, Math.PI * 2); x.fill(); x.fillStyle = 'rgba(255,255,255,0.35)'; x.beginPath(); x.ellipse(-2, -3, 3, 6, 0.2, 0, Math.PI * 2); x.fill(); return c; }
+    x.fillStyle = col; x.beginPath(); x.moveTo(0, -16); x.bezierCurveTo(12, -10, 13, 6, 0, 16); x.bezierCurveTo(-13, 6, -12, -10, 0, -16); x.fill();
+    x.strokeStyle = 'rgba(60,30,10,0.45)'; x.lineWidth = 1.2; x.beginPath(); x.moveTo(0, -14); x.lineTo(0, 17); x.stroke();
+    return c;
+  }
+  function fogStrip(w, h, seed) {
+    var n = U.noise(256, 4, 4, seed, 0, 255), c = U.canvas(w, h), x = c.getContext('2d');
+    x.drawImage(n, 0, 0, w, h);
+    var d = x.getImageData(0, 0, w, h), a = d.data;
+    for (var i = 0; i < a.length; i += 4) { var v = a[i] / 255, al = U.smooth((v - 0.35) / 0.5); a[i] = a[i + 1] = a[i + 2] = 225; a[i + 3] = al * 200; }
+    x.putImageData(d, 0, 0);
+    return c;
+  }
+
+  // ---------------------------------------------------------------- la scena
+  function Scene(root, opts) {
+    this.root = root; this.opts = opts || {};
+    this.back = root.querySelector('[data-li="back"]'); this.front = root.querySelector('[data-li="front"]');
+    this.st = { tod: 'auto', meteo: 'auto', stagione: 'auto', tema: 'auto' };
+    this.A = this.opts.assets || {};
+    this.t = 0; this.last = 0; this.wind = 0; this.gust = 0; this.flash = 0; this.bolt = null; this.boltT = 3;
+    this.drops = []; this.flakes = []; this.leaves = []; this.splash = []; this.streams = []; this.ripples = []; this.fx = [];
+    this.reduced = false; try { this.reduced = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    this.lite = !!this.opts.lite;
+    var self = this;
+    this._onResize = function () { clearTimeout(self._rt); self._rt = setTimeout(function () { self.build(); }, 120); };
+    if (!this.opts.layout) addEventListener('resize', this._onResize); // (nel sito la posizione la decide il sito, che chiama build)
+    this._vis = function () { if (!document.hidden) self.loop(); };
+    document.addEventListener('visibilitychange', this._vis);
+    if (LX.input) this._unin = LX.input(this);
+  }
+  Scene.prototype.resolved = function () {
+    var now = this.opts.now ? this.opts.now() : new Date(), s = this.st, g = U.geo(this.opts.geo ? this.opts.geo() : null, now);
+    var r = {
+      tod: s.tod === 'auto' ? U.autoTod(now, g) : s.tod,
+      stagione: s.stagione === 'auto' ? U.autoSeason(now, g) : s.stagione,
+      tema: s.tema === 'auto' ? U.autoTheme(now) : s.tema,
+      meteo: s.meteo === 'auto' ? ((typeof this.opts.realWeather === 'function' ? this.opts.realWeather() : this.opts.realWeather) || 'sereno') : s.meteo, // (nel sito: l'ultimo meteo della Home)
+      phase: U.moonPhase(now), now: now
+    };
+    return r;
+  };
+  Scene.prototype.set = function (patch) {
+    for (var k in patch) if (patch[k] !== undefined) this.st[k] = patch[k];
+    this.rebuild();
+  };
+  // più richieste vicine (immagine arrivata, font, scelte di chi amministra): si ridisegna una volta sola
+  Scene.prototype.rebuild = function () { var s = this; clearTimeout(this._bt); this._bt = setTimeout(function () { if (!s.dead) s.build(); }, 30); };
+  Scene.prototype.build = function () {
+    var w = this.root.clientWidth || innerWidth, h = this.root.clientHeight || innerHeight;
+    var dpr = Math.min(window.devicePixelRatio || 1, this.lite ? 1 : (w < 700 ? 1.6 : 2));
+    var V = this.opts.layout ? this.opts.layout(w, h) : LX.layout(w, h);
+    if (V.x0 === undefined) { V.x0 = -V.ox / V.k; V.x1 = (w - V.ox) / V.k; V.y0 = -V.oy / V.k; V.y1 = (h - V.oy) / V.k; }
+    V.w = w; V.h = h; V.dpr = dpr; this.V = V;
+    var S = this.S = this.resolved(), W = WX[S.meteo] || WX.sereno;
+    this.W = W;
+    [this.back, this.front].forEach(function (c) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); c.style.width = w + 'px'; c.style.height = h + 'px'; });
+    // la facciata (ferma: si ridisegna solo se cambia qualcosa)
+    var P = { tod: S.tod, overcast: W.over, wet: W.wet ? 1 : 0, snow: (W.lying || (S.stagione === 'inverno' && S.meteo === 'neve')) ? 1 : 0, season: S.stagione, theme: S.tema };
+    this.P = P;
+    this.fac = this.fac || document.createElement('canvas'); this.fac.width = this.back.width; this.fac.height = this.back.height;
+    this.out = LX.drawFacade(this.fac, V, P, this.A);
+    this.glow = this.glow || document.createElement('canvas'); this.glow.width = this.back.width; this.glow.height = this.back.height;
+    LX.drawGlassGlow(this.glow, V, this.out, this.A);
+    this.deco = this.deco || document.createElement('canvas'); this.deco.width = this.back.width; this.deco.height = this.back.height;
+    this.live = LX.drawTheme ? LX.drawTheme(this.deco, V, P, S, this.out, this) : null;
+    // le decorazioni ferme entrano nella facciata (un livello a tutto schermo in meno a ogni fotogramma); dove ci sono
+    // le decorazioni la luce delle vetrate non passa (l'albero davanti a una finestra resta scuro)
+    var gx = this.glow.getContext('2d'), fx = this.fac.getContext('2d');
+    gx.setTransform(1, 0, 0, 1, 0, 0); gx.globalCompositeOperation = 'destination-out'; gx.drawImage(this.deco, 0, 0); gx.globalCompositeOperation = 'source-over';
+    fx.setTransform(1, 0, 0, 1, 0, 0); fx.drawImage(this.deco, 0, 0);
+    this.deco.width = this.deco.height = 1; // (la memoria si libera)
+    // fin dove si vede il cielo (sotto c'è solo la facciata): il cielo si disegna solo lì
+    var sm = U.canvas(Math.max(1, Math.round(w / 8)), Math.max(1, Math.round(h / 8))), smx = sm.getContext('2d');
+    smx.drawImage(this.fac, 0, 0, sm.width, sm.height);
+    var ad = smx.getImageData(0, 0, sm.width, sm.height).data, skyRow = -1;
+    for (var yy = sm.height - 1; yy >= 0 && skyRow < 0; yy--) for (var xx = 0; xx < sm.width; xx++) if (ad[(yy * sm.width + xx) * 4 + 3] < 250) { skyRow = yy; break; }
+    this.skyB = Math.min(h, (skyRow + 2) * h / sm.height);
+    this.skyFront = !V.wide || this.skyB < h * 0.3; // (sul telefono il cielo è una striscia: i fuochi d'artificio si vedono davanti al castello)
+    var keep = this._keepActors && this.cast ? this.cast.actors : null; this._keepActors = false;
+    this.cast = LX.makeCast ? LX.makeCast(this) : null; // le candele, gli animali, i personaggi delle feste, le persone
+    if (keep && this.cast) this.cast.actors = keep; // (passando alla versione leggera chi vola o cammina resta dov'è)
+    // il cielo: le nuvole in due strisce, le stelle, la luna
+    var sw = Math.round(w * dpr * 1.6), sh = Math.round(h * dpr * 0.55);
+    this.clouds = [cloudStrip(sw, sh, W.cloud, S.tod, W.dark, 7), cloudStrip(sw, Math.round(sh * 0.8), W.cloud * 0.8, S.tod, W.dark * 0.7, 19)];
+    var R = U.rng(91); this.stars = [];
+    for (var i = 0; i < 260; i++) { var st = [R() * w, R() * h * 0.75, 0.4 + R() * 1.3, R() * 6.28, 0.5 + R() * 2]; if (st[1] < this.skyB) this.stars.push(st); } // (solo dove si vedono)
+    this.moon = moonSprite(Math.round(54 * dpr), S.phase);
+    this.flake = [flakeSprite(Math.round(10 * dpr), false), flakeSprite(Math.round(22 * dpr), true)];
+    var leafCols = S.stagione === 'primavera' ? ['#f7c6d9', '#fbe3ec', '#f2a7c3'] : S.stagione === 'autunno' ? ['#c2491d', '#e08a2c', '#a6311f', '#d9a33a'] : S.stagione === 'estate' ? ['#6f9a3a', '#88b04b', '#c9b46a'] : ['#8a7a5c', '#6e624c'];
+    this.leafSpr = leafCols.map(function (c) { return leafSprite(c, S.stagione === 'primavera' ? 'petal' : 'leaf'); });
+    this.fog = W.fog ? [fogStrip(Math.round(w * dpr * 1.5), Math.round(h * dpr * 0.5), 3), fogStrip(Math.round(w * dpr * 1.5), Math.round(h * dpr * 0.4), 8)] : null;
+    // le particelle: quante, secondo lo schermo e il telefono
+    var area = (w * h) / (1280 * 760), lite = this.lite ? 0.45 : 1;
+    this.nRain = Math.round(700 * W.rain * area * lite);
+    this.nSnow = Math.round(420 * W.snow * area * lite);
+    this.nLeaf = Math.round((W.leaves || (S.stagione === 'autunno' && W.wind > 0.2) ? 40 : S.stagione === 'primavera' && W.rain === 0 && W.snow === 0 ? 18 : 0) * area * lite);
+    this.drops.length = 0; this.flakes.length = 0; this.leaves.length = 0; this.splash.length = 0;
+    for (i = 0; i < this.nRain; i++) this.drops.push(this.newDrop(true));
+    for (i = 0; i < this.nSnow; i++) this.flakes.push(this.newFlake(true));
+    for (i = 0; i < this.nLeaf; i++) this.leaves.push(this.newLeaf(true));
+    this.render(0);
+    this.loop();
+    if (this.opts.onBuild) this.opts.onBuild(S, this);
+  };
+  Scene.prototype.toScreen = function (ux, uy) { var V = this.V; return [V.ox + ux * V.k, V.oy + uy * V.k]; };
+  Scene.prototype.toUnits = function (sx, sy) { var V = this.V; return [(sx - V.ox) / V.k, (sy - V.oy) / V.k]; };
+
+  Scene.prototype.newDrop = function (any) {
+    var V = this.V, z = Math.random();
+    return { x: Math.random() * (V.w + 200) - 100, y: any ? Math.random() * V.h : -20 - Math.random() * 80, z: z, v: 900 + z * 900, l: 10 + z * 26 };
+  };
+  Scene.prototype.newFlake = function (any) {
+    var V = this.V, z = Math.random();
+    return { x: Math.random() * (V.w + 200) - 100, y: any ? Math.random() * V.h : -20, z: z, v: 25 + z * 55, r: 1 + z * 4.5, ph: Math.random() * 6.28 };
+  };
+  Scene.prototype.newLeaf = function (any) {
+    var V = this.V;
+    return { x: any ? Math.random() * V.w : (this.wind >= 0 ? -30 : V.w + 30), y: any ? Math.random() * V.h * 0.85 : Math.random() * V.h * 0.7, z: 0.4 + Math.random() * 0.6, rot: Math.random() * 6.28, vr: (Math.random() - 0.5) * 4, ph: Math.random() * 6.28, s: Math.floor(Math.random() * 4), vy: 30 + Math.random() * 40 };
+  };
+
+  // ---------------------------------------------------------------- un fotogramma
+  Scene.prototype.render = function (dt) {
+    var V = this.V, S = this.S, W = this.W, b = this.back.getContext('2d'), f = this.front.getContext('2d'), dpr = V.dpr, w = V.w, h = V.h;
+    var t = this.t, self = this;
+    // il vento: quello del meteo, le raffiche, e quello che fa chi trascina col dito
+    var base = W.wind * (this.opts.windDir || 1);
+    this.gust *= Math.pow(0.35, dt);
+    this.wind = base * (0.75 + 0.35 * Math.sin(t * 0.7) * Math.sin(t * 0.23 + 1)) + this.gust;
+    // ---- dietro: il cielo
+    b.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var skyB = this.skyB || h; // (sotto, la facciata copre tutto: lì il cielo non si disegna)
+    b.save(); b.beginPath(); b.rect(0, 0, w, skyB); b.clip();
+    var top = SKY[S.tod] || SKY.notte, grey = GREY[S.tod] || GREY.notte, o = W.over;
+    var g = b.createLinearGradient(0, 0, 0, h);
+    g.addColorStop(0, U.rgb(U.mixc(U.hex(top[0]), U.hex(grey[0]), o))); g.addColorStop(1, U.rgb(U.mixc(U.hex(top[1]), U.hex(grey[1]), o)));
+    b.fillStyle = g; b.fillRect(0, 0, w, skyB);
+    if (S.tod === 'notte' && W.cloud < 0.98) { // le stelle che brillano
+      var sa = 1 - W.cloud * 0.9;
+      for (var i = 0; i < this.stars.length; i++) { var s = this.stars[i], a = sa * (0.55 + 0.45 * Math.sin(t * s[4] + s[3])); b.fillStyle = 'rgba(235,240,255,' + a.toFixed(3) + ')'; b.fillRect(s[0], s[1], s[2], s[2]); }
+    }
+    if (S.tod === 'notte' && W.cloud < 0.97) { var ms = 54, mx = w * 0.86 - ms * 1.5, my = h * 0.14 - ms * 1.5; b.globalAlpha = 1 - W.cloud * 0.75; b.drawImage(this.moon, mx, my, ms * 3, ms * 3); b.globalAlpha = 1; }
+    if (S.tod !== 'notte') this.sun(b, w, h, S, W, t);
+    if (this.bolt && this.bolt.t > 0) this.drawBolt(b);
+    if (this.live && this.live.sky && !this.skyFront) this.live.sky(b, dt, t);
+    // le nuvole che passano (più veloci col vento)
+    for (var c = 0; c < 2; c++) {
+      var cl = this.clouds[c]; if (!cl) continue;
+      var cw = cl.width / dpr, ch = cl.height / dpr, sp = (6 + 22 * Math.abs(this.wind)) * (c ? 0.6 : 1) * (this.wind >= 0 ? 1 : -1);
+      this['cx' + c] = ((this['cx' + c] || 0) + sp * dt) % cw;
+      var off = this['cx' + c], yy = c ? h * 0.08 : -h * 0.04;
+      b.globalAlpha = Math.min(1, 0.35 + W.cloud);
+      b.drawImage(cl, off - cw, yy, cw, ch); b.drawImage(cl, off, yy, cw, ch);
+      b.globalAlpha = 1;
+    }
+    b.restore();
+    // la facciata (con le decorazioni), le vetrate accese (con il tremolio delle candele dentro)
+    b.setTransform(1, 0, 0, 1, 0, 0);
+    b.drawImage(this.fac, 0, 0);
+    var night = S.tod === 'notte' ? 1 : S.tod === 'tramonto' ? 0.55 : S.tod === 'alba' ? 0.3 : 0;
+    var gl = night * (0.62 + 0.06 * Math.sin(t * 7.3) * Math.sin(t * 3.1)) + (this.roseBoost || 0) * 0.6;
+    if (gl > 0.01) { b.globalCompositeOperation = 'screen'; b.globalAlpha = Math.min(1, gl); b.drawImage(this.glow, 0, 0); b.globalAlpha = 1; b.globalCompositeOperation = 'source-over'; }
+    if (this.roseBoost) this.roseBoost = Math.max(0, this.roseBoost - dt * 0.12);
+    if (this.live && this.live.sky && this.skyFront) { b.setTransform(dpr, 0, 0, dpr, 0, 0); this.live.sky(b, dt, t); b.setTransform(1, 0, 0, 1, 0, 0); }
+    if (this.live && this.live.over) { b.setTransform(dpr, 0, 0, dpr, 0, 0); this.live.over(b, dt, t); }
+    if (this.cast) { b.setTransform(dpr, 0, 0, dpr, 0, 0); this.cast.over(b, dt, t); }
+    // il lampo illumina la facciata
+    if (this.flash > 0) { b.setTransform(1, 0, 0, 1, 0, 0); b.globalCompositeOperation = 'screen'; b.fillStyle = 'rgba(200,210,255,' + (this.flash * 0.55).toFixed(3) + ')'; b.fillRect(0, 0, this.back.width, this.back.height); b.globalCompositeOperation = 'source-over'; }
+    // ---- davanti: pioggia, neve, foglie, schizzi, nebbia
+    f.setTransform(1, 0, 0, 1, 0, 0); f.clearRect(0, 0, this.front.width, this.front.height); f.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var gy = V.oy + 1625 * V.k;
+    if (this.cast) this.cast.ground(f, dt, t);
+    if (this.drops.length) this.rain(f, dt, gy);
+    if (this.flakes.length) this.snow(f, dt);
+    if (this.leaves.length) this.leaf(f, dt);
+    if (W.rain) this.spouts(f, dt);
+    if (this.fog) {
+      for (var k = 0; k < 2; k++) {
+        var fg = this.fog[k], fw = fg.width / dpr, fh = fg.height / dpr;
+        this['fx' + k] = ((this['fx' + k] || 0) + (8 + k * 6 + 10 * this.wind) * dt) % fw;
+        f.globalAlpha = W.fog * (k ? 0.55 : 0.8) * (S.tod === 'notte' ? 0.55 : 0.9);
+        var fy = k ? h * 0.45 : h - fh * 0.9;
+        f.drawImage(fg, this['fx' + k] - fw, fy, fw, fh); f.drawImage(fg, this['fx' + k], fy, fw, fh);
+      }
+      f.globalAlpha = 1;
+    }
+    if (this.live && this.live.front) this.live.front(f, dt, t);
+    for (i = this.fx.length - 1; i >= 0; i--) { if (!this.fx[i](f, dt)) this.fx.splice(i, 1); }
+    if (this.flash > 0) { f.fillStyle = 'rgba(235,240,255,' + (this.flash * 0.35).toFixed(3) + ')'; f.fillRect(0, 0, w, h); this.flash = Math.max(0, this.flash - dt * 3.2); }
+    // il temporale: ogni tanto un fulmine
+    if (W.bolt && !this.reduced) { this.boltT -= dt; if (this.boltT <= 0) { this.strike(); this.boltT = 4 + Math.random() * 9; } }
+    if (this.bolt) this.bolt.t -= dt;
+  };
+
+  Scene.prototype.sun = function (b, w, h, S, W, t) {
+    var pos = S.tod === 'giorno' ? [w * 0.82, h * 0.12] : S.tod === 'alba' ? [w * 0.1, h * 0.5] : [w * 0.9, h * 0.5];
+    var a = 1 - W.cloud * 0.85; if (a <= 0.02) return;
+    var col = S.tod === 'giorno' ? '255,250,230' : S.tod === 'alba' ? '255,205,160' : '255,170,100';
+    var g = b.createRadialGradient(pos[0], pos[1], 4, pos[0], pos[1], Math.max(w, h) * 0.55);
+    g.addColorStop(0, 'rgba(' + col + ',' + (0.95 * a) + ')'); g.addColorStop(0.05, 'rgba(' + col + ',' + (0.55 * a) + ')'); g.addColorStop(0.3, 'rgba(' + col + ',' + (0.12 * a) + ')'); g.addColorStop(1, 'rgba(' + col + ',0)');
+    b.globalCompositeOperation = 'screen'; b.fillStyle = g; b.fillRect(0, 0, w, h);
+    // i raggi (lentissimi)
+    b.save(); b.translate(pos[0], pos[1]); b.rotate(t * 0.01);
+    for (var i = 0; i < 9; i++) { b.rotate(Math.PI * 2 / 9); var rg = b.createLinearGradient(0, 0, Math.max(w, h), 0); rg.addColorStop(0, 'rgba(' + col + ',' + (0.10 * a) + ')'); rg.addColorStop(1, 'rgba(' + col + ',0)'); b.fillStyle = rg; b.beginPath(); b.moveTo(0, 0); b.lineTo(Math.max(w, h), -40 - i * 7); b.lineTo(Math.max(w, h), 40 + i * 5); b.closePath(); b.fill(); }
+    b.restore(); b.globalCompositeOperation = 'source-over';
+    b.fillStyle = 'rgba(' + col + ',' + a + ')'; b.beginPath(); b.arc(pos[0], pos[1], S.tod === 'giorno' ? 22 : 30, 0, Math.PI * 2); b.fill();
+  };
+
+  // ---- il fulmine: un ramo che si spezza, la luce, e (se c'è il suono) il tuono dopo un attimo
+  Scene.prototype.strike = function (sx) {
+    var V = this.V, x0 = sx !== undefined ? sx : V.w * (0.08 + Math.random() * 0.84), pts = [[x0, 0]], y = 0, xx = x0, branches = [];
+    var end = V.oy + 300 * V.k + Math.random() * V.h * 0.25;
+    while (y < end) { y += 12 + Math.random() * 26; xx += (Math.random() - 0.5) * 40; pts.push([xx, y]); if (Math.random() < 0.18) { var bp = [[xx, y]], by = y, bx = xx; for (var i = 0; i < 6; i++) { by += 10 + Math.random() * 18; bx += (Math.random() - 0.3) * 30 * (Math.random() < 0.5 ? -1 : 1); bp.push([bx, by]); } branches.push(bp); } }
+    this.bolt = { pts: pts, br: branches, t: 0.35 };
+    this.flash = 1;
+    if (this.opts.onThunder) this.opts.onThunder(0.6 + Math.random());
+  };
+  Scene.prototype.drawBolt = function (b) {
+    var B = this.bolt, a = Math.min(1, B.t / 0.2);
+    b.save(); b.lineCap = 'round'; b.lineJoin = 'round';
+    [[14, 'rgba(160,170,255,' + (0.18 * a) + ')'], [6, 'rgba(200,210,255,' + (0.5 * a) + ')'], [2, 'rgba(255,255,255,' + a + ')']].forEach(function (l) {
+      b.strokeStyle = l[1]; b.lineWidth = l[0];
+      b.beginPath(); B.pts.forEach(function (p, i) { if (i) b.lineTo(p[0], p[1]); else b.moveTo(p[0], p[1]); }); b.stroke();
+      b.lineWidth = l[0] * 0.5; B.br.forEach(function (bp) { b.beginPath(); bp.forEach(function (p, i) { if (i) b.lineTo(p[0], p[1]); else b.moveTo(p[0], p[1]); }); b.stroke(); });
+    });
+    b.restore();
+  };
+
+  // ---- la pioggia: tre profondità, gli schizzi per terra, i cerchi nelle pozzanghere
+  Scene.prototype.rain = function (f, dt, gy) {
+    var V = this.V, wind = this.wind, ang = wind * 0.35, sx = Math.sin(ang), cy = Math.cos(ang), n = this.drops.length;
+    var night = this.S.tod === 'notte';
+    for (var layer = 0; layer < 3; layer++) {
+      f.beginPath();
+      f.strokeStyle = night ? 'rgba(190,205,235,' + (0.22 + layer * 0.16) + ')' : 'rgba(225,232,245,' + (0.25 + layer * 0.15) + ')';
+      f.lineWidth = 0.6 + layer * 0.55;
+      for (var i = 0; i < n; i++) {
+        var d = this.drops[i]; if (Math.floor(d.z * 3) !== layer) continue;
+        d.x += sx * d.v * dt; d.y += cy * d.v * dt;
+        var floor = gy + (1 - d.z) * -40 + d.z * 30;
+        if (d.y > floor || d.x < -120 || d.x > V.w + 120) {
+          if (d.y > floor && d.z > 0.45 && this.splash.length < 260) for (var s = 0; s < 2; s++) this.splash.push({ x: d.x, y: floor, vx: (Math.random() - 0.5) * 80 + wind * 40, vy: -60 - Math.random() * 90, t: 0.35 });
+          if (d.y > floor && d.z > 0.7 && this.ripples.length < 60 && Math.random() < 0.35) this.ripples.push({ x: d.x, y: floor + 2, t: 0 });
+          var nd = this.newDrop(false); d.x = nd.x - sx * 300; d.y = nd.y; d.z = nd.z; d.v = nd.v; d.l = nd.l; continue;
+        }
+        f.moveTo(d.x, d.y); f.lineTo(d.x - sx * d.l, d.y - cy * d.l);
+      }
+      f.stroke();
+    }
+    f.fillStyle = night ? 'rgba(200,215,240,0.6)' : 'rgba(235,240,250,0.75)';
+    for (i = this.splash.length - 1; i >= 0; i--) {
+      var p = this.splash[i]; p.t -= dt; if (p.t <= 0) { this.splash.splice(i, 1); continue; }
+      p.vy += 600 * dt; p.x += p.vx * dt; p.y += p.vy * dt; f.fillRect(p.x, p.y, 1.4, 1.4);
+    }
+    f.strokeStyle = night ? 'rgba(200,215,240,0.35)' : 'rgba(240,244,250,0.45)'; f.lineWidth = 0.8;
+    for (i = this.ripples.length - 1; i >= 0; i--) {
+      var r = this.ripples[i]; r.t += dt; if (r.t > 0.7) { this.ripples.splice(i, 1); continue; }
+      f.globalAlpha = 1 - r.t / 0.7; f.beginPath(); f.ellipse(r.x, r.y, 2 + r.t * 22, 0.6 + r.t * 5, 0, 0, Math.PI * 2); f.stroke();
+    }
+    f.globalAlpha = 1;
+  };
+  // ---- i doccioni: l'acqua che cade a getto dalla bocca
+  Scene.prototype.spouts = function (f, dt) {
+    var self = this, V = this.V, t = this.t, gy = V.oy + 1625 * V.k;
+    f.strokeStyle = this.S.tod === 'notte' ? 'rgba(200,215,240,0.55)' : 'rgba(230,236,248,0.7)'; f.lineCap = 'round';
+    (this.out.spouts || []).forEach(function (s, idx) {
+      var p = self.toScreen(s.x, s.y), vx = s.dir * 46 * V.k * 8 * (self.spoutBoost && self.spoutBoost[idx] ? 1.8 : 1), g = 900;
+      f.lineWidth = Math.max(1, 5 * V.k);
+      f.beginPath();
+      for (var k = 0; k < 14; k++) { // tante gocce lungo la parabola, che scorrono
+        var tt = ((t * 1.6 + k / 14) % 1) * 0.9, x = p[0] + vx * tt + self.wind * 30 * tt * tt, y = p[1] + 0.5 * g * tt * tt;
+        if (y > gy) continue; f.moveTo(x, y); f.lineTo(x - vx * 0.012, y - g * tt * 0.012);
+      }
+      f.stroke();
+      if (self.spoutBoost && self.spoutBoost[idx]) self.spoutBoost[idx] = Math.max(0, self.spoutBoost[idx] - dt);
+    });
+  };
+  // ---- la neve: fiocchi vicini grandi e sfocati, lontani piccoli; ondeggiano, il vento li porta
+  Scene.prototype.snow = function (f, dt) {
+    var V = this.V, wind = this.wind, t = this.t;
+    for (var i = 0; i < this.flakes.length; i++) {
+      var s = this.flakes[i];
+      s.y += s.v * dt; s.x += (wind * (30 + 60 * s.z) + Math.sin(t * 0.9 + s.ph) * 14 * s.z) * dt;
+      if (s.y > V.h + 10 || s.x < -60 || s.x > V.w + 60) { var n = this.newFlake(false); s.x = n.x - wind * 200; s.y = n.y; s.z = n.z; s.v = n.v; s.r = n.r; }
+      var spr = this.flake[s.z > 0.82 ? 1 : 0], r = s.z > 0.82 ? s.r * 2.4 : s.r * 1.4;
+      f.globalAlpha = 0.45 + s.z * 0.55; f.drawImage(spr, s.x - r, s.y - r, r * 2, r * 2);
+    }
+    f.globalAlpha = 1;
+  };
+  // ---- foglie (autunno, vento) o petali (primavera): girano su sé stesse e svolazzano
+  Scene.prototype.leaf = function (f, dt) {
+    var V = this.V, wind = this.wind, t = this.t;
+    for (var i = 0; i < this.leaves.length; i++) {
+      var L = this.leaves[i];
+      L.x += (wind * 120 + 18) * L.z * dt + Math.sin(t * 1.7 + L.ph) * 30 * dt; L.y += (L.vy * L.z + Math.sin(t * 2.3 + L.ph) * 24) * dt; L.rot += L.vr * dt * (1 + Math.abs(wind));
+      if (L.y > V.h + 20 || L.x > V.w + 50 || L.x < -50) { var n = this.newLeaf(false); for (var k in n) L[k] = n[k]; }
+      var spr = this.leafSpr[L.s % this.leafSpr.length], sz = 16 * L.z + 6;
+      f.save(); f.translate(L.x, L.y); f.rotate(L.rot); f.scale(Math.cos(t * 3 + L.ph), 1); f.drawImage(spr, -sz / 2, -sz / 2, sz, sz); f.restore();
+    }
+  };
+
+  Scene.prototype.loop = function () {
+    var self = this;
+    if (this._raf || document.hidden) return;
+    var step = function (ts) {
+      self._raf = 0;
+      if (document.hidden || self.dead) return;
+      if (self.lite && self.last && ts - self.last < 30) { self._raf = requestAnimationFrame(step); return; } // (versione leggera: 30 disegni al secondo)
+      var dt = self.last ? Math.min(0.05, (ts - self.last) / 1000) : 0.016; self.last = ts; self.t += dt;
+      self.render(self.reduced ? 0 : dt);
+      // un computer o un telefono che fa fatica: si disegna con meno punti (una volta sola)
+      if (!self.lite && !self._adapted) { self._fn = (self._fn || 0) + 1; self._ft = (self._ft || 0) + dt; if (self._fn === 90) { self._adapted = true; if (self._ft / 90 > 0.034) { self.lite = true; self._keepActors = true; self.build(); return; } } }
+      // ogni 5 secondi: è arrivato il tramonto, il meteo vero, la festa? allora si ridisegna
+      if ((self._chk = (self._chk || 0) + dt) > 5) { self._chk = 0; var r = self.resolved(), S = self.S; if (r.tod !== S.tod || r.stagione !== S.stagione || r.tema !== S.tema || r.meteo !== S.meteo) { self.build(); return; } }
+      if (!self.reduced) self._raf = requestAnimationFrame(step);
+    };
+    this.last = 0; this._raf = requestAnimationFrame(step);
+  };
+  Scene.prototype.destroy = function () { if (this._unin) this._unin(); this.dead = true; clearTimeout(this._bt); cancelAnimationFrame(this._raf); removeEventListener('resize', this._onResize); document.removeEventListener('visibilitychange', this._vis); };
+
+  LX.Scene = Scene;
+})(window);
+
+/* Le feste e le stagioni sul castello (decorazioni ferme + cose che si muovono), le interazioni e i suoni. */
+(function (G) {
+  'use strict';
+  var LX = G.LuxIngresso, U = LX.util;
+
+  // ---------------------------------------------------------------- le stagioni: edera, fioriere, foglie per terra
+  var IVY = { primavera: ['#6fae3d', '#8cc653', '#5a9a33'], estate: ['#2f6b25', '#3f7f2c', '#25591d'], autunno: ['#b8321f', '#d9662a', '#8f2318', '#e39a2f'], inverno: ['#4b5a3a', '#5b4e3a', '#3e4a30'] };
+  function ivy(x, X, Y, len, dir, S, R) {
+    var cols = IVY[S.stagione] || IVY.estate, px = X, py = Y, a = Math.PI / 2;
+    x.lineCap = 'round';
+    for (var i = 0; i < len; i++) {
+      a += (R() - 0.5) * 0.5 + (Math.PI / 2 - a) * 0.08; var nx = px + Math.cos(a) * 10 * dir * 0.4 + (R() - 0.5) * 6, ny = py + Math.sin(a) * 12;
+      x.strokeStyle = '#4a3a24'; x.lineWidth = 2.2; x.beginPath(); x.moveTo(px, py); x.lineTo(nx, ny); x.stroke();
+      var leaves = S.stagione === 'inverno' ? (R() < 0.35 ? 1 : 0) : 2;
+      for (var l = 0; l < leaves; l++) {
+        var lx = nx + (R() - 0.5) * 22, ly = ny + (R() - 0.5) * 12, s = 7 + R() * 7;
+        x.save(); x.translate(lx, ly); x.rotate(R() * 6.28); x.fillStyle = cols[Math.floor(R() * cols.length)];
+        x.beginPath(); x.moveTo(0, -s); x.lineTo(s * 0.9, -s * 0.2); x.lineTo(s * 0.55, s * 0.8); x.lineTo(-s * 0.55, s * 0.8); x.lineTo(-s * 0.9, -s * 0.2); x.closePath(); x.fill();
+        x.fillStyle = 'rgba(255,255,255,0.12)'; x.beginPath(); x.moveTo(0, -s); x.lineTo(s * 0.3, 0); x.lineTo(0, s * 0.5); x.closePath(); x.fill();
+        x.restore();
+      }
+      px = nx; py = ny;
+    }
+  }
+  var FLOWERS = { primavera: ['#f4d03f', '#e74c8c', '#f7f1e3', '#ab6ad8'], estate: ['#d7263d', '#f46036', '#ff9f1c'], autunno: ['#c0392b', '#e67e22', '#8e44ad', '#f1c40f'], inverno: [] };
+  function planter(x, X, Y, W, S, R) {
+    x.fillStyle = '#9d8f74'; x.fillRect(X, Y - 52, W, 52); x.fillStyle = '#c7b89a'; x.fillRect(X - 6, Y - 60, W + 12, 10);
+    x.fillStyle = 'rgba(25,18,10,0.35)'; x.fillRect(X, Y - 50, W, 4);
+    var green = S.stagione === 'inverno' ? '#2f4a2c' : S.stagione === 'autunno' ? '#5b6b2a' : '#3f7d2c';
+    for (var i = 0; i < W / 7; i++) { var gx = X + R() * W, gh = 20 + R() * 34; x.strokeStyle = green; x.lineWidth = 3; x.beginPath(); x.moveTo(gx, Y - 58); x.quadraticCurveTo(gx + (R() - 0.5) * 16, Y - 58 - gh * 0.6, gx + (R() - 0.5) * 12, Y - 58 - gh); x.stroke(); }
+    var fc = FLOWERS[S.stagione] || [];
+    for (i = 0; i < W / 12 && fc.length; i++) { var fx = X + 8 + R() * (W - 16), fy = Y - 70 - R() * 30, c = fc[Math.floor(R() * fc.length)]; x.fillStyle = c; for (var p = 0; p < 5; p++) { var a = p / 5 * Math.PI * 2; x.beginPath(); x.arc(fx + Math.cos(a) * 5, fy + Math.sin(a) * 5, 4.2, 0, Math.PI * 2); x.fill(); } x.fillStyle = '#f9e79f'; x.beginPath(); x.arc(fx, fy, 3, 0, Math.PI * 2); x.fill(); }
+    if (S.stagione === 'inverno') { x.fillStyle = '#4a6b45'; for (i = 0; i < W / 20; i++) { var tx = X + 10 + R() * (W - 20); x.beginPath(); x.moveTo(tx - 12, Y - 58); x.lineTo(tx, Y - 110 - R() * 20); x.lineTo(tx + 12, Y - 58); x.fill(); } }
+  }
+  function groundScatter(x, V, S, R) {
+    if (S.stagione !== 'autunno' && S.stagione !== 'primavera') return;
+    var cols = S.stagione === 'autunno' ? IVY.autunno : ['#f7c6d9', '#fbe3ec', '#ffffff'];
+    for (var i = 0; i < (V.x1 - V.x0) / 9; i++) { var lx = V.x0 + R() * (V.x1 - V.x0), ly = 1630 + R() * (V.y1 - 1630); x.save(); x.translate(lx, ly); x.rotate(R() * 6.28); x.scale(1, 0.45); x.fillStyle = cols[Math.floor(R() * cols.length)]; x.beginPath(); x.ellipse(0, 0, 9, 6, 0, 0, Math.PI * 2); x.fill(); x.restore(); }
+  }
+
+  // ---------------------------------------------------------------- le feste
+  function bulbsAlong(pts, every) { var out = []; for (var i = 1; i < pts.length; i++) { var a = pts[i - 1], b = pts[i], d = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(d / every)); for (var k = 0; k < n; k++) out.push([a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n]); } return out; }
+  function sag(x1, x2, y, depth, n) { var p = []; for (var i = 0; i <= n; i++) { var t = i / n; p.push([x1 + (x2 - x1) * t, y + Math.sin(t * Math.PI) * depth]); } return p; }
+  function garland(x, pts, col) {
+    x.strokeStyle = col || '#1f4d2b'; x.lineWidth = 16; x.lineCap = 'round'; x.lineJoin = 'round';
+    x.beginPath(); pts.forEach(function (p, i) { if (i) x.lineTo(p[0], p[1]); else x.moveTo(p[0], p[1]); }); x.stroke();
+    x.strokeStyle = '#2f6e3d'; x.lineWidth = 6; x.setLineDash([4, 9]); x.stroke(); x.setLineDash([]);
+  }
+  function pumpkin(x, cx, cy, s) {
+    var g = x.createRadialGradient(cx - s * 0.3, cy - s * 0.3, s * 0.1, cx, cy, s * 1.1); g.addColorStop(0, '#ffb040'); g.addColorStop(1, '#b4520f');
+    x.fillStyle = g; for (var i = -2; i <= 2; i++) { x.beginPath(); x.ellipse(cx + i * s * 0.28, cy, s * 0.42, s * 0.72, 0, 0, Math.PI * 2); x.fill(); }
+    x.fillStyle = '#3c5a1f'; x.fillRect(cx - 3, cy - s * 0.9, 6, s * 0.3);
+    x.fillStyle = '#ffd25a'; // la faccia (si accende)
+    x.beginPath(); x.moveTo(cx - s * 0.42, cy - s * 0.12); x.lineTo(cx - s * 0.2, cy - s * 0.32); x.lineTo(cx - s * 0.12, cy - s * 0.06); x.fill();
+    x.beginPath(); x.moveTo(cx + s * 0.42, cy - s * 0.12); x.lineTo(cx + s * 0.2, cy - s * 0.32); x.lineTo(cx + s * 0.12, cy - s * 0.06); x.fill();
+    x.beginPath(); x.moveTo(cx - s * 0.45, cy + s * 0.15); for (var t = 0; t <= 6; t++) x.lineTo(cx - s * 0.45 + s * 0.15 * t, cy + s * (t % 2 ? 0.28 : 0.38)); x.lineTo(cx + s * 0.45, cy + s * 0.15); x.quadraticCurveTo(cx, cy + s * 0.62, cx - s * 0.45, cy + s * 0.15); x.fill();
+  }
+  function web(x, cx, cy, r, a0, a1) {
+    x.strokeStyle = 'rgba(235,235,245,0.55)'; x.lineWidth = 1.2;
+    for (var i = 0; i <= 6; i++) { var a = a0 + (a1 - a0) * i / 6; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); x.stroke(); }
+    for (var k = 1; k <= 5; k++) { x.beginPath(); for (i = 0; i <= 6; i++) { var b = a0 + (a1 - a0) * i / 6, rr = r * k / 5; if (i) x.quadraticCurveTo(cx + Math.cos(b - (a1 - a0) / 12) * rr * 0.86, cy + Math.sin(b - (a1 - a0) / 12) * rr * 0.86, cx + Math.cos(b) * rr, cy + Math.sin(b) * rr); else x.moveTo(cx + Math.cos(b) * rr, cy + Math.sin(b) * rr); } x.stroke(); }
+  }
+  function egg(x, cx, cy, s, c1, c2) { x.fillStyle = c1; x.beginPath(); x.ellipse(cx, cy, s * 0.7, s, 0, 0, Math.PI * 2); x.fill(); x.strokeStyle = c2; x.lineWidth = 3; x.beginPath(); x.moveTo(cx - s * 0.62, cy - s * 0.1); x.quadraticCurveTo(cx, cy - s * 0.4, cx + s * 0.62, cy - s * 0.1); x.stroke(); x.beginPath(); x.moveTo(cx - s * 0.66, cy + s * 0.25); x.lineTo(cx + s * 0.66, cy + s * 0.25); x.stroke(); }
+  function heart(x, cx, cy, s) { x.beginPath(); x.moveTo(cx, cy + s * 0.9); x.bezierCurveTo(cx - s * 1.3, cy - s * 0.1, cx - s * 0.5, cy - s, cx, cy - s * 0.35); x.bezierCurveTo(cx + s * 0.5, cy - s, cx + s * 1.3, cy - s * 0.1, cx, cy + s * 0.9); x.fill(); }
+  function xtree(x, cx, yb, h, R) {
+    for (var i = 0; i < 7; i++) { var t = i / 7, w = h * 0.36 * (1 - t * 0.85), y = yb - h * 0.08 - h * 0.82 * t; x.fillStyle = i % 2 ? '#1d5a32' : '#164a29'; x.beginPath(); x.moveTo(cx - w, y); x.lineTo(cx, y - h * 0.2); x.lineTo(cx + w, y); x.closePath(); x.fill(); }
+    x.fillStyle = '#4a3320'; x.fillRect(cx - 12, yb - h * 0.08, 24, h * 0.08);
+  }
+
+  LX.drawTheme = function (cv, V, P, S, out, scene) {
+    var x = cv.getContext('2d'), dpr = V.dpr, R = U.rng(404), live = { lights: [], items: [], sky: null, over: null, front: null };
+    x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
+    x.setTransform(dpr * V.k, 0, 0, dpr * V.k, dpr * V.ox, dpr * V.oy);
+    var night = S.tod === 'notte' || S.tod === 'tramonto';
+    // le stagioni: l'edera che scende dalle torri e dai muri, le fioriere ai piedi delle torri
+    (out.towers || []).forEach(function (tw, i) { ivy(x, tw[0] + 30 + i * 300, 720, 26, 1, S, U.rng(40 + i)); ivy(x, tw[1] - 50 - i * 260, 1440, 14, -1, S, U.rng(60 + i)); planter(x, tw[0] + 40, 1625, tw[1] - tw[0] - 80, S, U.rng(80 + i)); });
+    ivy(x, 40, 1180, 16, 1, S, U.rng(91)); ivy(x, 960, 1200, 15, -1, S, U.rng(92));
+    groundScatter(x, V, S, U.rng(93));
+    var T = S.tema;
+    if (T === 'natale') {
+      var arch = []; for (var i = 0; i <= 24; i++) { var t = i / 24, a = Math.PI + t * Math.PI; arch.push([500 + Math.cos(a) * 395, 1150 + Math.sin(a) * 430]); }
+      garland(x, arch); live.lights = live.lights.concat(bulbsAlong(arch, 34));
+      var fr = sag(40, 960, 704, 40, 20); garland(x, fr); live.lights = live.lights.concat(bulbsAlong(fr, 40));
+      (out.towers || []).forEach(function (tw) { var g = sag(tw[0], tw[1], 704, 34, 14); garland(x, g); live.lights = live.lights.concat(bulbsAlong(g, 40)); });
+      [[118, 1238], [882, 1238]].forEach(function (p) { x.fillStyle = '#c0182b'; x.beginPath(); x.moveTo(p[0], p[1]); x.lineTo(p[0] - 14, p[1] + 26); x.lineTo(p[0], p[1] + 18); x.lineTo(p[0] + 14, p[1] + 26); x.fill(); });
+      var tx = V.x0 + 200 < -560 ? -760 : null; // l'albero di Natale sul sagrato (dove c'è posto)
+      if (tx !== null) { xtree(x, tx, 1640, 760, R); for (i = 0; i < 46; i++) { var ty = 900 + R() * 700, half = 260 * (ty - 880) / 760; live.lights.push([tx + (R() - 0.5) * 2 * half, ty]); } live.items.push({ kind: 'tree', x: tx, y: 1300, r: 260 }); }
+    } else if (T === 'befana') {
+      var bl = sag(40, 960, 704, 30, 20); live.lights = live.lights.concat(bulbsAlong(bl, 46)); live.lightCol = [255, 214, 140];
+      [[120, 0], [260, 1], [400, 2], [600, 3], [740, 0], [880, 1]].forEach(function (c) {
+        var cols = ['#c0182b', '#1d5a32', '#e0b04a', '#2f4a6d'], yy = 704 + Math.sin(c[0] / 920 * Math.PI) * 30 + 4;
+        x.strokeStyle = '#3a2a1a'; x.lineWidth = 2; x.beginPath(); x.moveTo(c[0], yy); x.lineTo(c[0], yy + 16); x.stroke();
+        x.fillStyle = cols[c[1]]; x.beginPath(); x.moveTo(c[0] - 14, yy + 16); x.lineTo(c[0] + 14, yy + 16); x.lineTo(c[0] + 14, yy + 66); x.quadraticCurveTo(c[0] + 14, yy + 84, c[0] + 34, yy + 84); x.lineTo(c[0] + 34, yy + 96); x.lineTo(c[0] - 2, yy + 96); x.quadraticCurveTo(c[0] - 14, yy + 92, c[0] - 14, yy + 70); x.closePath(); x.fill();
+        x.fillStyle = '#f4f1ea'; x.fillRect(c[0] - 16, yy + 14, 32, 12);
+      });
+      x.fillStyle = '#1c1a1e'; [[330, 1612], [352, 1616], [668, 1614]].forEach(function (p) { x.beginPath(); x.arc(p[0], p[1], 9, 0, Math.PI * 2); x.fill(); });
+    } else if (T === 'halloween') {
+      [[330, 1600, 40], [672, 1604, 34], [760, 1606, 28], [-150, 1590, 46], [1160, 1590, 42], [94, 588, 22], [906, 588, 22]].forEach(function (p, i) { pumpkin(x, p[0], p[1], p[2]); live.items.push({ kind: 'pumpkin', x: p[0], y: p[1], r: p[2] * 1.4, i: i }); });
+      web(x, 105, 1145, 120, -Math.PI / 2, 0); web(x, 895, 1145, 120, Math.PI, Math.PI * 1.5);
+      web(x, 300, 850, 90, Math.PI, Math.PI * 1.6);
+      live.bats = 1; live.glowTint = 'rgba(255,120,20,0.35)';
+    } else if (T === 'pasqua') {
+      [[340, 1606, 26, '#f7d6e0', '#7fb3d5'], [376, 1610, 22, '#fdebd0', '#e59866'], [640, 1606, 26, '#d5f5e3', '#f1948a'], [676, 1612, 21, '#e8daef', '#f7dc6f']].forEach(function (e) { egg(x, e[0], e[1], e[2], e[3], e[4]); live.items.push({ kind: 'egg', x: e[0], y: e[1], r: 30 }); });
+      [0, 1].forEach(function (s) { var bx = s ? 900 : 100; x.strokeStyle = '#6b7f3a'; x.lineWidth = 4; x.beginPath(); x.moveTo(bx, 720); x.quadraticCurveTo(bx + (s ? -40 : 40), 820, bx + (s ? -20 : 20), 920); x.stroke(); for (var l = 0; l < 12; l++) { x.fillStyle = '#8ea65a'; x.beginPath(); x.ellipse(bx + (s ? -1 : 1) * (8 + l * 2.6) + (l % 2 ? 12 : -12), 730 + l * 16, 5, 13, (l % 2 ? 0.6 : -0.6), 0, Math.PI * 2); x.fill(); } });
+      live.doves = 1;
+    } else if (T === 'sanvalentino') {
+      x.fillStyle = '#d81b47'; [[94, 560], [906, 560], [500, 1080]].forEach(function (p) { heart(x, p[0], p[1], 20); });
+      var h1 = sag(40, 960, 704, 40, 20); live.lights = live.lights.concat(bulbsAlong(h1, 40)); live.lightCol = [255, 90, 140];
+      live.hearts = 1; live.glowTint = 'rgba(255,60,120,0.35)';
+    } else if (T === 'carnevale') {
+      var cols = ['#e74c3c', '#f1c40f', '#2ecc71', '#3498db', '#9b59b6', '#ff6fb5'];
+      for (i = 0; i < 14; i++) { x.strokeStyle = cols[i % cols.length]; x.lineWidth = 4; x.beginPath(); var sx = 60 + i * 64; x.moveTo(sx, 712); for (var k = 1; k < 9; k++) x.lineTo(sx + Math.sin(k * 1.3 + i) * 14, 712 + k * 26); x.stroke(); }
+      [[228, 1124], [772, 1124]].forEach(function (p, j) { x.fillStyle = j ? '#9b59b6' : '#e74c3c'; x.beginPath(); x.ellipse(p[0], p[1], 20, 9, 0, 0, Math.PI * 2); x.fill(); x.fillStyle = '#f7dc6f'; x.fillRect(p[0] - 22, p[1] - 2, 44, 3); });
+      live.confetti = cols;
+    } else if (T === 'capodanno') {
+      x.save(); x.font = '700 64px LuxCinzel, Cinzel, Georgia, serif'; x.textAlign = 'center'; x.fillStyle = '#ffd774'; x.shadowColor = 'rgba(255,200,90,0.9)'; x.shadowBlur = 18;
+      x.fillText(String((S.now.getMonth() === 11 ? S.now.getFullYear() + 1 : S.now.getFullYear())), 500, 528); x.restore();
+      var c1 = sag(40, 960, 704, 30, 20); live.lights = live.lights.concat(bulbsAlong(c1, 36)); live.lightCol = [255, 215, 130];
+      live.fireworks = 1;
+    }
+    // ------------------------------------------------ le cose che si muovono
+    var lights = live.lights.map(function (p) { return [V.ox + p[0] * V.k, V.oy + p[1] * V.k, Math.random() * 6.28, Math.floor(Math.random() * 4)]; });
+    var LC = [[255, 70, 60], [255, 210, 90], [90, 200, 120], [110, 160, 255]];
+    var SPR = {};
+    function sprite(c) { // la lucina: alone + punto chiaro, una volta per colore
+      var key = c.join(','); if (SPR[key]) return SPR[key];
+      var n = 48, cv = U.canvas(n, n), q = cv.getContext('2d'), g = q.createRadialGradient(n / 2, n / 2, 0, n / 2, n / 2, n / 2);
+      g.addColorStop(0, U.rgb(U.mixc(c, [255, 255, 255], 0.6), 1)); g.addColorStop(0.14, U.rgb(c, 0.95)); g.addColorStop(0.32, U.rgb(c, 0.4)); g.addColorStop(1, U.rgb(c, 0));
+      q.fillStyle = g; q.fillRect(0, 0, n, n); return (SPR[key] = cv);
+    }
+    var bats = [], doves = [], hearts = [], conf = [], fw = [], pig = [];
+    (out.perches || []).forEach(function (pr, i) { if (i % 2) return; var n = 2 + (i % 3); for (var k = 0; k < n; k++) { var ux = pr.x1 + (pr.x2 - pr.x1) * (0.15 + 0.7 * ((k * 0.37 + i * 0.21) % 1)); pig.push({ x: V.ox + ux * V.k, y: V.oy + pr.y * V.k, hx: V.ox + ux * V.k, hy: V.oy + pr.y * V.k, s: 0, t: Math.random() * 5, vx: 0, vy: 0 }); } });
+    live.pigeons = pig;
+    live.over = function (b, dt, t) {
+      var k = V.k;
+      // le lucine (brillano a turno)
+      var r = Math.max(2, 7 * k), rr = r * 3.2;
+      for (var i = 0; i < lights.length; i++) { // (una lucina = un'immagine già pronta: niente sfumature da rifare a ogni fotogramma)
+        var L = lights[i], on = 0.55 + 0.45 * Math.sin(t * 2.2 + L[2]), spr = live.lightCol ? sprite(live.lightCol) : sprite(LC[L[3]]);
+        b.globalAlpha = on; b.drawImage(spr, L[0] - rr, L[1] - rr, rr * 2, rr * 2);
+      }
+      b.globalAlpha = 1;
+      // le zucche che tremolano
+      if (T === 'halloween') live.items.forEach(function (it) {
+        if (it.kind !== 'pumpkin') return; var p = [V.ox + it.x * k, V.oy + it.y * k], f = 0.5 + 0.3 * Math.sin(t * 9 + it.i * 2) * Math.sin(t * 4.3 + it.i) + (it.boost || 0);
+        var g = b.createRadialGradient(p[0], p[1], 0, p[0], p[1], it.r * k * 2.6); g.addColorStop(0, 'rgba(255,170,40,' + (0.45 * f) + ')'); g.addColorStop(1, 'rgba(255,120,20,0)');
+        b.globalCompositeOperation = 'screen'; b.fillStyle = g; b.fillRect(p[0] - it.r * k * 2.6, p[1] - it.r * k * 2.6, it.r * k * 5.2, it.r * k * 5.2); b.globalCompositeOperation = 'source-over';
+        if (it.boost) it.boost = Math.max(0, it.boost - dt);
+      });
+      // i piccioni sui cornicioni: becchettano; se si tocca vicino (o suona una campana, o tuona) volano via e poi tornano
+      pig.forEach(function (p) {
+        p.t += dt;
+        if (p.s === 1) { p.vx *= 1.01; p.vy -= 40 * dt; p.x += p.vx * dt; p.y += p.vy * dt; if (p.y < -40 || p.x < -40 || p.x > V.w + 40) { p.s = 2; p.t = 0; } }
+        else if (p.s === 2 && p.t > 6) { p.s = 3; p.x = p.hx + (p.vx > 0 ? -300 : 300); p.y = p.hy - 200; }
+        else if (p.s === 3) { p.x += (p.hx - p.x) * dt * 1.6; p.y += (p.hy - p.y) * dt * 1.6; if (Math.abs(p.x - p.hx) < 2) { p.s = 0; p.x = p.hx; p.y = p.hy; } }
+        if (p.s === 2) return;
+        var s = Math.max(0.6, k * 2.2), fly = p.s === 1 || p.s === 3, peck = !fly && Math.sin(p.t * 2.1) > 0.92;
+        b.save(); b.translate(p.x, p.y - (fly ? 0 : 6 * s)); if (p.vx < 0) b.scale(-1, 1);
+        b.fillStyle = S.tod === 'notte' ? '#5a5d6e' : '#7d8190';
+        b.beginPath(); b.ellipse(0, 0, 9 * s, 5.5 * s, -0.2, 0, Math.PI * 2); b.fill();
+        b.beginPath(); b.arc(7 * s, peck ? 1 * s : -5 * s, 3.4 * s, 0, Math.PI * 2); b.fill();
+        if (fly) { var wf = Math.sin(p.t * 26) * 9 * s; b.beginPath(); b.moveTo(-2 * s, -2 * s); b.lineTo(-10 * s, -2 * s - wf); b.lineTo(4 * s, -3 * s); b.fill(); }
+        b.restore();
+      });
+      // i pipistrelli (Halloween), le colombe (Pasqua), i cuori che salgono (San Valentino)
+      if (live.bats && bats.length < 9 && Math.random() < dt * 1.2) bats.push({ x: V.ox + (Math.random() < 0.5 ? -300 : 1300) * k, y: V.oy + (250 + Math.random() * 300) * k, vx: 0, ph: Math.random() * 6, t: 0, dir: Math.random() < 0.5 ? 1 : -1 });
+      bats.forEach(function (B, i) { B.t += dt; B.x += B.dir * 120 * dt; B.y += Math.sin(B.t * 3 + B.ph) * 40 * dt; var s = Math.max(0.6, k * 2), wf = Math.sin(B.t * 18) * 8 * s; b.fillStyle = '#0d0b12'; b.beginPath(); b.moveTo(B.x, B.y); b.quadraticCurveTo(B.x - 9 * s, B.y - 6 * s - wf, B.x - 16 * s, B.y - wf); b.quadraticCurveTo(B.x - 8 * s, B.y + 2 * s, B.x, B.y + 3 * s); b.quadraticCurveTo(B.x + 8 * s, B.y + 2 * s, B.x + 16 * s, B.y - wf); b.quadraticCurveTo(B.x + 9 * s, B.y - 6 * s - wf, B.x, B.y); b.fill(); if (B.x < -60 || B.x > V.w + 60) bats.splice(i, 1); });
+      if (live.doves && doves.length < 4 && Math.random() < dt * 0.4) doves.push({ x: -30, y: V.h * (0.08 + Math.random() * 0.3), t: 0 });
+      doves.forEach(function (D, i) { D.t += dt; D.x += 90 * dt; D.y += Math.sin(D.t * 2) * 10 * dt; var s = Math.max(0.8, k * 2.4), wf = Math.sin(D.t * 14) * 9 * s; b.fillStyle = '#f7f7f2'; b.beginPath(); b.ellipse(D.x, D.y, 10 * s, 4.5 * s, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.moveTo(D.x - 2 * s, D.y); b.lineTo(D.x - 8 * s, D.y - 12 * s - wf); b.lineTo(D.x + 5 * s, D.y - 1 * s); b.fill(); if (D.x > V.w + 40) doves.splice(i, 1); });
+      if (live.hearts && hearts.length < 12 && Math.random() < dt * 1.5) hearts.push({ x: V.w * Math.random(), y: V.h + 20, t: 0, s: 5 + Math.random() * 8 });
+      hearts.forEach(function (H, i) { H.t += dt; H.y -= 35 * dt; H.x += Math.sin(H.t * 1.5) * 12 * dt; b.globalAlpha = Math.min(1, H.t) * 0.8; b.fillStyle = '#ff4f7f'; heart(b, H.x, H.y, H.s); b.globalAlpha = 1; if (H.y < -20) hearts.splice(i, 1); });
+    };
+    // i fuochi d'artificio (Capodanno) dietro le torri, e quelli che lancia chi tocca il cielo
+    live.sky = function (b, dt, t) {
+      if (live.fireworks && fw.length < 6 && Math.random() < dt * 0.9) live.launch();
+      for (var i = fw.length - 1; i >= 0; i--) {
+        var F = fw[i]; F.t += dt;
+        if (!F.burst) { F.y += F.vy * dt; F.vy += 160 * dt; b.fillStyle = 'rgba(255,230,180,0.9)'; b.fillRect(F.x, F.y, 2, 6); if (F.vy >= -40) { F.burst = true; F.t = 0; for (var k = 0; k < 90; k++) { var a = Math.random() * 6.28, sp = 60 + Math.random() * 160; F.p.push([F.x, F.y, Math.cos(a) * sp, Math.sin(a) * sp]); } if (scene.opts.onPop) scene.opts.onPop(); } continue; }
+        var life = 1 - F.t / 2.2; if (life <= 0) { fw.splice(i, 1); continue; }
+        b.globalCompositeOperation = 'lighter';
+        F.p.forEach(function (p) { p[2] *= 0.985; p[3] = p[3] * 0.985 + 40 * dt; p[0] += p[2] * dt; p[1] += p[3] * dt; b.fillStyle = U.rgb(F.c, life * (0.6 + Math.random() * 0.4)); b.fillRect(p[0], p[1], 2.2, 2.2); });
+        if (F.t < 0.15) { var g = b.createRadialGradient(F.x, F.y, 0, F.x, F.y, 160); g.addColorStop(0, U.rgb(F.c, 0.35)); g.addColorStop(1, U.rgb(F.c, 0)); b.fillStyle = g; b.fillRect(F.x - 160, F.y - 160, 320, 320); scene.flash = Math.max(scene.flash, 0.12); }
+        b.globalCompositeOperation = 'source-over';
+      }
+    };
+    live.launch = function (sx, sy) {
+      var cols = [[255, 80, 80], [255, 210, 100], [120, 200, 255], [190, 120, 255], [120, 255, 170], [255, 255, 255]];
+      var x0 = sx !== undefined ? sx : V.w * (0.1 + Math.random() * 0.8), ty = sy !== undefined ? sy : V.h * (0.08 + Math.random() * 0.25);
+      fw.push({ x: x0, y: V.h * 0.75, vy: -Math.sqrt(2 * 160 * Math.max(60, V.h * 0.75 - ty)), p: [], c: cols[Math.floor(Math.random() * cols.length)], t: 0 });
+    };
+    // i coriandoli (Carnevale)
+    live.front = function (f, dt, t) {
+      if (!live.confetti) return;
+      if (conf.length < 140 * (V.w * V.h) / (1280 * 760)) conf.push({ x: Math.random() * V.w, y: -10, vy: 40 + Math.random() * 60, r: Math.random() * 6, c: live.confetti[Math.floor(Math.random() * live.confetti.length)], ph: Math.random() * 6 });
+      conf.forEach(function (C, i) { C.y += C.vy * dt; C.x += (scene.wind * 60 + Math.sin(t * 2 + C.ph) * 20) * dt; f.save(); f.translate(C.x, C.y); f.rotate(t * 3 + C.ph); f.scale(Math.cos(t * 5 + C.ph), 1); f.fillStyle = C.c; f.fillRect(-3, -2, 6, 4); f.restore(); if (C.y > V.h + 10) conf.splice(i, 1); });
+    };
+    return live;
+  };
+
+  // ---------------------------------------------------------------- i suoni (sintetizzati: niente da scaricare)
+  var AC = null;
+  LX.sound = { on: false };
+  function ac() { if (!LX.sound.on) return null; try { AC = AC || LX.sound._ac || new (G.AudioContext || G.webkitAudioContext)(); LX.sound._ac = AC; if (AC.state === 'suspended') AC.resume(); } catch (e) { AC = null; } return AC; }
+  function noiseBuf(a, sec) { var b = a.createBuffer(1, a.sampleRate * sec, a.sampleRate), d = b.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b; }
+  LX.sound.bell = function (low) {
+    var a = ac(); if (!a) return; var t = a.currentTime, f0 = low ? 196 : 293.66;
+    [[1, 0.5, 5], [2.0, 0.25, 3.5], [2.4, 0.18, 2.5], [3.0, 0.12, 2], [4.2, 0.08, 1.4], [0.5, 0.22, 6]].forEach(function (p) {
+      var o = a.createOscillator(), g = a.createGain(); o.frequency.value = f0 * p[0]; o.type = 'sine';
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(p[1] * 0.5, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + p[2]);
+      o.connect(g); g.connect(a.destination); o.start(t); o.stop(t + p[2]);
+    });
+  };
+  LX.sound.chime = function () { var a = ac(); if (!a) return; var t = a.currentTime; [523.25, 659.25, 783.99, 1046.5].forEach(function (f, i) { var o = a.createOscillator(), g = a.createGain(); o.frequency.value = f; g.gain.setValueAtTime(0, t + i * 0.09); g.gain.linearRampToValueAtTime(0.12, t + i * 0.09 + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + i * 0.09 + 2.2); o.connect(g); g.connect(a.destination); o.start(t + i * 0.09); o.stop(t + i * 0.09 + 2.3); }); };
+  LX.sound.thunder = function (delay) {
+    var a = ac(); if (!a) return; var t = a.currentTime + (delay || 0.8), s = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain();
+    s.buffer = noiseBuf(a, 4); f.type = 'lowpass'; f.frequency.setValueAtTime(900, t); f.frequency.exponentialRampToValueAtTime(90, t + 3.5);
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.9, t + 0.08); g.gain.exponentialRampToValueAtTime(0.0001, t + 3.8);
+    s.connect(f); f.connect(g); g.connect(a.destination); s.start(t); s.stop(t + 4);
+  };
+  LX.sound.pop = function () {
+    var a = ac(); if (!a) return; var t = a.currentTime + 0.3 + Math.random() * 0.4, s = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain();
+    s.buffer = noiseBuf(a, 1.2); f.type = 'lowpass'; f.frequency.value = 1400; g.gain.setValueAtTime(0.5, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 1.1);
+    s.connect(f); f.connect(g); g.connect(a.destination); s.start(t); s.stop(t + 1.2);
+  };
+  var amb = null; // la pioggia o il vento di sottofondo
+  LX.sound.ambience = function (kind, level) {
+    var a = ac();
+    if (amb) { try { amb.g.gain.setTargetAtTime(0, amb.a.currentTime, 0.4); amb.s.stop(amb.a.currentTime + 1.5); } catch (e) {} amb = null; }
+    if (!a || !kind) return;
+    var s = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain();
+    s.buffer = noiseBuf(a, 3); s.loop = true;
+    f.type = kind === 'vento' ? 'bandpass' : 'lowpass'; f.frequency.value = kind === 'vento' ? 420 : 1800; f.Q.value = kind === 'vento' ? 0.7 : 0.3;
+    g.gain.value = 0; g.gain.setTargetAtTime((kind === 'vento' ? 0.22 : 0.16) * (level || 1), a.currentTime, 1.2);
+    s.connect(f); f.connect(g); g.connect(a.destination); s.start();
+    if (kind === 'vento') { var l = a.createOscillator(), lg = a.createGain(); l.frequency.value = 0.13; lg.gain.value = 260; l.connect(lg); lg.connect(f.frequency); l.start(); }
+    amb = { a: a, s: s, g: g };
+  };
+
+  // ---------------------------------------------------------------- le interazioni
+  LX.input = function (scene) {
+    var el = scene.root, down = null;
+    function hitSky(sx, sy) { // il cielo è dove la facciata è trasparente
+      try { var d = scene.fac.getContext('2d').getImageData(Math.round(sx * scene.V.dpr), Math.round(sy * scene.V.dpr), 1, 1).data; return d[3] < 20; } catch (e) { return sy < scene.V.h * 0.3; }
+    }
+    function scare(sx, sy, all) { (scene.live && scene.live.pigeons || []).forEach(function (p) { if (p.s === 0 && (all || Math.hypot(p.x - sx, p.y - sy) < 140)) { p.s = 1; p.vx = (p.x < sx ? -1 : 1) * (80 + Math.random() * 60); p.vy = -60 - Math.random() * 60; p.t = 0; } }); }
+    function ring(sx, sy, col) { var t = 0; scene.fx.push(function (f, dt) { t += dt; if (t > 1.2) return false; f.strokeStyle = 'rgba(' + col + ',' + (1 - t / 1.2) * 0.6 + ')'; f.lineWidth = 2; f.beginPath(); f.arc(sx, sy, 10 + t * 90, 0, Math.PI * 2); f.stroke(); return true; }); }
+    function star(sx, sy) { var t = 0, dx = (Math.random() < 0.5 ? -1 : 1) * 380, dy = 170; scene.fx.push(function (f, dt) { t += dt; if (t > 0.9) return false; var x = sx + dx * t, y = sy + dy * t, g = f.createLinearGradient(x, y, x - dx * 0.25, y - dy * 0.25); g.addColorStop(0, 'rgba(255,255,255,' + (1 - t / 0.9) + ')'); g.addColorStop(1, 'rgba(255,255,255,0)'); f.strokeStyle = g; f.lineWidth = 2; f.beginPath(); f.moveTo(x, y); f.lineTo(x - dx * 0.25, y - dy * 0.25); f.stroke(); return true; }); }
+    el.addEventListener('pointerdown', function (e) {
+      if (e.target.closest && e.target.closest('[data-li-ui]')) return;
+      if (scene.opts.blocked && scene.opts.blocked()) return; // (nel sito: mentre il portone si apre o si decora)
+      if (scene.opts.ignore && e.target.closest && e.target.closest(scene.opts.ignore)) return; // (le candele, il gufo, le decorazioni del sito)
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      var r = el.getBoundingClientRect(), sx = e.clientX - r.left, sy = e.clientY - r.top, u = scene.toUnits(sx, sy), out = scene.out, S = scene.S, live = scene.live;
+      down = { x: sx, y: sy, t: performance.now(), lx: sx };
+      if (scene.cast && scene.cast.tap(sx, sy)) return;
+      if (out.rose && Math.hypot(u[0] - out.rose.x, u[1] - out.rose.y) < out.rose.r) { scene.roseBoost = 1.6; LX.sound.chime(); ring(sx, sy, '255,220,150'); return; }
+      for (var i = 0; i < out.bells.length; i++) { var bl = out.bells[i]; if (Math.hypot(u[0] - bl.x, u[1] - bl.y) < bl.r * 1.6) { LX.sound.bell(bl.j === 1); ring(sx, sy, '255,214,140'); scare(sx, sy, true); return; } }
+      for (i = 0; i < out.gargs.length; i++) { var g = out.gargs[i]; if (Math.hypot(u[0] - g.x, u[1] - g.y) < g.r) { scene.spoutBoost = scene.spoutBoost || {}; scene.spoutBoost[i] = 2.5; ring(sx, sy, '200,220,255'); return; } }
+      if (live) for (i = 0; i < live.items.length; i++) { var it = live.items[i]; if (Math.hypot(u[0] - it.x, u[1] - it.y) < it.r) { it.boost = 1.5; ring(sx, sy, it.kind === 'pumpkin' ? '255,160,40' : '255,255,255'); if (it.kind === 'tree') live.lightCol = live.lightCol ? null : [255, 230, 160]; return; } }
+      scare(sx, sy, false);
+      if (hitSky(sx, sy)) {
+        if (scene.cast && (S.tema === 'natale' || S.tema === 'befana' || (S.tema === 'halloween' && S.meteo !== 'temporale')) && Math.random() < 0.6) scene.cast.callFlyer();
+        else if (S.meteo === 'temporale') scene.strike(sx);
+        else if (S.tema === 'capodanno' || (S.tod === 'notte' && live && live.launch && S.meteo !== 'pioggia' && S.meteo !== 'neve' && Math.random() < 0.15)) live.launch(sx, sy);
+        else if (S.tod === 'notte') star(sx, sy);
+        else ring(sx, sy, '255,255,255');
+      }
+    });
+    el.addEventListener('pointermove', function (e) {
+      if (!down) return; var r = el.getBoundingClientRect(), sx = e.clientX - r.left, dx = sx - down.lx; down.lx = sx;
+      scene.gust = U.clamp(scene.gust + dx * 0.02, -3, 3);
+    });
+    function up() { down = null; }
+    addEventListener('pointerup', up);
+    addEventListener('pointercancel', up);
+    return function () { removeEventListener('pointerup', up); removeEventListener('pointercancel', up); }; // (quando la scena se ne va)
+  };
+})(window);
+
+/* I personaggi: le candele che si spengono e si riaccendono, un animale per ogni stagione, un personaggio per ogni festa
+   (la slitta di Babbo Natale, la Befana sulla scopa, Cupido, Arlecchino, il coniglio di Pasqua, la strega, il fantasma,
+   il gatto nero, il gufo di Capodanno) e le persone che arrivano ed entrano dal portone. Tutto si tocca. */
+(function (G) {
+  'use strict';
+  var LX = G.LuxIngresso, U = LX.util;
+
+  // i colori di notte (illuminati dai fari, più scuri e caldi)
+  function parseC(c) { if (c.charAt(0) === '#') return U.hex(c); var m = c.match(/[\d.]+/g); return [+m[0], +m[1], +m[2]]; }
+  function tinter(night) { return function (c) { if (!night) return c; return U.rgb(U.mixc(parseC(c), [52, 46, 70], 0.38)); }; }
+  var SKIN = ['#f1c9a5', '#e0ac85', '#c68863', '#8d5a3b', '#5e3a24'], HAIR = ['#2b1d14', '#5a3a1e', '#a0662e', '#d9b36a', '#8c8c8c', '#1a1a1a'];
+  var COAT = ['#7b1d2b', '#2f4a6d', '#3e5a35', '#5a4632', '#2b2b33', '#8a5a1e', '#5c2f5e', '#b58a3a'];
+
+  // ---------------------------------------------------------------- disegni (in unità del disegno, origine ai piedi o al centro)
+  function person(b, p, t, C) {
+    var ph = p.ph, sw = Math.sin(ph) * 0.42, d = p.dir;
+    b.save(); b.scale(d, 1);
+    b.lineCap = 'round';
+    // gambe e scarpe
+    [[sw, 0], [-sw, 1]].forEach(function (l) { b.strokeStyle = C(p.pants); b.lineWidth = 15; b.beginPath(); b.moveTo(0, -150); var fx = Math.sin(l[0]) * 95, fy = -150 + Math.cos(l[0]) * 150; b.lineTo(fx, fy); b.stroke(); b.fillStyle = C('#1c1712'); b.beginPath(); b.ellipse(fx + 8, fy - 2, 14, 7, 0, 0, Math.PI * 2); b.fill(); });
+    // il braccio dietro
+    b.strokeStyle = C(U.rgb(U.mul(U.hex(p.coat), 0.75))); b.lineWidth = 15; b.beginPath(); b.moveTo(0, -232); b.lineTo(Math.sin(-sw) * 80, -232 + Math.cos(sw) * 80); b.stroke();
+    // il cappotto
+    var g = b.createLinearGradient(-38, 0, 38, 0); g.addColorStop(0, C(p.coat)); g.addColorStop(1, C(U.rgb(U.mul(U.hex(p.coat), 0.7))));
+    b.fillStyle = g; b.beginPath(); b.moveTo(-26, -250); b.quadraticCurveTo(-42, -180, -36, -128); b.lineTo(36, -128); b.quadraticCurveTo(42, -180, 26, -250); b.closePath(); b.fill();
+    if (p.scarf) { b.fillStyle = C('#b3202c'); b.fillRect(-24, -258, 48, 14); b.save(); b.translate(-20, -252); b.rotate(0.3 + Math.sin(t * 6) * 0.15 + (p.wind || 0) * 0.3); b.fillRect(-46, -5, 46, 11); b.restore(); }
+    // la testa
+    b.fillStyle = C(p.skin); b.beginPath(); b.arc(4, -282, 25, 0, Math.PI * 2); b.fill();
+    b.beginPath(); b.arc(28, -280, 6, 0, Math.PI * 2); b.fill(); // il naso
+    b.fillStyle = C(p.hair); b.beginPath(); b.arc(0, -288, 25, Math.PI * 0.85, Math.PI * 2.05); b.fill();
+    if (p.long) { b.beginPath(); b.moveTo(-24, -290); b.quadraticCurveTo(-34, -250, -20, -232); b.lineTo(-6, -262); b.fill(); }
+    // il cappello (beretto, Babbo Natale, strega, festa, maschera)
+    if (p.hat === 'beanie') { b.fillStyle = C('#2f4a6d'); b.beginPath(); b.arc(2, -294, 26, Math.PI, 0); b.fill(); b.fillStyle = C('#e8e2d0'); b.fillRect(-25, -297, 54, 8); }
+    if (p.hat === 'santa') { b.fillStyle = C('#c0182b'); b.beginPath(); b.moveTo(-26, -296); b.quadraticCurveTo(0, -360, 30, -330 + Math.sin(t * 5) * 4); b.lineTo(28, -296); b.closePath(); b.fill(); b.fillStyle = '#f4f1ea'; b.fillRect(-27, -300, 56, 10); b.beginPath(); b.arc(32, -328 + Math.sin(t * 5) * 4, 8, 0, Math.PI * 2); b.fill(); }
+    if (p.hat === 'witch') { b.fillStyle = C('#1d1626'); b.beginPath(); b.ellipse(2, -298, 44, 8, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.moveTo(-20, -300); b.lineTo(14, -370); b.lineTo(24, -300); b.fill(); }
+    if (p.hat === 'mask') { b.fillStyle = C('#d4a017'); b.beginPath(); b.ellipse(14, -286, 16, 7, 0, 0, Math.PI * 2); b.fill(); }
+    // il braccio davanti (con l'ombrello, se piove)
+    b.strokeStyle = C(p.coat); b.lineWidth = 15;
+    if (p.umbrella) {
+      b.beginPath(); b.moveTo(0, -232); b.lineTo(22, -205); b.stroke();
+      b.strokeStyle = C('#2a2420'); b.lineWidth = 4; b.beginPath(); b.moveTo(22, -205); b.lineTo(10, -385); b.stroke();
+      b.fillStyle = C(p.umbrella); b.beginPath(); b.moveTo(-90, -350); b.quadraticCurveTo(10, -440, 110, -350); b.quadraticCurveTo(85, -362, 60, -350); b.quadraticCurveTo(35, -362, 10, -350); b.quadraticCurveTo(-15, -362, -40, -350); b.quadraticCurveTo(-65, -362, -90, -350); b.fill();
+      b.strokeStyle = 'rgba(0,0,0,0.25)'; b.lineWidth = 2; [-40, 10, 60].forEach(function (rx) { b.beginPath(); b.moveTo(10, -396); b.lineTo(rx, -352); b.stroke(); });
+    } else { b.beginPath(); b.moveTo(0, -232); b.lineTo(Math.sin(sw) * 80, -232 + Math.cos(sw) * 80); b.stroke(); b.fillStyle = C(p.skin); b.beginPath(); b.arc(Math.sin(sw) * 84, -232 + Math.cos(sw) * 84, 8, 0, Math.PI * 2); b.fill(); }
+    if (p.book && !p.umbrella) { b.fillStyle = C('#6b1f24'); b.fillRect(Math.sin(sw) * 84 - 4, -232 + Math.cos(sw) * 84 - 22, 26, 34); }
+    b.restore();
+  }
+  function reindeer(b, t, i, C, nose) {
+    var gal = Math.sin(t * 9 + i * 0.9);
+    b.fillStyle = C('#7a5232'); b.beginPath(); b.ellipse(0, 0, 50, 19, 0, 0, Math.PI * 2); b.fill();
+    b.strokeStyle = C('#5e3d24'); b.lineWidth = 7; b.lineCap = 'round';
+    [[-34, 1], [-22, -1], [26, 1], [38, -1]].forEach(function (l) { b.beginPath(); b.moveTo(l[0], 10); b.lineTo(l[0] + gal * 16 * l[1], 44); b.stroke(); });
+    b.fillStyle = C('#7a5232'); b.beginPath(); b.moveTo(36, -10); b.lineTo(62, -42); b.lineTo(74, -36); b.lineTo(52, 2); b.fill(); // il collo
+    b.beginPath(); b.ellipse(74, -44, 17, 11, -0.3, 0, Math.PI * 2); b.fill(); // la testa
+    b.strokeStyle = C('#cdb38a'); b.lineWidth = 4; b.beginPath(); b.moveTo(68, -54); b.lineTo(58, -82); b.moveTo(62, -70); b.lineTo(48, -76); b.moveTo(74, -54); b.lineTo(82, -84); b.moveTo(79, -72); b.lineTo(92, -78); b.stroke();
+    if (nose) { b.fillStyle = '#ff2a2a'; b.beginPath(); b.arc(90, -42, 6, 0, Math.PI * 2); b.fill(); var g = b.createRadialGradient(90, -42, 0, 90, -42, 34); g.addColorStop(0, 'rgba(255,60,50,0.7)'); g.addColorStop(1, 'rgba(255,60,50,0)'); b.fillStyle = g; b.fillRect(56, -76, 68, 68); }
+  }
+  function sleigh(b, t, C, night) {
+    for (var i = 0; i < 4; i++) { b.save(); b.translate(150 + i * 120, -30 + Math.sin(t * 2 + i) * 6); reindeer(b, t, i, C, i === 3 && night); b.restore(); }
+    b.strokeStyle = C('#3a2a1a'); b.lineWidth = 2.5; b.beginPath(); b.moveTo(40, -40); for (i = 0; i < 4; i++) b.lineTo(150 + i * 120 + 50, -38 + Math.sin(t * 2 + i) * 6); b.stroke();
+    b.fillStyle = C('#a8141f'); b.beginPath(); b.moveTo(-90, -70); b.quadraticCurveTo(-100, 0, -40, 6); b.lineTo(60, 6); b.quadraticCurveTo(80, -20, 66, -44); b.lineTo(-40, -44); b.quadraticCurveTo(-60, -60, -90, -70); b.fill();
+    b.strokeStyle = C('#e0b04a'); b.lineWidth = 5; b.beginPath(); b.moveTo(-100, 22); b.lineTo(70, 22); b.quadraticCurveTo(96, 20, 92, -2); b.stroke(); b.beginPath(); b.moveTo(-40, 6); b.lineTo(-40, 22); b.moveTo(40, 6); b.lineTo(40, 22); b.stroke();
+    b.fillStyle = C('#7a5a3a'); b.beginPath(); b.ellipse(-62, -70, 32, 28, 0, 0, Math.PI * 2); b.fill(); // il sacco
+    b.fillStyle = C('#c0182b'); b.beginPath(); b.ellipse(0, -74, 26, 32, 0, 0, Math.PI * 2); b.fill(); // Babbo Natale
+    b.fillStyle = C('#f2d0b0'); b.beginPath(); b.arc(10, -112, 15, 0, Math.PI * 2); b.fill();
+    b.fillStyle = '#f4f1ea'; b.beginPath(); b.ellipse(14, -100, 15, 14, 0, 0, Math.PI); b.fill();
+    b.fillStyle = C('#c0182b'); b.beginPath(); b.moveTo(-6, -118); b.quadraticCurveTo(6, -150, 30, -132); b.lineTo(24, -118); b.closePath(); b.fill(); b.fillStyle = '#f4f1ea'; b.beginPath(); b.arc(30, -132, 6, 0, Math.PI * 2); b.fill();
+  }
+  function befana(b, t, C) {
+    b.strokeStyle = C('#6b4a2a'); b.lineWidth = 8; b.lineCap = 'round'; b.beginPath(); b.moveTo(-130, 10); b.lineTo(110, -16); b.stroke();
+    b.fillStyle = C('#c9a45a'); b.beginPath(); b.moveTo(-126, 10); b.lineTo(-200, -12 + Math.sin(t * 14) * 4); b.lineTo(-206, 14); b.lineTo(-198, 36 - Math.sin(t * 14) * 4); b.closePath(); b.fill();
+    b.strokeStyle = C('#8a6a2a'); b.lineWidth = 2; for (var i = 0; i < 6; i++) { b.beginPath(); b.moveTo(-130, 10); b.lineTo(-200, -6 + i * 8); b.stroke(); }
+    b.fillStyle = C('#3b2f3a'); b.beginPath(); b.moveTo(-20, -6); b.quadraticCurveTo(-60, 30 + Math.sin(t * 8) * 6, -100, 44); b.lineTo(30, 26); b.lineTo(36, -6); b.closePath(); b.fill(); // la gonna al vento
+    b.fillStyle = C('#5a7a3a'); b.fillRect(-40, 10, 16, 14); b.fillStyle = C('#8a3a2a'); b.fillRect(0, 4, 14, 12); // le toppe
+    b.fillStyle = C('#4a3a52'); b.beginPath(); b.ellipse(10, -40, 24, 32, -0.2, 0, Math.PI * 2); b.fill();
+    b.fillStyle = C('#6b5a3a'); b.beginPath(); b.ellipse(-24, -44, 26, 30, 0.2, 0, Math.PI * 2); b.fill(); // il sacco dei dolci
+    b.fillStyle = C('#e9c9a4'); b.beginPath(); b.arc(26, -78, 15, 0, Math.PI * 2); b.fill();
+    b.beginPath(); b.moveTo(38, -80); b.lineTo(52, -72); b.lineTo(38, -70); b.fill(); // il nasone
+    b.fillStyle = C('#2e3b5a'); b.beginPath(); b.moveTo(4, -64); b.quadraticCurveTo(8, -104, 34, -96); b.quadraticCurveTo(46, -92, 40, -84); b.quadraticCurveTo(20, -96, 16, -62); b.closePath(); b.fill(); // il fazzoletto
+    b.save(); b.translate(4, -70); b.rotate(Math.sin(t * 9) * 0.3 - 0.4); b.fillRect(-36, -4, 36, 9); b.restore();
+  }
+  function witch(b, t) {
+    b.fillStyle = '#0a0810'; b.strokeStyle = '#0a0810'; b.lineWidth = 7; b.lineCap = 'round';
+    b.beginPath(); b.moveTo(-120, 10); b.lineTo(100, -10); b.stroke();
+    b.beginPath(); b.moveTo(-116, 8); b.lineTo(-180, -8); b.lineTo(-182, 24); b.closePath(); b.fill();
+    b.beginPath(); b.moveTo(-10, 0); b.quadraticCurveTo(-60, 20 + Math.sin(t * 9) * 8, -96, 10); b.lineTo(20, -4); b.fill(); // il mantello
+    b.beginPath(); b.ellipse(10, -30, 18, 28, -0.25, 0, Math.PI * 2); b.fill(); b.beginPath(); b.arc(20, -62, 13, 0, Math.PI * 2); b.fill();
+    b.beginPath(); b.ellipse(16, -70, 30, 5, -0.1, 0, Math.PI * 2); b.fill(); b.beginPath(); b.moveTo(4, -72); b.lineTo(-10, -118); b.lineTo(28, -74); b.fill();
+  }
+  function ghost(b, t, a) {
+    b.globalAlpha = a; b.fillStyle = 'rgba(235,240,255,0.85)';
+    b.beginPath(); b.moveTo(-40, 10); b.quadraticCurveTo(-46, -90, 0, -92); b.quadraticCurveTo(46, -90, 40, 10);
+    for (var i = 0; i <= 4; i++) b.quadraticCurveTo(40 - i * 20 + 10, 28 + Math.sin(t * 6 + i) * 6, 40 - (i + 1) * 20, 10);
+    b.fill(); b.fillStyle = '#141018'; b.beginPath(); b.ellipse(-14, -50, 6, 10, 0, 0, Math.PI * 2); b.ellipse(14, -50, 6, 10, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.ellipse(0, -24, 8, 10, 0, 0, Math.PI * 2); b.fill(); b.globalAlpha = 1;
+  }
+  function cat(b, t, arch, night) {
+    b.fillStyle = '#0d0b10';
+    if (arch) { b.beginPath(); b.moveTo(-50, 0); b.quadraticCurveTo(0, -90, 50, 0); b.lineTo(40, 0); b.quadraticCurveTo(0, -60, -40, 0); b.fill(); b.beginPath(); b.arc(52, -16, 15, 0, Math.PI * 2); b.fill(); b.beginPath(); b.moveTo(-48, 0); b.quadraticCurveTo(-70, -60, -56, -90); b.lineTo(-50, -88); b.quadraticCurveTo(-60, -50, -42, 0); b.fill(); }
+    else { b.beginPath(); b.ellipse(0, -30, 26, 32, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.arc(4, -72, 16, 0, Math.PI * 2); b.fill(); b.beginPath(); b.moveTo(-8, -82); b.lineTo(-4, -100); b.lineTo(4, -86); b.moveTo(8, -86); b.lineTo(16, -100); b.lineTo(18, -80); b.fill(); b.strokeStyle = '#0d0b10'; b.lineWidth = 7; b.lineCap = 'round'; b.beginPath(); b.moveTo(20, -6); b.quadraticCurveTo(50, -10 + Math.sin(t * 2.4) * 14, 44, -46 + Math.sin(t * 2.4) * 10); b.stroke(); }
+    if (night || true) { b.fillStyle = '#ffd23f'; var ex = arch ? 52 : 4, ey = arch ? -18 : -74; b.beginPath(); b.ellipse(ex - 6, ey, 3.2, 4, 0, 0, Math.PI * 2); b.ellipse(ex + 6, ey, 3.2, 4, 0, 0, Math.PI * 2); b.fill(); }
+  }
+  function cupid(b, t, C) {
+    var wf = Math.sin(t * 16) * 0.6;
+    b.fillStyle = 'rgba(255,255,255,0.92)'; [-1, 1].forEach(function (s) { b.save(); b.rotate(s * (0.5 + wf * 0.4)); b.beginPath(); b.ellipse(-10 * s, -38, 14, 30, s * 0.6, 0, Math.PI * 2); b.fill(); b.restore(); });
+    b.fillStyle = C('#f3c7a6'); b.beginPath(); b.ellipse(0, 0, 22, 26, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.arc(4, -36, 17, 0, Math.PI * 2); b.fill();
+    b.fillStyle = C('#e8b84a'); b.beginPath(); b.arc(2, -44, 15, Math.PI, 0); b.fill();
+    b.fillStyle = '#f4f1ea'; b.beginPath(); b.ellipse(0, 12, 22, 9, 0, 0, Math.PI * 2); b.fill();
+    b.strokeStyle = C('#b8902a'); b.lineWidth = 4; b.beginPath(); b.arc(30, -8, 26, -1.2, 1.2); b.stroke(); b.lineWidth = 1.5; b.beginPath(); b.moveTo(30 + Math.cos(-1.2) * 26, -8 + Math.sin(-1.2) * 26); b.lineTo(22, -8); b.lineTo(30 + Math.cos(1.2) * 26, -8 + Math.sin(1.2) * 26); b.stroke();
+  }
+  function harlequin(b, t, rot, C) {
+    b.save(); b.rotate(rot);
+    var cols = ['#c0392b', '#27ae60', '#2e86c1', '#f1c40f'], sw = Math.sin(t * 8) * 0.5;
+    b.lineCap = 'round';
+    [[sw, '#c0392b'], [-sw, '#27ae60']].forEach(function (l) { b.strokeStyle = C(l[1]); b.lineWidth = 15; b.beginPath(); b.moveTo(0, -150); b.lineTo(Math.sin(l[0]) * 90, -150 + Math.cos(l[0]) * 145); b.stroke(); });
+    b.save(); b.beginPath(); b.rect(-34, -250, 68, 110); b.clip();
+    for (var y = -260, r = 0; y < -130; y += 22, r++) for (var x = -44; x < 44; x += 22) { b.fillStyle = C(cols[(r + Math.floor((x + 44) / 22)) % 4]); b.beginPath(); b.moveTo(x + 11, y); b.lineTo(x + 22, y + 11); b.lineTo(x + 11, y + 22); b.lineTo(x, y + 11); b.fill(); }
+    b.restore();
+    b.strokeStyle = C('#2e86c1'); b.lineWidth = 14; b.beginPath(); b.moveTo(0, -236); b.lineTo(-60, -300 + Math.sin(t * 8) * 20); b.moveTo(0, -236); b.lineTo(60, -300 - Math.sin(t * 8) * 20); b.stroke();
+    b.fillStyle = C('#f1c9a5'); b.beginPath(); b.arc(0, -276, 24, 0, Math.PI * 2); b.fill();
+    b.fillStyle = '#111'; b.beginPath(); b.ellipse(4, -282, 22, 9, 0, 0, Math.PI * 2); b.fill();
+    b.fillStyle = C('#1d1d1d'); b.beginPath(); b.moveTo(-34, -296); b.quadraticCurveTo(0, -330, 34, -296); b.lineTo(30, -290); b.lineTo(-30, -290); b.fill();
+    b.restore();
+  }
+  function bunny(b, t, hop, C) {
+    b.save(); b.translate(0, -Math.abs(Math.sin(hop)) * 70);
+    b.fillStyle = C('#efe8dc'); b.beginPath(); b.ellipse(0, -36, 38, 30, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.arc(34, -62, 20, 0, Math.PI * 2); b.fill();
+    b.beginPath(); b.ellipse(28, -100, 7, 26, -0.2, 0, Math.PI * 2); b.ellipse(42, -98, 7, 26, 0.25, 0, Math.PI * 2); b.fill();
+    b.fillStyle = C('#f2b7c4'); b.beginPath(); b.ellipse(28, -100, 3, 18, -0.2, 0, Math.PI * 2); b.ellipse(42, -98, 3, 18, 0.25, 0, Math.PI * 2); b.fill();
+    b.fillStyle = '#fff'; b.beginPath(); b.arc(-38, -40, 11, 0, Math.PI * 2); b.fill(); b.fillStyle = '#222'; b.beginPath(); b.arc(42, -66, 3, 0, Math.PI * 2); b.fill();
+    b.restore();
+  }
+  function owl(b, t, C, hat) {
+    var blink = (t % 4) < 0.12;
+    b.fillStyle = C('#6e5338'); b.beginPath(); b.ellipse(0, -40, 34, 44, 0, 0, Math.PI * 2); b.fill();
+    b.fillStyle = C('#d9c39b'); b.beginPath(); b.ellipse(0, -28, 22, 30, 0, 0, Math.PI * 2); b.fill();
+    b.fillStyle = '#f7e9c4'; [-13, 13].forEach(function (ex) { b.beginPath(); b.arc(ex, -62, 12, 0, Math.PI * 2); b.fill(); });
+    b.fillStyle = '#1a1208'; [-13, 13].forEach(function (ex) { if (blink) b.fillRect(ex - 9, -63, 18, 3); else { b.beginPath(); b.arc(ex, -62, 5.5, 0, Math.PI * 2); b.fill(); } });
+    b.fillStyle = '#e0a23a'; b.beginPath(); b.moveTo(-5, -54); b.lineTo(5, -54); b.lineTo(0, -44); b.fill();
+    if (hat === 'party') { b.fillStyle = '#7b3fa0'; b.beginPath(); b.moveTo(-18, -80); b.lineTo(4, -132); b.lineTo(20, -80); b.fill(); b.strokeStyle = '#f1c40f'; b.lineWidth = 3; b.beginPath(); b.moveTo(-10, -96); b.lineTo(14, -100); b.moveTo(-4, -112); b.lineTo(10, -114); b.stroke(); b.fillStyle = '#f1c40f'; b.beginPath(); b.arc(4, -134, 6, 0, Math.PI * 2); b.fill(); }
+  }
+  function butterfly(b, t, col, ph) {
+    var f = Math.abs(Math.sin(t * 18 + ph)) * 0.85 + 0.15;
+    b.fillStyle = col; [-1, 1].forEach(function (s) { b.beginPath(); b.ellipse(s * 9 * f, -6, 10 * f, 9, s * 0.4, 0, Math.PI * 2); b.fill(); b.beginPath(); b.ellipse(s * 7 * f, 6, 7 * f, 6, -s * 0.4, 0, Math.PI * 2); b.fill(); });
+    b.fillStyle = '#2a1d10'; b.fillRect(-1.5, -10, 3, 20);
+  }
+  function smallBird(b, t, col, fork) { var w = Math.sin(t * 22) * 10; b.fillStyle = col; b.beginPath(); b.moveTo(-14, -w); b.quadraticCurveTo(-6, -2, 0, 0); b.quadraticCurveTo(6, -2, 14, -w); b.quadraticCurveTo(4, 3, 0, 3); b.quadraticCurveTo(-4, 3, -14, -w); b.fill(); if (fork) { b.beginPath(); b.moveTo(-2, 3); b.lineTo(-6, 12); b.lineTo(0, 6); b.lineTo(6, 12); b.lineTo(2, 3); b.fill(); } }
+  function squirrel(b, t, sit, C) {
+    b.fillStyle = C('#a0522d');
+    b.beginPath(); b.moveTo(-20, -20); b.quadraticCurveTo(-70, -40, -56, -96); b.quadraticCurveTo(-30, -110, -30, -70); b.quadraticCurveTo(-34, -40, -10, -24); b.fill(); // la coda
+    if (sit) { b.beginPath(); b.ellipse(0, -36, 20, 30, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.arc(8, -72, 14, 0, Math.PI * 2); b.fill(); b.fillStyle = C('#6b3e1e'); b.beginPath(); b.arc(18, -50, 7, 0, Math.PI * 2); b.fill(); }
+    else { b.beginPath(); b.ellipse(0, -20, 32, 16, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.arc(32, -30, 13, 0, Math.PI * 2); b.fill(); }
+    b.fillStyle = '#1a1008'; b.beginPath(); b.arc(sit ? 12 : 36, sit ? -74 : -32, 2.5, 0, Math.PI * 2); b.fill();
+  }
+  function robin(b, t, C) {
+    var hop = Math.max(0, Math.sin(t * 6)) * 10;
+    b.save(); b.translate(0, -hop);
+    b.fillStyle = C('#6b5640'); b.beginPath(); b.ellipse(0, -22, 22, 18, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.arc(16, -38, 12, 0, Math.PI * 2); b.fill();
+    b.fillStyle = C('#d4542a'); b.beginPath(); b.ellipse(10, -26, 12, 13, 0.3, 0, Math.PI * 2); b.fill(); b.beginPath(); b.arc(20, -36, 7, 0, Math.PI * 2); b.fill();
+    b.fillStyle = '#222'; b.beginPath(); b.arc(20, -41, 2.4, 0, Math.PI * 2); b.fill(); b.beginPath(); b.moveTo(27, -38); b.lineTo(35, -36); b.lineTo(27, -34); b.fill();
+    b.fillStyle = C('#5a4836'); b.beginPath(); b.moveTo(-18, -26); b.lineTo(-38, -34); b.lineTo(-20, -16); b.fill();
+    b.restore();
+  }
+  function fox(b, t, C) {
+    var sw = Math.sin(t * 9) * 0.4;
+    b.strokeStyle = C('#2a1a10'); b.lineWidth = 6; b.lineCap = 'round'; [[-26, sw], [-14, -sw], [22, -sw], [34, sw]].forEach(function (l) { b.beginPath(); b.moveTo(l[0], -26); b.lineTo(l[0] + Math.sin(l[1]) * 18, 0); b.stroke(); });
+    b.fillStyle = C('#c8561f'); b.beginPath(); b.ellipse(4, -38, 44, 18, 0, 0, Math.PI * 2); b.fill();
+    b.beginPath(); b.moveTo(-40, -40); b.quadraticCurveTo(-90, -30, -100, -60); b.quadraticCurveTo(-70, -64, -36, -48); b.fill(); b.fillStyle = '#f4efe6'; b.beginPath(); b.arc(-98, -58, 8, 0, Math.PI * 2); b.fill();
+    b.fillStyle = C('#c8561f'); b.beginPath(); b.moveTo(40, -48); b.lineTo(78, -50); b.lineTo(60, -34); b.fill(); b.beginPath(); b.moveTo(44, -50); b.lineTo(48, -70); b.lineTo(56, -52); b.moveTo(56, -52); b.lineTo(62, -70); b.lineTo(66, -50); b.fill();
+  }
+  function candy(b, x, y, r, col) { b.fillStyle = col; b.beginPath(); b.ellipse(x, y, r, r * 0.7, 0, 0, Math.PI * 2); b.fill(); b.beginPath(); b.moveTo(x - r, y); b.lineTo(x - r * 1.8, y - r * 0.6); b.lineTo(x - r * 1.8, y + r * 0.6); b.fill(); b.beginPath(); b.moveTo(x + r, y); b.lineTo(x + r * 1.8, y - r * 0.6); b.lineTo(x + r * 1.8, y + r * 0.6); b.fill(); }
+
+  // ---------------------------------------------------------------- il cast di una scena
+  LX.makeCast = function (scene) {
+    var V = scene.V, S = scene.S, W = scene.W, out = scene.out, T = S.tema, k = V.k;
+    var night = S.tod === 'notte', dusk = S.tod === 'tramonto', C = tinter(night), R = Math.random;
+    var cast = { actors: [], parts: [] };
+    var gy = function (depth) { return V.oy + (1640 + (depth || 0) * 40) * k; };
+    var sky = function () { return Math.max(150 * k + 20, V.oy + (200 + R() * 220) * k); }; // (abbastanza in basso da vedere anche le corna delle renne)
+    var spawnT = 2;
+    // ---- le candele che galleggiano: si spengono toccandole (o con una folata forte), si riaccendono da sole
+    var cpos = [[180, 230], [820, 250], [300, 760], [700, 780], [-140, 640], [1140, 660], [70, 980], [930, 1000], [-300, 420], [1300, 440]];
+    var candles = scene.opts.candles !== false && (night || dusk || T === 'natale' || T === 'halloween' || T === 'befana') ? cpos.map(function (p, i) { return { x: V.ox + p[0] * k, y: V.oy + p[1] * k, ph: i * 1.7, lit: true, off: 0 }; }) : []; // (nel sito ci sono già le sue: si toccano e si trascinano)
+    function smoke(x, y) { for (var i = 0; i < 10; i++) cast.parts.push({ kind: 'smoke', x: x + (R() - 0.5) * 4, y: y, vx: (R() - 0.5) * 8, vy: -20 - R() * 20, t: 1.6 + R(), r: 2 + R() * 3 }); }
+    function spark(x, y, col) { for (var i = 0; i < 14; i++) { var a = R() * 6.28, v = 30 + R() * 80; cast.parts.push({ kind: 'spark', x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, t: 0.5 + R() * 0.4, c: col || '255,220,140' }); } }
+    // ---- chi c'è secondo la festa e la stagione
+    function add(a) { cast.actors.push(a); return a; }
+    var flyers = [];
+    if (T === 'natale') flyers.push({ kind: 'sleigh', every: 28, len: 700 });
+    if (T === 'befana') flyers.push({ kind: 'befana', every: 22, len: 420 });
+    if (T === 'halloween') flyers.push({ kind: 'witch', every: 20, len: 320 });
+    if (T === 'sanvalentino') add({ kind: 'cupid', x: V.w * 0.3, y: V.h * 0.25, t: 0, ph: R() * 6 });
+    if (T === 'capodanno' && scene.opts.owl !== false) add({ kind: 'owl', x: V.ox + 812 * k, y: V.oy + 592 * k, t: 0 }); // (nel sito il gufo c'è già: col cappellino della festa)
+    if (T === 'halloween') { add({ kind: 'cat', x: V.ox + 250 * k, y: gy(-0.4), t: 0, arch: 0 }); add({ kind: 'ghost', x: V.ox + 880 * k, y: V.oy + 1000 * k, t: 0, a: 0, home: [V.ox + 880 * k, V.oy + 1000 * k] }); }
+    if (T === 'carnevale') add({ kind: 'harle', x: -40, y: gy(0.3), dir: 1, t: 0, rot: 0, spin: 0 });
+    if (T === 'pasqua') add({ kind: 'bunny', x: -40, y: gy(0.2), dir: 1, t: 0, hop: 0, stop: 0, eggs: [] });
+    var season = S.stagione, day = !night;
+    if (season === 'primavera' && day && !W.rain) for (var i = 0; i < 5; i++) add({ kind: 'butterfly', x: V.ox + (i % 2 ? 880 : 120) * k + (R() - 0.5) * 200 * k, y: V.oy + (1500 - R() * 300) * k, t: 0, ph: R() * 6, col: ['#f5b041', '#ffffff', '#5dade2', '#f1948a', '#d2b4de'][i], vx: 0, vy: 0, flee: 0 });
+    if ((season === 'primavera' || season === 'estate') && day && !W.rain) for (i = 0; i < 4; i++) add({ kind: 'swift', x: R() * V.w, y: V.h * (0.06 + R() * 0.2), t: R() * 9, ph: R() * 6, vx: (R() < 0.5 ? -1 : 1) * (160 + R() * 120) });
+    if (season === 'estate' && night && !W.rain) for (i = 0; i < 26; i++) add({ kind: 'firefly', x: R() * V.w, y: V.oy + (1250 + R() * 420) * k, t: 0, ph: R() * 6, vx: 0, vy: 0, flee: 0 });
+    if (season === 'autunno' && !W.rain) add({ kind: 'squirrel', x: -30, y: gy(0.1), dir: 1, t: 0, sit: 0, next: 1 + R() * 2 });
+    if (season === 'inverno' && day) add({ kind: 'robin', x: V.ox + (R() < 0.5 ? 140 : 860) * k, y: gy(-0.2), t: 0, dir: 1, fly: 0 });
+    if (season === 'inverno' && night && !W.rain) add({ kind: 'fox', x: -60, y: gy(0.4), dir: 1, t: 0, run: 0 });
+    // ---- le persone che arrivano ed entrano (meno di notte; con l'ombrello se piove, sciarpa d'inverno, cappelli delle feste)
+    var people = [], peopleEvery = night ? 9 : 5;
+    function newPerson() {
+      var from = R() < 0.5 ? -1 : 1, x = from < 0 ? -40 : V.w + 40;
+      var hat = S.stagione === 'inverno' && R() < 0.4 ? 'beanie' : null;
+      if (T === 'natale' && R() < 0.35) hat = 'santa'; if (T === 'halloween' && R() < 0.5) hat = 'witch'; if (T === 'carnevale' && R() < 0.6) hat = 'mask';
+      return { kind: 'person', x: x, y: gy(R() * 0.3), dir: -from, v: 55 + R() * 30, t: 0, ph: R() * 6, skin: SKIN[Math.floor(R() * SKIN.length)], hair: HAIR[Math.floor(R() * HAIR.length)], coat: COAT[Math.floor(R() * COAT.length)], pants: R() < 0.5 ? '#2b2f3a' : '#3d3328', long: R() < 0.45, hat: hat, scarf: S.stagione === 'inverno' || W.snow > 0, umbrella: W.rain ? ['#1d2a44', '#5a1d22', '#2b2b2b', '#3e5a35'][Math.floor(R() * 4)] : null, book: R() < 0.4, enter: 0 };
+    }
+    cast.tap = function (sx, sy) {
+      for (var i = 0; i < candles.length; i++) { var c = candles[i], cy = c.y + Math.sin(scene.t * 0.8 + c.ph) * 8; if (Math.abs(sx - c.x) < 22 && sy > cy - 34 && sy < cy + 50 * Math.max(0.5, k * 1.6)) { c.lit = !c.lit; c.off = 0; if (c.lit) { spark(c.x, cy - 8); if (LX.sound.chime) LX.sound.tick && LX.sound.tick(); } else smoke(c.x, cy - 10); return true; } }
+      for (i = cast.actors.length - 1; i >= 0; i--) { var a = cast.actors[i], r = (a.kind === 'person' ? 160 : a.kind === 'sleigh' ? 300 : 90) * k + 14, cy2 = a.kind === 'person' || a.kind === 'harle' ? a.y - 150 * k : a.y - 40 * k; if (Math.abs(sx - a.x) < r && Math.abs(sy - cy2) < r) { react(a); return true; } }
+      return false;
+    };
+    function react(a) {
+      a.t2 = 0;
+      if (a.kind === 'cat') { a.arch = 1.6; } else if (a.kind === 'ghost') { a.poof = 1; spark(a.x, a.y - 40 * k, '220,230,255'); } else if (a.kind === 'owl') { a.spin = 1; if (LX.sound.hoot) LX.sound.hoot(); }
+      else if (a.kind === 'harle') { a.spin = 1; } else if (a.kind === 'bunny') { a.big = 1; } else if (a.kind === 'cupid') { a.shoot = 1; }
+      else if (a.kind === 'butterfly' || a.kind === 'firefly') { a.flee = 2.5; } else if (a.kind === 'squirrel') { a.sit = 0; a.dir = -a.dir; a.v2 = 2.2; }
+      else if (a.kind === 'robin') { a.fly = 1; if (LX.sound.chirp) LX.sound.chirp(); } else if (a.kind === 'fox') { a.run = 2; }
+      else if (a.kind === 'person') { a.wave = 1.2; } else if (a.kind === 'sleigh' || a.kind === 'befana') { a.drop = 1.5; }
+    }
+    cast.callFlyer = function () { if (flyers.length) launch(flyers[0]); };
+    function launch(f) { var dir = R() < 0.5 ? 1 : -1; add({ kind: f.kind, x: dir > 0 ? -f.len * k : V.w + f.len * k, y: sky(), dir: dir, t: 0, len: f.len, drop: f.kind === 'befana' ? 99 : 0 }); if (f.kind === 'sleigh' && LX.sound.jingle) LX.sound.jingle(); }
+    flyers.forEach(function (f) { f.next = 3 + R() * 4; });
+
+    // ---------------------------------------------------------------- ogni fotogramma: chi vola (davanti al castello) e chi cammina
+    cast.over = function (b, dt, t) {
+      flyers.forEach(function (f) { f.next -= dt; if (f.next <= 0) { launch(f); f.next = f.every * (0.8 + R() * 0.5); } });
+      // le candele
+      candles.forEach(function (c) {
+        var y = c.y + Math.sin(t * 0.8 + c.ph) * 8, s = Math.max(0.5, k * 1.6);
+        if (c.lit && Math.abs(scene.gust) > 1.6 && R() < dt * 2) { c.lit = false; c.off = 0; smoke(c.x, y - 10); }
+        if (!c.lit) { c.off += dt; if (c.off > 9) { c.lit = true; spark(c.x, y - 8); } }
+        b.fillStyle = night ? '#d9cfb8' : '#efe6d0'; b.fillRect(c.x - 5 * s, y, 10 * s, 40 * s);
+        b.fillStyle = '#3a2a1a'; b.fillRect(c.x - 0.8, y - 4 * s, 1.6, 4 * s);
+        if (!c.lit) return;
+        var lean = U.clamp(scene.wind * 0.35, -0.9, 0.9), fl = 1 + 0.15 * Math.sin(t * 13 + c.ph);
+        var g = b.createRadialGradient(c.x, y - 8 * s, 0, c.x, y - 8 * s, 42 * s); g.addColorStop(0, 'rgba(255,200,110,0.5)'); g.addColorStop(1, 'rgba(255,170,80,0)');
+        b.fillStyle = g; b.fillRect(c.x - 42 * s, y - 50 * s, 84 * s, 84 * s);
+        b.fillStyle = '#ffe9a8'; b.beginPath(); b.ellipse(c.x + lean * 4 * s, y - 9 * s, 3.2 * s, 8 * s * fl, lean * 0.5, 0, Math.PI * 2); b.fill();
+        b.fillStyle = '#fff8e0'; b.beginPath(); b.ellipse(c.x + lean * 3 * s, y - 7 * s, 1.6 * s, 4 * s * fl, lean * 0.5, 0, Math.PI * 2); b.fill();
+      });
+      cast.actors.forEach(function (a) {
+        a.t += dt;
+        if (a.kind === 'sleigh' || a.kind === 'befana' || a.kind === 'witch') {
+          a.x += a.dir * 170 * dt; var yy = a.y + Math.sin(a.t * 1.3) * 18;
+          b.save(); b.translate(a.x, yy); b.scale(a.dir * k * 1.15, k * 1.15);
+          if (a.kind === 'sleigh') sleigh(b, a.t, C, night); else if (a.kind === 'befana') befana(b, a.t, C); else witch(b, a.t);
+          b.restore();
+          if ((a.kind === 'befana' && R() < dt * 5) || (a.drop > 0 && R() < dt * 14)) cast.parts.push({ kind: 'candy', x: a.x, y: yy, vx: a.dir * 40, vy: -20, t: 4, c: ['#e74c3c', '#f1c40f', '#3498db', '#2ecc71', '#ff6fb5'][Math.floor(R() * 5)], coal: a.kind === 'befana' && R() < 0.15 });
+          if (a.drop > 0) a.drop -= dt;
+          if (a.x < -900 * k || a.x > V.w + 900 * k) a.dead = true;
+        } else if (a.kind === 'cupid') {
+          a.x += Math.cos(a.t * 0.4 + a.ph) * 60 * dt; a.y += Math.sin(a.t * 0.9) * 30 * dt;
+          a.x = U.clamp(a.x, 40, V.w - 40); a.y = U.clamp(a.y, 40, V.h * 0.5);
+          b.save(); b.translate(a.x, a.y); b.scale(k * 1.4, k * 1.4); cupid(b, a.t, C); b.restore();
+          if (a.shoot > 0 || R() < dt * 0.25) { a.shoot = 0; var tx = V.ox + (R() * 1000) * k, ty = V.oy + (300 + R() * 900) * k; cast.parts.push({ kind: 'arrow', x: a.x, y: a.y, tx: tx, ty: ty, t: 0 }); }
+        } else if (a.kind === 'owl') {
+          b.save(); b.translate(a.x, a.y); b.scale(k * 1.2, k * 1.2); if (a.spin > 0) { b.scale(Math.cos(a.spin * Math.PI * 2), 1); a.spin = Math.max(0, a.spin - dt); } owl(b, a.t, C, 'party'); b.restore();
+          if (R() < dt * 12) cast.parts.push({ kind: 'spark', x: a.x + 40 * k, y: a.y - 70 * k, vx: (R() - 0.5) * 60, vy: (R() - 0.8) * 60, t: 0.4, c: '255,230,150' });
+        } else if (a.kind === 'ghost') {
+          a.a = a.poof ? Math.max(0, a.a - dt * 2) : Math.min(0.85, a.a + dt * 0.3);
+          a.x = a.home[0] + Math.sin(a.t * 0.5) * 220 * k; a.y = a.home[1] - 200 * k + Math.sin(a.t * 1.3) * 40 * k;
+          if (a.poof && a.a === 0) { a.poof = 0; a.t = 0; }
+          b.save(); b.translate(a.x, a.y); b.scale(k * 1.3, k * 1.3); ghost(b, a.t, a.a); b.restore();
+        } else if (a.kind === 'swift') {
+          a.x += a.vx * dt; a.y += Math.sin(a.t * 2 + a.ph) * 40 * dt; if (a.x < -40) a.x = V.w + 40; if (a.x > V.w + 40) a.x = -40;
+          b.save(); b.translate(a.x, a.y); b.scale(Math.sign(a.vx) * 0.8, 0.8); smallBird(b, a.t, '#26232b', true); b.restore();
+        } else if (a.kind === 'butterfly' || a.kind === 'firefly') {
+          var sp = a.flee > 0 ? 3 : 1; a.flee = Math.max(0, a.flee - dt);
+          a.vx += (R() - 0.5) * 300 * dt * sp; a.vy += ((R() - 0.5) * 300 - (a.flee > 0 ? 200 : 0)) * dt; a.vx *= 0.96; a.vy *= 0.96; a.x += a.vx * dt; a.y += a.vy * dt;
+          if (a.y > V.h - 10) a.vy = -Math.abs(a.vy); if (a.x < 0 || a.x > V.w) a.vx = -a.vx;
+          if (a.kind === 'butterfly') { b.save(); b.translate(a.x, a.y); b.scale(Math.max(0.6, k * 1.6), Math.max(0.6, k * 1.6)); butterfly(b, a.t, a.col, a.ph); b.restore(); }
+          else { var on = Math.max(0, Math.sin(a.t * 1.7 + a.ph)) * (a.flee > 0 ? 1.5 : 1), gg = b.createRadialGradient(a.x, a.y, 0, a.x, a.y, 9); gg.addColorStop(0, 'rgba(220,255,120,' + (0.9 * on) + ')'); gg.addColorStop(1, 'rgba(180,255,80,0)'); b.fillStyle = gg; b.fillRect(a.x - 9, a.y - 9, 18, 18); }
+        }
+      });
+      // le scintille, il fumo delle candele, i dolci che cadono, le frecce di Cupido
+      for (var i = cast.parts.length - 1; i >= 0; i--) {
+        var p = cast.parts[i]; p.t -= dt; if (p.t <= 0) { cast.parts.splice(i, 1); continue; }
+        if (p.kind === 'smoke') { p.x += (p.vx + scene.wind * 20) * dt; p.y += p.vy * dt; p.r += dt * 6; b.fillStyle = 'rgba(200,200,210,' + Math.min(0.35, p.t * 0.2) + ')'; b.beginPath(); b.arc(p.x, p.y, p.r, 0, Math.PI * 2); b.fill(); }
+        else if (p.kind === 'spark') { p.vy += 120 * dt; p.x += p.vx * dt; p.y += p.vy * dt; b.fillStyle = 'rgba(' + p.c + ',' + Math.min(1, p.t * 2) + ')'; b.fillRect(p.x, p.y, 2, 2); }
+        else if (p.kind === 'candy') { p.vy += 220 * dt; p.x += p.vx * dt; p.y += p.vy * dt; if (p.y > V.oy + 1650 * k) { p.y = V.oy + 1650 * k; p.vy = 0; p.vx = 0; } if (p.coal) { b.fillStyle = '#1c1a1e'; b.beginPath(); b.arc(p.x, p.y, 5, 0, Math.PI * 2); b.fill(); } else candy(b, p.x, p.y, 4.5, p.c); }
+        else if (p.kind === 'arrow') { p.t += 2 * dt; var q = Math.min(1, p.t), ax = p.x + (p.tx - p.x) * q, ay = p.y + (p.ty - p.y) * q - Math.sin(q * Math.PI) * 60; b.strokeStyle = '#c9a24a'; b.lineWidth = 2; b.beginPath(); b.moveTo(ax, ay); b.lineTo(ax - (p.tx - p.x) * 0.04, ay - (p.ty - p.y) * 0.04); b.stroke(); if (q >= 1) { cast.parts.splice(i, 1); for (var h = 0; h < 6; h++) cast.parts.push({ kind: 'heart', x: p.tx, y: p.ty, vx: (R() - 0.5) * 80, vy: -30 - R() * 60, t: 1.4 }); } }
+        else if (p.kind === 'heart') { p.x += p.vx * dt; p.y += p.vy * dt; b.fillStyle = 'rgba(255,80,130,' + Math.min(1, p.t) + ')'; b.beginPath(); b.moveTo(p.x, p.y + 4); b.bezierCurveTo(p.x - 7, p.y - 1, p.x - 3, p.y - 6, p.x, p.y - 2); b.bezierCurveTo(p.x + 3, p.y - 6, p.x + 7, p.y - 1, p.x, p.y + 4); b.fill(); }
+      }
+      cast.actors = cast.actors.filter(function (a) { return !a.dead; });
+    };
+    cast.ground = function (f, dt, t) {
+      spawnT -= dt;
+      if (spawnT <= 0 && people.length < 4) { people.push(newPerson()); spawnT = peopleEvery * (0.6 + R() * 0.8); }
+      var dx = V.ox + 500 * k;
+      var list = people.concat(cast.actors.filter(function (a) { return a.kind === 'cat' || a.kind === 'harle' || a.kind === 'bunny' || a.kind === 'squirrel' || a.kind === 'robin' || a.kind === 'fox'; }));
+      list.sort(function (a, b2) { return a.y - b2.y; });
+      list.forEach(function (a) {
+        if (a.kind === 'person') {
+          a.t += dt;
+          if (!a.enter) { a.x += a.dir * a.v * dt * (a.wave > 0 ? 0 : 1); a.ph += dt * 6 * (a.wave > 0 ? 0 : 1); if (Math.abs(a.x - dx) < 6) { a.enter = 1; a.x = dx; if (scene.opts.onEnter) scene.opts.onEnter(); } }
+          else { a.enter += dt; a.y -= 20 * k * dt; }
+          if (a.wave > 0) a.wave -= dt;
+          var al = a.enter ? Math.max(0, 1 - (a.enter - 1) / 0.8) : 1; if (a.enter > 1.8) a.dead = true;
+          f.save(); f.globalAlpha = al; f.translate(a.x, a.y); var s = k * (a.enter ? 1 - Math.min(0.15, (a.enter - 1) * 0.2) : 1); f.scale(s, s);
+          person(f, a, t, C);
+          if (a.wave > 0) { f.fillStyle = C(a.skin); f.beginPath(); f.arc(a.dir * 50, -340 + Math.sin(t * 14) * 12, 10, 0, Math.PI * 2); f.fill(); }
+          f.restore();
+        } else {
+          a.t += dt; f.save();
+          if (a.kind === 'cat') { f.translate(a.x, a.y); f.scale(k * 1.1, k * 1.1); cat(f, a.t, a.arch > 0, night); if (a.arch > 0) a.arch -= dt; }
+          else if (a.kind === 'harle') { if (a.spin > 0) { a.rot += dt * 8; a.spin -= dt / 0.8; if (a.spin <= 0) a.rot = 0; } a.x += a.dir * 70 * dt; if (a.x > V.w + 60) a.dir = -1; if (a.x < -60) a.dir = 1; if (!a.spin && R() < dt * 0.15) a.spin = 1; f.translate(a.x, a.y - Math.abs(Math.sin(a.t * 4)) * 20 * k); f.scale(a.dir * k, k); harlequin(f, a.t, a.rot, C); }
+          else if (a.kind === 'bunny') {
+            if (a.stop > 0) { a.stop -= dt; if (a.stop <= 0 && a.eggs.length < 6) a.eggs.push([a.x + 30 * k, a.y, ['#f7d6e0', '#d5f5e3', '#fdebd0', '#e8daef'][a.eggs.length % 4]]); }
+            else { a.hop += dt * 6 * (a.big ? 1.6 : 1); a.x += a.dir * 90 * dt; if (R() < dt * 0.3) a.stop = 1.2; }
+            if (a.big) a.big = Math.max(0, a.big - dt); if (a.x > V.w + 50) { a.x = -50; }
+            a.eggs.forEach(function (e) { f.fillStyle = C(e[2]); f.beginPath(); f.ellipse(e[0], e[1] - 9 * k * 1.6, 6 * k * 1.6, 9 * k * 1.6, 0, 0, Math.PI * 2); f.fill(); });
+            f.translate(a.x, a.y); f.scale(a.dir * k * 1.2 * (a.big ? 1.25 : 1), k * 1.2 * (a.big ? 1.25 : 1)); bunny(f, a.t, a.stop > 0 ? 0 : a.hop, C);
+          }
+          else if (a.kind === 'squirrel') { a.next -= dt; if (a.next <= 0) { a.sit = a.sit ? 0 : 1.5; a.next = a.sit ? 1.5 : 2 + R() * 2; } if (!a.sit || a.v2) a.x += a.dir * (a.v2 ? 260 : 120) * dt; if (a.v2) a.v2 = Math.max(0, a.v2 - dt); if (a.x > V.w + 60) a.x = -60; if (a.x < -60) a.x = V.w + 60; f.translate(a.x, a.y); f.scale(a.dir * k * 1.3, k * 1.3); squirrel(f, a.t, a.sit && !a.v2, C); }
+          else if (a.kind === 'robin') { if (a.fly) { a.fly += dt; a.y -= 160 * dt; a.x += 120 * dt; if (a.fly > 2) { a.fly = 0; a.y = gy(-0.2); a.x = V.ox + (R() < 0.5 ? 140 : 860) * k; } } f.translate(a.x, a.y); f.scale(k * 1.5, k * 1.5); robin(f, a.t, C); }
+          else if (a.kind === 'fox') { a.x += a.dir * (a.run > 0 ? 260 : 70) * dt; if (a.run > 0) a.run -= dt; if (a.x > V.w + 120) { a.dir = -1; } if (a.x < -120) a.dir = 1; f.translate(a.x, a.y); f.scale(a.dir * k * 1.4, k * 1.4); fox(f, a.t * (a.run > 0 ? 2 : 1), C); }
+          f.restore();
+        }
+      });
+      people = people.filter(function (p) { return !p.dead && p.x > -80 && p.x < V.w + 80; });
+      cast.people = people;
+    };
+    cast.actorsList = function () { return cast.actors.concat(people); };
+    return cast;
+  };
+
+  // qualche suono in più (se acceso)
+  LX.sound.extra = true;
+  function ctx() { return LX.sound.on ? (LX.sound._ac = LX.sound._ac || new (G.AudioContext || G.webkitAudioContext)()) : null; }
+  LX.sound.jingle = function () { var a = ctx(); if (!a) return; var t0 = a.currentTime; for (var i = 0; i < 14; i++) { var o = a.createOscillator(), g = a.createGain(), t = t0 + i * 0.16 + Math.random() * 0.04; o.frequency.value = 2400 + Math.random() * 900; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.05, t + 0.005); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.3); o.connect(g); g.connect(a.destination); o.start(t); o.stop(t + 0.32); } };
+  LX.sound.chirp = function () { var a = ctx(); if (!a) return; var t = a.currentTime; for (var i = 0; i < 3; i++) { var o = a.createOscillator(), g = a.createGain(), s = t + i * 0.12; o.frequency.setValueAtTime(3200, s); o.frequency.exponentialRampToValueAtTime(4600, s + 0.08); g.gain.setValueAtTime(0.06, s); g.gain.exponentialRampToValueAtTime(0.0001, s + 0.1); o.connect(g); g.connect(a.destination); o.start(s); o.stop(s + 0.11); } };
+  LX.sound.hoot = function () { var a = ctx(); if (!a) return; var t = a.currentTime; [0, 0.5].forEach(function (d) { var o = a.createOscillator(), g = a.createGain(); o.frequency.setValueAtTime(420, t + d); o.frequency.linearRampToValueAtTime(380, t + d + 0.35); g.gain.setValueAtTime(0, t + d); g.gain.linearRampToValueAtTime(0.12, t + d + 0.05); g.gain.exponentialRampToValueAtTime(0.0001, t + d + 0.4); o.connect(g); g.connect(a.destination); o.start(t + d); o.stop(t + d + 0.42); }); };
+})(window);
+
+/* ============ v306: il nuovo ingresso ============
+   Il castello in stile Notre-Dame (il rosone con lo stemma, le vetrate, le torri con le campane, i doccioni), disegnato
+   dal vivo con il cielo e il meteo (sole, nuvole, pioggia, temporale, neve, vento, nebbia), le stagioni (edera, fiori,
+   animali), le feste (Natale, Capodanno, Befana, San Valentino, Carnevale, Pasqua, Halloween, con il loro personaggio)
+   e le persone che entrano. Il motore è LuxIngresso (qui sopra). Chi amministra sceglie tema, meteo, stagione e ora
+   dalla corona in alto (tabella lux_ingresso su Supabase, file ingresso_v306.sql: la legge chiunque, la cambia solo chi
+   amministra); senza tabella, o con «Automatico», il castello segue il calendario, il tempo vero (quello che ha già
+   scaricato il meteo della Home) e l'ora di chi visita. */
+var LUX_ING = { st: null, busy: null, off: false, scene: null };
+var LUX_ING_OPTS = {
+  tema: ['auto', 'nessuno', 'natale', 'capodanno', 'befana', 'sanvalentino', 'carnevale', 'pasqua', 'halloween'],
+  meteo: ['auto', 'sereno', 'nuvole', 'pioggia', 'temporale', 'neve', 'vento', 'nebbia'],
+  stagione: ['auto', 'primavera', 'estate', 'autunno', 'inverno'],
+  ora: ['auto', 'alba', 'giorno', 'tramonto', 'notte']
+};
+function luxIngLocal(){ try { var x = JSON.parse(localStorage.getItem('lux_ingresso') || 'null'); return x && x.tema ? x : null; } catch(e){ return null; } }
+function luxIngClean(x){
+  var o = {}; if(!x) return null;
+  Object.keys(LUX_ING_OPTS).forEach(function(k){ o[k] = LUX_ING_OPTS[k].indexOf(x[k]) !== -1 ? x[k] : 'auto'; });
+  return o;
+}
+// le scelte di chi amministra: ricordate su questo telefono (così il castello è giusto subito), aggiornate a ogni visita
+function luxIngLoad(){
+  if(LUX_ING.busy) return LUX_ING.busy;
+  if(!SUPABASE_URL || LUX_ING.off) return Promise.resolve(LUX_ING.st || luxIngLocal());
+  LUX_ING.busy = fetch(SUPABASE_URL + '/rest/v1/lux_ingresso?select=tema,meteo,stagione,ora&id=eq.1', { headers: luxCmHeaders() })
+    .then(function(r){ if(r.status === 404){ LUX_ING.off = true; return null; } return r.ok ? r.json() : null; })
+    .then(function(rows){
+      var x = luxIngClean(Array.isArray(rows) && rows[0]);
+      if(x){ LUX_ING.st = x; try { localStorage.setItem('lux_ingresso', JSON.stringify(x)); } catch(e){} }
+      return LUX_ING.st || luxIngLocal();
+    })
+    .catch(function(){ return LUX_ING.st || luxIngLocal(); })
+    .then(function(x){ LUX_ING.busy = null; return x; });
+  return LUX_ING.busy;
+}
+// il tempo vero: l'ultimo scaricato dal meteo della Home (al massimo di 3 ore fa); se non c'è, sereno
+function luxIngWeather(){
+  try {
+    var m = JSON.parse(localStorage.getItem('lux_meteo_wx') || '{}') || {}, best = null;
+    Object.keys(m).forEach(function(k){ var x = m[k]; if(x && x.d && x.at && (!best || x.at > best.at)) best = x; });
+    if(!best || Date.now() - best.at > 3 * 3600e3) return null;
+    var c = Number(best.d.code) || 0, w = Number(best.d.wind) || 0, g = Number(best.d.gust) || 0, mph = best.d.unit === 'f';
+    var r = c >= 95 ? 'temporale' : (c >= 71 && c <= 77) || c === 85 || c === 86 ? 'neve' : (c >= 51 && c <= 67) || (c >= 80 && c <= 82) ? 'pioggia' : c === 45 || c === 48 ? 'nebbia' : c >= 2 ? 'nuvole' : 'sereno';
+    if((r === 'sereno' || r === 'nuvole') && (w >= (mph ? 22 : 35) || g >= (mph ? 32 : 52))) r = 'vento';
+    return r;
+  } catch(e){ return null; }
+}
+// per provare (anche chi amministra, prima di salvare): ?tema=halloween&meteo=temporale&stagione=autunno&ora=notte
+function luxIngUrl(){
+  var o = {}, q = '';
+  try { q = String(window.location.search || ''); } catch(e){}
+  Object.keys(LUX_ING_OPTS).forEach(function(k){ var m = new RegExp('[?&]' + k + '=([a-z]+)').exec(q); if(m && LUX_ING_OPTS[k].indexOf(m[1]) !== -1) o[k] = m[1]; });
+  return Object.keys(o).length ? o : null;
+}
+function luxIngApply(scene, x){ if(scene && x) scene.set({ tema: x.tema, meteo: x.meteo, stagione: x.stagione, tod: x.ora }); }
+function luxIngSoundSync(){
+  var LX = window.LuxIngresso; if(!LX) return;
+  LX.sound.on = luxDoorSoundOn();
+  var sc = LUX_ING.scene;
+  if(!LX.sound.on) LX.sound.ambience(null);
+  else if(sc && sc.S) LX.sound.ambience(sc.S.meteo === 'pioggia' || sc.S.meteo === 'temporale' ? 'pioggia' : sc.S.meteo === 'vento' ? 'vento' : null, sc.S.meteo === 'temporale' ? 1.4 : 1);
+}
+// la scena del portone: parte quando il portale ha il suo posto (luxCoverPlaceSeal), poi si ridisegna a ogni nuovo posto
+function luxIngAfterPlace(el){
+  if(!el || el !== luxCoverEl) return;
+  if(el._ing){ el._ing.rebuild(); return; }
+  var LX = window.LuxIngresso, sc = el.querySelector('.lxd-scene');
+  if(!LX || !sc || !sc.querySelector('[data-li="back"]')) return;
+  if(LUX_ING.scene){ try { LUX_ING.scene.destroy(); } catch(e){} }
+  LX.sound.on = luxDoorSoundOn();
+  var stemma = new Image(); stemma.decoding = 'async';
+  var scene = new LX.Scene(sc, {
+    assets: { stemma: stemma }, lite: luxCoverLite(), candles: false, owl: false, // (le candele e il gufo del sito: si toccano, si trascinano, volano)
+    layout: function(w, h){ var k = el._k || .4, ox = el._px || 0, oy = el._py || 0; return { k: k, ox: ox, oy: oy, wide: el._mode === 'wide' }; },
+    ignore: '.lxd-cd, .lxd-cd-hit, .lxd-owl, .lxd-deco, .lxd-decos, .lxd-deco-bub',
+    blocked: function(){ return !!(el._opening || el._deco || el.classList.contains('lxc-anim')); },
+    realWeather: luxIngWeather, // (il meteo vero: l'ultimo scaricato dalla Home)
+    geo: function(){ try { var p = luxMeteoCur(); return p && isFinite(p.lat) && isFinite(p.lon) ? { lat: +p.lat, lon: +p.lon } : null; } catch(e){ return null; } }, // (il sole: l'alba e il tramonto del luogo del meteo)
+    onThunder: function(d){ LX.sound.thunder(d); }, onPop: function(){ LX.sound.pop(); },
+    onEnter: function(){ if(el._opening) return; el.classList.add('lxd-ajar'); clearTimeout(el._ajarT); el._ajarT = setTimeout(function(){ el.classList.remove('lxd-ajar'); }, 1600); },
+    onBuild: function(S){
+      // il tema anche fuori dal disegno: il cappello del gufo (Natale, Capodanno, Halloween); e a dicembre, con un tema che non
+      // è delle feste d'inverno (scelto da chi amministra), le corone sulle ante e le decorazioni di chi legge si nascondono
+      el.className = el.className.replace(/\s*lxd-t-[a-z]+/g, '') + ' lxd-t-' + S.tema;
+      el.classList.toggle('lxd-xoff', !/^(natale|capodanno|befana)$/.test(S.tema));
+      if(LX.sound.on) luxIngSoundSync(); luxIngPanelSync(el);
+    }
+  });
+  el._ing = LUX_ING.scene = scene;
+  var st = LUX_ING.st || luxIngLocal(), u = luxIngUrl();
+  if(st) scene.st = { tema: st.tema, meteo: st.meteo, stagione: st.stagione, tod: st.ora };
+  if(u) Object.keys(u).forEach(function(k){ scene.st[k === 'ora' ? 'tod' : k] = u[k]; });
+  scene.build();
+  stemma.onload = function(){ if(el._ing === scene) scene.rebuild(); };
+  var save = window.LUX_NET === 'slow'; try { save = save || !!(navigator.connection && navigator.connection.saveData); } catch(e){}
+  if(!save) stemma.src = 'ingresso-stemma.webp'; // (con la rete lenta o il risparmio dati lo stemma non si scarica: il rosone resta, disegnato)
+  luxIngLoad().then(function(x){ if(x && el._ing === scene && !el._ingEdit && !u) luxIngApply(scene, x); });
+  try { if(document.fonts && document.fonts.load) document.fonts.load('700 40px Cinzel').then(function(){ if(el._ing === scene) scene.rebuild(); }).catch(function(){}); } catch(e){}
+}
+function luxIngStop(el){
+  if(el && el._ing){ try { el._ing.destroy(); } catch(e){} if(LUX_ING.scene === el._ing) LUX_ING.scene = null; el._ing = null; }
+  try { if(window.LuxIngresso) window.LuxIngresso.sound.ambience(null); } catch(e){}
+}
+
+// ---- il pannello di chi amministra (la corona in alto, solo per chi amministra) ----
+var LUX_ING_CROWN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.5l4.3 3L12 5.5l4.2 6 4.3-3-1.9 9.5H5.4z"/><path d="M5.5 20.5h13"/></svg>';
+function luxIngPanelHtml(){
+  var g = function(k){
+    return '<h3>' + escapeHtml(t('ing.g.' + k)) + '</h3><div class="lxd-ing-chips" data-g="' + k + '">' + LUX_ING_OPTS[k].map(function(v){
+      return '<button type="button" data-v="' + v + '" aria-pressed="false">' + escapeHtml(t('ing.' + k + '.' + v)) + '</button>';
+    }).join('') + '</div>';
+  };
+  return '<div class="lxd-ing" role="dialog" aria-label="' + escapeHtml(t('ing.title')) + '" hidden>' +
+    '<button type="button" class="lxd-ing-x" data-ing="close" aria-label="' + escapeHtml(t('ing.close')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+    '<span class="lxd-ing-who">' + LUX_ING_CROWN + escapeHtml(t('ing.who')) + '</span>' +
+    '<h2>' + escapeHtml(t('ing.title')) + '</h2><p class="lxd-ing-lead">' + escapeHtml(t('ing.lead')) + '</p>' +
+    g('tema') + g('meteo') + g('stagione') + g('ora') +
+    '<p class="lxd-ing-auto"></p>' +
+    '<div class="lxd-ing-row"><button type="button" class="lxd-ing-save" data-ing="save">' + escapeHtml(t('ing.save')) + '</button><button type="button" class="lxd-ing-cancel" data-ing="cancel">' + escapeHtml(t('ing.cancel')) + '</button></div>' +
+  '</div>';
+}
+function luxIngPanelSync(el){
+  var p = el && el.querySelector('.lxd-ing'), sc = el && el._ing; if(!p || !sc) return;
+  var cur = { tema: sc.st.tema, meteo: sc.st.meteo, stagione: sc.st.stagione, ora: sc.st.tod };
+  p.querySelectorAll('.lxd-ing-chips').forEach(function(box){ box.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-v') === cur[box.getAttribute('data-g')])); }); });
+  var S = sc.S || {}, a = [];
+  if(cur.tema === 'auto') a.push(t('ing.g.tema').toLowerCase() + ' ' + t('ing.tema.' + S.tema).toLowerCase());
+  if(cur.meteo === 'auto') a.push(t('ing.g.meteo').toLowerCase() + ' ' + t('ing.meteo.' + S.meteo).toLowerCase());
+  if(cur.stagione === 'auto') a.push(t('ing.g.stagione').toLowerCase() + ' ' + t('ing.stagione.' + S.stagione).toLowerCase());
+  if(cur.ora === 'auto') a.push(t('ing.g.ora').toLowerCase() + ' ' + t('ing.ora.' + S.tod).toLowerCase());
+  p.querySelector('.lxd-ing-auto').textContent = a.length ? t('ing.autoNow').replace('{x}', a.join(', ')) : '';
+}
+function luxIngPanel(el, on){
+  var p = el.querySelector('.lxd-ing'); if(!p) return;
+  if(on){ el._ingBefore = el._ing ? { tema: el._ing.st.tema, meteo: el._ing.st.meteo, stagione: el._ing.st.stagione, ora: el._ing.st.tod } : null; p.hidden = false; el._ingEdit = true; luxIngPanelSync(el); var x = p.querySelector('.lxd-ing-x'); if(x) x.focus(); }
+  else { p.hidden = true; el._ingEdit = false; var b = el.querySelector('[data-lxc="ingresso"]'); if(b) b.focus(); }
+}
+function luxIngUndo(el){ if(el._ingBefore && el._ing) luxIngApply(el._ing, el._ingBefore); luxIngPanel(el, false); }
+function luxIngPanelWire(el){
+  var p = el.querySelector('.lxd-ing'); if(!p) return;
+  p.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('button') : null; if(!b || !el._ing) return;
+    var box = b.closest('.lxd-ing-chips');
+    if(box){ var k = box.getAttribute('data-g'), v = b.getAttribute('data-v'), patch = {}; patch[k === 'ora' ? 'tod' : k] = v; el._ing.set(patch); return; }
+    var act = b.getAttribute('data-ing');
+    if(act === 'close' || act === 'cancel'){ luxIngUndo(el); return; } // (chiudere senza salvare: torna com'era)
+    if(act === 'save') luxIngSave(el, b);
+  });
+  p.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ e.stopPropagation(); luxIngUndo(el); } });
+}
+function luxIngSave(el, btn){
+  var sc = el._ing, x = { tema: sc.st.tema, meteo: sc.st.meteo, stagione: sc.st.stagione, ora: sc.st.tod };
+  btn.disabled = true;
+  fetch(SUPABASE_URL + '/rest/v1/lux_ingresso?id=eq.1&select=tema,meteo,stagione,ora', { method: 'PATCH', headers: Object.assign(luxCmHeaders(), { 'Content-Type': 'application/json', 'Prefer': 'return=representation' }), body: JSON.stringify(x) }) // (la data e chi l'ha cambiato li scrive Supabase)
+    .then(function(r){ if(r.status === 404){ LUX_ING.off = true; return 'nosql'; } return r.ok ? r.json() : null; })
+    .then(function(rows){
+      if(rows === 'nosql'){ luxToast(t('ing.nosql')); return; }
+      if(!Array.isArray(rows) || !rows.length){ luxToast(t('ing.err')); return; }
+      LUX_ING.st = luxIngClean(rows[0]); try { localStorage.setItem('lux_ingresso', JSON.stringify(LUX_ING.st)); } catch(e){}
+      el._ingBefore = x; luxToast(t('ing.saved')); luxIngPanel(el, false);
+    })
+    .catch(function(){ luxToast(t('ing.err')); })
+    .then(function(){ btn.disabled = false; });
+}
+
 function luxCoverBuild(){
   var mode = luxCoverMode();
   var el = document.createElement('div');
   el.id = 'luxCover';
-  el.className = 'lux-cover lxd lxd-' + mode + (luxCoverLite() ? ' lxc-lite' : '');
+  el.className = 'lux-cover lxd lxd-' + mode + (luxCoverLite() ? ' lxc-lite' : '') + (luxXmasOn() ? ' lxd-xmas' : ''); // (v304: a Natale, .lxd-xmas)
   el._profile = isSignedIn(); // v242: chi ha l'account vede «Chi sta leggendo?» al posto di «Accedi»
   if(el._profile) el.classList.add('lxc-profile');
   el._timeout = !el._profile && luxGuestOut(); // v248: finiti i 45 minuti da ospite: il biglietto al posto del capitolo nuovo
@@ -2053,6 +4706,7 @@ function luxCoverBuild(){
   // candele che fluttuano (x e y della cima della candela, altezza, fiamma: '' calda, 'v' viola, 'g' verde; 'w' solo sugli
   // schermi larghi con le colonne ai lati), le lucciole (dove stanno e il giro che fanno)
   var wide = mode === 'wide', lite = luxCoverLite();
+  var xm = luxXmasOn() ? luxXmasScene(mode) : null; // v304: Natale
   var starSet = function(n){
     var s = [];
     for(var i = 0; i < n; i++){
@@ -2067,7 +4721,7 @@ function luxCoverBuild(){
     [1150, 480, 85, '', 'w'], [1770, 400, 75, '', 'w'], [1330, 320, 60, 'v', 'w'], [1110, 1190, 70, '', 'w']]);
   var candles = CANDLES.map(function(c){
     return '<i class="lxd-cd' + (c[3] ? ' ' + c[3] : '') + (c[4] ? ' w' : '') + '" style="--cx:' + c[0] + ';--cy:' + c[1] + ';--ch:' + c[2] + ';--fd:' + (5.5 + Math.random() * 3).toFixed(1) + 's;--fdl:-' +
-      (Math.random() * 6).toFixed(1) + 's;--ff:' + (.8 + Math.random() * .7).toFixed(2) + 's;--rot:' + ((Math.random() - .5) * 7).toFixed(1) + 'deg"></i>';
+      (Math.random() * 6).toFixed(1) + 's;--ff:' + (.8 + Math.random() * .7).toFixed(2) + 's;--rot:' + ((Math.random() - .5) * 7).toFixed(1) + 'deg"><b class="lxd-cd-glow"></b><b class="lxd-cd-hit"></b><b class="lxd-cd-smoke"></b></i>'; // (v304: la luce, dove si tocca, il fumo)
   }).join('');
   var flies = '', nf = lite ? 0 : (wide ? 18 : 12);
   for(var f = 0; f < nf; f++){
@@ -2079,27 +4733,22 @@ function luxCoverBuild(){
       's;--bt:' + (1.8 + Math.random() * 2.4).toFixed(1) + 's"></i>';
   }
   var leaf = function(side){
-    return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="gotico-anta.webp" alt="" decoding="async"><img class="lxd-ring" src="gotico-anello.webp" alt="" decoding="async"></div><i class="lxd-dim"></i></div>';
+    return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="gotico-anta.webp" alt="" decoding="async"><img class="lxd-ring" src="gotico-anello.webp" alt="" decoding="async">' + (xm ? luxWreathSvg() : '') + '</div><i class="lxd-dim"></i></div>'; // (v304: a Natale, la corona)
   };
   el.innerHTML =
     '<i class="lxd-probe" aria-hidden="true"></i>' +
     '<div class="lxd-scene" aria-hidden="true">' +
-      sky + '<div class="lxd-wall"></div><div class="lxd-ground"></div>' + // v303: il cielo, il muro diroccato
-      (wide ? '<img class="lxd-win l" src="gotico-finestra2.webp" alt="" loading="lazy" decoding="async"><i class="lxd-winglow l"></i>' +
-        '<img class="lxd-win r" src="gotico-finestra2.webp" alt="" loading="lazy" decoding="async"><i class="lxd-winglow r"></i>' : '') +
+      '<canvas class="lxd-cv b" data-li="back"></canvas>' + // v306: il castello in stile Notre-Dame, il cielo, il meteo, le feste (disegnati dal vivo)
       '<div class="lxd-portal">' +
         '<img class="lxd-room" src="gotico-sala.webp" alt="" decoding="async">' +
         '<div class="lxd-doors">' + leaf('l') + leaf('r') + '</div>' +
-        '<i class="lxd-seam"></i><i class="lxd-sill"></i>' +
-        '<img class="lxd-stone" alt="">' +
+        '<i class="lxd-seam"></i><i class="lxd-sill"></i><i class="lxd-ajarlight"></i>' + // (v306: il filo di luce quando entra qualcuno)
       '</div>' +
-      '<i class="lxd-lamp l"></i><i class="lxd-lamp r"></i><i class="lxd-flood"></i>' +
-      '<img class="lxd-ivy a" src="gotico-edera.webp" alt="" decoding="async"><img class="lxd-ivy b" src="gotico-edera.webp" alt="" decoding="async">' + // v303: l'edera,
-      '<i class="lxd-grass l"></i><i class="lxd-grass r"></i>' + // l'erba alla base,
-      (wide ? '' : '<i class="lxd-front"></i><i class="lxd-frontgrass"></i>') + // sul telefono il muretto rotto davanti,
-      '<div class="lxd-candles">' + candles + '</div>' + // le candele che fluttuano,
-      '<div class="lxd-flies">' + flies + '</div>' + // le lucciole
-      '<div class="lxd-motes">' + motes + '</div>' +
+      (xm ? '<div class="lxd-decos"></div>' : '') + // v304: le decorazioni di chi legge,
+      '<div class="lxd-owl">' + luxOwlSvg() + '</div>' + // il gufo sul cartello,
+      '<div class="lxd-candles">' + candles + '</div>' + // le candele che fluttuano (si toccano, si trascinano),
+      '<div class="lxd-bats"></div>' + // i pipistrelli,
+      '<canvas class="lxd-cv f" data-li="front"></canvas>' + // v306: davanti: pioggia, neve, foglie, le persone che entrano
       '<i class="lxd-shade"></i>' +
     '</div>' +
     '<div class="lxd-push" aria-hidden="true"></div>' +
@@ -2108,6 +4757,8 @@ function luxCoverBuild(){
     '<div class="lxd-top">' +
       '<div class="lxc-issue lxd-plaque"><span class="lxc-issue-n"></span><span class="lxc-issue-m"></span></div>' +
       '<div class="lxd-tools">' + // v303: l'altoparlante (i suoni del portone) e la lingua
+        (isAdmin() ? '<button type="button" class="lxd-ibtn" data-lxc="ingresso" aria-label="' + escapeHtml(t('ing.btn')) + '">' + LUX_ING_CROWN + '</button>' : '') + // v306: l'ingresso (solo chi amministra)
+        (xm ? '<button type="button" class="lxd-xbtn" data-lxc="decorate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l3.4 4.9h-2l3.6 5h-2.2l3.4 4.8H5.8l3.4-4.8H7l3.6-5h-2z"/><path d="M12 17.3V21"/></svg></button>' : '') + // (v304: «Decora il castello»)
         '<button type="button" class="lxd-snd" data-lxc="sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.6L12.5 5.5v13L7.6 14.5H4z"/>' +
           '<path class="lxd-snd-on" d="M15.6 9.2a4 4 0 0 1 0 5.6M18.3 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="lxd-snd-off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>' +
         '<label class="lxc-lang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg><span class="lxc-lang-code"></span><select id="luxCoverLang"></select></label>' +
@@ -2131,7 +4782,7 @@ function luxCoverBuild(){
         '<div class="lxc-who-links"><button type="button" data-lxc="switch"></button><span aria-hidden="true">·</span><button type="button" data-lxc="logout"></button></div>' +
         '<p class="lxc-hint" aria-hidden="true"></p>' +
       '</div>' +
-    '</div>';
+    '</div>' + (xm ? luxDecoUiHtml() : '') + (isAdmin() ? luxIngPanelHtml() : ''); // (v304: a Natale il pannello «Decora»; v306: il pannello dell'ingresso)
 
   // la lingua: come il selettore principale (così si aggiornano anche quello di lato e quello in «Tu»)
   var sel = el.querySelector('#luxCoverLang');
@@ -2152,6 +4803,8 @@ function luxCoverBuild(){
     var act = b.getAttribute('data-lxc');
     if(act === 'luxtify'){ try { sessionStorage.setItem('lux_cover_ok', '1'); } catch(err){} return; } // il link porta a Luxtify
     if(act === 'sound'){ luxDoorSoundToggle(el); return; } // v303: l'altoparlante
+    if(act === 'decorate'){ luxDecoStart(el); return; } // v304: «Decora il castello»
+    if(act === 'ingresso'){ var ip = el.querySelector('.lxd-ing'); luxIngPanel(el, !!(ip && ip.hidden)); return; } // v306
     var go = function(){
       // v242: con l'account si rientra toccando il proprio profilo (o bussando); oppure si cambia account o si esce
       if(el._profile && (act === 'me' || act === 'seal')){ luxCoverOpen(false, false); return; }
@@ -2273,6 +4926,9 @@ function luxCoverBuild(){
     if(el._drag || el._opening || el.classList.contains('lxc-anim')) return;
     luxDoorTween(el, el._angle || 0, 0, 520, 'thud', function(){ luxDoorPeekLater(el, 9000); });
   });
+  luxCastleWire(el); // v304: candele, vetri, gufo, pipistrelli
+  luxIngPanelWire(el); // v306: il pannello dell'ingresso
+  if(xm) luxDecoWire(el); // (e a Natale il pannello «Decora»)
   return el;
 }
 
@@ -2370,6 +5026,7 @@ function luxCoverTexts(){
   lx.title = t('lxcover.luxtify');
   q('.lxc-hint').textContent = el._timeout ? '' : t(el._profile ? 'lxcover.dragMe' : 'lxcover.drag'); // (col profilo si entra come sé, non come ospite; finito il tempo, niente)
   luxDoorSoundSync(el); // v303: l'altoparlante (acceso o spento, nella lingua giusta)
+  luxDecoSync(el); // v304: il pannello «Decora», nella lingua giusta
   var sel = q('#luxCoverLang');
   sel.value = currentLang;
   sel.setAttribute('aria-label', t('apptu.lang'));
@@ -2687,10 +5344,11 @@ function luxCoverPlaceSeal(){
     px = (w - LUX_DOOR.w * k) / 2;
     py = st + top + Math.max(0, room) * .45;
   }
-  el._k = k;
+  el._k = k; el._px = px; el._py = py; // (v306: anche per il castello disegnato)
   set('--k', k.toFixed(5)); set('--px', px.toFixed(1) + 'px'); set('--py', py.toFixed(1) + 'px'); set('--lxd-uih', uiH + 'px');
   var stone = el.querySelector('.lxd-stone'), src = luxDoorPortalSrc(k);
-  if(stone.getAttribute('src') !== src) stone.setAttribute('src', src);
+  if(stone && stone.getAttribute('src') !== src) stone.setAttribute('src', src); // (v306: il portale ora è disegnato: l'immagine non c'è più)
+  luxIngAfterPlace(el); // v306: il castello si disegna (o si ridisegna) al posto giusto
   if(wide && !split){
     // le finestre accese: a metà dello spazio ai lati, se ci stanno senza toccare il portale
     var ww = 360 * k, side = px + LUX_DOOR.stoneL * k;
@@ -2741,6 +5399,7 @@ function luxCoverShow(how){
   // v303: i suoni del portone si scaricano; uscendo dall'account (si è appena toccato «Esci») l'audio, se il telefono lo
   // permette, è già acceso: il portone si richiude col suo colpo
   setTimeout(luxDoorSoundFetch, closing ? 0 : 1200);
+  if(luxXmasOn()) setTimeout(function(){ if(el === luxCoverEl) luxDecoLoad(); }, closing ? 300 : 1500); // v304: le decorazioni di chi legge
   if(closing){ try { var ua = navigator.userActivation; if(!ua || ua.hasBeenActive) luxDoorSoundUnlock(); } catch(e){} }
   el.classList.add('lxc-anim', 'lxc-instant');
   el.classList.add(closing ? 'lxd-inside' : 'lxc-enter');
@@ -2756,7 +5415,7 @@ function luxCoverShow(how){
   if(closing) luxDoorAngle(el, LUX_DOOR_OPEN); // si parte da dentro, col portone aperto
   luxCoverSetInert(true);
   try { el.focus({ preventScroll: true }); } catch(e){}
-  var stone = el.querySelector('.lxd-stone');
+  var stone = el.querySelector('.lxd-wood'); // (v306: il portale ora è disegnato: si aspetta l'anta del portone)
   var started = false;
   function go(){
     if(started || el !== luxCoverEl || el._opening) return; // (se intanto si sta già aprendo, ci pensa luxCoverOpen)
@@ -2770,6 +5429,7 @@ function luxCoverShow(how){
           document.documentElement.classList.remove('lux-cover-wait');
           el.classList.remove('lxc-anim');
           luxDoorPeekLater(el, 2600);
+          luxXmasAfterShow(el); // v304: arrivati dal cerchio «Natale»: si decora
         });
         return;
       }
@@ -2786,13 +5446,14 @@ function luxCoverShow(how){
             var b = el.querySelector(el._profile ? '[data-lxc="me"]' : '[data-lxc="' + (el._timeout ? 'register' : 'login') + '"]'); // (v252: dopo i 45 minuti, «Crea account»)
             try { if(b) b.focus({ preventScroll: true }); } catch(e){}
             luxDoorPeekLater(el, 8000);
+            luxXmasAfterShow(el); // v304
           });
         });
       });
     }); });
   }
-  // si aspetta la pietra del portale (al massimo poco più di un secondo), così non compare un portone a metà
-  if(stone.complete && stone.naturalWidth) go();
+  // si aspetta l'anta del portone (al massimo poco più di un secondo), così non compare un portone a metà
+  if(!stone || (stone.complete && stone.naturalWidth)) go();
   else { stone.addEventListener('load', go); stone.addEventListener('error', go); luxCoverLater(1200, go); }
 }
 
@@ -2803,6 +5464,8 @@ function luxCoverOpen(guest, fromDrag, openItem){
   el._opening = true;
   luxCoverClearTimers();
   clearTimeout(el._peekT);
+  clearTimeout(el._owlAuto); clearTimeout(el._batT); // v304
+  if(el._deco){ el._deco = false; el.classList.remove('lxd-decorating'); clearInterval(LXDECO.timer); }
   luxCoverCard(false);
   el.classList.remove('lxc-enter', 'lxc-instant', 'lxd-knocking', 'lxd-closing', 'lxd-inside', 'lxd-dragging');
   el.classList.add('lxc-anim');
@@ -2835,15 +5498,17 @@ function luxCoverOpen(guest, fromDrag, openItem){
 function luxCoverFinish(guest, openItem){
   var el = luxCoverEl;
   luxCoverClearTimers();
-  if(el){ clearTimeout(el._peekT); clearTimeout(el._chTimer); clearTimeout(el._chT); clearTimeout(el._knockT); luxDoorStop(el); }
+  if(el){ clearTimeout(el._peekT); clearTimeout(el._chTimer); clearTimeout(el._chT); clearTimeout(el._knockT); clearTimeout(el._owlT); clearTimeout(el._owlAuto); clearTimeout(el._batT); luxDoorStop(el); }
+  clearInterval(LXDECO.timer); // v304
   luxCoverSetInert(false);
+  luxIngStop(el); // v306
   if(el && el.parentNode) el.parentNode.removeChild(el);
   luxCoverEl = null;
   luxDoorSoundRest(); // v303: finiti i suoni, l'audio a riposo
   try { luxThemeColor(); } catch(e){} // v254
   document.documentElement.classList.remove('lux-cover-on', 'lux-cover-wait');
   try { sessionStorage.setItem('lux_cover_ok', '1'); sessionStorage.removeItem('lux_cover_lock'); } catch(e){}
-  luxCoverMarkToday(); luxCountEvent('cover_entered'); // v288: aperta oggi (fino a domani niente copertina); per le Statistiche, il numero di chi entra
+  luxCoverMarkToday(); if(!(el && el._decoTrip)) luxCountEvent('cover_entered'); // (v304: chi esce solo per decorare non conta come entrata) // v288: aperta oggi (fino a domani niente copertina); per le Statistiche, il numero di chi entra
   try { luxGuestAfterOpen(guest); } catch(e){} // v248: da ospite parte (o riparte) il tempo; con l'account non c'è
   try { if(luxCoverScrollY) window.scrollTo(0, luxCoverScrollY); } catch(e){}
   if(!openItem){ try { openItem = luxArriveTake(); } catch(e){} } // v251: arrivati dal link di un capitolo: qualunque sia il modo di aprire l'albo, si va lì
@@ -2868,6 +5533,7 @@ function luxCoverName(){
 
 // dopo l'accesso (anche da un'altra scheda): la copertina si apre
 function luxCoverAfterAuth(){
+  if(luxCoverEl && luxCoverEl._deco && isSignedIn()){ luxCoverCard(false); luxDecoSync(luxCoverEl); luxDecoLoad(true); return; } // v304: si stava decorando: si continua
   if(luxCoverEl && isSignedIn() && !luxCoverEl._profile) luxCoverOpen(false, false); // (la copertina col profilo si apre solo toccandolo)
 }
 // uscendo dall'account: la copertina si richiude sopra il sito
@@ -2903,6 +5569,7 @@ function luxCoverOnResize(){
     var had = el.contains(document.activeElement), carded = el.classList.contains('lxc-carded');
     clearTimeout(el._peekT);
     luxDoorStop(el);
+    luxIngStop(el); // v306
     luxCoverSetInert(false);
     var nel = luxCoverBuild();
     nel._ret = el._ret;
@@ -19264,7 +21931,7 @@ function luxRadioApi(path){
     if(k >= list.length) return Promise.reject(new Error('radio: nessun server risponde'));
     var srv = list[k++];
     var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
-    var timer = setTimeout(function(){ if(ctrl) ctrl.abort(); }, 6000);
+    var timer = setTimeout(function(){ if(ctrl) ctrl.abort(); }, luxRadioWaitMs(6000)); // (v305: con la rete lenta, più pazienza)
     return fetch('https://' + srv + '.api.radio-browser.info' + path, ctrl ? { signal: ctrl.signal } : undefined).then(function(r){
       clearTimeout(timer);
       if(!r.ok) throw new Error('radio ' + r.status);
@@ -19448,6 +22115,7 @@ function luxRadioClean(r){
     place: String(r.state || '').replace(/\s+/g, ' ').trim().slice(0, 40),
     cc: String(r.countrycode || '').toUpperCase(), alts: [],
     clicks: Number(r.clickcount) || 0,
+    br: Math.max(0, Math.min(2000, Number(r.bitrate) || 0)), codec: String(r.codec || '').toUpperCase().replace(/[^A-Z0-9+.\- ]/g, '').slice(0, 12), // v305: la qualità (kbps) e il formato
     home: luxRadioSiteUrl(r.homepage) // v287: il sito della radio
   };
   var raw = String(r.name || '').replace(/\s+/g, ' ').trim().slice(0, 80);
@@ -19467,9 +22135,9 @@ function luxRadioMerge(list, rows){
     if(have.id === s.id || have.url === s.url || have.alts.some(function(a){ return a.url === s.url; })) return;
     if(!have.logo && s.logo) have.logo = s.logo;
     if(/^http:/i.test(have.url) && /^https:/i.test(s.url) && LR.st !== have){
-      have.alts.unshift({ id: have.id, url: have.url }); have.id = s.id; have.url = s.url; // prima l'indirizzo sicuro (https)
-    } else have.alts.push({ id: s.id, url: s.url });
-    if(have.alts.length > 4) have.alts.length = 4;
+      have.alts.unshift({ id: have.id, url: have.url, br: have.br || 0, codec: have.codec || '' }); have.id = s.id; have.url = s.url; have.br = s.br; have.codec = s.codec; // prima l'indirizzo sicuro (https)
+    } else have.alts.push({ id: s.id, url: s.url, br: s.br || 0, codec: s.codec || '' }); // (v305: con la qualità)
+    if(have.alts.length > 6) have.alts.length = 6;
   });
   return list;
 }
@@ -19484,14 +22152,15 @@ function luxRadioFetch(reset){
   if(reset){ LRV.offset = 0; LRV.list = []; LRV.more = false; }
   LRV.loading = true; LRV.err = false;
   luxRadioRenderList();
-  var p = ['hidebroken=true', 'order=clickcount', 'reverse=true', 'limit=' + LUX_RADIO_PAGE, 'offset=' + LRV.offset];
+  var lim = luxRadioPageN(); // (v305: con la rete lenta, 20 radio per volta)
+  var p = ['hidebroken=true', 'order=clickcount', 'reverse=true', 'limit=' + lim, 'offset=' + LRV.offset];
   if(!LRV.all) p.push('countrycode=' + encodeURIComponent(LRV.cc));
   var g = luxRadioGenre(LRV.tag);
   if(g) p.push('tag=' + encodeURIComponent(g[1])); // v274: un genere
   return luxRadioApi('/json/stations/search?' + p.join('&')).then(function(rows){
     if(seq !== LRV.seq) return;
     rows = Array.isArray(rows) ? rows : [];
-    LRV.more = rows.length >= LUX_RADIO_PAGE;
+    LRV.more = rows.length >= lim;
     LRV.offset += rows.length;
     luxRadioMerge(LRV.list, rows);
     luxRadioIndex(LRV.list);
@@ -19516,6 +22185,7 @@ function luxRadioAudio(){
   a.addEventListener('playing', function(){
     clearTimeout(LR.loadTimer);
     if(!LR.st) return;
+    if(luxRadioQPlaying()) return; // v305: suona (dopo una fermata, quanto è durata); se si è appena passati a un'altra versione, questo «playing» non conta
     if(LR.mode !== 'direct') luxRadioFixSet(LR.st.id, LR.mode, LR.fixUrl); // v282: il modo che funziona, per la prossima volta
     if(Date.now() - LR.okAt > 60000) LR.retries = 0; // suona da un po': si torna a poter riattaccare
     LR.okAt = Date.now();
@@ -19527,7 +22197,8 @@ function luxRadioAudio(){
     luxRadioNowStart(); // v280: «in diretta» (se non è già collegata: di solito lo è già, dalla scelta della radio)
     luxRadioPrefetchSoon(); // v280: le copertine delle radio prima e dopo
   });
-  a.addEventListener('waiting', function(){ if(LR.st && LR.state === 'playing'){ LR.state = 'loading'; luxRadioUi(); } });
+  a.addEventListener('waiting', function(){ if(LR.st && LR.state === 'playing'){ luxRadioQStall(true); LR.state = 'loading'; luxRadioUi(); } }); // (v305: una fermata)
+  a.addEventListener('progress', function(){ luxRadioQProg(Date.now()); }); // v305: i dati arrivano (anche piano)
   a.addEventListener('pause', function(){
     // solo una pausa decisa dal telefono mentre suonava (cuffie staccate, una chiamata…); le altre le ha già sistemate il sito
     if(LRV.leaving || !LR.st || LR.switching || LR.state !== 'playing' || !a.paused) return; // (v273: cambiando pagina no)
@@ -19568,7 +22239,13 @@ function luxRadioStart(id, url){
   else a.src = luxRadioSrc(url);
   LR.switching = false;
   clearTimeout(LR.loadTimer);
-  LR.loadTimer = setTimeout(function(){ if(LR.playId === id && LR.tryN === n && LR.state === 'loading') luxRadioFail(); }, LR.mode === 'bridge' ? 20000 : luxRadioLikelyFail(url) ? 6000 : 12000); // (v282: prima 15 s)
+  luxRadioQAttempt(); // v305
+  var waitMs = luxRadioWaitMs(LR.mode === 'bridge' ? 20000 : luxRadioLikelyFail(url) ? 6000 : 12000); // (v282: prima 15 s; v305: con la rete lenta, più pazienza)
+  LR.loadTimer = setTimeout(function again(){
+    if(LR.playId !== id || LR.tryN !== n || LR.state !== 'loading') return;
+    if(!LRQ.extended && LRQ.progAt > LRQ.startAt && Date.now() - LRQ.progAt < 4000){ LRQ.extended = true; LR.loadTimer = setTimeout(again, waitMs); return; } // v305: i dati arrivano, piano: ancora un po'
+    LRQ.slow = LRQ.progAt > LRQ.startAt; luxRadioFail(); // (v305: i dati arrivavano, troppo piano; se non è arrivato niente, non è la rete lenta)
+  }, waitMs);
   if(hls){ luxRadioHlsPlay(a, id, url, n); return; }
   var p = null;
   try { p = a.play(); } catch(e){}
@@ -19600,7 +22277,7 @@ function luxRadioPlay(s){
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
   luxRadioModeFor(s); // v282: il modo che ha funzionato l'ultima volta (diretto, indirizzo sicuro, ponte)
   luxRadioIndex([s]);
-  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+  luxRadioQStart(); // v305: la versione adatta alla rete
   luxRadioNowStart(); // v280: la canzone si chiede subito, mentre la radio si collega (prima: solo dopo che suonava)
   luxRadioApi('/json/url/' + encodeURIComponent(s.id)).catch(function(){}); // conta l'ascolto nell'elenco, come chiede Radio Browser
   luxRadioRemember(s);
@@ -19611,6 +22288,11 @@ function luxRadioPlay(s){
 function luxRadioFail(){
   if(!LR.st || LR.seeking) return; // (v282: radio-now sta già cercando)
   clearTimeout(LR.loadTimer);
+  var slow = LRQ.slow; LRQ.slow = false; // v305
+  if(luxRadioQOffline()) return; // v305: senza rete si aspetta che torni (niente altri indirizzi, niente «non si sente»)
+  if(luxRadioQDead(slow)) return; // v305: suonava da poco e non arriva niente: è la rete (una galleria), si riprova lo stesso indirizzo
+  if(!slow && LR.state === 'loading' && LR.audio && LR.audio.error) LRQ.bad[luxRadioSrc(luxRadioCurUrl())] = 1; // v305: questo indirizzo dà errore
+  if(slow && LR.state === 'loading' && luxRadioQSlowStart()) return; // v305: partiva troppo piano: la versione più leggera
   var s = LR.st;
   if(LR.state === 'playing' && LR.retries < 3){
     LR.retries++;
@@ -19620,7 +22302,7 @@ function luxRadioFail(){
     setTimeout(function(){ if(LR.st === s && LR.playId === pid && LR.state === 'loading') luxRadioResume(); }, 1500);
     return;
   }
-  if(LR.mode === 'direct' && s.alts && LR.alt + 1 < s.alts.length){ LR.alt++; luxRadioStart(s.alts[LR.alt].id, s.alts[LR.alt].url); luxRadioUi(); return; } // un altro indirizzo della stessa radio
+  if(LR.mode === 'direct' && ++LRQ.tries <= 6){ var nx = luxRadioBestAlt(s, LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()); if(nx !== null){ LR.alt = nx; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } } // un altro indirizzo della stessa radio (v305: il prossimo adatto alla rete, fra quelli non ancora provati)
   if(!LR.hlsJs && luxRadioIsHls(luxRadioCurUrl()) && luxRadioK().hls && luxRadioK().mse){ LR.hlsJs = true; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } // v282: l'HLS del browser non va: con hls.js
   if(!LR.findDone){ luxRadioSeek(); return; } // v282: nessun indirizzo va: si chiede a radio-now
   if(LUX_RADIO_BRIDGE && LR.mode === 'fix' && LR.bridgeOk){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; } // (v282: l'indirizzo sicuro non va: il ponte)
@@ -19631,6 +22313,7 @@ function luxRadioGiveUp(){
   if(!LR.st) return;
   if(LR.mode !== 'direct') luxRadioFixDrop(LR.st.id);
   LR.state = 'error'; LR.seeking = false;
+  luxRadioQStop(); // v305
   clearTimeout(LR.loadTimer);
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.switching = true;
@@ -19647,6 +22330,7 @@ function luxRadioPause(){
   clearTimeout(LR.loadTimer);
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.seeking = false; // (v282)
+  luxRadioQStop(); // v305
   LR.switching = true;
   luxRadioDetach(); // (v282)
   try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){} // in pausa non scarica niente: alla ripresa si torna in diretta
@@ -19660,7 +22344,7 @@ function luxRadioResume(auto){
   LR.auto = auto === true;
   if(!LR.auto){ LR.needTap = false; luxRadioTapOff(); }
   luxRadioStopSongs();
-  luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); // (v282: nel modo che funziona)
+  luxRadioQResume(); // (v282: nel modo che funziona; v305: e nella versione adatta alla rete di adesso)
   luxRadioNowStart(); // (v280)
   luxRadioUi();
   luxRadioMediaMeta();
@@ -19671,6 +22355,7 @@ function luxRadioStop(quiet){
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.st = null; LR.playId = ''; LR.state = 'idle'; luxRadioNowReset();
   LR.seeking = false; LR.mode = 'direct'; LR.fixUrl = ''; // (v282)
+  luxRadioQStop(); // v305
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
   LR.sleepAt = 0; LR.sleepMin = 0; clearInterval(LRV.sleepT); LRV.sleepT = null; // (v274: spenta, il timer non serve più)
   if(LR.audio){
@@ -19688,6 +22373,462 @@ function luxRadioStop(quiet){
   luxRadioForget(); // v273: spenta, non riparte più cambiando pagina
   luxRadioUi();
 }
+
+/* ============ v305: LA RADIO DAL 2G AL 5G ============
+   Con qualsiasi rete la radio deve suonare senza fermarsi.
+   1. La rete si stima prima di partire (navigator.connection dove c'è, cioè Android; sull'iPhone il tempo che ha impiegato
+      ad arrivare la pagina, come fa già loader.js) e si corregge ascoltando: se la radio si ferma ad aspettare, la rete è
+      più lenta di quanto sembrava, e il sito se lo ricorda per mezz'ora (con quella rete).
+   2. Molte radio sono nell'elenco di Radio Browser più volte, in qualità diverse (32, 64, 128, 320 kbps…): con la rete
+      lenta si sceglie la più bella fra quelle che ci stanno; se nell'elenco non ce n'è una abbastanza leggera, la si
+      chiede a Radio Browser (una richiesta piccola) mentre la radio parte. Se suonando si ferma due volte in due minuti
+      (o per più di 6 secondi), passa da sola alla versione più leggera.
+   3. Se si blocca (cambio di rete, una galleria…), si riattacca da sola; senza rete aspetta e riparte appena torna. Una
+      fermata senza dati (una galleria) non è una rete lenta: non si cambia versione, e per due minuti si riprova la stessa.
+   Con la rete lenta, poi, la radio lascia la banda alla musica: copertine piccole (o niente), niente loghi delle altre
+   radio negli elenchi mentre suona, niente canzoni delle altre radio, elenchi di 20 radio invece di 40, più pazienza.
+   I livelli: 0 lentissima (GPRS, fino a 40 kbps), 1 lenta (2G/EDGE, fino a 72), 2 media (3G, fino a 136), 3 veloce. */
+var LUX_RADIO_CAP = [40, 72, 136, 0];
+var LUX_RADIO_STUCK = [30000, 22000, 15000, 10000]; // ferma, senza suono (anche se arriva qualche dato) per così tanto: ci si ricollega
+var LRQ = { lvl: -1, vars: {}, found: {}, warned: {}, bad: {}, tries: 0, stalls: [], reco: [], stallT0: 0, stepAt: 0, look: '', ct: -1, ctAt: 0, progAt: 0,
+  startAt: 0, playAt: 0, played: false, extended: false, slow: false, off: false, cleanAt: 0, upAt: 0, dog: null, chgT: null, buf: [], stallNet: false, capEst: 0,
+  prog0: 0, endMax: -1, okSrc: '', okAt: 0, waitT: null, cum: 0, earlyT: null, hist: [], hushT: null, firstT: null, fromDead: false, nextDead: false };
+function luxRadioNetKey(){ try { var c = navigator.connection; return String((c && c.type) || 'x').slice(0, 12); } catch(e){ return 'x'; } }
+// la rete secondo il telefono (o secondo il tempo della pagina, dove il telefono non lo dice)
+function luxRadioApiLvl(){
+  var lvl = 3;
+  try {
+    var c = navigator.connection;
+    if(c && (c.effectiveType || typeof c.downlink === 'number')){
+      var et = String(c.effectiveType || ''), dl = typeof c.downlink === 'number' ? c.downlink : 0, rtt = typeof c.rtt === 'number' ? c.rtt : 0;
+      if(et === 'slow-2g' || (dl > 0 && dl < 0.1) || rtt >= 2000) lvl = 0;
+      else if(et === '2g' || (dl > 0 && dl < 0.3) || rtt >= 1200) lvl = 1;
+      else if(et === '3g' || (dl > 0 && dl < 1.2) || rtt >= 400) lvl = 2;
+    } else if(window.LUX_NET === 'slow') lvl = 1;
+    else if(window.LUX_NET === 'mid') lvl = 2;
+    if(c && c.saveData) lvl = Math.min(lvl, 2); // (risparmio dati: mai più di 128 kbps)
+  } catch(e){}
+  return lvl;
+}
+// quello che si è visto ascoltando, con questa rete, nell'ultima mezz'ora
+function luxRadioMem(){
+  try {
+    var m = JSON.parse(localStorage.getItem('lux_radio_net') || 'null'), age = m ? Date.now() - Number(m.at) : -1;
+    if(m && m.k === luxRadioNetKey() && age >= 0 && age < 30 * 60e3 && m.lvl >= 0 && m.lvl <= 3) return m;
+  } catch(e){}
+  return null;
+}
+function luxRadioMemSet(lvl){ try { localStorage.setItem('lux_radio_net', JSON.stringify({ lvl: Math.max(0, Math.min(3, lvl | 0)), at: Date.now(), k: luxRadioNetKey() })); } catch(e){} }
+function luxRadioLvl(){
+  if(typeof window.LUX_RADIO_LVL === 'number' && window.LUX_RADIO_LVL >= 0 && window.LUX_RADIO_LVL <= 3) return window.LUX_RADIO_LVL; // (per le prove)
+  var api = luxRadioApiLvl(), m = luxRadioMem();
+  return m ? Math.min(api, m.lvl) : api;
+}
+function luxRadioLvlFor(br){ return br <= 40 ? 0 : br <= 72 ? 1 : br <= 136 ? 2 : 3; }
+// il livello per una banda misurata (kbps): il più alto la cui versione ci sta con un po' di margine
+function luxRadioLvlCap(kbps){ var k = kbps * 0.85; return k >= 200 ? 3 : k >= 136 ? 2 : k >= 72 ? 1 : 0; } // (48 kbps → 0: la versione da 32; 110 → 1: quella da 64)
+function luxRadioWaitMs(ms){ var l = LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl(); return Math.round(ms * [2.5, 2, 1.3, 1][l]); }
+function luxRadioPageN(){ return luxRadioLvl() <= 1 ? 20 : LUX_RADIO_PAGE; }
+function luxRadioSlowNow(){ return !!LR.st && (LR.state === 'playing' || LR.state === 'loading') && (LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()) <= 1; }
+
+/* ---- le versioni di una radio: -1 quella principale, 0… le altre (s.alts) ---- */
+function luxRadioCands(s){
+  var out = [{ i: -1, id: s.id, url: s.url, br: Number(s.br) || 0, codec: String(s.codec || '') }];
+  (s.alts || []).forEach(function(a, i){ out.push({ i: i, id: a.id, url: a.url, br: Number(a.br) || 0, codec: String(a.codec || '') }); });
+  return out;
+}
+function luxRadioCand(s, i){ var c = luxRadioCands(s); for(var k = 0; k < c.length; k++) if(c[k].i === i) return c[k]; return c[0]; }
+function luxRadioAac(c){ return /AAC/.test(c.codec) ? 1 : 0; } // (a parità di kbps l'AAC suona meglio)
+function luxRadioFits(s, i, lvl){ var cap = LUX_RADIO_CAP[lvl], c = luxRadioCand(s, i); return !cap || (c.br > 0 && c.br <= cap); }
+// la versione da ascoltare con questa rete (all: anche quelle già provate, ma mai quelle che hanno dato errore)
+function luxRadioBestAlt(s, lvl, all){
+  var cap = LUX_RADIO_CAP[lvl], c0 = luxRadioCands(s), c = c0.filter(function(x){ var u = luxRadioSrc(x.url); return !LRQ.bad[u] && (all || !LR.tried[u]); });
+  if(!c.length){ if(!all) return null; c = c0; }
+  if(!cap) return c[0].i; // (rete veloce: come prima, nell'ordine dell'elenco)
+  var fit = c.filter(function(x){ return x.br > 0 && x.br <= cap; });
+  if(fit.length){ fit.sort(function(a, b){ return (b.br - a.br) || (luxRadioAac(b) - luxRadioAac(a)) || (a.i - b.i); }); return fit[0].i; }
+  var known = c.filter(function(x){ return x.br > 0; }).sort(function(a, b){ return (a.br - b.br) || (luxRadioAac(b) - luxRadioAac(a)) || (a.i - b.i); });
+  if(known.length && (!c[0].br || known[0].br < c[0].br)) return known[0].i; // (nessuna ci sta: la più leggera che si conosce)
+  return c[0].i;
+}
+// le altre versioni della stessa radio (lo stesso nome, lo stesso paese), chieste a Radio Browser una volta sola per
+// pagina: quelle trovate restano in LRQ.found e si rimettono nella radio anche se l'elenco intanto è stato ricaricato
+function luxRadioVariants(s){
+  if(!s || !s.id) return Promise.resolve(0);
+  if(LRQ.found[s.id]) return Promise.resolve(luxRadioVarAdd(s, LRQ.found[s.id]));
+  if(LRQ.vars[s.id]) return LRQ.vars[s.id].then(function(){ return luxRadioVarAdd(s, LRQ.found[s.id] || []); });
+  var key = luxRadioNameKey(s.name), id0 = s.id, u0 = luxRadioSrc(s.url);
+  var q = ['name=' + encodeURIComponent(String(s.name || '').slice(0, 60)), 'hidebroken=true', 'order=clickcount', 'reverse=true', 'limit=40'];
+  if(s.cc) q.push('countrycode=' + encodeURIComponent(s.cc));
+  var p = luxRadioApi('/json/stations/search?' + q.join('&')).then(function(rows){
+    var seen = {}, fresh = [];
+    (Array.isArray(rows) ? rows : []).forEach(function(r){
+      if(r && String(r.stationuuid) === id0){ // (la radio stessa: la sua qualità, se non si sapeva)
+        if(!s.br) s.br = Math.max(0, Math.min(2000, Number(r.bitrate) || 0));
+        if(!s.codec) s.codec = String(r.codec || '').toUpperCase().replace(/[^A-Z0-9+.\- ]/g, '').slice(0, 12);
+        return;
+      }
+      var c = luxRadioClean(r);
+      if(!c || !(c.br > 0) || luxRadioNameKey(c.name) !== key || seen[c.id] || seen[luxRadioSrc(c.url)] || luxRadioSrc(c.url) === u0) return;
+      seen[c.id] = 1; seen[luxRadioSrc(c.url)] = 1;
+      fresh.push({ id: c.id, url: c.url, br: c.br, codec: c.codec });
+    });
+    LRQ.found[id0] = fresh;
+    return luxRadioVarAdd(s, fresh);
+  }, function(){ LRQ.found[id0] = []; return 0; });
+  LRQ.vars[id0] = p;
+  return p;
+}
+// le versioni trovate, dentro la radio (quelle che mancano; al massimo 6, prima le più leggere: sono quelle che servono)
+function luxRadioVarAdd(s, list){
+  var have = {}, added = 0;
+  luxRadioCands(s).forEach(function(c){ have[c.id] = 1; have[luxRadioSrc(c.url)] = 1; });
+  (list || []).filter(function(v){ return !have[v.id] && !have[luxRadioSrc(v.url)]; }).sort(function(a, b){ return a.br - b.br; }).forEach(function(v0){
+    var v = { id: v0.id, url: v0.url, br: v0.br, codec: v0.codec };
+    if(s.alts.length < 6){ s.alts.push(v); added++; return; }
+    var worst = -1; // (posto finito: al posto della più pesante, se questa è più leggera; mai quella che suona)
+    s.alts.forEach(function(a, i){ if(!(LR.st === s && i === LR.alt) && (Number(a.br) || 999) > v.br && (worst < 0 || (Number(a.br) || 999) > (Number(s.alts[worst].br) || 999))) worst = i; });
+    if(worst >= 0){ s.alts[worst] = v; added++; }
+  });
+  return added;
+}
+
+/* ---- partire, ripartire ---- */
+function luxRadioQStart(){
+  var s = LR.st;
+  if(!s) return;
+  LRQ.lvl = luxRadioLvl(); LRQ.bad = {}; LRQ.tries = 0; LRQ.stalls = []; LRQ.reco = []; LRQ.stepAt = 0; LRQ.look = ''; LRQ.off = false;
+  LRQ.cleanAt = LRQ.upAt = Date.now();
+  if(LRQ.found[s.id]) luxRadioVarAdd(s, LRQ.found[s.id]); // (le versioni trovate prima, in questa pagina)
+  if(LR.mode === 'direct'){ var i = luxRadioBestAlt(s, LRQ.lvl, true); if(i !== null) LR.alt = i; }
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+  // le altre versioni non si conoscono e la rete non è veloce: le si chiede intanto (una richiesta piccola), e appena si sa
+  // quanto porta la rete si passa a quella giusta, se la radio non è ancora partita (o si ferma)
+  if(LR.mode === 'direct' && LRQ.lvl <= 2 && !LRQ.found[s.id] && (!luxRadioFits(s, LR.alt, LRQ.lvl) || (luxRadioCand(s, LR.alt).br || 128) > LUX_RADIO_CAP[1])){
+    luxRadioVariants(s).then(function(){ luxRadioQEarly(s, LR.tryN); });
+  }
+}
+/* la radio sta partendo e le versioni si conoscono: se quella che parte non va bene per la rete, subito un'altra. La rete è
+   quella del livello e, appena si vede (2 secondi da quando arrivano i dati), quella che porta davvero: la musica arrivata
+   (secondi) per la qualità, diviso il tempo (solo per scendere: col GPRS, 1 secondo di una da 128 in 3 secondi → 43 kbps →
+   quella da 32) */
+function luxRadioQEarly(s, n){
+  if(LR.st !== s || LR.mode !== 'direct' || LR.tryN !== n || LRQ.look === s.id) return; // (un altro tentativo, o la rete già misurata che aspetta le versioni: decide lei)
+  if(!(LR.state === 'loading' || (LR.state === 'playing' && LRQ.stallT0))) return; // (suona bene: si resta così; se si fermerà, la versione leggera è pronta)
+  var lv = LRQ.lvl, T = luxRadioDataS(Date.now()), e = LR.audio ? luxRadioSpanS(LR.audio) : -1, br = luxRadioCand(s, LR.alt).br || 128;
+  var seen = LRQ.prog0 && T >= 2 && e > 0 && !luxRadioIsHls(luxRadioCurUrl());
+  if(seen) lv = Math.min(lv, luxRadioLvlCap(e * br / T / 0.85)); // (nei primi secondi la rete si vede un po' più lenta del vero (la richiesta delle versioni, il collegamento): senza il margine)
+  var j = luxRadioBestAlt(s, lv, true);
+  if(j !== null && j !== LR.alt && luxRadioFits(s, j, lv)){
+    if(lv < LRQ.lvl){ luxRadioMemSet(lv); LRQ.lvl = lv; }
+    LR.alt = j; LRQ.stepAt = Date.now(); luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi();
+    return;
+  }
+  if(!seen && LR.state === 'loading'){ clearTimeout(LRQ.earlyT); LRQ.earlyT = setTimeout(function(){ luxRadioQEarly(s, n); }, 700); } // (la rete non si vede ancora: si riguarda fra poco)
+}
+// ripartire (▶ dopo la pausa, la diretta interrotta): se la rete è cambiata intanto, la versione adatta a quella di adesso
+function luxRadioQResume(){
+  var s = LR.st;
+  if(!s) return;
+  var lvl = luxRadioLvl();
+  if(LR.mode === 'direct' && (lvl !== LRQ.lvl || LRQ.bad[luxRadioSrc(luxRadioCurUrl())])){ var i = luxRadioBestAlt(s, lvl, true); if(i !== null) LR.alt = i; }
+  LRQ.nextDead = LRQ.off; // (si riparte dopo «senza rete»: il tempo per partire non dice com'è la rete)
+  LRQ.lvl = lvl; LRQ.stalls = []; LRQ.reco = []; LRQ.off = false; LRQ.cleanAt = Date.now();
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+}
+// all'avvio di ogni tentativo (da luxRadioStart)
+function luxRadioQAttempt(){
+  LRQ.startAt = Date.now(); LRQ.playAt = 0; LRQ.played = false; LRQ.extended = false; LRQ.slow = false; LRQ.stallT0 = 0; LRQ.ct = -1; LRQ.ctAt = Date.now(); LRQ.progAt = 0; LRQ.buf = []; LRQ.capEst = 0;
+  LRQ.prog0 = 0; LRQ.endMax = -1; LRQ.cum = 0; LRQ.hist = []; clearTimeout(LRQ.waitT); clearTimeout(LRQ.firstT);
+  LRQ.fromDead = LRQ.nextDead; LRQ.nextDead = false; // (un tentativo dopo una galleria o senza rete: il tempo per partire non dice com'è la rete)
+  luxRadioDogOn();
+}
+function luxRadioQStop(){ LRQ.look = ''; LRQ.stallT0 = 0; LRQ.off = false; clearTimeout(LRQ.waitT); clearTimeout(LRQ.earlyT); clearTimeout(LRQ.hushT); clearTimeout(LRQ.firstT); luxRadioDogOff(); }
+// arrivano dati (l'evento «progress», o la musica scaricata che si allunga): quando il primo, quando l'ultimo
+function luxRadioQProg(now){ LRQ.progAt = now; if(!LRQ.prog0) LRQ.prog0 = now; }
+/* da quanti secondi arrivano i dati di questo tentativo, più o meno. Il browser se ne accorge in ritardo (la prima volta
+   che dice «progress» può essere anche 7 secondi dopo i primi dati, con la rete lenta: prima deve capire che musica è):
+   si conta da 3 secondi prima di allora, ma mai da prima che il tentativo cominciasse (più un secondo per collegarsi). Così
+   non conta né il tempo per collegarsi né una galleria (i dati che non arrivano) */
+function luxRadioDataS(now){ return (now - Math.max(LRQ.startAt + 1000, LRQ.prog0 ? LRQ.prog0 - 3000 : 0)) / 1000; }
+// suona (la prima volta in questo tentativo, o dopo una fermata). true: si è appena passati a un'altra versione (che si
+// sta collegando): l'evento «playing» di quella di prima non conta più
+function luxRadioQPlaying(){
+  var now = Date.now(), first = !LRQ.played, n0 = LR.tryN;
+  LRQ.played = true; LRQ.playAt = now; LRQ.off = false; LRQ.tries = 0;
+  luxRadioQStall(false);
+  if(LR.tryN !== n0) return true;
+  if(!first || !LR.st || LR.mode !== 'direct') return false;
+  var T = (now - LRQ.startAt) / 1000 - 1, cur = luxRadioCand(LR.st, LR.alt), br = cur.br || 128;
+  if(T <= 3 || br <= LUX_RADIO_CAP[0] || LRQ.fromDead) return false; // (partita presto; già la più leggera; dopo una galleria il tempo non dice niente)
+  if(!LRQ.found[LR.st.id]) luxRadioVariants(LR.st); // (le versioni leggere, intanto: potrebbero servire)
+  clearTimeout(LRQ.firstT); LRQ.firstT = setTimeout(function(){ luxRadioQFirst(n0, now, T, br, 0); }, 500); // (la musica pronta, il browser la dice giusta solo un attimo dopo)
+  return LR.tryN !== n0;
+}
+/* è partita piano: quanto porta la rete, dalla musica pronta quando ha cominciato a suonare (secondi) per la qualità,
+   diviso il tempo che ci è voluto (meno un secondo per collegarsi). Il browser prima di suonare scarica anche un po' di
+   più di quello che dice (per capire che musica è: con Chrome circa il doppio), perciò la stima si corregge (× 1,6). Se la
+   rete porta meno dell'80% di quanto serve, si fermerebbe fra pochi secondi: subito la versione che ci sta (col GPRS, una
+   da 128 parte dopo 10 secondi con 2 secondi pronti: 2 × 128 / 9 × 1,6 = 45 kbps → quella da 32). La musica pronta il
+   browser la dice giusta solo un attimo dopo (quando comincia a suonare a volte dice 0,4 secondi, poi 2,3): si guarda
+   mezzo secondo dopo, e se non la dice ancora si riguarda (fino a 3 volte, ogni mezzo secondo) */
+function luxRadioQFirst(n0, t0, T, br, k){
+  if(LR.tryN !== n0 || !LR.st || LR.mode !== 'direct' || !LRQ.played) return;
+  var a = LR.audio, A = a ? luxRadioAheadS(a) : -1;
+  if(!(A > 0.3)){ if(k < 3){ clearTimeout(LRQ.firstT); LRQ.firstT = setTimeout(function(){ luxRadioQFirst(n0, t0, T, br, k + 1); }, 500); } return; }
+  A += (Date.now() - t0) / 1000; // (quella pronta quando ha cominciato: intanto ne ha suonata un po')
+  var est = A * br / T * 1.6;
+  if(est < br * 0.8){ LRQ.capEst = est; luxRadioStepDown(est, true); }
+}
+// la diretta parte troppo piano (LR.loadTimer): se c'è, la versione più leggera, e la rete si ricorda più lenta
+function luxRadioQSlowStart(){
+  var s = LR.st;
+  if(!s || LR.mode !== 'direct') return false;
+  var cur = luxRadioCand(s, LR.alt);
+  luxRadioMemSet(Math.min(LRQ.lvl, Math.max(0, luxRadioLvlFor(cur.br || 128) - 1)));
+  LRQ.lvl = luxRadioLvl();
+  var c = luxRadioCands(s).filter(function(x){ return x.i !== cur.i && x.br > 0 && x.br < (cur.br || 128) * 0.85 && !LRQ.bad[luxRadioSrc(x.url)] && !LR.tried[luxRadioSrc(x.url)]; });
+  if(!c.length) return false;
+  c.sort(function(a, b){ return (b.br - a.br) || (luxRadioAac(b) - luxRadioAac(a)); });
+  var fit = c.filter(function(x){ return luxRadioFits(s, x.i, LRQ.lvl); });
+  LR.alt = (fit[0] || c[c.length - 1]).i; LRQ.stepAt = Date.now();
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi();
+  return true;
+}
+/* suonava da poco con questo indirizzo e adesso non arriva niente, né dati né un errore della radio: è la rete (una
+   galleria, un ascensore), non la radio. Non si cambia versione e non si rinuncia: si riprova lo stesso indirizzo, con
+   calma (non più di uno ogni 3 secondi), per due minuti; poi come sempre (gli altri indirizzi, poi «non si sente») */
+function luxRadioQDead(slow){
+  var s = LR.st, now = Date.now();
+  if(slow || !s || LR.state !== 'loading' || (LR.audio && LR.audio.error) || LRQ.progAt > LRQ.startAt) return false;
+  if(!LRQ.okSrc || luxRadioSrc(luxRadioCurUrl()) !== LRQ.okSrc || now - LRQ.okAt > 120000) return false;
+  var pid = LR.playId, n = LR.tryN;
+  clearTimeout(LR.loadTimer); clearTimeout(LRQ.waitT);
+  LRQ.waitT = setTimeout(function(){ if(LR.st === s && LR.playId === pid && LR.tryN === n && LR.state === 'loading'){ LRQ.nextDead = true; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); } }, Math.max(500, 3000 - (now - LRQ.startAt)));
+  return true;
+}
+// senza rete: non si cambia indirizzo e non si rinuncia, si aspetta (il telefono avvisa con «online»)
+function luxRadioQOffline(){
+  if(navigator.onLine !== false || !LR.st) return false;
+  clearTimeout(LR.loadTimer);
+  LRQ.off = true; LR.state = 'loading';
+  luxRadioUi();
+  return true;
+}
+
+/* ---- mentre suona: le fermate, il passaggio alla versione leggera ---- */
+/* una fermata conta solo se è della rete: la musica scaricata in anticipo era finita (un telefono lento o occupato può
+   fermarsi un attimo con la musica già lì: non è colpa della rete, e non si cambia versione) */
+function luxRadioQStall(on){
+  var now = Date.now();
+  if(on){
+    if(!LRQ.stallT0 && LRQ.played){
+      LRQ.stallT0 = now; LRQ.stallNet = LR.audio ? luxRadioAheadS(LR.audio) < 0.5 : true;
+      // quanto portava la rete (se arrivavano dati: se no non è la banda, è la diretta caduta; non con l'HLS, che arriva a
+      // pezzi da qualche secondo)
+      LRQ.cum = 0;
+      if(LRQ.stallNet && now - LRQ.progAt < 3000 && !luxRadioIsHls(luxRadioCurUrl())){
+        var r = luxRadioRate(now), cur = luxRadioCand(LR.st, LR.alt);
+        LRQ.cum = r;
+        if(r > 0 && r < 0.95) LRQ.capEst = Math.max(8, (cur.br || 128) * r);
+        if(r > 0 && r < 0.8) luxRadioQCheck(); // (porta molto meno di quanto serve: si cambia subito, senza aspettare che riparta)
+      }
+    }
+    return;
+  }
+  if(!LRQ.stallT0) return;
+  if(LRQ.stallNet && now - LRQ.stallT0 >= 300){ LRQ.stalls.push([now, now - LRQ.stallT0]); LRQ.cleanAt = now; }
+  LRQ.stallT0 = 0;
+  luxRadioQCheck();
+}
+function luxRadioQCheck(){
+  var now = Date.now();
+  if(now - LRQ.stepAt < 15000) return; // (appena cambiata: la si lascia partire)
+  LRQ.stalls = LRQ.stalls.filter(function(x){ return now - x[0] < 120000; });
+  var tot = LRQ.stallT0 && LRQ.stallNet ? now - LRQ.stallT0 : 0;
+  LRQ.stalls.forEach(function(x){ tot += x[1]; });
+  var far = LRQ.cum > 0 && LRQ.cum < 0.9; // (la rete porta meno di quanto serve, misurato: non serve aspettare la seconda)
+  var nst = LRQ.stalls.length + (LRQ.stallT0 && LRQ.stallNet ? 1 : 0); // (le fermate della rete, anche quella di adesso)
+  if(LRQ.stalls.length >= 2 || tot >= 6000 || (far && nst >= 1)) luxRadioStepDown(LRQ.capEst || 0);
+}
+// si smette di scaricare la versione che suona (resta «Rete lenta: mi collego…»), mentre si cercano le versioni leggere
+function luxRadioHush(cap){
+  var a = LR.audio;
+  if(cap > 0) LRQ.lvl = Math.min(LRQ.lvl < 0 ? 3 : LRQ.lvl, luxRadioLvlCap(cap));
+  clearTimeout(LR.loadTimer);
+  LR.tryN = (LR.tryN || 0) + 1; // (gli eventi e i tempi di questo tentativo non contano più)
+  LR.state = 'loading'; LRQ.played = false; LRQ.stallT0 = 0;
+  LR.switching = true;
+  luxRadioDetach();
+  try { a.pause(); a.removeAttribute('src'); a.load(); } catch(e){}
+  LR.switching = false;
+  luxRadioUi();
+}
+function luxRadioQWarn(s){ if(s && !LRQ.warned[s.id]){ LRQ.warned[s.id] = 1; luxToast(t('radio.qNoLight')); } }
+// cap: la banda misurata (kbps), se si sa: allora si va dritti alla versione che ci sta (non solo un gradino più giù).
+// quiet: è solo una misura (la radio non si è ancora fermata): se non c'è una versione più leggera non si avvisa
+function luxRadioStepDown(cap, quiet){
+  var s = LR.st;
+  if(!s || LR.mode !== 'direct' || LRQ.look === s.id) return false;
+  if(LRQ.found[s.id]) luxRadioVarAdd(s, LRQ.found[s.id]);
+  var cur = luxRadioCand(s, LR.alt), br = cur.br || 128;
+  var c = luxRadioCands(s).filter(function(x){ return x.i !== cur.i && x.br > 0 && x.br < br * 0.85 && !LRQ.bad[luxRadioSrc(x.url)]; });
+  if(!c.length){
+    if(!LRQ.found[s.id]){ // (le versioni leggere non si conoscono ancora: si chiedono, poi si riprova)
+      LRQ.look = s.id;
+      var stuck = LRQ.stallT0 && LR.audio && luxRadioAheadS(LR.audio) < 0.5; // (ferma ad aspettare: non si sente niente comunque)
+      var hush = LR.mode === 'direct' && ((cap > 0 && cap < br * 0.5) || stuck); // (questa versione si fermerebbe comunque, o è già ferma: intanto ruberebbe la banda alla richiesta)
+      if(hush) luxRadioHush(cap);
+      var n1 = LR.tryN;
+      if(hush){ // (se la richiesta tarda (Radio Browser lento), dopo 6 secondi intanto si riprende la musica di prima)
+        clearTimeout(LRQ.hushT);
+        LRQ.hushT = setTimeout(function(){ if(LRQ.look === s.id && LR.st === s && LR.tryN === n1 && LR.state === 'loading'){ hush = false; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); n1 = LR.tryN; } }, 6000);
+      }
+      luxRadioVariants(s).then(function(){
+        clearTimeout(LRQ.hushT);
+        if(LRQ.look !== s.id) return;
+        LRQ.look = '';
+        if(LR.st !== s || LR.tryN !== n1 || !(LR.state === 'playing' || LR.state === 'loading')) return; // (intanto è partito un altro tentativo: ha già deciso qualcun altro)
+        if(!luxRadioStepDown(cap, quiet) && hush) luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); // (nessuna versione leggera: si riprende quella di prima)
+      });
+      return true;
+    }
+    if(!quiet) luxRadioQWarn(s);
+    LRQ.stalls = []; // (si avvisa una volta; si riparla solo con altre fermate)
+    return false;
+  }
+  c.sort(function(a, b){ return (b.br - a.br) || (luxRadioAac(b) - luxRadioAac(a)) || (a.i - b.i); });
+  var nx = c[0];
+  if(cap > 0){ var fit = c.filter(function(x){ return x.br <= cap * 0.85; }); nx = fit[0] || c[c.length - 1]; } // (la più bella che ci sta; se nessuna, la più leggera)
+  luxRadioMemSet(cap > 0 ? Math.min(luxRadioLvlCap(cap), luxRadioLvlFor(nx.br)) : luxRadioLvlFor(nx.br)); LRQ.lvl = luxRadioLvl();
+  LR.alt = nx.i; LRQ.stepAt = Date.now(); LRQ.stalls = []; LRQ.reco = [];
+  luxToast(t('radio.qLighter'));
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+  luxRadioUi();
+  return true;
+}
+// bloccata: ci si ricollega. Se arrivava qualcosa ma non abbastanza, la seconda volta in tre minuti la versione più
+// leggera, se c'è; se non arrivava niente (dead: una galleria, la diretta caduta) non è la banda: si riprova la stessa
+function luxRadioQReco(dead){
+  var now = Date.now();
+  LRQ.reco = LRQ.reco.filter(function(x){ return now - x < 180000; });
+  if(!dead){ LRQ.reco.push(now); if(LRQ.reco.length >= 2 && now - LRQ.stepAt > 15000 && luxRadioStepDown()) return; }
+  LRQ.nextDead = !!dead;
+  luxRadioStart(luxRadioCurId(), luxRadioCurUrl());
+  luxRadioUi();
+}
+function luxRadioDogOn(){ if(!LRQ.dog) LRQ.dog = setInterval(luxRadioDogTick, 1000); }
+// quanta musica è già scaricata e non ancora suonata (secondi); fin dove arriva la musica scaricata (secondi)
+function luxRadioAheadS(a){ try { return a.buffered && a.buffered.length ? a.buffered.end(a.buffered.length - 1) - a.currentTime : -1; } catch(e){ return -1; } }
+function luxRadioEndS(a){ try { return a.buffered && a.buffered.length ? a.buffered.end(a.buffered.length - 1) : -1; } catch(e){ return -1; } }
+function luxRadioSpanS(a){ try { return a.buffered && a.buffered.length ? a.buffered.end(a.buffered.length - 1) - a.buffered.start(0) : -1; } catch(e){ return -1; } }
+// la storia di quello che arriva: [quando, secondi di musica arrivati], una volta al secondo, gli ultimi 60 secondi
+function luxRadioHistAdd(now, a){
+  var e = luxRadioSpanS(a), h = LRQ.hist;
+  if(e < 0 || (h.length && now - h[h.length - 1][0] < 900)) return;
+  h.push([now, e]);
+  while(h.length > 2 && now - h[0][0] > 60000) h.shift();
+}
+/* quanto porta la rete, in parti di quanto serve (1 = quanto serve; 0 = non si sa ancora): sugli ultimi 60 secondi (almeno
+   10), più precisa perché la musica arriva a blocchi di 1-2 secondi; ma se negli ultimi 6 secondi è crollata (meno della
+   metà), conta quella di adesso (dal 4G al GPRS: sui 60 secondi 0,87, sugli ultimi 6 0,37 → 0,37) */
+function luxRadioRate(now){
+  var h = LRQ.hist;
+  if(h.length < 2) return 0;
+  var z = h[h.length - 1], f = h[0], span = z[0] - f[0];
+  if(span < 6000) return 0;
+  var rl = (z[1] - f[1]) / (span / 1000), k = h.length - 1;
+  if(span < 10000){ return span >= 6000 && rl < 0.5 ? Math.max(0.01, rl) : 0; } // (6-10 secondi: si crede solo a una rete che porta meno della metà)
+  while(k > 0 && z[0] - h[k - 1][0] <= 6500) k--;
+  var sp = z[0] - h[k][0], rs = sp >= 4500 ? (z[1] - h[k][1]) / (sp / 1000) : rl;
+  return Math.max(0.01, rs < rl * 0.5 ? rs : rl);
+}
+/* quanto porta la rete, mentre la radio suona: di quanti secondi di musica avanza in un secondo la musica scaricata (1 =
+   quanto serve). Il browser la aggiunge a blocchi (anche di 2 secondi alla volta), perciò si guarda su 9-12 secondi. Se è
+   molto meno di quanto serve (sotto 0,6) e la musica pronta è poca, la radio si fermerebbe presto: si passa subito alla
+   versione che ci sta (per esempio: 0,37 con una radio da 128 kbps → la rete ne porta circa 48 → quella da 32). */
+function luxRadioQRate(a, now){
+  if(!LRQ.played || a.paused || !(LR.state === 'playing' || LR.state === 'loading')) return;
+  if(now - LRQ.progAt > 3000){ LRQ.buf = []; return; } // (niente dati da 3 secondi: non è la banda, è la diretta caduta o una galleria; ci pensa il cane da guardia)
+  var e = luxRadioEndS(a);
+  if(e < 0) return;
+  LRQ.buf.push([now, e]);
+  while(LRQ.buf.length && now - LRQ.buf[0][0] > 12000) LRQ.buf.shift();
+  var f = LRQ.buf[0], span = now - f[0];
+  if(span < 6000 || now - LRQ.stepAt < 8000) return;
+  var ratio = (e - f[1]) / (span / 1000), ah = e - (a.currentTime || 0);
+  if(ratio >= (span < 9000 ? 0.45 : 0.6) || ah > 3) return; // (con meno di 9 secondi di misure, solo se porta meno del 45%)
+  var r = luxRadioRate(now); if(!(r > 0) || r > ratio) r = ratio; // (la storia dice di più, se dice meno: col crollo di adesso)
+  var cur = luxRadioCand(LR.st, LR.alt), cap = Math.max(8, (cur.br || 128) * Math.max(0.1, r));
+  LRQ.buf = [];
+  if(!luxRadioStepDown(cap, true)) luxRadioMemSet(Math.min(LRQ.lvl, luxRadioLvlCap(cap))); // (nessuna versione più leggera: almeno la prossima volta si sa)
+}
+function luxRadioDogOff(){ clearInterval(LRQ.dog); LRQ.dog = null; }
+function luxRadioDogTick(){
+  var a = LR.audio, now = Date.now();
+  if(!a || !LR.st || !(LR.state === 'playing' || LR.state === 'loading')){ if(!LR.st || LR.state === 'idle' || LR.state === 'error') luxRadioDogOff(); return; }
+  if(LR.seeking || LR.needTap || LR.mode === 'bridge' || LRV.leaving) return;
+  if(navigator.onLine === false){ if(!LRQ.off){ LRQ.off = true; LR.state = 'loading'; clearTimeout(LR.loadTimer); luxRadioUi(); } return; }
+  if(LRQ.off){ LRQ.off = false; luxRadioQResume(); luxRadioUi(); return; } // (la rete è tornata e l'evento «online» non è arrivato)
+  var ct = a.currentTime || 0, e = luxRadioEndS(a);
+  if(e >= 0 && e > LRQ.endMax + 0.05){ luxRadioQProg(now); LRQ.endMax = e; } // (la musica scaricata si allunga: arrivano dati, anche se l'evento «progress» non c'è)
+  luxRadioHistAdd(now, a);
+  if(LRQ.played && now - LRQ.progAt < 2500){ LRQ.okSrc = luxRadioSrc(luxRadioCurUrl()); LRQ.okAt = now; } // (questo indirizzo porta musica: se poi non arriva niente, è la rete)
+  luxRadioQRate(a, now);
+  if(ct !== LRQ.ct){
+    LRQ.ct = ct; LRQ.ctAt = now;
+    // cinque minuti senza fermarsi, sotto il livello che dice il telefono: la prossima volta si prova un gradino più su
+    if(LRQ.played && !LRQ.stallT0 && now - LRQ.cleanAt > 5 * 60e3 && now - LRQ.upAt > 5 * 60e3 && LRQ.lvl < luxRadioApiLvl()){ LRQ.upAt = now; luxRadioMemSet(LRQ.lvl + 1); }
+    return;
+  }
+  if(!LRQ.played) return; // (non è ancora partita: ci pensa LR.loadTimer)
+  var dead = LRQ.lvl <= 1 ? 8000 : 6000;
+  if(LRQ.stallT0 && now - LRQ.stallT0 > 500 && now - LRQ.progAt > (LRQ.lvl <= 1 ? 7000 : 4000)){ luxRadioQReco(true); return; } // (ferma, e niente dati da 4 secondi (7 con la rete lenta): la diretta è caduta, ci si ricollega subito)
+  if(now - LRQ.ctAt > dead && now - Math.max(LRQ.progAt, LRQ.ctAt) > dead){ luxRadioQReco(true); return; } // (ferma e niente dati da 6 secondi, comunque)
+  if(LRQ.stallT0 && now - LRQ.stallT0 > 4000){ LRQ.stallNet = true; luxRadioQCheck(); } // (ferma da più di 4 secondi, coi dati che arrivano piano: è la rete)
+  if(now - LRQ.ctAt > (LUX_RADIO_STUCK[LRQ.lvl] || 10000)) luxRadioQReco(); // (ferma da troppo, comunque)
+}
+// la rete del telefono cambia (Android): se peggiora sotto la versione che suona, subito quella leggera
+function luxRadioNetChange(){
+  if(!LR.st || !(LR.state === 'playing' || LR.state === 'loading') || LR.mode !== 'direct') return;
+  var lvl = luxRadioApiLvl(), cap = LUX_RADIO_CAP[lvl], cur = luxRadioCand(LR.st, LR.alt);
+  if(cap && (cur.br || 128) > cap){ luxRadioMemSet(lvl); LRQ.lvl = luxRadioLvl(); LRQ.stepAt = 0; luxRadioStepDown(cap / 0.85, true); } // (dritti a una versione che ci sta)
+}
+try { var luxRadioNc = navigator.connection; if(luxRadioNc && luxRadioNc.addEventListener) luxRadioNc.addEventListener('change', function(){ clearTimeout(LRQ.chgT); LRQ.chgT = setTimeout(luxRadioNetChange, 2500); }); } catch(e){}
+window.addEventListener('offline', function(){ if(LR.st && (LR.state === 'playing' || LR.state === 'loading')){ LRQ.off = true; LR.state = 'loading'; clearTimeout(LR.loadTimer); luxRadioUi(); } }); // (si dice subito: «Senza rete: riparte appena torna»)
+window.addEventListener('online', function(){
+  if(!LRQ.off) return;
+  LRQ.off = false;
+  if(LR.st && (LR.state === 'playing' || LR.state === 'loading')){ LR.retries = 0; luxRadioQResume(); luxRadioUi(); }
+});
+
+/* ---- quello che si vede ---- */
+function luxRadioLoadText(){
+  if(LRQ.off) return t('radio.offline');
+  if(LR.seeking) return t('radio.finding');
+  return t(luxRadioSlowNow() ? 'radio.connectingSlow' : 'radio.connecting');
+}
+// a tutto schermo: «Versione leggera · 32 kbps» quando suona una versione più leggera di quella principale
+function luxRadioQPaint(el){
+  var x = el.querySelector('.rd-np-q');
+  if(!x) return;
+  var s = LR.st, txt = '';
+  if(s && LR.state === 'playing' && LR.mode === 'direct' && LR.alt >= 0){
+    var cur = luxRadioCand(s, LR.alt), top = 0;
+    luxRadioCands(s).forEach(function(c){ if(c.br > top) top = c.br; });
+    if(cur.br > 0 && cur.br <= 72 && top > cur.br) txt = t('radio.qLight').replace('{kbps}', String(cur.br));
+  }
+  if(x.textContent !== txt) x.textContent = txt;
+  x.hidden = !txt;
+}
+// con la rete lenta: le copertine piccole (o niente), per lasciare la banda alla musica
+function luxRadioArtLite(u){
+  if(!u || !luxRadioSlowNow()) return u;
+  if((LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()) === 0) return '';
+  return luxRadioArtSized(u, 160) || '';
+}
+// una versione salvata sul telefono (le recenti, «Le tue radio», la radio che suonava): solo quello che serve
+function luxRadioAltClean(a){ return { id: String(a.id).slice(0, 64), url: String(a.url), br: Math.max(0, Math.min(2000, Number(a.br) || 0)), codec: String(a.codec || '').slice(0, 12) }; }
 
 /* ---- «In onda»: chi sta cantando (funzione radio-now su Supabase) ----
    v280: «in diretta»: mentre la radio suona, il sito resta collegato a radio-now e la funzione manda la canzone appena la
@@ -19813,7 +22954,7 @@ function luxRadioAhead(){
 }
 // la copertina grande per la Radio a tutto schermo (1000 px sugli schermi che ne hanno bisogno; iTunes e Deezer le danno)
 function luxRadioArtBig(u){
-  if(!u || !/^https:/.test(u)) return u;
+  if(!u || !/^https:/.test(u) || (LR.st && (LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()) <= 2)) return u; // (v305: con il 3G o meno, niente copertine da 1000 px)
   var px = Math.max(screen.width || 0, screen.height || 0) * (window.devicePixelRatio || 1);
   return (px >= 1400 && luxRadioArtSized(u, 1000)) || u;
 }
@@ -19841,6 +22982,7 @@ function luxRadioNowGot(d, lag, poll){
   var title = T.title, art = T.art || (T.artist && T.song ? pic : ''); // (la foto solo per le canzoni: non per la pubblicità o i programmi)
   var u = { title: title, artist: T.artist, song: T.song, art: art, album: T.art ? String(d.album || '').slice(0, 100) : '' };
   u.size = u.art ? Math.min(1200, Math.max(100, Number(T.art ? d.artSize : d.artistPicSize) || (T.art ? 600 : 500))) : 0;
+  var lite = luxRadioArtLite(u.art); if(lite !== u.art){ u.art = lite; u.size = lite ? 160 : 0; } // v305: con la rete lenta, la copertina piccola (o niente)
   LR.nowEmpty = title ? 0 : LR.nowEmpty + 1;
   var P = LR.nowPend;
   if(P && P.u.title === title){ P.u = u; luxRadioArtPreload(u.art); return; } // la stessa canzone in arrivo, ora con la copertina
@@ -19872,7 +23014,7 @@ function luxRadioPrefetchSoon(){
   clearTimeout(LRV.preT);
   LRV.preT = setTimeout(function(){
     var s = LR.st, q = luxRadioQueue(), i = -1;
-    if(!s || q.length < 2) return;
+    if(!s || q.length < 2 || luxRadioSlowNow()) return; // (v305: con la rete lenta no)
     q.forEach(function(x, j){ if(i < 0 && luxRadioSame(x, s)) i = j; });
     [1, -1].forEach(function(d){
       var n = q[(i + d + q.length) % q.length];
@@ -19908,7 +23050,7 @@ function luxRadioArtwork(s, song){
     if(type) a.type = type;
     list.push(a);
   };
-  if(song && /^https:/.test(LR.nowArt)){
+  if(song && /^https:/.test(LR.nowArt) && !luxRadioSlowNow()){ // (v305: con la rete lenta, allo schermo bloccato la copertina della radio, già pronta)
     var a512 = luxRadioArtSized(LR.nowArt, 512);
     if(a512){ add(a512, 512, 0, 'image/jpeg'); add(luxRadioArtSized(LR.nowArt, 256), 256, 0, 'image/jpeg'); }
     else { var n = LR.nowArtSize || 600; add(LR.nowArt, n, 0, 'image/jpeg'); }
@@ -19959,11 +23101,11 @@ function luxRadioMediaMeta(){
 }
 
 /* ---- ascoltate di recente (solo su questo telefono) ---- */
-function luxRadioRecent(){ return luxRadioStored('lux_radio_recent', 8, 2); }
+function luxRadioRecent(){ return luxRadioStored('lux_radio_recent', 8, 6); } // (v305: tutte le versioni)
 function luxRadioRemember(s){
   var k = luxRadioNameKey(s.name);
   var a = luxRadioRecent().filter(function(x){ return x.id !== s.id && luxRadioNameKey(x.name) !== k; });
-  a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', alts: (s.alts || []).slice(0, 2) });
+  a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', br: s.br || 0, codec: s.codec || '', alts: (s.alts || []).slice(0, 6) });
   try { localStorage.setItem('lux_radio_recent', JSON.stringify(a.slice(0, 8))); } catch(e){}
 }
 
@@ -20007,6 +23149,7 @@ function luxRadioLogoNote(id, ok){
 function luxRadioLogoSrc(s){
   var own = luxRadioOwnLogo(s); // v282: Radio Manila, Torino International
   if(own) return own;
+  if(luxRadioSlowNow() && !luxRadioSame(s, LR.st)) return ''; // v305: con la rete lenta, mentre suona, le iniziali al posto dei loghi delle altre radio
   if(s.id && !LR.nowOff && luxRadioLogoKnown(s.id) === 1) return luxRadioLogoProxy(s);
   return s.logo || '';
 }
@@ -20030,7 +23173,8 @@ function luxRadioCardHtml(s){
 }
 function luxRadioStatusText(){
   if(!LR.st) return '';
-  if(LR.state === 'loading') return t(LR.seeking ? 'radio.finding' : 'radio.connecting'); // (v282: «Cerco un altro modo per ascoltarla…»)
+  if(LRQ.off && LR.state === 'playing') return t('radio.offline'); // v305
+  if(LR.state === 'loading') return luxRadioLoadText(); // (v282: «Cerco un altro modo per ascoltarla…»; v305: «Rete lenta: mi collego…», «Senza rete…»)
   if(LR.needTap) return luxRadioTapText();
   if(LR.state === 'paused') return t('radio.paused');
   if(LR.state === 'error') return t('radio.cantPlay');
@@ -20778,7 +23922,7 @@ function luxRadioHomePaint(sec){
   var st = LR.state, playing = st === 'playing' || st === 'loading';
   ['playing', 'loading', 'paused', 'error'].forEach(function(k){ box.classList.toggle('is-' + k, st === k); });
   box.classList.toggle('is-tap', !!LR.needTap);
-  var label = st === 'loading' ? t('radio.connecting') : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : LR.now ? t('radio.onAir') : t('radio.live');
+  var label = st === 'loading' ? luxRadioLoadText() : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : LR.now ? t('radio.onAir') : t('radio.live');
   luxRadioText(box, '.rd-home-st', label);
   luxRadioText(box, '.rd-home-song', LR.now ? (LR.nowSong || LR.now) : s.name);
   luxRadioText(box, '.rd-home-artist', LR.now ? LR.nowArtist : s.tags.concat(s.place ? [s.place] : []).join(' · '));
@@ -20838,7 +23982,7 @@ function luxRadioSave(force){
   try {
     var s = LR.st;
     var d = { v: 1, on: LR.state === 'playing' || LR.state === 'loading' || !!LR.needTap,
-      st: { id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', alts: (s.alts || []).slice(0, 4) },
+      st: { id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', br: s.br || 0, codec: s.codec || '', alts: (s.alts || []).slice(0, 6) },
       alt: LR.alt, now: LR.now, ar: LR.nowArtist, so: LR.nowSong, art: /^https:/.test(LR.nowArt) ? LR.nowArt : '', asz: LR.nowArtSize, al: LR.nowAlbum,
       nat: LR.nowAt || 0, nk: !!LR.nowKnown, sl: LR.sleepAt || 0, slm: LR.sleepMin || 0,
       h: (LR.hist || []).slice(0, 20).map(function(x){ return { id: x.id, t: x.t, a: x.a, s: x.s, art: x.art, at: x.at }; }) };
@@ -20854,7 +23998,8 @@ function luxRadioCleanSaved(x){
   if(!x || !x.id || !x.name || !/^https?:\/\//i.test(String(x.url || ''))) return null;
   return { id: String(x.id).slice(0, 64), url: String(x.url), name: luxRadioPrettyName(x.name).slice(0, 80), logo: /^https:\/\/[^\s"'<>]+$/i.test(x.logo || '') ? String(x.logo) : '',
     tags: Array.isArray(x.tags) ? x.tags.slice(0, 2).map(String) : [], place: String(x.place || '').slice(0, 40), cc: String(x.cc || '').slice(0, 2),
-    alts: Array.isArray(x.alts) ? x.alts.filter(function(a){ return a && a.id && /^https?:\/\//i.test(String(a.url || '')); }).slice(0, 4).map(function(a){ return { id: String(a.id), url: String(a.url) }; }) : [],
+    br: Math.max(0, Math.min(2000, Number(x.br) || 0)), codec: String(x.codec || '').slice(0, 12), // (v305)
+    alts: Array.isArray(x.alts) ? x.alts.filter(function(a){ return a && a.id && /^https?:\/\//i.test(String(a.url || '')); }).slice(0, 6).map(luxRadioAltClean) : [],
     home: luxRadioSiteUrl(x.home) }; // (v287)
 }
 function luxRadioRestore(){
@@ -20889,6 +24034,7 @@ function luxRadioReset(){
   clearTimeout(LR.nowTimer); LR.nowTimer = null; luxRadioLiveStop(); // (v280)
   LR.st = null; LR.playId = ''; LR.state = 'idle'; luxRadioNowReset();
   LR.seeking = false; LR.mode = 'direct'; LR.fixUrl = ''; // (v282)
+  luxRadioQStop(); // v305
   LR.auto = false; LR.needTap = false; luxRadioTapOff();
   if(LR.audio){
     LR.switching = true;
@@ -20943,20 +24089,21 @@ function luxRadioStored(key, max, alts){
     var a = JSON.parse(localStorage.getItem(key) || '[]');
     return Array.isArray(a) ? a.filter(function(s){ return s && s.id && s.url && s.name; }).map(function(s){
       return { id: String(s.id), url: String(s.url), name: luxRadioPrettyName(s.name).slice(0, 80), logo: /^https:\/\//.test(s.logo || '') ? s.logo : '', tags: Array.isArray(s.tags) ? s.tags.slice(0, 2).map(String) : [],
-        place: String(s.place || '').slice(0, 40), cc: String(s.cc || ''), alts: Array.isArray(s.alts) ? s.alts.filter(function(a){ return a && a.id && a.url; }).slice(0, alts) : [], home: luxRadioSiteUrl(s.home) };
+        place: String(s.place || '').slice(0, 40), cc: String(s.cc || ''), br: Math.max(0, Math.min(2000, Number(s.br) || 0)), codec: String(s.codec || '').slice(0, 12), // (v305: la qualità)
+        alts: Array.isArray(s.alts) ? s.alts.filter(function(a){ return a && a.id && a.url; }).slice(0, alts).map(luxRadioAltClean) : [], home: luxRadioSiteUrl(s.home) };
     }).filter(luxRadioVisible).slice(0, max) : []; // (v287: niente radio nascoste a tutti)
   } catch(e){ return []; }
 }
 
 /* ---- v274: «Le tue radio» (il cuore) ---- */
-function luxRadioFavs(){ return luxRadioStored('lux_radio_fav', 40, 4); }
+function luxRadioFavs(){ return luxRadioStored('lux_radio_fav', 40, 6); } // (v305: tutte le versioni)
 function luxRadioSame(a, b){ return !!(a && b && (a.id === b.id || luxRadioNameKey(a.name) === luxRadioNameKey(b.name))); }
 function luxRadioIsFav(s){ return !!s && luxRadioFavs().some(function(x){ return luxRadioSame(x, s); }); }
 function luxRadioToggleFav(s){
   if(!s) return;
   var a = luxRadioFavs(), had = a.some(function(x){ return luxRadioSame(x, s); });
   a = a.filter(function(x){ return !luxRadioSame(x, s); });
-  if(!had) a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', alts: (s.alts || []).slice(0, 4) });
+  if(!had) a.unshift({ id: s.id, url: s.url, name: s.name, logo: s.logo, tags: s.tags, place: s.place, cc: s.cc, home: s.home || '', br: s.br || 0, codec: s.codec || '', alts: (s.alts || []).slice(0, 6) });
   try { localStorage.setItem('lux_radio_fav', JSON.stringify(a.slice(0, 40))); } catch(e){}
   if(typeof luxToast === 'function') luxToast(t(had ? 'radio.favRemoved' : 'radio.favAdded'));
   luxRadioRenderRecent();
@@ -21149,7 +24296,8 @@ function luxRadioNpHtml(){
           '<div class="rd-np-head"><div class="rd-np-tx"><h2 class="rd-np-song" dir="auto"></h2><p class="rd-np-artist" dir="auto"></p></div>' +
             b('rd-np-fav', 'data-np-fav aria-pressed="false"', t('radio.fav'), LR_NP.heart(false)) + '</div>' +
           '<div class="rd-np-live"><span class="rd-np-line" aria-hidden="true"></span>' +
-            '<p class="rd-np-meta"><span class="rd-np-dot" aria-hidden="true"></span><span class="rd-np-state" dir="auto"></span><span class="rd-np-since" dir="auto"></span></p></div>' +
+            '<p class="rd-np-meta"><span class="rd-np-dot" aria-hidden="true"></span><span class="rd-np-state" dir="auto"></span><span class="rd-np-since" dir="auto"></span></p>' +
+            '<p class="rd-np-q" dir="auto" hidden></p></div>' + // v305: «Versione leggera · 32 kbps»
           '<div class="rd-np-ctl">' +
             '<button type="button" class="rd-np-ib rd-np-sleep" data-np-sleep aria-label="' + escapeHtml(t('radio.sleep')) + '">' + LR_NP.moon + '<small></small></button>' +
             b('rd-np-step', 'data-np-prev', t('radio.prevSt'), LR_NP.prev) +
@@ -21333,8 +24481,9 @@ function luxRadioNpPaint0(){
   luxRadioText(el, '.rd-np-st', s.name);
   luxRadioText(el, '.rd-np-song', LR.now ? (LR.nowSong || LR.now) : s.name);
   luxRadioText(el, '.rd-np-artist', LR.now ? LR.nowArtist : [s.cc ? luxRadioFlag(s.cc) + ' ' + luxRadioCountryName(s.cc) : '', s.place].filter(Boolean).join(' · '));
-  luxRadioText(el, '.rd-np-state', st === 'loading' ? t('radio.connecting') : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : t('radio.live'));
+  luxRadioText(el, '.rd-np-state', st === 'loading' ? luxRadioLoadText() : LR.needTap ? luxRadioTapText() : st === 'paused' ? t('radio.paused') : st === 'error' ? t('radio.cantPlay') : t('radio.live'));
   luxRadioText(el, '.rd-np-since', st === 'playing' ? luxRadioSince() : '');
+  luxRadioQPaint(el); // v305
   var b = el.querySelector('.rd-np-play'), k = st === 'loading' ? 'spin' : playing ? 'pause' : 'play';
   if(b.getAttribute('data-k') !== k){ b.setAttribute('data-k', k); b.innerHTML = k === 'spin' ? '<span class="rd-spin"></span>' : lrIco(k, true); }
   b.setAttribute('aria-label', playing ? t('radio.pause') : t('radio.resume'));
@@ -21564,7 +24713,7 @@ function luxRadioRtHello(){
   luxRadioRtCast({ k: 'hi', from: luxRadioDevId(), d: luxRadioDevInfo() });
   luxRadioRtReport(true);
 }
-function luxRadioRtClean(x){ return x ? { id: x.id, url: x.url, name: x.name, logo: x.logo || '', tags: (x.tags || []).slice(0, 2), place: x.place || '', cc: x.cc || '', alts: (x.alts || []).slice(0, 2), home: x.home || '' } : null; }
+function luxRadioRtClean(x){ return x ? { id: x.id, url: x.url, name: x.name, logo: x.logo || '', tags: (x.tags || []).slice(0, 2), place: x.place || '', cc: x.cc || '', br: x.br || 0, codec: x.codec || '', alts: (x.alts || []).slice(0, 6), home: x.home || '' } : null; } // (v305: con la qualità)
 function luxRadioRtArt(u){ u = String(u || ''); return /^https:\/\/[^\s"'<>]+$/i.test(u) || (/^data:image\/(?:png|jpeg|webp|svg\+xml)[;,]/i.test(u) && u.length < 40000) ? u : ''; }
 function luxRadioRtState(){
   var s = LR.st, now = Date.now(), q = s ? luxRadioQueue() : [];
@@ -22362,7 +25511,9 @@ function luxRadioHlsPlay(a, id, url, n){
   luxRadioHlsLib().then(function(Hls){
     if(LR.playId !== id || LR.tryN !== n || LR.state !== 'loading') return;
     if(!Hls.isSupported()){ luxRadioFail(); return; }
-    var h = new Hls({ enableWorker: true, lowLatencyMode: false, backBufferLength: 30, maxBufferLength: 30 });
+    var ql = LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl();
+    var h = new Hls({ enableWorker: true, lowLatencyMode: false, backBufferLength: 30, maxBufferLength: 30, // (v305: parte dalla qualità adatta alla rete, e con la rete lenta aspetta di più)
+      abrEwmaDefaultEstimate: [40e3, 100e3, 600e3, 5e5][ql], manifestLoadingTimeOut: luxRadioWaitMs(10000), levelLoadingTimeOut: luxRadioWaitMs(10000), fragLoadingTimeOut: luxRadioWaitMs(20000) });
     LR.hls = h;
     h.on(Hls.Events.ERROR, function(ev, data){ if(data && data.fatal && LR.hls === h){ luxRadioDetach(); if(LR.playId === id && LR.tryN === n) luxRadioFail(); } });
     h.on(Hls.Events.MANIFEST_PARSED, function(){
@@ -22744,6 +25895,7 @@ var LUX_RADIO_RC_SEL = '#rdList .rd-row[data-rd-id], #rdRecent .rd-card[data-rd-
 function luxRadioRcOk(){
   if(LRC.off || (LR.nowOff && (LR.nowWhy === '404' || LR.nowWhy === '401')) || typeof fetch !== 'function') return false; // (la funzione non c'è, o chiede l'accesso)
   try { var c = navigator.connection; if(c && (c.saveData || /(?:^|-)2g$/.test(String(c.effectiveType || '')))) return false; } catch(e){}
+  if(luxRadioLvl() <= 1) return false; // v305
   return window.LUX_NET !== 'slow';
 }
 // la canzone chiesta per l'elenco (si mostra per 6 minuti al massimo)
@@ -22854,7 +26006,7 @@ function luxPfHtml(){
       '<p class="ig-handle" dir="auto">' + (nick ? '<span dir="ltr">@' + escapeHtml(nick) + '</span> · ' : '') + escapeHtml(name) + '</p>' +
       '<p class="ig-bio">' + escapeHtml(t('ig.bio')) + '</p></div>' +
     '<div class="ig-btns">' + btns + '</div>' +
-    '<nav class="ig-hl" aria-label="' + escapeHtml(t('ig.highlights')) + '">' + LUX_PF_HL.map(function(h){
+    '<nav class="ig-hl" aria-label="' + escapeHtml(t('ig.highlights')) + '">' + (luxXmasOn() && !LXDECO.off ? [LUX_PF_XMAS].concat(LUX_PF_HL) : LUX_PF_HL).map(function(h){ // (v304: a Natale, per primo «Natale»; non se manca la tabella delle decorazioni)
       return '<a class="ig-hl-i" href="' + (h.href || '#') + '" data-ig-hl="' + h.k + '"><span class="ig-hl-ring">' + luxPfBurst('ig-hl-burst') +
         '<svg class="ig-hl-ico" viewBox="0 0 24 24" aria-hidden="true">' + h.ico + '</svg></span><span class="ig-hl-t">' + escapeHtml(t('ig.hl.' + h.k)) + '</span></a>';
     }).join('') + '</nav>' +
@@ -22919,6 +26071,7 @@ function luxPfClick(e){
   if(!a) return;
   var act = a.getAttribute('data-ig-act'), hl = a.getAttribute('data-ig-hl');
   if(hl === 'radio'){ e.preventDefault(); openLuxRadio(); return; }
+  if(hl === 'xmas'){ e.preventDefault(); luxXmasOpen(); return; } // v304: si esce a decorare il castello
   if(!act) return;
   e.preventDefault();
   if(act === 'follow') luxPfFollow(a);
@@ -39852,6 +43005,7 @@ function __appInit(){
   document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'visible') refreshSessionIfNeeded(); });
 
   renderCartCount();
+  try { luxXmasSite(); } catch(e){ console.warn('[natale]', e); } // v304: la ghirlanda in alto e la neve
   fetchSocialLinks();
   fetchCharacterImages();
   var annLoad = fetchAnnouncements();
