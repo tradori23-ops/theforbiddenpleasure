@@ -1,4 +1,15 @@
-// Edge Function: radio-now  (v297, la Radio)
+// Edge Function: radio-now  (v305, la Radio)
+// v305 · i titoli delle radio italiane: RDS e le sue radio mandano «Song*TITOLO*ARTISTA*ANNO*codice» (e per le
+// pubblicità, i jingle… un'altra parola al posto di «Song»: niente titolo); le radio del gruppo Mediaset (105, Virgin,
+// R101, Radio Monte Carlo, Subasio…) «ARTISTA~TITOLO~ALBUM~ANNO~…» (quelle sul web a volte «Titolo~Artista~…»): ora
+// diventano «Artista - Canzone», e così si trova anche la copertina. Non sono canzoni (niente titolo, come prima per
+// le pubblicità): i numeri di telefono («scrivici al 335…»), gli indirizzi dei siti («www.radio80.it»), «AD», il nome
+// e gli slogan della radio stessa («Radio Monte Carlo», «Virgin Radio - Style Rock»: si guarda anche il nome
+// dell'elenco, perché le radio Mediaset dicono un nome tecnico, «FM_105_mp3_…»). Quando la radio che si ascolta non
+// manda i titoli (le dirette HLS: RTL 102.5, RDS Relax…; o senza metadati), la funzione li legge da un'altra scheda
+// della stessa radio nell'elenco Radio Browser che li manda (stesso nome, a parte «[Mobile 48kbps]», «(128k)»…; e la
+// radio deve dire di essere lei, o stare sullo stesso sito): sia nella risposta semplice sia «in diretta». Si ricorda
+// quale per 6 ore (se non c'è, per un'ora).
 // v297 · la foto di chi canta: quando la canzone non è nei cataloghi (niente copertina), la funzione cerca su
 // Deezer la foto dell'artista e la manda nel campo nuovo «artistPic» (il sito dalla v298 la mostra al posto
 // della copertina; quello di prima non la usa). Solo se il nome è proprio quello e l'artista ha almeno mille
@@ -83,7 +94,7 @@
 // meno pause). v287: il ponte è spento; RADIO_BRIDGE=1 lo riaccende (sconsigliato).
 
 const UA = 'LuxComicsRadio/1.1 (+https://noxmorningstar.com)';
-const VERSION = 297; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
+const VERSION = 305; // v279: nelle risposte («v»), per sapere se su Supabase c'è questa versione
 // v279: per i siti delle radio e le icone, come un browser (alcuni siti rifiutano i programmi che non conoscono)
 const WEB_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 LuxComicsRadio/1.2';
 const RB_SERVERS = ['de2', 'fi1', 'all', 'nl1', 'at1', 'de1']; // i primi due sono quelli attivi oggi; poi le riserve
@@ -220,10 +231,63 @@ function dropExtras(t: string): string {
   return x;
 }
 
-function cleanTitle(raw: string, station: string): { title: string; artist: string; song: string } {
+// v305: i titoli «a campi» di certe radio: «Song*TITOLO*ARTISTA*ANNO*codice» (RDS: la prima parola dice che cos'è;
+// solo «Song» è una canzone) e «ARTISTA~TITOLO~ALBUM~ANNO~ISRC~DURATA~INIZIO~FINE» (Mediaset; sul web anche
+// «Titolo~Artista~…»: se il primo campo è tutto maiuscolo è l'artista, se no è il titolo; il catalogo poi corregge, perché
+// riconosce anche l'ordine rovesciato). null: non è uno di questi; '' : non è una canzone
+const FIELD_SONG = /^(?:song|brano|music|musica|track|canzone)$/i;
+function fieldTitle(t: string): string | null {
+  const star = t.match(/^([A-Za-z][A-Za-z ]{0,15})\*([^*]*)\*([^*]*)(?:\*|$)/);
+  if (star) {
+    if (!FIELD_SONG.test(star[1].trim())) return ''; // (pubblicità, jingle, notiziario…)
+    const song = star[2].trim(), artist = star[3].trim();
+    return artist && song ? artist + ' - ' + song : (song || '');
+  }
+  if (t.includes('~')) {
+    const f = t.split('~').map((x) => x.trim());
+    const tech = f.slice(2).some((x) => /^(?:\d{1,4}|\d{4}-\d\d-\d\dT[\d:.]+|[A-Z]{2}[A-Z0-9]{3}\d{7})$/.test(x)); // (anno, durata, data, ISRC)
+    if (f.length >= 4 && tech) {
+      const [a, b] = f;
+      if (!a || !b) return a || b || '';
+      const up = (x: string) => { const l = x.replace(/[^\p{L}]/gu, ''); return l.length > 1 && l === l.toUpperCase(); };
+      return up(a) ? a + ' - ' + b : b + ' - ' + a;
+    }
+  }
+  return null;
+}
+// v305: non sono canzoni: un numero di telefono, l'indirizzo di un sito, «AD», il nome o lo slogan della radio stessa.
+// names: il nome che dice la radio e quello dell'elenco (le radio Mediaset dicono un nome tecnico, «FM_105_mp3_…»)
+const NAME_ONLY = /^(?:radio|fm|web|webradio|tv|music|musica|live|online|italia|italy|hit|hits)$/;
+function promoTitle(t: string, names: string[]): boolean {
+  const digits = (t.match(/\d[\d .\/-]{6,}\d/g) || []).some((x) => x.replace(/\D/g, '').length >= 9 && /[ .\/-]/.test(x)); // (9 cifre almeno: «1818-1893», una data, no)
+  if (digits) return true;
+  if (/\bwww\.|\b[a-z0-9-]{2,}\.(?:it|com|net|org|fm|eu|info|radio|tv|ch|de|fr|es|uk)\b/i.test(t)) return true;
+  if (/^(?:ad|ads|adv|advert|advertising|spot|commercial|pubblicit[aà]'?|jingle|promo|attesa|rientro rete)$/i.test(t)) return true;
+  const k = t.indexOf(' - ');
+  const x = fold(k > 0 ? t.slice(0, k) : t), xk = x.replace(/\s/g, ''), xw = x.split(' ');
+  for (const n of names) {
+    const s = fold(n), sk = s.replace(/\s/g, ''), sw = s.split(' ');
+    if (sk.length < 3 || NAME_ONLY.test(s)) continue;
+    if (k > 0) { // «Radio - Canzone»: chi canta è la radio
+      if (sk.length >= 5 && xk.includes(sk)) return true; // («Italia Dance Music Radio - My Song, My Escape»)
+      if (xw.length >= 2 && /\b(?:radio|fm)\b/.test(x) && (' ' + s + ' ').includes(' ' + x + ' ')) return true; // («Virgin Radio - Style Rock», per «Virgin Radio Italy»)
+      continue;
+    }
+    if (xk === sk) return true; // («Radio 105»)
+    if (xw.length >= 2 && (' ' + s + ' ').includes(' ' + x + ' ')) return true; // («Radio Monte Carlo», per «RMC Radio Monte Carlo»)
+    if (sk.length >= 4 && (' ' + x + ' ').includes(' ' + s + ' ')) return true; // («R101 Enjoy the music», per «R101»)
+    if (xw[0] === sw[0] && xw[0].length >= 3 && /\d/.test(xw[0]) && /\p{L}/u.test(xw[0])) return true; // («R101 Enjoy the music», per «R101 FM»)
+    if (xw.length >= 3 && sw.length >= 2 && xw[0] === sw[0] && xw[1] === sw[1]) return true; // («Radio 105 HipHop & R&B», per «Radio 105 - HipHop»)
+  }
+  return false;
+}
+function cleanTitle(raw: string, station: string, also = ''): { title: string; artist: string; song: string } {
   const none = { title: '', artist: '', song: '' };
   // deno-lint-ignore no-control-regex
   let t = String(raw || '').replace(/[\u0000-\u001f\u007f]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const ft = fieldTitle(t); // v305
+  if (ft !== null) { if (!ft) return none; t = ft; }
+  t = t.replace(/^[-–—|•·:\s]+/, '').replace(/\.(?:mp3|aac|m4a|ogg|wav|flac)$/i, '').trim(); // v305: «- Happy Music», «…EDIT.mp3»
   // certi gruppi di radio aggiungono dati tecnici: Artista - text="Canzone" song_spot="M" MediaBaseId="…"
   const ih = t.match(/^(.*?)\s*-\s*text="([^"]*)"/);
   if (ih) t = (ih[1] ? ih[1] + ' - ' : '') + ih[2];
@@ -233,7 +297,13 @@ function cleanTitle(raw: string, station: string): { title: string; artist: stri
   if (/^(unknown|untitled|n\/?a|null|undefined|none|no title|-)(\s*-\s*(unknown|untitled|n\/?a))?$/i.test(t)) return none;
   if (station && t.toLowerCase() === station.toLowerCase()) return none;
   if (/^https?:\/\//i.test(t) || /adw_ad=|adContext=|insertionType=/i.test(t)) return none;
+  if (promoTitle(t, [station, also])) return none; // v305 (also: il nome dell'elenco)
   if (t.length > 160) t = t.slice(0, 157) + '…';
+  // v305: «PATTY PRAVO-PAZZA IDEA» (tutto maiuscolo, un trattino senza spazi, almeno da una parte due parole)
+  if (!t.includes(' - ')) {
+    const m = t.match(/^([^-]{2,})-([^-]{2,})$/);
+    if (m && t === t.toUpperCase() && /\p{L}/u.test(t) && (/\s/.test(m[1].trim()) || /\s/.test(m[2].trim())) && !/\s$/.test(m[1]) && !/^\s/.test(m[2])) t = m[1].trim() + ' - ' + m[2].trim();
+  }
   const k = t.indexOf(' - ');
   const artist = k > 0 ? t.slice(0, k).trim() : '';
   const song = k > 0 ? t.slice(k + 3).trim() : '';
@@ -366,22 +436,83 @@ async function openStream(startUrl: string, signal: AbortSignal, id = '', icy = 
   throw new Error('troppi rimandi');
 }
 
-async function nowPlaying(startUrl: string, stationName: string, id = ''): Promise<Now> {
+// meta: la radio manda i metadati (se no il titolo non c'è mai, non solo adesso); icy: il nome che dice la radio stessa
+type NowRaw = Now & { meta: boolean; icy: string };
+async function nowPlaying(startUrl: string, stationName: string, id = '', ms = 8000): Promise<NowRaw> {
   const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 8000);
+  const timer = setTimeout(() => ctrl.abort(), ms);
   try {
     const conn = await openStream(startUrl, ctrl.signal, id);
     const { head } = conn;
-    const station = (head.headers.get('icy-name') || stationName || '').trim();
+    const icy = (head.headers.get('icy-name') || '').trim();
+    const station = (icy || stationName || '').trim();
     const metaint = Number(head.headers.get('icy-metaint') || 0);
-    if (!(metaint > 0 && metaint <= 262144)) { conn.close(); return { ok: true, title: '', artist: '', song: '', station }; }
+    if (!(metaint > 0 && metaint <= 262144)) { conn.close(); return { ok: true, title: '', artist: '', song: '', station, meta: false, icy }; }
     let raw: string | null = null;
     try { raw = await readMeta(conn.next, metaint); } finally { conn.close(); }
-    const c = cleanTitle(raw || '', station);
-    return { ok: true, title: c.title, artist: c.artist, song: c.song, station };
+    const c = cleanTitle(raw || '', station, stationName); // (anche il nome dell'elenco)
+    return { ok: true, title: c.title, artist: c.artist, song: c.song, station, meta: true, icy };
   } finally {
     clearTimeout(timer);
   }
+}
+
+// ---------- v305 · i titoli da un'altra scheda della stessa radio ----------
+// Il nome della radio senza le aggiunte delle schede: «RTL 102.5 [Mobile 48kbps]», «RDS relax», «Radio X (128k) HQ» → rtl1025…
+function stationKey(name: string): string {
+  return fold(String(name || '').replace(/\b(?:mobile|hq|hd|hi-?fi|high\s*quality|low|backup|aac\+?|mp3|ogg|opus|flac|\d{2,3}\s*k(?:bps)?|kbps)\b/gi, ' ')).replace(/\s+/g, '');
+}
+// il sito di un indirizzo (gli ultimi due pezzi del nome): stream.rds.radio e icstream.rds.radio → rds.radio
+function siteOf(u: string): string {
+  try { return new URL(u).hostname.toLowerCase().split('.').slice(-2).join('.'); } catch (_) { return ''; }
+}
+type Donor = { url: string; t: number };
+const donorCache = new Map<string, Donor>();
+const donorBusy = new Map<string, Promise<string>>();
+const DONOR_MS = Number(Deno.env.get('RADIO_DONOR_MS') || 6000);
+// l'altra scheda: stesso nome (a parte le aggiunte), stesso paese, non HLS; deve mandare i metadati e dire di essere quella
+// radio («icy-name» con lo stesso nome) o stare sullo stesso sito. Fra quelle buone, prima chi ha un titolo adesso, poi la
+// più leggera (in diretta la funzione la legge tutta). '' se non c'è
+async function findDonor(id: string, st: Station): Promise<string> {
+  const hit = donorCache.get(id);
+  if (hit && Date.now() - hit.t < (hit.url ? 6 * 3600e3 : 3600e3)) return hit.url;
+  const busy = donorBusy.get(id);
+  if (busy) return busy;
+  const p = (async () => {
+    const me = stationKey(st.name);
+    let url = '';
+    if (me.length >= 3) {
+      try {
+        const base = String(st.name).replace(/[\[(][^\])]*[\])]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60);
+        const rows = await rbGet('/json/stations/search?name=' + encodeURIComponent(base) + (st.cc ? '&countrycode=' + encodeURIComponent(st.cc) : '') +
+          '&hidebroken=true&order=clickcount&reverse=true&limit=40');
+        const cands: { u: string; br: number }[] = [];
+        for (const r of Array.isArray(rows) ? rows as Record<string, unknown>[] : []) {
+          if (!r || String(r.stationuuid || '').toLowerCase() === id || Number(r.hls) === 1 || stationKey(String(r.name || '')) !== me) continue;
+          const u = String(r.url_resolved || r.url || '').trim();
+          if (!/^https?:\/\/[^\s"'<>]+$/i.test(u) || u.length > 600 || /\.m3u8(?:[?#]|$)/i.test(u) || cands.some((x) => x.u === u)) continue;
+          cands.push({ u, br: Number(r.bitrate) || 999 });
+          if (cands.length >= 4) break;
+        }
+        const site = siteOf(st.url);
+        const tried = await Promise.all(cands.map(async (c) => {
+          try {
+            const n = await nowPlaying(c.u, st.name, '', DONOR_MS);
+            const same = (n.icy && stationKey(n.icy) === me) || (!!site && siteOf(c.u) === site);
+            return n.meta && same ? { u: c.u, br: c.br, title: !!n.title } : null;
+          } catch (_) { return null; }
+        }));
+        const good = tried.filter((x): x is { u: string; br: number; title: boolean } => !!x);
+        good.sort((a, b) => (Number(b.title) - Number(a.title)) || (a.br - b.br));
+        url = good.length ? good[0].u : '';
+      } catch (_) { url = ''; }
+    }
+    donorCache.set(id, { url, t: Date.now() });
+    trimMap(donorCache, 2000);
+    return url;
+  })();
+  donorBusy.set(id, p);
+  try { return await p; } finally { donorBusy.delete(id); }
 }
 
 // v280: legge la diretta di continuo: a ogni riga di metadati chiama onMeta (l'audio si salta, senza tenerlo)
@@ -415,7 +546,7 @@ const artCache = new Map<string, { v: Art | null; t: number; ttl: number }>();
 
 // per confrontare: minuscole, senza accenti, senza «(feat. …)», «[Radio Edit]», punteggiatura
 function fold(s: string): string {
-  return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/[\(\[][^\)\]]*[\)\]]/g, ' ')
     .replace(/\s(?:feat|ft|featuring)\b.*$/, ' ')
     .replace(/&/g, ' and ')
@@ -448,7 +579,7 @@ function artistMatch(radio: string, cat: string): boolean {
 }
 // «VASCO ROSSI» o «vasco rossi»: meglio il nome come lo scrive il catalogo
 function flatCase(s: string): boolean {
-  const letters = String(s || '').replace(/[^\p{L}]/gu, '');
+  const letters = String(s || '').replace(/(^|\s)(?:e|y|and|of|the|di|de|da|del|la|le|il|lo|feat\.?|ft\.?|vs\.?|x|con|with)(?=\s|$)/g, ' ').replace(/[^\p{L}]/gu, ''); // v305: le parolette minuscole non contano («EARTH WIND e FIRE»)
   return letters.length > 1 && (letters === letters.toUpperCase() || letters === letters.toLowerCase());
 }
 function tidyTrack(s: string): string {
@@ -1012,18 +1143,28 @@ function withArt(d: Now, a: Art | null): Now {
   return x;
 }
 async function runLive(id: string, st: Station, signal: AbortSignal, send: (o: Record<string, unknown>) => void): Promise<string> {
-  const conn = await openStream(st.url, signal, id);
+  let conn = await openStream(st.url, signal, id);
   try {
-    const { head } = conn;
-    const station = (head.headers.get('icy-name') || st.name || '').trim();
-    const metaint = Number(head.headers.get('icy-metaint') || 0);
-    if (!(metaint > 0 && metaint <= 262144)) { send({ t: 'now', ok: true, title: '', artist: '', song: '', station, lag: 0 }); return 'nometa'; }
+    let { head } = conn;
+    let station = (head.headers.get('icy-name') || st.name || '').trim();
+    let metaint = Number(head.headers.get('icy-metaint') || 0);
+    if (!(metaint > 0 && metaint <= 262144)) { // v305: la radio non manda i titoli: quelli di un'altra scheda della stessa radio
+      conn.close();
+      const du = await findDonor(id, st).catch(() => '');
+      if (du && !signal.aborted) {
+        try {
+          conn = await openStream(du, signal, '');
+          head = conn.head; station = (st.name || head.headers.get('icy-name') || '').trim(); metaint = Number(head.headers.get('icy-metaint') || 0);
+        } catch (_) { metaint = 0; }
+      }
+      if (!(metaint > 0 && metaint <= 262144)) { send({ t: 'now', ok: true, title: '', artist: '', song: '', station, lag: 0 }); return 'nometa'; }
+    }
     let last: string | null = null, gen = 0;
     const onTitle = (raw: string) => {
       if (raw === last) return;
       last = raw;
       const my = ++gen, at = Date.now();
-      const c = cleanTitle(raw, station);
+      const c = cleanTitle(raw, station, st.name); // v305: anche il nome dell'elenco (Mediaset dice un nome tecnico)
       const data: Now = { ok: true, title: c.title, artist: c.artist, song: c.song, station };
       const emit = (d: Now) => { if (my === gen) send({ t: 'now', ...d, lag: Date.now() - at }); };
       if (!(data.artist && data.song) || notMusic(data.artist, data.song, station)) {
@@ -1104,7 +1245,7 @@ function httpsVariants(u: string): string[] {
 function concatBytes(a: Uint8Array, b: Uint8Array): Uint8Array { const c = new Uint8Array(a.length + b.length); c.set(a); c.set(b, a.length); return c; }
 // che cosa arriva: «audio» (MP3, AAC, Ogg, FLAC, MPEG-TS), «hls» (una diretta HLS), «list» (un elenco di indirizzi), «» (altro: una pagina…)
 function streamKind(b: Uint8Array, ctype: string): string {
-  const text = new TextDecoder('latin1').decode(b.subarray(0, 2048)).replace(/^﻿/, '');
+  const text = new TextDecoder('latin1').decode(b.subarray(0, 2048)).replace(/^\ufeff/, '');
   const t0 = text.trimStart().slice(0, 64).toLowerCase();
   if (/^#extm3u/.test(t0)) return /#EXT-X-/i.test(text) ? 'hls' : 'list';
   if (/^\[playlist\]/.test(t0) || /^<\?xml[\s\S]*<(playlist|asx)/i.test(text.slice(0, 600)) || /^<asx/.test(t0)) return 'list';
@@ -1409,7 +1550,12 @@ Deno.serve(async (req: Request) => {
   try {
     const st = await rbStation(id);
     if (!st) return json({ ok: false, error: 'radio non trovata', title: '' }); // 200: il sito smette solo con questa radio
-    const data = await nowPlaying(st.url, st.name, id);
+    let raw = await nowPlaying(st.url, st.name, id);
+    if (!raw.meta) { // v305: la radio non manda i titoli: quelli di un'altra scheda della stessa radio
+      const du = await findDonor(id, st).catch(() => '');
+      if (du) { try { const d = await nowPlaying(du, st.name, '', 8000); raw = { ...d, station: raw.station || st.name }; } catch (_) { /* resta senza */ } }
+    }
+    const data: Now = { ok: raw.ok, title: raw.title, artist: raw.artist, song: raw.song, station: raw.station };
     if (data.artist && data.song) {
       const a = await findArt(data.artist, data.song, st.cc, data.station || st.name).catch(() => null); // v273: la copertina
       if (a) {
