@@ -8815,3 +8815,53 @@ body.theme-light .lpdf-entry{background:linear-gradient(135deg,rgba(138,26,44,.0
 .lpdf-ndline .lpdf-link{min-height:24px;}
 .lpdf-f textarea{width:100%;resize:vertical;padding:10px 12px;border-radius:8px;background:var(--void);border:1px solid rgba(201,162,77,.45);font-size:18px;line-height:1.5;}
 .lpdf-f small{font-size:15px;}
+
+/* ============ v310: LE DESCRIZIONI ACCANTO ALLE PAGINE, A FUMETTO ============
+   «Descrizioni» nel lettore: ogni pagina con accanto il suo riquadro da fumetto (la didascalia gialla con il contorno
+   d'inchiostro, l'ombra piena e il retino a puntini nell'angolo), il nome della pagina in Bangers, la descrizione in
+   Patrick Hand e il testo dei fumetti in una nuvoletta che punta alla pagina. Sul telefono le due colonne restano
+   affiancate, più strette; se il riquadro è più lungo della pagina, la pagina resta in vista mentre si legge. */
+.reader-grp-dsc button{display:inline-flex;align-items:center;gap:6px;}
+.reader-grp-dsc svg{width:15px;height:15px;flex:none;}
+#pageReader.flow-scroll .page-reader-scroll.lux-dsc{align-items:stretch;gap:26px;padding:8px 14px 12px;}
+.lux-dsc-row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start;width:100%;max-width:1060px;margin:0 auto;}
+.lux-dsc-pic{position:sticky;top:12px;min-width:0;}
+.lux-dsc-cap{position:sticky;top:12px;} /* (la colonna più corta resta in vista: sul computer il riquadro, sul telefono la pagina) */
+#pageReader.flow-scroll .lux-dsc-pic .page-reader-strip{width:100%;max-width:none;border:2px solid #050203;box-shadow:0 0 0 1px var(--cx-edge),5px 5px 0 var(--cx-shade);}
+.lux-dsc-cap{isolation:isolate;min-width:0;padding:14px 16px 16px;border:2.5px solid #050203;border-radius:3px;
+  background:#fde8a4;color:#1a1011;box-shadow:5px 5px 0 var(--cx-wine);}
+.lux-dsc-cap::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(110,20,35,.22) 1.1px,transparent 1.6px);background-size:7px 7px;
+  -webkit-mask-image:radial-gradient(120% 85% at 100% 0,#000 0,rgba(0,0,0,.35) 40%,transparent 62%);
+  mask-image:radial-gradient(120% 85% at 100% 0,#000 0,rgba(0,0,0,.35) 40%,transparent 62%);}
+.lux-dsc-h{margin:0 0 8px;font:400 22px/1.05 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.05em;color:#6e1423;text-shadow:1.5px 1.5px 0 rgba(227,194,115,.95);}
+.lux-dsc-t{margin:0;text-align:start;font:400 18px/1.45 'Patrick Hand','Comic Sans MS','Comic Neue','Chalkboard SE',system-ui,sans-serif;overflow-wrap:break-word;}
+.lux-dsc-say{position:relative;display:block;margin:14px 0 0 12px;padding:8px 12px 10px;border-radius:16px;background:#fffdf7;color:#1a1011;
+  border:2px solid #050203;box-shadow:3px 3px 0 rgba(110,20,35,.92);}
+.lux-dsc-say::before{content:"";position:absolute;left:-8px;top:14px;width:12px;height:12px;background:inherit;border-left:2px solid #050203;border-bottom:2px solid #050203;
+  transform:rotate(45deg);border-bottom-left-radius:2px;}
+.lux-dsc-say-l{display:block;margin-bottom:2px;font:400 14px/1.1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.06em;color:#6e1423;}
+.lux-dsc-say-t{display:block;text-align:start;white-space:pre-line;font:400 17px/1.38 'Patrick Hand','Comic Sans MS','Comic Neue','Chalkboard SE',system-ui,sans-serif;overflow-wrap:break-word;}
+/* da destra a sinistra (arabo, punjabi): la pagina a destra, il riquadro a sinistra, la nuvoletta punta a destra */
+[dir="rtl"] .lux-dsc-cap{box-shadow:-5px 5px 0 var(--cx-wine);}
+[dir="rtl"] .lux-dsc-cap::before{-webkit-mask-image:radial-gradient(120% 85% at 0 0,#000 0,rgba(0,0,0,.35) 40%,transparent 62%);mask-image:radial-gradient(120% 85% at 0 0,#000 0,rgba(0,0,0,.35) 40%,transparent 62%);}
+#pageReader.flow-scroll .lux-dsc-row[dir="rtl"] .lux-dsc-pic .page-reader-strip{box-shadow:0 0 0 1px var(--cx-edge),-5px 5px 0 var(--cx-shade);}
+[dir="rtl"] .lux-dsc-say{margin:14px 12px 0 0;box-shadow:-3px 3px 0 rgba(110,20,35,.92);}
+[dir="rtl"] .lux-dsc-say::before{left:auto;right:-8px;border-left:0;border-bottom:0;border-top:2px solid #050203;border-right:2px solid #050203;border-radius:0 2px 0 0;}
+@media (max-width:640px){
+  #pageReader.flow-scroll .page-reader-scroll.lux-dsc{gap:18px;padding:4px 8px 10px;}
+  .lux-dsc-row{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:10px;}
+  .lux-dsc-pic{top:8px;}
+  #pageReader.flow-scroll .lux-dsc-pic .page-reader-strip{box-shadow:0 0 0 1px var(--cx-edge),3px 3px 0 var(--cx-shade);}
+  #pageReader.flow-scroll .lux-dsc-row[dir="rtl"] .lux-dsc-pic .page-reader-strip{box-shadow:0 0 0 1px var(--cx-edge),-3px 3px 0 var(--cx-shade);}
+  .lux-dsc-cap{padding:9px 10px 11px;border-width:2px;box-shadow:3px 3px 0 var(--cx-wine);}
+  [dir="rtl"] .lux-dsc-cap{box-shadow:-3px 3px 0 var(--cx-wine);}
+  .lux-dsc-h{margin-bottom:5px;font-size:17px;}
+  .lux-dsc-t{font-size:15.5px;line-height:1.38;}
+  .lux-dsc-say{margin:10px 0 0 8px;padding:6px 9px 8px;border-radius:13px;}
+  [dir="rtl"] .lux-dsc-say{margin:10px 8px 0 0;}
+  .lux-dsc-say-l{font-size:12.5px;}
+  .lux-dsc-say-t{font-size:15px;}
+}
+@media (prefers-contrast: more){ .lux-dsc-cap::before{display:none;} }
+@media (forced-colors: active){ .lux-dsc-cap,.lux-dsc-say{border-color:CanvasText;} }
