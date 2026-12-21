@@ -8810,3 +8810,8 @@ html.lpdf-open .smallnox-overlay{z-index:9500;}
 body.theme-light .lpdf-entry{background:linear-gradient(135deg,rgba(138,26,44,.08),rgba(255,255,255,.8));}
 #lpdfDescrField .form-note{margin:4px 0 8px;}
 .lpdf-entry[hidden],.lpdf-entry [hidden]{display:none!important;}
+/* v309: «Solo il PDF, senza descrizioni» */
+.lpdf-ndline{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:16px;}
+.lpdf-ndline .lpdf-link{min-height:24px;}
+.lpdf-f textarea{width:100%;resize:vertical;padding:10px 12px;border-radius:8px;background:var(--void);border:1px solid rgba(201,162,77,.45);font-size:18px;line-height:1.5;}
+.lpdf-f small{font-size:15px;}
