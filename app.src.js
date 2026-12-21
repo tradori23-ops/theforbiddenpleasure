@@ -1582,6 +1582,21 @@ Object.assign(STR.bn, {"reader.descr": "বর্ণনা", "reader.descrTip": 
 Object.assign(STR.ar, {"reader.descr": "الأوصاف", "reader.descrTip": "اعرض الوصف بجانب كل صفحة"});
 Object.assign(STR.pnb, {"reader.descr": "ویروے", "reader.descrTip": "ہر صفحے دے نال اوہدا ویروا وکھاؤ"});
 Object.assign(STR.ro, {"reader.descr": "Descrieri", "reader.descrTip": "Arată descrierea lângă fiecare planșă"});
+// v311: «Quale PDF?» (solo le tavole o con le descrizioni)
+Object.assign(STR.it, {"pdf.choiceH": "Quale PDF vuoi?", "pdf.onlyPages": "Solo le tavole", "pdf.onlyPagesNote": "Le pagine del fumetto, come sempre.", "pdf.withDescr": "Con le descrizioni", "pdf.withDescrNote": "Come un libro: prima di ogni tavola, la sua descrizione.", "pdf.choiceCancel": "Annulla", "pdf.preparingDescr": "Preparo il PDF con le descrizioni…", "pdf.descrFail": "Il PDF con le descrizioni non si è potuto preparare: controlla la connessione e riprova."});
+Object.assign(STR.en, {"pdf.choiceH": "Which PDF?", "pdf.onlyPages": "Pages only", "pdf.onlyPagesNote": "The comic’s pages, as always.", "pdf.withDescr": "With descriptions", "pdf.withDescrNote": "Like a book: before each page, its description.", "pdf.choiceCancel": "Cancel", "pdf.preparingDescr": "Preparing the PDF with descriptions…", "pdf.descrFail": "The PDF with descriptions couldn’t be prepared: check your connection and try again."});
+Object.assign(STR.es, {"pdf.choiceH": "¿Qué PDF quieres?", "pdf.onlyPages": "Solo las páginas", "pdf.onlyPagesNote": "Las páginas del cómic, como siempre.", "pdf.withDescr": "Con las descripciones", "pdf.withDescrNote": "Como un libro: antes de cada página, su descripción.", "pdf.choiceCancel": "Cancelar", "pdf.preparingDescr": "Preparando el PDF con las descripciones…", "pdf.descrFail": "No se pudo preparar el PDF con las descripciones: revisa la conexión y vuelve a intentarlo."});
+Object.assign(STR.fr, {"pdf.choiceH": "Quel PDF voulez-vous ?", "pdf.onlyPages": "Seulement les planches", "pdf.onlyPagesNote": "Les pages de la BD, comme toujours.", "pdf.withDescr": "Avec les descriptions", "pdf.withDescrNote": "Comme un livre : avant chaque planche, sa description.", "pdf.choiceCancel": "Annuler", "pdf.preparingDescr": "Préparation du PDF avec les descriptions…", "pdf.descrFail": "Le PDF avec les descriptions n’a pas pu être préparé : vérifiez la connexion et réessayez."});
+Object.assign(STR.de, {"pdf.choiceH": "Welches PDF?", "pdf.onlyPages": "Nur die Seiten", "pdf.onlyPagesNote": "Die Seiten des Comics, wie immer.", "pdf.withDescr": "Mit Beschreibungen", "pdf.withDescrNote": "Wie ein Buch: vor jeder Seite ihre Beschreibung.", "pdf.choiceCancel": "Abbrechen", "pdf.preparingDescr": "PDF mit Beschreibungen wird vorbereitet…", "pdf.descrFail": "Das PDF mit Beschreibungen konnte nicht vorbereitet werden: Verbindung prüfen und noch einmal versuchen."});
+Object.assign(STR.pt, {"pdf.choiceH": "Qual PDF você quer?", "pdf.onlyPages": "Só as páginas", "pdf.onlyPagesNote": "As páginas do quadrinho, como sempre.", "pdf.withDescr": "Com as descrições", "pdf.withDescrNote": "Como um livro: antes de cada página, a sua descrição.", "pdf.choiceCancel": "Cancelar", "pdf.preparingDescr": "Preparando o PDF com as descrições…", "pdf.descrFail": "Não foi possível preparar o PDF com as descrições: verifique a conexão e tente de novo."});
+Object.assign(STR.ru, {"pdf.choiceH": "Какой PDF скачать?", "pdf.onlyPages": "Только страницы", "pdf.onlyPagesNote": "Страницы комикса, как обычно.", "pdf.withDescr": "С описаниями", "pdf.withDescrNote": "Как книга: перед каждой страницей — её описание.", "pdf.choiceCancel": "Отмена", "pdf.preparingDescr": "Подготовка PDF с описаниями…", "pdf.descrFail": "Не удалось подготовить PDF с описаниями: проверьте подключение и попробуйте ещё раз."});
+Object.assign(STR.zh, {"pdf.choiceH": "要下载哪个 PDF？", "pdf.onlyPages": "只要漫画页", "pdf.onlyPagesNote": "漫画的页面，和平常一样。", "pdf.withDescr": "附带描述", "pdf.withDescrNote": "像一本书：每一页之前是它的描述。", "pdf.choiceCancel": "取消", "pdf.preparingDescr": "正在准备附带描述的 PDF…", "pdf.descrFail": "无法准备附带描述的 PDF：请检查网络连接后重试。"});
+Object.assign(STR.ja, {"pdf.choiceH": "どのPDFにしますか？", "pdf.onlyPages": "ページだけ", "pdf.onlyPagesNote": "いつもどおり、漫画のページだけです。", "pdf.withDescr": "説明つき", "pdf.withDescrNote": "本のように、各ページの前にその説明が入ります。", "pdf.choiceCancel": "キャンセル", "pdf.preparingDescr": "説明つきのPDFを準備中…", "pdf.descrFail": "説明つきのPDFを準備できませんでした。接続を確認して、もう一度お試しください。"});
+Object.assign(STR.hi, {"pdf.choiceH": "कौन-सा PDF चाहिए?", "pdf.onlyPages": "सिर्फ़ पेज", "pdf.onlyPagesNote": "कॉमिक के पेज, हमेशा की तरह।", "pdf.withDescr": "विवरण के साथ", "pdf.withDescrNote": "किताब की तरह: हर पेज से पहले उसका विवरण।", "pdf.choiceCancel": "रद्द करें", "pdf.preparingDescr": "विवरण वाला PDF तैयार हो रहा है…", "pdf.descrFail": "विवरण वाला PDF तैयार नहीं हो सका: कनेक्शन जाँचें और फिर से कोशिश करें।"});
+Object.assign(STR.bn, {"pdf.choiceH": "কোন PDF চান?", "pdf.onlyPages": "শুধু পাতাগুলো", "pdf.onlyPagesNote": "কমিকের পাতা, বরাবরের মতো।", "pdf.withDescr": "বর্ণনাসহ", "pdf.withDescrNote": "বইয়ের মতো: প্রতিটি পাতার আগে তার বর্ণনা।", "pdf.choiceCancel": "বাতিল", "pdf.preparingDescr": "বর্ণনাসহ PDF তৈরি হচ্ছে…", "pdf.descrFail": "বর্ণনাসহ PDF তৈরি করা গেল না: সংযোগ দেখে আবার চেষ্টা করুন।"});
+Object.assign(STR.ar, {"pdf.choiceH": "أي ملف PDF تريد؟", "pdf.onlyPages": "الصفحات فقط", "pdf.onlyPagesNote": "صفحات القصة المصوّرة، كالمعتاد.", "pdf.withDescr": "مع الأوصاف", "pdf.withDescrNote": "مثل كتاب: قبل كل صفحة وصفها.", "pdf.choiceCancel": "إلغاء", "pdf.preparingDescr": "جارٍ تحضير ملف PDF مع الأوصاف…", "pdf.descrFail": "تعذّر تحضير ملف PDF مع الأوصاف: تحقّق من الاتصال وأعد المحاولة."});
+Object.assign(STR.pnb, {"pdf.choiceH": "کیہڑی PDF چاہیدی اے؟", "pdf.onlyPages": "صرف صفحے", "pdf.onlyPagesNote": "کامک دے صفحے، ہمیشہ وانگوں۔", "pdf.withDescr": "ویرویاں نال", "pdf.withDescrNote": "کتاب وانگوں: ہر صفحے توں پہلاں اوہدا ویروا۔", "pdf.choiceCancel": "منسوخ کرو", "pdf.preparingDescr": "ویرویاں والی PDF تیار ہو رہی اے…", "pdf.descrFail": "ویرویاں والی PDF تیار نہیں ہو سکی: کنکشن ویکھو تے فیر کوشش کرو۔"});
+Object.assign(STR.ro, {"pdf.choiceH": "Ce PDF vrei?", "pdf.onlyPages": "Doar planșele", "pdf.onlyPagesNote": "Paginile benzii desenate, ca de obicei.", "pdf.withDescr": "Cu descrierile", "pdf.withDescrNote": "Ca o carte: înaintea fiecărei planșe, descrierea ei.", "pdf.choiceCancel": "Anulează", "pdf.preparingDescr": "Se pregătește PDF-ul cu descrierile…", "pdf.descrFail": "PDF-ul cu descrierile nu a putut fi pregătit: verifică conexiunea și încearcă din nou."});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -9626,7 +9641,7 @@ function checkVerifiedSupporter(){
   return Promise.resolve(true);
 }
 
-function downloadSignedPdf(item){
+function downloadSignedPdf(item, opts){ // v311: opts.descr = il PDF «con le descrizioni»
   var session = getSession();
   if(!item.pdf_url){
     // Titolo senza PDF caricato (solo pagine singole) — il pulsante non
@@ -9708,7 +9723,7 @@ function downloadSignedPdf(item){
             x: pw - qrSize - margin, y: margin/2 + (plateHeight - qrSize)/2,
             width: qrSize, height: qrSize,
           });
-          return pdfDoc.save();
+          return luxPdfdApply(pdfDoc, opts).then(function(){ return pdfDoc.save(); }); // v311: con le descrizioni, prima di ogni tavola la sua pagina
         });
       });
     })
@@ -9717,7 +9732,7 @@ function downloadSignedPdf(item){
       var url = URL.createObjectURL(blob);
       var a = document.createElement('a');
       a.href = url;
-      a.download = (item.title || 'fumetto').replace(/[^a-zA-Z0-9_\-]+/g, '_') + '.pdf';
+      a.download = luxPdfdFileName(item, opts); // v311: «…_con_le_descrizioni.pdf»
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -15903,6 +15918,265 @@ function luxDscLoaded(item){
   applyReaderPrefs();
   renderReaderFlow();
   if(!readerScrollOn()) showReaderPage(readerIndex - (readerIndex % readerStep()));
+}
+
+/* ============ v311: IL PDF «CON LE DESCRIZIONI», COME UN LIBRO ============
+   Scaricando il PDF di un fumetto che ha le descrizioni («Crea il PDF»), si sceglie «Solo le tavole» o «Con le
+   descrizioni». Il secondo si prepara qui, al momento, dal PDF di sempre (già firmato con il QR sulla copertina):
+   prima di ogni tavola una pagina stampata a fumetto, della stessa misura, con il nome della pagina in Bangers,
+   la descrizione in Patrick Hand nel riquadro giallo e il testo dei fumetti in una nuvoletta che punta alla tavola.
+   Aperto a due pagine (PageLayout TwoPageLeft) il testo sta a sinistra e la tavola a destra. Le descrizioni sono in
+   italiano per chi usa il sito in italiano, in inglese nelle altre lingue (ci sono solo queste due). Servono
+   pdf-fontkit.min.js (fontkit, per i caratteri), pdf-bangers.ttf, pdf-patrick-hand.ttf e il retino pdf-retino.png:
+   arrivano solo quando servono. Le funzioni del disegno non toccano la pagina web (si provano anche fuori). */
+var LUX_PDFD_L = {
+  it: { cover: 'Copertina', back: 'Copertina finale', ded: 'Conclusioni o dediche', tav: 'Tavola {n}', say: 'Nei fumetti', of: 'pagina {n} di {t}', sub: 'con le descrizioni', file: 'con_le_descrizioni' },
+  en: { cover: 'Cover', back: 'Back cover', ded: 'Closing page or dedications', tav: 'Page {n}', say: 'In the balloons', of: 'page {n} of {t}', sub: 'with descriptions', file: 'with_descriptions' }
+};
+var LUX_PDFD_C = { ink: [26, 16, 17], wine: [110, 20, 35], gold: [227, 194, 115], paper: [251, 244, 226], yellow: [253, 232, 164], black: [5, 2, 3], white: [255, 253, 247], dim: [122, 106, 88] };
+function luxPdfdRgb(P, c){ return P.rgb(c[0] / 255, c[1] / 255, c[2] / 255); }
+// i caratteri che il carattere da fumetto non ha diventano «?» (le descrizioni sono in italiano o in inglese)
+function luxPdfdClean(font, s){
+  var set = font.__luxSet;
+  if(!set){ set = font.__luxSet = {}; font.getCharacterSet().forEach(function(c){ set[c] = 1; }); }
+  var out = '', str = String(s || '');
+  for(var i = 0; i < str.length; i++){
+    var c = str.codePointAt(i);
+    if(c > 0xffff) i++;
+    out += c === 10 ? '\n' : (c === 9 || c === 160) ? ' ' : set[c] ? String.fromCodePoint(c) : '?';
+  }
+  return out;
+}
+// a capo sulle parole (una parola più lunga della riga si spezza); le righe vuote restano
+function luxPdfdWrap(font, text, size, maxW){
+  var lines = [];
+  String(text).split('\n').forEach(function(par){
+    var words = par.split(/ +/).filter(function(w){ return w; }), line = '';
+    if(!words.length){ lines.push(''); return; }
+    words.forEach(function(w){
+      while(w.length > 1 && font.widthOfTextAtSize(w, size) > maxW){
+        var k = w.length - 1;
+        while(k > 1 && font.widthOfTextAtSize(w.slice(0, k), size) > maxW) k--;
+        if(line){ lines.push(line); line = ''; }
+        lines.push(w.slice(0, k));
+        w = w.slice(k);
+      }
+      var tt = line ? line + ' ' + w : w;
+      if(!line || font.widthOfTextAtSize(tt, size) <= maxW) line = tt;
+      else { lines.push(line); line = w; }
+    });
+    lines.push(line);
+  });
+  while(lines.length && !lines[lines.length - 1]) lines.pop();
+  return lines;
+}
+// le misure del riquadro (u = la scala): tutto misurato dall'alto del riquadro, in giù
+function luxPdfdLayout(F, d, bw, u){
+  var L = { u: u, pad: 22 * u, hs: 30 * u, gap: 10 * u, ts: 17.5 * u, lh: 17.5 * u * 1.42 };
+  L.name = luxPdfdClean(F.head, d.name || '');
+  while(L.hs > 12 * u && F.head.widthOfTextAtSize(L.name, L.hs) > bw - 2 * L.pad) L.hs -= u;
+  L.lines = d.text ? luxPdfdWrap(F.text, luxPdfdClean(F.text, d.text), L.ts, bw - 2 * L.pad) : [];
+  var y = L.pad + L.hs * 0.95;
+  L.nameY = L.pad + L.hs * 0.8;
+  if(L.lines.length){ y += L.gap; L.textY = y + L.ts * 0.92; y = L.textY + (L.lines.length - 1) * L.lh + L.ts * 0.32; }
+  L.say = null;
+  if(d.say){
+    var S = { tail: 18 * u, px: 14 * u, py: 10 * u, ls: 12 * u, ts: 15.5 * u, lh: 15.5 * u * 1.34 };
+    S.w = bw - 2 * L.pad - S.tail;
+    S.label = luxPdfdClean(F.head, d.sayLabel || '');
+    S.lines = luxPdfdWrap(F.text, luxPdfdClean(F.text, d.say), S.ts, S.w - 2 * S.px);
+    S.top = y + (L.lines.length ? 15 * u : L.gap);
+    S.labelY = S.py + S.ls * 0.85;
+    S.textY = S.py + S.ls + 4 * u + S.ts * 0.9;
+    S.h = S.textY + (S.lines.length - 1) * S.lh + S.ts * 0.32 + S.py;
+    y = S.top + S.h;
+    L.say = S;
+  }
+  L.h = y + L.pad;
+  return L;
+}
+function luxPdfdNum(n){ return Math.round(n * 100) / 100; }
+// la nuvoletta con la punta a destra (verso la tavola), come percorso SVG (y verso il basso)
+function luxPdfdBalloon(w, h, r, tl){
+  var N = luxPdfdNum, t0 = h * 0.24, t1 = Math.min(h - r, h * 0.24 + 22), ty = (t0 + t1) / 2 - 2;
+  return 'M ' + N(r) + ' 0 H ' + N(w - r) + ' Q ' + N(w) + ' 0 ' + N(w) + ' ' + N(r) + ' V ' + N(t0) + ' L ' + N(w + tl) + ' ' + N(ty) + ' L ' + N(w) + ' ' + N(t1) +
+    ' V ' + N(h - r) + ' Q ' + N(w) + ' ' + N(h) + ' ' + N(w - r) + ' ' + N(h) + ' H ' + N(r) + ' Q 0 ' + N(h) + ' 0 ' + N(h - r) + ' V ' + N(r) + ' Q 0 0 ' + N(r) + ' 0 Z';
+}
+// una pagina di testo: carta, il titolo in alto, il riquadro con il nome, la descrizione e la nuvoletta, «pagina 5 di 44» in basso
+function luxPdfdDraw(P, page, F, d){
+  var C = {};
+  Object.keys(LUX_PDFD_C).forEach(function(k){ C[k] = luxPdfdRgb(P, LUX_PDFD_C[k]); });
+  var W = page.getWidth(), H = page.getHeight(), s = Math.min(W, H) / 561, m = 46 * s;
+  page.drawRectangle({ x: 0, y: 0, width: W, height: H, color: C.paper });
+  var hs = 13.5 * s, title = luxPdfdClean(F.head, d.title || '');
+  while(hs > 7 && F.head.widthOfTextAtSize(title, hs) > W - 2 * m) hs -= 0.5;
+  var ty = H - m - hs * 0.8;
+  page.drawText(title, { x: (W - F.head.widthOfTextAtSize(title, hs)) / 2, y: ty, size: hs, font: F.head, color: C.wine });
+  page.drawLine({ start: { x: m, y: ty - 9 * s }, end: { x: W - m, y: ty - 9 * s }, thickness: 0.9 * s, color: C.gold });
+  var fs = 10.5 * s, foot = luxPdfdClean(F.text, d.foot || '');
+  page.drawText(foot, { x: (W - F.text.widthOfTextAtSize(foot, fs)) / 2, y: m * 0.75, size: fs, font: F.text, color: C.dim });
+  var top = ty - 24 * s, bottom = m * 0.75 + fs + 18 * s, availH = top - bottom, bw = Math.min(W - 2 * m, 620 * s), bx = (W - bw) / 2, L = null;
+  if(!d.text && !d.say){ // una pagina senza descrizione: solo il suo nome, al centro
+    var ns = 26 * s, nm = luxPdfdClean(F.head, d.name || ''), nw = F.head.widthOfTextAtSize(nm, ns), ny = bottom + availH * 0.58;
+    page.drawText(nm, { x: (W - nw) / 2 + 1.3 * s, y: ny - 1.3 * s, size: ns, font: F.head, color: C.gold });
+    page.drawText(nm, { x: (W - nw) / 2, y: ny, size: ns, font: F.head, color: C.wine });
+    page.drawLine({ start: { x: W / 2 - 30 * s, y: ny - 12 * s }, end: { x: W / 2 + 30 * s, y: ny - 12 * s }, thickness: 0.9 * s, color: C.gold });
+    return;
+  }
+  for(var k = 1; k >= 0.5; k -= 0.05){ L = luxPdfdLayout(F, d, bw, s * k); if(L.h <= availH) break; }
+  var bh = L.h, btop = top - Math.max(0, (availH - bh) * 0.42), by = btop - bh, sh = 6 * s;
+  page.drawRectangle({ x: bx + sh, y: by - sh, width: bw, height: bh, color: C.wine });
+  page.drawRectangle({ x: bx, y: by, width: bw, height: bh, color: C.yellow, borderColor: C.black, borderWidth: 2 * s });
+  if(F.dots){
+    var dw = Math.min(bw * 0.55, 210 * s), dh = Math.min(dw * F.dots.height / F.dots.width, bh - 4 * s);
+    dw = dh * F.dots.width / F.dots.height;
+    page.drawImage(F.dots, { x: bx + bw - dw - 1.5 * s, y: btop - dh - 1.5 * s, width: dw, height: dh });
+  }
+  var x0 = bx + L.pad, u = L.u;
+  page.drawText(L.name, { x: x0 + 1.3 * u, y: btop - L.nameY - 1.3 * u, size: L.hs, font: F.head, color: C.gold });
+  page.drawText(L.name, { x: x0, y: btop - L.nameY, size: L.hs, font: F.head, color: C.wine });
+  L.lines.forEach(function(line, i){ if(line) page.drawText(line, { x: x0, y: btop - L.textY - i * L.lh, size: L.ts, font: F.text, color: C.ink }); });
+  var S = L.say;
+  if(S){
+    var path = luxPdfdBalloon(S.w, S.h, 14 * u, S.tail - 2 * u), sx = x0, sy = btop - S.top;
+    page.drawSvgPath(path, { x: sx + 3 * u, y: sy - 3 * u, color: C.wine });
+    page.drawSvgPath(path, { x: sx, y: sy, color: C.white, borderColor: C.black, borderWidth: 1.8 * u });
+    page.drawText(S.label, { x: sx + S.px, y: sy - S.labelY, size: S.ls, font: F.head, color: C.wine });
+    S.lines.forEach(function(line, i){ if(line) page.drawText(line, { x: sx + S.px, y: sy - S.textY - i * S.lh, size: S.ts, font: F.text, color: C.ink }); });
+  }
+}
+// l'edizione «con le descrizioni»: prima di ogni pagina del PDF, la sua pagina di testo (della stessa misura)
+function luxPdfdBuild(P, fk, pdfDoc, data, A){
+  pdfDoc.registerFontkit(fk);
+  return Promise.all([pdfDoc.embedFont(A.bangers, { subset: true }), pdfDoc.embedFont(A.hand, { subset: true }), A.dots ? pdfDoc.embedPng(A.dots) : null]).then(function(r){
+    var F = { head: r[0], text: r[1], dots: r[2] }, pages = pdfDoc.getPages(), n = pages.length, L = LUX_PDFD_L[data.lang] || LUX_PDFD_L.en;
+    for(var i = n - 1; i >= 0; i--){
+      var sz = pages[i].getSize(), pd = (data.pages || [])[i] || { name: L.tav.replace('{n}', i + 1), text: '', say: '' };
+      var tp = pdfDoc.insertPage(i, [sz.width, sz.height]);
+      luxPdfdDraw(P, tp, F, { title: data.title, name: pd.name, text: pd.text, say: pd.say, sayLabel: L.say, foot: L.of.replace('{n}', i + 1).replace('{t}', n) });
+    }
+    pdfDoc.catalog.set(P.PDFName.of('PageLayout'), P.PDFName.of('TwoPageLeft')); // a due pagine: il testo a sinistra, la tavola a destra
+    try { pdfDoc.setTitle((data.title || '') + ' — ' + L.sub); } catch(e){}
+    try { pdfDoc.setLanguage(data.lang); } catch(e){}
+    return n;
+  });
+}
+// i testi delle pagine, dalla riga di lux_descrizioni (nella lingua scelta, se no nell'altra)
+function luxPdfdPages(row, lang){
+  var L = LUX_PDFD_L[lang], other = lang === 'it' ? 'en' : 'it', tav = 0;
+  return row.pagine.map(function(pg, i){
+    pg = pg || {};
+    if(!pg.ruolo || pg.ruolo === 'tavola') tav++;
+    var name = pg.ruolo === 'copertina' ? L.cover : pg.ruolo === 'retro' ? L.back : pg.ruolo === 'dediche' ? L.ded : L.tav.replace('{n}', tav || i + 1);
+    var tx = pg.testi || {};
+    return { name: name, text: String(tx[lang] || tx[other] || '').trim(), say: String(pg.scritte || '').trim() };
+  });
+}
+// ---- nella pagina: i file che servono (solo quando servono), le descrizioni del titolo, la scelta, lo scaricamento ----
+var LUX_PDFD_A = null;
+function luxPdfdAssets(){
+  if(LUX_PDFD_A) return LUX_PDFD_A;
+  var v = encodeURIComponent(window.LUX_VERSION || '');
+  var get = function(f){
+    return fetch(f + '?v=' + v).then(function(r){ if(!r.ok) throw new Error(f + ' ' + r.status); return r.arrayBuffer(); }).then(function(b){ return new Uint8Array(b); });
+  };
+  var fk = window.fontkit ? Promise.resolve() : new Promise(function(resolve, reject){
+    var s = document.createElement('script');
+    s.src = 'pdf-fontkit.min.js?v=' + v;
+    s.onload = function(){ resolve(); };
+    s.onerror = function(){ reject(new Error('pdf-fontkit.min.js')); };
+    document.head.appendChild(s);
+  });
+  LUX_PDFD_A = Promise.all([fk, get('pdf-bangers.ttf'), get('pdf-patrick-hand.ttf'), get('pdf-retino.png').catch(function(){ return null; })]).then(function(r){
+    if(!window.fontkit) throw new Error('fontkit');
+    return { fk: window.fontkit, bangers: r[1], hand: r[2], dots: r[3] };
+  });
+  LUX_PDFD_A.catch(function(){ LUX_PDFD_A = null; }); // (la prossima volta si riprova)
+  return LUX_PDFD_A;
+}
+// le descrizioni del titolo: quelle già arrivate per il lettore, se no si chiedono adesso
+function luxPdfdRow(item){
+  var c = LPDF_DESCR[item.id];
+  if(c && c.pagine) return Promise.resolve(c);
+  if(c === false || !SUPABASE_URL) return Promise.resolve(null);
+  var s = getSession();
+  return fetch(SUPABASE_URL + '/rest/v1/lux_descrizioni?catalog_id=eq.' + encodeURIComponent(item.id) + '&select=lingue,pagine', { headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + ((s && s.access_token) || SUPABASE_ANON_KEY) } })
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(rows){ var row = (rows && rows[0]) || null; if(LPDF_DESCR[item.id] == null) LPDF_DESCR[item.id] = row || false; return row; })
+    .catch(function(){ return null; });
+}
+// si offre solo quando ogni pagina del fumetto ha la sua voce (il PDF di «Crea il PDF» ha le stesse pagine, nello stesso ordine)
+function luxPdfdUsable(item, row){
+  if(!row || !Array.isArray(row.pagine) || !row.pagine.length || !item.pages || row.pagine.length !== item.pages.length) return false;
+  return row.pagine.some(function(p){ var tx = (p && p.testi) || {}; return String(tx.it || tx.en || '').trim() || String((p && p.scritte) || '').trim(); });
+}
+// in italiano per chi usa il sito in italiano, in inglese per le altre lingue (se c'è; se no nell'altra)
+function luxPdfdData(item, row){
+  var has = function(l){ return row.pagine.some(function(p){ return String(((p && p.testi) || {})[l] || '').trim(); }); };
+  var lang = currentLang === 'it' ? (has('it') || !has('en') ? 'it' : 'en') : (has('en') || !has('it') ? 'en' : 'it');
+  return { title: item.title || '', lang: lang, pages: luxPdfdPages(row, lang) };
+}
+// «Scarica il PDF»: con le descrizioni si sceglie, senza si scarica come sempre
+function luxPdfdChoose(item, link){
+  if(link.getAttribute('aria-busy') === 'true') return;
+  luxPdfdRow(item).then(function(row){
+    if(luxPdfdUsable(item, row)) luxPdfdSheet(item, row, link);
+    else luxPdfdGo(item, link, null);
+  });
+}
+function luxPdfdGo(item, link, row){
+  var original = link.textContent;
+  link.setAttribute('aria-busy', 'true');
+  link.textContent = row ? t('pdf.preparingDescr') : t('pdf.preparing');
+  downloadSignedPdf(item, row ? { descr: luxPdfdData(item, row) } : null).then(function(){ link.textContent = original; link.removeAttribute('aria-busy'); });
+}
+var LUX_PDFD_ICONS = {
+  pages: '<svg viewBox="0 0 54 40" aria-hidden="true" focusable="false"><rect x="16" y="3" width="23" height="34" rx="1.5" fill="#2a1a2e" stroke="#050203" stroke-width="2"/><circle cx="24" cy="15" r="5" fill="none" stroke="#e3c273" stroke-width="1.6"/><circle cx="31" cy="25" r="6.5" fill="none" stroke="#e3c273" stroke-width="1.6"/></svg>',
+  descr: '<svg viewBox="0 0 54 40" aria-hidden="true" focusable="false"><rect x="3" y="3" width="23" height="34" rx="1.5" fill="#fbf4e2" stroke="#050203" stroke-width="2"/><rect x="7" y="10" width="15" height="12" fill="#fde8a4" stroke="#050203" stroke-width="1.2"/><path d="M9 14h11M9 17.5h8" stroke="#6e1423" stroke-width="1.4" stroke-linecap="round"/><rect x="28" y="3" width="23" height="34" rx="1.5" fill="#2a1a2e" stroke="#050203" stroke-width="2"/><circle cx="36" cy="15" r="5" fill="none" stroke="#e3c273" stroke-width="1.6"/><circle cx="43" cy="25" r="6.5" fill="none" stroke="#e3c273" stroke-width="1.6"/></svg>'
+};
+function luxPdfdSheet(item, row, link){
+  var old = document.getElementById('luxPdfdSheet');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var ov = document.createElement('div');
+  ov.id = 'luxPdfdSheet';
+  ov.className = 'lux-pdfd';
+  if(luxIsRtl()) ov.setAttribute('dir', 'rtl');
+  ov.innerHTML = '<div class="lux-pdfd-card" role="dialog" aria-modal="true" aria-labelledby="luxPdfdH"><h2 id="luxPdfdH">' + escapeHtml(t('pdf.choiceH')) + '</h2>' +
+    '<button type="button" class="lux-pdfd-opt" data-k="pages">' + LUX_PDFD_ICONS.pages + '<b>' + escapeHtml(t('pdf.onlyPages')) + '</b><span>' + escapeHtml(t('pdf.onlyPagesNote')) + '</span></button>' +
+    '<button type="button" class="lux-pdfd-opt is-descr" data-k="descr">' + LUX_PDFD_ICONS.descr + '<b>' + escapeHtml(t('pdf.withDescr')) + '</b><span>' + escapeHtml(t('pdf.withDescrNote')) + '</span></button>' +
+    '<button type="button" class="lux-pdfd-x" data-k="x">' + escapeHtml(t('pdf.choiceCancel')) + '</button></div>';
+  document.body.appendChild(ov);
+  var esc = function(e){
+    if(e.key === 'Escape'){ e.preventDefault(); close(); return; }
+    if(e.key !== 'Tab') return; // (il fuoco resta nella scelta)
+    var f = ov.querySelectorAll('button'), first = f[0], last = f[f.length - 1];
+    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  };
+  var close = function(){
+    document.removeEventListener('keydown', esc, true);
+    if(ov.parentNode) ov.parentNode.removeChild(ov);
+    try { link.focus(); } catch(e){}
+  };
+  document.addEventListener('keydown', esc, true);
+  ov.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('[data-k]') : null;
+    if(!b){ if(e.target === ov) close(); return; }
+    var k = b.getAttribute('data-k');
+    close();
+    if(k === 'pages') luxPdfdGo(item, link, null);
+    else if(k === 'descr') luxPdfdGo(item, link, row);
+  });
+  setTimeout(function(){ var f = ov.querySelector('.lux-pdfd-opt.is-descr'); if(f) f.focus(); }, 30);
+}
+// dentro downloadSignedPdf, dopo la firma sulla copertina: le pagine con le descrizioni (se è stata scelta questa edizione)
+function luxPdfdApply(pdfDoc, opts){
+  if(!opts || !opts.descr) return Promise.resolve();
+  return luxPdfdAssets().then(function(A){ return luxPdfdBuild(PDFLib, A.fk, pdfDoc, opts.descr, A); }, function(){ throw new Error(t('pdf.descrFail')); });
+}
+function luxPdfdFileName(item, opts){
+  var base = (item.title || 'fumetto').replace(/[^a-zA-Z0-9_\-]+/g, '_');
+  return base + (opts && opts.descr ? '_' + (LUX_PDFD_L[opts.descr.lang] || LUX_PDFD_L.en).file : '') + '.pdf';
 }
 
 /* ============ FAVORITES ============ */
@@ -22466,9 +22740,7 @@ function openTitleModal(item){
         pdfLink.textContent = t('pdf.download');
         pdfLink.onclick = function(e){
           e.preventDefault();
-          var original = pdfLink.textContent;
-          pdfLink.textContent = t('pdf.preparing');
-          downloadSignedPdf(item).then(function(){ pdfLink.textContent = original; });
+          luxPdfdChoose(item, pdfLink); // v311: «Solo le tavole» o «Con le descrizioni» (se il fumetto le ha)
         };
       } else {
         pdfLink.textContent = t('pdf.needVerified');
