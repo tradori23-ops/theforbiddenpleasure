@@ -8865,3 +8865,25 @@ body.theme-light .lpdf-entry{background:linear-gradient(135deg,rgba(138,26,44,.0
 }
 @media (prefers-contrast: more){ .lux-dsc-cap::before{display:none;} }
 @media (forced-colors: active){ .lux-dsc-cap,.lux-dsc-say{border-color:CanvasText;} }
+
+/* ============ v311: «QUALE PDF?», A FUMETTO ============
+   Scaricando il PDF di un fumetto con le descrizioni: «Solo le tavole» o «Con le descrizioni» (come un libro). La scelta
+   è un foglio da fumetto (carta, contorno d'inchiostro, ombra piena), uguale nel tema chiaro e nello scuro. */
+.lux-pdfd{position:fixed;inset:0;z-index:420;display:flex;align-items:center;justify-content:center;
+  padding:16px max(16px, env(safe-area-inset-right, 0px)) 16px max(16px, env(safe-area-inset-left, 0px));background:rgba(5,2,3,.62);}
+.lux-pdfd-card{width:min(440px,100%);max-height:calc(100vh - 32px);overflow:auto;padding:20px 18px 14px;background:#fff3d6;color:#1a1011;
+  border:2.5px solid #050203;border-radius:6px;box-shadow:6px 6px 0 #6e1423;animation:lux-rise .22s cubic-bezier(.2,.85,.25,1) both;}
+.lux-pdfd-card h2{margin:0 0 14px;font:400 27px/1.05 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.05em;color:#6e1423;text-shadow:1.5px 1.5px 0 #e3c273;}
+.lux-pdfd-opt{display:grid;grid-template-columns:54px minmax(0,1fr);column-gap:12px;row-gap:2px;align-items:center;width:100%;margin:0 0 11px;padding:11px 12px;
+  text-align:start;background:#fffdf7;color:#1a1011;border:2px solid #050203;border-radius:10px;box-shadow:3px 3px 0 rgba(110,20,35,.92);cursor:pointer;
+  font:inherit;transition:transform .08s ease,box-shadow .08s ease;}
+.lux-pdfd-opt.is-descr{background:#fde8a4;}
+.lux-pdfd-opt svg{grid-row:1 / span 2;width:54px;height:40px;}
+.lux-pdfd-opt b{font:400 20px/1.1 'Bangers','Impact','Arial Black',sans-serif;letter-spacing:.04em;color:#6e1423;}
+.lux-pdfd-opt span{font:400 16.5px/1.3 'Patrick Hand','Comic Sans MS','Comic Neue','Chalkboard SE',system-ui,sans-serif;}
+.lux-pdfd-opt:active{transform:translate(1px,1px);box-shadow:2px 2px 0 rgba(110,20,35,.92);}
+.lux-pdfd-opt:focus-visible,.lux-pdfd-x:focus-visible{outline:3px solid #c9a24d;outline-offset:2px;}
+.lux-pdfd-x{display:block;margin:2px auto 0;padding:8px 14px;background:none;border:0;color:#6e1423;font:600 16px 'Crimson Pro',Georgia,serif;text-decoration:underline;cursor:pointer;}
+[dir="rtl"] .lux-pdfd-card{box-shadow:-6px 6px 0 #6e1423;}
+[dir="rtl"] .lux-pdfd-opt{box-shadow:-3px 3px 0 rgba(110,20,35,.92);}
+@media (prefers-reduced-motion: reduce){ .lux-pdfd-card{animation:none;} .lux-pdfd-opt{transition:none;} }
