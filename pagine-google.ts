@@ -1,4 +1,6 @@
-// Edge Function: pagine-google  (v288, le pagine dei fumetti per Google)
+// Edge Function: pagine-google  (v308, le pagine dei fumetti per Google)
+// v308: per i fumetti creati con «Crea il PDF», anche «Pagina per pagina»: la descrizione di ogni pagina
+//       (tabella lux_descrizioni, file pdf_v308.sql), in italiano sulla pagina italiana e in inglese sulle altre.
 // La chiama il sito, solo per chi amministra (Amministra › Statistiche › «Pagine per Google», e da sola dopo
 // che salvi un fumetto o un capitolo). Crea nel repository GitHub, in un solo salvataggio:
 //   - una pagina vera per ogni fumetto: fumetti/<nome>/ in italiano e fumetti/<lingua>/<nome>/ nelle altre
@@ -15,13 +17,14 @@
 // Variabili d'ambiente (Supabase → Edge Functions → Secrets):
 // - GITHUB_TOKEN   la stessa delle altre anteprime (generate-preview-page, generate-blog-preview)
 // SUPABASE_URL e SUPABASE_ANON_KEY le mette Supabase da solo.
-// «Verify JWT» (verifica JWT): spento, come per radio-now (il controllo lo fa la funzione).
+// «Verify JWT» (verifica JWT): acceso, com'è su Supabase (il sito la chiama con l'accesso di chi amministra;
+// il controllo di chi amministra lo fa comunque la funzione).
 
 const SITE_URL = 'https://noxmorningstar.com';
 const GITHUB_OWNER = 'tradori23-ops';
 const GITHUB_REPO = 'theforbiddenpleasure';
 const GITHUB_API = 'https://api.github.com';
-const VERSION = 288;
+const VERSION = 308;
 const BRAND = 'LUX COMICS & MEDUSA COMICS';
 
 const CORS: Record<string, string> = {
@@ -208,11 +211,15 @@ export async function handle(req: Request): Promise<Response> {
       const j = await r.json().catch(() => []);
       return Array.isArray(j) ? j : [];
     };
-    const [catalog, chars, posts] = await Promise.all([
+    const [catalog, chars, posts, descr] = await Promise.all([
       getJson('catalog?select=*&order=date.desc', true),
       getJson('characters?select=*&order=sort_order.asc', false),
       getJson('blog_posts?published=eq.true&select=id,published_at&order=published_at.desc&limit=2000', false),
+      getJson('lux_descrizioni?select=catalog_id,lingue,pagine', false), // v308 (senza il file SQL: nessuna)
     ]);
+    const dmap = new Map<string, Any>();
+    descr.forEach((d: Any) => { if (d && d.catalog_id) dmap.set(String(d.catalog_id), d); });
+    catalog.forEach((x: Any) => { const d = x && dmap.get(String(x.id)); if (d) x._descr = d; });
 
     const ctx = buildContext(chars);
     const works = groupWorks(catalog, ctx, Date.now());
@@ -225,6 +232,48 @@ export async function handle(req: Request): Promise<Response> {
     console.error(e);
     return json({ error: String((e as Error).message || e) }, 500);
   }
+}
+
+// v308: «Pagina per pagina» nelle 14 lingue
+const PAGES_T: Record<string, { h: string; note: string; cover: string; back: string; ded: string; page: string }> = {
+  it: { h: 'Pagina per pagina', note: 'Cosa succede in ogni pagina, descritto per chi non può vederla.', cover: 'Copertina', back: 'Copertina finale', ded: 'Conclusioni o dediche', page: 'Pagina {n}' },
+  en: { h: 'Page by page', note: 'What happens on each page, described for readers who cannot see it.', cover: 'Cover', back: 'Back cover', ded: 'Closing page or dedications', page: 'Page {n}' },
+  es: { h: 'Página a página', note: 'Lo que pasa en cada página, descrito para quien no puede verla.', cover: 'Portada', back: 'Contraportada', ded: 'Cierre o dedicatorias', page: 'Página {n}' },
+  fr: { h: 'Page par page', note: 'Ce qui se passe à chaque page, décrit pour qui ne peut pas la voir.', cover: 'Couverture', back: 'Quatrième de couverture', ded: 'Conclusion ou dédicaces', page: 'Page {n}' },
+  de: { h: 'Seite für Seite', note: 'Was auf jeder Seite passiert, beschrieben für alle, die sie nicht sehen können.', cover: 'Cover', back: 'Rückseite', ded: 'Schluss oder Widmungen', page: 'Seite {n}' },
+  pt: { h: 'Página por página', note: 'O que acontece em cada página, descrito para quem não pode vê-la.', cover: 'Capa', back: 'Contracapa', ded: 'Encerramento ou dedicatórias', page: 'Página {n}' },
+  ro: { h: 'Pagină cu pagină', note: 'Ce se întâmplă pe fiecare pagină, descris pentru cine nu o poate vedea.', cover: 'Copertă', back: 'Coperta a patra', ded: 'Încheiere sau dedicații', page: 'Pagina {n}' },
+  ru: { h: 'Страница за страницей', note: 'Что происходит на каждой странице — описание для тех, кто не может её видеть.', cover: 'Обложка', back: 'Задняя обложка', ded: 'Заключение или посвящения', page: 'Страница {n}' },
+  zh: { h: '逐页内容', note: '每一页发生了什么，为无法看到画面的读者而写。', cover: '封面', back: '封底', ded: '结语或献词', page: '第 {n} 页' },
+  ja: { h: '1ページずつ', note: '各ページで起きていることを、見ることのできない読者のために説明しています。', cover: '表紙', back: '裏表紙', ded: 'あとがき・献辞', page: '{n}ページ' },
+  hi: { h: 'पेज दर पेज', note: 'हर पेज पर क्या होता है, उन पाठकों के लिए लिखा गया जो उसे देख नहीं सकते।', cover: 'आवरण', back: 'पिछला आवरण', ded: 'समापन या समर्पण', page: 'पेज {n}' },
+  bn: { h: 'পাতায় পাতায়', note: 'প্রতিটি পাতায় কী ঘটে, যাঁরা দেখতে পান না তাঁদের জন্য বর্ণনা।', cover: 'প্রচ্ছদ', back: 'পেছনের প্রচ্ছদ', ded: 'সমাপ্তি বা উৎসর্গ', page: 'পাতা {n}' },
+  ar: { h: 'صفحة بصفحة', note: 'ما يحدث في كل صفحة، موصوفًا لمن لا يستطيع رؤيتها.', cover: 'الغلاف', back: 'الغلاف الخلفي', ded: 'خاتمة أو إهداءات', page: 'الصفحة {n}' },
+  pnb: { h: 'صفحہ صفحہ', note: 'ہر صفحے تے کی ہوندا اے، اوہناں لئی لکھیا جیہڑے ویکھ نہیں سکدے۔', cover: 'سرورق', back: 'پچھلا سرورق', ded: 'اخیر یا انتساب', page: 'صفحہ {n}' },
+};
+// la descrizione di una pagina nella lingua della pagina per Google (o in inglese, o nella lingua in cui è stata scritta)
+function descrText(pg: Any, lang: string, row: Any): string {
+  const t = (pg && pg.testi) || {};
+  return String(t[lang] || t.en || t[((row && row.lingue) || [])[0]] || '').trim();
+}
+function pagesHtml(w: Work, lang: string): string {
+  const P = PAGES_T[lang] || PAGES_T.en;
+  const withD = w.chapters.filter((x: Any) => x._descr && Array.isArray(x._descr.pagine) && x._descr.pagine.length);
+  if (!withD.length) return '';
+  const one = (x: Any) => {
+    let tav = 0;
+    const li = x._descr.pagine.map((pg: Any) => {
+      const txt = descrText(pg, lang, x._descr);
+      if (!txt) return '';
+      const r = String((pg && pg.ruolo) || 'tavola');
+      const name = r === 'copertina' ? P.cover : r === 'retro' ? P.back : r === 'dediche' ? P.ded : fill(P.page, { n: fmtNum(++tav, lang) });
+      return `<li><b>${esc(name)}</b> <span dir="auto">${esc(txt)}</span></li>`;
+    }).join('');
+    return li ? `<ol class="pp">${li}</ol>` : '';
+  };
+  const body = withD.length === 1 && !w.series ? one(withD[0])
+    : withD.map((x: Any) => `<details><summary>${esc(chapterLabel(lang, x, w.chapters.indexOf(x)))} · <span dir="auto">${esc(x.title)}</span></summary>${one(x)}</details>`).join('');
+  return body ? `<section class="pages"><h2>${esc(P.h)}</h2><p class="note">${esc(P.note)}</p>${body}</section>` : '';
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -434,6 +483,8 @@ h2{margin:34px 0 12px;font:700 22px/1.25 'Cinzel',Georgia,'Noto Serif',serif;let
 .btn:hover{border-color:var(--gold2)}
 .story p{margin:0 0 12px;max-width:68ch}
 .note{color:var(--dim);font-style:italic;font-size:16px}
+.pp{margin:0;padding:0 0 0 1.4em;max-width:72ch}.pp li{margin:0 0 10px;line-height:1.55}.pp b{color:var(--gold2);font-weight:700}
+.pages details{border-top:1px solid var(--line);padding:10px 0}.pages summary{cursor:pointer;font-weight:600;color:var(--gold2)}.pages details .pp{margin-top:10px}
 .chs{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .chs li{border-bottom:1px solid var(--line)}
 .chs a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;padding:12px 4px;color:var(--ink);text-decoration:none}
@@ -552,6 +603,7 @@ export function workPage(w: Work, lang: string, ctx: Ctx, all: Work[]): string {
   const ld: unknown[] = [{
     '@context': 'https://schema.org', '@type': w.series ? 'ComicSeries' : 'ComicIssue', name: w.title, url: self, image,
     description: story ? cut(story, 600) : desc, inLanguage: 'en', genre: w.genres.length ? w.genres : undefined,
+    accessibilityFeature: w.chapters.some((x: Any) => x._descr) ? ['alternativeText', 'longDescription'] : undefined,
     datePublished: dayOf(first.date) || undefined, character: name ? { '@type': 'Person', name } : undefined,
     publisher: { '@type': 'Organization', name: BRAND, url: SITE_URL + '/' },
     hasPart: w.series ? w.chapters.map((x: Any, i: number) => ({ '@type': 'ComicIssue', name: String(x.title), issueNumber: String(x.chapter_number ?? i + 1), datePublished: dayOf(x.date) || undefined, url: readUrl(x.id) })) : undefined,
@@ -584,6 +636,7 @@ ${sale || donor ? `<ul class="badges">${sale ? `<li>${esc(t.sale)}</li>` : ''}${
 </div>
 </article>
 <section class="story"><h2>${esc(t.story)}</h2>${paras(story) || `<p>${esc(desc)}</p>`}<p class="note">${esc(t.english)}</p></section>
+${pagesHtml(w, lang)}
 ${w.series || w.chapters.length > 1 ? `<section><h2>${esc(t.chapters)}</h2><ol class="chs">${chs}</ol></section>` : ''}
 ${others.length ? `<section><h2>${esc(fill(t.more, { name }))}</h2><ul class="grid">${others.map((o) => cardHtml(o, lang, ctx)).join('')}</ul></section>` : ''}
 </main>
