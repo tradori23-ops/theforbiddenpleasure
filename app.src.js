@@ -1567,6 +1567,21 @@ Object.assign(STR.hi, {"cpdf.nav": "PDF बनाएँ", "cpdf.open": "PDF ब�
 Object.assign(STR.bn, {"cpdf.nav": "PDF তৈরি করুন", "cpdf.open": "PDF তৈরি করুন", "cpdf.cardLead": "আপনার ছবি থেকে প্রকাশিত কমিক: Claude প্রতিটি পাতার বর্ণনা দেয়, তারপর PDF নিজে থেকেই তৈরি ও প্রকাশিত হয়।", "cpdf.descrField": "পাতার বর্ণনা", "cpdf.descrFieldBtn": "বর্ণনা ঠিক করুন", "notif.pdfPermesso": "আপনাকে «PDF তৈরি করুন» ব্যবহারের অনুমতি দিয়েছে", "reader.lettering": "সংলাপ: {t}", "cpdf.altCover": "প্রচ্ছদ", "cpdf.altBack": "পেছনের প্রচ্ছদ", "cpdf.altDed": "সমাপ্তি বা উৎসর্গ"});
 Object.assign(STR.ar, {"cpdf.nav": "إنشاء ملف PDF", "cpdf.open": "إنشاء ملف PDF", "cpdf.cardLead": "من صورك إلى قصة مصوّرة منشورة: يصف Claude كل صفحة، ثم يُنشأ ملف PDF ويُنشر تلقائيًا.", "cpdf.descrField": "أوصاف الصفحات", "cpdf.descrFieldBtn": "تصحيح الأوصاف", "notif.pdfPermesso": "منحك إذنًا باستخدام «إنشاء ملف PDF»", "reader.lettering": "في الفقاعات: {t}", "cpdf.altCover": "الغلاف", "cpdf.altBack": "الغلاف الخلفي", "cpdf.altDed": "خاتمة أو إهداءات"});
 Object.assign(STR.pnb, {"cpdf.nav": "PDF بناؤ", "cpdf.open": "PDF بناؤ", "cpdf.cardLead": "تہاڈیاں تصویراں توں چھپی ہوئی کامک تک: Claude ہر صفحے دا ویروا لکھدا اے، فیر PDF آپے بن کے چھپ جاندی اے۔", "cpdf.descrField": "صفحیاں دے ویروے", "cpdf.descrFieldBtn": "ویروے ٹھیک کرو", "notif.pdfPermesso": "نے تہانوں «PDF بناؤ» ورتن دی اجازت دتی", "reader.lettering": "گلاں: {t}", "cpdf.altCover": "سرورق", "cpdf.altBack": "پچھلا سرورق", "cpdf.altDed": "اخیر یا انتساب"});
+// v310: «Descrizioni» nel lettore
+Object.assign(STR.it, {"reader.descr": "Descrizioni", "reader.descrTip": "Mostra la descrizione accanto a ogni pagina"});
+Object.assign(STR.en, {"reader.descr": "Descriptions", "reader.descrTip": "Show the description next to each page"});
+Object.assign(STR.es, {"reader.descr": "Descripciones", "reader.descrTip": "Muestra la descripción junto a cada página"});
+Object.assign(STR.fr, {"reader.descr": "Descriptions", "reader.descrTip": "Affiche la description à côté de chaque planche"});
+Object.assign(STR.de, {"reader.descr": "Beschreibungen", "reader.descrTip": "Zeigt die Beschreibung neben jeder Seite"});
+Object.assign(STR.pt, {"reader.descr": "Descrições", "reader.descrTip": "Mostra a descrição ao lado de cada página"});
+Object.assign(STR.ru, {"reader.descr": "Описания", "reader.descrTip": "Показывать описание рядом с каждой страницей"});
+Object.assign(STR.zh, {"reader.descr": "描述", "reader.descrTip": "在每一页旁边显示描述"});
+Object.assign(STR.ja, {"reader.descr": "説明", "reader.descrTip": "各ページの横に説明を表示します"});
+Object.assign(STR.hi, {"reader.descr": "विवरण", "reader.descrTip": "हर पेज के बगल में उसका विवरण दिखाएँ"});
+Object.assign(STR.bn, {"reader.descr": "বর্ণনা", "reader.descrTip": "প্রতিটি পৃষ্ঠার পাশে তার বর্ণনা দেখান"});
+Object.assign(STR.ar, {"reader.descr": "الأوصاف", "reader.descrTip": "اعرض الوصف بجانب كل صفحة"});
+Object.assign(STR.pnb, {"reader.descr": "ویروے", "reader.descrTip": "ہر صفحے دے نال اوہدا ویروا وکھاؤ"});
+Object.assign(STR.ro, {"reader.descr": "Descrieri", "reader.descrTip": "Arată descrierea lângă fiecare planșă"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -15755,7 +15770,7 @@ function luxDescLoad(item){
   LPDF_DESCR[item.id] = null;
   fetch(SUPABASE_URL + '/rest/v1/lux_descrizioni?catalog_id=eq.' + encodeURIComponent(item.id) + '&select=lingue,pagine', { headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + ((getSession() && getSession().access_token) || SUPABASE_ANON_KEY) } })
     .then(function(r){ return r.ok ? r.json() : []; })
-    .then(function(rows){ LPDF_DESCR[item.id] = rows && rows[0] ? rows[0] : false; luxDescApply(); })
+    .then(function(rows){ LPDF_DESCR[item.id] = rows && rows[0] ? rows[0] : false; luxDescApply(); luxDscLoaded(item); })
     .catch(function(){ LPDF_DESCR[item.id] = false; });
 }
 function luxDescAlt(idx){
@@ -15765,6 +15780,7 @@ function luxDescAlt(idx){
   var tav = 0;
   for(var i = 0; i <= idx; i++) if((row.pagine[i] || {}).ruolo === 'tavola') tav++;
   var name = pg.ruolo === 'copertina' ? lpT('cpdf.altCover') : pg.ruolo === 'dediche' ? lpT('cpdf.altDed') : pg.ruolo === 'retro' ? lpT('cpdf.altBack') : t('reader.pageN').replace('{n}', tav || idx + 1);
+  if(luxDscActive()) return name; // v310: la descrizione si legge nel riquadro accanto
   var say = pg.scritte ? ' ' + lpT('reader.lettering', { t: String(pg.scritte).replace(/\n+/g, ' / ') }) : '';
   return (name + ': ' + txt + say).slice(0, 2400);
 }
@@ -15772,6 +15788,121 @@ function luxDescApply(){
   if(!readerItem || !LPDF_DESCR[readerItem.id]) return;
   ['pageReaderImg', 'pageReaderImg2'].forEach(function(id){ var im = document.getElementById(id); if(im && im.dataset.pageIdx != null && im.dataset.pageIdx !== '') im.alt = luxDescAlt(+im.dataset.pageIdx); });
   Array.prototype.forEach.call(document.querySelectorAll('#pageReaderScroll img'), function(im){ if(im.dataset.pageIdx != null) im.alt = luxDescAlt(+im.dataset.pageIdx); });
+}
+
+/* ============ v310: LE DESCRIZIONI ACCANTO ALLE PAGINE, A FUMETTO ============
+   Nel lettore, per i titoli che hanno le descrizioni («Crea il PDF»), il pulsante «Descrizioni»: le pagine una sotto
+   l'altra e, accanto a ognuna, un riquadro da fumetto con la descrizione (nella lingua del sito se c'è, se no in
+   inglese) e, in una nuvoletta, il testo dei fumetti. Si legge a scorrimento; «Tavole» lo spegne. La scelta resta su
+   questo telefono o computer (lux_reader_prefs.descr). Con il riquadro accanto, l'immagine dice ai lettori di schermo
+   solo il nome della pagina: la descrizione si sente una volta sola, dal riquadro. */
+function luxDscRow(item){
+  var r = item && LPDF_DESCR[item.id];
+  return r && Array.isArray(r.pagine) && r.pagine.length ? r : null;
+}
+function luxDscPage(row, idx){
+  var pg = (row && row.pagine[idx]) || {}, tx = pg.testi || {};
+  var l = String(tx[currentLang] || '').trim() ? currentLang : String(tx.en || '').trim() ? 'en' : (((row && row.lingue) || [])[0] || 'en');
+  return { t: String(tx[l] || '').trim(), lang: l, say: String(pg.scritte || '').trim() };
+}
+function luxDscHas(item){
+  var row = luxDscRow(item);
+  if(!row) return false;
+  for(var i = 0; i < row.pagine.length; i++){ var p = luxDscPage(row, i); if(p.t || p.say) return true; }
+  return false;
+}
+function luxDscActive(){
+  return !!(typeof readerPrefs === 'object' && readerPrefs && readerPrefs.descr && readerItem && luxDscHas(readerItem));
+}
+function luxDscName(row, idx){
+  var pg = row.pagine[idx] || {}, tav = 0;
+  for(var i = 0; i <= idx; i++) if((row.pagine[i] || {}).ruolo === 'tavola') tav++;
+  return pg.ruolo === 'copertina' ? lpT('cpdf.altCover') : pg.ruolo === 'dediche' ? lpT('cpdf.altDed') : pg.ruolo === 'retro' ? lpT('cpdf.altBack')
+    : t('reader.pageN').replace('{n}', tav || idx + 1);
+}
+// «Nei fumetti» (la stessa voce di «Nei fumetti: {t}», senza i due punti), in tutte le lingue
+function luxDscSayLabel(){ return String(lpT('reader.lettering', { t: '' })).replace(/\{t\}/g, '').replace(/^[\s:：،\-]+|[\s:：،\-]+$/g, ''); }
+// una pagina del lettore a scorrimento: da sola, o (con le descrizioni accese) nella sua riga con il riquadro
+function luxDscWrap(img, idx){
+  if(!luxDscActive()) return img;
+  var row = luxDscRow(readerItem), p = luxDscPage(row, idx);
+  var el = document.createElement('div');
+  el.className = 'lux-dsc-row';
+  if(luxIsRtl()) el.setAttribute('dir', 'rtl'); // (arabo e panjabi: la pagina a destra, il riquadro a sinistra)
+  var pic = document.createElement('div');
+  pic.className = 'lux-dsc-pic';
+  pic.appendChild(img);
+  el.appendChild(pic);
+  if(!p.t && !p.say){ el.classList.add('is-bare'); return el; }
+  var cap = document.createElement('div');
+  cap.className = 'lux-dsc-cap';
+  var h = document.createElement('div');
+  h.className = 'lux-dsc-h';
+  h.textContent = luxDscName(row, idx);
+  cap.appendChild(h);
+  if(p.t){
+    var tx = document.createElement('p');
+    tx.className = 'lux-dsc-t';
+    tx.lang = p.lang;
+    tx.dir = 'auto';
+    tx.textContent = p.t;
+    cap.appendChild(tx);
+  }
+  if(p.say){
+    var b = document.createElement('div');
+    b.className = 'lux-dsc-say';
+    var lb = document.createElement('span');
+    lb.className = 'lux-dsc-say-l';
+    lb.textContent = luxDscSayLabel();
+    var q = document.createElement('span');
+    q.className = 'lux-dsc-say-t';
+    q.dir = 'auto';
+    q.textContent = p.say;
+    b.appendChild(lb);
+    b.appendChild(q);
+    cap.appendChild(b);
+  }
+  el.appendChild(cap);
+  return el;
+}
+// il pulsante «Descrizioni» nella barra del lettore: c'è solo per i titoli con le descrizioni
+var LUX_DSC_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v10.5h-9.5L6 19.5v-4H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7.5 9h9M7.5 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+function luxDscCtl(ctl){
+  if(!ctl || document.getElementById('readerDescr')) return;
+  var g = document.createElement('span');
+  g.className = 'reader-ctl-grp reader-grp-dsc hidden';
+  g.innerHTML = '<button type="button" id="readerDescr" aria-pressed="false">' + LUX_DSC_ICON + '<span></span></button>';
+  var flow = ctl.querySelector('.reader-grp-flow');
+  ctl.insertBefore(g, flow ? flow.nextSibling : ctl.firstChild);
+  g.querySelector('button').addEventListener('click', function(){
+    readerPrefs.descr = !luxDscActive();
+    saveReaderPrefs();
+    applyReaderPrefs();
+    renderReaderFlow();
+    if(!readerScrollOn()) showReaderPage(readerIndex - (readerIndex % readerStep()));
+  });
+  luxDscSync();
+}
+function luxDscSync(){
+  var on = luxDscActive(), rd = document.getElementById('pageReader'), b = document.getElementById('readerDescr');
+  if(rd) rd.classList.toggle('dsc-on', on);
+  if(!b) return;
+  b.parentNode.classList.toggle('hidden', !(readerItem && luxDscHas(readerItem)));
+  b.classList.toggle('on', on);
+  b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  b.lastChild.textContent = t('reader.descr');
+  b.title = t('reader.descrTip');
+}
+// arrivate le descrizioni del titolo aperto: il pulsante e, se sono accese, le pagine con i riquadri
+function luxDscLoaded(item){
+  if(!item || !readerItem || readerItem.id !== item.id) return;
+  var box = document.getElementById('pageReaderScroll');
+  var drawn = !!(box && box.classList.contains('lux-dsc'));
+  luxDscSync();
+  if(luxDscActive() === drawn) return;
+  applyReaderPrefs();
+  renderReaderFlow();
+  if(!readerScrollOn()) showReaderPage(readerIndex - (readerIndex % readerStep()));
 }
 
 /* ============ FAVORITES ============ */
@@ -35229,7 +35360,7 @@ function renderReaderFlow(){
   if(readerLazyObserver){ readerLazyObserver.disconnect(); readerLazyObserver = null; }
   if(luxReadEndObs){ luxReadEndObs.disconnect(); luxReadEndObs = null; } // v250
   var box = document.getElementById('pageReaderScroll');
-  if(!readerScrollOn()){ if(box) box.innerHTML = ''; return; }
+  if(!readerScrollOn()){ if(box){ box.innerHTML = ''; box.classList.remove('lux-dsc'); } return; } // v310
   if(!box){
     box = document.createElement('div');
     box.id = 'pageReaderScroll';
@@ -35239,6 +35370,7 @@ function renderReaderFlow(){
   }
   box.innerHTML = '';
   box.style.removeProperty('--page-ratio');
+  box.classList.toggle('lux-dsc', luxDscActive()); // v310
   readerPages.forEach(function(url, idx){
     var img = document.createElement('img');
     img.className = 'page-reader-strip';
@@ -35258,7 +35390,7 @@ function renderReaderFlow(){
     });
     // v246: per chi è dentro arriva direttamente la pagina pulita, quando ci si avvicina (non anche quella filigranata)
     if(!(isSignedIn() && readerItem && readerItem.pages_clean && readerItem.pages_clean[idx])) img.src = url;
-    box.appendChild(img);
+    box.appendChild(luxDscWrap(img, idx)); // v310: con le descrizioni accese, nella sua riga con il riquadro
   });
   var imgs = box.querySelectorAll('img');
   if('IntersectionObserver' in window){
@@ -35310,6 +35442,7 @@ function renderReaderFlow(){
   readerFlowSettling = true;
   if(readerIndex > 0 && imgs[readerIndex]){
     var target = imgs[readerIndex];
+    target = (target.closest && target.closest('.lux-dsc-row')) || target; // v310: la riga, non la pagina che resta in vista
     setTimeout(function(){ target.scrollIntoView({ block: 'start' }); }, 80);
   }
   setTimeout(function(){ readerFlowSettling = false; }, 700);
@@ -35573,6 +35706,7 @@ function saveReaderPrefs(){ try { localStorage.setItem('lux_reader_prefs', JSON.
 var LUX_WIDE_READER_MQ = '(min-width: 1024px) and (hover: hover) and (pointer: fine)';
 function luxWideReader(){ return !!(window.matchMedia && window.matchMedia(LUX_WIDE_READER_MQ).matches); }
 function readerScrollOn(){
+  if(luxDscActive()) return true; // v310: con le descrizioni si legge a scorrimento
   if(typeof readerPrefs.scroll === 'boolean') return readerPrefs.scroll;
   return !!(window.matchMedia && window.matchMedia('(max-width: 640px), (hover: none) and (pointer: coarse)').matches); // telefoni e tablet: a scorrimento
 }
@@ -35606,6 +35740,7 @@ function applyReaderPrefs(){
   var img1 = document.getElementById('pageReaderImg'), img2 = document.getElementById('pageReaderImg2');
   if(img1) img1.style.width = pct;
   if(img2) img2.style.width = pct;
+  luxDscSync(); // v310
 }
 function initReaderControls(){
   var ctl = document.getElementById('readerCtl');
@@ -35625,13 +35760,14 @@ function initReaderControls(){
     if(zb && zb.parentNode) zb.parentNode.classList.add('reader-grp-zoom');
     document.getElementById('readerFlowPages').addEventListener('click', function(){
       if(!readerScrollOn()) return;
-      readerPrefs.scroll = false; saveReaderPrefs(); applyReaderPrefs(); renderReaderFlow(); showReaderPage(readerIndex - (readerIndex % readerStep()));
+      readerPrefs.descr = false; /* v310: «Tavole» spegne le descrizioni */ readerPrefs.scroll = false; saveReaderPrefs(); applyReaderPrefs(); renderReaderFlow(); showReaderPage(readerIndex - (readerIndex % readerStep()));
     });
     document.getElementById('readerFlowScroll').addEventListener('click', function(){
       if(readerScrollOn()) return;
       readerPrefs.scroll = true; saveReaderPrefs(); applyReaderPrefs(); renderReaderFlow();
     });
   }
+  luxDscCtl(ctl); // v310: «Descrizioni»
   var single = document.getElementById('readerModeSingle'), double = document.getElementById('readerModeDouble');
   if(single) single.addEventListener('click', function(){ readerPrefs.double = false; saveReaderPrefs(); applyReaderPrefs(); showReaderPage(readerIndex); });
   if(double) double.addEventListener('click', function(){ readerPrefs.double = true; saveReaderPrefs(); applyReaderPrefs(); showReaderPage(readerIndex - (readerIndex % 2)); });
