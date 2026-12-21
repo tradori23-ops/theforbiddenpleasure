@@ -72,6 +72,11 @@
         <p class="form-note" id="collabSessionExtensionStatus"></p>
       </div>
 
+      <div class="lpdf-entry" id="lpdfCard" hidden>
+        <div class="lpdf-entry-t"><b data-i18n="cpdf.nav">Crea il PDF</b><span data-i18n="cpdf.cardLead">Dalle tue immagini a un fumetto pubblicato: Claude descrive ogni pagina, il PDF si crea e si pubblica da solo.</span></div>
+        <div class="lpdf-entry-a"><button type="button" class="btn btn-primary" id="btnLpdfOpen" data-i18n="cpdf.open">Crea il PDF</button><button type="button" class="btn btn-ghost btn-sm" id="btnLpdfWho" hidden>Chi può usarla</button></div>
+      </div>
+
       <div class="admin-shell">
       <div class="admin-tabs" id="adminTabs">
         <button class="admin-tab active" data-tab="catalog" data-i18n="admin.tab.catalog">Catalogo</button>
@@ -232,6 +237,11 @@
             <label for="fPdf" data-i18n="pdf.label">Oppure carica il fumetto come PDF (A4) invece delle pagine singole</label>
             <input type="file" id="fPdf" accept="application/pdf">
             <div class="form-note hidden" id="pdfSelectedNote"></div>
+          </div>
+          <div class="field hidden" style="grid-column:1/-1" id="lpdfDescrField">
+            <label data-i18n="cpdf.descrField">Descrizioni delle pagine</label>
+            <div class="form-note" id="lpdfDescrCount"></div>
+            <button type="button" class="btn btn-ghost btn-sm" id="btnLpdfDescr" data-i18n="cpdf.descrFieldBtn">Correggi le descrizioni</button>
           </div>
           <div class="field" style="grid-column:1/-1" id="musicFieldWrap">
             <label>🎵 Musica del capitolo (canzoni Suno, disponibile dopo il primo salvataggio)</label>

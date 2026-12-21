@@ -1552,6 +1552,21 @@ Object.assign(STR.pnb, {"radio.connectingSlow": "نیٹ ورک ہولی اے: ج
 Object.assign(STR.ro, {"radio.connectingSlow": "Rețea lentă: mă conectez…", "radio.offline": "Fără rețea: pornește din nou imediat ce revine", "radio.qLight": "Versiune ușoară · {kbps} kbps", "radio.qLighter": "Rețeaua e lentă: trec la versiunea ușoară a acestui post.", "radio.qNoLight": "Acest post nu are o versiune mai ușoară: cu rețeaua asta se poate opri din când în când."});
 // v306: il pannello dell'ingresso (chi amministra)
 Object.assign(STR.it, {"ing.btn": "L'ingresso del sito", "ing.who": "Solo per chi amministra", "ing.title": "L'ingresso del sito", "ing.lead": "Quello che scegli qui lo vede chiunque arrivi al portone. Con «Automatico» il castello segue da solo il calendario, il tempo vero e l'ora di chi visita.", "ing.close": "Chiudi", "ing.g.tema": "Tema", "ing.g.meteo": "Meteo", "ing.g.stagione": "Stagione", "ing.g.ora": "Ora del giorno", "ing.tema.auto": "Automatico", "ing.tema.nessuno": "Nessuno", "ing.tema.natale": "Natale", "ing.tema.capodanno": "Capodanno", "ing.tema.befana": "Befana", "ing.tema.sanvalentino": "San Valentino", "ing.tema.carnevale": "Carnevale", "ing.tema.pasqua": "Pasqua", "ing.tema.halloween": "Halloween", "ing.meteo.auto": "Automatico", "ing.meteo.sereno": "Sereno", "ing.meteo.nuvole": "Nuvole", "ing.meteo.pioggia": "Pioggia", "ing.meteo.temporale": "Temporale", "ing.meteo.neve": "Neve", "ing.meteo.vento": "Vento", "ing.meteo.nebbia": "Nebbia", "ing.stagione.auto": "Automatica", "ing.stagione.primavera": "Primavera", "ing.stagione.estate": "Estate", "ing.stagione.autunno": "Autunno", "ing.stagione.inverno": "Inverno", "ing.ora.auto": "Automatica", "ing.ora.alba": "Alba", "ing.ora.giorno": "Giorno", "ing.ora.tramonto": "Tramonto", "ing.ora.notte": "Notte", "ing.autoNow": "Adesso «Automatico» vuol dire: {x}.", "ing.save": "Salva per chi visita", "ing.cancel": "Annulla", "ing.saved": "Salvato: da adesso chiunque arrivi vede questo ingresso.", "ing.err": "Non si è salvato: riprova tra poco.", "ing.nosql": "Manca la tabella su Supabase: prima va eseguito il file ingresso_v306.sql."});
+// v308: «Crea il PDF» (Amministra), e le descrizioni delle pagine nel lettore
+Object.assign(STR.it, {"cpdf.nav": "Crea il PDF", "cpdf.open": "Crea il PDF", "cpdf.cardLead": "Dalle tue immagini a un fumetto pubblicato: Claude descrive ogni pagina, il PDF si crea e si pubblica da solo.", "cpdf.descrField": "Descrizioni delle pagine", "cpdf.descrFieldBtn": "Correggi le descrizioni", "cpdf.descrFieldNote": "Creato con «Crea il PDF»: ognuna delle {n} pagine ha la sua descrizione. Se correggi, vale nel lettore, per Google e nel PDF.", "notif.pdfPermesso": "ti ha dato il permesso di usare «Crea il PDF»", "reader.lettering": "Nei fumetti: {t}", "cpdf.altCover": "Copertina", "cpdf.altBack": "Copertina finale", "cpdf.altDed": "Conclusioni o dediche", "cpdf.title": "Crea il PDF", "cpdf.crumb": "Amministra › Crea il PDF", "cpdf.badgeAdmin": "Solo per te e per chi scegli", "cpdf.badgeAdminShort": "Solo tu", "cpdf.badgeCollab": "Con il permesso di chi amministra", "cpdf.close": "Chiudi «Crea il PDF»", "cpdf.steps": "I passi", "cpdf.s1": "Le immagini", "cpdf.s2": "Le descrizioni", "cpdf.s3": "Il PDF", "cpdf.s4": "Pubblicato", "cpdf.stepOf": "Passo {n} di 4 · {name}", "cpdf.lead1": "Metti le immagini nell'ordine del fumetto: la copertina, le tavole, la pagina di conclusione o di dediche e la copertina finale. Poi le descrive una per una, crea il PDF e lo pubblica da solo.", "cpdf.pageN": "pagina {n}", "cpdf.pagesRange": "pagine {a}–{b}", "cpdf.optional": "pagina {n} · facoltativa", "cpdf.last": "pagina {n} · l'ultima", "cpdf.cover": "Copertina iniziale", "cpdf.tav": "Le tavole", "cpdf.tavN": "Tavola {n}", "cpdf.ded": "Conclusioni o dediche", "cpdf.back": "Copertina finale", "cpdf.pick": "Scegli l'immagine", "cpdf.pickHint": "JPEG, PNG o WebP", "cpdf.change": "Cambia", "cpdf.remove": "Togli", "cpdf.addTav": "Aggiungi tavole", "cpdf.sortName": "In ordine di nome", "cpdf.noTav": "Nessuna tavola ancora: aggiungile tutte insieme, anche trascinandole qui.", "cpdf.moveBack": "Sposta prima", "cpdf.moveFwd": "Sposta dopo", "cpdf.tapHint": "Tocca una tavola per spostarla o toglierla. Sul computer puoi anche trascinarla dove vuoi.", "cpdf.willHave": "Il PDF avrà", "cpdf.nPages": "{n} pagine", "cpdf.oneTav": "1 tavola", "cpdf.nTav": "{n} tavole", "cpdf.p1": "p. {n}", "cpdf.pRange": "p. {a}–{b}", "cpdf.weight": "Peso stimato: circa {mb} MB. Ogni pagina prende la misura della sua immagine: niente tagli.", "cpdf.missing": "Manca: {list}.", "cpdf.missCover": "la copertina iniziale", "cpdf.missTav": "almeno una tavola", "cpdf.missBack": "la copertina finale", "cpdf.toDescr": "Avanti: le descrizioni", "cpdf.next": "Avanti", "cpdf.saveLater": "Salva per dopo", "cpdf.saved": "Bozza salvata: la ritrovi qui quando torni.", "cpdf.noDraft": "Su questo dispositivo la bozza non si può salvare: finisci adesso, oppure tieni aperta la pagina.", "cpdf.resumed": "Ripreso dalla bozza del {when}.", "cpdf.restart": "Ricomincia da capo", "cpdf.restartAsk": "Ricominciare da capo? Le immagini e le descrizioni di questa bozza si cancellano.", "cpdf.restartYes": "Sì, ricomincia", "cpdf.cancel": "Annulla", "cpdf.badFile": "«{name}» non si apre: usa JPEG, PNG o WebP.", "cpdf.estMb": "circa {mb} MB", "cpdf.h2": "Le descrizioni", "cpdf.lead2": "Legge ogni immagine e scrive cosa c'è: chi compare, cosa succede, dove, e il testo dei fumetti parola per parola. Conosce il titolo e i personaggi del sito, così usa i nomi giusti.", "cpdf.read": "Ho letto {k} immagini su {n}", "cpdf.eta": "ancora circa {m} min", "cpdf.etaSoon": "quasi finito", "cpdf.took": "in circa {m} min", "cpdf.starting": "Comincio dalla copertina…", "cpdf.syn": "La sinossi", "cpdf.synWhere": "va nella scheda del titolo e si traduce nelle altre 13 lingue", "cpdf.synLabel": "Scritta guardando tutte le tavole. Cambiala come vuoi.", "cpdf.synWait": "La scrivo quando ho letto tutte le pagine.", "cpdf.synWriting": "Scrivo la sinossi…", "cpdf.synFail": "La sinossi non è arrivata: scrivila tu, oppure", "cpdf.retry": "Riprova", "cpdf.chars": "Personaggi riconosciuti:", "cpdf.unknown1": "1 sconosciuto: {who}", "cpdf.unknownN": "{n} sconosciuti: {who}", "cpdf.noAdult": "Per adulti (18+): nessuna tavola, il titolo resta per chiunque.", "cpdf.adult1": "Per adulti (18+): 1 pagina. Il titolo sarà per adulti.", "cpdf.adultN": "Per adulti (18+): {n} pagine. Il titolo sarà per adulti.", "cpdf.refusedNote": "Pagine che Claude non ha descritto: {n}. Per sicurezza il titolo sarà per adulti (18+): puoi cambiarlo nella scheda.", "cpdf.byPage": "Pagina per pagina", "cpdf.fix": "Correggi", "cpdf.save": "Salva", "cpdf.lettering": "Nei fumetti:", "cpdf.doubt": "Da controllare: {d}", "cpdf.waiting": "In attesa", "cpdf.reading": "La sto leggendo…", "cpdf.refused": "Claude non l'ha descritta: scrivila tu, in poche frasi.", "cpdf.failed": "Non riuscita.", "cpdf.showMore": "Mostra le altre {n} pagine", "cpdf.showLess": "Mostra meno", "cpdf.where": "Dove finiscono", "cpdf.where1": "Nel lettore del sito: chi usa un lettore di schermo sente la descrizione di ogni tavola.", "cpdf.where2": "Nelle pagine per Google: il fumetto si trova cercando quello che succede.", "cpdf.where3": "Nel PDF, invisibili dietro ogni pagina: così dentro il PDF si può cercare, e un lettore di schermo le legge.", "cpdf.reread": "Prima di pubblicare, fammi rileggere", "cpdf.rereadOn": "Acceso: quando il PDF è pronto ti mostra tutte le descrizioni, e pubblica solo quando premi «Pubblica».", "cpdf.rereadOff": "Spento: appena il PDF è pronto, si pubblica da solo. Le descrizioni le puoi correggere anche dopo.", "cpdf.mistakes": "Se sbaglia", "cpdf.mistakesP": "Nessuna intelligenza artificiale è perfetta: un nome scambiato o un dettaglio letto male possono capitare. Si corregge qui, o dopo, dalla scheda del titolo, e la correzione vale ovunque.", "cpdf.toPdf": "Avanti: il PDF", "cpdf.backImgs": "Indietro: le immagini", "cpdf.e.funzione": "La funzione «descrivi-pagine» non è ancora su Supabase.", "cpdf.e.no_key": "Manca la chiave di Claude su Supabase (ANTHROPIC_API_KEY).", "cpdf.e.chiave_non_valida": "La chiave di Claude su Supabase non è valida: ne serve una nuova.", "cpdf.e.credito": "Il credito di Claude è finito: va ricaricato nella console di Anthropic. Poi «Riprova».", "cpdf.e.modello": "Il modello di Claude scelto su Supabase non esiste (ANTHROPIC_MODEL).", "cpdf.e.sql": "Manca il file SQL pdf_v308.sql su Supabase.", "cpdf.e.permesso": "Non hai il permesso di usare «Crea il PDF».", "cpdf.e.auth": "L'accesso è scaduto: rientra nel sito e riprova.", "cpdf.e.occupato": "Claude è molto occupato in questo momento: riprova tra un minuto.", "cpdf.e.rete": "Connessione assente o lenta: riprova.", "cpdf.e.troppo_grande": "Un'immagine è troppo grande per Claude.", "cpdf.e.altro": "Qualcosa non è andato: riprova.", "cpdf.e.tellAdmin": "Avvisa chi amministra il sito: {msg}", "cpdf.h3": "Il PDF e la pubblicazione", "cpdf.lead3": "Il PDF com'è, pagina per pagina. Accanto, la scheda del titolo: è già compilata guardando le immagini e l'ultimo capitolo della serie.", "cpdf.pdfName": "{title}.pdf", "cpdf.pdfInfo": "{n} pagine · circa {mb} MB", "cpdf.pageOf": "pagina {n} di {t}", "cpdf.prev": "Pagina precedente", "cpdf.nextPage": "Pagina seguente", "cpdf.card": "La scheda del titolo", "cpdf.fTitle": "Titolo", "cpdf.fSeries": "Serie", "cpdf.noSeries": "Nessuna serie", "cpdf.newSeries": "Nuova serie…", "cpdf.newSeriesName": "Nome della serie nuova", "cpdf.fChapter": "Capitolo", "cpdf.fChar": "Personaggio (avvisa chi lo segue)", "cpdf.fGenres": "Generi", "cpdf.fAdult": "Per adulti (18+)", "cpdf.adultAuto": "Deciso guardando le pagine: puoi cambiarlo.", "cpdf.when": "Quando esce", "cpdf.now": "Subito", "cpdf.later": "Giorno e ora", "cpdf.schedule": "Programma", "cpdf.day": "Giorno", "cpdf.hour": "Ora", "cpdf.goPub": "Crea il PDF e pubblica", "cpdf.goSched": "Crea il PDF e programma l'uscita", "cpdf.goReview": "Crea il PDF", "cpdf.notePub": "Appena il PDF è pronto si pubblica da solo: lo sa chi segue {char} e chi ha chiesto gli avvisi delle uscite, come sempre.", "cpdf.notePubNoChar": "Appena il PDF è pronto si pubblica da solo, con i soliti avvisi.", "cpdf.noteSched": "Il PDF si crea adesso; il titolo esce da solo il giorno e all'ora scelti, con i soliti avvisi.", "cpdf.noteReview": "Il PDF si crea adesso; poi ti mostro tutte le descrizioni e pubblico quando premi «Pubblica».", "cpdf.backDescr": "Indietro: le descrizioni", "cpdf.errTitle": "Scrivi il titolo.", "cpdf.errChar": "Scegli il personaggio.", "cpdf.errSeries": "Scrivi il nome della serie nuova.", "cpdf.errWhen": "Scegli un giorno e un'ora che devono ancora venire.", "cpdf.reviewH": "Rileggi prima di pubblicare", "cpdf.reviewP": "Il PDF è pronto. Ecco tutte le descrizioni: correggi quello che vuoi, poi «Pubblica».", "cpdf.publish": "Pubblica", "cpdf.p.translate": "Preparo le descrizioni…", "cpdf.p.pdf": "Creo il PDF: pagina {n} di {t}…", "cpdf.p.cover": "Carico la copertina…", "cpdf.p.file": "Carico il PDF…", "cpdf.p.pages": "Carico la pagina {n} di {t}…", "cpdf.p.syn": "Traduco la sinossi…", "cpdf.p.save": "Pubblico…", "cpdf.p.doneCap": "PUBBLICATO", "cpdf.p.doneSched": "PROGRAMMATO", "cpdf.p.doneSt": "Tutto salvato.", "cpdf.p.fail": "Non ho pubblicato niente di incompleto. Controlla la connessione e premi «Riprova»: riparto dalle stesse immagini.", "cpdf.p.leave": "La pubblicazione è in corso: se chiudi adesso si interrompe.", "cpdf.p.tooBig": "Il PDF supera i 45 MB anche alleggerito: togli qualche pagina o usa immagini più leggere.", "cpdf.done": "Pubblicato", "cpdf.doneSched": "Programmato", "cpdf.seal": "Nuovo", "cpdf.doneLine": "{title} · capitolo {c} · {n} pagine", "cpdf.doneLine0": "{title} · {n} pagine", "cpdf.d1": "Il PDF è salvato. Chi legge lo scarica con «Scarica PDF», con la firma e il QR sulla copertina, come gli altri titoli.", "cpdf.d2": "Le pagine si leggono anche online, nel lettore del sito, con la filigrana.", "cpdf.d3": "La sinossi è tradotta nelle altre 13 lingue; le descrizioni delle pagine sono salvate.", "cpdf.d3b": "Le descrizioni delle pagine sono salvate. La sinossi non è arrivata in tutte le lingue: la trovi in «Traduci le sinossi mancanti».", "cpdf.d4": "Avvisi partiti: a chi segue {char} e a chi ha chiesto gli avvisi delle uscite.", "cpdf.d4n": "Avvisi partiti, come sempre.", "cpdf.d4s": "Esce il {when}: allora partono gli avvisi. Fino ad allora lo vedi solo tu, in Amministra.", "cpdf.openTitle": "Apri il titolo", "cpdf.download": "Scarica il PDF", "cpdf.another": "Crea un altro PDF", "cpdf.failNote": "Se qualcosa va storto a metà (la rete cade, una pagina non si carica), non pubblica niente di incompleto: si ferma, dice cosa è successo e con «Riprova» riparte dalle stesse immagini.", "cpdf.fixH": "Le descrizioni di «{title}»", "cpdf.fixLead": "Correggi le descrizioni delle pagine: la correzione vale nel lettore del sito, nelle pagine per Google e nel PDF.", "cpdf.fixSave": "Salva le correzioni", "cpdf.fixSaving": "Salvo le correzioni…", "cpdf.fixPdf": "Rifaccio il PDF: pagina {n} di {t}…", "cpdf.fixCap": "SALVATO", "cpdf.fixDone": "Correzioni salvate.", "cpdf.fixDonePdf": "Correzioni salvate, anche nel PDF.", "cpdf.fixNoPdf": "Correzioni salvate. Il PDF non si è aggiornato: {why}", "cpdf.fixNone": "Nessuna correzione da salvare.", "cpdf.loadFail": "Le descrizioni non si caricano adesso: riprova.", "cpdf.who.btn": "Chi può usarla", "cpdf.who.crumb": "Amministra › Crea il PDF › Chi può usarla", "cpdf.who.h": "Chi può usare «Crea il PDF»", "cpdf.who.lead": "All'inizio solo tu. Se vuoi, scegli qualche persona di fiducia fra chi collabora con te: vedrà «Crea il PDF» nel suo menu e potrà pubblicare. Il permesso lo togli quando vuoi.", "cpdf.who.back": "Torna a «Crea il PDF»", "cpdf.who.list": "Hanno il permesso", "cpdf.who.you": "Tu", "cpdf.who.owner": "chi possiede il sito", "cpdf.who.always": "Sempre", "cpdf.who.on": "Può usarla", "cpdf.who.off": "Sospeso", "cpdf.who.since": "dal {d}", "cpdf.who.pdfs1": "1 PDF", "cpdf.who.pdfsN": "{n} PDF", "cpdf.who.sw": "Permesso di {nick}", "cpdf.who.rm": "Togli {nick} dalla lista", "cpdf.who.rmAsk": "Togliere il permesso a {nick}? I titoli già pubblicati restano.", "cpdf.who.add": "Aggiungi una persona", "cpdf.who.ph": "@nickname di chi ha un account sul sito", "cpdf.who.addBtn": "Aggiungi", "cpdf.who.addNote": "Si sceglie fra chi ha un account sul sito; riceve un avviso appena ha il permesso.", "cpdf.who.notFound": "Nessun account con il nickname {nick}.", "cpdf.who.added": "{nick} ora può usare «Crea il PDF».", "cpdf.who.empty": "Per ora la usi solo tu.", "cpdf.who.loadErr": "La lista non si carica: {why}", "cpdf.who.r1h": "Per chi ha il permesso", "cpdf.who.r1a": "Vede «Crea il PDF» nel suo menu. Chi non è nella lista non lo vede proprio.", "cpdf.who.r1b": "Pubblica a suo nome; a te arriva un avviso a ogni pubblicazione.", "cpdf.who.r1c": "I suoi titoli li puoi modificare o togliere come gli altri.", "cpdf.who.r2h": "Lo controlla anche il server", "cpdf.who.r2": "Non basta nascondere il pulsante: senza permesso le descrizioni non partono e la pubblicazione viene rifiutata, anche con un trucco.", "cpdf.who.r3h": "Non è l'invito di 24 ore", "cpdf.who.r3": "L'invito a pubblicare che già usi dura 24 ore. Questo permesso resta finché non lo togli tu."});
+Object.assign(STR.en, {"cpdf.nav": "Create the PDF", "cpdf.open": "Create the PDF", "cpdf.cardLead": "From your images to a published comic: Claude describes every page, then the PDF is made and published on its own.", "cpdf.descrField": "Page descriptions", "cpdf.descrFieldBtn": "Edit the descriptions", "notif.pdfPermesso": "gave you permission to use «Create the PDF»", "reader.lettering": "In the balloons: {t}", "cpdf.altCover": "Cover", "cpdf.altBack": "Back cover", "cpdf.altDed": "Closing page or dedications"});
+Object.assign(STR.es, {"cpdf.nav": "Crear el PDF", "cpdf.open": "Crear el PDF", "cpdf.cardLead": "De tus imágenes a un cómic publicado: Claude describe cada página, y el PDF se crea y se publica solo.", "cpdf.descrField": "Descripciones de las páginas", "cpdf.descrFieldBtn": "Corregir las descripciones", "notif.pdfPermesso": "te dio permiso para usar «Crear el PDF»", "reader.lettering": "En los bocadillos: {t}", "cpdf.altCover": "Portada", "cpdf.altBack": "Contraportada", "cpdf.altDed": "Cierre o dedicatorias"});
+Object.assign(STR.fr, {"cpdf.nav": "Créer le PDF", "cpdf.open": "Créer le PDF", "cpdf.cardLead": "De tes images à une BD publiée : Claude décrit chaque page, puis le PDF se crée et se publie tout seul.", "cpdf.descrField": "Descriptions des pages", "cpdf.descrFieldBtn": "Corriger les descriptions", "notif.pdfPermesso": "t'a donné la permission d'utiliser « Créer le PDF »", "reader.lettering": "Dans les bulles : {t}", "cpdf.altCover": "Couverture", "cpdf.altBack": "Quatrième de couverture", "cpdf.altDed": "Conclusion ou dédicaces"});
+Object.assign(STR.de, {"cpdf.nav": "PDF erstellen", "cpdf.open": "PDF erstellen", "cpdf.cardLead": "Von deinen Bildern zum veröffentlichten Comic: Claude beschreibt jede Seite, das PDF entsteht und wird von selbst veröffentlicht.", "cpdf.descrField": "Seitenbeschreibungen", "cpdf.descrFieldBtn": "Beschreibungen korrigieren", "notif.pdfPermesso": "hat dir erlaubt, „PDF erstellen“ zu nutzen", "reader.lettering": "In den Sprechblasen: {t}", "cpdf.altCover": "Cover", "cpdf.altBack": "Rückseite", "cpdf.altDed": "Schluss oder Widmungen"});
+Object.assign(STR.pt, {"cpdf.nav": "Criar o PDF", "cpdf.open": "Criar o PDF", "cpdf.cardLead": "Das suas imagens a um quadrinho publicado: o Claude descreve cada página, e o PDF é criado e publicado sozinho.", "cpdf.descrField": "Descrições das páginas", "cpdf.descrFieldBtn": "Corrigir as descrições", "notif.pdfPermesso": "deu a você permissão para usar «Criar o PDF»", "reader.lettering": "Nos balões: {t}", "cpdf.altCover": "Capa", "cpdf.altBack": "Contracapa", "cpdf.altDed": "Encerramento ou dedicatórias"});
+Object.assign(STR.ro, {"cpdf.nav": "Creează PDF-ul", "cpdf.open": "Creează PDF-ul", "cpdf.cardLead": "De la imaginile tale la o bandă desenată publicată: Claude descrie fiecare pagină, iar PDF-ul se creează și se publică singur.", "cpdf.descrField": "Descrierile paginilor", "cpdf.descrFieldBtn": "Corectează descrierile", "notif.pdfPermesso": "ți-a dat permisiunea să folosești „Creează PDF-ul”", "reader.lettering": "În baloane: {t}", "cpdf.altCover": "Copertă", "cpdf.altBack": "Coperta a patra", "cpdf.altDed": "Încheiere sau dedicații"});
+Object.assign(STR.ru, {"cpdf.nav": "Создать PDF", "cpdf.open": "Создать PDF", "cpdf.cardLead": "От ваших изображений до опубликованного комикса: Claude описывает каждую страницу, PDF создаётся и публикуется сам.", "cpdf.descrField": "Описания страниц", "cpdf.descrFieldBtn": "Исправить описания", "notif.pdfPermesso": "разрешил(а) вам пользоваться «Создать PDF»", "reader.lettering": "В репликах: {t}", "cpdf.altCover": "Обложка", "cpdf.altBack": "Задняя обложка", "cpdf.altDed": "Заключение или посвящения"});
+Object.assign(STR.zh, {"cpdf.nav": "生成 PDF", "cpdf.open": "生成 PDF", "cpdf.cardLead": "从你的图片到已发布的漫画：Claude 逐页描述，PDF 自动生成并发布。", "cpdf.descrField": "页面描述", "cpdf.descrFieldBtn": "修改描述", "notif.pdfPermesso": "允许你使用「生成 PDF」", "reader.lettering": "对白：{t}", "cpdf.altCover": "封面", "cpdf.altBack": "封底", "cpdf.altDed": "结语或献词"});
+Object.assign(STR.ja, {"cpdf.nav": "PDFを作成", "cpdf.open": "PDFを作成", "cpdf.cardLead": "あなたの画像から公開されたコミックへ：Claudeが各ページを説明し、PDFが自動で作成・公開されます。", "cpdf.descrField": "ページの説明", "cpdf.descrFieldBtn": "説明を修正", "notif.pdfPermesso": "があなたに「PDFを作成」の使用を許可しました", "reader.lettering": "セリフ：{t}", "cpdf.altCover": "表紙", "cpdf.altBack": "裏表紙", "cpdf.altDed": "あとがき・献辞"});
+Object.assign(STR.hi, {"cpdf.nav": "PDF बनाएँ", "cpdf.open": "PDF बनाएँ", "cpdf.cardLead": "आपकी तस्वीरों से प्रकाशित कॉमिक तक: Claude हर पेज का वर्णन करता है, फिर PDF अपने-आप बनकर प्रकाशित होता है।", "cpdf.descrField": "पेजों के विवरण", "cpdf.descrFieldBtn": "विवरण सुधारें", "notif.pdfPermesso": "ने आपको «PDF बनाएँ» इस्तेमाल करने की अनुमति दी", "reader.lettering": "संवाद: {t}", "cpdf.altCover": "आवरण", "cpdf.altBack": "पिछला आवरण", "cpdf.altDed": "समापन या समर्पण"});
+Object.assign(STR.bn, {"cpdf.nav": "PDF তৈরি করুন", "cpdf.open": "PDF তৈরি করুন", "cpdf.cardLead": "আপনার ছবি থেকে প্রকাশিত কমিক: Claude প্রতিটি পাতার বর্ণনা দেয়, তারপর PDF নিজে থেকেই তৈরি ও প্রকাশিত হয়।", "cpdf.descrField": "পাতার বর্ণনা", "cpdf.descrFieldBtn": "বর্ণনা ঠিক করুন", "notif.pdfPermesso": "আপনাকে «PDF তৈরি করুন» ব্যবহারের অনুমতি দিয়েছে", "reader.lettering": "সংলাপ: {t}", "cpdf.altCover": "প্রচ্ছদ", "cpdf.altBack": "পেছনের প্রচ্ছদ", "cpdf.altDed": "সমাপ্তি বা উৎসর্গ"});
+Object.assign(STR.ar, {"cpdf.nav": "إنشاء ملف PDF", "cpdf.open": "إنشاء ملف PDF", "cpdf.cardLead": "من صورك إلى قصة مصوّرة منشورة: يصف Claude كل صفحة، ثم يُنشأ ملف PDF ويُنشر تلقائيًا.", "cpdf.descrField": "أوصاف الصفحات", "cpdf.descrFieldBtn": "تصحيح الأوصاف", "notif.pdfPermesso": "منحك إذنًا باستخدام «إنشاء ملف PDF»", "reader.lettering": "في الفقاعات: {t}", "cpdf.altCover": "الغلاف", "cpdf.altBack": "الغلاف الخلفي", "cpdf.altDed": "خاتمة أو إهداءات"});
+Object.assign(STR.pnb, {"cpdf.nav": "PDF بناؤ", "cpdf.open": "PDF بناؤ", "cpdf.cardLead": "تہاڈیاں تصویراں توں چھپی ہوئی کامک تک: Claude ہر صفحے دا ویروا لکھدا اے، فیر PDF آپے بن کے چھپ جاندی اے۔", "cpdf.descrField": "صفحیاں دے ویروے", "cpdf.descrFieldBtn": "ویروے ٹھیک کرو", "notif.pdfPermesso": "نے تہانوں «PDF بناؤ» ورتن دی اجازت دتی", "reader.lettering": "گلاں: {t}", "cpdf.altCover": "سرورق", "cpdf.altBack": "پچھلا سرورق", "cpdf.altDed": "اخیر یا انتساب"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -7040,6 +7055,7 @@ function refreshAdminUI(){
     gateSignIn.classList.remove('hidden');
     if(adminSection) adminSection.classList.add('hidden');
   }
+  try { luxPdfEntries(); luxPdfWire(); } catch(e){ console.warn('Crea il PDF:', e); } // v308: «Crea il PDF» nel menu e in Amministra
   updateSyncStatus();
 }
 
@@ -13666,6 +13682,7 @@ function openEditTitle(id){
   openTitleFormDrawer();
   showMusicSectionForEdit(id);
   luxWhenSync(item); // v250
+  luxDescrEditHook(item); // v308: «Correggi le descrizioni» (i titoli creati con «Crea il PDF»)
 }
 
 function cancelEditTitle(){
@@ -13693,6 +13710,7 @@ function cancelEditTitle(){
   closeTitleFormDrawer();
   hideMusicSectionForNew();
   luxWhenSync(null); // v250
+  luxDescrEditHook(null); // v308
 }
 
 /* ============ MODALITÀ BOZZA (anteprima locale prima di pubblicare) ============
@@ -14139,6 +14157,1573 @@ function handleImport(file){
     }
   };
   reader.readAsText(file);
+}
+
+var LPDF_EN = {"cpdf.nav": "Create the PDF", "cpdf.open": "Create the PDF", "cpdf.cardLead": "From your images to a published comic: Claude describes every page, then the PDF is made and published on its own.", "cpdf.descrField": "Page descriptions", "cpdf.descrFieldBtn": "Edit the descriptions", "cpdf.descrFieldNote": "Made with «Create the PDF»: each of its {n} pages has a description. Your edits apply in the reader, for Google and in the PDF.", "notif.pdfPermesso": "gave you permission to use «Create the PDF»", "reader.lettering": "In the balloons: {t}", "cpdf.altCover": "Cover", "cpdf.altBack": "Back cover", "cpdf.altDed": "Closing page or dedications", "cpdf.title": "Create the PDF", "cpdf.crumb": "Admin › Create the PDF", "cpdf.badgeAdmin": "Only for you and the people you choose", "cpdf.badgeAdminShort": "Only you", "cpdf.badgeCollab": "With permission from the site's admin", "cpdf.close": "Close «Create the PDF»", "cpdf.steps": "Steps", "cpdf.s1": "The images", "cpdf.s2": "The descriptions", "cpdf.s3": "The PDF", "cpdf.s4": "Published", "cpdf.stepOf": "Step {n} of 4 · {name}", "cpdf.lead1": "Put the images in the comic's order: the cover, the pages, the closing or dedication page, and the back cover. It then describes them one by one, makes the PDF and publishes it on its own.", "cpdf.pageN": "page {n}", "cpdf.pagesRange": "pages {a}–{b}", "cpdf.optional": "page {n} · optional", "cpdf.last": "page {n} · the last one", "cpdf.cover": "Front cover", "cpdf.tav": "The pages", "cpdf.tavN": "Page {n}", "cpdf.ded": "Closing page or dedications", "cpdf.back": "Back cover", "cpdf.pick": "Choose the image", "cpdf.pickHint": "JPEG, PNG or WebP", "cpdf.change": "Change", "cpdf.remove": "Remove", "cpdf.addTav": "Add pages", "cpdf.sortName": "Sort by name", "cpdf.noTav": "No pages yet: add them all at once, or drag them here.", "cpdf.moveBack": "Move earlier", "cpdf.moveFwd": "Move later", "cpdf.tapHint": "Tap a page to move or remove it. On a computer you can also drag it where you want.", "cpdf.willHave": "The PDF will have", "cpdf.nPages": "{n} pages", "cpdf.oneTav": "1 page", "cpdf.nTav": "{n} pages", "cpdf.p1": "p. {n}", "cpdf.pRange": "pp. {a}–{b}", "cpdf.weight": "Estimated size: about {mb} MB. Each page takes the shape of its image: nothing is cropped.", "cpdf.missing": "Still missing: {list}.", "cpdf.missCover": "the front cover", "cpdf.missTav": "at least one page", "cpdf.missBack": "the back cover", "cpdf.toDescr": "Next: the descriptions", "cpdf.next": "Next", "cpdf.saveLater": "Save for later", "cpdf.saved": "Draft saved: you'll find it here when you come back.", "cpdf.noDraft": "This device can't keep the draft: finish now, or keep the page open.", "cpdf.resumed": "Picked up from the draft of {when}.", "cpdf.restart": "Start over", "cpdf.restartAsk": "Start over? The images and descriptions of this draft will be deleted.", "cpdf.restartYes": "Yes, start over", "cpdf.cancel": "Cancel", "cpdf.badFile": "«{name}» won't open: use JPEG, PNG or WebP.", "cpdf.estMb": "about {mb} MB", "cpdf.h2": "The descriptions", "cpdf.lead2": "It reads each image and writes what's there: who appears, what happens, where, and the lettering word for word. It knows the title and the site's characters, so it uses the right names.", "cpdf.read": "I've read {k} of {n} images", "cpdf.eta": "about {m} min to go", "cpdf.etaSoon": "almost done", "cpdf.took": "in about {m} min", "cpdf.starting": "Starting with the cover…", "cpdf.syn": "The synopsis", "cpdf.synWhere": "goes on the title's card and is translated into the other 13 languages", "cpdf.synLabel": "Written by looking at every page. Change it as you like.", "cpdf.synWait": "I'll write it once I've read every page.", "cpdf.synWriting": "Writing the synopsis…", "cpdf.synFail": "The synopsis didn't arrive: write it yourself, or", "cpdf.retry": "Try again", "cpdf.chars": "Characters recognised:", "cpdf.unknown1": "1 unknown: {who}", "cpdf.unknownN": "{n} unknown: {who}", "cpdf.noAdult": "Adults only (18+): no pages, so the title stays open to everyone.", "cpdf.adult1": "Adults only (18+): 1 page. The title will be for adults.", "cpdf.adultN": "Adults only (18+): {n} pages. The title will be for adults.", "cpdf.refusedNote": "Pages Claude didn't describe: {n}. To be safe, the title will be for adults (18+): you can change this on the card.", "cpdf.byPage": "Page by page", "cpdf.fix": "Edit", "cpdf.save": "Save", "cpdf.lettering": "In the balloons:", "cpdf.doubt": "To check: {d}", "cpdf.waiting": "Waiting", "cpdf.reading": "Reading it…", "cpdf.refused": "Claude didn't describe this one: write it yourself, in a few sentences.", "cpdf.failed": "Didn't work.", "cpdf.showMore": "Show the other {n} pages", "cpdf.showLess": "Show less", "cpdf.where": "Where they go", "cpdf.where1": "In the site's reader: people using a screen reader hear the description of each page.", "cpdf.where2": "In the pages for Google: the comic can be found by searching for what happens in it.", "cpdf.where3": "In the PDF, hidden behind each page: so the PDF can be searched, and a screen reader reads them.", "cpdf.reread": "Let me review before publishing", "cpdf.rereadOn": "On: when the PDF is ready, you see all the descriptions, and it publishes only when you press «Publish».", "cpdf.rereadOff": "Off: as soon as the PDF is ready, it publishes on its own. You can still edit the descriptions afterwards.", "cpdf.mistakes": "If it gets something wrong", "cpdf.mistakesP": "No AI is perfect: a swapped name or a misread detail can happen. Fix it here, or later from the title's card, and the fix applies everywhere.", "cpdf.toPdf": "Next: the PDF", "cpdf.backImgs": "Back: the images", "cpdf.e.funzione": "The «descrivi-pagine» function isn't on Supabase yet.", "cpdf.e.no_key": "Claude's key is missing on Supabase (ANTHROPIC_API_KEY).", "cpdf.e.chiave_non_valida": "Claude's key on Supabase isn't valid: a new one is needed.", "cpdf.e.credito": "Claude's credit has run out: top it up in the Anthropic console, then «Try again».", "cpdf.e.modello": "The Claude model set on Supabase doesn't exist (ANTHROPIC_MODEL).", "cpdf.e.sql": "The SQL file pdf_v308.sql is missing on Supabase.", "cpdf.e.permesso": "You don't have permission to use «Create the PDF».", "cpdf.e.auth": "Your session has expired: sign in again and try again.", "cpdf.e.occupato": "Claude is very busy right now: try again in a minute.", "cpdf.e.rete": "No connection, or a slow one: try again.", "cpdf.e.troppo_grande": "An image is too large for Claude.", "cpdf.e.altro": "Something went wrong: try again.", "cpdf.e.tellAdmin": "Let the site's admin know: {msg}", "cpdf.h3": "The PDF and publishing", "cpdf.lead3": "The PDF as it is, page by page. Next to it, the title's card: already filled in from the images and the latest chapter of the series.", "cpdf.pdfName": "{title}.pdf", "cpdf.pdfInfo": "{n} pages · about {mb} MB", "cpdf.pageOf": "page {n} of {t}", "cpdf.prev": "Previous page", "cpdf.nextPage": "Next page", "cpdf.card": "The title's card", "cpdf.fTitle": "Title", "cpdf.fSeries": "Series", "cpdf.noSeries": "No series", "cpdf.newSeries": "New series…", "cpdf.newSeriesName": "Name of the new series", "cpdf.fChapter": "Chapter", "cpdf.fChar": "Character (notifies their followers)", "cpdf.fGenres": "Genres", "cpdf.fAdult": "Adults only (18+)", "cpdf.adultAuto": "Decided by looking at the pages: you can change it.", "cpdf.when": "When it comes out", "cpdf.now": "Right away", "cpdf.later": "Day and time", "cpdf.schedule": "Schedule", "cpdf.day": "Day", "cpdf.hour": "Time", "cpdf.goPub": "Create the PDF and publish", "cpdf.goSched": "Create the PDF and schedule it", "cpdf.goReview": "Create the PDF", "cpdf.notePub": "As soon as the PDF is ready, it publishes on its own: it notifies {char}'s followers and release subscribers, as always.", "cpdf.notePubNoChar": "As soon as the PDF is ready, it publishes on its own, with the usual notifications.", "cpdf.noteSched": "The PDF is made now; the title comes out on its own on the chosen day and time, with the usual notifications.", "cpdf.noteReview": "The PDF is made now; then I'll show you all the descriptions and publish when you press «Publish».", "cpdf.backDescr": "Back: the descriptions", "cpdf.errTitle": "Write the title.", "cpdf.errChar": "Choose the character.", "cpdf.errSeries": "Write the name of the new series.", "cpdf.errWhen": "Choose a day and time that haven't passed yet.", "cpdf.reviewH": "Review before publishing", "cpdf.reviewP": "The PDF is ready. Here are all the descriptions: edit whatever you like, then «Publish».", "cpdf.publish": "Publish", "cpdf.p.translate": "Getting the descriptions ready…", "cpdf.p.pdf": "Making the PDF: page {n} of {t}…", "cpdf.p.cover": "Uploading the cover…", "cpdf.p.file": "Uploading the PDF…", "cpdf.p.pages": "Uploading page {n} of {t}…", "cpdf.p.syn": "Translating the synopsis…", "cpdf.p.save": "Publishing…", "cpdf.p.doneCap": "PUBLISHED", "cpdf.p.doneSched": "SCHEDULED", "cpdf.p.doneSt": "Everything is saved.", "cpdf.p.fail": "Nothing half-finished was published. Check the connection and press «Try again»: I'll start again from the same images.", "cpdf.p.leave": "Publishing is in progress: closing now would stop it.", "cpdf.p.tooBig": "The PDF is over 45 MB even when lightened: remove a few pages or use lighter images.", "cpdf.done": "Published", "cpdf.doneSched": "Scheduled", "cpdf.seal": "New", "cpdf.doneLine": "{title} · chapter {c} · {n} pages", "cpdf.doneLine0": "{title} · {n} pages", "cpdf.d1": "The PDF is saved. Readers download it with «Download PDF», with the signature and QR code on the cover, like the other titles.", "cpdf.d2": "The pages can also be read online, in the site's reader, with the watermark.", "cpdf.d3": "The synopsis is translated into the other 13 languages; the page descriptions are saved.", "cpdf.d3b": "The page descriptions are saved. The synopsis didn't reach every language: you'll find it under «Translate missing synopses».", "cpdf.d4": "Notifications sent: {char}'s followers and release subscribers.", "cpdf.d4n": "Notifications sent, as always.", "cpdf.d4s": "It comes out on {when}: the notifications go out then. Until then only you can see it, in Admin.", "cpdf.openTitle": "Open the title", "cpdf.download": "Download the PDF", "cpdf.another": "Create another PDF", "cpdf.failNote": "If something goes wrong halfway (the network drops, a page doesn't upload), nothing half-finished is published: it stops, says what happened, and «Try again» starts over from the same images.", "cpdf.fixH": "The descriptions of «{title}»", "cpdf.fixLead": "Edit the page descriptions: your edits apply in the site's reader, in the pages for Google and in the PDF.", "cpdf.fixSave": "Save the edits", "cpdf.fixSaving": "Saving the edits…", "cpdf.fixPdf": "Remaking the PDF: page {n} of {t}…", "cpdf.fixCap": "SAVED", "cpdf.fixDone": "Edits saved.", "cpdf.fixDonePdf": "Edits saved, in the PDF too.", "cpdf.fixNoPdf": "Edits saved. The PDF wasn't updated: {why}", "cpdf.fixNone": "No edits to save.", "cpdf.loadFail": "The descriptions won't load right now: try again."};
+// ======== v308: «Crea il PDF» (Amministra) ========
+// Chi amministra (e chi ha il suo permesso) mette in fila le immagini di un fumetto: la copertina, le tavole, la pagina
+// di conclusioni o dediche, la copertina finale. Claude le descrive una per una (funzione descrivi-pagine), il sito crea
+// il PDF (pdf-lib) con le descrizioni invisibili dietro ogni pagina e lo pubblica da solo: copertina, PDF, pagine con la
+// filigrana, sinossi tradotta, poi il titolo e le descrizioni insieme (lux_pdf_pubblica: o tutto o niente).
+// Il lavoro si salva sul dispositivo (IndexedDB) a ogni passo: chiudendo e riaprendo si riprende da dove si era.
+var LPDF = { can: null, canUid: null, canAt: 0, el: null, st: null, view: 'lavoro', run: null, busy: false, cast: null, urls: {}, big: {}, opened: false, fix: null, who: null };
+var LPDF_PT = 842;                 // il lato lungo di ogni pagina del PDF, in punti (come un A4 in altezza)
+var LPDF_EDGE = 2600, LPDF_Q = 0.9; // le immagini dentro il PDF
+var LPDF_MAX = 45 * 1024 * 1024;   // oltre, il PDF si rifà più leggero (lo spazio di Supabase accetta file fino a 50 MB)
+var LPDF_AI_EDGE = 2576, LPDF_AI_TOK = 4700; // a Claude: al massimo 2576 px e circa 4700 quadretti da 28×28 px
+var LPDF_LATIN = { it: 1, en: 1, es: 1, fr: 1, de: 1, pt: 1, ro: 1 };
+var LPDF_WORDS = { it: ['Pagina', 'Nei fumetti'], en: ['Page', 'Lettering'], es: ['Página', 'En los bocadillos'], fr: ['Page', 'Dans les bulles'],
+  de: ['Seite', 'In den Sprechblasen'], pt: ['Página', 'Nos balões'], ro: ['Pagina', 'În baloane'] };
+var LPDF_ICON = {
+  crown: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/><path d="M5 19h14"/></svg>',
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+  next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
+  go: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>',
+  warn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg>',
+  img: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 16l5-5 4 4 2-2 5 5"/><circle cx="15" cy="8" r="1.6"/></svg>',
+  x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  lock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>'
+};
+function lpT(key, vars){
+  var L = STR[currentLang] || {}, s = L[key] || (currentLang !== 'it' && LPDF_EN[key]) || t(key);
+  if(vars) Object.keys(vars).forEach(function(k){ s = s.split('{' + k + '}').join(String(vars[k])); });
+  return s;
+}
+function lpE(s){ return escapeHtml(s == null ? '' : String(s)); }
+function lpMb(bytes){ var mb = bytes / 1048576; return mb < 10 ? (Math.round(mb * 10) / 10).toLocaleString(luxLocale()) : String(Math.round(mb)); }
+function lpId(){ return 'i' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8); }
+function lpErr(code, msg, status){ var e = new Error(msg || code); e.lpdf = 1; e.code = code; e.status = status || 0; return e; }
+
+/* ---------------- chi può usarla ---------------- */
+function luxPdfCan(force){
+  if(!isSignedIn()) return Promise.resolve(false);
+  if(isAdmin()) return Promise.resolve(true);
+  var uid = currentUserId();
+  if(!force && LPDF.canUid === uid && LPDF.can !== null && Date.now() - LPDF.canAt < 10 * 60e3) return Promise.resolve(LPDF.can);
+  return refreshSessionIfNeeded().then(function(){
+    var s = getSession();
+    if(!s || !s.access_token) return false;
+    return fetch(SUPABASE_URL + '/rest/v1/rpc/lux_puo_creare_pdf', { method: 'POST', headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' }, body: '{}' })
+      .then(function(r){ return r.ok ? r.json() : false; })
+      .then(function(v){
+        LPDF.can = v === true; LPDF.canUid = uid; LPDF.canAt = Date.now();
+        try { localStorage.setItem('lux_pdf_can', uid + ':' + (LPDF.can ? 1 : 0)); } catch(e){}
+        return LPDF.can;
+      });
+  }).catch(function(){ return LPDF.canUid === uid ? !!LPDF.can : false; });
+}
+function luxPdfCanCached(){
+  if(!isSignedIn()) return false;
+  if(isAdmin()) return true;
+  try { var v = localStorage.getItem('lux_pdf_can') || ''; return v === currentUserId() + ':1'; } catch(e){ return false; }
+}
+// le entrate: la voce del menu (Gestione) e la scheda in cima ad Amministra; con ?creapdf=1 si apre da sola
+function luxPdfEntries(){
+  var show = function(on){
+    var nav = document.getElementById('navCreaPdf'), card = document.getElementById('lpdfCard');
+    if(nav) nav.classList.toggle('hidden', !on);
+    if(card) card.hidden = !on;
+    var who = document.getElementById('btnLpdfWho');
+    if(who) who.hidden = !(on && isAdmin());
+  };
+  show(luxPdfCanCached());
+  if(!isSignedIn()) return;
+  luxPdfCan(false).then(function(on){
+    show(on);
+    if(on && !LPDF.opened && document.getElementById('adminSection') && /[?&]creapdf=1(&|$)/.test(window.location.search || '')){ LPDF.opened = true; luxPdfOpen(); }
+  });
+}
+function luxPdfWire(){
+  var b = document.getElementById('btnLpdfOpen');
+  if(b && !b._lp){ b._lp = 1; b.addEventListener('click', function(){ luxPdfOpen(); }); }
+  var w = document.getElementById('btnLpdfWho');
+  if(w && !w._lp){ w._lp = 1; w.addEventListener('click', function(){ luxPdfOpen('chi'); }); }
+  var nav = document.getElementById('navCreaPdf');
+  if(nav && !nav._lp){
+    nav._lp = 1;
+    nav.addEventListener('click', function(e){ if(document.getElementById('adminSection')){ e.preventDefault(); luxPdfOpen(); } });
+  }
+  var d = document.getElementById('btnLpdfDescr');
+  if(d && !d._lp){ d._lp = 1; d.addEventListener('click', function(){ if(LPDF.fixItem) luxPdfOpen('correggi', LPDF.fixItem); }); }
+}
+
+/* ---------------- la bozza sul dispositivo (IndexedDB) ---------------- */
+var LPDF_DB = null;
+function lpDb(){
+  if(LPDF_DB) return LPDF_DB;
+  LPDF_DB = new Promise(function(res, rej){
+    if(!window.indexedDB){ rej(new Error('idb')); return; }
+    var rq;
+    try { rq = indexedDB.open('lux_crea_pdf', 1); } catch(e){ rej(e); return; }
+    rq.onupgradeneeded = function(){ var db = rq.result; if(!db.objectStoreNames.contains('bozze')) db.createObjectStore('bozze'); if(!db.objectStoreNames.contains('img')) db.createObjectStore('img'); };
+    rq.onsuccess = function(){ res(rq.result); };
+    rq.onerror = function(){ rej(rq.error || new Error('idb')); };
+    rq.onblocked = function(){ rej(new Error('idb')); };
+  });
+  LPDF_DB.catch(function(){ LPDF_DB = null; });
+  return LPDF_DB;
+}
+function lpIdb(store, mode, fn){
+  return lpDb().then(function(db){
+    return new Promise(function(res, rej){
+      var tx = db.transaction(store, mode), out, rq = fn(tx.objectStore(store));
+      if(rq) rq.onsuccess = function(){ out = rq.result; };
+      tx.oncomplete = function(){ res(out); };
+      tx.onerror = tx.onabort = function(){ rej(tx.error || new Error('idb')); };
+    });
+  });
+}
+function lpRefs(st){ var I = st.img, a = []; if(I.cover) a.push(I.cover); I.tav.forEach(function(r){ a.push(r); }); if(I.ded) a.push(I.ded); if(I.back) a.push(I.back); return a; }
+function lpPlain(st){ // la bozza senza i file (quelli stanno a parte, uno per immagine)
+  var ref = function(r){ return r ? { k: r.k, name: r.name, type: r.type, size: r.size, w: r.w, h: r.h } : null; };
+  var o = JSON.parse(JSON.stringify(st, function(k, v){ return (k === 'file' || k === 'thumb' || k === 'pdfBlob') ? undefined : v; }));
+  o.img = { cover: ref(st.img.cover), tav: st.img.tav.map(ref), ded: ref(st.img.ded), back: ref(st.img.back) };
+  return o;
+}
+var lpSaveT = null;
+function lpSaveSoon(){ clearTimeout(lpSaveT); lpSaveT = setTimeout(lpSave, 900); }
+function lpSave(){
+  clearTimeout(lpSaveT);
+  var st = LPDF.st;
+  if(!st || !st.uid || st.done) return Promise.resolve(false);
+  st.savedAt = Date.now();
+  var plain = lpPlain(st);
+  return lpIdb('bozze', 'readwrite', function(os){ return os.put(plain, st.uid); }).then(function(){ return true; }, function(){ return false; });
+}
+function lpPutImg(ref){ return lpIdb('img', 'readwrite', function(os){ return os.put(ref.file, ref.k); }).then(function(){ return true; }, function(){ return false; }); }
+function lpDelImgs(keys){ if(!keys.length) return Promise.resolve(); return lpIdb('img', 'readwrite', function(os){ keys.forEach(function(k){ os.delete(k); }); return null; }).catch(function(){}); }
+function lpLoadDraft(uid){
+  return lpIdb('bozze', 'readonly', function(os){ return os.get(uid); }).then(function(d){
+    if(!d || d.v !== 1 || !d.img) return null;
+    var refs = [d.img.cover].concat(d.img.tav, [d.img.ded, d.img.back]).filter(Boolean);
+    return Promise.all(refs.map(function(r){ return lpIdb('img', 'readonly', function(os){ return os.get(r.k); }).then(function(b){ r.file = b || null; }); })).then(function(){
+      var ok = function(r){ return r && r.file; };
+      d.img.cover = ok(d.img.cover) ? d.img.cover : null; d.img.ded = ok(d.img.ded) ? d.img.ded : null; d.img.back = ok(d.img.back) ? d.img.back : null;
+      d.img.tav = d.img.tav.filter(ok);
+      return d;
+    });
+  }).catch(function(){ return null; });
+}
+function lpDropDraft(st){
+  var keys = lpRefs(st).map(function(r){ return r.k; });
+  return lpIdb('bozze', 'readwrite', function(os){ return os.delete(st.uid); }).catch(function(){}).then(function(){ return lpDelImgs(keys); });
+}
+
+/* ---------------- lo stato del lavoro ---------------- */
+function lpNew(){
+  var lang = LUX_LANGS.some(function(l){ return l.code === currentLang; }) ? currentLang : 'it';
+  return { v: 1, uid: currentUserId(), id: 'c' + Date.now(), step: 1, lingua: lang, img: { cover: null, tav: [], ded: null, back: null },
+    descr: {}, syn: null, form: null, rileggo: false, pub: { pages: {} }, savedAt: 0, createdAt: Date.now() };
+}
+function lpPages(st){
+  var out = [], I = st.img, k = 0;
+  if(I.cover) out.push({ ref: I.cover, ruolo: 'copertina' });
+  I.tav.forEach(function(r){ out.push({ ref: r, ruolo: 'tavola', tav: ++k }); });
+  if(I.ded) out.push({ ref: I.ded, ruolo: 'dediche' });
+  if(I.back) out.push({ ref: I.back, ruolo: 'retro' });
+  out.forEach(function(p, i){ p.n = i + 1; });
+  return out;
+}
+function lpPageName(p){
+  if(p.ruolo === 'copertina') return lpT('cpdf.cover');
+  if(p.ruolo === 'dediche') return lpT('cpdf.ded');
+  if(p.ruolo === 'retro') return lpT('cpdf.back');
+  return lpT('cpdf.tavN', { n: p.tav });
+}
+function lpSig(st){ return lpPages(st).map(function(p){ return p.ref.k; }).join(','); }
+function lpEstimate(st){ return lpRefs(st).reduce(function(n, r){ return n + Math.min(r.size || 0, 1500000); }, 60000); }
+function lpMissing(st){
+  var m = [];
+  if(!st.img.cover) m.push(lpT('cpdf.missCover'));
+  if(!st.img.tav.length) m.push(lpT('cpdf.missTav'));
+  if(!st.img.back) m.push(lpT('cpdf.missBack'));
+  return m;
+}
+function lpThumb(ref){
+  if(!ref || !ref.file) return Promise.resolve('');
+  if(LPDF.urls[ref.k]) return Promise.resolve(LPDF.urls[ref.k]);
+  return luxLoadImg(ref.file).then(function(src){
+    if(!ref.w){ ref.w = src.w; ref.h = src.h; }
+    return luxRenderImage(src, 420, 0.8, { bg: '#fff' }).then(function(b){ src.done(); return b; }, function(e){ src.done(); throw e; });
+  }).then(function(b){ return (LPDF.urls[ref.k] = URL.createObjectURL(b)); }, function(){ return ''; });
+}
+function lpThumbAll(st){
+  var refs = lpRefs(st).filter(function(r){ return !LPDF.urls[r.k]; });
+  var i = 0;
+  function next(){
+    if(i >= refs.length) return Promise.resolve();
+    var r = refs[i++];
+    return lpThumb(r).then(function(u){
+      if(u && LPDF.el) Array.prototype.forEach.call(LPDF.el.querySelectorAll('img[data-k="' + r.k + '"]'), function(im){ im.src = u; });
+      return next();
+    });
+  }
+  return next();
+}
+function lpThumbSrc(ref){ return (ref && LPDF.urls[ref.k]) || LUX_BLANK_IMG; }
+function lpRevokeAll(){ Object.keys(LPDF.urls).forEach(function(k){ try { URL.revokeObjectURL(LPDF.urls[k]); } catch(e){} }); Object.keys(LPDF.big).forEach(function(k){ try { URL.revokeObjectURL(LPDF.big[k]); } catch(e){} }); LPDF.urls = {}; LPDF.big = {}; }
+
+/* ---------------- aprire e chiudere ---------------- */
+function luxPdfOpen(view, item){
+  if(LPDF.el) return;
+  luxPdfCan(true).then(function(on){
+    if(!on){ luxToast(lpT('cpdf.e.permesso')); return; }
+    if(view === 'chi' && !isAdmin()) view = null;
+    var el = document.createElement('div');
+    el.className = 'lpdf';
+    el.id = 'lpdf';
+    el.setAttribute('role', 'dialog');
+    el.setAttribute('aria-modal', 'true');
+    el.setAttribute('aria-labelledby', 'lpdfH1');
+    var admin = isAdmin();
+    el.innerHTML = '<header class="lpdf-top">' +
+        '<button type="button" class="lpdf-x" data-lp="close" aria-label="' + lpE(lpT('cpdf.close')) + '">' + LPDF_ICON.back + '</button>' +
+        '<div class="lpdf-brand" data-short="' + lpE(lpT('cpdf.title')) + '"><b>LUX COMICS</b><span id="lpdfCrumb">' + lpE(lpT('cpdf.crumb')) + '</span></div>' +
+        '<span class="lpdf-badge">' + LPDF_ICON.crown + '<span class="lpdf-long">' + lpE(admin ? lpT('cpdf.badgeAdmin') : lpT('cpdf.badgeCollab')) + '</span><span class="lpdf-short" hidden>' + lpE(admin ? lpT('cpdf.badgeAdminShort') : '') + '</span></span>' +
+        (admin ? '<button type="button" class="lpdf-who" data-lp="who">' + lpE(lpT('cpdf.who.btn')) + '</button>' : '') +
+      '</header>' +
+      '<div class="lpdf-scroll" id="lpdfScroll"><div class="lpdf-in" id="lpdfIn"></div></div>' +
+      '<div class="lpdf-bar" id="lpdfBar"></div>';
+    document.body.appendChild(el);
+    document.documentElement.classList.add('lpdf-open');
+    LPDF.el = el;
+    lpWireRoot(el);
+    try { history.pushState({ lpdf: 1 }, ''); LPDF.hist = true; } catch(e){ LPDF.hist = false; }
+    var uid = currentUserId();
+    if(view === 'correggi' && item){ luxPdfFixOpen(item); return; }
+    var start = function(){
+      if(view === 'chi'){ LPDF.view = 'chi'; lpRender(); luxPdfWhoLoad(); return; }
+      LPDF.view = 'lavoro';
+      lpRender();
+      lpThumbAll(LPDF.st);
+      if(LPDF.st.step === 2) lpDescribeAll();
+    };
+    if(LPDF.st && LPDF.st.uid === uid && !LPDF.st.done){ start(); return; }
+    LPDF.st = null;
+    lpLoadDraft(uid).then(function(d){
+      if(d){ LPDF.st = d; LPDF.resumed = d.savedAt || Date.now(); if(d.step > 3) d.step = 3; }
+      else { LPDF.st = lpNew(); LPDF.resumed = 0; }
+      start();
+    });
+  });
+}
+function luxPdfClose(fromHistory){
+  if(!LPDF.el) return;
+  if(LPDF.busy){ luxToast(lpT('cpdf.p.leave')); if(fromHistory){ try { history.pushState({ lpdf: 1 }, ''); } catch(e){} } return; }
+  if(LPDF.run) LPDF.run.stop = true;
+  if(LPDF.st && !LPDF.st.done) lpSave();
+  var el = LPDF.el;
+  LPDF.el = null;
+  el.parentNode.removeChild(el);
+  document.documentElement.classList.remove('lpdf-open');
+  if(LPDF.st && LPDF.st.done){ lpRevokeAll(); LPDF.st = null; }
+  LPDF.view = 'lavoro'; LPDF.fix = null;
+  if(LPDF.hist && !fromHistory){ LPDF.hist = false; try { history.back(); } catch(e){} }
+  LPDF.hist = false;
+}
+window.addEventListener('popstate', function(){ if(LPDF.el && LPDF.hist){ LPDF.hist = false; luxPdfClose(true); } });
+window.addEventListener('beforeunload', function(e){ if(LPDF.busy){ e.preventDefault(); e.returnValue = lpT('cpdf.p.leave'); return e.returnValue; } });
+
+/* ---------------- disegnare ---------------- */
+function lpRender(){
+  if(!LPDF.el) return;
+  var box = document.getElementById('lpdfIn'), bar = document.getElementById('lpdfBar'), crumb = document.getElementById('lpdfCrumb');
+  var html = '', barHtml = '';
+  if(crumb) crumb.textContent = LPDF.view === 'chi' ? lpT('cpdf.who.crumb') : lpT('cpdf.crumb');
+  if(LPDF.view === 'chi'){ html = luxPdfWhoHtml(); }
+  else if(LPDF.view === 'correggi'){ html = luxPdfFixHtml(); barHtml = luxPdfFixBar(); }
+  else {
+    var st = LPDF.st;
+    html = lpStepsHtml(st);
+    if(st.done) html += lpStep4Html(st);
+    else if(st.step === 1){ html += lpStep1Html(st); barHtml = lpBar1(st); }
+    else if(st.step === 2){ html += lpStep2Html(st); barHtml = lpBar2(st); }
+    else { html += (LPDF.view === 'rivedi' ? lpReviewHtml(st) : lpStep3Html(st)); barHtml = lpBar3(st); }
+  }
+  box.innerHTML = html;
+  bar.innerHTML = barHtml;
+  bar.hidden = !barHtml;
+}
+function lpFocusTop(){
+  var sc = document.getElementById('lpdfScroll'); if(sc) sc.scrollTop = 0;
+  var h = document.getElementById('lpdfH1');
+  if(h){ h.setAttribute('tabindex', '-1'); try { h.focus({ preventScroll: true }); } catch(e){} }
+}
+function lpStepsHtml(st){
+  var cur = st.done ? 4 : st.step, names = [lpT('cpdf.s1'), lpT('cpdf.s2'), lpT('cpdf.s3'), lpT('cpdf.s4')];
+  var can = lpCanReach(st);
+  var li = names.map(function(nm, i){
+    var n = i + 1, cls = n < cur ? 'is-done' : n === cur ? 'is-cur' : '';
+    var dis = st.done || n === cur || n === 4 || !can[n];
+    return '<li class="' + cls + '"' + (n === cur ? ' aria-current="step"' : '') + '><button type="button" data-lp="step" data-n="' + n + '"' + (dis ? ' disabled' : '') + '>' +
+      '<span class="lpdf-sn">' + (n < cur || st.done ? LPDF_ICON.check : n) + '</span>' + lpE(nm) + '</button></li>';
+  }).join('');
+  var dots = names.map(function(nm, i){ return '<b class="' + (i + 1 === cur ? 'on' : '') + '"></b>'; }).join('');
+  return '<ol class="lpdf-steps" aria-label="' + lpE(lpT('cpdf.steps')) + '">' + li + '</ol>' +
+    '<div class="lpdf-mstep"><span>' + lpE(lpT('cpdf.stepOf', { n: cur, name: names[cur - 1] })) + '</span><i aria-hidden="true">' + dots + '</i></div>';
+}
+function lpCanReach(st){
+  var ready = lpDescrReady(st), ok2 = !lpMissing(st).length;
+  return { 1: true, 2: ok2, 3: ok2 && ready.all && !!(st.syn && (st.syn.t || '').trim()), 4: false };
+}
+
+/* ---------- passo 1: le immagini ---------- */
+function lpSlotHtml(slot, ref, kick, name){
+  var id = 'lpdfF_' + slot;
+  var body = ref
+    ? '<img class="lpdf-shot" data-k="' + ref.k + '" src="' + lpE(lpThumbSrc(ref)) + '" alt="' + lpE(name) + '">' +
+      '<div class="lpdf-row"><label class="lpdf-btn" for="' + id + '">' + lpE(lpT('cpdf.change')) + '</label>' +
+      '<button type="button" class="lpdf-btn is-quiet" data-lp="rm" data-slot="' + slot + '">' + lpE(lpT('cpdf.remove')) + '</button></div>'
+    : '<label class="lpdf-drop" for="' + id + '" data-drop="' + slot + '">' + LPDF_ICON.img + '<b>' + lpE(lpT('cpdf.pick')) + '</b><small>' + lpE(lpT('cpdf.pickHint')) + '</small></label>';
+  return '<div class="lpdf-card lpdf-c-one" data-slotcard="' + slot + '">' +
+    '<div class="lpdf-h"><span class="lpdf-kick">' + lpE(kick) + '</span><h2>' + lpE(name) + '</h2></div>' + body +
+    '<input type="file" class="lpdf-file" id="' + id + '" accept="image/jpeg,image/png,image/webp,image/*" data-pick="' + slot + '">' +
+  '</div>';
+}
+function lpStep1Html(st){
+  var pages = lpPages(st), I = st.img, nt = I.tav.length;
+  var firstTav = I.cover ? 2 : 1, lastTav = firstTav + Math.max(nt, 1) - 1;
+  var dedN = firstTav + nt, backN = dedN + (I.ded ? 1 : 0);
+  var draft = LPDF.resumed ? '<div class="lpdf-note">' + lpE(lpT('cpdf.resumed', { when: lpWhen(LPDF.resumed) })) + ' <button type="button" class="lpdf-link" data-lp="restart">' + lpE(lpT('cpdf.restart')) + '</button></div>' : '';
+  var tiles = I.tav.map(function(r, i){
+    var sel = LPDF.sel === i;
+    return '<button type="button" class="lpdf-tile" draggable="true" data-lp="tile" data-i="' + i + '" aria-pressed="' + (sel ? 'true' : 'false') + '" aria-label="' + lpE(lpT('cpdf.tavN', { n: i + 1 })) + '">' +
+      '<img data-k="' + r.k + '" src="' + lpE(lpThumbSrc(r)) + '" alt="" draggable="false"><span>' + (i + 1) + '</span></button>';
+  }).join('') || '<div class="lpdf-empty">' + lpE(lpT('cpdf.noTav')) + '</div>';
+  var selBar = (LPDF.sel != null && I.tav[LPDF.sel])
+    ? '<div class="lpdf-selbar"><b>' + lpE(lpT('cpdf.tavN', { n: LPDF.sel + 1 })) + '</b>' +
+        '<button type="button" class="lpdf-btn" data-lp="mv" data-d="-1"' + (LPDF.sel === 0 ? ' disabled' : '') + '>' + LPDF_ICON.back + lpE(lpT('cpdf.moveBack')) + '</button>' +
+        '<button type="button" class="lpdf-btn" data-lp="mv" data-d="1"' + (LPDF.sel === nt - 1 ? ' disabled' : '') + '>' + lpE(lpT('cpdf.moveFwd')) + LPDF_ICON.next + '</button>' +
+        '<button type="button" class="lpdf-btn is-warn" data-lp="rmtav">' + lpE(lpT('cpdf.remove')) + '</button></div>'
+    : (nt ? '<p class="lpdf-dim">' + lpE(lpT('cpdf.tapHint')) + '</p>' : '');
+  var miss = lpMissing(st);
+  var listRow = function(cls, label, page){ return '<li class="' + cls + '"><span>' + lpE(label) + '</span><span>' + lpE(page) + '</span></li>'; };
+  var list = listRow(I.cover ? '' : 'is-miss', lpT('cpdf.cover'), I.cover ? lpT('cpdf.p1', { n: 1 }) : '—') +
+    listRow(nt ? '' : 'is-miss', nt === 1 ? lpT('cpdf.oneTav') : lpT('cpdf.nTav', { n: nt }), nt ? (nt === 1 ? lpT('cpdf.p1', { n: firstTav }) : lpT('cpdf.pRange', { a: firstTav, b: lastTav })) : '—') +
+    (I.ded ? listRow('', lpT('cpdf.ded'), lpT('cpdf.p1', { n: dedN })) : '') +
+    listRow(I.back ? '' : 'is-miss', lpT('cpdf.back'), I.back ? lpT('cpdf.p1', { n: backN }) : '—');
+  return '<div class="lpdf-head"><h1 id="lpdfH1">' + lpE(lpT('cpdf.title')) + '</h1><p>' + lpE(lpT('cpdf.lead1')) + '</p></div>' + draft +
+    '<div class="lpdf-grid">' +
+      '<section class="lpdf-imgs" aria-label="' + lpE(lpT('cpdf.s1')) + '">' +
+        lpSlotHtml('cover', I.cover, lpT('cpdf.pageN', { n: 1 }), lpT('cpdf.cover')) +
+        '<div class="lpdf-card lpdf-c-tav">' +
+          '<div class="lpdf-row is-end"><div class="lpdf-h"><span class="lpdf-kick">' + lpE(nt > 1 ? lpT('cpdf.pagesRange', { a: firstTav, b: lastTav }) : lpT('cpdf.pageN', { n: firstTav })) + '</span>' +
+            '<h2>' + lpE(lpT('cpdf.tav')) + ' <small>· ' + nt + '</small></h2></div>' +
+            '<div class="lpdf-row"><label class="lpdf-btn" for="lpdfF_tav">' + LPDF_ICON.plus + lpE(lpT('cpdf.addTav')) + '</label>' +
+            (nt > 1 ? '<button type="button" class="lpdf-btn is-quiet" data-lp="sort">' + lpE(lpT('cpdf.sortName')) + '</button>' : '') + '</div></div>' +
+          '<div class="lpdf-tiles" id="lpdfTiles" data-drop="tav">' + tiles + '</div>' + selBar +
+          '<input type="file" class="lpdf-file" id="lpdfF_tav" accept="image/jpeg,image/png,image/webp,image/*" multiple data-pick="tav">' +
+        '</div>' +
+        '<div class="lpdf-c-col">' +
+          lpSlotHtml('ded', I.ded, lpT('cpdf.optional', { n: dedN }), lpT('cpdf.ded')) +
+          lpSlotHtml('back', I.back, lpT('cpdf.last', { n: backN }), lpT('cpdf.back')) +
+        '</div>' +
+      '</section>' +
+      '<aside class="lpdf-sum" aria-label="' + lpE(lpT('cpdf.willHave')) + '">' +
+        '<div class="lpdf-big"><span>' + lpE(lpT('cpdf.willHave')) + '</span><b>' + lpE(lpT('cpdf.nPages', { n: pages.length })) + '</b></div>' +
+        '<ol class="lpdf-list">' + list + '</ol>' +
+        '<p class="lpdf-dim">' + lpE(lpT('cpdf.weight', { mb: lpMb(lpEstimate(st)) })) + '</p>' +
+        (miss.length ? '<p class="lpdf-err">' + lpE(lpT('cpdf.missing', { list: miss.join(', ') })) + '</p>' : '') +
+        '<div class="lpdf-acts"><button type="button" class="lpdf-btn is-go" data-lp="go" data-n="2"' + (miss.length ? ' disabled' : '') + '>' + lpE(lpT('cpdf.toDescr')) + LPDF_ICON.go + '</button>' +
+        '<button type="button" class="lpdf-btn is-quiet" data-lp="later">' + lpE(lpT('cpdf.saveLater')) + '</button></div>' +
+      '</aside>' +
+    '</div>';
+}
+function lpBar1(st){
+  var miss = lpMissing(st);
+  return '<div class="lpdf-bar-t"><b>' + lpE(lpT('cpdf.nPages', { n: lpPages(st).length })) + '</b><span>' + lpE(lpT('cpdf.estMb', { mb: lpMb(lpEstimate(st)) })) + '</span></div>' +
+    '<button type="button" class="lpdf-btn is-go" data-lp="go" data-n="2"' + (miss.length ? ' disabled' : '') + '>' + lpE(lpT('cpdf.next')) + LPDF_ICON.go + '</button>';
+}
+function lpWhen(ts){
+  var d = new Date(ts);
+  try { return d.toLocaleDateString(luxLocale(), { day: 'numeric', month: 'long' }) + ', ' + d.toLocaleTimeString(luxLocale(), { hour: '2-digit', minute: '2-digit' }); }
+  catch(e){ return d.toISOString().slice(0, 16).replace('T', ' '); }
+}
+// i file scelti: ognuno si apre davvero (altrimenti si dice quale non va), poi entra nella bozza
+function lpAddFiles(slot, files){
+  var st = LPDF.st, list = Array.prototype.slice.call(files || []).filter(function(f){ return f && f.size; });
+  if(!list.length) return;
+  if(slot === 'tav') list.sort(function(a, b){ return String(a.name || '').localeCompare(String(b.name || ''), undefined, { numeric: true, sensitivity: 'base' }); });
+  else list = list.slice(0, 1);
+  var made = [];
+  return list.reduce(function(p, f){
+    return p.then(function(){
+      return luxLoadImg(f).then(function(src){
+        var ref = { k: lpId(), name: String(f.name || 'immagine').slice(0, 120), type: f.type || 'image/jpeg', size: f.size, w: src.w, h: src.h, file: f };
+        src.done();
+        made.push(ref);
+      }, function(){ luxToast(lpT('cpdf.badFile', { name: f.name || '' })); });
+    });
+  }, Promise.resolve()).then(function(){
+    if(!made.length || LPDF.st !== st) return;
+    var gone = [];
+    if(slot === 'tav') st.img.tav = st.img.tav.concat(made);
+    else { if(st.img[slot]) gone.push(st.img[slot].k); st.img[slot] = made[0]; }
+    lpDelImgs(gone);
+    return Promise.all(made.map(lpPutImg)).then(function(oks){
+      if(oks.some(function(x){ return !x; })) LPDF.noDraft = true;
+      lpSaveSoon();
+      lpRender();
+      lpThumbAll(st);
+    });
+  });
+}
+function lpRemove(slot){
+  var st = LPDF.st, ref = st.img[slot];
+  if(!ref) return;
+  st.img[slot] = null;
+  lpDelImgs([ref.k]);
+  lpSaveSoon(); lpRender();
+}
+function lpMove(from, to){
+  var tav = LPDF.st.img.tav;
+  if(from < 0 || from >= tav.length || to < 0 || to >= tav.length || from === to) return;
+  var x = tav.splice(from, 1)[0];
+  tav.splice(to, 0, x);
+  LPDF.sel = to;
+  lpSaveSoon(); lpRender();
+  var b = LPDF.el && LPDF.el.querySelector('.lpdf-tile[data-i="' + to + '"]'); if(b) b.focus();
+}
+
+/* ---------- passo 2: le descrizioni ---------- */
+function lpDescrReady(st){
+  var pages = lpPages(st), done = 0, waiting = 0;
+  pages.forEach(function(p){ var d = st.descr[p.ref.k]; if(d && (d.t || '').trim()) done++; else waiting++; });
+  return { all: pages.length > 0 && waiting === 0, done: done, total: pages.length };
+}
+function lpAdultCount(st){ return lpPages(st).filter(function(p){ var d = st.descr[p.ref.k]; return d && (d.a || d.r); }).length; }
+function lpStep2Html(st){
+  var pages = lpPages(st), R = lpDescrReady(st), run = LPDF.run;
+  var pct = R.total ? Math.round(R.done / R.total * 100) : 0;
+  var eta = '';
+  if(R.all && st.descrMs) eta = lpT('cpdf.took', { m: Math.max(1, Math.round(st.descrMs / 60000)) });
+  else if(run && run.avg) { var left = (R.total - R.done) * run.avg / 2; eta = left < 45000 ? lpT('cpdf.etaSoon') : lpT('cpdf.eta', { m: Math.max(1, Math.round(left / 60000)) }); }
+  else if(run && !run.stop) eta = lpT('cpdf.starting');
+  var err = LPDF.err2 ? '<div class="lpdf-note is-err" role="alert">' + LPDF_ICON.warn.replace('<svg', '<svg width="18" height="18"') + '<span>' + lpE(LPDF.err2) + '</span> <button type="button" class="lpdf-btn is-sm" data-lp="retry2">' + lpE(lpT('cpdf.retry')) + '</button></div>' : '';
+  var showAll = !!LPDF.showAll, limit = 6;
+  var cards = pages.map(function(p, i){ return (showAll || i < limit || i >= pages.length - 2) ? lpCardHtml(st, p) : ''; }).join('');
+  var hidden = showAll ? 0 : Math.max(0, pages.length - limit - 2);
+  return '<div class="lpdf-head"><h1 id="lpdfH1">' + lpE(lpT('cpdf.h2')) + '</h1><p>' + lpE(lpT('cpdf.lead2')) + '</p></div>' +
+    '<div class="lpdf-status" role="status" id="lpdfStatus"><b>' + lpE(lpT('cpdf.read', { k: R.done, n: R.total })) + '</b><span class="lpdf-prog"><i style="width:' + pct + '%"></i></span><span>' + lpE(eta) + '</span></div>' + err +
+    '<div class="lpdf-grid"><div class="lpdf-main">' + lpSynHtml(st) +
+      '<section class="lpdf-pages" aria-labelledby="lpdfByPage" style="display:flex;flex-direction:column;gap:14px">' +
+        '<div class="lpdf-row is-end"><h2 id="lpdfByPage" style="margin:0;font-family:\'Cinzel\',Georgia,serif;font-size:22px">' + lpE(lpT('cpdf.byPage')) + '</h2></div>' +
+        '<div class="lpdf-plist" id="lpdfPlist">' + cards + '</div>' +
+        (hidden ? '<button type="button" class="lpdf-btn" data-lp="more" style="align-self:flex-start">' + lpE(lpT('cpdf.showMore', { n: hidden })) + '</button>' : (pages.length > limit + 2 ? '<button type="button" class="lpdf-btn is-quiet" data-lp="less" style="align-self:flex-start">' + lpE(lpT('cpdf.showLess')) + '</button>' : '')) +
+      '</section></div>' +
+      '<aside class="lpdf-side">' +
+        '<div class="lpdf-card"><h2>' + lpE(lpT('cpdf.where')) + '</h2><ul><li>' + lpE(lpT('cpdf.where1')) + '</li><li>' + lpE(lpT('cpdf.where2')) + '</li><li>' + lpE(lpT('cpdf.where3')) + '</li></ul></div>' +
+        '<div class="lpdf-card is-gold"><div class="lpdf-switchrow"><label for="lpdfRe">' + lpE(lpT('cpdf.reread')) + '</label>' +
+          '<button type="button" class="lpdf-sw" id="lpdfRe" role="switch" aria-checked="' + (st.rileggo ? 'true' : 'false') + '" data-lp="reread"><span></span></button></div>' +
+          '<p class="lpdf-dim" id="lpdfReTxt">' + lpE(st.rileggo ? lpT('cpdf.rereadOn') : lpT('cpdf.rereadOff')) + '</p></div>' +
+        '<div class="lpdf-card is-dash"><h2 style="font-size:17px;color:var(--gold-bright)">' + lpE(lpT('cpdf.mistakes')) + '</h2><p>' + lpE(lpT('cpdf.mistakesP')) + '</p></div>' +
+        '<div class="lpdf-acts"><button type="button" class="lpdf-btn is-go" data-lp="go" data-n="3"' + (lpCanReach(st)[3] ? '' : ' disabled') + '>' + lpE(lpT('cpdf.toPdf')) + LPDF_ICON.go + '</button>' +
+          '<button type="button" class="lpdf-btn is-quiet" data-lp="go" data-n="1">' + lpE(lpT('cpdf.backImgs')) + '</button></div>' +
+      '</aside></div>';
+}
+function lpBar2(st){
+  var R = lpDescrReady(st);
+  return '<div class="lpdf-bar-t"><b>' + R.done + ' / ' + R.total + '</b><span>' + lpE(lpT('cpdf.s2')) + '</span></div>' +
+    '<button type="button" class="lpdf-btn is-go" data-lp="go" data-n="3"' + (lpCanReach(st)[3] ? '' : ' disabled') + '>' + lpE(lpT('cpdf.next')) + LPDF_ICON.go + '</button>';
+}
+function lpSynHtml(st){
+  var R = lpDescrReady(st), s = st.syn, body;
+  if(s && (s.t != null)){
+    var chars = lpCharsSeen(st), unk = lpUnknownSeen(st), ad = lpAdultCount(st), ref = lpPages(st).filter(function(p){ var d = st.descr[p.ref.k]; return d && d.r; }).length;
+    var chips = chars.map(function(c){ return '<span class="lpdf-chip">' + lpE(c) + '</span>'; }).join('') +
+      (unk.length ? '<span class="lpdf-chip is-unk">' + lpE(unk.length === 1 ? lpT('cpdf.unknown1', { who: unk[0] }) : lpT('cpdf.unknownN', { n: unk.length, who: unk.slice(0, 3).join(', ') })) + '</span>' : '');
+    var adult = ref ? '<div class="lpdf-ok is-warn">' + LPDF_ICON.warn + '<span>' + lpE(lpT('cpdf.refusedNote', { n: ref })) + '</span></div>'
+      : ad ? '<div class="lpdf-ok is-warn">' + LPDF_ICON.warn + '<span>' + lpE(ad === 1 ? lpT('cpdf.adult1') : lpT('cpdf.adultN', { n: ad })) + '</span></div>'
+      : '<div class="lpdf-ok">' + LPDF_ICON.check + '<span>' + lpE(lpT('cpdf.noAdult')) + '</span></div>';
+    body = '<label for="lpdfSyn" class="lpdf-dim">' + lpE(lpT('cpdf.synLabel')) + '</label>' +
+      '<textarea id="lpdfSyn" rows="4" data-in="syn">' + lpE(s.t) + '</textarea>' +
+      (s.e ? '<p class="lpdf-err">' + lpE(lpT('cpdf.synFail')) + ' <button type="button" class="lpdf-link" data-lp="syn">' + lpE(lpT('cpdf.retry')) + '</button></p>' : '') +
+      (chips ? '<div class="lpdf-chips"><span class="lpdf-dim">' + lpE(lpT('cpdf.chars')) + '</span>' + chips + '</div>' : '') + adult;
+  } else if(R.all){
+    body = '<div class="lpdf-wait"><span class="lpdf-spin"></span>' + lpE(lpT('cpdf.synWriting')) + '</div>';
+  } else body = '<p class="lpdf-dim">' + lpE(lpT('cpdf.synWait')) + '</p>';
+  return '<section class="lpdf-card is-gold lpdf-syn" aria-labelledby="lpdfSynH" id="lpdfSynBox"><div class="lpdf-row is-end"><h2 id="lpdfSynH" style="font-size:22px">' + lpE(lpT('cpdf.syn')) + '</h2><span class="lpdf-dim">' + lpE(lpT('cpdf.synWhere')) + '</span></div>' + body + '</section>';
+}
+function lpCharsSeen(st){
+  var seen = [];
+  lpPages(st).forEach(function(p){ var d = st.descr[p.ref.k]; (d && d.p || []).forEach(function(n){ if(seen.indexOf(n) === -1) seen.push(n); }); });
+  return seen;
+}
+function lpUnknownSeen(st){
+  var seen = [], low = [];
+  lpPages(st).forEach(function(p){ var d = st.descr[p.ref.k]; (d && d.u || []).forEach(function(n){ var l = String(n).toLowerCase(); if(low.indexOf(l) === -1){ low.push(l); seen.push(n); } }); });
+  return seen;
+}
+function lpCardHtml(st, p){
+  var d = st.descr[p.ref.k], run = LPDF.run, k = p.ref.k, edit = LPDF.edit === k;
+  var name = lpPageName(p), body;
+  if(edit || (d && d.r && !(d.t || '').trim())){
+    body = (d && d.r ? '<p class="lpdf-doubt">' + lpE(lpT('cpdf.refused')) + '</p>' : '') +
+      '<textarea class="lpdf-ta" rows="4" id="lpdfTa_' + k + '" aria-label="' + lpE(name) + '">' + lpE(d ? d.t || '' : '') + '</textarea>' +
+      '<div class="lpdf-row"><button type="button" class="lpdf-btn is-sm" data-lp="fixsave" data-k="' + k + '">' + lpE(lpT('cpdf.save')) + '</button>' +
+      (edit ? '<button type="button" class="lpdf-btn is-sm is-quiet" data-lp="fixno">' + lpE(lpT('cpdf.cancel')) + '</button>' : '') + '</div>';
+  } else if(d && (d.t || '').trim()){
+    body = '<p>' + lpE(d.t) + '</p>' +
+      (d.s ? '<p class="lpdf-say"><b>' + lpE(lpT('cpdf.lettering')) + '</b> ' + lpE(d.s) + '</p>' : '') +
+      (d.d ? '<p class="lpdf-doubt">' + lpE(lpT('cpdf.doubt', { d: d.d })) + '</p>' : '') +
+      '<button type="button" class="lpdf-btn is-sm is-quiet" data-lp="fix" data-k="' + k + '" style="align-self:flex-start">' + lpE(lpT('cpdf.fix')) + '</button>';
+  } else if(d && d.e){
+    body = '<p class="lpdf-doubt">' + lpE(lpT('cpdf.failed')) + '</p><button type="button" class="lpdf-btn is-sm" data-lp="retry2" style="align-self:flex-start">' + lpE(lpT('cpdf.retry')) + '</button>';
+  } else if(run && run.now && run.now[k]){
+    body = '<div class="lpdf-wait"><span class="lpdf-spin"></span>' + lpE(lpT('cpdf.reading')) + '</div>';
+  } else body = '<p class="lpdf-dim">' + lpE(lpT('cpdf.waiting')) + '</p>';
+  var warn = d && (d.r || d.d || d.e);
+  return '<article class="lpdf-pc' + (warn ? ' is-warn' : '') + '" id="lpdfPc_' + k + '"><img data-k="' + k + '" src="' + lpE(lpThumbSrc(p.ref)) + '" alt="">' +
+    '<div class="lpdf-pc-b"><div class="lpdf-pc-h"><h3>' + lpE(name) + '</h3><span>' + lpE(lpT('cpdf.p1', { n: p.n })) + '</span></div>' + body + '</div></article>';
+}
+function lpUpdCard(k){
+  if(!LPDF.el || LPDF.view !== 'lavoro' || !LPDF.st || LPDF.st.step !== 2) return;
+  var el = document.getElementById('lpdfPc_' + k);
+  if(el && LPDF.edit !== k){
+    var p = lpPages(LPDF.st).filter(function(x){ return x.ref.k === k; })[0];
+    if(p){ var tmp = document.createElement('div'); tmp.innerHTML = lpCardHtml(LPDF.st, p); el.parentNode.replaceChild(tmp.firstChild, el); }
+  }
+  lpUpdStatus();
+}
+function lpUpdStatus(){
+  if(!LPDF.el || LPDF.view !== 'lavoro' || !LPDF.st || LPDF.st.step !== 2) return;
+  var st = LPDF.st, tmp = document.createElement('div');
+  tmp.innerHTML = lpStep2Html(st);
+  var swap = function(sel){ var a = LPDF.el.querySelector(sel), b = tmp.querySelector(sel); if(a && b) a.parentNode.replaceChild(b, a); };
+  swap('#lpdfStatus');
+  if(!document.activeElement || document.activeElement.id !== 'lpdfSyn') swap('#lpdfSynBox');
+  var oldErr = LPDF.el.querySelector('.lpdf-note.is-err'), newErr = tmp.querySelector('.lpdf-note.is-err'), status = LPDF.el.querySelector('#lpdfStatus');
+  if(oldErr) oldErr.parentNode.removeChild(oldErr);
+  if(newErr && status) status.parentNode.insertBefore(newErr, status.nextSibling);
+  var go = LPDF.el.querySelectorAll('[data-lp="go"][data-n="3"]'), ok = lpCanReach(st)[3];
+  Array.prototype.forEach.call(go, function(b){ b.disabled = !ok; });
+  var bar = document.getElementById('lpdfBar'); if(bar) bar.innerHTML = lpBar2(st);
+}
+
+// la funzione descrivi-pagine (Claude)
+function lpCall(body){
+  return refreshSessionIfNeeded().then(function(){
+    var s = getSession();
+    if(!s || !s.access_token) throw lpErr('auth');
+    return fetch(SUPABASE_URL + '/functions/v1/descrivi-pagine', { method: 'POST', headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  }).then(function(r){
+    return r.json().catch(function(){ return null; }).then(function(j){
+      if(r.ok && j && j.ok) return j;
+      var code = (j && j.code) || (r.status === 404 ? 'funzione' : r.status === 401 ? 'auth' : r.status === 403 ? 'permesso' : 'altro');
+      if(r.status === 404 && j && /not.?found/i.test(String(j.message || j.msg || j.error || ''))) code = 'funzione';
+      throw lpErr(code, j && j.error, r.status);
+    });
+  }, function(e){ if(e && e.lpdf) throw e; throw lpErr('rete'); });
+}
+function lpErrText(e){
+  var code = (e && e.code) || 'altro';
+  var key = 'cpdf.e.' + code, msg = lpT(key);
+  if(msg === key) msg = lpT('cpdf.e.altro');
+  if(!isAdmin() && /^(funzione|no_key|chiave_non_valida|credito|modello|sql)$/.test(code)) msg = lpT('cpdf.e.tellAdmin', { msg: msg });
+  return msg;
+}
+function lpFatal(e){ return e && /^(funzione|no_key|chiave_non_valida|credito|modello|sql|permesso|auth)$/.test(e.code); }
+function lpB64(blob){
+  return new Promise(function(res, rej){
+    var fr = new FileReader();
+    fr.onload = function(){ var s = String(fr.result || ''); res(s.slice(s.indexOf(',') + 1)); };
+    fr.onerror = function(){ rej(fr.error || new Error('lettura')); };
+    fr.readAsDataURL(blob);
+  });
+}
+// l'immagine per Claude: al massimo 2576 px e circa 4700 quadretti da 28×28 (oltre li rimpicciolirebbe lui)
+function lpAiImage(ref){
+  return luxLoadImg(ref.file).then(function(src){
+    var w = src.w, h = src.h, k = Math.min(1, LPDF_AI_EDGE / Math.max(w, h));
+    while(k > 0.05 && Math.ceil(w * k / 28) * Math.ceil(h * k / 28) > LPDF_AI_TOK) k *= 0.97;
+    return luxRenderImage(src, Math.max(1, Math.round(Math.max(w, h) * k)), 0.85, { bg: '#fff' }).then(function(b){ src.done(); return b; }, function(e){ src.done(); throw e; });
+  }).then(lpB64);
+}
+function lpLoadUrl(url){
+  return new Promise(function(res, rej){
+    var im = new Image();
+    im.crossOrigin = 'anonymous';
+    im.onload = function(){ res(im); };
+    im.onerror = function(){ rej(new Error('ritratto')); };
+    im.src = url;
+  });
+}
+// il foglio dei personaggi: i ritratti del sito con il nome sotto (una sola immagine, la stessa per tutte le pagine)
+function lpCastSheet(){
+  if(LPDF.cast) return LPDF.cast;
+  var list = charList(false).filter(function(c){ return characterImages && characterImages[c.id]; }).slice(0, 12);
+  if(!list.length) return (LPDF.cast = Promise.resolve(null));
+  LPDF.cast = Promise.all(list.map(function(c){
+    return lpLoadUrl(characterImages[c.id]).then(function(im){ return { c: c, im: im }; }, function(){ return null; });
+  })).then(function(arr){
+    arr = arr.filter(Boolean);
+    if(!arr.length) return null;
+    var cols = Math.min(5, arr.length), rows = Math.ceil(arr.length / cols), cw = 300, ch = 400, lh = 52;
+    var cv = document.createElement('canvas'); cv.width = cols * cw; cv.height = rows * (ch + lh);
+    var g = cv.getContext('2d');
+    g.fillStyle = '#ffffff'; g.fillRect(0, 0, cv.width, cv.height);
+    arr.forEach(function(x, i){
+      var col = i % cols, row = Math.floor(i / cols), x0 = col * cw + 8, y0 = row * (ch + lh) + 8, bw = cw - 16, bh = ch - 16;
+      var iw = x.im.naturalWidth || x.im.width, ih = x.im.naturalHeight || x.im.height, s = Math.max(bw / iw, bh / ih);
+      var sw = bw / s, sh = bh / s, sx = (iw - sw) / 2, sy = Math.max(0, (ih - sh) * 0.2);
+      try { g.drawImage(x.im, sx, sy, sw, sh, x0, y0, bw, bh); } catch(e){}
+      g.fillStyle = '#111'; g.font = 'bold 30px Georgia, serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText(String(x.c.name || x.c.id).slice(0, 18), col * cw + cw / 2, row * (ch + lh) + ch + lh / 2 - 4);
+    });
+    return luxEncode(cv, 'image/jpeg', 0.82).then(lpB64);
+  }).catch(function(){ return null; });
+  return LPDF.cast;
+}
+function lpCastList(){
+  return charList(false).map(function(c){ return { nome: String(c.name || c.id), ruolo: (function(){ try { return charRole(c) || ''; } catch(e){ return ''; } })() }; });
+}
+// la serie: dal titolo letto sulla copertina (o scelto nella scheda), con il capitolo prima
+function lpSeriesList(){
+  var seen = {}, out = [];
+  getCatalog(true).forEach(function(i){ var s = String(i.series_key || '').trim(); if(s && !seen[s.toLowerCase()]){ seen[s.toLowerCase()] = 1; out.push(s); } });
+  return out.sort(function(a, b){ return a.localeCompare(b, undefined, { sensitivity: 'base' }); });
+}
+function lpSeriesLast(key){
+  var low = String(key || '').toLowerCase(), best = null;
+  getCatalog(true).forEach(function(i){ if(String(i.series_key || '').toLowerCase() === low && (!best || (Number(i.chapter_number) || 0) > (Number(best.chapter_number) || 0))) best = i; });
+  return best;
+}
+function lpSeriesGuess(title){
+  var low = String(title || '').trim().toLowerCase();
+  if(!low) return '';
+  var list = lpSeriesList();
+  for(var i = 0; i < list.length; i++) if(list[i].toLowerCase() === low) return list[i];
+  var hit = getCatalog(true).filter(function(x){ return String(x.title || '').trim().toLowerCase() === low && x.series_key; })[0];
+  return hit ? hit.series_key : '';
+}
+function lpSeriesCtx(st){
+  var key = st.form && st.form.serie && st.form.serie !== '__nuova' ? st.form.serie : lpSeriesGuess(st.coverTitle || '');
+  if(!key) return null;
+  var last = lpSeriesLast(key);
+  var ch = last && last.chapter_number ? Number(last.chapter_number) + 1 : null;
+  return { nome: key, capitolo: ch, precedente: last ? { titolo: last.title || '', sinossi: String(last.synopsis_it || last.synopsis || '').slice(0, 1200) } : null };
+}
+function lpDescribeAll(){
+  var st = LPDF.st;
+  if(!st || (LPDF.run && !LPDF.run.stop)) return;
+  var run = LPDF.run = { stop: false, now: {}, tried: {}, avg: 0, n: 0, t0: Date.now() };
+  LPDF.err2 = '';
+  var todo = function(){ return lpPages(st).filter(function(p){ var d = st.descr[p.ref.k]; return !(d && ((d.t || '').trim() || d.r)) && !run.now[p.ref.k] && !run.tried[p.ref.k]; }); };
+  var fail = null;
+  function one(p){
+    run.now[p.ref.k] = 1; run.tried[p.ref.k] = 1;
+    lpUpdCard(p.ref.k);
+    var t0 = Date.now(), all = lpPages(st);
+    var prima = all.filter(function(x){ return x.n < p.n && st.descr[x.ref.k] && st.descr[x.ref.k].t; }).slice(-12).map(function(x){ return { n: x.n, ruolo: x.ruolo, testo: String(st.descr[x.ref.k].t).slice(0, 600) }; });
+    return Promise.all([lpAiImage(p.ref), lpCastSheet()]).then(function(r){
+      return lpCall({ modo: 'pagina', immagine: r[0], tipo: 'image/jpeg', cast: r[1] || undefined, ruolo: p.ruolo, numero: p.n, totale: all.length, lingua: st.lingua,
+        titolo: (st.form && st.form.titolo) || st.coverTitle || '', serie: lpSeriesCtx(st) || undefined, personaggi: lpCastList(), prima: prima });
+    }).then(function(j){
+      delete run.now[p.ref.k];
+      if(j.rifiutata) st.descr[p.ref.k] = { r: true, t: '', en: '', s: '', p: [], u: [], a: true };
+      else {
+        var x = j.pagina || {};
+        st.descr[p.ref.k] = { t: x.descrizione || '', en: x.descrizione_en || '', enOk: true, s: x.scritte || '', l: x.lingua_scritte || '', p: x.personaggi || [], u: x.sconosciuti || [], a: !!x.adulti, d: x.dubbi || '' };
+        if(p.ruolo === 'copertina' && x.titolo_letto) st.coverTitle = x.titolo_letto;
+        if(j.modello) st.modello = j.modello;
+      }
+      run.n++; run.avg = ((run.avg * (run.n - 1)) + (Date.now() - t0)) / run.n;
+      lpSaveSoon();
+      lpUpdCard(p.ref.k);
+    }, function(e){
+      delete run.now[p.ref.k];
+      if(lpFatal(e)){ fail = e; run.stop = true; }
+      else { st.descr[p.ref.k] = { e: e.code || 'altro' }; if(!fail) fail = e; }
+      lpUpdCard(p.ref.k);
+    });
+  }
+  function worker(){
+    if(run.stop || LPDF.run !== run) return Promise.resolve();
+    var next = todo()[0];
+    if(!next) return Promise.resolve();
+    return one(next).then(worker);
+  }
+  // prima la copertina da sola (dice il titolo e la serie), poi due pagine per volta
+  var first = todo().filter(function(p){ return p.ruolo === 'copertina'; })[0];
+  (first ? one(first) : Promise.resolve()).then(function(){
+    if(run.stop) return;
+    return Promise.all([worker(), worker()]);
+  }).then(function(){
+    if(LPDF.run !== run) return;
+    run.stop = true;
+    if(fail) LPDF.err2 = lpErrText(fail);
+    var R = lpDescrReady(st);
+    if(R.all){
+      st.descrMs = st.descrMs || (Date.now() - run.t0);
+      if(!st.syn || st.syn.sig !== lpSig(st)) return lpSynopsis();
+    }
+  }).then(function(){ lpSaveSoon(); if(LPDF.st === st && st.step === 2) lpRender(); });
+}
+function lpSynopsis(){
+  var st = LPDF.st;
+  var pages = lpPages(st).map(function(p){ var d = st.descr[p.ref.k] || {}; return { n: p.n, ruolo: p.ruolo, testo: d.t || '', scritte: d.s || '', adulti: !!(d.a || d.r) }; });
+  var keepText = st.syn && st.syn.c ? st.syn.t : null;
+  st.syn = st.syn && st.syn.c ? st.syn : null;
+  lpUpdStatus();
+  return lpCall({ modo: 'sinossi', lingua: st.lingua, titolo: st.coverTitle || '', serie: lpSeriesCtx(st) || undefined, pagine: pages,
+    personaggi: charList(false).map(function(c){ return { id: c.id, nome: c.name || c.id }; }), generi: catList().map(function(c){ return c.id; }) }).then(function(j){
+    st.syn = { t: keepText != null ? keepText : (j.sinossi || ''), en: keepText != null ? '' : (j.sinossi_en || ''), enOk: keepText == null, c: keepText != null,
+      titolo: j.titolo || '', personaggio: j.personaggio || '', generi: j.generi || [], adulti: !!j.adulti, sig: lpSig(st) };
+    lpFormFill(st, true);
+  }, function(e){
+    st.syn = { t: keepText || '', en: '', enOk: false, c: true, e: e.code || 'altro', sig: lpSig(st), generi: [] };
+    if(lpFatal(e)) LPDF.err2 = lpErrText(e);
+    lpFormFill(st, true);
+  }).then(function(){ lpSaveSoon(); });
+}
+
+/* ---------- passo 3: il PDF e la scheda del titolo ---------- */
+function lpFormFill(st, fromSyn){
+  var f = st.form || (st.form = { titolo: '', serie: '', serieNuova: '', cap: '', pers: '', generi: [], adulti: null, quando: 'subito', data: '', ora: '18:00', auto: true });
+  var s = st.syn || {};
+  if(!f.titolo) f.titolo = s.titolo || st.coverTitle || '';
+  if(f.auto){
+    var guess = lpSeriesGuess(f.titolo || st.coverTitle || '');
+    if(guess){ f.serie = guess; var last = lpSeriesLast(guess); f.cap = last && last.chapter_number ? String(Number(last.chapter_number) + 1) : ''; if(last && !f.pers && last.character) f.pers = last.character; }
+    if(fromSyn && s.personaggio && !f.pers) f.pers = s.personaggio;
+    if(fromSyn && s.generi && s.generi.length && !f.generi.length) f.generi = s.generi.slice(0, 3);
+  }
+  if(!f.pers){ var cl = charList(false); f.pers = cl.length ? cl[0].id : 'Collaboratori'; }
+  if(!f.data){ var d = new Date(); d.setDate(d.getDate() + 1); f.data = luxLocalDate(d.getTime()); }
+}
+function lpAdultAuto(st){ return lpAdultCount(st) > 0 || !!(st.syn && st.syn.adulti); }
+function lpAdult(st){ return st.form && st.form.adulti != null ? !!st.form.adulti : lpAdultAuto(st); }
+function lpStep3Html(st){
+  lpFormFill(st, false);
+  var f = st.form, pages = lpPages(st), cur = Math.min(LPDF.cur || 0, pages.length - 1), p = pages[cur], d = st.descr[p.ref.k] || {};
+  var series = lpSeriesList(), admin = isAdmin();
+  var serOpts = '<option value="">' + lpE(lpT('cpdf.noSeries')) + '</option>' + series.map(function(s){ return '<option value="' + lpE(s) + '"' + (f.serie === s ? ' selected' : '') + '>' + lpE(s) + '</option>'; }).join('') +
+    '<option value="__nuova"' + (f.serie === '__nuova' ? ' selected' : '') + '>' + lpE(lpT('cpdf.newSeries')) + '</option>';
+  var chars = charList(false).map(function(c){ return '<option value="' + lpE(c.id) + '"' + (f.pers === c.id ? ' selected' : '') + '>' + lpE(c.name || c.id) + '</option>'; }).join('') +
+    '<option value="Collaboratori"' + (f.pers === 'Collaboratori' ? ' selected' : '') + '>' + lpE(t('collab.categoryOption')) + '</option>';
+  var genres = catList().map(function(c){ var on = f.generi.indexOf(c.id) !== -1; return '<button type="button" class="lpdf-pill" data-lp="genre" data-g="' + lpE(c.id) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + lpE(c.id) + '</button>'; }).join('');
+  var later = admin && f.quando === 'dopo';
+  var strip = pages.map(function(x, i){ return '<button type="button" data-lp="page" data-i="' + i + '" aria-label="' + lpE(lpT('cpdf.pageOf', { n: x.n, t: pages.length })) + '" aria-current="' + (i === cur ? 'true' : 'false') + '"><img data-k="' + x.ref.k + '" src="' + lpE(lpThumbSrc(x.ref)) + '" alt=""><span>' + x.n + '</span></button>'; }).join('');
+  var adult = lpAdult(st);
+  var title = (f.titolo || st.coverTitle || lpT('cpdf.title')).trim();
+  var goLabel = st.rileggo ? lpT('cpdf.goReview') : later ? lpT('cpdf.goSched') : lpT('cpdf.goPub');
+  var charName = charDisplayName(f.pers);
+  var note = st.rileggo ? lpT('cpdf.noteReview') : later ? lpT('cpdf.noteSched') : (f.pers && f.pers !== 'Collaboratori' ? lpT('cpdf.notePub', { char: charName }) : lpT('cpdf.notePubNoChar'));
+  return '<div class="lpdf-head"><h1 id="lpdfH1">' + lpE(lpT('cpdf.h3')) + '</h1><p>' + lpE(lpT('cpdf.lead3')) + '</p></div>' +
+    '<div class="lpdf-grid">' +
+      '<section class="lpdf-card lpdf-view" aria-label="PDF">' +
+        '<div class="lpdf-row is-end"><h2 style="font-size:22px">' + lpE(lpT('cpdf.pdfName', { title: title })) + '</h2><span class="lpdf-kick" style="color:var(--parchment-dim)">' + lpE(lpT('cpdf.pdfInfo', { n: pages.length, mb: lpMb(lpEstimate(st)) })) + '</span></div>' +
+        '<div class="lpdf-vb"><div class="lpdf-vimg"><img id="lpdfBig" data-k="' + p.ref.k + '" src="' + lpE(LPDF.big[p.ref.k] || lpThumbSrc(p.ref)) + '" alt="' + lpE(d.t || lpPageName(p)) + '"></div>' +
+          '<div class="lpdf-vtxt"><span class="lpdf-kick">' + lpE(lpT('cpdf.pageOf', { n: p.n, t: pages.length })) + '</span><h3>' + lpE(lpPageName(p)) + '</h3><p>' + lpE(d.t || '') + '</p>' +
+            '<div class="lpdf-nav"><button type="button" data-lp="page" data-i="' + Math.max(0, cur - 1) + '" aria-label="' + lpE(lpT('cpdf.prev')) + '"' + (cur === 0 ? ' disabled' : '') + '>' + LPDF_ICON.back + '</button>' +
+            '<button type="button" data-lp="page" data-i="' + Math.min(pages.length - 1, cur + 1) + '" aria-label="' + lpE(lpT('cpdf.nextPage')) + '"' + (cur === pages.length - 1 ? ' disabled' : '') + '>' + LPDF_ICON.next + '</button></div></div></div>' +
+        '<div class="lpdf-strip"><div>' + strip + '</div></div>' +
+      '</section>' +
+      '<form class="lpdf-card is-gold lpdf-form" id="lpdfForm" novalidate>' +
+        '<h2 style="font-size:22px">' + lpE(lpT('cpdf.card')) + '</h2>' +
+        '<div class="lpdf-f"><label for="lpdfFt">' + lpE(lpT('cpdf.fTitle')) + '</label><input id="lpdfFt" type="text" maxlength="160" data-in="titolo" value="' + lpE(f.titolo) + '"></div>' +
+        '<div class="lpdf-two"><div class="lpdf-f"><label for="lpdfFs">' + lpE(lpT('cpdf.fSeries')) + '</label><select id="lpdfFs" data-in="serie">' + serOpts + '</select></div>' +
+          '<div class="lpdf-f"' + (f.serie ? '' : ' hidden') + '><label for="lpdfFc">' + lpE(lpT('cpdf.fChapter')) + '</label><input id="lpdfFc" type="number" min="1" step="1" inputmode="numeric" data-in="cap" value="' + lpE(f.cap) + '"></div></div>' +
+        (f.serie === '__nuova' ? '<div class="lpdf-f"><label for="lpdfFn">' + lpE(lpT('cpdf.newSeriesName')) + '</label><input id="lpdfFn" type="text" maxlength="120" data-in="serieNuova" value="' + lpE(f.serieNuova) + '"></div>' : '') +
+        '<div class="lpdf-f"><label for="lpdfFp">' + lpE(lpT('cpdf.fChar')) + '</label><select id="lpdfFp" data-in="pers">' + chars + '</select></div>' +
+        (genres ? '<div class="lpdf-f"><span>' + lpE(lpT('cpdf.fGenres')) + '</span><div class="lpdf-row">' + genres + '</div></div>' : '') +
+        '<div class="lpdf-switchrow" style="padding:12px 14px;border-radius:8px;background:var(--void)"><label for="lpdfFa" style="font-size:17px">' + lpE(lpT('cpdf.fAdult')) + '<br><small class="lpdf-dim">' + lpE(lpT('cpdf.adultAuto')) + '</small></label>' +
+          '<button type="button" class="lpdf-sw" id="lpdfFa" role="switch" aria-checked="' + (adult ? 'true' : 'false') + '" data-lp="adult"><span></span></button></div>' +
+        '<fieldset class="lpdf-when"><legend>' + lpE(lpT('cpdf.when')) + '</legend><div class="lpdf-row" role="radiogroup">' +
+          '<button type="button" class="lpdf-pill" role="radio" data-lp="when" data-w="subito" aria-checked="' + (later ? 'false' : 'true') + '">' + lpE(lpT('cpdf.now')) + '</button>' +
+          (admin ? '<button type="button" class="lpdf-pill" role="radio" data-lp="when" data-w="dopo" aria-checked="' + (later ? 'true' : 'false') + '">' + lpE(lpT('cpdf.later')) + '</button>' : '') + '</div>' +
+          (later ? '<div class="lpdf-row"><input type="date" aria-label="' + lpE(lpT('cpdf.day')) + '" data-in="data" value="' + lpE(f.data) + '" style="flex:1 1 140px;min-height:46px;padding:0 10px;border-radius:8px;background:var(--void);border:1px solid rgba(201,162,77,.45)">' +
+            '<input type="time" aria-label="' + lpE(lpT('cpdf.hour')) + '" data-in="ora" value="' + lpE(f.ora) + '" style="flex:1 1 100px;min-height:46px;padding:0 10px;border-radius:8px;background:var(--void);border:1px solid rgba(201,162,77,.45)"></div>' : '') +
+        '</fieldset>' +
+        '<p class="lpdf-err" id="lpdfFormErr" role="alert"' + (LPDF.formErr ? '' : ' hidden') + '>' + lpE(LPDF.formErr || '') + '</p>' +
+        '<button type="submit" class="lpdf-btn is-go is-big" id="lpdfGo">' + lpE(goLabel) + '</button>' +
+        '<p class="lpdf-dim">' + lpE(note) + '</p>' +
+        '<button type="button" class="lpdf-btn is-quiet" data-lp="go" data-n="2">' + lpE(lpT('cpdf.backDescr')) + '</button>' +
+      '</form>' +
+    '</div>' +
+    '<p class="lpdf-dim" style="max-width:900px">' + lpE(lpT('cpdf.failNote')) + '</p>';
+}
+function lpBar3(st){
+  var pages = lpPages(st), later = isAdmin() && st.form && st.form.quando === 'dopo';
+  if(LPDF.view === 'rivedi') return '<div class="lpdf-bar-t"><b>' + lpE(lpT('cpdf.nPages', { n: pages.length })) + '</b><span>' + lpE(lpT('cpdf.reviewH')) + '</span></div><button type="button" class="lpdf-btn is-go" data-lp="publish">' + lpE(lpT('cpdf.publish')) + '</button>';
+  return '<div class="lpdf-bar-t"><b>' + lpE(lpT('cpdf.nPages', { n: pages.length })) + '</b><span>' + lpE(lpT('cpdf.estMb', { mb: lpMb(lpEstimate(st)) })) + '</span></div>' +
+    '<button type="button" class="lpdf-btn is-go" data-lp="submit">' + lpE(st.rileggo ? lpT('cpdf.goReview') : later ? lpT('cpdf.schedule') : lpT('cpdf.publish')) + '</button>';
+}
+function lpShowBig(st, i){
+  var p = lpPages(st)[i];
+  if(!p || LPDF.big[p.ref.k]) return;
+  luxLoadImg(p.ref.file).then(function(src){
+    return luxRenderImage(src, 1100, 0.85, { bg: '#fff' }).then(function(b){ src.done(); return b; }, function(e){ src.done(); throw e; });
+  }).then(function(b){
+    var keys = Object.keys(LPDF.big);
+    if(keys.length > 6){ try { URL.revokeObjectURL(LPDF.big[keys[0]]); } catch(e){} delete LPDF.big[keys[0]]; }
+    LPDF.big[p.ref.k] = URL.createObjectURL(b);
+    var im = document.getElementById('lpdfBig');
+    if(im && im.getAttribute('data-k') === p.ref.k) im.src = LPDF.big[p.ref.k];
+  }).catch(function(){});
+}
+function lpFormCheck(st){
+  var f = st.form;
+  if(!String(f.titolo || '').trim()) return { err: lpT('cpdf.errTitle'), focus: 'lpdfFt' };
+  if(f.serie === '__nuova' && !String(f.serieNuova || '').trim()) return { err: lpT('cpdf.errSeries'), focus: 'lpdfFn' };
+  if(!f.pers) return { err: lpT('cpdf.errChar'), focus: 'lpdfFp' };
+  if(isAdmin() && f.quando === 'dopo'){
+    var ms = luxDtParse((f.data || '') + 'T' + (f.ora || '18:00'));
+    if(!ms || ms <= Date.now() + 120000) return { err: lpT('cpdf.errWhen') };
+  }
+  return null;
+}
+
+/* ---------- il PDF (pdf-lib), con le descrizioni invisibili dietro ogni pagina ---------- */
+var LPDF_WA = '\u20ac\u201a\u0192\u201e\u2026\u2020\u2021\u02c6\u2030\u0160\u2039\u0152\u017d\u2018\u2019\u201c\u201d\u2022\u2013\u2014\u02dc\u2122\u0161\u203a\u0153\u017e\u0178';
+function lpWinAnsi(s){ // il carattere standard del PDF sa scrivere solo l'alfabeto latino: il resto si semplifica (à resta à, ș diventa s)
+  return String(s || '').replace(/[\u2028\u2029\t\r]/g, ' ').split('').map(function(ch){
+    var c = ch.charCodeAt(0);
+    if(ch === '\n' || (c >= 32 && c < 127) || (c >= 160 && c <= 255) || LPDF_WA.indexOf(ch) !== -1) return ch;
+    var b = ch.normalize ? ch.normalize('NFD').replace(/[\u0300-\u036f]/g, '') : '';
+    return b && b.charCodeAt(0) < 256 && b !== ch ? b : (c >= 0x2000 && c <= 0x206f ? ' ' : '');
+  }).join('');
+}
+function lpWrap(font, text, size, maxW){
+  var out = [];
+  String(text).split('\n').forEach(function(par){
+    var words = par.split(/\s+/).filter(Boolean), line = '';
+    words.forEach(function(w){
+      var tryL = line ? line + ' ' + w : w;
+      if(font.widthOfTextAtSize(tryL, size) <= maxW || !line) line = tryL;
+      else { out.push(line); line = w; }
+    });
+    out.push(line);
+  });
+  return out;
+}
+function lpInvisible(P, page, font, text, pw, ph){
+  text = lpWinAnsi(text).trim();
+  if(!text) return;
+  var size = 9, margin = 18, maxW = pw - margin * 2, lines = lpWrap(font, text, size, maxW);
+  while(lines.length * size * 1.25 > ph - margin * 2 && size > 3){ size -= 1; lines = lpWrap(font, text, size, maxW); }
+  page.setFont(font);
+  if(!page.fontKey || !P.setTextRenderingMode){ page.drawText(text, { x: margin, y: ph - margin - size, size: size, font: font, opacity: 0, maxWidth: maxW, lineHeight: size * 1.25 }); return; }
+  var ops = [P.pushGraphicsState(), P.beginText(), P.setFontAndSize(page.fontKey, size), P.setTextRenderingMode(P.TextRenderingMode.Invisible), P.setLineHeight(size * 1.25), P.moveText(margin, ph - margin - size)];
+  lines.forEach(function(l, i){ ops.push(P.showText(font.encodeText(l))); if(i < lines.length - 1) ops.push(P.nextLine()); });
+  ops.push(P.endText(), P.popGraphicsState());
+  page.pushOperators.apply(page, ops);
+}
+function lpPdfLang(st){
+  var langs = {}, best = '', n = 0;
+  lpPages(st).forEach(function(p){ var d = st.descr[p.ref.k]; if(d && d.l){ langs[d.l] = (langs[d.l] || 0) + 1; if(langs[d.l] > n){ n = langs[d.l]; best = d.l; } } });
+  st.comicLang = best || '';
+  return best && best === st.lingua && LPDF_LATIN[st.lingua] ? st.lingua : 'en';
+}
+function lpPdfText(st, p, lang){
+  var d = st.descr[p.ref.k] || {}, w = LPDF_WORDS[lang] || LPDF_WORDS.en;
+  var txt = lang === st.lingua ? (d.t || d.en || '') : (d.en || d.t || '');
+  return w[0] + ' ' + p.n + '. ' + txt + (d.s ? '\n' + w[1] + ': ' + d.s : '');
+}
+// l'immagine come JPEG per il PDF: quella originale se è già un JPEG leggero e dritto, altrimenti rifatta
+function lpExifRot(buf){
+  try {
+    var v = new DataView(buf);
+    if(v.getUint16(0) !== 0xFFD8) return 1;
+    var o = 2;
+    while(o < v.byteLength - 10){
+      var m = v.getUint16(o), len = v.getUint16(o + 2);
+      if(m === 0xFFE1 && v.getUint32(o + 4) === 0x45786966){
+        var t0 = o + 10, le = v.getUint16(t0) === 0x4949, ifd = t0 + v.getUint32(t0 + 4, le), cnt = v.getUint16(ifd, le);
+        for(var i = 0; i < cnt; i++){ var e = ifd + 2 + i * 12; if(v.getUint16(e, le) === 0x0112) return v.getUint16(e + 8, le); }
+        return 1;
+      }
+      if((m & 0xFF00) !== 0xFF00) break;
+      o += 2 + len;
+    }
+  } catch(e){}
+  return 1;
+}
+function lpPdfJpeg(ref, edge, q){
+  var keep = luxIsJpeg(ref.file) && Math.max(ref.w || 0, ref.h || 0) <= edge && ref.file.size <= 2600000;
+  var raw = keep && q >= 0.9 ? ref.file.arrayBuffer().then(function(b){ return lpExifRot(b) === 1 ? { bytes: new Uint8Array(b), w: ref.w, h: ref.h } : null; }) : Promise.resolve(null);
+  return raw.then(function(r){
+    if(r) return r;
+    return luxLoadImg(ref.file).then(function(src){
+      var k = Math.min(1, edge / Math.max(src.w, src.h)), w = Math.max(1, Math.round(src.w * k)), h = Math.max(1, Math.round(src.h * k));
+      return luxRenderImage(src, edge, q, { bg: '#fff' }).then(function(b){ src.done(); return b.arrayBuffer().then(function(ab){ return { bytes: new Uint8Array(ab), w: w, h: h }; }); }, function(e){ src.done(); throw e; });
+    });
+  });
+}
+function lpBuildPdf(st, onPage){
+  var tries = [[LPDF_EDGE, LPDF_Q], [2000, 0.85], [1600, 0.8]];
+  function attempt(i){
+    return lpBuildPdfAt(st, tries[i][0], tries[i][1], onPage).then(function(blob){
+      if(blob.size <= LPDF_MAX) return blob;
+      if(i + 1 < tries.length) return attempt(i + 1);
+      throw lpErr('troppo', lpT('cpdf.p.tooBig'));
+    });
+  }
+  return ensurePdfLibLoaded().then(function(){ return attempt(0); });
+}
+function lpBuildPdfAt(st, edge, q, onPage){
+  var P = window.PDFLib, pages = lpPages(st), lang = lpPdfLang(st), f = st.form || {};
+  var title = String(f.titolo || st.coverTitle || 'LUX COMICS').trim();
+  return P.PDFDocument.create().then(function(doc){
+    var syn = lang === st.lingua ? (st.syn && st.syn.t) : (st.syn && (st.syn.en || st.syn.t));
+    doc.setTitle(lpWinAnsi(title) || 'LUX COMICS', { showInWindowTitleBar: true });
+    doc.setAuthor('LUX COMICS & MEDUSA COMICS');
+    if(syn) doc.setSubject(lpWinAnsi(syn).slice(0, 1500));
+    doc.setKeywords(lpCharsSeen(st).concat(f.serie && f.serie !== '__nuova' ? [f.serie] : []).map(lpWinAnsi).filter(Boolean));
+    doc.setCreator('LUX COMICS · Crea il PDF');
+    doc.setProducer('LUX COMICS & MEDUSA COMICS');
+    if(doc.setLanguage) doc.setLanguage(lang);
+    doc.setCreationDate(new Date()); doc.setModificationDate(new Date());
+    return doc.embedFont(P.StandardFonts.Helvetica).then(function(font){
+      var i = 0;
+      function next(){
+        if(i >= pages.length) return doc.save({ useObjectStreams: true });
+        var p = pages[i];
+        if(onPage) onPage(i, pages.length, p);
+        return lpPdfJpeg(p.ref, edge, q).then(function(j){
+          return doc.embedJpg(j.bytes).then(function(img){
+            var k = LPDF_PT / Math.max(j.w, j.h), pw = Math.round(j.w * k * 100) / 100, ph = Math.round(j.h * k * 100) / 100;
+            var page = doc.addPage([pw, ph]);
+            page.drawImage(img, { x: 0, y: 0, width: pw, height: ph });
+            lpInvisible(P, page, font, lpPdfText(st, p, lang), pw, ph);
+            i++;
+            return next();
+          });
+        });
+      }
+      return next();
+    });
+  }).then(function(bytes){ return new Blob([bytes], { type: 'application/pdf' }); });
+}
+function lpPdfSig(st){
+  var f = st.form || {};
+  return lpSig(st) + ':' + lpHash(JSON.stringify([f.titolo, f.serie, f.serieNuova, st.syn && st.syn.t, st.syn && st.syn.en, lpPages(st).map(function(p){ var d = st.descr[p.ref.k] || {}; return [d.t, d.en, d.s, d.l]; })]));
+}
+function lpHash(s){ var h = 0; for(var i = 0; i < s.length; i++){ h = ((h << 5) - h + s.charCodeAt(i)) | 0; } return String(h >>> 0); }
+
+/* ---------- pubblicare ---------- */
+function lpTranslateEdits(st){
+  var todo = [];
+  lpPages(st).forEach(function(p){ var d = st.descr[p.ref.k]; if(d && (d.t || '').trim() && !d.enOk) todo.push({ d: d, k: 't' }); });
+  if(st.syn && (st.syn.t || '').trim() && !st.syn.enOk) todo.push({ d: st.syn, k: 's' });
+  if(!todo.length) return Promise.resolve();
+  if(st.lingua === 'en'){ todo.forEach(function(x){ x.d.en = x.d.t; x.d.enOk = true; }); return Promise.resolve(); }
+  return lpCall({ modo: 'traduci', lingua: st.lingua, testi: todo.map(function(x){ return x.d.t; }) }).then(function(j){
+    (j.en || []).forEach(function(en, i){ if(todo[i] && en){ todo[i].d.en = en; todo[i].d.enOk = true; } });
+  });
+}
+function lpUploadPdf(st, blob, onProgress){
+  var path = st.id + '/comic-' + Date.now().toString(36) + '.pdf'; // (un nome nuovo a ogni PDF: chi non amministra non può sovrascrivere)
+  return xhrUpload(SUPABASE_URL + '/storage/v1/object/comic-pages-clean/' + path, blob, getSession(), onProgress).then(function(){ return path; });
+}
+function lpUploadPage(st, p, i, stamp, onProgress){
+  var have = st.pub.pages[p.ref.k];
+  if(have && have.url && have.clean) return Promise.resolve(have);
+  var num = String(i + 1); while(num.length < 3) num = '0' + num;
+  var path = st.id + '/' + num + '-' + stamp + '-lx.jpg', prep = null, out = {};
+  var part = function(){ var last = 0; return function(loaded, total){ var v = total ? loaded / total * p.ref.file.size : 0; if(onProgress) onProgress(v - last); last = v; }; };
+  return refreshSessionIfNeeded().then(function(){ return luxPreparePage(p.ref.file); }).catch(function(){
+    return watermarkImageFile(p.ref.file).then(function(wb){ return { pub: wb, thumb: null, clean: p.ref.file }; });
+  }).then(function(r){
+    prep = r;
+    if(!r.thumb) return null;
+    return xhrUpload(SUPABASE_URL + '/storage/v1/object/comic-pages/' + luxThumbPath(path), r.thumb, getSession(), null, LUX_LX_CACHE).catch(function(){});
+  }).then(function(){
+    return uploadComicPage(prep.pub, path, part(), LUX_LX_CACHE);
+  }).then(function(url){
+    out.url = url;
+    return uploadCleanPage(prep.clean, path, part());
+  }).then(function(clean){
+    out.clean = clean;
+    st.pub.pages[p.ref.k] = out;
+    lpSaveSoon();
+    return out;
+  });
+}
+function lpTitleRow(st){
+  var f = st.form, admin = isAdmin(), later = admin && f.quando === 'dopo';
+  var serie = f.serie === '__nuova' ? String(f.serieNuova || '').trim() : (f.serie || '');
+  var row = {
+    id: st.id, character: f.pers || 'Collaboratori', title: String(f.titolo).trim(), issue: null,
+    date: later ? f.data : luxLocalDate(Date.now()), mature: lpAdult(st), genres: f.generi.slice(0, 6),
+    series_key: serie || null, chapter_number: serie && f.cap !== '' && Number(f.cap) > 0 ? Math.round(Number(f.cap)) : null,
+    price: null, stock: null, collaborator_name: null, collaborator_url: null, collaborator_verified: false, collaborators: [],
+    pages: [], pages_clean: [], pages_watermarked: true, cover_url: st.pub.cover || null, pdf_url: st.pub.pdf ? st.pub.pdf.path : null,
+    created_by: admin ? null : currentUserId(), synopsis: '', synopsis_it: null
+  };
+  if(later) row.publish_at = new Date(luxDtParse(f.data + 'T' + (f.ora || '18:00'))).toISOString();
+  return row;
+}
+function lpDescrRow(st){
+  var lingue = [st.lingua]; if(st.lingua !== 'en') lingue.push('en');
+  return { v: 1, lingue: lingue, lingua_fumetto: st.comicLang || '', modello: st.modello || '', personaggi: lpCharsSeen(st),
+    pagine: lpPages(st).map(function(p){
+      var d = st.descr[p.ref.k] || {}, testi = {};
+      testi[st.lingua] = d.t || '';
+      if(st.lingua !== 'en') testi.en = d.en || d.t || '';
+      return { ruolo: p.ruolo, testi: testi, scritte: d.s || '', personaggi: d.p || [], adulti: !!(d.a || d.r), corretta: !!d.c };
+    }) };
+}
+function lpRpcPublish(row, descr){
+  return refreshSessionIfNeeded().then(function(){
+    var s = getSession();
+    if(!s || !s.access_token) throw lpErr('auth');
+    return fetch(SUPABASE_URL + '/rest/v1/rpc/lux_pdf_pubblica', { method: 'POST', headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_titolo: row, p_descrizioni: descr }) });
+  }).then(function(r){
+    if(r.ok) return true;
+    return r.json().catch(function(){ return {}; }).then(function(e){
+      var code = e && e.code === '23505' ? 'doppio' : e && e.code === '42501' ? 'permesso' : e && (e.code === 'PGRST202' || r.status === 404) ? 'sql' : 'pubblica';
+      throw lpErr(code, e && e.message, r.status);
+    });
+  }, function(e){ if(e && e.lpdf) throw e; throw lpErr('rete'); }).catch(function(e){
+    if(e.code !== 'doppio') throw e;
+    // era già arrivato (la risposta si era persa per strada): va bene così
+    return fetch(SUPABASE_URL + '/rest/v1/catalog?id=eq.' + encodeURIComponent(row.id) + '&select=id', { headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + getSession().access_token } })
+      .then(function(r){ return r.ok ? r.json() : []; }).then(function(rows){ if(rows && rows.length) return true; throw e; });
+  });
+}
+function lpPublish(reviewed){
+  var st = LPDF.st;
+  if(!st || LPDF.busy) return;
+  var chk = lpFormCheck(st);
+  if(chk){ LPDF.formErr = chk.err; lpRender(); if(chk.focus){ var el = document.getElementById(chk.focus); if(el) el.focus(); } return; }
+  LPDF.formErr = '';
+  if(st.rileggo && !reviewed && LPDF.view !== 'rivedi'){ lpPrepareReview(); return; }
+  LPDF.busy = true;
+  var pages = lpPages(st), stamp = Date.now().toString(36), later = isAdmin() && st.form.quando === 'dopo';
+  var total = (st.img.cover.size || 0) + 3000000 + pages.reduce(function(n, p){ return n + (p.ref.file.size || 0) * 2; }, 0), sent = 0;
+  var bump = function(d){ sent += d; snoProgress(Math.min(99, 6 + sent / Math.max(total, 1) * 88)); };
+  var say = function(s){ var el = document.getElementById('snoStatus'); if(el) el.textContent = s; };
+  snoStart(lpT('cpdf.p.translate'), function(){ snoClose(); LPDF.busy = false; lpPublish(true); }, lpThumbSrc(st.img.cover));
+  var row = null, trNote = '';
+  lpTranslateEdits(st).then(function(){
+    var sig = lpPdfSig(st);
+    if(st.pdfBlob && st.pdfSig === sig) return st.pdfBlob;
+    return lpBuildPdf(st, function(i, n){ say(lpT('cpdf.p.pdf', { n: i + 1, t: n })); snoProgress(2 + (i / n) * 4); }).then(function(b){ st.pdfBlob = b; st.pdfSig = sig; st.pub.pdf = null; return b; });
+  }).then(function(blob){
+    if(st.pub.cover) return blob;
+    say(lpT('cpdf.p.cover'));
+    return compressImageFile(st.img.cover.file, LUX_COVER_MAX, 0.86).then(function(c){
+      return classifyFileMaturity(c).then(function(m){ if(m && st.form.adulti == null) st.nsfwCover = true; return c; }, function(){ return c; });
+    }).then(function(c){
+      var last = 0, size = st.img.cover.size;
+      return luxUploadCover(c, st.id, function(l, tt){ var v = tt ? l / tt * size : 0; bump(v - last); last = v; });
+    }).then(function(url){ st.pub.cover = url; lpSaveSoon(); return blob; });
+  }).then(function(blob){
+    if(st.pub.pdf && st.pub.pdf.sig === st.pdfSig) return;
+    say(lpT('cpdf.p.file'));
+    var last = 0;
+    return lpUploadPdf(st, blob, function(l, tt){ var v = tt ? l / tt * 3000000 : 0; bump(v - last); last = v; }).then(function(path){ st.pub.pdf = { path: path, sig: st.pdfSig, size: blob.size }; lpSaveSoon(); });
+  }).then(function(){
+    var i = 0;
+    function next(){
+      if(i >= pages.length) return Promise.resolve();
+      var p = pages[i];
+      say(lpT('cpdf.p.pages', { n: i + 1, t: pages.length }));
+      snoImage(lpThumbSrc(p.ref));
+      return lpUploadPage(st, p, i, stamp, bump).then(function(){ i++; return next(); });
+    }
+    return next();
+  }).then(function(){
+    row = lpTitleRow(st);
+    if(st.nsfwCover) row.mature = true;
+    row.pages = pages.map(function(p){ return st.pub.pages[p.ref.k].url; });
+    row.pages_clean = pages.map(function(p){ return st.pub.pages[p.ref.k].clean; });
+    // la sinossi: in inglese nel campo di sempre, nella lingua di chi l'ha scritta nel suo campo, le altre con DeepL
+    var en = (st.syn.en || st.syn.t || '').trim(), mine = (st.syn.t || '').trim();
+    row.synopsis = en || mine;
+    synopsisDbCols().forEach(function(l){ row['synopsis_' + l] = null; });
+    row['synopsis_' + st.lingua] = mine || null;
+    if(st.lingua !== 'en') row.synopsis_en = en || null;
+    say(lpT('cpdf.p.syn'));
+    return luxTrKnow().then(function(){
+      var targets = synopsisDbLangs().filter(function(l){ return l !== st.lingua && l !== 'en'; });
+      if(!targets.length || !row.synopsis) return;
+      return translateSynopsis(row.synopsis, targets).then(function(res){
+        var got = luxTrPick(res, targets);
+        targets.forEach(function(l){ if(got[l]) row['synopsis_' + l] = got[l]; });
+        var miss = targets.filter(function(l){ return !row['synopsis_' + l]; });
+        if(miss.length) trNote = 'miss';
+      }, function(){ trNote = 'miss'; });
+    });
+  }).then(function(){
+    say(lpT('cpdf.p.save'));
+    snoProgress(97);
+    return lpRpcPublish(row, lpDescrRow(st));
+  }).then(function(){
+    LPDF.busy = false;
+    var items = getCatalog(true).filter(function(x){ return x.id !== row.id; });
+    var local = Object.assign({}, row, { approved: true, view_count: 0, like_count: 0, share_count: 0, save_count: 0, cart_add_count: 0, created_at: new Date().toISOString(), published_at: new Date().toISOString(), release_announced_at: later ? null : new Date().toISOString() });
+    items.push(local);
+    saveCatalogLocal(items);
+    try { renderCatalog(); renderAdminList(); renderMyTitles(); } catch(e){}
+    try { luxSeoSoon(); } catch(e){}
+    if(later) try { luxSchedWatch(); } catch(e){}
+    st.done = { at: Date.now(), later: later, when: later ? row.publish_at : null, tr: trNote, title: row.title, chapter: row.chapter_number, n: pages.length, char: row.character };
+    lpDropDraft(st);
+    snoFinish(true, later ? lpT('cpdf.p.doneSched') : lpT('cpdf.p.doneCap'), lpT('cpdf.p.doneSt'));
+    LPDF.view = 'lavoro';
+    lpRender(); lpFocusTop();
+  }).catch(function(e){
+    LPDF.busy = false;
+    console.warn('Crea il PDF, pubblicazione:', e);
+    lpSaveSoon();
+    var msg = e && e.lpdf && e.code !== 'pubblica' && e.code !== 'rete' ? lpErrText(e) : lpT('cpdf.p.fail');
+    if(e && e.code === 'troppo') msg = lpT('cpdf.p.tooBig');
+    snoFinish(false, t('sno.errorCaption'), msg);
+  });
+}
+function lpPrepareReview(){
+  var st = LPDF.st;
+  LPDF.busy = true;
+  snoStart(lpT('cpdf.p.translate'), null, lpThumbSrc(st.img.cover));
+  lpTranslateEdits(st).then(function(){
+    var sig = lpPdfSig(st);
+    if(st.pdfBlob && st.pdfSig === sig) return;
+    return lpBuildPdf(st, function(i, n){ var el = document.getElementById('snoStatus'); if(el) el.textContent = lpT('cpdf.p.pdf', { n: i + 1, t: n }); snoProgress((i + 1) / n * 100); }).then(function(b){ st.pdfBlob = b; st.pdfSig = sig; st.pub.pdf = null; });
+  }).then(function(){
+    LPDF.busy = false;
+    snoClose();
+    LPDF.view = 'rivedi';
+    lpRender(); lpFocusTop();
+  }, function(e){
+    LPDF.busy = false;
+    snoFinish(false, t('sno.errorCaption'), e && e.code === 'troppo' ? lpT('cpdf.p.tooBig') : lpErrText(e));
+  });
+}
+function lpReviewHtml(st){
+  var pages = lpPages(st);
+  return '<div class="lpdf-head"><h1 id="lpdfH1">' + lpE(lpT('cpdf.reviewH')) + '</h1><p>' + lpE(lpT('cpdf.reviewP')) + '</p></div>' +
+    '<div class="lpdf-row"><button type="button" class="lpdf-btn is-go is-big" data-lp="publish">' + lpE(lpT('cpdf.publish')) + '</button>' +
+    (st.pdfBlob ? '<button type="button" class="lpdf-btn" data-lp="dl">' + lpE(lpT('cpdf.download')) + '</button>' : '') +
+    '<button type="button" class="lpdf-btn is-quiet" data-lp="unreview">' + lpE(lpT('cpdf.card')) + '</button></div>' +
+    '<div class="lpdf-plist">' + pages.map(function(p){ return lpCardHtml(st, p); }).join('') + '</div>';
+}
+
+/* ---------- passo 4: pubblicato ---------- */
+function lpStep4Html(st){
+  var dn = st.done, cover = lpThumbSrc(st.img.cover), charName = charDisplayName(dn.char);
+  var line = dn.chapter ? lpT('cpdf.doneLine', { title: dn.title, c: dn.chapter, n: dn.n }) : lpT('cpdf.doneLine0', { title: dn.title, n: dn.n });
+  var li = function(s){ return '<li>' + LPDF_ICON.check + '<span>' + lpE(s) + '</span></li>'; };
+  var checks = li(lpT('cpdf.d1')) + li(lpT('cpdf.d2')) + li(dn.tr ? lpT('cpdf.d3b') : lpT('cpdf.d3')) +
+    li(dn.later ? lpT('cpdf.d4s', { when: lpWhen(dn.when) }) : (dn.char && dn.char !== 'Collaboratori' ? lpT('cpdf.d4', { char: charName }) : lpT('cpdf.d4n')));
+  return '<section class="lpdf-done" aria-labelledby="lpdfH1">' +
+      '<div class="lpdf-done-cov"><img src="' + lpE(cover) + '" alt="' + lpE(dn.title) + '"><span class="lpdf-seal" aria-hidden="true">' + lpE(lpT('cpdf.seal')) + '</span></div>' +
+      '<div class="lpdf-done-b"><div style="display:flex;flex-direction:column;gap:6px"><h1 id="lpdfH1">' + lpE(dn.later ? lpT('cpdf.doneSched') : lpT('cpdf.done')) + '</h1><p style="margin:0;font-size:21px">' + lpE(line) + '</p></div>' +
+        '<ul class="lpdf-checks">' + checks + '</ul>' +
+        '<div class="lpdf-row"><a class="lpdf-btn is-go" href="schedario.html?title=' + encodeURIComponent(st.id) + '">' + lpE(lpT('cpdf.openTitle')) + '</a>' +
+        (st.pdfBlob ? '<button type="button" class="lpdf-btn" data-lp="dl">' + lpE(lpT('cpdf.download')) + '</button>' : '') +
+        '<button type="button" class="lpdf-btn is-quiet" data-lp="another">' + lpE(lpT('cpdf.another')) + '</button></div>' +
+      '</div></section>' +
+    '<p class="lpdf-dim" style="max-width:900px">' + lpE(lpT('cpdf.failNote')) + '</p>';
+}
+function lpDownload(st){
+  if(!st || !st.pdfBlob) return;
+  var url = URL.createObjectURL(st.pdfBlob), a = document.createElement('a');
+  var name = String((st.form && st.form.titolo) || 'fumetto').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80) || 'fumetto';
+  a.href = url; a.download = name + '.pdf';
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 8000);
+}
+
+/* ---------------- i tocchi ---------------- */
+function lpWireRoot(el){
+  el.addEventListener('click', function(e){
+    var b = e.target.closest('[data-lp]');
+    if(!b || !el.contains(b) || b.disabled) return;
+    var a = b.getAttribute('data-lp'), st = LPDF.st;
+    if(a === 'close'){ luxPdfClose(); return; }
+    if(a === 'who'){ LPDF.view = 'chi'; lpRender(); lpFocusTop(); luxPdfWhoLoad(); return; }
+    if(a === 'whoback'){ LPDF.view = 'lavoro'; lpRender(); lpFocusTop(); if(st && st.step === 2) lpDescribeAll(); return; }
+    if(LPDF.view === 'chi'){ luxPdfWhoClick(a, b); return; }
+    if(LPDF.view === 'correggi'){ luxPdfFixClick(a, b); return; }
+    if(!st) return;
+    if(a === 'step' || a === 'go'){ lpGo(+b.getAttribute('data-n')); return; }
+    if(a === 'rm'){ lpRemove(b.getAttribute('data-slot')); return; }
+    if(a === 'tile'){ var i = +b.getAttribute('data-i'); LPDF.sel = LPDF.sel === i ? null : i; lpRender(); var nb = el.querySelector('.lpdf-tile[data-i="' + i + '"]'); if(nb) nb.focus(); return; }
+    if(a === 'mv'){ if(LPDF.sel != null) lpMove(LPDF.sel, LPDF.sel + (+b.getAttribute('data-d'))); return; }
+    if(a === 'rmtav'){ if(LPDF.sel != null){ var r = st.img.tav.splice(LPDF.sel, 1)[0]; if(r) lpDelImgs([r.k]); LPDF.sel = null; lpSaveSoon(); lpRender(); } return; }
+    if(a === 'sort'){ st.img.tav.sort(function(x, y){ return String(x.name).localeCompare(String(y.name), undefined, { numeric: true, sensitivity: 'base' }); }); LPDF.sel = null; lpSaveSoon(); lpRender(); return; }
+    if(a === 'later'){ lpSave().then(function(ok){ luxToast(ok && !LPDF.noDraft ? lpT('cpdf.saved') : lpT('cpdf.noDraft')); if(ok) luxPdfClose(); }); return; }
+    if(a === 'restart'){ lpAskRestart(b); return; }
+    if(a === 'restartyes'){ lpDropDraft(st); lpRevokeAll(); LPDF.st = lpNew(); LPDF.resumed = 0; LPDF.sel = null; LPDF.err2 = ''; lpRender(); lpFocusTop(); return; }
+    if(a === 'restartno'){ lpRender(); return; }
+    if(a === 'more'){ LPDF.showAll = true; lpRender(); lpThumbAll(st); return; }
+    if(a === 'less'){ LPDF.showAll = false; lpRender(); return; }
+    if(a === 'reread'){ st.rileggo = !st.rileggo; b.setAttribute('aria-checked', st.rileggo ? 'true' : 'false'); var tx = document.getElementById('lpdfReTxt'); if(tx) tx.textContent = st.rileggo ? lpT('cpdf.rereadOn') : lpT('cpdf.rereadOff'); lpSaveSoon(); return; }
+    if(a === 'fix'){ LPDF.edit = b.getAttribute('data-k'); lpRerenderCards(); var ta = document.getElementById('lpdfTa_' + LPDF.edit); if(ta) ta.focus(); return; }
+    if(a === 'fixno'){ LPDF.edit = null; lpRerenderCards(); return; }
+    if(a === 'fixsave'){
+      var k = b.getAttribute('data-k'), ta2 = document.getElementById('lpdfTa_' + k), v = ta2 ? ta2.value.trim() : '';
+      if(!v){ if(ta2) ta2.focus(); return; }
+      var d = st.descr[k] || (st.descr[k] = {});
+      if(v !== (d.t || '')){ d.t = v; d.enOk = false; d.c = true; d.e = null; d.r = d.r || false; }
+      LPDF.edit = null; lpSaveSoon(); lpRerenderCards(); lpUpdStatus();
+      if(lpDescrReady(st).all && (!st.syn || st.syn.sig !== lpSig(st)) && !(LPDF.run && !LPDF.run.stop)) lpSynopsis().then(function(){ if(st.step === 2) lpRender(); });
+      return;
+    }
+    if(a === 'retry2'){ LPDF.err2 = ''; lpPages(st).forEach(function(p){ var x = st.descr[p.ref.k]; if(x && x.e && !(x.t || '').trim()) delete st.descr[p.ref.k]; }); if(LPDF.run) LPDF.run.stop = true; LPDF.run = null; lpRender(); lpDescribeAll(); return; }
+    if(a === 'syn'){ lpSynopsis().then(function(){ lpRender(); }); lpRender(); return; }
+    if(a === 'page'){ LPDF.cur = +b.getAttribute('data-i'); lpRender(); lpShowBig(st, LPDF.cur); var sb = el.querySelector('.lpdf-strip [aria-current="true"]'); if(sb && sb.scrollIntoView) sb.scrollIntoView({ block: 'nearest', inline: 'center' }); return; }
+    if(a === 'genre'){ var g = b.getAttribute('data-g'), gi = st.form.generi.indexOf(g); if(gi === -1) st.form.generi.push(g); else st.form.generi.splice(gi, 1); st.form.auto = false; b.setAttribute('aria-pressed', gi === -1 ? 'true' : 'false'); lpSaveSoon(); return; }
+    if(a === 'adult'){ var on = b.getAttribute('aria-checked') !== 'true'; st.form.adulti = on; b.setAttribute('aria-checked', on ? 'true' : 'false'); lpSaveSoon(); return; }
+    if(a === 'when'){ st.form.quando = b.getAttribute('data-w'); lpSaveSoon(); lpRender(); return; }
+    if(a === 'submit'){ if(LPDF.view === 'rivedi') lpPublish(true); else lpPublish(false); return; }
+    if(a === 'publish'){ lpPublish(true); return; }
+    if(a === 'unreview'){ LPDF.view = 'lavoro'; lpRender(); lpFocusTop(); return; }
+    if(a === 'dl'){ lpDownload(st); return; }
+    if(a === 'another'){ lpRevokeAll(); LPDF.st = lpNew(); LPDF.resumed = 0; LPDF.sel = null; LPDF.cur = 0; LPDF.showAll = false; lpRender(); lpFocusTop(); return; }
+  });
+  el.addEventListener('change', function(e){
+    var inp = e.target, st = LPDF.st;
+    if(inp.matches && inp.matches('input[data-pick]')){ var slot = inp.getAttribute('data-pick'), files = inp.files; lpAddFiles(slot, files); inp.value = ''; return; }
+    if(st && inp.getAttribute && inp.getAttribute('data-in')) lpFormInput(inp, true);
+  });
+  el.addEventListener('input', function(e){
+    var inp = e.target, st = LPDF.st;
+    if(!st || !inp.getAttribute) return;
+    if(inp.getAttribute('data-in') === 'syn'){ if(!st.syn) st.syn = { t: '', sig: lpSig(st) }; st.syn.t = inp.value; st.syn.enOk = false; st.syn.c = true; lpSaveSoon(); var ok = lpCanReach(st)[3]; Array.prototype.forEach.call(el.querySelectorAll('[data-lp="go"][data-n="3"]'), function(x){ x.disabled = !ok; }); return; }
+    if(inp.getAttribute('data-in')) lpFormInput(inp, false);
+  });
+  el.addEventListener('submit', function(e){ e.preventDefault(); lpPublish(false); });
+  el.addEventListener('keydown', function(e){
+    var sno = document.getElementById('smallnoxOverlay'), tag = (e.target && e.target.tagName) || '';
+    if(e.key === 'Escape' && !LPDF.busy && (!sno || sno.classList.contains('hidden')) && !/^(TEXTAREA|INPUT|SELECT)$/.test(tag)){ luxPdfClose(); return; }
+    var tile = e.target.closest && e.target.closest('.lpdf-tile');
+    if(tile && (e.key === 'ArrowLeft' || e.key === 'ArrowRight') && (e.altKey || e.ctrlKey || e.metaKey)){ e.preventDefault(); var i = +tile.getAttribute('data-i'); LPDF.sel = i; lpMove(i, i + (e.key === 'ArrowLeft' ? -1 : 1)); }
+  });
+  // trascinare: le tavole (riordinare) e i file dal computer
+  var dragFrom = null;
+  el.addEventListener('dragstart', function(e){ var tile = e.target.closest && e.target.closest('.lpdf-tile'); if(!tile) return; dragFrom = +tile.getAttribute('data-i'); tile.classList.add('is-drag'); try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', String(dragFrom)); } catch(x){} });
+  el.addEventListener('dragend', function(){ dragFrom = null; Array.prototype.forEach.call(el.querySelectorAll('.is-drag,.is-ins-l,.is-ins-r,.is-over'), function(x){ x.classList.remove('is-drag', 'is-ins-l', 'is-ins-r', 'is-over'); }); });
+  el.addEventListener('dragover', function(e){
+    var files = e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types || [], 'Files') !== -1;
+    var zone = e.target.closest && e.target.closest('[data-drop]');
+    if(files && zone){ e.preventDefault(); zone.classList.add('is-over'); return; }
+    var tile = e.target.closest && e.target.closest('.lpdf-tile');
+    if(dragFrom == null || !tile) return;
+    e.preventDefault();
+    var r = tile.getBoundingClientRect(), right = e.clientX > r.left + r.width / 2;
+    Array.prototype.forEach.call(el.querySelectorAll('.is-ins-l,.is-ins-r'), function(x){ x.classList.remove('is-ins-l', 'is-ins-r'); });
+    tile.classList.add(right ? 'is-ins-r' : 'is-ins-l');
+  });
+  el.addEventListener('dragleave', function(e){ var zone = e.target.closest && e.target.closest('[data-drop]'); if(zone && !zone.contains(e.relatedTarget)) zone.classList.remove('is-over'); });
+  el.addEventListener('drop', function(e){
+    var zone = e.target.closest && e.target.closest('[data-drop]');
+    if(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files.length && zone){ e.preventDefault(); zone.classList.remove('is-over'); lpAddFiles(zone.getAttribute('data-drop'), e.dataTransfer.files); return; }
+    var tile = e.target.closest && e.target.closest('.lpdf-tile');
+    if(dragFrom == null || !tile) return;
+    e.preventDefault();
+    var to = +tile.getAttribute('data-i'), r = tile.getBoundingClientRect(), right = e.clientX > r.left + r.width / 2;
+    var from = dragFrom; dragFrom = null;
+    var dest = to + (right ? 1 : 0); if(dest > from) dest--;
+    lpMove(from, Math.max(0, Math.min(LPDF.st.img.tav.length - 1, dest)));
+  });
+}
+function lpAskRestart(b){
+  var box = b.closest('.lpdf-note');
+  if(!box) return;
+  box.innerHTML = '<span>' + lpE(lpT('cpdf.restartAsk')) + '</span> <button type="button" class="lpdf-btn is-sm is-warn" data-lp="restartyes">' + lpE(lpT('cpdf.restartYes')) + '</button> <button type="button" class="lpdf-btn is-sm is-quiet" data-lp="restartno">' + lpE(lpT('cpdf.cancel')) + '</button>';
+}
+function lpRerenderCards(){
+  var st = LPDF.st, list = document.getElementById('lpdfPlist');
+  if(!list){ lpRender(); return; }
+  var tmp = document.createElement('div');
+  tmp.innerHTML = LPDF.view === 'rivedi' ? lpReviewHtml(st) : lpStep2Html(st);
+  var nl = tmp.querySelector('.lpdf-plist');
+  if(nl) list.innerHTML = nl.innerHTML;
+}
+function lpFormInput(inp, changed){
+  var st = LPDF.st, k = inp.getAttribute('data-in'), f = st.form;
+  if(!f) return;
+  if(k === 'titolo'){ f.titolo = inp.value; if(changed){ var g = lpSeriesGuess(f.titolo); if(g && f.auto && !f.serie){ f.serie = g; var last = lpSeriesLast(g); f.cap = last && last.chapter_number ? String(Number(last.chapter_number) + 1) : ''; lpRender(); } } }
+  else if(k === 'serie'){ f.serie = inp.value; f.auto = false; if(f.serie && f.serie !== '__nuova'){ var l2 = lpSeriesLast(f.serie); f.cap = l2 && l2.chapter_number ? String(Number(l2.chapter_number) + 1) : '1'; } else if(f.serie === '__nuova') f.cap = '1'; else f.cap = ''; lpRender(); var s = document.getElementById(f.serie === '__nuova' ? 'lpdfFn' : 'lpdfFs'); if(s) s.focus(); }
+  else if(k === 'serieNuova') f.serieNuova = inp.value;
+  else if(k === 'cap') f.cap = inp.value;
+  else if(k === 'pers'){ f.pers = inp.value; f.auto = false; if(changed) lpRender(); }
+  else if(k === 'data') f.data = inp.value;
+  else if(k === 'ora') f.ora = inp.value;
+  lpSaveSoon();
+}
+function lpGo(n){
+  var st = LPDF.st, can = lpCanReach(st);
+  if(!can[n]) return;
+  if(n === 2 && st.step === 3 && LPDF.view === 'rivedi') LPDF.view = 'lavoro';
+  st.step = n;
+  LPDF.view = 'lavoro'; LPDF.sel = null; LPDF.edit = null; LPDF.formErr = '';
+  if(n === 3){ lpFormFill(st, !!st.syn); LPDF.cur = 0; }
+  lpSaveSoon();
+  lpRender(); lpFocusTop();
+  lpThumbAll(st);
+  if(n === 2) lpDescribeAll();
+  if(n === 3) lpShowBig(st, 0);
+}
+
+/* ---------------- chi può usarla (solo chi amministra) ---------------- */
+function lpRest(path, opt){
+  return refreshSessionIfNeeded().then(function(){
+    var s = getSession(), h = { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + (s ? s.access_token : SUPABASE_ANON_KEY), 'Content-Type': 'application/json' };
+    if(opt && opt.prefer) h.Prefer = opt.prefer;
+    return fetch(SUPABASE_URL + '/rest/v1/' + path, { method: (opt && opt.method) || 'GET', headers: h, body: opt && opt.body != null ? JSON.stringify(opt.body) : undefined });
+  }).then(function(r){
+    return r.text().then(function(txt){
+      var j = null; try { j = txt ? JSON.parse(txt) : null; } catch(e){}
+      if(!r.ok) throw lpErr((j && j.code === 'P0002') ? 'nontrovato' : (j && (j.code === 'PGRST202' || j.code === '42P01')) ? 'sql' : (j && j.code) || 'altro', (j && j.message) || txt, r.status);
+      return j;
+    });
+  });
+}
+function luxPdfWhoLoad(){
+  LPDF.who = LPDF.who || { list: null, err: '', q: '', sug: [], ask: null };
+  return lpRest('rpc/lux_pdf_permessi_lista', { method: 'POST', body: {} }).then(function(rows){ LPDF.who.list = rows || []; LPDF.who.err = ''; }, function(e){ LPDF.who.list = LPDF.who.list || []; LPDF.who.err = e.code === 'sql' ? lpT('cpdf.e.sql') : lpT('cpdf.who.loadErr', { why: e.message || e.code }); })
+    .then(function(){ if(LPDF.view === 'chi') lpRender(); });
+}
+function luxPdfWhoHtml(){
+  var W = LPDF.who || { list: null };
+  var me = getSession() && getSession().user;
+  var row = function(p){
+    var nick = p.username ? '@' + p.username : (p.display_name || '—'), ini = String(p.username || p.display_name || '?').replace(/^@/, '').slice(0, 2).toUpperCase();
+    var ask = W.ask === p.user_id;
+    var note = [p.nota, lpT('cpdf.who.since', { d: lpDay(p.creato_il) }), p.titoli ? (p.titoli === 1 ? lpT('cpdf.who.pdfs1') : lpT('cpdf.who.pdfsN', { n: p.titoli })) : ''].filter(Boolean).join(' · ');
+    return '<div class="lpdf-person"><span class="lpdf-ini" aria-hidden="true">' + (p.avatar_url ? '<img src="' + lpE(p.avatar_url) + '" alt="">' : lpE(ini)) + '</span>' +
+      '<div class="lpdf-who-b"><b>' + lpE(nick) + '</b><span>' + lpE(note) + '</span></div>' +
+      (ask ? '<div class="lpdf-who-r"><span>' + lpE(lpT('cpdf.who.rmAsk', { nick: nick })) + '</span><button type="button" class="lpdf-btn is-sm is-warn" data-lp="whormyes" data-u="' + lpE(p.user_id) + '">' + lpE(lpT('cpdf.remove')) + '</button><button type="button" class="lpdf-btn is-sm is-quiet" data-lp="whormno">' + lpE(lpT('cpdf.cancel')) + '</button></div>'
+        : '<div class="lpdf-who-r"><span style="color:' + (p.attivo ? 'var(--gold-bright)' : 'var(--parchment-dim)') + '">' + lpE(p.attivo ? lpT('cpdf.who.on') : lpT('cpdf.who.off')) + '</span>' +
+          '<button type="button" class="lpdf-sw" role="switch" aria-checked="' + (p.attivo ? 'true' : 'false') + '" aria-label="' + lpE(lpT('cpdf.who.sw', { nick: nick })) + '" data-lp="whosw" data-u="' + lpE(p.user_id) + '"><span></span></button>' +
+          '<button type="button" class="lpdf-sq" data-lp="whorm" data-u="' + lpE(p.user_id) + '" aria-label="' + lpE(lpT('cpdf.who.rm', { nick: nick })) + '">' + LPDF_ICON.x + '</button></div>') +
+    '</div>';
+  };
+  var list = W.list == null ? '<div class="lpdf-wait"><span class="lpdf-spin"></span>…</div>'
+    : (W.list.length ? W.list.map(row).join('') : '<p class="lpdf-dim" style="padding:14px 0">' + lpE(lpT('cpdf.who.empty')) + '</p>');
+  var sug = (W.sug || []).map(function(p){ return '<button type="button" data-lp="whopick" data-n="' + lpE(p.username) + '">' + (p.avatar_url ? '<img src="' + lpE(p.avatar_url) + '" alt="">' : '') + '<span>@' + lpE(p.username) + (p.display_name ? ' · ' + lpE(p.display_name) : '') + '</span></button>'; }).join('');
+  return '<div class="lpdf-head"><h1 id="lpdfH1">' + lpE(lpT('cpdf.who.h')) + '</h1><p>' + lpE(lpT('cpdf.who.lead')) + '</p></div>' +
+    '<div class="lpdf-row"><button type="button" class="lpdf-btn is-quiet" data-lp="whoback">' + LPDF_ICON.back + lpE(lpT('cpdf.who.back')) + '</button></div>' +
+    (W.err ? '<div class="lpdf-note is-err" role="alert">' + lpE(W.err) + '</div>' : '') +
+    '<div class="lpdf-grid"><section class="lpdf-card is-gold lpdf-main" aria-labelledby="lpdfWhoL" style="padding:22px;gap:6px">' +
+      '<h2 id="lpdfWhoL" style="font-size:22px;margin-bottom:8px">' + lpE(lpT('cpdf.who.list')) + '</h2>' +
+      '<div class="lpdf-people"><div class="lpdf-person"><span class="lpdf-ini is-me" aria-hidden="true">' + lpE(String((me && me.email) || 'NM').slice(0, 2).toUpperCase().replace(/[^A-Z]/g, 'N')) + '</span>' +
+        '<div class="lpdf-who-b"><b style="font-family:\'Cinzel\',Georgia,serif;font-weight:700">' + lpE(lpT('cpdf.who.you')) + '</b><span>' + lpE(lpT('cpdf.who.owner')) + '</span></div>' +
+        '<span class="lpdf-badge" style="font-size:16px">' + LPDF_ICON.lock + lpE(lpT('cpdf.who.always')) + '</span></div>' + list + '</div>' +
+      '<div class="lpdf-f" style="padding-top:16px;gap:8px"><label for="lpdfWhoQ" style="font-size:17px;color:var(--parchment)">' + lpE(lpT('cpdf.who.add')) + '</label>' +
+        '<div class="lpdf-row"><input id="lpdfWhoQ" type="text" autocomplete="off" spellcheck="false" placeholder="' + lpE(lpT('cpdf.who.ph')) + '" value="' + lpE(W.q || '') + '" style="flex:1 1 260px;min-width:0;min-height:48px;padding:0 14px;border-radius:8px;background:var(--void);border:1px solid rgba(201,162,77,.45);font-size:18px">' +
+        '<button type="button" class="lpdf-btn is-go" data-lp="whoadd" style="min-height:48px">' + lpE(lpT('cpdf.who.addBtn')) + '</button></div>' +
+        (sug ? '<div class="lpdf-sug">' + sug + '</div>' : '') +
+        (W.msg ? '<p class="' + (W.msgErr ? 'lpdf-err' : 'lpdf-dim') + '" role="status">' + lpE(W.msg) + '</p>' : '') +
+        '<span class="lpdf-dim">' + lpE(lpT('cpdf.who.addNote')) + '</span></div>' +
+    '</section><aside class="lpdf-side">' +
+      '<div class="lpdf-card" style="padding:22px"><h2>' + lpE(lpT('cpdf.who.r1h')) + '</h2><ul><li>' + lpE(lpT('cpdf.who.r1a')) + '</li><li>' + lpE(lpT('cpdf.who.r1b')) + '</li><li>' + lpE(lpT('cpdf.who.r1c')) + '</li></ul></div>' +
+      '<div class="lpdf-card is-dash"><h2 style="font-size:17px;color:var(--gold-bright)">' + lpE(lpT('cpdf.who.r2h')) + '</h2><p>' + lpE(lpT('cpdf.who.r2')) + '</p></div>' +
+      '<div class="lpdf-card"><h2 style="font-size:17px">' + lpE(lpT('cpdf.who.r3h')) + '</h2><p class="lpdf-dim">' + lpE(lpT('cpdf.who.r3')) + '</p></div>' +
+    '</aside></div>';
+}
+function lpDay(ts){ try { return new Date(ts).toLocaleDateString(luxLocale(), { day: 'numeric', month: 'long' }); } catch(e){ return ''; } }
+var lpWhoT = null;
+function luxPdfWhoClick(a, b){
+  var W = LPDF.who;
+  if(!W) return;
+  if(a === 'whosw'){
+    var u = b.getAttribute('data-u'), p = (W.list || []).filter(function(x){ return x.user_id === u; })[0];
+    if(!p) return;
+    var on = !p.attivo; p.attivo = on; lpRender();
+    lpRest('lux_pdf_permessi?user_id=eq.' + encodeURIComponent(u), { method: 'PATCH', body: { attivo: on }, prefer: 'return=minimal' }).catch(function(){ p.attivo = !on; lpRender(); luxToast(lpT('cpdf.e.rete')); });
+    return;
+  }
+  if(a === 'whorm'){ W.ask = b.getAttribute('data-u'); lpRender(); return; }
+  if(a === 'whormno'){ W.ask = null; lpRender(); return; }
+  if(a === 'whormyes'){
+    var u2 = b.getAttribute('data-u'); W.ask = null;
+    lpRest('lux_pdf_permessi?user_id=eq.' + encodeURIComponent(u2), { method: 'DELETE', prefer: 'return=minimal' }).then(function(){ W.list = (W.list || []).filter(function(x){ return x.user_id !== u2; }); lpRender(); }, function(){ luxToast(lpT('cpdf.e.rete')); lpRender(); });
+    return;
+  }
+  if(a === 'whopick'){ W.q = '@' + b.getAttribute('data-n'); W.sug = []; lpRender(); luxPdfWhoAdd(); return; }
+  if(a === 'whoadd'){ var q = document.getElementById('lpdfWhoQ'); W.q = q ? q.value : W.q; luxPdfWhoAdd(); return; }
+}
+function luxPdfWhoAdd(){
+  var W = LPDF.who, nick = String(W.q || '').trim().replace(/^@/, '');
+  if(!nick){ var q = document.getElementById('lpdfWhoQ'); if(q) q.focus(); return; }
+  W.msg = ''; W.sug = [];
+  lpRest('rpc/lux_pdf_permesso_dai', { method: 'POST', body: { p_username: nick } }).then(function(rows){
+    var p = rows && rows[0];
+    if(p){ W.list = (W.list || []).filter(function(x){ return x.user_id !== p.user_id; }).concat([p]); }
+    W.q = ''; W.msg = lpT('cpdf.who.added', { nick: '@' + nick }); W.msgErr = false;
+  }, function(e){
+    W.msg = e.code === 'nontrovato' ? lpT('cpdf.who.notFound', { nick: '@' + nick }) : (e.code === 'sql' ? lpT('cpdf.e.sql') : (e.message || lpT('cpdf.e.altro'))); W.msgErr = true;
+  }).then(function(){ lpRender(); var q = document.getElementById('lpdfWhoQ'); if(q) q.focus(); });
+}
+document.addEventListener('input', function(e){
+  if(!e.target || e.target.id !== 'lpdfWhoQ' || !LPDF.who) return;
+  var W = LPDF.who, v = String(e.target.value || '').trim().replace(/^@/, '');
+  W.q = e.target.value;
+  clearTimeout(lpWhoT);
+  if(v.length < 2){ if(W.sug && W.sug.length){ W.sug = []; lpWhoSug(); } return; }
+  lpWhoT = setTimeout(function(){
+    lpRest('profiles?select=id,username,display_name,avatar_url&username=ilike.' + encodeURIComponent(v.replace(/[%_*,()]/g, '') + '*') + '&limit=6').then(function(rows){
+      var mine = (W.list || []).map(function(x){ return x.user_id; }), me = currentUserId();
+      W.sug = (rows || []).filter(function(p){ return p.username && p.id !== me && mine.indexOf(p.id) === -1; }).slice(0, 5);
+      lpWhoSug();
+    }, function(){});
+  }, 260);
+});
+function lpWhoSug(){ // solo i suggerimenti, senza ridisegnare il campo (resta il cursore dove si scrive)
+  var W = LPDF.who, q = document.getElementById('lpdfWhoQ');
+  if(!q) return;
+  var box = q.parentNode.parentNode.querySelector('.lpdf-sug');
+  var html = (W.sug || []).map(function(p){ return '<button type="button" data-lp="whopick" data-n="' + lpE(p.username) + '">' + (p.avatar_url ? '<img src="' + lpE(p.avatar_url) + '" alt="">' : '') + '<span>@' + lpE(p.username) + (p.display_name ? ' · ' + lpE(p.display_name) : '') + '</span></button>'; }).join('');
+  if(!html){ if(box) box.parentNode.removeChild(box); return; }
+  if(!box){ box = document.createElement('div'); box.className = 'lpdf-sug'; q.parentNode.parentNode.insertBefore(box, q.parentNode.nextSibling); }
+  box.innerHTML = html;
+}
+
+/* ---------------- dopo: correggere le descrizioni di un titolo già pubblicato ---------------- */
+// nella scheda di modifica di un titolo creato con «Crea il PDF» compare «Correggi le descrizioni»
+function luxDescrEditHook(item){
+  var box = document.getElementById('lpdfDescrField');
+  LPDF.fixItem = null;
+  if(!box) return;
+  box.classList.add('hidden');
+  if(!item || !isSignedIn()) return;
+  luxPdfCan(false).then(function(on){
+    if(!on) return;
+    return lpRest('lux_descrizioni?catalog_id=eq.' + encodeURIComponent(item.id) + '&select=catalog_id,lingue,pagine').then(function(rows){
+      if(!rows || !rows.length || editingItemId !== item.id) return;
+      LPDF.fixItem = item;
+      var n = document.getElementById('lpdfDescrCount');
+      if(n) n.textContent = lpT('cpdf.descrFieldNote', { n: (rows[0].pagine || []).length });
+      box.classList.remove('hidden');
+      luxPdfWire();
+    });
+  }).catch(function(){});
+}
+function luxPdfFixOpen(item){
+  LPDF.view = 'correggi';
+  LPDF.fix = { item: item, row: null, err: '', edit: null, dirty: {} };
+  lpRender();
+  lpRest('lux_descrizioni?catalog_id=eq.' + encodeURIComponent(item.id) + '&select=*').then(function(rows){
+    if(!rows || !rows.length) throw lpErr('vuoto');
+    LPDF.fix.row = rows[0];
+  }, function(e){ throw e; }).catch(function(){ LPDF.fix.err = lpT('cpdf.loadFail'); }).then(function(){ lpRender(); lpFocusTop(); });
+}
+function lpFixLang(row){ var l = (row.lingue || [])[0] || 'it'; return l; }
+function luxPdfFixHtml(){
+  var F = LPDF.fix;
+  if(!F) return '';
+  var item = F.item, head = '<div class="lpdf-head"><h1 id="lpdfH1">' + lpE(lpT('cpdf.fixH', { title: item.title || '' })) + '</h1><p>' + lpE(lpT('cpdf.fixLead')) + '</p></div>';
+  if(F.err) return head + '<div class="lpdf-note is-err" role="alert">' + lpE(F.err) + '</div>';
+  if(!F.row) return head + '<div class="lpdf-wait"><span class="lpdf-spin"></span>…</div>';
+  var lang = lpFixLang(F.row), pages = item.pages || [], tavN = 0;
+  var cards = (F.row.pagine || []).map(function(pg, i){
+    var name = pg.ruolo === 'copertina' ? lpT('cpdf.cover') : pg.ruolo === 'dediche' ? lpT('cpdf.ded') : pg.ruolo === 'retro' ? lpT('cpdf.back') : lpT('cpdf.tavN', { n: ++tavN });
+    var txt = (pg.testi && (pg.testi[lang] || pg.testi.en)) || '', edit = F.edit === i;
+    var thumb = pages[i] ? luxThumbPath(pages[i]) : '';
+    var body = edit
+      ? '<textarea class="lpdf-ta" rows="4" id="lpdfFixTa" aria-label="' + lpE(name) + '">' + lpE(txt) + '</textarea><div class="lpdf-row"><button type="button" class="lpdf-btn is-sm" data-lp="fxsave" data-i="' + i + '">' + lpE(lpT('cpdf.save')) + '</button><button type="button" class="lpdf-btn is-sm is-quiet" data-lp="fxno">' + lpE(lpT('cpdf.cancel')) + '</button></div>'
+      : '<p>' + lpE(txt) + '</p>' + (pg.scritte ? '<p class="lpdf-say"><b>' + lpE(lpT('cpdf.lettering')) + '</b> ' + lpE(pg.scritte) + '</p>' : '') + '<button type="button" class="lpdf-btn is-sm is-quiet" data-lp="fxedit" data-i="' + i + '" style="align-self:flex-start">' + lpE(lpT('cpdf.fix')) + '</button>';
+    return '<article class="lpdf-pc' + (F.dirty[i] ? ' is-warn' : '') + '"><img src="' + lpE(thumb || LUX_BLANK_IMG) + '" data-fallback="' + lpE(pages[i] || '') + '" alt="">' +
+      '<div class="lpdf-pc-b"><div class="lpdf-pc-h"><h3>' + lpE(name) + '</h3><span>' + lpE(lpT('cpdf.p1', { n: i + 1 })) + '</span></div>' + body + '</div></article>';
+  }).join('');
+  var dirty = Object.keys(F.dirty).length;
+  return head + '<div class="lpdf-row"><button type="button" class="lpdf-btn is-go" data-lp="fxall"' + (dirty ? '' : ' disabled') + '>' + lpE(lpT('cpdf.fixSave')) + '</button>' +
+    '<button type="button" class="lpdf-btn is-quiet" data-lp="close">' + lpE(lpT('cpdf.cancel')) + '</button></div>' +
+    '<div class="lpdf-plist">' + cards + '</div>';
+}
+function luxPdfFixBar(){
+  var F = LPDF.fix; if(!F || !F.row) return '';
+  var dirty = Object.keys(F.dirty).length;
+  return '<div class="lpdf-bar-t"><b>' + dirty + '</b><span>' + lpE(lpT('cpdf.fix')) + '</span></div><button type="button" class="lpdf-btn is-go" data-lp="fxall"' + (dirty ? '' : ' disabled') + '>' + lpE(lpT('cpdf.save')) + '</button>';
+}
+function luxPdfFixClick(a, b){
+  var F = LPDF.fix;
+  if(!F || !F.row) return;
+  if(a === 'fxedit'){ F.edit = +b.getAttribute('data-i'); lpRender(); var ta = document.getElementById('lpdfFixTa'); if(ta) ta.focus(); return; }
+  if(a === 'fxno'){ F.edit = null; lpRender(); return; }
+  if(a === 'fxsave'){
+    var i = +b.getAttribute('data-i'), ta2 = document.getElementById('lpdfFixTa'), v = ta2 ? ta2.value.trim() : '';
+    if(!v) return;
+    var pg = F.row.pagine[i], lang = lpFixLang(F.row);
+    pg.testi = pg.testi || {};
+    if(v !== pg.testi[lang]){ pg.testi[lang] = v; pg.corretta = true; F.dirty[i] = 1; }
+    F.edit = null; lpRender(); return;
+  }
+  if(a === 'fxall'){ luxPdfFixSave(); return; }
+}
+function luxPdfFixSave(){
+  var F = LPDF.fix, row = F.row, item = F.item, lang = lpFixLang(row), idx = Object.keys(F.dirty).map(Number);
+  if(!idx.length){ luxToast(lpT('cpdf.fixNone')); return; }
+  LPDF.busy = true;
+  snoStart(lpT('cpdf.fixSaving'), null, item.cover_url || null);
+  var tr = lang === 'en' ? Promise.resolve() : lpCall({ modo: 'traduci', lingua: lang, testi: idx.map(function(i){ return row.pagine[i].testi[lang]; }) }).then(function(j){
+    (j.en || []).forEach(function(en, k){ if(en) row.pagine[idx[k]].testi.en = en; });
+  }, function(){ /* l'inglese resta quello di prima: si aggiorna alla prossima correzione */ });
+  tr.then(function(){
+    return lpRest('lux_descrizioni?catalog_id=eq.' + encodeURIComponent(item.id), { method: 'PATCH', body: { pagine: row.pagine }, prefer: 'return=minimal' });
+  }).then(function(){
+    F.dirty = {};
+    if(row.fonte !== 'crea-pdf' || !item.pdf_url || !(item.pages_clean || []).length) return 'nopdf';
+    return lpFixPdf(item, row).then(function(){ return 'pdf'; }, function(e){ console.warn('PDF non rifatto:', e); return 'pdffail:' + ((e && e.message) || ''); });
+  }).then(function(r){
+    LPDF.busy = false;
+    snoFinish(true, lpT('cpdf.fixCap'), r === 'pdf' ? lpT('cpdf.fixDonePdf') : r === 'nopdf' ? lpT('cpdf.fixDone') : lpT('cpdf.fixNoPdf', { why: lpT('cpdf.e.rete') }));
+    lpRender();
+  }).catch(function(e){
+    LPDF.busy = false;
+    snoFinish(false, t('sno.errorCaption'), e && e.lpdf ? lpErrText(e) : lpT('cpdf.e.rete'));
+  });
+}
+// il PDF di nuovo, dalle pagine pulite già caricate, con le descrizioni corrette (un file nuovo: quello di prima resta finché il titolo non punta al nuovo)
+function lpFixPdf(item, row){
+  var st = { lingua: lpFixLang(row), descr: {}, img: { cover: null, tav: [], ded: null, back: null }, syn: { t: item['synopsis_' + lpFixLang(row)] || item.synopsis || '', en: item.synopsis_en || item.synopsis || '' }, form: { titolo: item.title, serie: item.series_key || '' } };
+  var refs = [];
+  return Promise.all((item.pages_clean || []).map(function(path, i){
+    return lpFetchClean(path).then(function(blob){
+      var pg = row.pagine[i] || {}, k = 'f' + i, ref = { k: k, file: blob, size: blob.size, type: blob.type || 'image/jpeg' };
+      st.descr[k] = { t: (pg.testi && (pg.testi[st.lingua] || pg.testi.en)) || '', en: (pg.testi && pg.testi.en) || '', s: pg.scritte || '', l: row.lingua_fumetto || '' };
+      refs[i] = { ref: ref, ruolo: pg.ruolo || 'tavola' };
+      return luxLoadImg(blob).then(function(src){ ref.w = src.w; ref.h = src.h; src.done(); });
+    });
+  })).then(function(){
+    refs.forEach(function(x){ if(x.ruolo === 'copertina' && !st.img.cover) st.img.cover = x.ref; else if(x.ruolo === 'dediche') st.img.ded = x.ref; else if(x.ruolo === 'retro') st.img.back = x.ref; else st.img.tav.push(x.ref); });
+    return lpBuildPdf(st, function(i, n){ var el = document.getElementById('snoStatus'); if(el) el.textContent = lpT('cpdf.fixPdf', { n: i + 1, t: n }); snoProgress(10 + (i + 1) / n * 70); });
+  }).then(function(blob){
+    var path = item.id + '/comic-' + Date.now().toString(36) + '.pdf';
+    return xhrUpload(SUPABASE_URL + '/storage/v1/object/comic-pages-clean/' + path, blob, getSession(), null).then(function(){
+      return lpRest('catalog?id=eq.' + encodeURIComponent(item.id), { method: 'PATCH', body: { pdf_url: path }, prefer: 'return=minimal' });
+    }).then(function(){ luxCatalogLocalPatch(item.id, { pdf_url: path }); item.pdf_url = path; });
+  });
+}
+function lpFetchClean(path){
+  return refreshSessionIfNeeded().then(function(){
+    var s = getSession();
+    return fetch(SUPABASE_URL + '/storage/v1/object/comic-pages-clean/' + path, { headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token } });
+  }).then(function(r){ if(!r.ok) throw lpErr('pulita', 'pagina pulita ' + r.status); return r.blob(); });
+}
+
+/* ---------------- nel lettore: la descrizione di ogni tavola (lettori di schermo) ---------------- */
+var LPDF_DESCR = {};
+function luxDescLoad(item){
+  if(!item || !item.id || !SUPABASE_URL) return;
+  if(LPDF_DESCR[item.id] !== undefined){ luxDescApply(); return; }
+  LPDF_DESCR[item.id] = null;
+  fetch(SUPABASE_URL + '/rest/v1/lux_descrizioni?catalog_id=eq.' + encodeURIComponent(item.id) + '&select=lingue,pagine', { headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + ((getSession() && getSession().access_token) || SUPABASE_ANON_KEY) } })
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(rows){ LPDF_DESCR[item.id] = rows && rows[0] ? rows[0] : false; luxDescApply(); })
+    .catch(function(){ LPDF_DESCR[item.id] = false; });
+}
+function luxDescAlt(idx){
+  var row = readerItem && LPDF_DESCR[readerItem.id];
+  if(!row || !row.pagine || !row.pagine[idx]) return t('reader.pageN').replace('{n}', idx + 1);
+  var pg = row.pagine[idx], tx = pg.testi || {}, txt = tx[currentLang] || tx.en || tx[(row.lingue || [])[0]] || '';
+  var tav = 0;
+  for(var i = 0; i <= idx; i++) if((row.pagine[i] || {}).ruolo === 'tavola') tav++;
+  var name = pg.ruolo === 'copertina' ? lpT('cpdf.altCover') : pg.ruolo === 'dediche' ? lpT('cpdf.altDed') : pg.ruolo === 'retro' ? lpT('cpdf.altBack') : t('reader.pageN').replace('{n}', tav || idx + 1);
+  var say = pg.scritte ? ' ' + lpT('reader.lettering', { t: String(pg.scritte).replace(/\n+/g, ' / ') }) : '';
+  return (name + ': ' + txt + say).slice(0, 2400);
+}
+function luxDescApply(){
+  if(!readerItem || !LPDF_DESCR[readerItem.id]) return;
+  ['pageReaderImg', 'pageReaderImg2'].forEach(function(id){ var im = document.getElementById(id); if(im && im.dataset.pageIdx != null && im.dataset.pageIdx !== '') im.alt = luxDescAlt(+im.dataset.pageIdx); });
+  Array.prototype.forEach.call(document.querySelectorAll('#pageReaderScroll img'), function(im){ if(im.dataset.pageIdx != null) im.alt = luxDescAlt(+im.dataset.pageIdx); });
 }
 
 /* ============ FAVORITES ============ */
@@ -15976,7 +17561,7 @@ function renderNotifPanel(){
 function openNotification(n){
   deleteNotification(n.id);
   document.getElementById('notifPanel').classList.add('hidden');
-  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // v255: il gruppo, il post, il canale
+  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like|pdf_permesso)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // v255: il gruppo, il post, il canale
   if(n.type === 'dm_message' && n.source_id){
     if(document.getElementById('chatSection')){
       openChatWithUser(n.source_id, true);
@@ -33560,6 +35145,7 @@ function openPageReader(item){
   readerBlobUrlCache = {};
   readerItem = item;
   readerPages = item.pages || [];
+  luxDescLoad(item); // v308: le descrizioni delle tavole (lettori di schermo), se ci sono
   if(luxLockGate(item)){ readerPages = []; luxLockClearReader(); } // v257: «Solo per chi dona»: si legge con la donazione confermata (48 ore)
   readerIndex = 0;
   var reader = document.getElementById('pageReader');
@@ -33608,7 +35194,7 @@ function renderReaderFlow(){
   readerPages.forEach(function(url, idx){
     var img = document.createElement('img');
     img.className = 'page-reader-strip';
-    img.alt = t('reader.pageN').replace('{n}', idx + 1);
+    img.alt = luxDescAlt(idx); // v308: con la descrizione, se c'è
     img.loading = 'lazy';
     img.decoding = 'async';
     img.draggable = false;
@@ -34028,6 +35614,7 @@ function initReaderSwipe(){
   }, { passive: true });
 }
 function loadReaderImage(imgEl, idx){
+  imgEl.alt = luxDescAlt(idx); // v308
   var cleanPath = (readerItem && readerItem.pages_clean) ? readerItem.pages_clean[idx] : null;
   imgEl.dataset.pageIdx = String(idx);
   if(isSignedIn() && cleanPath){
@@ -37962,6 +39549,7 @@ function luxNotifText(n){
     return t('notif.mention');
   }
   if(n.type === 'mention_collab' && (m = /^ti ha messo tra i collaboratori di «([\s\S]*)»$/.exec(msg))) return t('notif.mentionCollab').replace('{title}', m[1]);
+  if(n.type === 'pdf_permesso') return t('notif.pdfPermesso'); // v308
   if(n.type === 'group_added' && (m = /^ti ha aggiunto al gruppo «([\s\S]*)»$/.exec(msg))) return t('notif.groupAdded').replace('{name}', m[1]);
   if(n.type === 'donor_unlock') return luxLockNotifText(n); // v257
   if(n.type === 'radio_reply' && (m = /^ha risposto al tuo commento su «(.*?)»: «([\s\S]*)»$/.exec(msg))) return t('notif.radioReply').replace('{name}', m[1]) + ex(m[2]); // v299
