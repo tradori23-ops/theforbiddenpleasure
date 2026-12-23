@@ -9527,3 +9527,17 @@ body.theme-light .rp-in{background:#fffdf7}
 .rp-theme:has(input:focus-visible){outline:3px solid var(--gold-bright,#e3c273);outline-offset:2px}
 body.rp-dlg-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.rp-timer-low{animation:none}.rp-btn{transition:none}}
+
+/* =====================================================================
+   v315 · LE DECORAZIONI DEL PORTONE: IL CARTELLINO CON IL NOME
+   Sotto ogni decorazione appesa da chi visita, un cartellino con il suo nome (si dondola con lei). Quando due
+   cartellini si coprono resta quello della decorazione più recente; gli altri si leggono toccando la decorazione mentre
+   si decora il castello (come prima).
+   ===================================================================== */
+.lxd-dc-tag{position:absolute;left:50%;top:calc(100% - var(--k) * 4px);transform:translateX(-50%);max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  padding:1px 6px 2px;border-radius:4px;background:rgba(246,238,214,.94);color:#2a1d12;border:1px solid rgba(58,39,22,.6);box-shadow:0 2px 5px rgba(0,0,0,.4);
+  font:italic 600 clamp(9.5px, calc(var(--k) * 21px), 13.5px)/1.15 'Crimson Pro',Georgia,serif;letter-spacing:.01em;pointer-events:none}
+.lxd-dc-tag.off{visibility:hidden}
+.lxd-dc.fresh .lxd-dc-tag{animation:lxdTagIn .45s ease .5s both}
+@keyframes lxdTagIn{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.lxd-dc.fresh .lxd-dc-tag{animation:none}}
