@@ -92,7 +92,7 @@
   // hai visto live sul sito prima di caricare — questo file parte da una
   // copia salvata in sessione e potrebbe non riflettere bump fatti nel
   // frattempo direttamente su GitHub.
-  var V = "311";
+  var V = "312";
 
   // style.css iniettato qui (non più con un <link> scritto a mano in ogni
   // pagina) così la sua versione segue sempre la stessa V di app.js,
@@ -217,7 +217,7 @@
       var s = JSON.parse(localStorage.getItem("lux_session") || "null");
       // v254: dalle scorciatoie dell'icona (Continua a leggere, Ultimi capitoli, Cerca) si entra dritti, come dal QR
       var d0 = new Date(), seen = sessionStorage.getItem("lux_cover_ok") || localStorage.getItem("lux_cover_day") === d0.getFullYear() + "-" + (d0.getMonth() + 1) + "-" + d0.getDate(); // v288: la copertina una volta al giorno
-      if ((seen && sessionStorage.getItem("lux_cover_lock") !== "1") || /[?&]app=(continua|novita|cerca)(&|$)/.test(location.search || "")) {
+      if (!/[?&]entrata=1(&|$)/.test(location.search || "") && ((seen && sessionStorage.getItem("lux_cover_lock") !== "1") || /[?&]app=(continua|novita|cerca)(&|$)/.test(location.search || ""))) { // (v312: dal castello della mappa, l'ingresso sì)
         if (s && s.access_token) return;
         var used = +(localStorage.getItem("lux_guest_ms") || 0); // v252: il tempo da ospite, in tutto, su questo dispositivo
         if (sessionStorage.getItem("lux_guest_reg") || used < 45 * 60 * 1000) return;
@@ -225,7 +225,7 @@
     } catch (e) { return; }
     if (navigator.onLine === false) return;
     if (/bot|crawl|spider|slurp|headless|lighthouse|bingpreview|facebookexternalhit|embedly/i.test(navigator.userAgent || "")) return;
-    if (document.getElementById("luxtifySection") || document.getElementById("legalSection") || document.getElementById("statusSection") || document.getElementById("blogSection")) return; // v263: il blog è aperto a tutti
+    if (document.getElementById("luxtifySection") || document.getElementById("legalSection") || document.getElementById("statusSection") || document.getElementById("blogSection") || document.getElementById("mapSection")) return; // v263: il blog è aperto a tutti (v312: e la mappa)
     document.documentElement.classList.add("lux-cover-wait");
     // l'immagine della copertina parte subito (non su 2G: lì ha la precedenza app.js)
     if (NET !== "slow" && !/[?&](?:title=|radio(?:[=&]|$)|quiz(?:[=&]|$))/.test(location.search || "")) { // (v288: e dal link del quiz) // v252: dal link di un capitolo si va dritti alle pagine (la copertina, di solito, non c'è; v285: e dal link della Radio, alla Radio)
