@@ -16218,7 +16218,7 @@ function luxPdfdFileName(item, opts){
 
 var LUX_MAP_DATA = {"W":1700,"H":1200,"places":{"castello":[780,548],"schedario":[700,652],"dossier":[664,560],"stamperia":[930,646],"novita":[836,700],"societa":[756,742],"colombaia":[902,540],"mieicomic":[604,724],"fondatore":[604,474],"oracolo":[572,610],"admin":[858,470],"radio":[1044,546],"luxtify":[1012,724],"faro":[868,1094],"maschere":[1514,344],"archivio18":[1470,482]},"caps":{"morningstar":[1064,352],"darkfantasy":[612,330],"horror":[300,432],"thriller":[246,640],"crossover":[586,790],"marvel":[262,912],"dc":[514,958],"funny":[830,930],"pixai":[1114,874],"acinfernale":[1286,716],"plotA":[1538,724],"plotB":[102,280],"plotD":[1080,96]},"banners":{"darkfantasy":[520,404],"morningstar":[1150,432],"acinfernale":[1262,806],"pixai":[1120,968],"funny":[740,1012],"crossover":[548,868],"marvel":[254,1018],"dc":[536,1044],"thriller":[252,742],"horror":[290,512],"isola":[1508,420],"plotA":[1538,770],"plotB":[128,340],"plotD":[1080,140]},"borgo":[900,812],"seas":{"west":[[92,1010],[78,790],[86,600],[110,420],[128,360]],"south":[[880,1166],[1060,1150],[1240,1158],[1380,1170]],"east":[[1180,168],[1330,144],[1480,146],[1640,178]],"gulf":[[770,250],[830,214],[900,222],[940,250]],"strait":[[1368,260],[1362,380],[1370,500],[1380,560]],"bay":[[382,880],[390,970],[404,1076]],"lake":[[474,592],[450,668],[474,736]]},"emblems":{"morningstar":"<path class=\"em-gold\" d=\"M-6 3h12l1.5 -8l-4.5 3l-3 -6l-3 6l-4.5 -3z\"/><path class=\"em-gold\" d=\"M0 -9.5l1 2.4l2.6.2-2 1.7.7 2.5-2.3-1.4-2.3 1.4.7-2.5-2-1.7 2.6-.2z\"/>","darkfantasy":"<path class=\"em-ink\" d=\"M-6 6l2 -10l2 4l2 -9l2 9l2 -4l2 10z\"/><path class=\"em-line\" d=\"M-7 6h14\"/>","horror":"<path class=\"em-bone\" d=\"M-5.5 -1q0 -7 5.5 -7q5.5 0 5.5 7q0 3 -2 4v3h-7v-3q-2 -1 -2 -4z\"/><circle class=\"em-ink\" cx=\"-2.2\" cy=\"-2\" r=\"1.5\"/><circle class=\"em-ink\" cx=\"2.2\" cy=\"-2\" r=\"1.5\"/><path class=\"em-line\" d=\"M-1.5 4v2M1.5 4v2M0 1l-.8 1.6h1.6z\"/>","thriller":"<path class=\"em-paper\" d=\"M-7 0q7 -7 14 0q-7 7 -14 0z\"/><circle class=\"em-ink\" cx=\"0\" cy=\"0\" r=\"2.6\"/><circle class=\"em-paper\" cx=\"0.8\" cy=\"-0.8\" r=\"0.7\"/>","crossover":"<path class=\"em-gold\" d=\"M0 -8l2 4h-1.2v3h3v-1.2l4 2l-4 2v-1.2h-3v3h1.2l-2 4l-2 -4h1.2v-3h-3v1.2l-4 -2l4 -2v1.2h3v-3h-1.2z\"/>","marvel":"<circle class=\"em-gold\" cx=\"0\" cy=\"0\" r=\"3.6\"/><path class=\"em-ray\" d=\"M5 0l3 0M3.5 3.5l2.1 2.1M0 5l0 3M-3.5 3.5l-2.1 2.1M-5 0l-3 0M-3.5 -3.5l-2.1 -2.1M0 -5l0 -3M3.5 -3.5l2.1 -2.1\"/>","dc":"<path class=\"em-moon\" d=\"M1.5 -7.5a7 7 0 1 0 6 9.5a5.4 5.4 0 1 1 -6 -9.5z\"/>","funny":"<path class=\"em-red\" d=\"M-7 4q1 -7 7 -9q6 2 7 9z\"/><path class=\"em-line\" d=\"M0 -5q-4 -3 -8 -1M0 -5q4 -3 8 -1\"/><circle class=\"em-gold\" cx=\"-8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"0\" cy=\"-6\" r=\"1.4\"/>","pixai":"<path class=\"em-cry\" d=\"M0 -8L5 -2L0 8L-5 -2z\"/><path class=\"em-line\" d=\"M-5 -2h10M0 -8l-2 6l2 10l2 -10z\"/>","acinfernale":"<path class=\"em-fire\" d=\"M0 8q-6 -2 -5 -8q1 -4 3 -6q0 3 2 4q1 -5 4 -6q-1 4 1 7q2 4 -1 7q-1 2 -4 2z\"/>","isola":"<path class=\"em-paper\" d=\"M-7 -3q0 -4 7 -4q7 0 7 4q-1 7 -7 8q-6 -1 -7 -8z\"/><circle class=\"em-ink\" cx=\"-2.6\" cy=\"-2.2\" r=\"1.2\"/><circle class=\"em-ink\" cx=\"2.6\" cy=\"-2.2\" r=\"1.2\"/><path class=\"em-line\" d=\"M-3 2q3 2.4 6 0\"/>","plot":"<text class=\"em-q\" x=\"0\" y=\"3.6\">?</text>"}};
 var LUX_MAP_ICON = '<svg class="lxc-map-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.6l5.5-2.1 6 2.1 5.5-2.1v12.8l-5.5 2.1-6-2.1-5.5 2.1z"/><path d="M9 4.5v12.8M15 6.6v12.8"/></svg>';
-/* ============ v312 · LA MAPPA DELLE TERRE DI LUX ============
+/* ============ v312–v313 · LA MAPPA DELLE TERRE DI LUX ============
    Una mappa fantasy (mappa.html) con tutti i luoghi del sito: il castello porta all'ingresso, gli altri luoghi alle
    loro pagine, ogni categoria dei fumetti è una regione (le nuove compaiono da sole sulle «terre inesplorate»).
    L'Isola Proibita (18+) resta nella nebbia finché non si attivano i contenuti 18+.
@@ -16314,12 +16314,16 @@ function luxMapInit(){
     var b = e.target.closest ? e.target.closest('[data-lm]') : null;
     if(!b) return;
     var k = b.getAttribute('data-lm'), r = LUXMAP.stage.getBoundingClientRect();
+    if(k !== 'list') LUXMAP.touched = k !== 'fit';
     if(k === 'in') luxMapZoomAt(r.width / 2, r.height / 2, 1.5, true);
     else if(k === 'out') luxMapZoomAt(r.width / 2, r.height / 2, 1 / 1.5, true);
     else if(k === 'fit') luxMapFit(true);
     else if(k === 'list') luxMapListOpen(b);
   });
-  window.addEventListener('resize', function(){ clearTimeout(LUXMAP._rz); LUXMAP._rz = setTimeout(function(){ luxMapSizeSection(); luxMapClamp(); luxMapApply(); }, 120); });
+  window.addEventListener('resize', function(){ clearTimeout(LUXMAP._rz); LUXMAP._rz = setTimeout(function(){ luxMapSizeSection(); luxMapRefit(); }, 120); });
+  try {
+    if(window.ResizeObserver) new ResizeObserver(function(){ clearTimeout(LUXMAP._ro); LUXMAP._ro = setTimeout(luxMapRefit, 80); }).observe(LUXMAP.stage);
+  } catch(e){}
   setTimeout(luxMapSizeSection, 400); setTimeout(luxMapSizeSection, 1500); // (l'intestazione può cambiare altezza quando arrivano i caratteri)
   // il tema cambia: la mappa passa dal giorno alla notte (e si accende)
   try {
@@ -16329,7 +16333,7 @@ function luxMapInit(){
 
 function luxMapFetch(url){ return fetch(url).then(function(r){ if(!r.ok) throw new Error(url + ' ' + r.status); return r.text(); }); }
 function luxMapLoad(){
-  var v = '?v=' + (window.LUX_VERSION || '312');
+  var v = '?v=' + (window.LUX_VERSION || '313');
   var ld = document.getElementById('lmLoading');
   if(ld){ ld.hidden = false; ld.textContent = t('map.loading'); }
   var wd = LUXMAP.world.querySelector('.lm-wash-day'), wn = LUXMAP.world.querySelector('.lm-wash-night');
@@ -16388,6 +16392,10 @@ function luxMapBuildTop(svgText){
     '<g class="lm-glows" aria-hidden="true"></g>' + svgText + '<g class="lm-labels" aria-hidden="true"></g>';
   var top2 = document.getElementById('lmTop2');
   var regions = top.querySelector('#lm-regions'), labels = top2.querySelector('.lm-labels2');
+  top.querySelectorAll('.imill').forEach(function(g){
+    g.removeAttribute('style');
+    if(!luxMapReduced()) luxMapEl('animateTransform', { attributeName: 'transform', type: 'rotate', from: '0 14 -28', to: '360 14 -28', dur: '9s', repeatCount: 'indefinite' }, g);
+  });
   if(regions) regions.setAttribute('aria-hidden', 'true');
   var deco = top.querySelector('#lm-deco'); if(deco) deco.setAttribute('aria-hidden', 'true');
   // i luoghi diventano link (si toccano, si raggiungono con la tastiera)
@@ -16397,7 +16405,8 @@ function luxMapBuildTop(svgText){
     var a = luxMapEl('a', { 'class': 'lm-place', 'data-place': k, href: LUX_MAP_PLACES[k].href || null, role: LUX_MAP_PLACES[k].isle ? 'button' : null, tabindex: LUX_MAP_PLACES[k].isle ? '0' : null });
     g.parentNode.insertBefore(a, g); a.appendChild(g);
     var p = D.places[k];
-    var lab = luxMapEl('text', { 'class': 'lm-pname', x: p[0], y: p[1] + 16, 'text-anchor': 'middle' }, a);
+    // (il nome si ingrandisce dal suo punto, appena sotto il disegno: vedi luxMapLabelScale)
+    var lab = luxMapEl('text', { 'class': 'lm-pname', x: p[0], y: p[1] + 16, 'text-anchor': 'middle', 'data-ax': p[0], 'data-ay': p[1] + 6 }, a);
     lab.textContent = t('map.p.' + k);
     a.setAttribute('aria-label', t('map.p.' + k) + ' — ' + t('map.d.' + k));
     if(LUX_MAP_PLACES[k].admin) a.classList.add('lm-admin-only');
@@ -16413,13 +16422,15 @@ function luxMapBuildTop(svgText){
   var defs = top2.querySelector('defs');
   Object.keys(D.seas).forEach(function(k){
     var pts = D.seas[k], d = 'M' + pts[0][0] + ' ' + pts[0][1];
+    var xs = pts.map(function(q){ return q[0]; }), ys = pts.map(function(q){ return q[1]; });
+    var cx = (Math.min.apply(null, xs) + Math.max.apply(null, xs)) / 2, cy = (Math.min.apply(null, ys) + Math.max.apply(null, ys)) / 2;
     for(var i = 1; i < pts.length; i++){
       var a = pts[i - 1], b = pts[i];
       d += 'Q' + a[0] + ' ' + a[1] + ' ' + ((a[0] + b[0]) / 2) + ' ' + ((a[1] + b[1]) / 2);
     }
     d += 'L' + pts[pts.length - 1][0] + ' ' + pts[pts.length - 1][1];
     luxMapEl('path', { id: 'lmSea-' + k, d: d }, defs);
-    var tx = luxMapEl('text', { 'class': 'lm-sea lm-sea-' + k }, labels);
+    var tx = luxMapEl('text', { 'class': 'lm-sea lm-sea-' + k, 'data-ax': cx.toFixed(1), 'data-ay': cy.toFixed(1) }, labels);
     var tp = luxMapEl('textPath', { href: '#lmSea-' + k, startOffset: '50%', 'text-anchor': 'middle', 'data-lmt': 'map.s.' + k }, tx);
     tp.textContent = t('map.s.' + k);
   });
@@ -16436,6 +16447,8 @@ function luxMapBuildTop(svgText){
     });
     var sc = luxMapEl('text', { 'class': 'lg-t lg-sc', x: 124, y: 192 }, lg); sc.textContent = '100 ' + t('map.lg.scala'); LUXMAP.scaleEl = sc;
   }
+  LUXMAP.lsLabels = Array.prototype.slice.call(LUXMAP.root.querySelectorAll('.lm-pname,.lm-sea'));
+  LUXMAP.ls = 0; // (le scritte nuove prendono subito la scala giusta)
   // le luci della notte: un alone dietro ogni luogo con le finestre
   var glows = top.querySelector('.lm-glows'), i = 0;
   Object.keys(D.places).concat(Object.keys(D.caps)).forEach(function(k){
@@ -16480,7 +16493,7 @@ function luxMapRefresh(){
     var a = luxMapEl('a', { 'class': 'lm-banner' + (cat || isle ? '' : ' lm-banner-off') + (isPlot ? ' lm-banner-plot' : ''), 'data-region': rk, role: 'button', tabindex: '0' }, bwrap);
     if(!cat && !isle) a.setAttribute('aria-disabled', 'true');
     var g0 = luxMapEl('g', { transform: 'translate(' + b[0] + ' ' + b[1] + ')' }, a);
-    var g = luxMapEl('g', { 'class': 'lm-bscale' }, g0);
+    var g = luxMapEl('g', { 'class': 'lm-bscale', transform: 'scale(' + (LUXMAP.ls || 1).toFixed(3) + ')' }, g0);
     var tx = luxMapEl('text', { 'class': 'lm-bname', x: 7, y: 5, 'text-anchor': 'middle' }, g); tx.textContent = name;
     var w = luxMapTextW(tx, name, 14.5);
     var half = Math.max(46, w / 2 + 16);
@@ -16518,6 +16531,7 @@ function luxMapSize(){ var r = LUXMAP.stage.getBoundingClientRect(); return { w:
 function luxMapFitScale(){ var z = luxMapSize(); return Math.min(z.w / 1700, z.h / 1200); }
 function luxMapFit(anim){
   var z = luxMapSize(), fit = luxMapFitScale();
+  LUXMAP._sz = [z.w, z.h];
   LUXMAP.minS = Math.min(fit, .2) > 0 ? Math.min(fit * .95, 1) : .2;
   // sul telefono (in verticale) si parte più vicini, sul castello: la mappa intera sarebbe troppo piccola
   var s = fit;
@@ -16526,6 +16540,14 @@ function luxMapFit(anim){
   var cx = z.w < 640 && z.h > z.w ? 790 : 850, cy = z.w < 640 && z.h > z.w ? 640 : 600;
   LUXMAP.tx = z.w / 2 - cx * s; LUXMAP.ty = z.h / 2 - cy * s;
   luxMapClamp(); luxMapApply(anim);
+}
+function luxMapRefit(){
+  if(!LUXMAP.ready) return;
+  var z = luxMapSize();
+  if(z.w < 40 || z.h < 40) return;
+  if(LUXMAP._sz && Math.abs(LUXMAP._sz[0] - z.w) < 2 && Math.abs(LUXMAP._sz[1] - z.h) < 2) return;
+  LUXMAP._sz = [z.w, z.h];
+  if(!LUXMAP.touched) luxMapFit(false); else { luxMapClamp(); luxMapApply(false); }
 }
 function luxMapClamp(){
   var z = luxMapSize(), s = LUXMAP.s = Math.max(LUXMAP.minS, Math.min(LUXMAP.maxS, LUXMAP.s));
@@ -16538,10 +16560,29 @@ function luxMapApply(anim){
   LUXMAP.world.classList.toggle('lm-anim', !!anim && !luxMapReduced());
   LUXMAP.world.style.transform = 'translate(' + LUXMAP.tx.toFixed(1) + 'px,' + LUXMAP.ty.toFixed(1) + 'px) scale(' + LUXMAP.s.toFixed(4) + ')';
   LUXMAP.root.classList.toggle('lm-far', LUXMAP.s < .5);
+  LUXMAP.root.classList.toggle('lm-vfar', LUXMAP.s < .3); // (v313: da lontanissimo, sul telefono, i nomi dei luoghi si leggono solo avvicinandosi)
   LUXMAP.root.classList.toggle('lm-near', LUXMAP.s > 1.4);
-  // le scritte restano leggibili anche da lontano (non diventano mai più piccole del disegno)
+  luxMapLabelScale(false);
+}
+// le scritte restano leggibili anche da lontano (non diventano mai più piccole del disegno). v313: niente trasformazioni CSS
+// sugli elementi SVG (su iPhone Safari le faceva partire dall'angolo della mappa e i nomi finivano fuori posto): ogni scritta
+// ha il suo attributo transform, che la ingrandisce dal suo punto (data-ax, data-ay); i cartigli sono già centrati sul loro
+function luxMapLabelScale(force){
   var ls = Math.min(1.9, Math.max(1, .72 / LUXMAP.s));
-  if(Math.abs(ls - (LUXMAP.ls || 0)) > .01){ LUXMAP.ls = ls; LUXMAP.root.style.setProperty('--lm-ls', ls.toFixed(3)); }
+  if(!force && Math.abs(ls - (LUXMAP.ls || 0)) <= .01) return;
+  var busy = !!(LUXMAP.down || LUXMAP.pinch), now = Date.now();
+  if(busy && !force && now - (LUXMAP.lsAt || 0) < 150){
+    clearTimeout(LUXMAP._lsT); LUXMAP._lsT = setTimeout(function(){ luxMapLabelScale(true); }, 160);
+    return;
+  }
+  LUXMAP.ls = ls; LUXMAP.lsAt = now;
+  LUXMAP.root.style.setProperty('--lm-ls', ls.toFixed(3));
+  var L = ls.toFixed(3), t = 'scale(' + L + ')', k = 1 - ls;
+  LUXMAP.root.querySelectorAll('.lm-bscale').forEach(function(g){ g.setAttribute('transform', t); });
+  (LUXMAP.lsLabels || []).forEach(function(el){
+    var ax = +el.getAttribute('data-ax') || 0, ay = +el.getAttribute('data-ay') || 0;
+    el.setAttribute('transform', 'matrix(' + L + ' 0 0 ' + L + ' ' + (ax * k).toFixed(1) + ' ' + (ay * k).toFixed(1) + ')');
+  });
 }
 function luxMapZoomAt(px, py, k, anim){
   var s0 = LUXMAP.s, s1 = Math.max(LUXMAP.minS, Math.min(LUXMAP.maxS, s0 * k));
@@ -16577,11 +16618,12 @@ function luxMapBindStage(){
       LUXMAP.s = s1;
       LUXMAP.tx = (p.mx - z.x) - (ox - LUXMAP.pinch.tx) * s1 / LUXMAP.pinch.s;
       LUXMAP.ty = (p.my - z.y) - (oy - LUXMAP.pinch.ty) * s1 / LUXMAP.pinch.s;
-      LUXMAP.moved = 99;
+      LUXMAP.moved = 99; LUXMAP.touched = true;
     } else if(LUXMAP.down){
       var dx = e.clientX - LUXMAP.down.x, dy = e.clientY - LUXMAP.down.y;
       LUXMAP.moved = Math.max(LUXMAP.moved, Math.abs(dx) + Math.abs(dy));
       if(LUXMAP.moved < 6) return;
+      LUXMAP.touched = true;
       LUXMAP.tx = LUXMAP.down.tx + dx; LUXMAP.ty = LUXMAP.down.ty + dy;
       st.classList.add('lm-dragging');
     }
@@ -16599,6 +16641,7 @@ function luxMapBindStage(){
   st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
   st.addEventListener('wheel', function(e){
     e.preventDefault();
+    LUXMAP.touched = true;
     var z = luxMapSize(), k = Math.exp(-e.deltaY * (e.ctrlKey ? .012 : .0018));
     luxMapZoomAt(e.clientX - z.x, e.clientY - z.y, k, false);
   }, { passive: false });
@@ -16622,6 +16665,7 @@ function luxMapBindStage(){
   st.addEventListener('keydown', function(e){
     if(e.target !== st) return;
     var step = 80, z = luxMapSize();
+    LUXMAP.touched = true;
     if(e.key === 'ArrowLeft') LUXMAP.tx += step; else if(e.key === 'ArrowRight') LUXMAP.tx -= step;
     else if(e.key === 'ArrowUp') LUXMAP.ty += step; else if(e.key === 'ArrowDown') LUXMAP.ty -= step;
     else if(e.key === '+' || e.key === '=') { luxMapZoomAt(z.w / 2, z.h / 2, 1.4, true); e.preventDefault(); return; }

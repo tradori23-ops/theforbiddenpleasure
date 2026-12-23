@@ -8889,7 +8889,9 @@ body.theme-light .lpdf-entry{background:linear-gradient(135deg,rgba(138,26,44,.0
 @media (prefers-reduced-motion: reduce){ .lux-pdfd-card{animation:none;} .lux-pdfd-opt{transition:none;} }
 
 /* =====================================================================
-   v312 · LA MAPPA DELLE TERRE DI LUX (mappa.html)
+   v312–v313 · LA MAPPA DELLE TERRE DI LUX (mappa.html)
+   v313: niente trasformazioni CSS sugli elementi SVG (Safari le faceva partire dall'angolo della mappa): le scritte si
+   ingrandiscono con il loro attributo transform, le animazioni dei disegni cambiano solo la trasparenza
    La pagina è tutta mappa: niente piè di pagina, la mappa riempie lo spazio fra l'intestazione e la barra in basso.
    Di giorno pergamena; con il tema scuro il mare diventa scuro e si accendono finestre e fari.
    ===================================================================== */
@@ -8977,21 +8979,18 @@ body.lux-map-page{overflow:hidden;}
 .lm-glow{opacity:0;transition:opacity 1.4s ease var(--d, 0s);pointer-events:none;mix-blend-mode:screen}
 .lm-night .lm-glow{opacity:.75}
 .lm-lighting .lm-ic .win,.lm-lighting .lm-glow{transition-duration:1.2s}
-.lm-ic .ismoke{animation:lmSmoke 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
-@keyframes lmSmoke{0%,100%{transform:translateY(0);opacity:.8}50%{transform:translate(1.5px,-2px);opacity:1}}
+.lm-ic .ismoke{animation:lmSmoke 6s ease-in-out infinite}
+@keyframes lmSmoke{0%,100%{opacity:.55}50%{opacity:1}}
 .lm-ic .iwaves{animation:lmWaves 2.4s ease-in-out infinite}
 @keyframes lmWaves{0%,100%{opacity:.35}50%{opacity:1}}
-.lm-ic .imill{animation:lmMill 9s linear infinite}
-@keyframes lmMill{to{transform:rotate(360deg)}}
-.lm-ic .iflame{animation:lmFlame .9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
-@keyframes lmFlame{to{transform:scale(1.08,1.14)}}
+.lm-ic .iflame{animation:lmFlame .9s ease-in-out infinite alternate}
+@keyframes lmFlame{from{opacity:.82}to{opacity:1}}
 .lm-ic .ibeam{transform-box:view-box;transform-origin:868px 1046px}
 .lm-night .lm-ic .ibeam{animation:lmBeam 7s linear infinite}
 @keyframes lmBeam{0%,100%{opacity:.4}50%{opacity:1}}
 .lm-ic .isparkle{animation:lmWaves 3s ease-in-out infinite}
 .lm-night .lm-ic .isparkle .iglow{fill:#e8fffb}
-.lm-ship{animation:lmShip 7s ease-in-out infinite}
-@keyframes lmShip{0%,100%{translate:0 0}50%{translate:0 1.6px}}
+
 
 /* ---- le decorazioni (mare): di notte in inchiostro chiaro ---- */
 #lm-compass .cp-ring{fill:none;stroke:var(--sea-ink);stroke-width:1.1}#lm-compass .cp-ring2{fill:none;stroke:var(--sea-ink);stroke-width:.6}
@@ -9017,8 +9016,6 @@ body.lux-map-page{overflow:hidden;}
 
 /* ---- le scritte ---- */
 .lm-loading[hidden],.lm-tip[hidden],.lm-card[hidden],.lm-list[hidden]{display:none !important}
-.lm-pname,.lm-bscale,.lm-sea{transform-box:fill-box;transform:scale(var(--lm-ls, 1))}
-.lm-pname{transform-origin:50% 0}.lm-bscale{transform-origin:50% 50%}.lm-sea{transform-origin:50% 50%}
 .lm-pname{font:600 12.5px Cinzel,'Playfair Display',Georgia,'Noto Serif',serif;fill:var(--label);letter-spacing:.02em;
   paint-order:stroke;stroke:var(--halo);stroke-width:3.2px;stroke-linejoin:round;pointer-events:none}
 .lm-sea{font:400 21px Cinzel,'Playfair Display',Georgia,'Noto Serif',serif;fill:var(--sea-ink);letter-spacing:.3em;opacity:.85}
@@ -9045,6 +9042,7 @@ body.lux-map-page{overflow:hidden;}
 .lm-place .lm-ic,.lm-region-cap .lm-ic{transition:filter .2s ease}
 .lm-place:hover .lm-ic,.lm-region-cap:hover .lm-ic,.lm-place:focus-visible .lm-ic,.lm-region-cap:focus-visible .lm-ic{filter:drop-shadow(0 0 3px rgba(255,236,170,.95)) drop-shadow(0 0 1px #7a1a2b)}
 .lm-place:focus-visible .lm-pname{stroke:#ffe9a8;stroke-width:5px}
+.lm-pname{transition:opacity .3s ease}.lm-vfar .lm-pname{opacity:0}
 .lm-banner:hover .lm-ban,.lm-banner:focus-visible .lm-ban{fill:#f6e8c2;stroke:#7a1a2b;stroke-width:1.6}
 .lm-banner-off{cursor:default}
 .lm-hit{fill:transparent;stroke:none;cursor:pointer;transition:fill .2s}
@@ -9118,7 +9116,7 @@ html.lux-rtl .lm-list-card h2{margin:0 0 10px 40px}
 }
 @media (prefers-reduced-motion:reduce){
   .lm-world.lm-anim,.lm-wash,.lm-glow,.lm-ic .win{transition:none}
-  .lm-fog,.lm-ic .ismoke,.lm-ic .iwaves,.lm-ic .imill,.lm-ic .iflame,.lm-ic .ibeam,.lm-ic .isparkle,.lm-ship,.lm-hint{animation:none}
+  .lm-fog,.lm-ic .ismoke,.lm-ic .iwaves,.lm-ic .iflame,.lm-ic .ibeam,.lm-ic .isparkle,.lm-hint{animation:none}
 }
 /* il bottone «Mappa» in alto e nell'ingresso */
 .map-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block}
