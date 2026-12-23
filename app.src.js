@@ -1597,6 +1597,21 @@ Object.assign(STR.bn, {"pdf.choiceH": "কোন PDF চান?", "pdf.onlyPages
 Object.assign(STR.ar, {"pdf.choiceH": "أي ملف PDF تريد؟", "pdf.onlyPages": "الصفحات فقط", "pdf.onlyPagesNote": "صفحات القصة المصوّرة، كالمعتاد.", "pdf.withDescr": "مع الأوصاف", "pdf.withDescrNote": "مثل كتاب: قبل كل صفحة وصفها.", "pdf.choiceCancel": "إلغاء", "pdf.preparingDescr": "جارٍ تحضير ملف PDF مع الأوصاف…", "pdf.descrFail": "تعذّر تحضير ملف PDF مع الأوصاف: تحقّق من الاتصال وأعد المحاولة."});
 Object.assign(STR.pnb, {"pdf.choiceH": "کیہڑی PDF چاہیدی اے؟", "pdf.onlyPages": "صرف صفحے", "pdf.onlyPagesNote": "کامک دے صفحے، ہمیشہ وانگوں۔", "pdf.withDescr": "ویرویاں نال", "pdf.withDescrNote": "کتاب وانگوں: ہر صفحے توں پہلاں اوہدا ویروا۔", "pdf.choiceCancel": "منسوخ کرو", "pdf.preparingDescr": "ویرویاں والی PDF تیار ہو رہی اے…", "pdf.descrFail": "ویرویاں والی PDF تیار نہیں ہو سکی: کنکشن ویکھو تے فیر کوشش کرو۔"});
 Object.assign(STR.ro, {"pdf.choiceH": "Ce PDF vrei?", "pdf.onlyPages": "Doar planșele", "pdf.onlyPagesNote": "Paginile benzii desenate, ca de obicei.", "pdf.withDescr": "Cu descrierile", "pdf.withDescrNote": "Ca o carte: înaintea fiecărei planșe, descrierea ei.", "pdf.choiceCancel": "Anulează", "pdf.preparingDescr": "Se pregătește PDF-ul cu descrierile…", "pdf.descrFail": "PDF-ul cu descrierile nu a putut fi pregătit: verifică conexiunea și încearcă din nou."});
+// v312: la mappa delle Terre di Lux
+Object.assign(STR.it, {"map.nav":"Mappa","map.navLong":"Mappa del mondo","map.pageTitle":"La mappa delle Terre di Lux","map.title":"Le Terre di Lux","map.sub":"La mappa della Società di Lux","map.aria":"Mappa delle Terre di Lux. Tocca un luogo per entrarci; le frecce la spostano, + e − la ingrandiscono.","map.ctl":"Comandi della mappa","map.hint":"Trascina per muoverti, usa la rotella per ingrandire. Tocca un luogo per entrarci.","map.hintTouch":"Trascina con un dito, avvicina due dita per ingrandire. Tocca un luogo per entrarci.","map.loading":"Disegno la mappa…","map.error":"La mappa non si è caricata.","map.retry":"Riprova","map.zoomIn":"Ingrandisci","map.zoomOut":"Rimpicciolisci","map.fit":"Tutta la mappa","map.list":"Elenco","map.listTitle":"I luoghi della mappa","map.placesH":"Luoghi","map.regionsH":"Regioni","map.close":"Chiudi","map.p.castello":"Il Castello","map.d.castello":"L'ingresso: da qui si entra nella Grande Biblioteca","map.p.schedario":"Lo Schedario","map.d.schedario":"Tutti i fumetti, in ordine","map.p.dossier":"I Dossier","map.d.dossier":"I personaggi e le loro collane","map.p.stamperia":"La Stamperia","map.d.stamperia":"Il blog del sito","map.p.novita":"La Bacheca","map.d.novita":"Tutte le novità","map.p.societa":"Lux Società","map.d.societa":"La Community: canali, amici, eventi","map.p.colombaia":"La Colombaia","map.d.colombaia":"I tuoi messaggi","map.p.mieicomic":"La Tua Casa","map.d.mieicomic":"I tuoi fumetti: letture, preferiti, acquisti","map.p.fondatore":"Il Fondatore","map.d.fondatore":"La torre di chi ha fondato LUX COMICS","map.p.oracolo":"L'Oracolo","map.d.oracolo":"L'Oracolo del Lago: quale personaggio sei?","map.p.admin":"Amministra","map.d.admin":"La torre di guardia: amministra il sito","map.p.radio":"La Radio","map.d.radio":"La torre della Radio: le radio di tutto il mondo","map.p.luxtify":"Luxtify","map.d.luxtify":"L'anfiteatro della musica","map.p.faro":"Il Faro","map.d.faro":"La guida al sito","map.p.maschere":"Le Maschere","map.d.maschere":"Il Palazzo delle Maschere: le stanze RolePlay 18+","map.p.archivio18":"L'Archivio 18+","map.d.archivio18":"L'Archivio Proibito: i fumetti 18+","map.s.west":"Mare delle Ombre","map.s.south":"Mare d'Inchiostro","map.s.east":"Mare dell'Aurora","map.s.gulf":"Golfo Oscuro","map.s.strait":"Stretto Proibito","map.s.bay":"Baia degli Eroi","map.s.lake":"Lago dello Specchio","map.borgo":"Il Borgo di Lux","map.isola":"L'Isola Proibita","map.d.isola":"Le stanze RolePlay e i fumetti 18+","map.isleOpen":"18+ · aperta","map.plot":"Terra inesplorata","map.plotNote":"Quando nascerà una nuova categoria di fumetti, comparirà qui.","map.count0":"In arrivo","map.count1":"1 fumetto","map.countN":"{n} fumetti","map.empty":"Qui non ci sono ancora fumetti: arriveranno presto.","map.isle.locked":"Per entrare attiva «Contenuti 18+». È solo per chi ha almeno 18 anni.","map.isle.unlock":"Attiva i contenuti 18+","map.isle.open":"La nebbia si è diradata. Dove vuoi andare?","map.isle.rooms":"Stanze RolePlay","map.isle.roomsSoon":"in arrivo","map.isle.comics":"Fumetti 18+","map.lg.title":"Legenda","map.lg.castello":"Il castello: l'ingresso","map.lg.luogo":"Un luogo del sito","map.lg.regione":"Una regione e i suoi fumetti","map.lg.strada":"Strada","map.lg.confine":"Confine fra le regioni","map.lg.nebbia":"Nebbia: zona 18+","map.lg.scala":"leghe","map.genreAdult":"Fumetti 18+"});
+Object.assign(STR.en, {"map.nav":"Map","map.navLong":"World map","map.pageTitle":"The map of the Lands of Lux","map.title":"The Lands of Lux","map.sub":"The map of the Lux Society","map.aria":"Map of the Lands of Lux. Tap a place to go there; arrow keys move it, + and − zoom.","map.ctl":"Map controls","map.hint":"Drag to move, use the wheel to zoom. Click a place to go there.","map.hintTouch":"Drag with one finger, pinch to zoom. Tap a place to go there.","map.loading":"Drawing the map…","map.error":"The map didn't load.","map.retry":"Try again","map.zoomIn":"Zoom in","map.zoomOut":"Zoom out","map.fit":"Whole map","map.list":"List","map.listTitle":"Places on the map","map.placesH":"Places","map.regionsH":"Regions","map.close":"Close","map.p.castello":"The Castle","map.d.castello":"The entrance: this is the way into the Great Library","map.p.schedario":"The Index","map.d.schedario":"All the comics, in order","map.p.dossier":"The Dossiers","map.d.dossier":"The characters and their series","map.p.stamperia":"The Press","map.d.stamperia":"The site's blog","map.p.novita":"The Notice Board","map.d.novita":"All the news","map.p.societa":"Lux Society","map.d.societa":"The Community: channels, friends, events","map.p.colombaia":"The Dovecote","map.d.colombaia":"Your messages","map.p.mieicomic":"Your House","map.d.mieicomic":"Your comics: reading, favourites, purchases","map.p.fondatore":"The Founder","map.d.fondatore":"The tower of the founder of LUX COMICS","map.p.oracolo":"The Oracle","map.d.oracolo":"The Lake Oracle: which character are you?","map.p.admin":"Admin","map.d.admin":"The watchtower: run the site","map.p.radio":"The Radio","map.d.radio":"The Radio tower: stations from all over the world","map.p.luxtify":"Luxtify","map.d.luxtify":"The amphitheatre of music","map.p.faro":"The Lighthouse","map.d.faro":"The guide to the site","map.p.maschere":"The Masks","map.d.maschere":"The Palace of Masks: the 18+ RolePlay rooms","map.p.archivio18":"The 18+ Archive","map.d.archivio18":"The Forbidden Archive: the 18+ comics","map.s.west":"Sea of Shadows","map.s.south":"Ink Sea","map.s.east":"Sea of Dawn","map.s.gulf":"Dark Gulf","map.s.strait":"Forbidden Strait","map.s.bay":"Heroes' Bay","map.s.lake":"Mirror Lake","map.borgo":"Lux Town","map.isola":"The Forbidden Isle","map.d.isola":"The RolePlay rooms and the 18+ comics","map.isleOpen":"18+ · open","map.plot":"Unexplored land","map.plotNote":"When a new category of comics is born, it will appear here.","map.count0":"Coming soon","map.count1":"1 comic","map.countN":"{n} comics","map.empty":"There are no comics here yet: they're coming soon.","map.isle.locked":"To enter, turn on \"18+ content\". It's only for people who are at least 18.","map.isle.unlock":"Turn on 18+ content","map.isle.open":"The fog has lifted. Where would you like to go?","map.isle.rooms":"RolePlay rooms","map.isle.roomsSoon":"coming soon","map.isle.comics":"18+ comics","map.lg.title":"Legend","map.lg.castello":"The castle: the entrance","map.lg.luogo":"A place on the site","map.lg.regione":"A region and its comics","map.lg.strada":"Road","map.lg.confine":"Border between regions","map.lg.nebbia":"Fog: 18+ area","map.lg.scala":"leagues","map.genreAdult":"18+ comics"});
+Object.assign(STR.es, {"map.nav":"Mapa","map.navLong":"Mapa del mundo","map.pageTitle":"El mapa de las Tierras de Lux","map.title":"Las Tierras de Lux","map.sub":"El mapa de la Sociedad de Lux","map.aria":"Mapa de las Tierras de Lux. Toca un lugar para ir allí; las flechas lo mueven, + y − lo amplían.","map.ctl":"Controles del mapa","map.hint":"Arrastra para moverte, usa la rueda para ampliar. Haz clic en un lugar para ir allí.","map.hintTouch":"Arrastra con un dedo, junta dos dedos para ampliar. Toca un lugar para ir allí.","map.loading":"Dibujando el mapa…","map.error":"El mapa no se ha cargado.","map.retry":"Reintentar","map.zoomIn":"Ampliar","map.zoomOut":"Reducir","map.fit":"Todo el mapa","map.list":"Lista","map.listTitle":"Los lugares del mapa","map.placesH":"Lugares","map.regionsH":"Regiones","map.close":"Cerrar","map.p.castello":"El Castillo","map.d.castello":"La entrada: por aquí se entra en la Gran Biblioteca","map.p.schedario":"El Índice","map.d.schedario":"Todos los cómics, en orden","map.p.dossier":"Los Expedientes","map.d.dossier":"Los personajes y sus colecciones","map.p.stamperia":"La Imprenta","map.d.stamperia":"El blog del sitio","map.p.novita":"El Tablón","map.d.novita":"Todas las novedades","map.p.societa":"Sociedad Lux","map.d.societa":"La Comunidad: canales, amigos, eventos","map.p.colombaia":"El Palomar","map.d.colombaia":"Tus mensajes","map.p.mieicomic":"Tu Casa","map.d.mieicomic":"Tus cómics: lecturas, favoritos, compras","map.p.fondatore":"El Fundador","map.d.fondatore":"La torre de quien fundó LUX COMICS","map.p.oracolo":"El Oráculo","map.d.oracolo":"El Oráculo del Lago: ¿qué personaje eres?","map.p.admin":"Administrar","map.d.admin":"La torre de guardia: administra el sitio","map.p.radio":"La Radio","map.d.radio":"La torre de la Radio: emisoras de todo el mundo","map.p.luxtify":"Luxtify","map.d.luxtify":"El anfiteatro de la música","map.p.faro":"El Faro","map.d.faro":"La guía del sitio","map.p.maschere":"Las Máscaras","map.d.maschere":"El Palacio de las Máscaras: las salas de RolePlay 18+","map.p.archivio18":"El Archivo 18+","map.d.archivio18":"El Archivo Prohibido: los cómics 18+","map.s.west":"Mar de las Sombras","map.s.south":"Mar de Tinta","map.s.east":"Mar de la Aurora","map.s.gulf":"Golfo Oscuro","map.s.strait":"Estrecho Prohibido","map.s.bay":"Bahía de los Héroes","map.s.lake":"Lago del Espejo","map.borgo":"El Burgo de Lux","map.isola":"La Isla Prohibida","map.d.isola":"Las salas de RolePlay y los cómics 18+","map.isleOpen":"18+ · abierta","map.plot":"Tierra inexplorada","map.plotNote":"Cuando nazca una nueva categoría de cómics, aparecerá aquí.","map.count0":"Próximamente","map.count1":"1 cómic","map.countN":"{n} cómics","map.empty":"Aquí todavía no hay cómics: llegarán pronto.","map.isle.locked":"Para entrar, activa «Contenido 18+». Es solo para quien tiene al menos 18 años.","map.isle.unlock":"Activar el contenido 18+","map.isle.open":"La niebla se ha disipado. ¿Adónde quieres ir?","map.isle.rooms":"Salas de RolePlay","map.isle.roomsSoon":"próximamente","map.isle.comics":"Cómics 18+","map.lg.title":"Leyenda","map.lg.castello":"El castillo: la entrada","map.lg.luogo":"Un lugar del sitio","map.lg.regione":"Una región y sus cómics","map.lg.strada":"Camino","map.lg.confine":"Frontera entre regiones","map.lg.nebbia":"Niebla: zona 18+","map.lg.scala":"leguas","map.genreAdult":"Cómics 18+"});
+Object.assign(STR.fr, {"map.nav":"Carte","map.navLong":"Carte du monde","map.pageTitle":"La carte des Terres de Lux","map.title":"Les Terres de Lux","map.sub":"La carte de la Société de Lux","map.aria":"Carte des Terres de Lux. Touche un lieu pour y aller ; les flèches la déplacent, + et − l’agrandissent.","map.ctl":"Commandes de la carte","map.hint":"Fais glisser pour te déplacer, utilise la molette pour zoomer. Clique sur un lieu pour y aller.","map.hintTouch":"Fais glisser avec un doigt, écarte deux doigts pour zoomer. Touche un lieu pour y aller.","map.loading":"Je dessine la carte…","map.error":"La carte ne s’est pas chargée.","map.retry":"Réessayer","map.zoomIn":"Agrandir","map.zoomOut":"Réduire","map.fit":"Toute la carte","map.list":"Liste","map.listTitle":"Les lieux de la carte","map.placesH":"Lieux","map.regionsH":"Régions","map.close":"Fermer","map.p.castello":"Le Château","map.d.castello":"L’entrée : c’est par ici qu’on entre dans la Grande Bibliothèque","map.p.schedario":"L’Index","map.d.schedario":"Toutes les BD, dans l’ordre","map.p.dossier":"Les Dossiers","map.d.dossier":"Les personnages et leurs collections","map.p.stamperia":"L’Imprimerie","map.d.stamperia":"Le blog du site","map.p.novita":"Le Panneau","map.d.novita":"Toutes les nouveautés","map.p.societa":"Société Lux","map.d.societa":"La Communauté : canaux, amis, événements","map.p.colombaia":"Le Pigeonnier","map.d.colombaia":"Tes messages","map.p.mieicomic":"Ta Maison","map.d.mieicomic":"Tes BD : lectures, favoris, achats","map.p.fondatore":"Le Fondateur","map.d.fondatore":"La tour de la personne qui a fondé LUX COMICS","map.p.oracolo":"L’Oracle","map.d.oracolo":"L’Oracle du Lac : quel personnage es-tu ?","map.p.admin":"Administrer","map.d.admin":"La tour de garde : gère le site","map.p.radio":"La Radio","map.d.radio":"La tour de la Radio : des stations du monde entier","map.p.luxtify":"Luxtify","map.d.luxtify":"L’amphithéâtre de la musique","map.p.faro":"Le Phare","map.d.faro":"Le guide du site","map.p.maschere":"Les Masques","map.d.maschere":"Le Palais des Masques : les salons RolePlay 18+","map.p.archivio18":"L’Archive 18+","map.d.archivio18":"L’Archive Interdite : les BD 18+","map.s.west":"Mer des Ombres","map.s.south":"Mer d’Encre","map.s.east":"Mer de l’Aurore","map.s.gulf":"Golfe Obscur","map.s.strait":"Détroit Interdit","map.s.bay":"Baie des Héros","map.s.lake":"Lac du Miroir","map.borgo":"Le Bourg de Lux","map.isola":"L’Île Interdite","map.d.isola":"Les salons RolePlay et les BD 18+","map.isleOpen":"18+ · ouverte","map.plot":"Terre inexplorée","map.plotNote":"Quand une nouvelle catégorie de BD naîtra, elle apparaîtra ici.","map.count0":"Bientôt","map.count1":"1 BD","map.countN":"{n} BD","map.empty":"Il n’y a pas encore de BD ici : elles arrivent bientôt.","map.isle.locked":"Pour entrer, active « Contenu 18+ ». C’est réservé aux personnes d’au moins 18 ans.","map.isle.unlock":"Activer le contenu 18+","map.isle.open":"Le brouillard s’est levé. Où veux-tu aller ?","map.isle.rooms":"Salons RolePlay","map.isle.roomsSoon":"bientôt","map.isle.comics":"BD 18+","map.lg.title":"Légende","map.lg.castello":"Le château : l’entrée","map.lg.luogo":"Un lieu du site","map.lg.regione":"Une région et ses BD","map.lg.strada":"Route","map.lg.confine":"Frontière entre les régions","map.lg.nebbia":"Brouillard : zone 18+","map.lg.scala":"lieues","map.genreAdult":"BD 18+"});
+Object.assign(STR.de, {"map.nav":"Karte","map.navLong":"Weltkarte","map.pageTitle":"Die Karte der Lande von Lux","map.title":"Die Lande von Lux","map.sub":"Die Karte der Lux-Gesellschaft","map.aria":"Karte der Lande von Lux. Tippe auf einen Ort, um dorthin zu gehen; die Pfeiltasten verschieben sie, + und − zoomen.","map.ctl":"Kartensteuerung","map.hint":"Ziehen zum Bewegen, Mausrad zum Zoomen. Klicke auf einen Ort, um dorthin zu gehen.","map.hintTouch":"Mit einem Finger ziehen, mit zwei Fingern zoomen. Tippe auf einen Ort, um dorthin zu gehen.","map.loading":"Die Karte wird gezeichnet …","map.error":"Die Karte wurde nicht geladen.","map.retry":"Erneut versuchen","map.zoomIn":"Vergrößern","map.zoomOut":"Verkleinern","map.fit":"Ganze Karte","map.list":"Liste","map.listTitle":"Die Orte der Karte","map.placesH":"Orte","map.regionsH":"Regionen","map.close":"Schließen","map.p.castello":"Die Burg","map.d.castello":"Der Eingang: Hier geht es in die Große Bibliothek","map.p.schedario":"Der Index","map.d.schedario":"Alle Comics, geordnet","map.p.dossier":"Die Dossiers","map.d.dossier":"Die Figuren und ihre Reihen","map.p.stamperia":"Die Druckerei","map.d.stamperia":"Der Blog der Website","map.p.novita":"Das Anschlagbrett","map.d.novita":"Alle Neuigkeiten","map.p.societa":"Lux-Gesellschaft","map.d.societa":"Die Community: Kanäle, Freunde, Events","map.p.colombaia":"Der Taubenschlag","map.d.colombaia":"Deine Nachrichten","map.p.mieicomic":"Dein Haus","map.d.mieicomic":"Deine Comics: Gelesenes, Favoriten, Käufe","map.p.fondatore":"Der Gründer","map.d.fondatore":"Der Turm der Person, die LUX COMICS gegründet hat","map.p.oracolo":"Das Orakel","map.d.oracolo":"Das Orakel am See: Welche Figur bist du?","map.p.admin":"Verwalten","map.d.admin":"Der Wachturm: die Website verwalten","map.p.radio":"Das Radio","map.d.radio":"Der Radioturm: Sender aus der ganzen Welt","map.p.luxtify":"Luxtify","map.d.luxtify":"Das Amphitheater der Musik","map.p.faro":"Der Leuchtturm","map.d.faro":"Der Website-Guide","map.p.maschere":"Die Masken","map.d.maschere":"Der Palast der Masken: die RolePlay-Räume ab 18","map.p.archivio18":"Das 18+-Archiv","map.d.archivio18":"Das Verbotene Archiv: die Comics ab 18","map.s.west":"Meer der Schatten","map.s.south":"Tintenmeer","map.s.east":"Meer der Morgenröte","map.s.gulf":"Dunkler Golf","map.s.strait":"Verbotene Meerenge","map.s.bay":"Bucht der Helden","map.s.lake":"Spiegelsee","map.borgo":"Das Städtchen Lux","map.isola":"Die Verbotene Insel","map.d.isola":"Die RolePlay-Räume und die Comics ab 18","map.isleOpen":"18+ · offen","map.plot":"Unerforschtes Land","map.plotNote":"Wenn eine neue Comic-Kategorie entsteht, erscheint sie hier.","map.count0":"Demnächst","map.count1":"1 Comic","map.countN":"{n} Comics","map.empty":"Hier gibt es noch keine Comics: Sie kommen bald.","map.isle.locked":"Um hineinzugehen, schalte „18+ Inhalte“ ein. Nur für Personen ab 18 Jahren.","map.isle.unlock":"18+ Inhalte einschalten","map.isle.open":"Der Nebel hat sich gelichtet. Wohin möchtest du?","map.isle.rooms":"RolePlay-Räume","map.isle.roomsSoon":"demnächst","map.isle.comics":"Comics ab 18","map.lg.title":"Legende","map.lg.castello":"Die Burg: der Eingang","map.lg.luogo":"Ein Ort der Website","map.lg.regione":"Eine Region und ihre Comics","map.lg.strada":"Weg","map.lg.confine":"Grenze zwischen Regionen","map.lg.nebbia":"Nebel: Bereich ab 18","map.lg.scala":"Meilen","map.genreAdult":"Comics ab 18"});
+Object.assign(STR.pt, {"map.nav":"Mapa","map.navLong":"Mapa do mundo","map.pageTitle":"O mapa das Terras de Lux","map.title":"As Terras de Lux","map.sub":"O mapa da Sociedade de Lux","map.aria":"Mapa das Terras de Lux. Toque num lugar para ir até ele; as setas o movem, + e − ampliam.","map.ctl":"Controles do mapa","map.hint":"Arraste para se mover, use a roda para ampliar. Clique num lugar para ir até ele.","map.hintTouch":"Arraste com um dedo, afaste dois dedos para ampliar. Toque num lugar para ir até ele.","map.loading":"Desenhando o mapa…","map.error":"O mapa não carregou.","map.retry":"Tentar de novo","map.zoomIn":"Ampliar","map.zoomOut":"Reduzir","map.fit":"Mapa inteiro","map.list":"Lista","map.listTitle":"Os lugares do mapa","map.placesH":"Lugares","map.regionsH":"Regiões","map.close":"Fechar","map.p.castello":"O Castelo","map.d.castello":"A entrada: é por aqui que se entra na Grande Biblioteca","map.p.schedario":"O Acervo","map.d.schedario":"Todos os quadrinhos, em ordem","map.p.dossier":"Os Dossiês","map.d.dossier":"Os personagens e suas coleções","map.p.stamperia":"A Gráfica","map.d.stamperia":"O blog do site","map.p.novita":"O Quadro","map.d.novita":"Todas as novidades","map.p.societa":"Sociedade Lux","map.d.societa":"A Comunidade: canais, amigos, eventos","map.p.colombaia":"O Pombal","map.d.colombaia":"Suas mensagens","map.p.mieicomic":"Sua Casa","map.d.mieicomic":"Seus quadrinhos: leituras, favoritos, compras","map.p.fondatore":"O Fundador","map.d.fondatore":"A torre de quem fundou a LUX COMICS","map.p.oracolo":"O Oráculo","map.d.oracolo":"O Oráculo do Lago: qual personagem é você?","map.p.admin":"Administrar","map.d.admin":"A torre de vigia: administre o site","map.p.radio":"A Rádio","map.d.radio":"A torre da Rádio: estações do mundo todo","map.p.luxtify":"Luxtify","map.d.luxtify":"O anfiteatro da música","map.p.faro":"O Farol","map.d.faro":"O guia do site","map.p.maschere":"As Máscaras","map.d.maschere":"O Palácio das Máscaras: as salas de RolePlay 18+","map.p.archivio18":"O Arquivo 18+","map.d.archivio18":"O Arquivo Proibido: os quadrinhos 18+","map.s.west":"Mar das Sombras","map.s.south":"Mar de Tinta","map.s.east":"Mar da Aurora","map.s.gulf":"Golfo Escuro","map.s.strait":"Estreito Proibido","map.s.bay":"Baía dos Heróis","map.s.lake":"Lago do Espelho","map.borgo":"O Burgo de Lux","map.isola":"A Ilha Proibida","map.d.isola":"As salas de RolePlay e os quadrinhos 18+","map.isleOpen":"18+ · aberta","map.plot":"Terra inexplorada","map.plotNote":"Quando nascer uma nova categoria de quadrinhos, ela vai aparecer aqui.","map.count0":"Em breve","map.count1":"1 quadrinho","map.countN":"{n} quadrinhos","map.empty":"Ainda não há quadrinhos aqui: chegam em breve.","map.isle.locked":"Para entrar, ative “Conteúdo 18+”. É só para quem tem pelo menos 18 anos.","map.isle.unlock":"Ativar o conteúdo 18+","map.isle.open":"A névoa se dissipou. Para onde você quer ir?","map.isle.rooms":"Salas de RolePlay","map.isle.roomsSoon":"em breve","map.isle.comics":"Quadrinhos 18+","map.lg.title":"Legenda","map.lg.castello":"O castelo: a entrada","map.lg.luogo":"Um lugar do site","map.lg.regione":"Uma região e seus quadrinhos","map.lg.strada":"Estrada","map.lg.confine":"Fronteira entre regiões","map.lg.nebbia":"Névoa: área 18+","map.lg.scala":"léguas","map.genreAdult":"Quadrinhos 18+"});
+Object.assign(STR.ro, {"map.nav":"Hartă","map.navLong":"Harta lumii","map.pageTitle":"Harta Ținuturilor Lux","map.title":"Ținuturile Lux","map.sub":"Harta Societății Lux","map.aria":"Harta Ținuturilor Lux. Atinge un loc ca să mergi acolo; săgețile o mută, + și − o măresc.","map.ctl":"Comenzile hărții","map.hint":"Trage ca să te miști, folosește rotița ca să mărești. Dă clic pe un loc ca să mergi acolo.","map.hintTouch":"Trage cu un deget, depărtează două degete ca să mărești. Atinge un loc ca să mergi acolo.","map.loading":"Desenez harta…","map.error":"Harta nu s-a încărcat.","map.retry":"Încearcă din nou","map.zoomIn":"Mărește","map.zoomOut":"Micșorează","map.fit":"Toată harta","map.list":"Listă","map.listTitle":"Locurile de pe hartă","map.placesH":"Locuri","map.regionsH":"Regiuni","map.close":"Închide","map.p.castello":"Castelul","map.d.castello":"Intrarea: pe aici se intră în Marea Bibliotecă","map.p.schedario":"Indexul","map.d.schedario":"Toate benzile desenate, în ordine","map.p.dossier":"Dosarele","map.d.dossier":"Personajele și colecțiile lor","map.p.stamperia":"Tipografia","map.d.stamperia":"Blogul site-ului","map.p.novita":"Avizierul","map.d.novita":"Toate noutățile","map.p.societa":"Societatea Lux","map.d.societa":"Comunitatea: canale, prieteni, evenimente","map.p.colombaia":"Porumbarul","map.d.colombaia":"Mesajele tale","map.p.mieicomic":"Casa Ta","map.d.mieicomic":"Benzile tale: lecturi, favorite, cumpărături","map.p.fondatore":"Fondatorul","map.d.fondatore":"Turnul celui care a fondat LUX COMICS","map.p.oracolo":"Oracolul","map.d.oracolo":"Oracolul Lacului: ce personaj ești?","map.p.admin":"Administrează","map.d.admin":"Turnul de pază: administrează site-ul","map.p.radio":"Radioul","map.d.radio":"Turnul Radioului: posturi din toată lumea","map.p.luxtify":"Luxtify","map.d.luxtify":"Amfiteatrul muzicii","map.p.faro":"Farul","map.d.faro":"Ghidul site-ului","map.p.maschere":"Măștile","map.d.maschere":"Palatul Măștilor: camerele RolePlay 18+","map.p.archivio18":"Arhiva 18+","map.d.archivio18":"Arhiva Interzisă: benzile desenate 18+","map.s.west":"Marea Umbrelor","map.s.south":"Marea de Cerneală","map.s.east":"Marea Aurorei","map.s.gulf":"Golful Întunecat","map.s.strait":"Strâmtoarea Interzisă","map.s.bay":"Golful Eroilor","map.s.lake":"Lacul Oglinzii","map.borgo":"Târgul Lux","map.isola":"Insula Interzisă","map.d.isola":"Camerele RolePlay și benzile desenate 18+","map.isleOpen":"18+ · deschisă","map.plot":"Ținut neexplorat","map.plotNote":"Când va apărea o nouă categorie de benzi desenate, va fi aici.","map.count0":"În curând","map.count1":"1 bandă desenată","map.countN":"{n} benzi desenate","map.empty":"Aici nu sunt încă benzi desenate: vor veni curând.","map.isle.locked":"Ca să intri, activează „Conținut 18+”. E doar pentru cine are cel puțin 18 ani.","map.isle.unlock":"Activează conținutul 18+","map.isle.open":"Ceața s-a risipit. Unde vrei să mergi?","map.isle.rooms":"Camere RolePlay","map.isle.roomsSoon":"în curând","map.isle.comics":"Benzi desenate 18+","map.lg.title":"Legendă","map.lg.castello":"Castelul: intrarea","map.lg.luogo":"Un loc de pe site","map.lg.regione":"O regiune și benzile ei","map.lg.strada":"Drum","map.lg.confine":"Granița dintre regiuni","map.lg.nebbia":"Ceață: zonă 18+","map.lg.scala":"leghe","map.genreAdult":"Benzi desenate 18+"});
+Object.assign(STR.ru, {"map.nav":"Карта","map.navLong":"Карта мира","map.pageTitle":"Карта Земель Lux","map.title":"Земли Lux","map.sub":"Карта Общества Lux","map.aria":"Карта Земель Lux. Нажмите на место, чтобы перейти туда; стрелки двигают карту, + и − увеличивают.","map.ctl":"Управление картой","map.hint":"Перетаскивайте, чтобы двигаться, колесиком меняйте масштаб. Нажмите на место, чтобы перейти туда.","map.hintTouch":"Двигайте одним пальцем, разведите два пальца для увеличения. Нажмите на место, чтобы перейти туда.","map.loading":"Рисую карту…","map.error":"Карта не загрузилась.","map.retry":"Повторить","map.zoomIn":"Увеличить","map.zoomOut":"Уменьшить","map.fit":"Вся карта","map.list":"Список","map.listTitle":"Места на карте","map.placesH":"Места","map.regionsH":"Регионы","map.close":"Закрыть","map.p.castello":"Замок","map.d.castello":"Вход: отсюда попадают в Великую библиотеку","map.p.schedario":"Каталог","map.d.schedario":"Все комиксы по порядку","map.p.dossier":"Досье","map.d.dossier":"Персонажи и их серии","map.p.stamperia":"Типография","map.d.stamperia":"Блог сайта","map.p.novita":"Доска объявлений","map.d.novita":"Все новости","map.p.societa":"Общество Lux","map.d.societa":"Сообщество: каналы, друзья, события","map.p.colombaia":"Голубятня","map.d.colombaia":"Ваши сообщения","map.p.mieicomic":"Ваш дом","map.d.mieicomic":"Ваши комиксы: чтение, избранное, покупки","map.p.fondatore":"Основатель","map.d.fondatore":"Башня того, кто основал LUX COMICS","map.p.oracolo":"Оракул","map.d.oracolo":"Оракул у озера: какой вы персонаж?","map.p.admin":"Управление","map.d.admin":"Сторожевая башня: управление сайтом","map.p.radio":"Радио","map.d.radio":"Радиобашня: станции со всего мира","map.p.luxtify":"Luxtify","map.d.luxtify":"Амфитеатр музыки","map.p.faro":"Маяк","map.d.faro":"Путеводитель по сайту","map.p.maschere":"Маски","map.d.maschere":"Дворец масок: комнаты RolePlay 18+","map.p.archivio18":"Архив 18+","map.d.archivio18":"Запретный архив: комиксы 18+","map.s.west":"Море Теней","map.s.south":"Чернильное море","map.s.east":"Море Зари","map.s.gulf":"Тёмный залив","map.s.strait":"Запретный пролив","map.s.bay":"Бухта Героев","map.s.lake":"Зеркальное озеро","map.borgo":"Городок Lux","map.isola":"Запретный остров","map.d.isola":"Комнаты RolePlay и комиксы 18+","map.isleOpen":"18+ · открыт","map.plot":"Неизведанная земля","map.plotNote":"Когда появится новая категория комиксов, она будет здесь.","map.count0":"Скоро","map.count1":"1 комикс","map.countN":"Комиксов: {n}","map.empty":"Здесь пока нет комиксов: они скоро появятся.","map.isle.locked":"Чтобы войти, включите «Контент 18+». Только для тех, кому есть 18 лет.","map.isle.unlock":"Включить контент 18+","map.isle.open":"Туман рассеялся. Куда вы хотите пойти?","map.isle.rooms":"Комнаты RolePlay","map.isle.roomsSoon":"скоро","map.isle.comics":"Комиксы 18+","map.lg.title":"Легенда","map.lg.castello":"Замок: вход","map.lg.luogo":"Место на сайте","map.lg.regione":"Регион и его комиксы","map.lg.strada":"Дорога","map.lg.confine":"Граница между регионами","map.lg.nebbia":"Туман: зона 18+","map.lg.scala":"лиг","map.genreAdult":"Комиксы 18+"});
+Object.assign(STR.zh, {"map.nav":"地图","map.navLong":"世界地图","map.pageTitle":"Lux 之地地图","map.title":"Lux 之地","map.sub":"Lux 学会的地图","map.aria":"Lux 之地地图。点按一个地点即可前往；方向键移动地图，+ 和 − 缩放。","map.ctl":"地图控制","map.hint":"拖动以移动，滚动滚轮以缩放。点击一个地点即可前往。","map.hintTouch":"单指拖动，双指张开以放大。点按一个地点即可前往。","map.loading":"正在绘制地图…","map.error":"地图没有加载出来。","map.retry":"重试","map.zoomIn":"放大","map.zoomOut":"缩小","map.fit":"整张地图","map.list":"列表","map.listTitle":"地图上的地点","map.placesH":"地点","map.regionsH":"地区","map.close":"关闭","map.p.castello":"城堡","map.d.castello":"入口：从这里进入大图书馆","map.p.schedario":"目录馆","map.d.schedario":"所有漫画，按顺序排列","map.p.dossier":"档案馆","map.d.dossier":"角色和他们的系列","map.p.stamperia":"印刷坊","map.d.stamperia":"网站的博客","map.p.novita":"告示板","map.d.novita":"所有新消息","map.p.societa":"Lux 学会","map.d.societa":"社区：频道、朋友、活动","map.p.colombaia":"鸽舍","map.d.colombaia":"你的消息","map.p.mieicomic":"你的家","map.d.mieicomic":"你的漫画：阅读、收藏、购买","map.p.fondatore":"创始人","map.d.fondatore":"创办 LUX COMICS 之人的塔","map.p.oracolo":"神谕","map.d.oracolo":"湖畔神谕：你是哪个角色？","map.p.admin":"管理","map.d.admin":"瞭望塔：管理网站","map.p.radio":"电台","map.d.radio":"电台塔：来自世界各地的电台","map.p.luxtify":"Luxtify","map.d.luxtify":"音乐圆形剧场","map.p.faro":"灯塔","map.d.faro":"网站指南","map.p.maschere":"面具宫","map.d.maschere":"面具宫：18+ 角色扮演房间","map.p.archivio18":"18+ 档案","map.d.archivio18":"禁忌档案：18+ 漫画","map.s.west":"暗影之海","map.s.south":"墨之海","map.s.east":"曙光之海","map.s.gulf":"幽暗海湾","map.s.strait":"禁忌海峡","map.s.bay":"英雄湾","map.s.lake":"镜湖","map.borgo":"Lux 小镇","map.isola":"禁忌之岛","map.d.isola":"角色扮演房间和 18+ 漫画","map.isleOpen":"18+ · 已开放","map.plot":"未探索之地","map.plotNote":"当新的漫画类别诞生时，它会出现在这里。","map.count0":"即将推出","map.count1":"1 部漫画","map.countN":"{n} 部漫画","map.empty":"这里还没有漫画：很快就会到来。","map.isle.locked":"要进入，请打开“18+ 内容”。仅限年满 18 岁的人。","map.isle.unlock":"打开 18+ 内容","map.isle.open":"雾散了。你想去哪里？","map.isle.rooms":"角色扮演房间","map.isle.roomsSoon":"即将推出","map.isle.comics":"18+ 漫画","map.lg.title":"图例","map.lg.castello":"城堡：入口","map.lg.luogo":"网站上的一个地点","map.lg.regione":"一个地区及其漫画","map.lg.strada":"道路","map.lg.confine":"地区之间的边界","map.lg.nebbia":"雾：18+ 区域","map.lg.scala":"里格","map.genreAdult":"18+ 漫画"});
+Object.assign(STR.ja, {"map.nav":"マップ","map.navLong":"世界地図","map.pageTitle":"Lux の地の地図","map.title":"Lux の地","map.sub":"Lux 協会の地図","map.aria":"Lux の地の地図。場所をタップするとそこへ行けます。矢印キーで移動、+ と − で拡大縮小。","map.ctl":"地図の操作","map.hint":"ドラッグで移動、ホイールで拡大縮小。場所をクリックするとそこへ行けます。","map.hintTouch":"1本の指でドラッグ、2本の指で拡大。場所をタップするとそこへ行けます。","map.loading":"地図を描いています…","map.error":"地図を読み込めませんでした。","map.retry":"再試行","map.zoomIn":"拡大","map.zoomOut":"縮小","map.fit":"地図全体","map.list":"一覧","map.listTitle":"地図の場所","map.placesH":"場所","map.regionsH":"地方","map.close":"閉じる","map.p.castello":"城","map.d.castello":"入口：ここから大図書館に入ります","map.p.schedario":"索引館","map.d.schedario":"すべてのコミックを順番に","map.p.dossier":"資料館","map.d.dossier":"キャラクターとそのシリーズ","map.p.stamperia":"印刷所","map.d.stamperia":"サイトのブログ","map.p.novita":"掲示板","map.d.novita":"すべての新着情報","map.p.societa":"Lux 協会","map.d.societa":"コミュニティ：チャンネル、友だち、イベント","map.p.colombaia":"鳩小屋","map.d.colombaia":"あなたのメッセージ","map.p.mieicomic":"あなたの家","map.d.mieicomic":"あなたのコミック：読書中、お気に入り、購入","map.p.fondatore":"創設者","map.d.fondatore":"LUX COMICS を創設した人の塔","map.p.oracolo":"神託","map.d.oracolo":"湖の神託：あなたはどのキャラクター？","map.p.admin":"管理","map.d.admin":"見張り塔：サイトを管理","map.p.radio":"ラジオ","map.d.radio":"ラジオ塔：世界中の放送局","map.p.luxtify":"Luxtify","map.d.luxtify":"音楽の円形劇場","map.p.faro":"灯台","map.d.faro":"サイトのガイド","map.p.maschere":"仮面","map.d.maschere":"仮面の宮殿：18+ ロールプレイの部屋","map.p.archivio18":"18+ 書庫","map.d.archivio18":"禁断の書庫：18+ コミック","map.s.west":"影の海","map.s.south":"インクの海","map.s.east":"暁の海","map.s.gulf":"闇の湾","map.s.strait":"禁断の海峡","map.s.bay":"英雄の湾","map.s.lake":"鏡の湖","map.borgo":"Lux の町","map.isola":"禁断の島","map.d.isola":"ロールプレイの部屋と 18+ コミック","map.isleOpen":"18+ · 開放中","map.plot":"未踏の地","map.plotNote":"新しいコミックのカテゴリーが生まれると、ここに現れます。","map.count0":"近日公開","map.count1":"コミック 1 冊","map.countN":"コミック {n} 冊","map.empty":"ここにはまだコミックがありません。もうすぐ届きます。","map.isle.locked":"入るには「18+ コンテンツ」をオンにしてください。18 歳以上の人だけです。","map.isle.unlock":"18+ コンテンツをオンにする","map.isle.open":"霧が晴れました。どこへ行きますか？","map.isle.rooms":"ロールプレイの部屋","map.isle.roomsSoon":"近日公開","map.isle.comics":"18+ コミック","map.lg.title":"凡例","map.lg.castello":"城：入口","map.lg.luogo":"サイトの場所","map.lg.regione":"地方とそのコミック","map.lg.strada":"道","map.lg.confine":"地方の境界","map.lg.nebbia":"霧：18+ エリア","map.lg.scala":"リーグ","map.genreAdult":"18+ コミック"});
+Object.assign(STR.hi, {"map.nav":"नक्शा","map.navLong":"दुनिया का नक्शा","map.pageTitle":"Lux की धरती का नक्शा","map.title":"Lux की धरती","map.sub":"Lux सोसाइटी का नक्शा","map.aria":"Lux की धरती का नक्शा। किसी जगह पर टैप करें और वहाँ जाएँ; तीर वाली कुंजियाँ नक्शा खिसकाती हैं, + और − बड़ा-छोटा करते हैं।","map.ctl":"नक्शे के बटन","map.hint":"खिसकाने के लिए खींचें, बड़ा करने के लिए व्हील चलाएँ। किसी जगह पर क्लिक करें और वहाँ जाएँ।","map.hintTouch":"एक उँगली से खींचें, बड़ा करने के लिए दो उँगलियाँ फैलाएँ। किसी जगह पर टैप करें और वहाँ जाएँ।","map.loading":"नक्शा बन रहा है…","map.error":"नक्शा लोड नहीं हुआ।","map.retry":"फिर से कोशिश करें","map.zoomIn":"बड़ा करें","map.zoomOut":"छोटा करें","map.fit":"पूरा नक्शा","map.list":"सूची","map.listTitle":"नक्शे की जगहें","map.placesH":"जगहें","map.regionsH":"इलाके","map.close":"बंद करें","map.p.castello":"किला","map.d.castello":"प्रवेश: यहाँ से महान पुस्तकालय में जाते हैं","map.p.schedario":"सूचीघर","map.d.schedario":"सारी कॉमिक्स, क्रम से","map.p.dossier":"डोज़ियर","map.d.dossier":"किरदार और उनकी शृंखलाएँ","map.p.stamperia":"छापाखाना","map.d.stamperia":"साइट का ब्लॉग","map.p.novita":"सूचना पट","map.d.novita":"सारी नई ख़बरें","map.p.societa":"Lux सोसाइटी","map.d.societa":"कम्युनिटी: चैनल, दोस्त, इवेंट","map.p.colombaia":"कबूतरख़ाना","map.d.colombaia":"आपके संदेश","map.p.mieicomic":"आपका घर","map.d.mieicomic":"आपकी कॉमिक्स: पढ़ाई, पसंदीदा, ख़रीदी","map.p.fondatore":"संस्थापक","map.d.fondatore":"LUX COMICS की स्थापना करने वाले का मीनार","map.p.oracolo":"भविष्यवक्ता","map.d.oracolo":"झील का भविष्यवक्ता: आप कौन-सा किरदार हैं?","map.p.admin":"प्रबंधन","map.d.admin":"पहरे का मीनार: साइट चलाएँ","map.p.radio":"रेडियो","map.d.radio":"रेडियो का मीनार: दुनिया भर के स्टेशन","map.p.luxtify":"Luxtify","map.d.luxtify":"संगीत का रंगमंच","map.p.faro":"प्रकाशस्तंभ","map.d.faro":"साइट की गाइड","map.p.maschere":"मुखौटे","map.d.maschere":"मुखौटों का महल: 18+ रोलप्ले कमरे","map.p.archivio18":"18+ अभिलेखागार","map.d.archivio18":"वर्जित अभिलेखागार: 18+ कॉमिक्स","map.s.west":"छायाओं का सागर","map.s.south":"स्याही का सागर","map.s.east":"भोर का सागर","map.s.gulf":"अँधेरी खाड़ी","map.s.strait":"वर्जित जलडमरूमध्य","map.s.bay":"नायकों की खाड़ी","map.s.lake":"दर्पण झील","map.borgo":"Lux कस्बा","map.isola":"वर्जित द्वीप","map.d.isola":"रोलप्ले कमरे और 18+ कॉमिक्स","map.isleOpen":"18+ · खुला","map.plot":"अनदेखी धरती","map.plotNote":"जब कॉमिक्स की कोई नई श्रेणी बनेगी, वह यहाँ दिखेगी।","map.count0":"जल्द आ रहा है","map.count1":"1 कॉमिक","map.countN":"{n} कॉमिक्स","map.empty":"यहाँ अभी कोई कॉमिक नहीं है: जल्द आएँगी।","map.isle.locked":"अंदर जाने के लिए «18+ सामग्री» चालू करें। यह सिर्फ़ 18 साल या उससे बड़े लोगों के लिए है।","map.isle.unlock":"18+ सामग्री चालू करें","map.isle.open":"धुंध छँट गई है। आप कहाँ जाना चाहेंगे?","map.isle.rooms":"रोलप्ले कमरे","map.isle.roomsSoon":"जल्द आ रहा है","map.isle.comics":"18+ कॉमिक्स","map.lg.title":"संकेत","map.lg.castello":"किला: प्रवेश","map.lg.luogo":"साइट की एक जगह","map.lg.regione":"एक इलाक़ा और उसकी कॉमिक्स","map.lg.strada":"रास्ता","map.lg.confine":"इलाक़ों की सरहद","map.lg.nebbia":"धुंध: 18+ इलाक़ा","map.lg.scala":"लीग","map.genreAdult":"18+ कॉमिक्स"});
+Object.assign(STR.bn, {"map.nav":"মানচিত্র","map.navLong":"বিশ্বের মানচিত্র","map.pageTitle":"Lux-এর দেশের মানচিত্র","map.title":"Lux-এর দেশ","map.sub":"Lux সোসাইটির মানচিত্র","map.aria":"Lux-এর দেশের মানচিত্র। কোনো জায়গায় ট্যাপ করে সেখানে যান; তীর-কী দিয়ে সরান, + আর − দিয়ে বড়-ছোট করুন।","map.ctl":"মানচিত্রের বোতাম","map.hint":"সরাতে টেনে নিন, বড় করতে চাকা ঘোরান। কোনো জায়গায় ক্লিক করে সেখানে যান।","map.hintTouch":"এক আঙুলে টানুন, বড় করতে দুই আঙুল ছড়ান। কোনো জায়গায় ট্যাপ করে সেখানে যান।","map.loading":"মানচিত্র আঁকা হচ্ছে…","map.error":"মানচিত্র লোড হয়নি।","map.retry":"আবার চেষ্টা করুন","map.zoomIn":"বড় করুন","map.zoomOut":"ছোট করুন","map.fit":"পুরো মানচিত্র","map.list":"তালিকা","map.listTitle":"মানচিত্রের জায়গাগুলো","map.placesH":"জায়গা","map.regionsH":"অঞ্চল","map.close":"বন্ধ করুন","map.p.castello":"দুর্গ","map.d.castello":"প্রবেশপথ: এখান দিয়ে মহাগ্রন্থাগারে ঢোকা যায়","map.p.schedario":"সূচিঘর","map.d.schedario":"সব কমিক, ক্রম অনুযায়ী","map.p.dossier":"ডোসিয়ার","map.d.dossier":"চরিত্র আর তাদের সিরিজ","map.p.stamperia":"ছাপাখানা","map.d.stamperia":"সাইটের ব্লগ","map.p.novita":"নোটিশ বোর্ড","map.d.novita":"সব নতুন খবর","map.p.societa":"Lux সোসাইটি","map.d.societa":"কমিউনিটি: চ্যানেল, বন্ধু, ইভেন্ট","map.p.colombaia":"পায়রার ঘর","map.d.colombaia":"আপনার বার্তা","map.p.mieicomic":"আপনার বাড়ি","map.d.mieicomic":"আপনার কমিক: পড়া, প্রিয়, কেনা","map.p.fondatore":"প্রতিষ্ঠাতা","map.d.fondatore":"যিনি LUX COMICS প্রতিষ্ঠা করেছেন তাঁর মিনার","map.p.oracolo":"দৈববাণী","map.d.oracolo":"হ্রদের দৈববাণী: আপনি কোন চরিত্র?","map.p.admin":"পরিচালনা","map.d.admin":"পাহারার মিনার: সাইট পরিচালনা করুন","map.p.radio":"রেডিও","map.d.radio":"রেডিও মিনার: সারা বিশ্বের স্টেশন","map.p.luxtify":"Luxtify","map.d.luxtify":"সংগীতের মঞ্চ","map.p.faro":"বাতিঘর","map.d.faro":"সাইটের গাইড","map.p.maschere":"মুখোশ","map.d.maschere":"মুখোশের প্রাসাদ: 18+ রোলপ্লে ঘর","map.p.archivio18":"18+ মহাফেজখানা","map.d.archivio18":"নিষিদ্ধ মহাফেজখানা: 18+ কমিক","map.s.west":"ছায়ার সাগর","map.s.south":"কালির সাগর","map.s.east":"ভোরের সাগর","map.s.gulf":"অন্ধকার উপসাগর","map.s.strait":"নিষিদ্ধ প্রণালী","map.s.bay":"বীরদের উপসাগর","map.s.lake":"আয়নার হ্রদ","map.borgo":"Lux শহর","map.isola":"নিষিদ্ধ দ্বীপ","map.d.isola":"রোলপ্লে ঘর আর 18+ কমিক","map.isleOpen":"18+ · খোলা","map.plot":"অজানা দেশ","map.plotNote":"কমিকের নতুন কোনো বিভাগ তৈরি হলে এখানে দেখা যাবে।","map.count0":"শিগগিরই আসছে","map.count1":"1টি কমিক","map.countN":"{n}টি কমিক","map.empty":"এখানে এখনও কোনো কমিক নেই: শিগগিরই আসবে।","map.isle.locked":"ঢুকতে হলে «18+ কনটেন্ট» চালু করুন। এটা শুধু কমপক্ষে 18 বছর বয়সীদের জন্য।","map.isle.unlock":"18+ কনটেন্ট চালু করুন","map.isle.open":"কুয়াশা কেটে গেছে। কোথায় যেতে চান?","map.isle.rooms":"রোলপ্লে ঘর","map.isle.roomsSoon":"শিগগিরই আসছে","map.isle.comics":"18+ কমিক","map.lg.title":"সংকেত","map.lg.castello":"দুর্গ: প্রবেশপথ","map.lg.luogo":"সাইটের একটি জায়গা","map.lg.regione":"একটি অঞ্চল আর তার কমিক","map.lg.strada":"পথ","map.lg.confine":"অঞ্চলের সীমানা","map.lg.nebbia":"কুয়াশা: 18+ এলাকা","map.lg.scala":"লিগ","map.genreAdult":"18+ কমিক"});
+Object.assign(STR.ar, {"map.nav":"الخريطة","map.navLong":"خريطة العالم","map.pageTitle":"خريطة أراضي Lux","map.title":"أراضي Lux","map.sub":"خريطة جمعية Lux","map.aria":"خريطة أراضي Lux. المس مكانًا للذهاب إليه؛ تحرّكها مفاتيح الأسهم، وتكبّرها + و−.","map.ctl":"أزرار الخريطة","map.hint":"اسحب للتحرك، واستخدم العجلة للتكبير. انقر على مكان للذهاب إليه.","map.hintTouch":"اسحب بإصبع واحدة، وباعد بين إصبعين للتكبير. المس مكانًا للذهاب إليه.","map.loading":"أرسم الخريطة…","map.error":"لم يتم تحميل الخريطة.","map.retry":"أعد المحاولة","map.zoomIn":"تكبير","map.zoomOut":"تصغير","map.fit":"الخريطة كاملة","map.list":"القائمة","map.listTitle":"أماكن الخريطة","map.placesH":"الأماكن","map.regionsH":"المناطق","map.close":"إغلاق","map.p.castello":"القلعة","map.d.castello":"المدخل: من هنا تدخل المكتبة الكبرى","map.p.schedario":"الفهرس","map.d.schedario":"كل القصص المصورة، بالترتيب","map.p.dossier":"الملفات","map.d.dossier":"الشخصيات وسلاسلها","map.p.stamperia":"المطبعة","map.d.stamperia":"مدونة الموقع","map.p.novita":"لوحة الإعلانات","map.d.novita":"كل الأخبار الجديدة","map.p.societa":"جمعية Lux","map.d.societa":"المجتمع: القنوات والأصدقاء والفعاليات","map.p.colombaia":"برج الحمام","map.d.colombaia":"رسائلك","map.p.mieicomic":"بيتك","map.d.mieicomic":"قصصك المصورة: القراءة والمفضلة والمشتريات","map.p.fondatore":"المؤسس","map.d.fondatore":"برج من أسّس LUX COMICS","map.p.oracolo":"العرّافة","map.d.oracolo":"عرّافة البحيرة: أي شخصية أنت؟","map.p.admin":"الإدارة","map.d.admin":"برج الحراسة: أدِر الموقع","map.p.radio":"الراديو","map.d.radio":"برج الراديو: محطات من كل العالم","map.p.luxtify":"Luxtify","map.d.luxtify":"مدرّج الموسيقى","map.p.faro":"المنارة","map.d.faro":"دليل الموقع","map.p.maschere":"الأقنعة","map.d.maschere":"قصر الأقنعة: غرف لعب الأدوار +18","map.p.archivio18":"أرشيف +18","map.d.archivio18":"الأرشيف المحظور: القصص المصورة +18","map.s.west":"بحر الظلال","map.s.south":"بحر الحبر","map.s.east":"بحر الفجر","map.s.gulf":"الخليج المظلم","map.s.strait":"المضيق المحظور","map.s.bay":"خليج الأبطال","map.s.lake":"بحيرة المرآة","map.borgo":"بلدة Lux","map.isola":"الجزيرة المحظورة","map.d.isola":"غرف لعب الأدوار والقصص المصورة +18","map.isleOpen":"+18 · مفتوحة","map.plot":"أرض مجهولة","map.plotNote":"عندما تولد فئة جديدة من القصص المصورة ستظهر هنا.","map.count0":"قريبًا","map.count1":"قصة مصورة واحدة","map.countN":"{n} قصص مصورة","map.empty":"لا توجد قصص مصورة هنا بعد: ستصل قريبًا.","map.isle.locked":"للدخول، فعّل «محتوى +18». إنه فقط لمن بلغ 18 عامًا على الأقل.","map.isle.unlock":"تفعيل محتوى +18","map.isle.open":"انقشع الضباب. إلى أين تريد الذهاب؟","map.isle.rooms":"غرف لعب الأدوار","map.isle.roomsSoon":"قريبًا","map.isle.comics":"قصص مصورة +18","map.lg.title":"مفتاح الخريطة","map.lg.castello":"القلعة: المدخل","map.lg.luogo":"مكان في الموقع","map.lg.regione":"منطقة وقصصها المصورة","map.lg.strada":"طريق","map.lg.confine":"الحدود بين المناطق","map.lg.nebbia":"ضباب: منطقة +18","map.lg.scala":"فراسخ","map.genreAdult":"قصص مصورة +18"});
+Object.assign(STR.pnb, {"map.nav":"نقشہ","map.navLong":"دنیا دا نقشہ","map.pageTitle":"Lux دیاں دھرتیاں دا نقشہ","map.title":"Lux دیاں دھرتیاں","map.sub":"Lux سوسائٹی دا نقشہ","map.aria":"Lux دیاں دھرتیاں دا نقشہ۔ کسے تھاں تے ٹیپ کرو تے اوتھے جاؤ؛ تیر والیاں کنجیاں نقشہ ہلاندیاں نیں، + تے − وڈا چھوٹا کردے نیں۔","map.ctl":"نقشے دے بٹن","map.hint":"ہلان لئی کھچو، وڈا کرن لئی پہیہ گھماؤ۔ کسے تھاں تے کلک کرو تے اوتھے جاؤ۔","map.hintTouch":"اک انگل نال کھچو، وڈا کرن لئی دو انگلاں کھلارو۔ کسے تھاں تے ٹیپ کرو تے اوتھے جاؤ۔","map.loading":"نقشہ بن رہیا اے…","map.error":"نقشہ لوڈ نئیں ہویا۔","map.retry":"فیر کوشش کرو","map.zoomIn":"وڈا کرو","map.zoomOut":"چھوٹا کرو","map.fit":"پورا نقشہ","map.list":"لسٹ","map.listTitle":"نقشے دیاں تھاواں","map.placesH":"تھاواں","map.regionsH":"علاقے","map.close":"بند کرو","map.p.castello":"قلعہ","map.d.castello":"داخلہ: ایتھوں وڈی لائبریری وچ جاندے نیں","map.p.schedario":"فہرست گھر","map.d.schedario":"سارے کامکس، ترتیب نال","map.p.dossier":"ڈوزیئر","map.d.dossier":"کردار تے اوہناں دیاں لڑیاں","map.p.stamperia":"چھاپہ خانہ","map.d.stamperia":"سائٹ دا بلاگ","map.p.novita":"نوٹس بورڈ","map.d.novita":"ساریاں نویاں خبراں","map.p.societa":"Lux سوسائٹی","map.d.societa":"کمیونٹی: چینل، یار، ایونٹ","map.p.colombaia":"کبوتر خانہ","map.d.colombaia":"تہاڈے سنیہے","map.p.mieicomic":"تہاڈا گھر","map.d.mieicomic":"تہاڈے کامکس: پڑھائی، پسندیدہ، خریداری","map.p.fondatore":"بانی","map.d.fondatore":"جنہے LUX COMICS بنایا اوہدا مینار","map.p.oracolo":"غیب دان","map.d.oracolo":"جھیل دا غیب دان: تسیں کیہڑا کردار او؟","map.p.admin":"انتظام","map.d.admin":"پہرے دا مینار: سائٹ چلاؤ","map.p.radio":"ریڈیو","map.d.radio":"ریڈیو دا مینار: ساری دنیا دے سٹیشن","map.p.luxtify":"Luxtify","map.d.luxtify":"موسیقی دا تھیٹر","map.p.faro":"روشنی مینار","map.d.faro":"سائٹ دی گائیڈ","map.p.maschere":"نقاب","map.d.maschere":"نقاباں دا محل: 18+ رول پلے کمرے","map.p.archivio18":"18+ آرکائیو","map.d.archivio18":"منع آرکائیو: 18+ کامکس","map.s.west":"پرچھاویاں دا سمندر","map.s.south":"سیاہی دا سمندر","map.s.east":"سویر دا سمندر","map.s.gulf":"ہنیری کھاڑی","map.s.strait":"منع آبنائے","map.s.bay":"سورمیاں دی کھاڑی","map.s.lake":"شیشے دی جھیل","map.borgo":"Lux قصبہ","map.isola":"منع جزیرہ","map.d.isola":"رول پلے کمرے تے 18+ کامکس","map.isleOpen":"18+ · کھلا","map.plot":"انجانی دھرتی","map.plotNote":"جدوں کامکس دی کوئی نویں قسم بنے گی، اوہ ایتھے آوے گی۔","map.count0":"چھیتی آ رہیا اے","map.count1":"1 کامک","map.countN":"{n} کامکس","map.empty":"ایتھے حالے کوئی کامک نئیں: چھیتی آون گے۔","map.isle.locked":"اندر جان لئی «18+ مواد» چلاؤ۔ ایہہ صرف 18 سال یا ودھ عمر والیاں لئی اے۔","map.isle.unlock":"18+ مواد چلاؤ","map.isle.open":"دھند ہٹ گئی اے۔ تسیں کتھے جانا چاہندے او؟","map.isle.rooms":"رول پلے کمرے","map.isle.roomsSoon":"چھیتی آ رہیا اے","map.isle.comics":"18+ کامکس","map.lg.title":"نشان","map.lg.castello":"قلعہ: داخلہ","map.lg.luogo":"سائٹ دی اک تھاں","map.lg.regione":"اک علاقہ تے اوہدے کامکس","map.lg.strada":"راہ","map.lg.confine":"علاقیاں دی حد","map.lg.nebbia":"دھند: 18+ علاقہ","map.lg.scala":"لیگ","map.genreAdult":"18+ کامکس"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1699,6 +1714,7 @@ function setLang(lang){
   try { luxBlogRelang(); } catch(e){} // v263: il blog e «Dal blog» in home
   try { luxMeteoRelang(); } catch(e){} // v282: il meteo (v284: il bollino accanto al logo e la sua finestra)
   try { luxV288Relang(); } catch(e){} // v288: il quiz aperto, «Tutti i fumetti»
+  try { luxMapRelang(); } catch(e){} // v312: la mappa
   try { luxRadioRelang(); } catch(e){} // v285: la Radio aperta, la barretta, le righe della Radio in Luxtify
 }
 var titleModalRelang = false; // v227: la scheda si rifà per la lingua, non è una nuova apertura
@@ -1856,11 +1872,22 @@ var luxCoverResizeT = 0;
 
 function luxCoverBot(){ return /bot|crawl|spider|slurp|headless|lighthouse|bingpreview|facebookexternalhit|embedly/i.test(navigator.userAgent || ''); }
 function luxCoverSkipPage(){
-  return !!(document.getElementById('luxtifySection') || document.getElementById('legalSection') || document.getElementById('statusSection') || document.getElementById('blogSection')); // v263: anche il blog
+  return !!(document.getElementById('luxtifySection') || document.getElementById('legalSection') || document.getElementById('statusSection') || document.getElementById('blogSection') || document.getElementById('mapSection')); // v263: anche il blog (v312: e la mappa)
+}
+// v312: dal castello della mappa (index.html?entrata=1) l'ingresso c'è anche se oggi era già stato aperto
+function luxCoverAsked(){
+  if(LUXMAP.coverAsked) return false;
+  var ok = false;
+  try { ok = /[?&]entrata=1(&|$)/.test(window.location.search || ''); } catch(e){}
+  if(!ok) return false;
+  LUXMAP.coverAsked = true;
+  try { var u = new URL(location.href); u.searchParams.delete('entrata'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch(e){}
+  return true;
 }
 function luxCoverWanted(){
   if(luxCoverSkipPage() || luxCoverBot()) return false;
   if(navigator.onLine === false) return false; // senza rete: la scelta «versione offline» (showEntryModeGate)
+  if(luxCoverAsked()) return true; // v312
   if(luxCoverLocked()) return true; // v242/v248: l'albo richiuso («Chiudi l'albo», o finiti i 45 minuti da ospite)
   // v248: a ogni visita, per tutti (con l'account: «Chi sta leggendo?»); già aperto in questa visita: no
   // (da ospite di nuovo sì se intanto sono passati i 45 minuti, per esempio con la scheda in background)
@@ -4817,7 +4844,8 @@ function luxCoverBuild(){
           '<span class="lxc-blurb-txt"><small class="lxc-blurb-tag"></small><b></b><span class="lxc-blurb-row"><em class="lxc-blurb-go"></em><span class="lxc-blurb-date"></span></span></span></button>' +
           '<span class="lxc-blurb-dots hidden"></span></div>' +
         '<div class="lxc-note" role="note"><small class="lxc-note-tag"></small><p class="lxc-note-txt"></p></div>' +
-        '<a class="lxc-luxtify" href="luxtify.html" data-lxc="luxtify"><span aria-hidden="true">💿</span><span class="lxc-lx-t">Luxtify</span></a>' +
+        '<div class="lxc-lx-row"><a class="lxc-luxtify" href="luxtify.html" data-lxc="luxtify"><span aria-hidden="true">💿</span><span class="lxc-lx-t">Luxtify</span></a>' +
+        '<a class="lxc-luxtify lxc-mapl" href="mappa.html" data-lxc="map" data-i18n-aria="map.navLong" aria-label="' + escapeHtml(t('map.navLong')) + '">' + LUX_MAP_ICON + '<span class="lxc-lx-t" data-i18n="map.nav">' + escapeHtml(t('map.nav')) + '</span></a></div>' + // v312: la mappa
       '</div>' +
       '<div class="lxd-col lxd-col-b">' +
         '<div class="lxc-actions"><button type="button" class="lxc-btn lxc-primary" data-lxc="login"></button><button type="button" class="lxc-btn lxc-ghost" data-lxc="register"></button></div>' +
@@ -4847,6 +4875,7 @@ function luxCoverBuild(){
     if(!b || el !== luxCoverEl || el._opening) return;
     var act = b.getAttribute('data-lxc');
     if(act === 'luxtify'){ try { sessionStorage.setItem('lux_cover_ok', '1'); } catch(err){} return; } // il link porta a Luxtify
+    if(act === 'map') return; // v312: il link porta alla mappa
     if(act === 'sound'){ luxDoorSoundToggle(el); return; } // v303: l'altoparlante
     if(act === 'decorate'){ luxDecoStart(el); return; } // v304: «Decora il castello»
     if(act === 'ingresso'){ var ip = el.querySelector('.lxd-ing'); luxIngPanel(el, !!(ip && ip.hidden)); return; } // v306
@@ -6446,7 +6475,9 @@ function setMatureVisible(on){
   updateMatureStateLabel();
   renderCatalog();
   refreshMusicLibraryIfOpen();
-  if(on) scrollToMatureContent();
+  var onMap = false;
+  try { onMap = luxMapMatureChanged(); } catch(e){} // v312: sulla mappa la nebbia dell'isola si dirada (e si resta lì)
+  if(on && !onMap) scrollToMatureContent();
 }
 
 // Attivando il 18+, porta subito l'utente ai contenuti appena sbloccati
@@ -7567,6 +7598,8 @@ function checkCharacterDeepLink(){
   var libSection = document.getElementById('library');
   if(!libSection) return; // non siamo sulla pagina schedario
   var params = new URLSearchParams(window.location.search);
+  var genere = params.get('genere'); // v312: dalla mappa: una regione è una categoria; «adulti» sono i fumetti 18+
+  if(genere){ activeGenreFilter = genere; try { renderFilters(); } catch(e){} }
   var character = params.get('character');
   if(!character) return;
   activeFilter = character;
@@ -8107,7 +8140,8 @@ var GENRE_BANNERS = {
   'Thriller':'genre-banner-thriller.webp',
   'Funny Comics':'genre-banner-funny-comics.webp',
   'Horror':'genre-banner-horror.webp',
-  'PixAI':'pixai-banner.webp'
+  'PixAI':'pixai-banner.webp',
+  'adulti':'forbidden-archive-banner.webp' // v312: i fumetti 18+ (dall'Archivio Proibito della mappa)
 };
 // Il banner generale "Forbidden Archive" è un annuncio, non un elemento
 // fisso — decade da solo 48 ore dopo la pubblicazione, come una notizia.
@@ -8138,7 +8172,7 @@ function renderGenreBanner(){
     return;
   }
   el.style.backgroundImage = 'url(' + file + ')';
-  el.querySelector('.genre-banner-label').textContent = activeGenreFilter;
+  el.querySelector('.genre-banner-label').textContent = activeGenreFilter === 'adulti' ? t('map.genreAdult') : catDisplayName(activeGenreFilter); // (v312: il nome della categoria)
   el.classList.remove('hidden');
   if(promo) promo.classList.add('hidden');
 }
@@ -8276,6 +8310,7 @@ function fetchTaxonomy(){
   });
 }
 function luxTaxonomyChanged(){
+  try { luxMapRefresh(); } catch(e){} // v312: le regioni della mappa (le categorie nuove vanno sulle terre inesplorate)
   renderFilters();
   renderDossiers();
   fillCharacterSelect();
@@ -9416,6 +9451,8 @@ function renderCatalog(){
     items = items.filter(function(i){ return (i.date||'') >= cutoff; });
   } else if(activeGenreFilter === 'collab'){
     items = items.filter(isCollabItem); // "In collaborazione": opere a più mani, di qualunque collana
+  } else if(activeGenreFilter === 'adulti'){
+    items = items.filter(function(i){ return !!i.mature; }); // v312: l'Archivio Proibito della mappa
   } else if(activeGenreFilter !== 'all'){
     items = items.filter(function(i){ return (i.genres||[]).indexOf(activeGenreFilter) !== -1; });
   }
@@ -16178,6 +16215,633 @@ function luxPdfdFileName(item, opts){
   var base = (item.title || 'fumetto').replace(/[^a-zA-Z0-9_\-]+/g, '_');
   return base + (opts && opts.descr ? '_' + (LUX_PDFD_L[opts.descr.lang] || LUX_PDFD_L.en).file : '') + '.pdf';
 }
+
+var LUX_MAP_DATA = {"W":1700,"H":1200,"places":{"castello":[780,548],"schedario":[700,652],"dossier":[664,560],"stamperia":[930,646],"novita":[836,700],"societa":[756,742],"colombaia":[902,540],"mieicomic":[604,724],"fondatore":[604,474],"oracolo":[572,610],"admin":[858,470],"radio":[1044,546],"luxtify":[1012,724],"faro":[868,1094],"maschere":[1514,344],"archivio18":[1470,482]},"caps":{"morningstar":[1064,352],"darkfantasy":[612,330],"horror":[300,432],"thriller":[246,640],"crossover":[586,790],"marvel":[262,912],"dc":[514,958],"funny":[830,930],"pixai":[1114,874],"acinfernale":[1286,716],"plotA":[1538,724],"plotB":[102,280],"plotD":[1080,96]},"banners":{"darkfantasy":[520,404],"morningstar":[1150,432],"acinfernale":[1262,806],"pixai":[1120,968],"funny":[740,1012],"crossover":[548,868],"marvel":[254,1018],"dc":[536,1044],"thriller":[252,742],"horror":[290,512],"isola":[1508,420],"plotA":[1538,770],"plotB":[128,340],"plotD":[1080,140]},"borgo":[900,812],"seas":{"west":[[92,1010],[78,790],[86,600],[110,420],[128,360]],"south":[[880,1166],[1060,1150],[1240,1158],[1380,1170]],"east":[[1180,168],[1330,144],[1480,146],[1640,178]],"gulf":[[770,250],[830,214],[900,222],[940,250]],"strait":[[1368,260],[1362,380],[1370,500],[1380,560]],"bay":[[382,880],[390,970],[404,1076]],"lake":[[474,592],[450,668],[474,736]]},"emblems":{"morningstar":"<path class=\"em-gold\" d=\"M-6 3h12l1.5 -8l-4.5 3l-3 -6l-3 6l-4.5 -3z\"/><path class=\"em-gold\" d=\"M0 -9.5l1 2.4l2.6.2-2 1.7.7 2.5-2.3-1.4-2.3 1.4.7-2.5-2-1.7 2.6-.2z\"/>","darkfantasy":"<path class=\"em-ink\" d=\"M-6 6l2 -10l2 4l2 -9l2 9l2 -4l2 10z\"/><path class=\"em-line\" d=\"M-7 6h14\"/>","horror":"<path class=\"em-bone\" d=\"M-5.5 -1q0 -7 5.5 -7q5.5 0 5.5 7q0 3 -2 4v3h-7v-3q-2 -1 -2 -4z\"/><circle class=\"em-ink\" cx=\"-2.2\" cy=\"-2\" r=\"1.5\"/><circle class=\"em-ink\" cx=\"2.2\" cy=\"-2\" r=\"1.5\"/><path class=\"em-line\" d=\"M-1.5 4v2M1.5 4v2M0 1l-.8 1.6h1.6z\"/>","thriller":"<path class=\"em-paper\" d=\"M-7 0q7 -7 14 0q-7 7 -14 0z\"/><circle class=\"em-ink\" cx=\"0\" cy=\"0\" r=\"2.6\"/><circle class=\"em-paper\" cx=\"0.8\" cy=\"-0.8\" r=\"0.7\"/>","crossover":"<path class=\"em-gold\" d=\"M0 -8l2 4h-1.2v3h3v-1.2l4 2l-4 2v-1.2h-3v3h1.2l-2 4l-2 -4h1.2v-3h-3v1.2l-4 -2l4 -2v1.2h3v-3h-1.2z\"/>","marvel":"<circle class=\"em-gold\" cx=\"0\" cy=\"0\" r=\"3.6\"/><path class=\"em-ray\" d=\"M5 0l3 0M3.5 3.5l2.1 2.1M0 5l0 3M-3.5 3.5l-2.1 2.1M-5 0l-3 0M-3.5 -3.5l-2.1 -2.1M0 -5l0 -3M3.5 -3.5l2.1 -2.1\"/>","dc":"<path class=\"em-moon\" d=\"M1.5 -7.5a7 7 0 1 0 6 9.5a5.4 5.4 0 1 1 -6 -9.5z\"/>","funny":"<path class=\"em-red\" d=\"M-7 4q1 -7 7 -9q6 2 7 9z\"/><path class=\"em-line\" d=\"M0 -5q-4 -3 -8 -1M0 -5q4 -3 8 -1\"/><circle class=\"em-gold\" cx=\"-8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"0\" cy=\"-6\" r=\"1.4\"/>","pixai":"<path class=\"em-cry\" d=\"M0 -8L5 -2L0 8L-5 -2z\"/><path class=\"em-line\" d=\"M-5 -2h10M0 -8l-2 6l2 10l2 -10z\"/>","acinfernale":"<path class=\"em-fire\" d=\"M0 8q-6 -2 -5 -8q1 -4 3 -6q0 3 2 4q1 -5 4 -6q-1 4 1 7q2 4 -1 7q-1 2 -4 2z\"/>","isola":"<path class=\"em-paper\" d=\"M-7 -3q0 -4 7 -4q7 0 7 4q-1 7 -7 8q-6 -1 -7 -8z\"/><circle class=\"em-ink\" cx=\"-2.6\" cy=\"-2.2\" r=\"1.2\"/><circle class=\"em-ink\" cx=\"2.6\" cy=\"-2.2\" r=\"1.2\"/><path class=\"em-line\" d=\"M-3 2q3 2.4 6 0\"/>","plot":"<text class=\"em-q\" x=\"0\" y=\"3.6\">?</text>"}};
+var LUX_MAP_ICON = '<svg class="lxc-map-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.6l5.5-2.1 6 2.1 5.5-2.1v12.8l-5.5 2.1-6-2.1-5.5 2.1z"/><path d="M9 4.5v12.8M15 6.6v12.8"/></svg>';
+/* ============ v312 · LA MAPPA DELLE TERRE DI LUX ============
+   Una mappa fantasy (mappa.html) con tutti i luoghi del sito: il castello porta all'ingresso, gli altri luoghi alle
+   loro pagine, ogni categoria dei fumetti è una regione (le nuove compaiono da sole sulle «terre inesplorate»).
+   L'Isola Proibita (18+) resta nella nebbia finché non si attivano i contenuti 18+.
+   Di giorno (tema chiaro) è pergamena; di notte il mare diventa scuro e si accendono finestre e fari.
+   I disegni grandi sono file a parte (mappa-terre.svg, mappa-dettagli.svg, mappa-luoghi.svg, mappa-giorno.webp,
+   mappa-notte.webp): qui ci sono solo le posizioni, le scritte e i movimenti. */
+var LUX_MAP_REGIONS = { morningstar: 'The Morningstar Royal House', darkfantasy: 'Dark Fantasy', horror: 'Horror', thriller: 'Thriller',
+  crossover: 'Crossover', marvel: 'Marvel', dc: 'DC', funny: 'Funny Comics', pixai: 'PixAI', acinfernale: "Assassin's Creed Infernale" };
+var LUX_MAP_PLOTS = ['plotA', 'plotD', 'plotB']; // le terre inesplorate, in quest'ordine, per le categorie nuove
+var LUX_MAP_PLACES = {
+  castello: { href: 'index.html?entrata=1' }, schedario: { href: 'schedario.html#library' }, dossier: { href: 'dossier.html#characters' },
+  stamperia: { href: 'blog.html' }, novita: { href: 'novita.html' }, societa: { href: 'community.html#communitySection' },
+  colombaia: { href: 'contatti.html#contattiSection' }, mieicomic: { href: 'mycomics.html#mycomics' }, fondatore: { href: 'founder.html#founder' },
+  oracolo: { href: 'quiz/' }, admin: { href: 'admin.html', admin: true }, radio: { href: 'luxtify.html?radio=1' }, luxtify: { href: 'luxtify.html' },
+  faro: { href: 'guida.html' }, maschere: { isle: 1 }, archivio18: { isle: 1 }
+};
+var LUXMAP = { root: null, stage: null, world: null, s: 1, tx: 0, ty: 0, minS: .2, maxS: 4, ptr: {}, moved: 0, ready: false, assign: {}, raf: 0, fine: false };
+var LM_NS = 'http://www.w3.org/2000/svg';
+
+function luxMapLite(){
+  try { if(window.LUX_NET === 'slow' || (navigator.connection && navigator.connection.saveData) || (navigator.deviceMemory && navigator.deviceMemory <= 2)) return true; } catch(e){}
+  return false;
+}
+function luxMapNight(){ return !document.body.classList.contains('theme-light'); }
+function luxMapReduced(){ try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch(e){ return false; } }
+function luxMapEsc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function luxMapMature(){ try { return typeof matureOnThisVisit === 'function' ? matureOnThisVisit() : false; } catch(e){ return false; } }
+
+// le regioni: categoria per ogni terra (quelle disegnate per una categoria, poi le terre inesplorate alle nuove)
+function luxMapAssign(){
+  var cats = (typeof catList === 'function') ? catList() : [];
+  var norm = function(s){ return String(s || '').replace(/[\u2018\u2019`]/g, "'").trim().toLowerCase(); };
+  var byId = {}; cats.forEach(function(c){ byId[norm(c.id)] = c; });
+  var used = {}, as = {};
+  Object.keys(LUX_MAP_REGIONS).forEach(function(rk){
+    var c = byId[norm(LUX_MAP_REGIONS[rk])];
+    if(c){ as[rk] = c; used[c.id] = 1; }
+  });
+  var free = LUX_MAP_PLOTS.slice(), extra = [];
+  cats.forEach(function(c){
+    if(used[c.id]) return;
+    if(free.length) as[free.shift()] = c; else extra.push(c);
+  });
+  LUXMAP.assign = as; LUXMAP.extra = extra;
+  return as;
+}
+function luxMapCount(catId){
+  var n = 0;
+  try {
+    (typeof getCatalog === 'function' ? getCatalog() : []).forEach(function(i){
+      if((i.genres || []).indexOf(catId) !== -1 && (typeof matureOk !== 'function' || matureOk(i))) n++;
+    });
+  } catch(e){}
+  return n;
+}
+function luxMapCountText(n){ return n === 0 ? t('map.count0') : (n === 1 ? t('map.count1') : t('map.countN').replace('{n}', n)); }
+function luxMapCatName(c){ try { return typeof catDisplayName === 'function' ? catDisplayName(c.id) : c.name; } catch(e){ return c.name || c.id; } }
+
+// ---------- la pagina ----------
+function luxMapInit(){
+  var sec = document.getElementById('mapSection');
+  if(!sec || LUXMAP.root) return;
+  LUXMAP.root = sec;
+  document.body.classList.add('lux-map-page');
+  sec.innerHTML =
+    '<h1 class="lm-h1" data-lmt="map.pageTitle">' + luxMapEsc(t('map.pageTitle')) + '</h1>' +
+    '<div class="lm-stage" id="lmStage" tabindex="0" role="region" data-lmt-aria="map.aria" aria-label="' + luxMapEsc(t('map.aria')) + '" aria-describedby="lmHint">' +
+      '<div class="lm-world" id="lmWorld">' +
+        '<img class="lm-wash lm-wash-day" alt="" decoding="async" draggable="false">' +
+        '<img class="lm-wash lm-wash-night" alt="" decoding="async" draggable="false">' +
+        '<div class="lm-art lm-ink" aria-hidden="true"></div><div class="lm-art lm-fine" aria-hidden="true"></div>' +
+        '<svg class="lm-top" id="lmTop" viewBox="0 0 1700 1200" xmlns="http://www.w3.org/2000/svg"></svg>' +
+        '<div class="lm-fogs" aria-hidden="true"></div>' +
+        '<svg class="lm-top lm-top2" id="lmTop2" viewBox="0 0 1700 1200" xmlns="http://www.w3.org/2000/svg"><defs></defs><g class="lm-labels2" aria-hidden="true"></g><g class="lm-banners"></g></svg>' +
+      '</div>' +
+      '<div class="lm-loading" id="lmLoading" role="status">' + luxMapEsc(t('map.loading')) + '</div>' +
+    '</div>' +
+    '<div class="lm-ctl" role="group" data-lmt-aria="map.ctl" aria-label="' + luxMapEsc(t('map.ctl')) + '">' +
+      '<button type="button" class="lm-btn" data-lm="in" data-lmt-aria="map.zoomIn" data-lmt-title="map.zoomIn" aria-label="' + luxMapEsc(t('map.zoomIn')) + '" title="' + luxMapEsc(t('map.zoomIn')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>' +
+      '<button type="button" class="lm-btn" data-lm="out" data-lmt-aria="map.zoomOut" data-lmt-title="map.zoomOut" aria-label="' + luxMapEsc(t('map.zoomOut')) + '" title="' + luxMapEsc(t('map.zoomOut')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>' +
+      '<button type="button" class="lm-btn" data-lm="fit" data-lmt-aria="map.fit" data-lmt-title="map.fit" aria-label="' + luxMapEsc(t('map.fit')) + '" title="' + luxMapEsc(t('map.fit')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>' +
+      '<button type="button" class="lm-btn lm-btn-list" data-lm="list" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span data-lmt="map.list">' + luxMapEsc(t('map.list')) + '</span></button>' +
+    '</div>' +
+    '<p class="lm-hint" id="lmHint" data-lmt="' + (matchMedia('(pointer: coarse)').matches ? 'map.hintTouch' : 'map.hint') + '">' + luxMapEsc(t(matchMedia('(pointer: coarse)').matches ? 'map.hintTouch' : 'map.hint')) + '</p>' +
+    '<div class="lm-tip" id="lmTip" hidden></div>' +
+    '<div class="lm-card" id="lmCard" hidden role="dialog" aria-modal="false" aria-labelledby="lmCardH"></div>' +
+    '<div class="lm-list" id="lmList" hidden role="dialog" aria-modal="true" aria-labelledby="lmListH"></div>';
+  LUXMAP.stage = document.getElementById('lmStage'); LUXMAP.world = document.getElementById('lmWorld');
+  luxMapSizeSection();
+  luxMapLoad();
+  luxMapBindStage();
+  sec.querySelector('.lm-ctl').addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-lm]') : null;
+    if(!b) return;
+    var k = b.getAttribute('data-lm'), r = LUXMAP.stage.getBoundingClientRect();
+    if(k === 'in') luxMapZoomAt(r.width / 2, r.height / 2, 1.5, true);
+    else if(k === 'out') luxMapZoomAt(r.width / 2, r.height / 2, 1 / 1.5, true);
+    else if(k === 'fit') luxMapFit(true);
+    else if(k === 'list') luxMapListOpen(b);
+  });
+  window.addEventListener('resize', function(){ clearTimeout(LUXMAP._rz); LUXMAP._rz = setTimeout(function(){ luxMapSizeSection(); luxMapClamp(); luxMapApply(); }, 120); });
+  setTimeout(luxMapSizeSection, 400); setTimeout(luxMapSizeSection, 1500); // (l'intestazione può cambiare altezza quando arrivano i caratteri)
+  // il tema cambia: la mappa passa dal giorno alla notte (e si accende)
+  try {
+    new MutationObserver(function(){ luxMapTheme(true); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  } catch(e){}
+}
+
+function luxMapFetch(url){ return fetch(url).then(function(r){ if(!r.ok) throw new Error(url + ' ' + r.status); return r.text(); }); }
+function luxMapLoad(){
+  var v = '?v=' + (window.LUX_VERSION || '312');
+  var ld = document.getElementById('lmLoading');
+  if(ld){ ld.hidden = false; ld.textContent = t('map.loading'); }
+  var wd = LUXMAP.world.querySelector('.lm-wash-day'), wn = LUXMAP.world.querySelector('.lm-wash-night');
+  LUXMAP.washSrc = { day: 'mappa-giorno.webp' + v, night: 'mappa-notte.webp' + v };
+  luxMapTheme(false);
+  Promise.all([luxMapFetch('mappa-terre.svg' + v), luxMapFetch('mappa-luoghi.svg' + v)]).then(function(res){
+    LUXMAP.world.querySelector('.lm-ink').innerHTML = res[0];
+    luxMapBuildTop(res[1]);
+    LUXMAP.ready = true;
+    if(ld) ld.hidden = true;
+    luxMapFit(false);
+    luxMapRefresh();
+    // i cartigli si misurano sulla scritta: quando arrivano i caratteri veri, si rifanno
+    try {
+      if(document.fonts && document.fonts.load) Promise.all([document.fonts.load('700 15px Cinzel'), document.fonts.load('600 13px Cinzel'), document.fonts.load("italic 600 11px 'Crimson Pro'")]).then(luxMapRefresh, function(){});
+      if(document.fonts) document.fonts.addEventListener('loadingdone', function(){ clearTimeout(LUXMAP._ft); LUXMAP._ft = setTimeout(luxMapRefresh, 60); });
+    } catch(e){}
+    // i dettagli (alberi, campi, tratteggi) dopo, e non con la rete lenta o il risparmio dati
+    if(!luxMapLite()) setTimeout(function(){
+      luxMapFetch('mappa-dettagli.svg' + v).then(function(txt){ LUXMAP.world.querySelector('.lm-fine').innerHTML = txt; LUXMAP.fine = true; }).catch(function(){});
+    }, 60);
+    try { luxMapHashFocus(); } catch(e){}
+  }).catch(function(err){
+    console.warn('[mappa]', err);
+    if(ld){
+      ld.hidden = false;
+      ld.innerHTML = luxMapEsc(t('map.error')) + ' <button type="button" class="lm-retry">' + luxMapEsc(t('map.retry')) + '</button>';
+      ld.querySelector('.lm-retry').addEventListener('click', luxMapLoad);
+    }
+  });
+}
+function luxMapTheme(anim){
+  if(!LUXMAP.world) return;
+  var night = luxMapNight(), wd = LUXMAP.world.querySelector('.lm-wash-day'), wn = LUXMAP.world.querySelector('.lm-wash-night');
+  var want = night ? wn : wd;
+  if(want && !want.getAttribute('src')) want.setAttribute('src', LUXMAP.washSrc[night ? 'night' : 'day']);
+  if(LUXMAP._night === night) return;
+  LUXMAP._night = night;
+  LUXMAP.root.classList.toggle('lm-night', night);
+  LUXMAP.root.classList.toggle('lm-lighting', !!(anim && night && !luxMapReduced()));
+  clearTimeout(LUXMAP._lt);
+  if(anim && night) LUXMAP._lt = setTimeout(function(){ LUXMAP.root.classList.remove('lm-lighting'); }, 3200);
+}
+
+// ---------- lo strato in alto: luoghi, regioni, scritte ----------
+function luxMapEl(tag, attrs, parent){
+  var el = document.createElementNS(LM_NS, tag);
+  for(var k in attrs) if(attrs[k] != null) el.setAttribute(k, attrs[k]);
+  if(parent) parent.appendChild(el);
+  return el;
+}
+function luxMapBuildTop(svgText){
+  var top = document.getElementById('lmTop'), D = LUX_MAP_DATA;
+  // (svgText: <g id="lm-regions">…</g><g id="lm-deco">…</g> e i disegni dei luoghi <g class="lm-ic" id="lm-ic-…">)
+  top.innerHTML = '<defs><radialGradient id="lmGlow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".85"/><stop offset=".45" stop-color="#ffb347" stop-opacity=".32"/><stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/></radialGradient></defs>' +
+    '<g class="lm-glows" aria-hidden="true"></g>' + svgText + '<g class="lm-labels" aria-hidden="true"></g>';
+  var top2 = document.getElementById('lmTop2');
+  var regions = top.querySelector('#lm-regions'), labels = top2.querySelector('.lm-labels2');
+  if(regions) regions.setAttribute('aria-hidden', 'true');
+  var deco = top.querySelector('#lm-deco'); if(deco) deco.setAttribute('aria-hidden', 'true');
+  // i luoghi diventano link (si toccano, si raggiungono con la tastiera)
+  Object.keys(LUX_MAP_PLACES).forEach(function(k){
+    var g = top.querySelector('#lm-ic-' + k);
+    if(!g) return;
+    var a = luxMapEl('a', { 'class': 'lm-place', 'data-place': k, href: LUX_MAP_PLACES[k].href || null, role: LUX_MAP_PLACES[k].isle ? 'button' : null, tabindex: LUX_MAP_PLACES[k].isle ? '0' : null });
+    g.parentNode.insertBefore(a, g); a.appendChild(g);
+    var p = D.places[k];
+    var lab = luxMapEl('text', { 'class': 'lm-pname', x: p[0], y: p[1] + 16, 'text-anchor': 'middle' }, a);
+    lab.textContent = t('map.p.' + k);
+    a.setAttribute('aria-label', t('map.p.' + k) + ' — ' + t('map.d.' + k));
+    if(LUX_MAP_PLACES[k].admin) a.classList.add('lm-admin-only');
+  });
+  // le capitali: si toccano come la regione
+  Object.keys(D.caps).forEach(function(rk){
+    var g = top.querySelector('#lm-ic-' + rk);
+    if(!g) return;
+    var a = luxMapEl('a', { 'class': 'lm-region-cap', 'data-region': rk, role: 'button', tabindex: '-1' }); // (con la tastiera si usa il cartiglio)
+    g.parentNode.insertBefore(a, g); a.appendChild(g);
+  });
+  // i nomi dei mari lungo le loro curve
+  var defs = top2.querySelector('defs');
+  Object.keys(D.seas).forEach(function(k){
+    var pts = D.seas[k], d = 'M' + pts[0][0] + ' ' + pts[0][1];
+    for(var i = 1; i < pts.length; i++){
+      var a = pts[i - 1], b = pts[i];
+      d += 'Q' + a[0] + ' ' + a[1] + ' ' + ((a[0] + b[0]) / 2) + ' ' + ((a[1] + b[1]) / 2);
+    }
+    d += 'L' + pts[pts.length - 1][0] + ' ' + pts[pts.length - 1][1];
+    luxMapEl('path', { id: 'lmSea-' + k, d: d }, defs);
+    var tx = luxMapEl('text', { 'class': 'lm-sea lm-sea-' + k }, labels);
+    var tp = luxMapEl('textPath', { href: '#lmSea-' + k, startOffset: '50%', 'text-anchor': 'middle', 'data-lmt': 'map.s.' + k }, tx);
+    tp.textContent = t('map.s.' + k);
+  });
+  // il titolo, il Borgo, la legenda
+  var tt = luxMapEl('text', { 'class': 'lm-title', x: 214, y: 150, 'data-lmt': 'map.title' }, labels); tt.textContent = t('map.title');
+  var st = luxMapEl('text', { 'class': 'lm-subtitle', x: 218, y: 184, 'data-lmt': 'map.sub' }, labels); st.textContent = t('map.sub');
+  var bg = luxMapEl('text', { 'class': 'lm-borgo', x: D.borgo[0], y: D.borgo[1], 'text-anchor': 'middle', 'data-lmt': 'map.borgo' }, labels); bg.textContent = t('map.borgo');
+  var lg = top.querySelector('#lm-legend');
+  if(lg){
+    var lh = luxMapEl('text', { 'class': 'lg-h', x: 131, y: 28, 'text-anchor': 'middle', 'data-lmt': 'map.lg.title' }, lg); lh.textContent = t('map.lg.title');
+    var ys = { castello: 50, luogo: 76, regione: 100, strada: 122, confine: 144, nebbia: 166 };
+    Object.keys(ys).forEach(function(k){
+      var tx2 = luxMapEl('text', { 'class': 'lg-t', x: 48, y: ys[k], 'data-lmt': 'map.lg.' + k }, lg); tx2.textContent = t('map.lg.' + k);
+    });
+    var sc = luxMapEl('text', { 'class': 'lg-t lg-sc', x: 124, y: 192 }, lg); sc.textContent = '100 ' + t('map.lg.scala'); LUXMAP.scaleEl = sc;
+  }
+  // le luci della notte: un alone dietro ogni luogo con le finestre
+  var glows = top.querySelector('.lm-glows'), i = 0;
+  Object.keys(D.places).concat(Object.keys(D.caps)).forEach(function(k){
+    var p = D.places[k] || D.caps[k];
+    if(/^plot/.test(k)) return;
+    var big = k === 'castello' || k === 'morningstar';
+    var c = luxMapEl('ellipse', { 'class': 'lm-glow', cx: p[0], cy: p[1] - (big ? 34 : 16), rx: big ? 76 : 30, ry: big ? 56 : 24, fill: 'url(#lmGlow)', 'data-k': k }, glows);
+    c.style.setProperty('--d', (i++ * 90 % 2600) + 'ms');
+  });
+  // le nebbie: sull'isola e sulle terre inesplorate
+  var fogs = LUXMAP.world.querySelector('.lm-fogs'), fh = '';
+  [['isola', 1508, 380, 300, 1], ['isola', 1460, 470, 260, 2], ['isola', 1540, 300, 240, 3], ['isola', 1480, 330, 220, 4],
+   ['plotA', 1538, 724, 180, 1], ['plotD', 1080, 96, 150, 2], ['plotB', 102, 280, 140, 3]].forEach(function(f){
+    fh += '<span class="lm-fog lm-fog-' + f[0] + ' lm-fog-v' + f[4] + '" style="left:' + ((f[1] - f[3] / 2) / 17) + '%;top:' + ((f[2] - f[3] * .32) / 12) + '%;width:' + (f[3] / 17) + '%"></span>';
+  });
+  fogs.innerHTML = fh;
+  [top, top2].forEach(function(el){
+    el.addEventListener('mouseover', luxMapHover); el.addEventListener('mouseout', luxMapHoverOut);
+    el.addEventListener('focusin', function(e){ var a = e.target.closest && e.target.closest('a'); if(a) luxMapEnsureVisible(a); });
+    el.addEventListener('keydown', function(e){
+      if(e.key !== 'Enter' && e.key !== ' ') return;
+      var a = e.target.closest && e.target.closest('a'); if(!a) return;
+      e.preventDefault(); luxMapActivate(a);
+    });
+  });
+}
+
+// le regioni con i loro cartigli e numeri (si rifà quando arrivano categorie, catalogo, 18+)
+function luxMapRefresh(){
+  if(!LUXMAP.ready) return;
+  var top = document.getElementById('lmTop'), top2 = document.getElementById('lmTop2'), D = LUX_MAP_DATA, as = luxMapAssign(), mature = luxMapMature();
+  LUXMAP.root.classList.toggle('lm-mature', mature);
+  LUXMAP.root.classList.toggle('lm-is-admin', typeof isAdmin === 'function' && isAdmin());
+  var bwrap = top2.querySelector('.lm-banners');
+  bwrap.innerHTML = '';
+  Object.keys(D.banners).forEach(function(rk){
+    var b = D.banners[rk], isPlot = /^plot/.test(rk), isle = rk === 'isola';
+    var cat = as[rk] || null, name, sub, em;
+    if(isle){ name = t('map.isola'); sub = mature ? t('map.isleOpen') : '18+'; em = D.emblems.isola; }
+    else if(cat){ name = luxMapCatName(cat); var n = luxMapCount(cat.id); sub = luxMapCountText(n); em = D.emblems[isPlot ? 'plot' : rk] || D.emblems.plot; }
+    else { name = t('map.plot'); sub = ''; em = D.emblems.plot; }
+    var a = luxMapEl('a', { 'class': 'lm-banner' + (cat || isle ? '' : ' lm-banner-off') + (isPlot ? ' lm-banner-plot' : ''), 'data-region': rk, role: 'button', tabindex: '0' }, bwrap);
+    if(!cat && !isle) a.setAttribute('aria-disabled', 'true');
+    var g0 = luxMapEl('g', { transform: 'translate(' + b[0] + ' ' + b[1] + ')' }, a);
+    var g = luxMapEl('g', { 'class': 'lm-bscale' }, g0);
+    var tx = luxMapEl('text', { 'class': 'lm-bname', x: 7, y: 5, 'text-anchor': 'middle' }, g); tx.textContent = name;
+    var w = luxMapTextW(tx, name, 14.5);
+    var half = Math.max(46, w / 2 + 16);
+    g.insertBefore(luxMapEl('path', { 'class': 'lm-ban-tail', d: luxMapRibbonTails(half) }), tx);
+    g.insertBefore(luxMapEl('path', { 'class': 'lm-ban', d: luxMapRibbon(half) }), tx);
+    var seal = luxMapEl('g', { 'class': 'lm-seal', transform: 'translate(' + (-half + 4) + ' 0)' }, g);
+    luxMapEl('circle', { r: 11, 'class': 'lm-seal-c' }, seal);
+    var eg = luxMapEl('g', { 'class': 'lm-emblem', transform: 'scale(.95)' }, seal); eg.innerHTML = em;
+    if(sub){ var st = luxMapEl('text', { 'class': 'lm-bsub', x: 7, y: 25, 'text-anchor': 'middle' }, g); st.textContent = sub; }
+    a.setAttribute('aria-label', name + (sub ? ' — ' + sub : ''));
+    if(cat) a.setAttribute('data-cat', cat.id);
+  });
+  // i nomi dei luoghi seguono la lingua (se cambia mentre la mappa è aperta)
+  top.querySelectorAll('.lm-place').forEach(function(a){
+    var k = a.getAttribute('data-place'), lab = a.querySelector('.lm-pname');
+    if(lab) lab.textContent = t('map.p.' + k);
+  });
+  if(LUXMAP.listOpen) luxMapListFill();
+}
+function luxMapTextW(el, txt, size){
+  try { var w = el.getComputedTextLength(); if(w > 0) return w; } catch(e){}
+  return String(txt).length * size * .62;
+}
+function luxMapRibbon(h){
+  // il cartiglio: un nastro appena curvo, con le pieghe ai lati
+  return 'M' + (-h) + ' -11Q0 -15 ' + h + ' -11L' + h + ' 11Q0 7 ' + (-h) + ' 11Z';
+}
+function luxMapRibbonTails(h){
+  return 'M' + (-h + 2) + ' -7L' + (-h - 16) + ' -7L' + (-h - 9) + ' 3L' + (-h - 16) + ' 13L' + (-h + 2) + ' 13Z' +
+         'M' + (h - 2) + ' -7L' + (h + 16) + ' -7L' + (h + 9) + ' 3L' + (h + 16) + ' 13L' + (h - 2) + ' 13Z';
+}
+
+// ---------- spostare e ingrandire ----------
+function luxMapSize(){ var r = LUXMAP.stage.getBoundingClientRect(); return { w: r.width, h: r.height, x: r.left, y: r.top }; }
+function luxMapFitScale(){ var z = luxMapSize(); return Math.min(z.w / 1700, z.h / 1200); }
+function luxMapFit(anim){
+  var z = luxMapSize(), fit = luxMapFitScale();
+  LUXMAP.minS = Math.min(fit, .2) > 0 ? Math.min(fit * .95, 1) : .2;
+  // sul telefono (in verticale) si parte più vicini, sul castello: la mappa intera sarebbe troppo piccola
+  var s = fit;
+  if(z.w < 640 && z.h > z.w){ s = Math.max(fit, Math.min(z.h / 1200 * 1.02, .8)); }
+  LUXMAP.s = s;
+  var cx = z.w < 640 && z.h > z.w ? 790 : 850, cy = z.w < 640 && z.h > z.w ? 640 : 600;
+  LUXMAP.tx = z.w / 2 - cx * s; LUXMAP.ty = z.h / 2 - cy * s;
+  luxMapClamp(); luxMapApply(anim);
+}
+function luxMapClamp(){
+  var z = luxMapSize(), s = LUXMAP.s = Math.max(LUXMAP.minS, Math.min(LUXMAP.maxS, LUXMAP.s));
+  var mw = 1700 * s, mh = 1200 * s;
+  if(mw <= z.w) LUXMAP.tx = (z.w - mw) / 2; else LUXMAP.tx = Math.min(0, Math.max(z.w - mw, LUXMAP.tx));
+  if(mh <= z.h) LUXMAP.ty = (z.h - mh) / 2; else LUXMAP.ty = Math.min(0, Math.max(z.h - mh, LUXMAP.ty));
+}
+function luxMapApply(anim){
+  if(!LUXMAP.world) return;
+  LUXMAP.world.classList.toggle('lm-anim', !!anim && !luxMapReduced());
+  LUXMAP.world.style.transform = 'translate(' + LUXMAP.tx.toFixed(1) + 'px,' + LUXMAP.ty.toFixed(1) + 'px) scale(' + LUXMAP.s.toFixed(4) + ')';
+  LUXMAP.root.classList.toggle('lm-far', LUXMAP.s < .5);
+  LUXMAP.root.classList.toggle('lm-near', LUXMAP.s > 1.4);
+  // le scritte restano leggibili anche da lontano (non diventano mai più piccole del disegno)
+  var ls = Math.min(1.9, Math.max(1, .72 / LUXMAP.s));
+  if(Math.abs(ls - (LUXMAP.ls || 0)) > .01){ LUXMAP.ls = ls; LUXMAP.root.style.setProperty('--lm-ls', ls.toFixed(3)); }
+}
+function luxMapZoomAt(px, py, k, anim){
+  var s0 = LUXMAP.s, s1 = Math.max(LUXMAP.minS, Math.min(LUXMAP.maxS, s0 * k));
+  if(s1 === s0) return;
+  LUXMAP.tx = px - (px - LUXMAP.tx) * s1 / s0; LUXMAP.ty = py - (py - LUXMAP.ty) * s1 / s0; LUXMAP.s = s1;
+  luxMapClamp(); luxMapApply(anim);
+}
+function luxMapEnsureVisible(a){
+  try {
+    var bb = a.getBBox(), z = luxMapSize();
+    var x = (bb.x + bb.width / 2) * LUXMAP.s + LUXMAP.tx, y = (bb.y + bb.height / 2) * LUXMAP.s + LUXMAP.ty;
+    if(x < 60 || x > z.w - 60 || y < 60 || y > z.h - 60){ LUXMAP.tx += z.w / 2 - x; LUXMAP.ty += z.h / 2 - y; luxMapClamp(); luxMapApply(true); }
+  } catch(e){}
+}
+function luxMapBindStage(){
+  var st = LUXMAP.stage;
+  st.addEventListener('pointerdown', function(e){
+    if(e.button !== undefined && e.button !== 0) return;
+    LUXMAP.ptr[e.pointerId] = { x: e.clientX, y: e.clientY };
+    LUXMAP.down = { x: e.clientX, y: e.clientY, t: Date.now(), tx: LUXMAP.tx, ty: LUXMAP.ty };
+    LUXMAP.moved = 0;
+    if(Object.keys(LUXMAP.ptr).length === 2){ var p = luxMapPinch(); LUXMAP.pinch = { d: p.d, s: LUXMAP.s, mx: p.mx, my: p.my, tx: LUXMAP.tx, ty: LUXMAP.ty }; }
+    LUXMAP.world.classList.remove('lm-anim');
+    try { st.setPointerCapture(e.pointerId); } catch(err){}
+  });
+  st.addEventListener('pointermove', function(e){
+    if(!LUXMAP.ptr[e.pointerId]) return;
+    LUXMAP.ptr[e.pointerId] = { x: e.clientX, y: e.clientY };
+    var n = Object.keys(LUXMAP.ptr).length, z = luxMapSize();
+    if(n >= 2 && LUXMAP.pinch){
+      var p = luxMapPinch(), s1 = Math.max(LUXMAP.minS, Math.min(LUXMAP.maxS, LUXMAP.pinch.s * p.d / LUXMAP.pinch.d));
+      var ox = LUXMAP.pinch.mx - z.x, oy = LUXMAP.pinch.my - z.y;
+      LUXMAP.s = s1;
+      LUXMAP.tx = (p.mx - z.x) - (ox - LUXMAP.pinch.tx) * s1 / LUXMAP.pinch.s;
+      LUXMAP.ty = (p.my - z.y) - (oy - LUXMAP.pinch.ty) * s1 / LUXMAP.pinch.s;
+      LUXMAP.moved = 99;
+    } else if(LUXMAP.down){
+      var dx = e.clientX - LUXMAP.down.x, dy = e.clientY - LUXMAP.down.y;
+      LUXMAP.moved = Math.max(LUXMAP.moved, Math.abs(dx) + Math.abs(dy));
+      if(LUXMAP.moved < 6) return;
+      LUXMAP.tx = LUXMAP.down.tx + dx; LUXMAP.ty = LUXMAP.down.ty + dy;
+      st.classList.add('lm-dragging');
+    }
+    luxMapClamp();
+    if(!LUXMAP.raf) LUXMAP.raf = requestAnimationFrame(function(){ LUXMAP.raf = 0; luxMapApply(false); });
+  });
+  var up = function(e){
+    if(!LUXMAP.ptr[e.pointerId]) return;
+    delete LUXMAP.ptr[e.pointerId];
+    var n = Object.keys(LUXMAP.ptr).length;
+    if(n < 2) LUXMAP.pinch = null;
+    if(n === 1){ var k = Object.keys(LUXMAP.ptr)[0]; LUXMAP.down = { x: LUXMAP.ptr[k].x, y: LUXMAP.ptr[k].y, t: Date.now(), tx: LUXMAP.tx, ty: LUXMAP.ty }; }
+    if(n === 0){ st.classList.remove('lm-dragging'); LUXMAP.down = null; if(LUXMAP.moved >= 6) LUXMAP.dragEnd = Date.now(); }
+  };
+  st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
+  st.addEventListener('wheel', function(e){
+    e.preventDefault();
+    var z = luxMapSize(), k = Math.exp(-e.deltaY * (e.ctrlKey ? .012 : .0018));
+    luxMapZoomAt(e.clientX - z.x, e.clientY - z.y, k, false);
+  }, { passive: false });
+  st.addEventListener('dblclick', function(e){
+    if(e.target.closest && e.target.closest('a')) return;
+    var z = luxMapSize(); luxMapZoomAt(e.clientX - z.x, e.clientY - z.y, 1.7, true);
+  });
+  // un tocco su un luogo, una regione o un cartiglio (non dopo aver trascinato)
+  st.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if(LUXMAP.moved >= 6 && Date.now() - (LUXMAP.dragEnd || 0) < 500){ e.preventDefault(); LUXMAP.moved = 0; return; } // (dopo aver trascinato non si apre niente)
+    LUXMAP.moved = 0;
+    if(!a){
+      var hit = e.target.closest ? e.target.closest('.lm-hit') : null;
+      if(hit){ e.preventDefault(); luxMapRegion(hit.getAttribute('data-rg'), hit); }
+      else luxMapCardClose();
+      return;
+    }
+    e.preventDefault(); luxMapActivate(a);
+  });
+  st.addEventListener('keydown', function(e){
+    if(e.target !== st) return;
+    var step = 80, z = luxMapSize();
+    if(e.key === 'ArrowLeft') LUXMAP.tx += step; else if(e.key === 'ArrowRight') LUXMAP.tx -= step;
+    else if(e.key === 'ArrowUp') LUXMAP.ty += step; else if(e.key === 'ArrowDown') LUXMAP.ty -= step;
+    else if(e.key === '+' || e.key === '=') { luxMapZoomAt(z.w / 2, z.h / 2, 1.4, true); e.preventDefault(); return; }
+    else if(e.key === '-') { luxMapZoomAt(z.w / 2, z.h / 2, 1 / 1.4, true); e.preventDefault(); return; }
+    else if(e.key === '0') { luxMapFit(true); e.preventDefault(); return; }
+    else return;
+    e.preventDefault(); luxMapClamp(); luxMapApply(true);
+  });
+}
+function luxMapPinch(){
+  var k = Object.keys(LUXMAP.ptr), a = LUXMAP.ptr[k[0]], b = LUXMAP.ptr[k[1]];
+  return { d: Math.max(10, Math.hypot(a.x - b.x, a.y - b.y)), mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2 };
+}
+
+// ---------- toccare ----------
+function luxMapActivate(a){
+  var place = a.getAttribute('data-place'), region = a.getAttribute('data-region');
+  if(place){
+    var P = LUX_MAP_PLACES[place];
+    if(P.isle){ luxMapIsle(a); return; }
+    luxMapGo(P.href, place === 'castello');
+    return;
+  }
+  if(region) luxMapRegion(region, a);
+}
+function luxMapGo(href, zoomIn){
+  if(zoomIn && !luxMapReduced() && LUXMAP.ready){
+    var p = LUX_MAP_DATA.places.castello, z = luxMapSize(), s1 = Math.min(LUXMAP.maxS, LUXMAP.s * 2.4);
+    LUXMAP.tx = z.w / 2 - p[0] * s1; LUXMAP.ty = z.h / 2 - (p[1] - 40) * s1; LUXMAP.s = s1;
+    luxMapApply(true);
+    LUXMAP.root.classList.add('lm-leaving');
+    setTimeout(function(){ window.location.href = href; }, 520);
+    return;
+  }
+  window.location.href = href;
+}
+function luxMapRegion(rk, from){
+  if(rk === 'isola'){ luxMapIsle(from); return; }
+  if(rk === 'borgo') return;
+  var cat = LUXMAP.assign[rk];
+  if(!cat){ luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(t('map.plot')) + '</h3><p>' + luxMapEsc(t('map.plotNote')) + '</p>'); return; }
+  var n = luxMapCount(cat.id);
+  if(n === 0){ luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(luxMapCatName(cat)) + '</h3><p>' + luxMapEsc(t('map.empty')) + '</p>'); return; }
+  window.location.href = 'schedario.html?genere=' + encodeURIComponent(cat.id) + '#library';
+}
+function luxMapIsle(from){
+  var mature = luxMapMature(), h;
+  if(!mature){
+    h = '<h3 id="lmCardH">' + luxMapEsc(t('map.isola')) + '</h3><p>' + luxMapEsc(t('map.isle.locked')) + '</p>' +
+        '<div class="lm-card-acts"><button type="button" class="lm-card-btn lm-card-main" data-act="unlock">' + luxMapEsc(t('map.isle.unlock')) + '</button></div>';
+  } else {
+    h = '<h3 id="lmCardH">' + luxMapEsc(t('map.isola')) + '</h3><p>' + luxMapEsc(t('map.isle.open')) + '</p>' +
+        '<div class="lm-card-acts">' +
+          '<button type="button" class="lm-card-btn" data-act="rooms"' + (window.LUX_RP_READY ? '' : ' disabled aria-describedby="lmSoon"') + '>' + luxMapEsc(t('map.isle.rooms')) +
+            (window.LUX_RP_READY ? '' : ' <small id="lmSoon">' + luxMapEsc(t('map.isle.roomsSoon')) + '</small>') + '</button>' +
+          '<button type="button" class="lm-card-btn lm-card-main" data-act="comics">' + luxMapEsc(t('map.isle.comics')) + '</button>' +
+        '</div>';
+  }
+  luxMapCard(from, h);
+}
+function luxMapCard(from, html){
+  var c = document.getElementById('lmCard');
+  c.innerHTML = '<button type="button" class="lm-card-x" aria-label="' + luxMapEsc(t('map.close')) + '">×</button>' + html;
+  c.hidden = false;
+  LUXMAP.cardFrom = from || null;
+  try {
+    var r = (from && from.getBoundingClientRect) ? from.getBoundingClientRect() : null, s = LUXMAP.root.getBoundingClientRect();
+    if(r && window.innerWidth > 640){
+      var x = Math.min(s.width - 312, Math.max(12, r.left - s.left + r.width / 2 - 150)), y = r.top - s.top - 12 - c.offsetHeight;
+      if(y < 70) y = Math.min(s.height - c.offsetHeight - 12, r.bottom - s.top + 12); // (sopra non c'è spazio, o ci sono i comandi: sotto)
+      y = Math.max(70, y);
+      c.style.left = x + 'px'; c.style.top = y + 'px'; c.classList.remove('lm-card-sheet');
+    } else { c.style.left = ''; c.style.top = ''; c.classList.add('lm-card-sheet'); }
+  } catch(e){}
+  c.querySelector('.lm-card-x').addEventListener('click', luxMapCardClose);
+  c.querySelectorAll('[data-act]').forEach(function(b){ b.addEventListener('click', function(){ luxMapCardAct(b.getAttribute('data-act')); }); });
+  var first = c.querySelector('.lm-card-main') || c.querySelector('.lm-card-x');
+  try { first.focus({ preventScroll: true }); } catch(e){}
+  c.onkeydown = function(e){ if(e.key === 'Escape'){ e.preventDefault(); luxMapCardClose(); } };
+}
+function luxMapCardClose(){
+  var c = document.getElementById('lmCard');
+  if(!c || c.hidden) return;
+  c.hidden = true;
+  var f = LUXMAP.cardFrom; LUXMAP.cardFrom = null;
+  try { if(f && f.focus) f.focus({ preventScroll: true }); } catch(e){}
+}
+function luxMapCardAct(act){
+  if(act === 'comics'){ window.location.href = 'schedario.html?genere=adulti#library'; return; }
+  if(act === 'rooms'){ if(window.LUX_RP_READY) window.location.href = 'roleplay.html'; return; }
+  if(act === 'unlock'){
+    luxMapCardClose();
+    LUXMAP.wantMature = true;
+    // la stessa conferma dell'età di sempre (il pulsante «Contenuti 18+» del menu)
+    var sw = document.getElementById('matureSwitch');
+    if(sw){ sw.checked = true; sw.dispatchEvent(new Event('change', { bubbles: true })); }
+    else if(typeof openMatureModal === 'function') openMatureModal();
+  }
+}
+// chiamata quando si accendono (o spengono) i contenuti 18+: la nebbia dell'isola si dirada
+function luxMapMatureChanged(){
+  if(!LUXMAP.root) return false;
+  luxMapRefresh();
+  if(LUXMAP.wantMature && luxMapMature()){
+    LUXMAP.wantMature = false;
+    var a = document.querySelector('.lm-place[data-place="maschere"]');
+    setTimeout(function(){ luxMapIsle(a); }, luxMapReduced() ? 0 : 1600);
+  }
+  return true;
+}
+
+// ---------- il suggerimento (computer: passando sopra un luogo) ----------
+function luxMapHover(e){
+  if(matchMedia('(pointer: coarse)').matches) return;
+  var a = e.target.closest ? e.target.closest('a') : null, tip = document.getElementById('lmTip');
+  if(!a || !tip) return;
+  var k = a.getAttribute('data-place'), rk = a.getAttribute('data-region'), h = '';
+  if(k) h = '<b>' + luxMapEsc(t('map.p.' + k)) + '</b><span>' + luxMapEsc(t('map.d.' + k)) + '</span>';
+  else if(rk){
+    if(rk === 'isola') h = '<b>' + luxMapEsc(t('map.isola')) + '</b><span>' + luxMapEsc(t('map.d.isola')) + '</span>';
+    else { var c = LUXMAP.assign[rk]; h = c ? '<b>' + luxMapEsc(luxMapCatName(c)) + '</b><span>' + luxMapEsc(luxMapCountText(luxMapCount(c.id))) + '</span>' : '<b>' + luxMapEsc(t('map.plot')) + '</b>'; }
+  }
+  if(!h) return;
+  tip.innerHTML = h; tip.hidden = false;
+  try {
+    var r = a.getBoundingClientRect(), s = LUXMAP.root.getBoundingClientRect();
+    tip.style.left = Math.min(s.width - 250, Math.max(8, r.left - s.left + r.width / 2 - 120)) + 'px';
+    tip.style.top = Math.max(8, r.top - s.top - tip.offsetHeight - 8) + 'px';
+  } catch(err){}
+}
+function luxMapHoverOut(e){
+  var tip = document.getElementById('lmTip');
+  if(tip && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('a') === (e.target.closest && e.target.closest('a')))) tip.hidden = true;
+}
+
+// ---------- l'elenco dei luoghi (anche per chi usa la tastiera o un lettore di schermo) ----------
+function luxMapListOpen(btn){
+  var L = document.getElementById('lmList');
+  LUXMAP.listOpen = true; LUXMAP.listBtn = btn;
+  luxMapListFill();
+  L.hidden = false;
+  if(btn) btn.setAttribute('aria-expanded', 'true');
+  try { L.querySelector('.lm-list-x').focus({ preventScroll: true }); } catch(e){}
+  L.onkeydown = function(e){
+    if(e.key === 'Escape'){ e.preventDefault(); luxMapListClose(); return; }
+    if(e.key !== 'Tab') return;
+    var f = L.querySelectorAll('a[href],button:not([disabled])'); if(!f.length) return;
+    if(e.shiftKey && document.activeElement === f[0]){ e.preventDefault(); f[f.length - 1].focus(); }
+    else if(!e.shiftKey && document.activeElement === f[f.length - 1]){ e.preventDefault(); f[0].focus(); }
+  };
+}
+function luxMapListClose(){
+  var L = document.getElementById('lmList');
+  LUXMAP.listOpen = false; L.hidden = true;
+  if(LUXMAP.listBtn){ LUXMAP.listBtn.setAttribute('aria-expanded', 'false'); try { LUXMAP.listBtn.focus({ preventScroll: true }); } catch(e){} }
+}
+function luxMapListFill(){
+  var L = document.getElementById('lmList'), as = LUXMAP.assign && Object.keys(LUXMAP.assign).length ? LUXMAP.assign : luxMapAssign(), admin = typeof isAdmin === 'function' && isAdmin();
+  var h = '<div class="lm-list-card"><button type="button" class="lm-list-x" aria-label="' + luxMapEsc(t('map.close')) + '">×</button>' +
+          '<h2 id="lmListH">' + luxMapEsc(t('map.listTitle')) + '</h2><h3>' + luxMapEsc(t('map.placesH')) + '</h3><ul>';
+  Object.keys(LUX_MAP_PLACES).forEach(function(k){
+    var P = LUX_MAP_PLACES[k];
+    if(P.admin && !admin) return;
+    if(P.isle) return;
+    h += '<li><a href="' + luxMapEsc(P.href) + '"><b>' + luxMapEsc(t('map.p.' + k)) + '</b><span>' + luxMapEsc(t('map.d.' + k)) + '</span></a></li>';
+  });
+  h += '</ul><h3>' + luxMapEsc(t('map.regionsH')) + '</h3><ul>';
+  Object.keys(LUX_MAP_REGIONS).concat(LUX_MAP_PLOTS).forEach(function(rk){
+    var c = as[rk]; if(!c) return;
+    var n = luxMapCount(c.id);
+    h += '<li><a href="schedario.html?genere=' + encodeURIComponent(c.id) + '#library"><b>' + luxMapEsc(luxMapCatName(c)) + '</b><span>' + luxMapEsc(luxMapCountText(n)) + '</span></a></li>';
+  });
+  (LUXMAP.extra || []).forEach(function(c){
+    h += '<li><a href="schedario.html?genere=' + encodeURIComponent(c.id) + '#library"><b>' + luxMapEsc(luxMapCatName(c)) + '</b><span>' + luxMapEsc(luxMapCountText(luxMapCount(c.id))) + '</span></a></li>';
+  });
+  h += '</ul><h3>' + luxMapEsc(t('map.isola')) + '</h3><ul><li><a href="mappa.html#isola" data-isle="1"><b>' + luxMapEsc(t('map.isola')) + '</b><span>' + luxMapEsc(t('map.d.isola')) + '</span></a></li></ul></div>';
+  L.innerHTML = h;
+  L.querySelector('.lm-list-x').addEventListener('click', luxMapListClose);
+  L.addEventListener('click', function(e){ if(e.target === L) luxMapListClose(); });
+  var isle = L.querySelector('[data-isle]');
+  if(isle) isle.addEventListener('click', function(e){ e.preventDefault(); luxMapListClose(); luxMapIsle(document.querySelector('.lm-place[data-place="maschere"]')); });
+}
+// mappa.html#isola, #castello…: si arriva già vicini a quel posto
+function luxMapHashFocus(){
+  var k = (window.location.hash || '').slice(1);
+  if(!k) return;
+  var p = LUX_MAP_DATA.places[k] || LUX_MAP_DATA.caps[k] || (k === 'isola' ? [1508, 400] : null);
+  if(!p) return;
+  var z = luxMapSize(), s = Math.max(LUXMAP.s, Math.min(1.3, LUXMAP.maxS));
+  LUXMAP.s = s; LUXMAP.tx = z.w / 2 - p[0] * s; LUXMAP.ty = z.h / 2 - p[1] * s; luxMapClamp(); luxMapApply(false);
+}
+
+// la sezione riempie lo spazio fra l'intestazione e la barra in basso del telefono
+function luxMapSizeSection(){
+  var sec = LUXMAP.root;
+  if(!sec) return;
+  var top = sec.getBoundingClientRect().top + (window.pageYOffset || 0), gap = 0;
+  var bar = document.getElementById('appTabbar');
+  try {
+    if(bar && getComputedStyle(bar).display !== 'none'){ var br = bar.getBoundingClientRect(); if(br.top > window.innerHeight / 2) gap = Math.max(0, window.innerHeight - br.top); }
+  } catch(e){}
+  sec.style.setProperty('--lm-h', Math.max(320, Math.round(window.innerHeight - top - gap)) + 'px');
+}
+// la lingua cambia mentre la mappa è aperta
+function luxMapRelang(){
+  if(!LUXMAP.root) return;
+  LUXMAP.root.querySelectorAll('[data-lmt]').forEach(function(el){ el.textContent = t(el.getAttribute('data-lmt')); });
+  LUXMAP.root.querySelectorAll('[data-lmt-aria]').forEach(function(el){ el.setAttribute('aria-label', t(el.getAttribute('data-lmt-aria'))); });
+  LUXMAP.root.querySelectorAll('[data-lmt-title]').forEach(function(el){ el.setAttribute('title', t(el.getAttribute('data-lmt-title'))); });
+  LUXMAP.root.querySelectorAll('.lm-place').forEach(function(a){ var k = a.getAttribute('data-place'); a.setAttribute('aria-label', t('map.p.' + k) + ' — ' + t('map.d.' + k)); });
+  if(LUXMAP.scaleEl) LUXMAP.scaleEl.textContent = '100 ' + t('map.lg.scala');
+  var c = document.getElementById('lmCard'); if(c && !c.hidden) luxMapCardClose();
+  luxMapRefresh();
+}
+// per le prove (e per chi cerca un problema dalla console): com'è la mappa adesso, e una vista a scelta
+window.__luxMap = {
+  state: function(){ return { ready: !!LUXMAP.ready, fine: !!LUXMAP.fine, s: LUXMAP.s, tx: LUXMAP.tx, ty: LUXMAP.ty }; },
+  view: function(s, tx, ty){ if(!LUXMAP.ready) return; LUXMAP.s = s; LUXMAP.tx = tx; LUXMAP.ty = ty; luxMapClamp(); luxMapApply(false); },
+  fit: function(){ if(LUXMAP.ready) luxMapFit(false); }
+};
 
 /* ============ FAVORITES ============ */
 var favoriteIds = new Set();
@@ -45005,6 +45669,7 @@ function __appInit(){
   applyI18n();
   ensureSectionHeadingStyle();
   initAppShell(); // barra in basso e foglio "Tu" (solo telefono)
+  try { luxMapInit(); } catch(e){ console.warn('[mappa]', e); } // v312: la mappa (mappa.html)
   luxSearchInit(); // v250: la lente in alto
   syncAdminErrorFlag(); // riquadro rosso degli errori: solo per l'admin (vedi loader.js)
   initSmallnoxAutoHide(); // SmallNox non copre i contenuti mentre scorri
@@ -45031,6 +45696,7 @@ function __appInit(){
   // this is what keeps a login feeling continuous across visits/reloads.
   refreshSessionIfNeeded().then(function(){
     refreshAuthUI();
+    try { luxMapRefresh(); } catch(e){} // v312: (la torre di chi amministra)
     if(!isSignedIn()) luxCoverMaybeShow(); // v237: la sessione salvata non valeva più: copertina
     refreshAdminUI();
     Promise.all([loadFavorites(true), loadReadingProgress(true)]).then(renderCatalogIfReady);
@@ -45386,6 +46052,7 @@ function __appInit(){
     catalogFreshLoaded = true;
     try { luxPfPaint(); } catch(e){} // v299: il numero delle opere nel profilo
     try { luxStatsRender(); } catch(e){} // v250: le statistiche con il catalogo appena arrivato
+    try { luxMapRefresh(); } catch(e){} // v312: i numeri dei fumetti sui cartigli della mappa
     renderCatalog(); renderAdminList(); // disegna sempre — con i dati freschi se la sincronizzazione è riuscita, altrimenti con l'ultima copia salvata, mai col vuoto
     if(!deepLinkChecked) checkDeepLinkOnLoad(); // retry once fresh data has arrived
     try { luxArriveMaybeGiveUp(); } catch(e){} // v252: il capitolo del link non c'è: la copertina

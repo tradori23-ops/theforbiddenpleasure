@@ -8887,3 +8887,245 @@ body.theme-light .lpdf-entry{background:linear-gradient(135deg,rgba(138,26,44,.0
 [dir="rtl"] .lux-pdfd-card{box-shadow:-6px 6px 0 #6e1423;}
 [dir="rtl"] .lux-pdfd-opt{box-shadow:-3px 3px 0 rgba(110,20,35,.92);}
 @media (prefers-reduced-motion: reduce){ .lux-pdfd-card{animation:none;} .lux-pdfd-opt{transition:none;} }
+
+/* =====================================================================
+   v312 · LA MAPPA DELLE TERRE DI LUX (mappa.html)
+   La pagina è tutta mappa: niente piè di pagina, la mappa riempie lo spazio fra l'intestazione e la barra in basso.
+   Di giorno pergamena; con il tema scuro il mare diventa scuro e si accendono finestre e fari.
+   ===================================================================== */
+body.lux-map-page footer,body.lux-map-page .newsletter-section,body.lux-map-page .smallnox-float{display:none !important;}
+body.lux-map-page{overflow:hidden;}
+#mapSection{position:relative;height:var(--lm-h, calc(100vh - 64px));min-height:360px;overflow:hidden;background:#2a2016;
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;isolation:isolate;}
+#mapSection.lm-night{background:#0b1114;}
+.lm-h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+.lm-stage{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab;outline:none;}
+.lm-stage.lm-dragging{cursor:grabbing;}
+.lm-stage:focus-visible{box-shadow:inset 0 0 0 3px var(--gold-bright, #e3c273);}
+.lm-world{position:absolute;left:0;top:0;width:1700px;height:1200px;transform-origin:0 0;will-change:transform;}
+.lm-world.lm-anim{transition:transform .45s cubic-bezier(.2,.7,.2,1);}
+.lm-wash{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;transition:opacity 1.2s ease;}
+.lm-wash-night{opacity:0;}
+.lm-night .lm-wash-night{opacity:1;}
+.lm-night .lm-wash-day{opacity:0;}
+.lm-art,.lm-top,.lm-fogs{position:absolute;inset:0;width:100%;height:100%;}
+.lm-art{pointer-events:none;}
+.lm-art svg{width:100%;height:100%;display:block;overflow:visible;}
+.lm-top{overflow:visible;}
+.lm-top2{pointer-events:none;}.lm-top2 a{pointer-events:auto;}
+.lm-fogs{pointer-events:none;}
+.lm-leaving .lm-world{transition:transform .5s cubic-bezier(.5,0,.6,1), opacity .5s ease .1s;opacity:.0;}
+
+/* ---- l'inchiostro: giorno ---- */
+#mapSection{--ink:#2e1f12;--ink2:#4a3420;--sea-ink:#4b3a28;--water:#8e9e9b;--road:#33241a;--border:#7c2a1e;--border0:#c99a78;
+  --mfill:#ddcba3;--mshade:#5e452c;--tfill:#7d7445;--pfill:#5f5c3a;--cfill:#d3e7e2;--snow:#f7f1e3;--lava:#c4421c;
+  --label:#2a1c10;--halo:rgba(238,226,196,.92);--ban:#ead9b0;--ban2:#c9b07c;--seal:#7a1a2b;}
+.lm-art .kc{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round}
+.lm-art .r1{fill:none;stroke:var(--sea-ink);stroke-width:.7;opacity:.45}
+.lm-art .r2{fill:none;stroke:var(--sea-ink);stroke-width:.6;opacity:.22}
+.lm-art .kw{fill:none;stroke:var(--sea-ink);stroke-width:.8;opacity:.5;stroke-linecap:round}
+.lm-art .wf{fill:var(--water);stroke:var(--ink);stroke-width:.8}
+.lm-art .kr{stroke-width:.55}
+.lm-art .bd0{fill:none;stroke:var(--border0);stroke-width:5;opacity:.35;stroke-linecap:round;stroke-linejoin:round}
+.lm-art .bd{fill:none;stroke:var(--border);stroke-width:1.9;opacity:.85;stroke-linecap:round;stroke-linejoin:round}
+.lm-art .rd{fill:none;stroke:var(--road);stroke-width:1.7;stroke-dasharray:.1 3.6;stroke-linecap:round;opacity:.95}
+.lm-art .brf{fill:#b89a6a}.lm-art .kb{fill:none;stroke:var(--ink);stroke-width:.6}
+.lm-art .hf{fill:none}.lm-art .mf{fill:var(--mfill);opacity:.94}.lm-art .ms{fill:var(--mshade);opacity:.42}
+.lm-art .sn{fill:var(--snow);stroke:var(--ink);stroke-width:.35}
+.lm-art .lv{fill:none;stroke:var(--lava);stroke-width:1.2;stroke-linecap:round}.lm-art .lvr{fill:var(--lava);opacity:.85}
+.lm-art .k1{fill:none;stroke:#3a2716;stroke-width:.95;stroke-linejoin:round;stroke-linecap:round}
+.lm-art .k2{fill:none;stroke:#3a2716;stroke-width:.6;stroke-linejoin:round;stroke-linecap:round}
+.lm-art .kh{fill:none;stroke:#3a2716;stroke-width:.38;opacity:.8;stroke-linecap:round}
+.lm-art .kh2{fill:none;stroke:#3a2716;stroke-width:.35;opacity:.55;stroke-linecap:round}
+.lm-art .kg{fill:none;stroke:var(--ink2);stroke-width:.5;opacity:.6;stroke-linecap:round}
+.lm-art .tr{fill:var(--tfill);stroke:#2a1d10;stroke-width:.42;stroke-linejoin:round}
+.lm-art .pn{fill:var(--pfill);stroke:#2a1d10;stroke-width:.42;stroke-linejoin:round}
+.lm-art .cy{fill:var(--cfill);stroke:#2a1d10;stroke-width:.42;stroke-linejoin:round}
+.lm-art .cs{fill:#7fa6a3;opacity:.6}.lm-art .ts{fill:#2e2414;opacity:.45}
+.lm-art .kt{fill:none;stroke:#2a1d10;stroke-width:.5}.lm-art .kd{fill:none;stroke:var(--ink);stroke-width:.6;stroke-linecap:round}
+.lm-art .fd{fill:#cdb985;opacity:.28;stroke:#5a4630;stroke-width:.3;stroke-opacity:.6}.lm-art .kp{fill:none;stroke:#6b5438;stroke-width:.32;opacity:.5}
+.lm-night .lm-art .fd{fill:#a88d5c;opacity:.3}
+.lm-art .fr1{fill:none;stroke:var(--ink);stroke-width:2.2}.lm-art .fr2{fill:none;stroke:var(--ink);stroke-width:.8}
+
+/* ---- la notte: il mare scuro (inchiostro chiaro sul mare), la terra un poco più calda ---- */
+#mapSection.lm-night{--sea-ink:#cbb98d;--mfill:#bfa577;--mshade:#3f2c18;--tfill:#6a6038;--pfill:#4f4b2b;--halo:rgba(222,204,160,.9);}
+.lm-night .lm-art .r1{opacity:.32}.lm-night .lm-art .r2{opacity:.16}.lm-night .lm-art .kw{opacity:.34}
+.lm-night .lm-art .fr1,.lm-night .lm-art .fr2{stroke:#b9a476;}
+
+/* ---- i disegni dei luoghi ---- */
+.lm-ic path,.lm-ic rect,.lm-ic circle,.lm-ic ellipse{stroke:#2a1c10;stroke-width:.7;stroke-linejoin:round}
+.lm-ic .iw{fill:#e8dab6}.lm-ic .iw2{fill:#d4c193}.lm-ic .iw3{fill:#c9bfa6}.lm-ic .ishade{fill:#5a4128;opacity:.28;stroke:none}
+.lm-ic .ir{fill:#8f3a2a}.lm-ic .is{fill:#5b5a63}.lm-ic .islate{fill:#4e4d57}.lm-ic .ih{fill:none;stroke-width:.45;opacity:.7}
+.lm-ic .ik{fill:none}.lm-ic .ikw{fill:none;stroke:#3a2716;stroke-width:1.2}.lm-ic .ikw2{fill:none;stroke:#3a2716;stroke-width:1.5}
+.lm-ic .win{fill:#2a1c10;stroke:none;transition:fill 1.1s ease var(--d, 0s)}.lm-ic .idoor{fill:#4a3220}.lm-ic .ihill{fill:#d8c69c;opacity:.85;stroke-width:.5}
+.lm-ic .ifl{fill:#7a1a2b}.lm-ic .igold{fill:#d6a943}.lm-ic .iros{fill:#c9b68a}.lm-ic .icol{fill:#efe4c8}.lm-ic .iseal{fill:#8e1f2c}
+.lm-ic .ipaper{fill:#f4ecd8;stroke-width:.4}.lm-ic .ipin{fill:#8e1f2c;stroke:none}.lm-ic .iboard{fill:#9b7a4e}
+.lm-ic .ibanner{fill:#7a1a2b}.lm-ic .ibird{fill:none;stroke-width:.6}.lm-ic .ibook{fill:#7a1a2b}.lm-ic .ibook2{fill:#2f4f6b}
+.lm-ic .iwin0{fill:#c9b68a;stroke:none}.lm-ic .ikey{fill:none;stroke:#2a1c10;stroke-width:1}.lm-ic .iwave{fill:none;stroke:#7a1a2b;stroke-width:.8}
+.lm-ic .istage{fill:#9b7a4e}.lm-ic .iinkf{fill:#2a1c10;stroke:none}.lm-ic .ilight{fill:#f3d57c;opacity:0;stroke:none}
+.lm-ic .iplum{fill:#6e3a62}.lm-ic .imask{fill:#efe4c8}.lm-ic .iobs{fill:#3d3540}.lm-ic .iobs2{fill:#2b252e}
+.lm-ic .ichain{fill:none;stroke:#8a8a8a;stroke-width:1.3;stroke-dasharray:1.6 .8}.lm-ic .iplate{fill:#8e1f2c}
+.lm-ic .iplate-t{font:700 5.2px Cinzel,'Playfair Display',Georgia,serif;fill:#f4ecd8;text-anchor:middle;stroke:none}
+.lm-ic .ired{fill:#7a1a2b}.lm-ic .irock{fill:#8a7d6c}.lm-ic .iclock{fill:#efe4c8}.lm-ic .iportal{fill:#6b8f8c;opacity:.85}
+.lm-ic .isign{fill:#b4925f}.lm-ic .isign2{fill:#9b7a4e}.lm-ic .isun{fill:#e0b24a}.lm-ic .iray{fill:none;stroke:#b9862a;stroke-width:1.1}
+.lm-ic .imoon{fill:#d9dde6}.lm-ic .itent{fill:#c4433a}.lm-ic .isail{fill:#efe4c8;stroke-width:.4}
+.lm-ic .icry{fill:#d6eae6}.lm-ic .icryshade{fill:#7fa6a3;opacity:.55;stroke:none}.lm-ic .iglow{fill:#fff7d6;stroke-width:.4}
+.lm-ic .ifire{fill:#e0702a}.lm-ic .ifire2{fill:#f6c64a;stroke:none}.lm-ic .ism{fill:#cfc6b4;opacity:.75;stroke-width:.4}
+.lm-ic .iplotflag{fill:#d8cba9}.lm-ic .iplot-q{font:700 9px Cinzel,Georgia,serif;fill:#3a2716;stroke:none}
+.lm-night .lm-ic .win{fill:#ffcf6b}
+.lm-night .lm-ic .ilight{opacity:.28}
+.lm-glow{opacity:0;transition:opacity 1.4s ease var(--d, 0s);pointer-events:none;mix-blend-mode:screen}
+.lm-night .lm-glow{opacity:.75}
+.lm-lighting .lm-ic .win,.lm-lighting .lm-glow{transition-duration:1.2s}
+.lm-ic .ismoke{animation:lmSmoke 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes lmSmoke{0%,100%{transform:translateY(0);opacity:.8}50%{transform:translate(1.5px,-2px);opacity:1}}
+.lm-ic .iwaves{animation:lmWaves 2.4s ease-in-out infinite}
+@keyframes lmWaves{0%,100%{opacity:.35}50%{opacity:1}}
+.lm-ic .imill{animation:lmMill 9s linear infinite}
+@keyframes lmMill{to{transform:rotate(360deg)}}
+.lm-ic .iflame{animation:lmFlame .9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes lmFlame{to{transform:scale(1.08,1.14)}}
+.lm-ic .ibeam{transform-box:view-box;transform-origin:868px 1046px}
+.lm-night .lm-ic .ibeam{animation:lmBeam 7s linear infinite}
+@keyframes lmBeam{0%,100%{opacity:.4}50%{opacity:1}}
+.lm-ic .isparkle{animation:lmWaves 3s ease-in-out infinite}
+.lm-night .lm-ic .isparkle .iglow{fill:#e8fffb}
+.lm-ship{animation:lmShip 7s ease-in-out infinite}
+@keyframes lmShip{0%,100%{translate:0 0}50%{translate:0 1.6px}}
+
+/* ---- le decorazioni (mare): di notte in inchiostro chiaro ---- */
+#lm-compass .cp-ring{fill:none;stroke:var(--sea-ink);stroke-width:1.1}#lm-compass .cp-ring2{fill:none;stroke:var(--sea-ink);stroke-width:.6}
+#lm-compass .cp-tick{fill:none;stroke:var(--sea-ink);stroke-width:.6}
+#lm-compass .cp-d{fill:#3a2716;stroke:#3a2716;stroke-width:.4}#lm-compass .cp-l{fill:#efe2c2;stroke:#3a2716;stroke-width:.4}
+#lm-compass .cp-hub{fill:#7a1a2b;stroke:#3a2716;stroke-width:.6}#lm-compass .cp-star{fill:#d6a943;stroke:#3a2716;stroke-width:.6}
+.lm-night #lm-compass .cp-d{fill:#d6c28f;stroke:#d6c28f}.lm-night #lm-compass .cp-l{fill:#2b3a40;stroke:#d6c28f}
+.lm-creature path,.lm-creature circle,.lm-ship path{stroke:var(--sea-ink);stroke-width:.8;stroke-linecap:round;stroke-linejoin:round}
+.lm-creature .sk-body{fill:#cdbf9b}.lm-creature .sk-line{fill:none;stroke-width:.6}.lm-creature .sk-eye{fill:var(--sea-ink)}
+.lm-creature .sk-wave,.lm-ship .sk-wave{fill:none;stroke-width:.7;opacity:.7}.lm-creature .sk-tent{fill:none;stroke-width:3.2;opacity:.85}
+.lm-creature .sk-sucker{fill:#efe2c2;stroke-width:.3}.lm-ship .sh-hull,.lm-creature .sh-hull{fill:#7a5a3a}.lm-ship .sh-sail{fill:#efe4c8;stroke-width:.5}
+.lm-ship .sh-flag{fill:#7a1a2b}.lm-ship .sk-line{fill:none;stroke-width:.6}
+.lm-night .lm-creature .sk-body{fill:#3d4d50}.lm-night .lm-creature .sk-sucker{fill:#2b3a40}.lm-night .lm-ship .sh-sail{fill:#cdbf9b}
+#lm-legend .lg-box{fill:#e9dcbb;stroke:#3a2716;stroke-width:1.6}#lm-legend .lg-in{fill:none;stroke:#3a2716;stroke-width:.6}
+#lm-legend .lg-ban{fill:#ead9b0;stroke:#3a2716;stroke-width:.6}#lm-legend .lg-seal{fill:#7a1a2b;stroke:#3a2716;stroke-width:.5}
+#lm-legend .rd-l{fill:none;stroke:#33241a;stroke-width:1.8;stroke-dasharray:.1 3.6;stroke-linecap:round}
+#lm-legend .bd-l0{fill:none;stroke:#c99a78;stroke-width:5;opacity:.4}#lm-legend .bd-l{fill:none;stroke:#7c2a1e;stroke-width:1.9}
+#lm-legend .lg-fog{fill:#f2eee6;opacity:.9;stroke:#9a8f7a;stroke-width:.5}#lm-legend .lg-18{font:700 6.5px Cinzel,Georgia,serif;fill:#7a1a2b;text-anchor:middle}
+#lm-legend .sc-d{fill:#3a2716}#lm-legend .sc-l{fill:#efe2c2;stroke:#3a2716;stroke-width:.6}
+#lm-legend .lg-h{font:700 15px Cinzel,'Playfair Display',Georgia,serif;fill:#2a1c10;letter-spacing:.12em}
+#lm-legend .lg-t{font:400 12px 'Crimson Pro',Georgia,'Noto Serif',serif;fill:#2a1c10}
+.lm-night #lm-legend .lg-box{fill:#d8c79f}
+
+/* ---- le scritte ---- */
+.lm-loading[hidden],.lm-tip[hidden],.lm-card[hidden],.lm-list[hidden]{display:none !important}
+.lm-pname,.lm-bscale,.lm-sea{transform-box:fill-box;transform:scale(var(--lm-ls, 1))}
+.lm-pname{transform-origin:50% 0}.lm-bscale{transform-origin:50% 50%}.lm-sea{transform-origin:50% 50%}
+.lm-pname{font:600 12.5px Cinzel,'Playfair Display',Georgia,'Noto Serif',serif;fill:var(--label);letter-spacing:.02em;
+  paint-order:stroke;stroke:var(--halo);stroke-width:3.2px;stroke-linejoin:round;pointer-events:none}
+.lm-sea{font:400 21px Cinzel,'Playfair Display',Georgia,'Noto Serif',serif;fill:var(--sea-ink);letter-spacing:.3em;opacity:.85}
+.lm-sea-gulf,.lm-sea-strait,.lm-sea-bay,.lm-sea-lake{font-size:12.5px;letter-spacing:.2em}
+.lm-sea-lake{fill:#2a1c10}
+.lm-title{font:700 58px 'Cinzel Decorative',Cinzel,'Playfair Display',Georgia,'Noto Serif',serif;fill:#2a1c10;letter-spacing:.02em;paint-order:stroke;stroke:rgba(238,226,196,.7);stroke-width:4px}
+.lm-subtitle{font:italic 400 20px 'Crimson Pro',Georgia,'Noto Serif',serif;fill:#3a2716;letter-spacing:.04em}
+.lm-night .lm-title{fill:#e7d3a0;stroke:rgba(10,16,20,.6)}.lm-night .lm-subtitle{fill:#d9c595}
+.lm-borgo{font:italic 600 15px Cinzel,'Playfair Display',Georgia,serif;fill:#5a4128;letter-spacing:.38em;opacity:.7}
+/* i cartigli delle regioni */
+.lm-ban{fill:var(--ban);stroke:#3a2716;stroke-width:.9}.lm-ban-tail{fill:var(--ban2);stroke:#3a2716;stroke-width:.8}
+.lm-bname{font:700 15px Cinzel,'Playfair Display',Georgia,'Noto Serif',serif;fill:#2a1c10;letter-spacing:.06em}
+.lm-bsub{font:italic 600 11px 'Crimson Pro',Georgia,'Noto Serif',serif;fill:#3a2716;paint-order:stroke;stroke:var(--halo);stroke-width:3px}
+.lm-seal-c{fill:var(--seal);stroke:#3a2716;stroke-width:.9}
+.lm-emblem path,.lm-emblem circle{stroke:#2a1c10;stroke-width:.6}
+.lm-emblem .em-gold{fill:#e0b24a}.lm-emblem .em-ink{fill:#2a1c10}.lm-emblem .em-line{fill:none}.lm-emblem .em-bone{fill:#efe4c8}
+.lm-emblem .em-paper{fill:#efe4c8}.lm-emblem .em-ray{fill:none;stroke:#e0b24a;stroke-width:1.4}.lm-emblem .em-moon{fill:#dde2ea}
+.lm-emblem .em-red{fill:#c4433a}.lm-emblem .em-cry{fill:#d6eae6}.lm-emblem .em-fire{fill:#f08a2a}
+.lm-emblem .em-q{font:700 12px Cinzel,Georgia,serif;fill:#efe4c8;text-anchor:middle;stroke:none}
+.lm-banner-off .lm-ban{fill:#ded2b4;stroke-dasharray:3 2}.lm-banner-off .lm-bname{fill:#6b5a44;font-style:italic}
+
+/* ---- toccare: luoghi, capitali, cartigli, regioni ---- */
+.lm-place,.lm-region-cap,.lm-banner{cursor:pointer;outline:none}
+.lm-place .lm-ic,.lm-region-cap .lm-ic{transition:filter .2s ease}
+.lm-place:hover .lm-ic,.lm-region-cap:hover .lm-ic,.lm-place:focus-visible .lm-ic,.lm-region-cap:focus-visible .lm-ic{filter:drop-shadow(0 0 3px rgba(255,236,170,.95)) drop-shadow(0 0 1px #7a1a2b)}
+.lm-place:focus-visible .lm-pname{stroke:#ffe9a8;stroke-width:5px}
+.lm-banner:hover .lm-ban,.lm-banner:focus-visible .lm-ban{fill:#f6e8c2;stroke:#7a1a2b;stroke-width:1.6}
+.lm-banner-off{cursor:default}
+.lm-hit{fill:transparent;stroke:none;cursor:pointer;transition:fill .2s}
+.lm-hit:hover{fill:rgba(122,26,43,.07)}
+.lm-hit[data-rg="borgo"]{cursor:grab}.lm-hit[data-rg="borgo"]:hover{fill:transparent}
+.lm-admin-only,.lm-glow[data-k="admin"]{display:none}.lm-is-admin .lm-admin-only,.lm-is-admin .lm-glow[data-k="admin"]{display:inline}
+/* da lontano (mappa intera sul telefono) i nomi piccoli si nascondono, i cartigli restano */
+.lm-far .lm-bsub{opacity:0}
+
+/* ---- la nebbia ---- */
+.lm-fog{position:absolute;aspect-ratio:2/1;background:url(mappa-nebbia.webp) center/contain no-repeat;opacity:.95;transition:opacity 2.4s ease, transform 2.4s ease;
+  animation:lmFog 26s ease-in-out infinite alternate}
+.lm-fog-v2{animation-duration:31s;animation-delay:-8s}.lm-fog-v3{animation-duration:23s;animation-delay:-15s}.lm-fog-v4{animation-duration:35s;animation-delay:-4s}
+@keyframes lmFog{from{translate:-2% 0}to{translate:3% -1%}}
+.lm-mature .lm-fog-isola{opacity:.18}
+.lm-mature .lm-fog-isola.lm-fog-v1{transform:translate(18%,-8%)}.lm-mature .lm-fog-isola.lm-fog-v2{transform:translate(-14%,10%)}
+.lm-night .lm-fog{filter:brightness(.55) saturate(.6) hue-rotate(160deg)}
+#mapSection:not(.lm-mature) .lm-place[data-place="maschere"] .lm-ic,#mapSection:not(.lm-mature) .lm-place[data-place="archivio18"] .lm-ic{filter:blur(1.2px) grayscale(.5);opacity:.7}
+
+/* ---- i comandi, il suggerimento, la scheda, l'elenco ---- */
+.lm-ctl{position:absolute;right:max(12px, env(safe-area-inset-right, 0px));bottom:14px;display:flex;flex-direction:column;gap:8px;z-index:3}
+@media (min-width:900px){.lm-ctl{top:14px;bottom:auto;flex-direction:row}}
+.lm-btn{min-width:44px;height:44px;border-radius:12px;border:1.5px solid #3a2716;background:#efe2c2;color:#2a1c10;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  box-shadow:0 2px 0 #3a2716;cursor:pointer;font:600 13px Cinzel,Georgia,serif;padding:0 10px}
+.lm-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.lm-btn:hover{background:#f8edd0}.lm-btn:focus-visible{outline:3px solid #7a1a2b;outline-offset:2px}
+.lm-btn:active{transform:translateY(1px);box-shadow:0 1px 0 #3a2716}
+.lm-btn-list span{white-space:nowrap}
+.lm-hint{position:absolute;left:14px;bottom:14px;margin:0;max-width:min(360px, calc(100% - 90px));font:italic 13px 'Crimson Pro',Georgia,serif;color:#f1e4c2;
+  background:rgba(30,20,12,.72);border-radius:10px;padding:7px 11px;pointer-events:none;z-index:3;animation:lmHint 7s ease 2.5s forwards}
+@keyframes lmHint{to{opacity:0}}
+.lm-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;font:italic 16px 'Crimson Pro',Georgia,serif;color:#e9dcbb;z-index:4;background:rgba(20,14,8,.4)}
+.lm-loading .lm-retry{font:600 14px Cinzel,Georgia,serif;border-radius:10px;border:1.5px solid #e9dcbb;background:transparent;color:#e9dcbb;padding:6px 12px;cursor:pointer}
+.lm-tip{position:absolute;z-index:5;max-width:240px;background:#f3e7c9;border:1.5px solid #3a2716;border-radius:10px;box-shadow:0 3px 0 rgba(58,39,22,.5);
+  padding:8px 11px;pointer-events:none;color:#2a1c10;display:flex;flex-direction:column;gap:2px}
+.lm-tip b{font:700 13px Cinzel,Georgia,serif}.lm-tip span{font:15px/1.25 'Crimson Pro',Georgia,serif}
+.lm-card{position:absolute;z-index:6;width:min(300px, calc(100% - 24px));background:#f3e7c9;color:#2a1c10;border:2px solid #3a2716;border-radius:14px;
+  box-shadow:0 6px 0 rgba(58,39,22,.55),0 14px 30px rgba(0,0,0,.35);padding:16px 16px 14px}
+.lm-card.lm-card-sheet{left:12px !important;right:12px;bottom:calc(12px + env(safe-area-inset-bottom, 0px));top:auto !important;width:auto}
+.lm-card h3{font:700 18px Cinzel,Georgia,serif;margin:0 26px 6px 0;color:#2a1c10;text-transform:none;letter-spacing:.02em}
+.lm-card p{font:16px/1.35 'Crimson Pro',Georgia,serif;margin:0 0 12px;color:#2a1c10}
+.lm-card-x{position:absolute;top:6px;right:8px;width:36px;height:36px;border:0;background:none;font-size:24px;line-height:1;cursor:pointer;color:#2a1c10;border-radius:8px}
+.lm-card-x:focus-visible{outline:3px solid #7a1a2b}
+.lm-card-acts{display:flex;flex-wrap:wrap;gap:8px}
+.lm-card-btn{flex:1 1 120px;min-height:44px;border-radius:11px;border:1.5px solid #3a2716;background:#efe2c2;color:#2a1c10;font:700 13.5px Cinzel,Georgia,serif;cursor:pointer;padding:6px 10px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center}
+.lm-card-btn small{font:italic 12px 'Crimson Pro',Georgia,serif;opacity:.8}
+.lm-card-main{background:#7a1a2b;color:#f6ead0;border-color:#3a0d15}
+.lm-card-btn:disabled{opacity:.6;cursor:default}
+.lm-card-btn:focus-visible{outline:3px solid #e3c273;outline-offset:2px}
+.lm-list{position:absolute;inset:0;z-index:7;background:rgba(15,10,6,.55);display:flex;justify-content:flex-end}
+.lm-list-card{position:relative;width:min(420px, 100%);height:100%;overflow:auto;background:#f3e7c9;color:#2a1c10;border-left:2px solid #3a2716;padding:18px 18px 28px;-webkit-overflow-scrolling:touch;
+  user-select:text;-webkit-user-select:text}
+.lm-list-card h2{font:700 22px Cinzel,Georgia,serif;margin:0 40px 10px 0;color:#2a1c10}
+.lm-list-card h3{font:700 13px Cinzel,Georgia,serif;letter-spacing:.12em;margin:18px 0 6px;color:#7a1a2b}
+.lm-list-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.lm-list-card a{display:flex;flex-direction:column;gap:1px;padding:9px 10px;border-radius:10px;color:#2a1c10;text-decoration:none;border:1px solid transparent}
+.lm-list-card a:hover,.lm-list-card a:focus-visible{background:#ead9b0;border-color:#3a2716;outline:none}
+.lm-list-card a b{font:700 14.5px Cinzel,Georgia,serif}.lm-list-card a span{font:15px/1.25 'Crimson Pro',Georgia,serif;opacity:.85}
+.lm-list-x{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;background:none;font-size:26px;cursor:pointer;color:#2a1c10;border-radius:10px}
+.lm-list-x:focus-visible{outline:3px solid #7a1a2b}
+html.lux-rtl .lm-list{justify-content:flex-start}html.lux-rtl .lm-list-card{border-left:0;border-right:2px solid #3a2716}
+html.lux-rtl .lm-ctl{right:auto;left:max(12px, env(safe-area-inset-left, 0px))}html.lux-rtl .lm-hint{left:auto;right:14px}
+html.lux-rtl .lm-list-x{right:auto;left:10px}html.lux-rtl .lm-card-x{right:auto;left:8px}html.lux-rtl .lm-card h3{margin:0 0 6px 26px}
+html.lux-rtl .lm-list-card h2{margin:0 0 10px 40px}
+@media (max-width:640px){
+  .lm-btn-list span{display:none}
+  .lm-list-card{width:100%;border-left:0}
+  .lm-ctl{bottom:12px;right:10px}
+  .lm-hint{bottom:12px;left:10px;font-size:12.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  .lm-world.lm-anim,.lm-wash,.lm-glow,.lm-ic .win{transition:none}
+  .lm-fog,.lm-ic .ismoke,.lm-ic .iwaves,.lm-ic .imill,.lm-ic .iflame,.lm-ic .ibeam,.lm-ic .isparkle,.lm-ship,.lm-hint{animation:none}
+}
+/* il bottone «Mappa» in alto e nell'ingresso */
+.map-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block}
+
+/* v312: nell'ingresso, accanto a Luxtify, il link alla mappa */
+.lxc-lx-row{display:inline-flex;gap:8px;align-items:center;flex-wrap:nowrap;}
+.lxd-tall .lxc-lx-row,.lxd-split1 .lxc-lx-row{order:4;flex:none;}
+.lxd-split .lxc-lx-row{grid-area:lx;justify-self:start;}
+html.lux-rtl .lxd-split .lxc-lx-row{justify-self:end;}
+.lxc-map-ic{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;flex:none;}
