@@ -1612,6 +1612,21 @@ Object.assign(STR.hi, {"map.nav":"नक्शा","map.navLong":"दुनि�
 Object.assign(STR.bn, {"map.nav":"মানচিত্র","map.navLong":"বিশ্বের মানচিত্র","map.pageTitle":"Lux-এর দেশের মানচিত্র","map.title":"Lux-এর দেশ","map.sub":"Lux সোসাইটির মানচিত্র","map.aria":"Lux-এর দেশের মানচিত্র। কোনো জায়গায় ট্যাপ করে সেখানে যান; তীর-কী দিয়ে সরান, + আর − দিয়ে বড়-ছোট করুন।","map.ctl":"মানচিত্রের বোতাম","map.hint":"সরাতে টেনে নিন, বড় করতে চাকা ঘোরান। কোনো জায়গায় ক্লিক করে সেখানে যান।","map.hintTouch":"এক আঙুলে টানুন, বড় করতে দুই আঙুল ছড়ান। কোনো জায়গায় ট্যাপ করে সেখানে যান।","map.loading":"মানচিত্র আঁকা হচ্ছে…","map.error":"মানচিত্র লোড হয়নি।","map.retry":"আবার চেষ্টা করুন","map.zoomIn":"বড় করুন","map.zoomOut":"ছোট করুন","map.fit":"পুরো মানচিত্র","map.list":"তালিকা","map.listTitle":"মানচিত্রের জায়গাগুলো","map.placesH":"জায়গা","map.regionsH":"অঞ্চল","map.close":"বন্ধ করুন","map.p.castello":"দুর্গ","map.d.castello":"প্রবেশপথ: এখান দিয়ে মহাগ্রন্থাগারে ঢোকা যায়","map.p.schedario":"সূচিঘর","map.d.schedario":"সব কমিক, ক্রম অনুযায়ী","map.p.dossier":"ডোসিয়ার","map.d.dossier":"চরিত্র আর তাদের সিরিজ","map.p.stamperia":"ছাপাখানা","map.d.stamperia":"সাইটের ব্লগ","map.p.novita":"নোটিশ বোর্ড","map.d.novita":"সব নতুন খবর","map.p.societa":"Lux সোসাইটি","map.d.societa":"কমিউনিটি: চ্যানেল, বন্ধু, ইভেন্ট","map.p.colombaia":"পায়রার ঘর","map.d.colombaia":"আপনার বার্তা","map.p.mieicomic":"আপনার বাড়ি","map.d.mieicomic":"আপনার কমিক: পড়া, প্রিয়, কেনা","map.p.fondatore":"প্রতিষ্ঠাতা","map.d.fondatore":"যিনি LUX COMICS প্রতিষ্ঠা করেছেন তাঁর মিনার","map.p.oracolo":"দৈববাণী","map.d.oracolo":"হ্রদের দৈববাণী: আপনি কোন চরিত্র?","map.p.admin":"পরিচালনা","map.d.admin":"পাহারার মিনার: সাইট পরিচালনা করুন","map.p.radio":"রেডিও","map.d.radio":"রেডিও মিনার: সারা বিশ্বের স্টেশন","map.p.luxtify":"Luxtify","map.d.luxtify":"সংগীতের মঞ্চ","map.p.faro":"বাতিঘর","map.d.faro":"সাইটের গাইড","map.p.maschere":"মুখোশ","map.d.maschere":"মুখোশের প্রাসাদ: 18+ রোলপ্লে ঘর","map.p.archivio18":"18+ মহাফেজখানা","map.d.archivio18":"নিষিদ্ধ মহাফেজখানা: 18+ কমিক","map.s.west":"ছায়ার সাগর","map.s.south":"কালির সাগর","map.s.east":"ভোরের সাগর","map.s.gulf":"অন্ধকার উপসাগর","map.s.strait":"নিষিদ্ধ প্রণালী","map.s.bay":"বীরদের উপসাগর","map.s.lake":"আয়নার হ্রদ","map.borgo":"Lux শহর","map.isola":"নিষিদ্ধ দ্বীপ","map.d.isola":"রোলপ্লে ঘর আর 18+ কমিক","map.isleOpen":"18+ · খোলা","map.plot":"অজানা দেশ","map.plotNote":"কমিকের নতুন কোনো বিভাগ তৈরি হলে এখানে দেখা যাবে।","map.count0":"শিগগিরই আসছে","map.count1":"1টি কমিক","map.countN":"{n}টি কমিক","map.empty":"এখানে এখনও কোনো কমিক নেই: শিগগিরই আসবে।","map.isle.locked":"ঢুকতে হলে «18+ কনটেন্ট» চালু করুন। এটা শুধু কমপক্ষে 18 বছর বয়সীদের জন্য।","map.isle.unlock":"18+ কনটেন্ট চালু করুন","map.isle.open":"কুয়াশা কেটে গেছে। কোথায় যেতে চান?","map.isle.rooms":"রোলপ্লে ঘর","map.isle.roomsSoon":"শিগগিরই আসছে","map.isle.comics":"18+ কমিক","map.lg.title":"সংকেত","map.lg.castello":"দুর্গ: প্রবেশপথ","map.lg.luogo":"সাইটের একটি জায়গা","map.lg.regione":"একটি অঞ্চল আর তার কমিক","map.lg.strada":"পথ","map.lg.confine":"অঞ্চলের সীমানা","map.lg.nebbia":"কুয়াশা: 18+ এলাকা","map.lg.scala":"লিগ","map.genreAdult":"18+ কমিক"});
 Object.assign(STR.ar, {"map.nav":"الخريطة","map.navLong":"خريطة العالم","map.pageTitle":"خريطة أراضي Lux","map.title":"أراضي Lux","map.sub":"خريطة جمعية Lux","map.aria":"خريطة أراضي Lux. المس مكانًا للذهاب إليه؛ تحرّكها مفاتيح الأسهم، وتكبّرها + و−.","map.ctl":"أزرار الخريطة","map.hint":"اسحب للتحرك، واستخدم العجلة للتكبير. انقر على مكان للذهاب إليه.","map.hintTouch":"اسحب بإصبع واحدة، وباعد بين إصبعين للتكبير. المس مكانًا للذهاب إليه.","map.loading":"أرسم الخريطة…","map.error":"لم يتم تحميل الخريطة.","map.retry":"أعد المحاولة","map.zoomIn":"تكبير","map.zoomOut":"تصغير","map.fit":"الخريطة كاملة","map.list":"القائمة","map.listTitle":"أماكن الخريطة","map.placesH":"الأماكن","map.regionsH":"المناطق","map.close":"إغلاق","map.p.castello":"القلعة","map.d.castello":"المدخل: من هنا تدخل المكتبة الكبرى","map.p.schedario":"الفهرس","map.d.schedario":"كل القصص المصورة، بالترتيب","map.p.dossier":"الملفات","map.d.dossier":"الشخصيات وسلاسلها","map.p.stamperia":"المطبعة","map.d.stamperia":"مدونة الموقع","map.p.novita":"لوحة الإعلانات","map.d.novita":"كل الأخبار الجديدة","map.p.societa":"جمعية Lux","map.d.societa":"المجتمع: القنوات والأصدقاء والفعاليات","map.p.colombaia":"برج الحمام","map.d.colombaia":"رسائلك","map.p.mieicomic":"بيتك","map.d.mieicomic":"قصصك المصورة: القراءة والمفضلة والمشتريات","map.p.fondatore":"المؤسس","map.d.fondatore":"برج من أسّس LUX COMICS","map.p.oracolo":"العرّافة","map.d.oracolo":"عرّافة البحيرة: أي شخصية أنت؟","map.p.admin":"الإدارة","map.d.admin":"برج الحراسة: أدِر الموقع","map.p.radio":"الراديو","map.d.radio":"برج الراديو: محطات من كل العالم","map.p.luxtify":"Luxtify","map.d.luxtify":"مدرّج الموسيقى","map.p.faro":"المنارة","map.d.faro":"دليل الموقع","map.p.maschere":"الأقنعة","map.d.maschere":"قصر الأقنعة: غرف لعب الأدوار +18","map.p.archivio18":"أرشيف +18","map.d.archivio18":"الأرشيف المحظور: القصص المصورة +18","map.s.west":"بحر الظلال","map.s.south":"بحر الحبر","map.s.east":"بحر الفجر","map.s.gulf":"الخليج المظلم","map.s.strait":"المضيق المحظور","map.s.bay":"خليج الأبطال","map.s.lake":"بحيرة المرآة","map.borgo":"بلدة Lux","map.isola":"الجزيرة المحظورة","map.d.isola":"غرف لعب الأدوار والقصص المصورة +18","map.isleOpen":"+18 · مفتوحة","map.plot":"أرض مجهولة","map.plotNote":"عندما تولد فئة جديدة من القصص المصورة ستظهر هنا.","map.count0":"قريبًا","map.count1":"قصة مصورة واحدة","map.countN":"{n} قصص مصورة","map.empty":"لا توجد قصص مصورة هنا بعد: ستصل قريبًا.","map.isle.locked":"للدخول، فعّل «محتوى +18». إنه فقط لمن بلغ 18 عامًا على الأقل.","map.isle.unlock":"تفعيل محتوى +18","map.isle.open":"انقشع الضباب. إلى أين تريد الذهاب؟","map.isle.rooms":"غرف لعب الأدوار","map.isle.roomsSoon":"قريبًا","map.isle.comics":"قصص مصورة +18","map.lg.title":"مفتاح الخريطة","map.lg.castello":"القلعة: المدخل","map.lg.luogo":"مكان في الموقع","map.lg.regione":"منطقة وقصصها المصورة","map.lg.strada":"طريق","map.lg.confine":"الحدود بين المناطق","map.lg.nebbia":"ضباب: منطقة +18","map.lg.scala":"فراسخ","map.genreAdult":"قصص مصورة +18"});
 Object.assign(STR.pnb, {"map.nav":"نقشہ","map.navLong":"دنیا دا نقشہ","map.pageTitle":"Lux دیاں دھرتیاں دا نقشہ","map.title":"Lux دیاں دھرتیاں","map.sub":"Lux سوسائٹی دا نقشہ","map.aria":"Lux دیاں دھرتیاں دا نقشہ۔ کسے تھاں تے ٹیپ کرو تے اوتھے جاؤ؛ تیر والیاں کنجیاں نقشہ ہلاندیاں نیں، + تے − وڈا چھوٹا کردے نیں۔","map.ctl":"نقشے دے بٹن","map.hint":"ہلان لئی کھچو، وڈا کرن لئی پہیہ گھماؤ۔ کسے تھاں تے کلک کرو تے اوتھے جاؤ۔","map.hintTouch":"اک انگل نال کھچو، وڈا کرن لئی دو انگلاں کھلارو۔ کسے تھاں تے ٹیپ کرو تے اوتھے جاؤ۔","map.loading":"نقشہ بن رہیا اے…","map.error":"نقشہ لوڈ نئیں ہویا۔","map.retry":"فیر کوشش کرو","map.zoomIn":"وڈا کرو","map.zoomOut":"چھوٹا کرو","map.fit":"پورا نقشہ","map.list":"لسٹ","map.listTitle":"نقشے دیاں تھاواں","map.placesH":"تھاواں","map.regionsH":"علاقے","map.close":"بند کرو","map.p.castello":"قلعہ","map.d.castello":"داخلہ: ایتھوں وڈی لائبریری وچ جاندے نیں","map.p.schedario":"فہرست گھر","map.d.schedario":"سارے کامکس، ترتیب نال","map.p.dossier":"ڈوزیئر","map.d.dossier":"کردار تے اوہناں دیاں لڑیاں","map.p.stamperia":"چھاپہ خانہ","map.d.stamperia":"سائٹ دا بلاگ","map.p.novita":"نوٹس بورڈ","map.d.novita":"ساریاں نویاں خبراں","map.p.societa":"Lux سوسائٹی","map.d.societa":"کمیونٹی: چینل، یار، ایونٹ","map.p.colombaia":"کبوتر خانہ","map.d.colombaia":"تہاڈے سنیہے","map.p.mieicomic":"تہاڈا گھر","map.d.mieicomic":"تہاڈے کامکس: پڑھائی، پسندیدہ، خریداری","map.p.fondatore":"بانی","map.d.fondatore":"جنہے LUX COMICS بنایا اوہدا مینار","map.p.oracolo":"غیب دان","map.d.oracolo":"جھیل دا غیب دان: تسیں کیہڑا کردار او؟","map.p.admin":"انتظام","map.d.admin":"پہرے دا مینار: سائٹ چلاؤ","map.p.radio":"ریڈیو","map.d.radio":"ریڈیو دا مینار: ساری دنیا دے سٹیشن","map.p.luxtify":"Luxtify","map.d.luxtify":"موسیقی دا تھیٹر","map.p.faro":"روشنی مینار","map.d.faro":"سائٹ دی گائیڈ","map.p.maschere":"نقاب","map.d.maschere":"نقاباں دا محل: 18+ رول پلے کمرے","map.p.archivio18":"18+ آرکائیو","map.d.archivio18":"منع آرکائیو: 18+ کامکس","map.s.west":"پرچھاویاں دا سمندر","map.s.south":"سیاہی دا سمندر","map.s.east":"سویر دا سمندر","map.s.gulf":"ہنیری کھاڑی","map.s.strait":"منع آبنائے","map.s.bay":"سورمیاں دی کھاڑی","map.s.lake":"شیشے دی جھیل","map.borgo":"Lux قصبہ","map.isola":"منع جزیرہ","map.d.isola":"رول پلے کمرے تے 18+ کامکس","map.isleOpen":"18+ · کھلا","map.plot":"انجانی دھرتی","map.plotNote":"جدوں کامکس دی کوئی نویں قسم بنے گی، اوہ ایتھے آوے گی۔","map.count0":"چھیتی آ رہیا اے","map.count1":"1 کامک","map.countN":"{n} کامکس","map.empty":"ایتھے حالے کوئی کامک نئیں: چھیتی آون گے۔","map.isle.locked":"اندر جان لئی «18+ مواد» چلاؤ۔ ایہہ صرف 18 سال یا ودھ عمر والیاں لئی اے۔","map.isle.unlock":"18+ مواد چلاؤ","map.isle.open":"دھند ہٹ گئی اے۔ تسیں کتھے جانا چاہندے او؟","map.isle.rooms":"رول پلے کمرے","map.isle.roomsSoon":"چھیتی آ رہیا اے","map.isle.comics":"18+ کامکس","map.lg.title":"نشان","map.lg.castello":"قلعہ: داخلہ","map.lg.luogo":"سائٹ دی اک تھاں","map.lg.regione":"اک علاقہ تے اوہدے کامکس","map.lg.strada":"راہ","map.lg.confine":"علاقیاں دی حد","map.lg.nebbia":"دھند: 18+ علاقہ","map.lg.scala":"لیگ","map.genreAdult":"18+ کامکس"});
+// v314: la mappa viva e le stanze RolePlay (Le Maschere)
+Object.assign(STR.it, {"map.p.corvi":"La Torre dei Corvi","map.d.corvi":"I tuoi messaggi: le chat con gli amici e i gruppi","map.p.ritratti":"I Ritratti","map.d.ritratti":"La Galleria dei Ritratti: il tuo profilo","map.p.tesoreria":"La Tesoreria","map.d.tesoreria":"Sostieni LUX COMICS","map.p.fontana":"La Fontana","map.d.fontana":"La Fontana delle Risposte: le domande frequenti","map.p.orologio":"L'Orologio","map.d.orologio":"La Torre dell'Orologio: lo stato del sito","map.p.leggi":"La Corte","map.d.leggi":"La Corte delle Leggi: le regole del sito, la privacy e l’accessibilità","map.laws.rules":"Regole del sito","map.laws.privacy":"Privacy","map.laws.access":"Accessibilità","map.profileLogin":"La Galleria dei Ritratti è il tuo profilo: accedi per entrare.","map.login":"Accedi","map.l.albero":"L'Albero Antico","map.l.cerchio":"Il Cerchio di Pietre","map.l.torremago":"La Torre del Mago","map.l.rovine":"Le Rovine","map.l.cascata":"La Cascata","map.l.gorgo":"Il Gorgo","map.l.relitto":"Il Relitto","map.l.isolavolante":"L'Isola Volante","map.l.sirene":"La Roccia delle Sirene","map.l.nido":"Il Nido del Drago","map.l.ossa":"Le Ossa del Colosso","map.l.porta":"La Porta delle Stelle","map.wakeHint":"Tocca la pergamena per svegliarla","map.wakeBtn":"Sveglia la mappa","map.spellOpen":"Per la luce della Stella del Mattino, rivelati.","map.spellClose":"Inchiostro, torna a dormire.","map.closeMap":"Chiudi la mappa","rp.pageTitle":"Le Maschere — Le stanze RolePlay","rp.title":"Le Maschere","rp.sub":"Le stanze RolePlay dell'Isola Proibita · 18+","rp.intro":"Scegli una stanza, entra con un personaggio e scrivete insieme una storia. Ogni stanza ha la sua atmosfera.","rp.roomsH":"Le stanze","rp.rulesH":"Le regole della casa","rp.rule1":"Solo persone adulte, con personaggi adulti.","rp.rule2":"Niente persone reali e niente dati personali, né tuoi né di altre persone.","rp.rule3":"Rispetto per chiunque: niente molestie, niente odio.","rp.rule4":"Chi non è registrato può restare 10 minuti, poi si registra per continuare.","rp.rule5":"Un messaggio che non va? Toccalo con ⋯ e segnalalo: chi amministra lo controlla.","rp.guestLobby":"Con un account resti quanto vuoi e ritrovi il tuo personaggio. Registrarsi è gratis.","rp.register":"Registrati","rp.login":"Accedi","rp.backMap":"Torna alla mappa","rp.loading":"Apro le stanze…","rp.noRooms":"Per ora non ci sono stanze aperte.","rp.notReady":"Le stanze stanno per aprire: riprova tra poco.","rp.retry":"Riprova","rp.present0":"Vuota, per ora","rp.present1":"1 persona dentro","rp.presentN":"{n} persone dentro","rp.onlyReg":"solo con un account","rp.closed":"chiusa","rp.enter":"Entra","rp.gateH":"Le Maschere sono per persone adulte","rp.gateP":"Per entrare conferma di avere almeno 18 anni, come per i fumetti 18+.","rp.gateBtn":"Ho almeno 18 anni","rp.charH":"Il tuo personaggio","rp.charName":"Nome del personaggio","rp.charNameHint":"Da 2 a 32 caratteri. Niente nomi di persone reali.","rp.charBio":"Chi è, in una riga (se vuoi)","rp.charColor":"Il colore del nome","rp.color":"Colore","rp.adult":"Ho almeno 18 anni e il mio personaggio è adulto","rp.guestNote":"Entri senza account: hai 10 minuti. Per restare quanto vuoi, registrati: è gratis.","rp.join":"Entra nella stanza","rp.cancel":"Annulla","rp.backRooms":"Torna alle stanze","rp.leave":"Esci","rp.people":"Chi c'è","rp.guest":"ospite","rp.keeper":"Custode","rp.kindH":"Come scrivi","rp.kind.say":"Parla","rp.kind.act":"Azione","rp.kind.ooc":"Fuori gioco","rp.ph.say":"Cosa dice {name}?","rp.ph.act":"Cosa fa {name}?","rp.ph.ooc":"Scrivi fuori dal gioco","rp.writeLabel":"Il tuo messaggio","rp.send":"Invia","rp.newMsgs":"Messaggi nuovi ↓","rp.timer":"Ospite · {t}","rp.timerAria":"Tempo che ti resta: {t}","rp.warn2":"Ti restano 2 minuti. Registrati per non perdere il tuo posto.","rp.timeUpH":"I tuoi 10 minuti sono finiti","rp.timeUpP":"Ti è piaciuto? Registrati (è gratis) o accedi, e torna nella stanza quando vuoi.","rp.keepChar":"Il personaggio {name} ti aspetta dopo l'accesso.","rp.welcomeBack":"Accesso fatto: rientra con il tuo personaggio.","rp.more":"Altro","rp.report":"Segnala","rp.reportH":"Segnala questo messaggio","rp.reason.minori":"Coinvolge minori","rp.reason.persone_reali":"Parla di persone reali","rp.reason.molestie":"Molestie","rp.reason.odio":"Odio o insulti","rp.reason.spam":"Spam o pubblicità","rp.reason.altro":"Altro","rp.reportNote":"Vuoi aggiungere qualcosa? (se vuoi)","rp.reportSend":"Invia la segnalazione","rp.reported":"Grazie: chi amministra la controllerà.","rp.hide":"Nascondi il messaggio","rp.unhide":"Fai tornare il messaggio","rp.ban":"Allontana","rp.banH":"Allontanare {name}?","rp.ban10":"Per 10 minuti","rp.banDay":"Per un giorno","rp.banEver":"Per sempre","rp.banHide":"Nascondi anche i suoi messaggi delle ultime 24 ore","rp.banReason":"Il motivo (lo vedi solo tu)","rp.done":"Fatto.","rp.close":"Chiudi","rp.modH":"Moderazione","rp.modReports":"Segnalazioni","rp.modBanned":"Allontanamenti","rp.modRooms":"Stanze","rp.modNone":"Nessuna segnalazione da guardare.","rp.modNoBan":"Nessun allontanamento in corso.","rp.reportsN":"{n} segnalazioni da guardare","rp.reportBy":"Segnalazione di {name}","rp.noteBy":"{name} scrive:","rp.closeReport":"Chiudi la segnalazione","rp.unban":"Togli l'allontanamento","rp.until":"fino a: {t}","rp.forever":"per sempre","rp.roomNew":"Nuova stanza","rp.roomEdit":"Cambia","rp.roomSave":"Salva","rp.roomName":"Nome della stanza","rp.roomDesc":"Descrizione","rp.roomTheme":"Disegno e colore","rp.roomOpen":"Aperta","rp.roomGuests":"Anche per chi non ha un account (10 minuti)","rp.roomClear":"Pulisci la stanza","rp.roomClearAsk":"Confermi? Tocca di nuovo: nascondo tutti i messaggi","rp.theme.taverna":"Taverna","rp.theme.ballo":"Sala da ballo","rp.theme.cripte":"Cripte","rp.theme.bosco":"Bosco","rp.theme.mare":"Mare","rp.theme.torre":"Torre","rp.sys.entra":"{name} entra nella stanza","rp.sys.esce":"{name} esce dalla stanza","rp.sys.allontanato":"Chi amministra ha allontanato {name}","rp.sys.pulita":"Chi amministra ha pulito la stanza","rp.room.taverna.n":"La Taverna delle Maschere","rp.room.taverna.d":"Gioco libero: siediti accanto al fuoco e racconta chi sei.","rp.room.ballo.n":"Il Ballo di Casa Morningstar","rp.room.ballo.d":"Intrighi di corte, segreti e danze nel palazzo reale.","rp.room.cripte.n":"Le Cripte dell'Eclissi","rp.room.cripte.d":"Dark fantasy: torce, ombre e patti con le creature della notte.","rp.e.generic":"Qualcosa non è andato: riprova.","rp.e.offline":"Senza rete: riprovo appena torna.","rp.e.notready":"Le stanze stanno per aprire: riprova tra poco.","rp.e.stanza":"Questa stanza non c'è più.","rp.e.chiusa":"Questa stanza adesso è chiusa.","rp.e.nome":"Il nome del personaggio deve avere da 2 a 32 caratteri, senza link.","rp.e.nome_riservato":"Questo nome è riservato a chi amministra il sito: scegline un altro.","rp.e.eta":"Nelle stanze 18+ ogni personaggio è adulto: non si può parlare di minori. Riscrivi il testo.","rp.e.minore":"Secondo la data di nascita del tuo profilo non hai ancora 18 anni: le Maschere non sono aperte per te.","rp.e.adulti":"Per entrare conferma di avere almeno 18 anni.","rp.e.solo_registrati":"In questa stanza si entra solo con un account.","rp.e.allontanato":"Per adesso non puoi entrare nelle stanze: chi amministra ha deciso un allontanamento.","rp.e.tempo_finito":"I tuoi 10 minuti sono finiti: registrati per continuare.","rp.e.troppi_ospiti":"Adesso entrano troppe persone senza account: registrati per entrare subito.","rp.e.entra":"Sei fuori dalla stanza: rientra dal salone.","rp.e.vuoto":"Scrivi qualcosa prima di inviare.","rp.e.lungo":"Il messaggio è troppo lungo (al massimo 1200 caratteri).","rp.e.piano":"Piano: aspetta un attimo prima del prossimo messaggio.","rp.e.doppio":"Hai appena scritto lo stesso messaggio.","rp.e.motivo":"Scegli un motivo.","rp.e.messaggio":"Questo messaggio non si può segnalare.","rp.e.tuo":"Non puoi segnalare un tuo messaggio.","rp.e.solo_admin":"Solo chi amministra può farlo.","rp.e.persona":"Questa persona non si può allontanare."});
+Object.assign(STR.en, {"map.p.corvi":"The Raven Tower","map.d.corvi":"Your messages: chats with friends and groups","map.p.ritratti":"The Portraits","map.d.ritratti":"The Portrait Gallery: your profile","map.p.tesoreria":"The Treasury","map.d.tesoreria":"Support LUX COMICS","map.p.fontana":"The Fountain","map.d.fontana":"The Fountain of Answers: frequently asked questions","map.p.orologio":"The Clock Tower","map.d.orologio":"The Clock Tower: how the site is doing right now","map.p.leggi":"The Court","map.d.leggi":"The Court of Laws: site rules, privacy and accessibility","map.laws.rules":"Site rules","map.laws.privacy":"Privacy","map.laws.access":"Accessibility","map.profileLogin":"The Portrait Gallery is your profile: sign in to go in.","map.login":"Sign in","map.l.albero":"The Ancient Tree","map.l.cerchio":"The Stone Circle","map.l.torremago":"The Wizard's Tower","map.l.rovine":"The Ruins","map.l.cascata":"The Waterfall","map.l.gorgo":"The Whirlpool","map.l.relitto":"The Wreck","map.l.isolavolante":"The Floating Isle","map.l.sirene":"The Mermaids' Rock","map.l.nido":"The Dragon's Lair","map.l.ossa":"The Colossus' Bones","map.l.porta":"The Star Gate","map.wakeHint":"Touch the parchment to wake it","map.wakeBtn":"Wake the map","map.spellOpen":"By the light of the Morning Star, reveal yourself.","map.spellClose":"Ink, go back to sleep.","map.closeMap":"Close the map","rp.pageTitle":"The Masks — RolePlay rooms","rp.title":"The Masks","rp.sub":"The RolePlay rooms of the Forbidden Isle · 18+","rp.intro":"Pick a room, step in as a character and write a story together. Every room has its own atmosphere.","rp.roomsH":"The rooms","rp.rulesH":"House rules","rp.rule1":"Adults only, playing adult characters.","rp.rule2":"No real people and no personal details, yours or anyone else's.","rp.rule3":"Respect for everyone: no harassment, no hate.","rp.rule4":"Without an account you can stay 10 minutes, then sign up to carry on.","rp.rule5":"A message that crosses the line? Tap ⋯ and report it: the site's admin will check it.","rp.guestLobby":"With an account you can stay as long as you like and keep your character. Signing up is free.","rp.register":"Sign up","rp.login":"Sign in","rp.backMap":"Back to the map","rp.loading":"Opening the rooms…","rp.noRooms":"No rooms are open right now.","rp.notReady":"The rooms are about to open: try again shortly.","rp.retry":"Try again","rp.present0":"Empty for now","rp.present1":"1 person inside","rp.presentN":"{n} people inside","rp.onlyReg":"account needed","rp.closed":"closed","rp.enter":"Enter","rp.gateH":"The Masks are for adults","rp.gateP":"To go in, confirm you are at least 18, just like for 18+ comics.","rp.gateBtn":"I am 18 or older","rp.charH":"Your character","rp.charName":"Character name","rp.charNameHint":"2 to 32 characters. No names of real people.","rp.charBio":"Who they are, in one line (optional)","rp.charColor":"Name colour","rp.color":"Colour","rp.adult":"I am at least 18 and my character is an adult","rp.guestNote":"You're entering without an account: you have 10 minutes. To stay as long as you like, sign up: it's free.","rp.join":"Enter the room","rp.cancel":"Cancel","rp.backRooms":"Back to the rooms","rp.leave":"Leave","rp.people":"Who's here","rp.guest":"guest","rp.keeper":"Keeper","rp.kindH":"How you write","rp.kind.say":"Speak","rp.kind.act":"Action","rp.kind.ooc":"Out of character","rp.ph.say":"What does {name} say?","rp.ph.act":"What does {name} do?","rp.ph.ooc":"Write out of character","rp.writeLabel":"Your message","rp.send":"Send","rp.newMsgs":"New messages ↓","rp.timer":"Guest · {t}","rp.timerAria":"Time left: {t}","rp.warn2":"2 minutes left. Sign up so you don't lose your place.","rp.timeUpH":"Your 10 minutes are up","rp.timeUpP":"Enjoyed it? Sign up (it's free) or sign in, and come back to the room whenever you like.","rp.keepChar":"Your character {name} will be waiting after you sign in.","rp.welcomeBack":"You're signed in: step back in with your character.","rp.more":"More","rp.report":"Report","rp.reportH":"Report this message","rp.reason.minori":"Involves minors","rp.reason.persone_reali":"Is about real people","rp.reason.molestie":"Harassment","rp.reason.odio":"Hate or insults","rp.reason.spam":"Spam or advertising","rp.reason.altro":"Something else","rp.reportNote":"Anything to add? (optional)","rp.reportSend":"Send the report","rp.reported":"Thank you: the site's admin will check it.","rp.hide":"Hide the message","rp.unhide":"Bring the message back","rp.ban":"Remove","rp.banH":"Remove {name}?","rp.ban10":"For 10 minutes","rp.banDay":"For a day","rp.banEver":"For good","rp.banHide":"Also hide their messages from the last 24 hours","rp.banReason":"Reason (only you can see it)","rp.done":"Done.","rp.close":"Close","rp.modH":"Moderation","rp.modReports":"Reports","rp.modBanned":"Removals","rp.modRooms":"Rooms","rp.modNone":"No reports to look at.","rp.modNoBan":"No one is removed right now.","rp.reportsN":"{n} reports to look at","rp.reportBy":"Reported by {name}","rp.noteBy":"{name} writes:","rp.closeReport":"Close the report","rp.unban":"Lift the removal","rp.until":"until {t}","rp.forever":"for good","rp.roomNew":"New room","rp.roomEdit":"Edit","rp.roomSave":"Save","rp.roomName":"Room name","rp.roomDesc":"Description","rp.roomTheme":"Picture and colour","rp.roomOpen":"Open","rp.roomGuests":"Also for people without an account (10 minutes)","rp.roomClear":"Clear the room","rp.roomClearAsk":"Sure? Tap again to hide every message","rp.theme.taverna":"Tavern","rp.theme.ballo":"Ballroom","rp.theme.cripte":"Crypts","rp.theme.bosco":"Forest","rp.theme.mare":"Sea","rp.theme.torre":"Tower","rp.sys.entra":"{name} enters the room","rp.sys.esce":"{name} leaves the room","rp.sys.allontanato":"The admin removed {name}","rp.sys.pulita":"The admin cleared the room","rp.room.taverna.n":"The Tavern of Masks","rp.room.taverna.d":"Free play: sit by the fire and tell everyone who you are.","rp.room.ballo.n":"The Morningstar Ball","rp.room.ballo.d":"Court intrigue, secrets and dancing in the royal palace.","rp.room.cripte.n":"The Crypts of the Eclipse","rp.room.cripte.d":"Dark fantasy: torches, shadows and pacts with creatures of the night.","rp.e.generic":"Something went wrong: try again.","rp.e.offline":"No connection: I'll retry as soon as it's back.","rp.e.notready":"The rooms are about to open: try again shortly.","rp.e.stanza":"This room no longer exists.","rp.e.chiusa":"This room is closed right now.","rp.e.nome":"The character name needs 2 to 32 characters, with no links.","rp.e.nome_riservato":"That name is reserved for the site's admin: pick another one.","rp.e.eta":"In 18+ rooms every character is an adult: minors can't be mentioned. Please rewrite it.","rp.e.minore":"According to the birth date on your profile you are not 18 yet: the Masks are not open to you.","rp.e.adulti":"To go in, confirm that you are at least 18.","rp.e.solo_registrati":"You need an account to enter this room.","rp.e.allontanato":"You can't enter the rooms for now: the admin has removed you for a while.","rp.e.tempo_finito":"Your 10 minutes are up: sign up to carry on.","rp.e.troppi_ospiti":"Too many people without an account are coming in right now: sign up to get in straight away.","rp.e.entra":"You're outside the room: go back in from the hall.","rp.e.vuoto":"Write something before sending.","rp.e.lungo":"The message is too long (1200 characters at most).","rp.e.piano":"Slow down: wait a moment before the next message.","rp.e.doppio":"You just sent that same message.","rp.e.motivo":"Pick a reason.","rp.e.messaggio":"This message can't be reported.","rp.e.tuo":"You can't report your own message.","rp.e.solo_admin":"Only the site's admin can do that.","rp.e.persona":"This person can't be removed."});
+Object.assign(STR.es, {"map.p.corvi":"La Torre de los Cuervos","map.d.corvi":"Tus mensajes: los chats con amistades y grupos","map.p.ritratti":"Los Retratos","map.d.ritratti":"La Galería de los Retratos: tu perfil","map.p.tesoreria":"La Tesorería","map.d.tesoreria":"Apoya a LUX COMICS","map.p.fontana":"La Fuente","map.d.fontana":"La Fuente de las Respuestas: las preguntas frecuentes","map.p.orologio":"El Reloj","map.d.orologio":"La Torre del Reloj: el estado del sitio","map.p.leggi":"La Corte","map.d.leggi":"La Corte de las Leyes: las normas del sitio, la privacidad y la accesibilidad","map.laws.rules":"Normas del sitio","map.laws.privacy":"Privacidad","map.laws.access":"Accesibilidad","map.profileLogin":"La Galería de los Retratos es tu perfil: inicia sesión para entrar.","map.login":"Iniciar sesión","map.l.albero":"El Árbol Antiguo","map.l.cerchio":"El Círculo de Piedras","map.l.torremago":"La Torre del Mago","map.l.rovine":"Las Ruinas","map.l.cascata":"La Cascada","map.l.gorgo":"El Remolino","map.l.relitto":"El Naufragio","map.l.isolavolante":"La Isla Flotante","map.l.sirene":"La Roca de las Sirenas","map.l.nido":"El Nido del Dragón","map.l.ossa":"Los Huesos del Coloso","map.l.porta":"La Puerta de las Estrellas","map.wakeHint":"Toca el pergamino para despertarlo","map.wakeBtn":"Despierta el mapa","map.spellOpen":"Por la luz de la Estrella de la Mañana, revélate.","map.spellClose":"Tinta, vuelve a dormir.","map.closeMap":"Cerrar el mapa","rp.pageTitle":"Las Máscaras — Salas de RolePlay","rp.title":"Las Máscaras","rp.sub":"Las salas de RolePlay de la Isla Prohibida · 18+","rp.intro":"Elige una sala, entra con un personaje y escribid juntos una historia. Cada sala tiene su propio ambiente.","rp.roomsH":"Las salas","rp.rulesH":"Las normas de la casa","rp.rule1":"Solo personas adultas, con personajes adultos.","rp.rule2":"Nada de personas reales ni de datos personales, ni tuyos ni de otras personas.","rp.rule3":"Respeto para todo el mundo: nada de acoso, nada de odio.","rp.rule4":"Sin cuenta puedes quedarte 10 minutos; después, regístrate para seguir.","rp.rule5":"¿Un mensaje fuera de lugar? Toca ⋯ y denúncialo: la administración lo revisará.","rp.guestLobby":"Con una cuenta te quedas lo que quieras y conservas tu personaje. Registrarse es gratis.","rp.register":"Regístrate","rp.login":"Iniciar sesión","rp.backMap":"Volver al mapa","rp.loading":"Abriendo las salas…","rp.noRooms":"Ahora mismo no hay salas abiertas.","rp.notReady":"Las salas están a punto de abrir: inténtalo dentro de un rato.","rp.retry":"Reintentar","rp.present0":"Vacía, por ahora","rp.present1":"1 persona dentro","rp.presentN":"{n} personas dentro","rp.onlyReg":"solo con cuenta","rp.closed":"cerrada","rp.enter":"Entrar","rp.gateH":"Las Máscaras son para personas adultas","rp.gateP":"Para entrar, confirma que tienes al menos 18 años, como para los cómics 18+.","rp.gateBtn":"Tengo 18 años o más","rp.charH":"Tu personaje","rp.charName":"Nombre del personaje","rp.charNameHint":"De 2 a 32 caracteres. Nada de nombres de personas reales.","rp.charBio":"Quién es, en una línea (opcional)","rp.charColor":"El color del nombre","rp.color":"Color","rp.adult":"Tengo al menos 18 años y mi personaje es adulto","rp.guestNote":"Entras sin cuenta: tienes 10 minutos. Para quedarte lo que quieras, regístrate: es gratis.","rp.join":"Entrar en la sala","rp.cancel":"Cancelar","rp.backRooms":"Volver a las salas","rp.leave":"Salir","rp.people":"Quién está","rp.guest":"invitado","rp.keeper":"Custodia","rp.kindH":"Cómo escribes","rp.kind.say":"Hablar","rp.kind.act":"Acción","rp.kind.ooc":"Fuera de juego","rp.ph.say":"¿Qué dice {name}?","rp.ph.act":"¿Qué hace {name}?","rp.ph.ooc":"Escribe fuera del juego","rp.writeLabel":"Tu mensaje","rp.send":"Enviar","rp.newMsgs":"Mensajes nuevos ↓","rp.timer":"Invitado · {t}","rp.timerAria":"Tiempo que te queda: {t}","rp.warn2":"Te quedan 2 minutos. Regístrate para no perder tu sitio.","rp.timeUpH":"Tus 10 minutos han terminado","rp.timeUpP":"¿Te ha gustado? Regístrate (es gratis) o inicia sesión y vuelve a la sala cuando quieras.","rp.keepChar":"Tu personaje {name} te espera después de iniciar sesión.","rp.welcomeBack":"Sesión iniciada: vuelve a entrar con tu personaje.","rp.more":"Más","rp.report":"Denunciar","rp.reportH":"Denunciar este mensaje","rp.reason.minori":"Implica a menores","rp.reason.persone_reali":"Habla de personas reales","rp.reason.molestie":"Acoso","rp.reason.odio":"Odio o insultos","rp.reason.spam":"Spam o publicidad","rp.reason.altro":"Otro motivo","rp.reportNote":"¿Quieres añadir algo? (opcional)","rp.reportSend":"Enviar la denuncia","rp.reported":"Gracias: la administración la revisará.","rp.hide":"Ocultar el mensaje","rp.unhide":"Recuperar el mensaje","rp.ban":"Expulsar","rp.banH":"¿Expulsar a {name}?","rp.ban10":"Durante 10 minutos","rp.banDay":"Durante un día","rp.banEver":"Para siempre","rp.banHide":"Ocultar también sus mensajes de las últimas 24 horas","rp.banReason":"El motivo (solo lo ves tú)","rp.done":"Hecho.","rp.close":"Cerrar","rp.modH":"Moderación","rp.modReports":"Denuncias","rp.modBanned":"Expulsiones","rp.modRooms":"Salas","rp.modNone":"No hay denuncias que revisar.","rp.modNoBan":"No hay ninguna expulsión en curso.","rp.reportsN":"{n} denuncias que revisar","rp.reportBy":"Denuncia de {name}","rp.noteBy":"{name} escribe:","rp.closeReport":"Cerrar la denuncia","rp.unban":"Quitar la expulsión","rp.until":"hasta: {t}","rp.forever":"para siempre","rp.roomNew":"Nueva sala","rp.roomEdit":"Cambiar","rp.roomSave":"Guardar","rp.roomName":"Nombre de la sala","rp.roomDesc":"Descripción","rp.roomTheme":"Dibujo y color","rp.roomOpen":"Abierta","rp.roomGuests":"También para quien no tiene cuenta (10 minutos)","rp.roomClear":"Limpiar la sala","rp.roomClearAsk":"¿Seguro? Toca otra vez: oculto todos los mensajes","rp.theme.taverna":"Taberna","rp.theme.ballo":"Salón de baile","rp.theme.cripte":"Criptas","rp.theme.bosco":"Bosque","rp.theme.mare":"Mar","rp.theme.torre":"Torre","rp.sys.entra":"{name} entra en la sala","rp.sys.esce":"{name} sale de la sala","rp.sys.allontanato":"La administración ha expulsado a {name}","rp.sys.pulita":"La administración ha limpiado la sala","rp.room.taverna.n":"La Taberna de las Máscaras","rp.room.taverna.d":"Juego libre: siéntate junto al fuego y cuenta quién eres.","rp.room.ballo.n":"El Baile de la Casa Morningstar","rp.room.ballo.d":"Intrigas de corte, secretos y bailes en el palacio real.","rp.room.cripte.n":"Las Criptas del Eclipse","rp.room.cripte.d":"Dark fantasy: antorchas, sombras y pactos con las criaturas de la noche.","rp.e.generic":"Algo ha fallado: inténtalo de nuevo.","rp.e.offline":"Sin conexión: lo intento de nuevo en cuanto vuelva.","rp.e.notready":"Las salas están a punto de abrir: inténtalo dentro de un rato.","rp.e.stanza":"Esta sala ya no existe.","rp.e.chiusa":"Esta sala está cerrada ahora mismo.","rp.e.nome":"El nombre del personaje debe tener de 2 a 32 caracteres, sin enlaces.","rp.e.nome_riservato":"Ese nombre está reservado para la administración del sitio: elige otro.","rp.e.eta":"En las salas 18+ todos los personajes son adultos: no se puede hablar de menores. Reescribe el texto.","rp.e.minore":"Según la fecha de nacimiento de tu perfil aún no tienes 18 años: las Máscaras no están abiertas para ti.","rp.e.adulti":"Para entrar, confirma que tienes al menos 18 años.","rp.e.solo_registrati":"En esta sala solo se entra con una cuenta.","rp.e.allontanato":"Por ahora no puedes entrar en las salas: la administración ha decidido una expulsión temporal.","rp.e.tempo_finito":"Tus 10 minutos han terminado: regístrate para seguir.","rp.e.troppi_ospiti":"Ahora entran demasiadas personas sin cuenta: regístrate para entrar enseguida.","rp.e.entra":"Estás fuera de la sala: vuelve a entrar desde el salón.","rp.e.vuoto":"Escribe algo antes de enviar.","rp.e.lungo":"El mensaje es demasiado largo (1200 caracteres como máximo).","rp.e.piano":"Despacio: espera un momento antes del próximo mensaje.","rp.e.doppio":"Acabas de escribir ese mismo mensaje.","rp.e.motivo":"Elige un motivo.","rp.e.messaggio":"Este mensaje no se puede denunciar.","rp.e.tuo":"No puedes denunciar un mensaje tuyo.","rp.e.solo_admin":"Solo la administración puede hacerlo.","rp.e.persona":"No se puede expulsar a esta persona."});
+Object.assign(STR.fr, {"map.p.corvi":"La Tour des Corbeaux","map.d.corvi":"Tes messages : les discussions avec tes amis et tes groupes","map.p.ritratti":"Les Portraits","map.d.ritratti":"La Galerie des Portraits : ton profil","map.p.tesoreria":"La Trésorerie","map.d.tesoreria":"Soutenir LUX COMICS","map.p.fontana":"La Fontaine","map.d.fontana":"La Fontaine des Réponses : les questions fréquentes","map.p.orologio":"L’Horloge","map.d.orologio":"La Tour de l’Horloge : l’état du site","map.p.leggi":"La Cour","map.d.leggi":"La Cour des Lois : les règles du site, la confidentialité et l’accessibilité","map.laws.rules":"Règles du site","map.laws.privacy":"Confidentialité","map.laws.access":"Accessibilité","map.profileLogin":"La Galerie des Portraits est ton profil : connecte-toi pour entrer.","map.login":"Se connecter","map.l.albero":"L’Arbre Ancien","map.l.cerchio":"Le Cercle de Pierres","map.l.torremago":"La Tour du Mage","map.l.rovine":"Les Ruines","map.l.cascata":"La Cascade","map.l.gorgo":"Le Tourbillon","map.l.relitto":"L’Épave","map.l.isolavolante":"L’Île Volante","map.l.sirene":"Le Rocher des Sirènes","map.l.nido":"Le Repaire du Dragon","map.l.ossa":"Les Os du Colosse","map.l.porta":"La Porte des Étoiles","map.wakeHint":"Touche le parchemin pour le réveiller","map.wakeBtn":"Réveiller la carte","map.spellOpen":"Par la lumière de l’Étoile du Matin, révèle-toi.","map.spellClose":"Encre, rendors-toi.","map.closeMap":"Fermer la carte","rp.pageTitle":"Les Masques — Les salons de RolePlay","rp.title":"Les Masques","rp.sub":"Les salons de RolePlay de l’Île Interdite · 18+","rp.intro":"Choisis un salon, entre avec un personnage et écrivez ensemble une histoire. Chaque salon a son ambiance.","rp.roomsH":"Les salons","rp.rulesH":"Les règles de la maison","rp.rule1":"Seulement des personnes adultes, avec des personnages adultes.","rp.rule2":"Pas de personnes réelles ni de données personnelles, ni les tiennes ni celles des autres.","rp.rule3":"Respect pour chacun et chacune : pas de harcèlement, pas de haine.","rp.rule4":"Sans compte, tu peux rester 10 minutes ; ensuite, inscris-toi pour continuer.","rp.rule5":"Un message déplacé ? Touche ⋯ et signale-le : l’administration le vérifiera.","rp.guestLobby":"Avec un compte, tu restes autant que tu veux et tu retrouves ton personnage. L’inscription est gratuite.","rp.register":"S’inscrire","rp.login":"Se connecter","rp.backMap":"Retour à la carte","rp.loading":"J’ouvre les salons…","rp.noRooms":"Aucun salon n’est ouvert pour l’instant.","rp.notReady":"Les salons vont bientôt ouvrir : réessaie dans un moment.","rp.retry":"Réessayer","rp.present0":"Vide, pour l’instant","rp.present1":"1 personne à l’intérieur","rp.presentN":"{n} personnes à l’intérieur","rp.onlyReg":"avec un compte seulement","rp.closed":"fermé","rp.enter":"Entrer","rp.gateH":"Les Masques sont réservés aux adultes","rp.gateP":"Pour entrer, confirme que tu as au moins 18 ans, comme pour les BD 18+.","rp.gateBtn":"J’ai 18 ans ou plus","rp.charH":"Ton personnage","rp.charName":"Nom du personnage","rp.charNameHint":"De 2 à 32 caractères. Pas de noms de personnes réelles.","rp.charBio":"Qui est-ce, en une ligne (facultatif)","rp.charColor":"La couleur du nom","rp.color":"Couleur","rp.adult":"J’ai au moins 18 ans et mon personnage est adulte","rp.guestNote":"Tu entres sans compte : tu as 10 minutes. Pour rester autant que tu veux, inscris-toi : c’est gratuit.","rp.join":"Entrer dans le salon","rp.cancel":"Annuler","rp.backRooms":"Retour aux salons","rp.leave":"Sortir","rp.people":"Qui est là","rp.guest":"invité","rp.keeper":"Gardien","rp.kindH":"Comment tu écris","rp.kind.say":"Parler","rp.kind.act":"Action","rp.kind.ooc":"Hors jeu","rp.ph.say":"Que dit {name} ?","rp.ph.act":"Que fait {name} ?","rp.ph.ooc":"Écris hors du jeu","rp.writeLabel":"Ton message","rp.send":"Envoyer","rp.newMsgs":"Nouveaux messages ↓","rp.timer":"Invité · {t}","rp.timerAria":"Temps qu’il te reste : {t}","rp.warn2":"Il te reste 2 minutes. Inscris-toi pour ne pas perdre ta place.","rp.timeUpH":"Tes 10 minutes sont terminées","rp.timeUpP":"Ça t’a plu ? Inscris-toi (c’est gratuit) ou connecte-toi, et reviens dans le salon quand tu veux.","rp.keepChar":"Ton personnage {name} t’attend après la connexion.","rp.welcomeBack":"Connexion faite : rentre avec ton personnage.","rp.more":"Plus","rp.report":"Signaler","rp.reportH":"Signaler ce message","rp.reason.minori":"Implique des mineurs","rp.reason.persone_reali":"Parle de personnes réelles","rp.reason.molestie":"Harcèlement","rp.reason.odio":"Haine ou insultes","rp.reason.spam":"Spam ou publicité","rp.reason.altro":"Autre chose","rp.reportNote":"Tu veux ajouter quelque chose ? (facultatif)","rp.reportSend":"Envoyer le signalement","rp.reported":"Merci : l’administration le vérifiera.","rp.hide":"Masquer le message","rp.unhide":"Rétablir le message","rp.ban":"Exclure","rp.banH":"Exclure {name} ?","rp.ban10":"Pendant 10 minutes","rp.banDay":"Pendant un jour","rp.banEver":"Pour toujours","rp.banHide":"Masquer aussi ses messages des dernières 24 heures","rp.banReason":"La raison (toi seul·e la vois)","rp.done":"C’est fait.","rp.close":"Fermer","rp.modH":"Modération","rp.modReports":"Signalements","rp.modBanned":"Exclusions","rp.modRooms":"Salons","rp.modNone":"Aucun signalement à examiner.","rp.modNoBan":"Aucune exclusion en cours.","rp.reportsN":"{n} signalements à examiner","rp.reportBy":"Signalement de {name}","rp.noteBy":"{name} écrit :","rp.closeReport":"Clore le signalement","rp.unban":"Lever l’exclusion","rp.until":"jusqu’au : {t}","rp.forever":"pour toujours","rp.roomNew":"Nouveau salon","rp.roomEdit":"Modifier","rp.roomSave":"Enregistrer","rp.roomName":"Nom du salon","rp.roomDesc":"Description","rp.roomTheme":"Dessin et couleur","rp.roomOpen":"Ouvert","rp.roomGuests":"Aussi pour qui n’a pas de compte (10 minutes)","rp.roomClear":"Vider le salon","rp.roomClearAsk":"Tu confirmes ? Touche encore : je masque tous les messages","rp.theme.taverna":"Taverne","rp.theme.ballo":"Salle de bal","rp.theme.cripte":"Cryptes","rp.theme.bosco":"Forêt","rp.theme.mare":"Mer","rp.theme.torre":"Tour","rp.sys.entra":"{name} entre dans le salon","rp.sys.esce":"{name} quitte le salon","rp.sys.allontanato":"L’administration a exclu {name}","rp.sys.pulita":"L’administration a vidé le salon","rp.room.taverna.n":"La Taverne des Masques","rp.room.taverna.d":"Jeu libre : assieds-toi près du feu et raconte qui tu es.","rp.room.ballo.n":"Le Bal de la Maison Morningstar","rp.room.ballo.d":"Intrigues de cour, secrets et danses au palais royal.","rp.room.cripte.n":"Les Cryptes de l’Éclipse","rp.room.cripte.d":"Dark fantasy : torches, ombres et pactes avec les créatures de la nuit.","rp.e.generic":"Quelque chose n’a pas marché : réessaie.","rp.e.offline":"Pas de réseau : je réessaie dès qu’il revient.","rp.e.notready":"Les salons vont bientôt ouvrir : réessaie dans un moment.","rp.e.stanza":"Ce salon n’existe plus.","rp.e.chiusa":"Ce salon est fermé pour l’instant.","rp.e.nome":"Le nom du personnage doit avoir de 2 à 32 caractères, sans lien.","rp.e.nome_riservato":"Ce nom est réservé à l’administration du site : choisis-en un autre.","rp.e.eta":"Dans les salons 18+, chaque personnage est adulte : on ne peut pas parler de mineurs. Réécris le texte.","rp.e.minore":"D’après la date de naissance de ton profil, tu n’as pas encore 18 ans : les Masques ne te sont pas ouverts.","rp.e.adulti":"Pour entrer, confirme que tu as au moins 18 ans.","rp.e.solo_registrati":"Dans ce salon, on n’entre qu’avec un compte.","rp.e.allontanato":"Tu ne peux pas entrer dans les salons pour l’instant : l’administration a décidé une exclusion.","rp.e.tempo_finito":"Tes 10 minutes sont terminées : inscris-toi pour continuer.","rp.e.troppi_ospiti":"Trop de personnes sans compte entrent en ce moment : inscris-toi pour entrer tout de suite.","rp.e.entra":"Tu es hors du salon : rentre depuis le hall.","rp.e.vuoto":"Écris quelque chose avant d’envoyer.","rp.e.lungo":"Le message est trop long (1200 caractères au maximum).","rp.e.piano":"Doucement : attends un instant avant le prochain message.","rp.e.doppio":"Tu viens d’écrire le même message.","rp.e.motivo":"Choisis une raison.","rp.e.messaggio":"Ce message ne peut pas être signalé.","rp.e.tuo":"Tu ne peux pas signaler ton propre message.","rp.e.solo_admin":"Seule l’administration peut le faire.","rp.e.persona":"Cette personne ne peut pas être exclue."});
+Object.assign(STR.de, {"map.p.corvi":"Der Rabenturm","map.d.corvi":"Deine Nachrichten: Chats mit Freundinnen, Freunden und Gruppen","map.p.ritratti":"Die Porträts","map.d.ritratti":"Die Porträtgalerie: dein Profil","map.p.tesoreria":"Die Schatzkammer","map.d.tesoreria":"LUX COMICS unterstützen","map.p.fontana":"Der Brunnen","map.d.fontana":"Der Brunnen der Antworten: häufige Fragen","map.p.orologio":"Der Uhrturm","map.d.orologio":"Der Uhrturm: so geht es der Website gerade","map.p.leggi":"Der Hof","map.d.leggi":"Der Hof der Gesetze: Regeln der Website, Datenschutz und Barrierefreiheit","map.laws.rules":"Regeln der Website","map.laws.privacy":"Datenschutz","map.laws.access":"Barrierefreiheit","map.profileLogin":"Die Porträtgalerie ist dein Profil: melde dich an, um hineinzugehen.","map.login":"Anmelden","map.l.albero":"Der Uralte Baum","map.l.cerchio":"Der Steinkreis","map.l.torremago":"Der Turm des Magiers","map.l.rovine":"Die Ruinen","map.l.cascata":"Der Wasserfall","map.l.gorgo":"Der Strudel","map.l.relitto":"Das Wrack","map.l.isolavolante":"Die Schwebende Insel","map.l.sirene":"Der Sirenenfelsen","map.l.nido":"Der Drachenhort","map.l.ossa":"Die Gebeine des Kolosses","map.l.porta":"Das Sternentor","map.wakeHint":"Berühre das Pergament, um es zu wecken","map.wakeBtn":"Die Karte wecken","map.spellOpen":"Beim Licht des Morgensterns, zeige dich.","map.spellClose":"Tinte, schlaf wieder ein.","map.closeMap":"Karte schließen","rp.pageTitle":"Die Masken — RolePlay-Räume","rp.title":"Die Masken","rp.sub":"Die RolePlay-Räume der Verbotenen Insel · 18+","rp.intro":"Wähle einen Raum, tritt mit einer Figur ein und schreibt gemeinsam eine Geschichte. Jeder Raum hat seine eigene Stimmung.","rp.roomsH":"Die Räume","rp.rulesH":"Die Hausregeln","rp.rule1":"Nur Erwachsene, mit erwachsenen Figuren.","rp.rule2":"Keine realen Personen und keine persönlichen Daten, weder deine noch die anderer.","rp.rule3":"Respekt für alle: keine Belästigung, kein Hass.","rp.rule4":"Ohne Konto kannst du 10 Minuten bleiben; danach registrierst du dich, um weiterzumachen.","rp.rule5":"Eine Nachricht, die zu weit geht? Tippe auf ⋯ und melde sie: die Verwaltung prüft sie.","rp.guestLobby":"Mit einem Konto bleibst du, so lange du willst, und behältst deine Figur. Die Registrierung ist kostenlos.","rp.register":"Registrieren","rp.login":"Anmelden","rp.backMap":"Zurück zur Karte","rp.loading":"Ich öffne die Räume…","rp.noRooms":"Gerade ist kein Raum geöffnet.","rp.notReady":"Die Räume öffnen gleich: versuch es bald noch einmal.","rp.retry":"Erneut versuchen","rp.present0":"Noch leer","rp.present1":"1 Person drinnen","rp.presentN":"{n} Personen drinnen","rp.onlyReg":"nur mit Konto","rp.closed":"geschlossen","rp.enter":"Eintreten","rp.gateH":"Die Masken sind für Erwachsene","rp.gateP":"Bestätige zum Eintreten, dass du mindestens 18 bist, wie bei den 18+-Comics.","rp.gateBtn":"Ich bin 18 oder älter","rp.charH":"Deine Figur","rp.charName":"Name der Figur","rp.charNameHint":"2 bis 32 Zeichen. Keine Namen realer Personen.","rp.charBio":"Wer sie ist, in einer Zeile (freiwillig)","rp.charColor":"Farbe des Namens","rp.color":"Farbe","rp.adult":"Ich bin mindestens 18 und meine Figur ist erwachsen","rp.guestNote":"Du trittst ohne Konto ein: du hast 10 Minuten. Um zu bleiben, so lange du willst, registriere dich: es ist kostenlos.","rp.join":"Den Raum betreten","rp.cancel":"Abbrechen","rp.backRooms":"Zurück zu den Räumen","rp.leave":"Verlassen","rp.people":"Wer da ist","rp.guest":"Gast","rp.keeper":"Hüter","rp.kindH":"Wie du schreibst","rp.kind.say":"Sprechen","rp.kind.act":"Handlung","rp.kind.ooc":"Außerhalb des Spiels","rp.ph.say":"Was sagt {name}?","rp.ph.act":"Was tut {name}?","rp.ph.ooc":"Schreib außerhalb des Spiels","rp.writeLabel":"Deine Nachricht","rp.send":"Senden","rp.newMsgs":"Neue Nachrichten ↓","rp.timer":"Gast · {t}","rp.timerAria":"Verbleibende Zeit: {t}","rp.warn2":"Noch 2 Minuten. Registriere dich, damit du deinen Platz behältst.","rp.timeUpH":"Deine 10 Minuten sind vorbei","rp.timeUpP":"Hat es dir gefallen? Registriere dich (kostenlos) oder melde dich an und komm in den Raum zurück, wann du willst.","rp.keepChar":"Deine Figur {name} wartet nach der Anmeldung auf dich.","rp.welcomeBack":"Angemeldet: tritt mit deiner Figur wieder ein.","rp.more":"Mehr","rp.report":"Melden","rp.reportH":"Diese Nachricht melden","rp.reason.minori":"Betrifft Minderjährige","rp.reason.persone_reali":"Handelt von realen Personen","rp.reason.molestie":"Belästigung","rp.reason.odio":"Hass oder Beleidigungen","rp.reason.spam":"Spam oder Werbung","rp.reason.altro":"Etwas anderes","rp.reportNote":"Möchtest du etwas hinzufügen? (freiwillig)","rp.reportSend":"Meldung senden","rp.reported":"Danke: die Verwaltung prüft sie.","rp.hide":"Nachricht ausblenden","rp.unhide":"Nachricht wiederherstellen","rp.ban":"Ausschließen","rp.banH":"{name} ausschließen?","rp.ban10":"Für 10 Minuten","rp.banDay":"Für einen Tag","rp.banEver":"Für immer","rp.banHide":"Auch die Nachrichten der letzten 24 Stunden ausblenden","rp.banReason":"Der Grund (nur du siehst ihn)","rp.done":"Erledigt.","rp.close":"Schließen","rp.modH":"Moderation","rp.modReports":"Meldungen","rp.modBanned":"Ausschlüsse","rp.modRooms":"Räume","rp.modNone":"Keine Meldungen zu prüfen.","rp.modNoBan":"Gerade gibt es keinen Ausschluss.","rp.reportsN":"{n} Meldungen zu prüfen","rp.reportBy":"Gemeldet von {name}","rp.noteBy":"{name} schreibt:","rp.closeReport":"Meldung schließen","rp.unban":"Ausschluss aufheben","rp.until":"bis: {t}","rp.forever":"für immer","rp.roomNew":"Neuer Raum","rp.roomEdit":"Ändern","rp.roomSave":"Speichern","rp.roomName":"Name des Raums","rp.roomDesc":"Beschreibung","rp.roomTheme":"Bild und Farbe","rp.roomOpen":"Geöffnet","rp.roomGuests":"Auch für alle ohne Konto (10 Minuten)","rp.roomClear":"Raum leeren","rp.roomClearAsk":"Sicher? Tippe noch einmal: ich blende alle Nachrichten aus","rp.theme.taverna":"Taverne","rp.theme.ballo":"Ballsaal","rp.theme.cripte":"Krypten","rp.theme.bosco":"Wald","rp.theme.mare":"Meer","rp.theme.torre":"Turm","rp.sys.entra":"{name} betritt den Raum","rp.sys.esce":"{name} verlässt den Raum","rp.sys.allontanato":"Die Verwaltung hat {name} ausgeschlossen","rp.sys.pulita":"Die Verwaltung hat den Raum geleert","rp.room.taverna.n":"Die Taverne der Masken","rp.room.taverna.d":"Freies Spiel: setz dich ans Feuer und erzähl, wer du bist.","rp.room.ballo.n":"Der Ball des Hauses Morningstar","rp.room.ballo.d":"Hofintrigen, Geheimnisse und Tänze im königlichen Palast.","rp.room.cripte.n":"Die Krypten der Finsternis","rp.room.cripte.d":"Dark Fantasy: Fackeln, Schatten und Pakte mit den Geschöpfen der Nacht.","rp.e.generic":"Etwas ist schiefgegangen: versuch es noch einmal.","rp.e.offline":"Keine Verbindung: ich versuche es wieder, sobald sie zurück ist.","rp.e.notready":"Die Räume öffnen gleich: versuch es bald noch einmal.","rp.e.stanza":"Diesen Raum gibt es nicht mehr.","rp.e.chiusa":"Dieser Raum ist gerade geschlossen.","rp.e.nome":"Der Name der Figur braucht 2 bis 32 Zeichen, ohne Links.","rp.e.nome_riservato":"Dieser Name ist der Verwaltung der Website vorbehalten: wähle einen anderen.","rp.e.eta":"In den 18+-Räumen ist jede Figur erwachsen: Minderjährige dürfen nicht vorkommen. Schreib den Text um.","rp.e.minore":"Laut dem Geburtsdatum in deinem Profil bist du noch nicht 18: die Masken sind für dich nicht geöffnet.","rp.e.adulti":"Bestätige zum Eintreten, dass du mindestens 18 bist.","rp.e.solo_registrati":"Diesen Raum betritt man nur mit einem Konto.","rp.e.allontanato":"Du kannst die Räume gerade nicht betreten: die Verwaltung hat dich vorübergehend ausgeschlossen.","rp.e.tempo_finito":"Deine 10 Minuten sind vorbei: registriere dich, um weiterzumachen.","rp.e.troppi_ospiti":"Gerade kommen zu viele Personen ohne Konto: registriere dich, um sofort hineinzukommen.","rp.e.entra":"Du bist außerhalb des Raums: tritt von der Halle aus wieder ein.","rp.e.vuoto":"Schreib etwas, bevor du sendest.","rp.e.lungo":"Die Nachricht ist zu lang (höchstens 1200 Zeichen).","rp.e.piano":"Langsam: warte einen Moment bis zur nächsten Nachricht.","rp.e.doppio":"Du hast gerade dieselbe Nachricht geschrieben.","rp.e.motivo":"Wähle einen Grund.","rp.e.messaggio":"Diese Nachricht kann nicht gemeldet werden.","rp.e.tuo":"Eigene Nachrichten kannst du nicht melden.","rp.e.solo_admin":"Nur die Verwaltung kann das tun.","rp.e.persona":"Diese Person kann nicht ausgeschlossen werden."});
+Object.assign(STR.pt, {"map.p.corvi":"A Torre dos Corvos","map.d.corvi":"As tuas mensagens: as conversas com amizades e grupos","map.p.ritratti":"Os Retratos","map.d.ritratti":"A Galeria dos Retratos: o teu perfil","map.p.tesoreria":"A Tesouraria","map.d.tesoreria":"Apoia a LUX COMICS","map.p.fontana":"A Fonte","map.d.fontana":"A Fonte das Respostas: as perguntas frequentes","map.p.orologio":"O Relógio","map.d.orologio":"A Torre do Relógio: o estado do site","map.p.leggi":"A Corte","map.d.leggi":"A Corte das Leis: as regras do site, a privacidade e a acessibilidade","map.laws.rules":"Regras do site","map.laws.privacy":"Privacidade","map.laws.access":"Acessibilidade","map.profileLogin":"A Galeria dos Retratos é o teu perfil: inicia sessão para entrar.","map.login":"Iniciar sessão","map.l.albero":"A Árvore Antiga","map.l.cerchio":"O Círculo de Pedras","map.l.torremago":"A Torre do Mago","map.l.rovine":"As Ruínas","map.l.cascata":"A Cascata","map.l.gorgo":"O Redemoinho","map.l.relitto":"O Naufrágio","map.l.isolavolante":"A Ilha Voadora","map.l.sirene":"A Rocha das Sereias","map.l.nido":"O Covil do Dragão","map.l.ossa":"Os Ossos do Colosso","map.l.porta":"A Porta das Estrelas","map.wakeHint":"Toca no pergaminho para o acordar","map.wakeBtn":"Acordar o mapa","map.spellOpen":"Pela luz da Estrela da Manhã, revela-te.","map.spellClose":"Tinta, volta a dormir.","map.closeMap":"Fechar o mapa","rp.pageTitle":"As Máscaras — Salas de RolePlay","rp.title":"As Máscaras","rp.sub":"As salas de RolePlay da Ilha Proibida · 18+","rp.intro":"Escolhe uma sala, entra com uma personagem e escrevam juntos uma história. Cada sala tem o seu ambiente.","rp.roomsH":"As salas","rp.rulesH":"As regras da casa","rp.rule1":"Só pessoas adultas, com personagens adultas.","rp.rule2":"Nada de pessoas reais nem de dados pessoais, nem teus nem de outras pessoas.","rp.rule3":"Respeito por toda a gente: nada de assédio, nada de ódio.","rp.rule4":"Sem conta podes ficar 10 minutos; depois, regista-te para continuar.","rp.rule5":"Uma mensagem que passa dos limites? Toca em ⋯ e denuncia-a: a administração vai verificá-la.","rp.guestLobby":"Com uma conta ficas o tempo que quiseres e manténs a tua personagem. Registar-se é grátis.","rp.register":"Regista-te","rp.login":"Iniciar sessão","rp.backMap":"Voltar ao mapa","rp.loading":"A abrir as salas…","rp.noRooms":"Neste momento não há salas abertas.","rp.notReady":"As salas estão quase a abrir: tenta daqui a pouco.","rp.retry":"Tentar de novo","rp.present0":"Vazia, por agora","rp.present1":"1 pessoa lá dentro","rp.presentN":"{n} pessoas lá dentro","rp.onlyReg":"só com conta","rp.closed":"fechada","rp.enter":"Entrar","rp.gateH":"As Máscaras são para pessoas adultas","rp.gateP":"Para entrar, confirma que tens pelo menos 18 anos, como nas BD 18+.","rp.gateBtn":"Tenho 18 anos ou mais","rp.charH":"A tua personagem","rp.charName":"Nome da personagem","rp.charNameHint":"De 2 a 32 caracteres. Nada de nomes de pessoas reais.","rp.charBio":"Quem é, numa linha (opcional)","rp.charColor":"A cor do nome","rp.color":"Cor","rp.adult":"Tenho pelo menos 18 anos e a minha personagem é adulta","rp.guestNote":"Entras sem conta: tens 10 minutos. Para ficar o tempo que quiseres, regista-te: é grátis.","rp.join":"Entrar na sala","rp.cancel":"Cancelar","rp.backRooms":"Voltar às salas","rp.leave":"Sair","rp.people":"Quem está","rp.guest":"convidado","rp.keeper":"Guardião","rp.kindH":"Como escreves","rp.kind.say":"Falar","rp.kind.act":"Ação","rp.kind.ooc":"Fora do jogo","rp.ph.say":"O que diz {name}?","rp.ph.act":"O que faz {name}?","rp.ph.ooc":"Escreve fora do jogo","rp.writeLabel":"A tua mensagem","rp.send":"Enviar","rp.newMsgs":"Mensagens novas ↓","rp.timer":"Convidado · {t}","rp.timerAria":"Tempo que te resta: {t}","rp.warn2":"Restam-te 2 minutos. Regista-te para não perderes o teu lugar.","rp.timeUpH":"Os teus 10 minutos acabaram","rp.timeUpP":"Gostaste? Regista-te (é grátis) ou inicia sessão e volta à sala quando quiseres.","rp.keepChar":"A tua personagem {name} espera por ti depois de iniciares sessão.","rp.welcomeBack":"Sessão iniciada: volta a entrar com a tua personagem.","rp.more":"Mais","rp.report":"Denunciar","rp.reportH":"Denunciar esta mensagem","rp.reason.minori":"Envolve menores","rp.reason.persone_reali":"Fala de pessoas reais","rp.reason.molestie":"Assédio","rp.reason.odio":"Ódio ou insultos","rp.reason.spam":"Spam ou publicidade","rp.reason.altro":"Outro motivo","rp.reportNote":"Queres acrescentar algo? (opcional)","rp.reportSend":"Enviar a denúncia","rp.reported":"Obrigado: a administração vai verificá-la.","rp.hide":"Ocultar a mensagem","rp.unhide":"Repor a mensagem","rp.ban":"Afastar","rp.banH":"Afastar {name}?","rp.ban10":"Durante 10 minutos","rp.banDay":"Durante um dia","rp.banEver":"Para sempre","rp.banHide":"Ocultar também as mensagens das últimas 24 horas","rp.banReason":"O motivo (só tu o vês)","rp.done":"Feito.","rp.close":"Fechar","rp.modH":"Moderação","rp.modReports":"Denúncias","rp.modBanned":"Afastamentos","rp.modRooms":"Salas","rp.modNone":"Nenhuma denúncia para ver.","rp.modNoBan":"Nenhum afastamento em curso.","rp.reportsN":"{n} denúncias para ver","rp.reportBy":"Denúncia de {name}","rp.noteBy":"{name} escreve:","rp.closeReport":"Fechar a denúncia","rp.unban":"Levantar o afastamento","rp.until":"até: {t}","rp.forever":"para sempre","rp.roomNew":"Nova sala","rp.roomEdit":"Alterar","rp.roomSave":"Guardar","rp.roomName":"Nome da sala","rp.roomDesc":"Descrição","rp.roomTheme":"Desenho e cor","rp.roomOpen":"Aberta","rp.roomGuests":"Também para quem não tem conta (10 minutos)","rp.roomClear":"Limpar a sala","rp.roomClearAsk":"Confirmas? Toca outra vez: oculto todas as mensagens","rp.theme.taverna":"Taberna","rp.theme.ballo":"Salão de baile","rp.theme.cripte":"Criptas","rp.theme.bosco":"Bosque","rp.theme.mare":"Mar","rp.theme.torre":"Torre","rp.sys.entra":"{name} entra na sala","rp.sys.esce":"{name} sai da sala","rp.sys.allontanato":"A administração afastou {name}","rp.sys.pulita":"A administração limpou a sala","rp.room.taverna.n":"A Taberna das Máscaras","rp.room.taverna.d":"Jogo livre: senta-te junto ao fogo e conta quem és.","rp.room.ballo.n":"O Baile da Casa Morningstar","rp.room.ballo.d":"Intrigas da corte, segredos e danças no palácio real.","rp.room.cripte.n":"As Criptas do Eclipse","rp.room.cripte.d":"Dark fantasy: tochas, sombras e pactos com as criaturas da noite.","rp.e.generic":"Algo correu mal: tenta de novo.","rp.e.offline":"Sem rede: volto a tentar assim que ela voltar.","rp.e.notready":"As salas estão quase a abrir: tenta daqui a pouco.","rp.e.stanza":"Esta sala já não existe.","rp.e.chiusa":"Esta sala está fechada neste momento.","rp.e.nome":"O nome da personagem tem de ter de 2 a 32 caracteres, sem ligações.","rp.e.nome_riservato":"Esse nome está reservado à administração do site: escolhe outro.","rp.e.eta":"Nas salas 18+ todas as personagens são adultas: não se pode falar de menores. Reescreve o texto.","rp.e.minore":"Segundo a data de nascimento do teu perfil ainda não tens 18 anos: as Máscaras não estão abertas para ti.","rp.e.adulti":"Para entrar, confirma que tens pelo menos 18 anos.","rp.e.solo_registrati":"Nesta sala só se entra com uma conta.","rp.e.allontanato":"Por agora não podes entrar nas salas: a administração decidiu um afastamento.","rp.e.tempo_finito":"Os teus 10 minutos acabaram: regista-te para continuar.","rp.e.troppi_ospiti":"Estão a entrar demasiadas pessoas sem conta: regista-te para entrar já.","rp.e.entra":"Estás fora da sala: volta a entrar a partir do salão.","rp.e.vuoto":"Escreve alguma coisa antes de enviar.","rp.e.lungo":"A mensagem é demasiado longa (no máximo 1200 caracteres).","rp.e.piano":"Devagar: espera um momento antes da próxima mensagem.","rp.e.doppio":"Acabaste de escrever a mesma mensagem.","rp.e.motivo":"Escolhe um motivo.","rp.e.messaggio":"Esta mensagem não pode ser denunciada.","rp.e.tuo":"Não podes denunciar uma mensagem tua.","rp.e.solo_admin":"Só a administração pode fazer isso.","rp.e.persona":"Esta pessoa não pode ser afastada."});
+Object.assign(STR.ro, {"map.p.corvi":"Turnul Corbilor","map.d.corvi":"Mesajele tale: conversațiile cu prietenii și grupurile","map.p.ritratti":"Portretele","map.d.ritratti":"Galeria Portretelor: profilul tău","map.p.tesoreria":"Vistieria","map.d.tesoreria":"Sprijină LUX COMICS","map.p.fontana":"Fântâna","map.d.fontana":"Fântâna Răspunsurilor: întrebările frecvente","map.p.orologio":"Ceasul","map.d.orologio":"Turnul cu Ceas: starea site-ului","map.p.leggi":"Curtea","map.d.leggi":"Curtea Legilor: regulile site-ului, confidențialitatea și accesibilitatea","map.laws.rules":"Regulile site-ului","map.laws.privacy":"Confidențialitate","map.laws.access":"Accesibilitate","map.profileLogin":"Galeria Portretelor este profilul tău: autentifică-te ca să intri.","map.login":"Autentificare","map.l.albero":"Arborele Străvechi","map.l.cerchio":"Cercul de Piatră","map.l.torremago":"Turnul Magului","map.l.rovine":"Ruinele","map.l.cascata":"Cascada","map.l.gorgo":"Vârtejul","map.l.relitto":"Epava","map.l.isolavolante":"Insula Zburătoare","map.l.sirene":"Stânca Sirenelor","map.l.nido":"Bârlogul Dragonului","map.l.ossa":"Oasele Colosului","map.l.porta":"Poarta Stelelor","map.wakeHint":"Atinge pergamentul ca să-l trezești","map.wakeBtn":"Trezește harta","map.spellOpen":"Pe lumina Luceafărului, arată-te.","map.spellClose":"Cerneală, întoarce-te la somn.","map.closeMap":"Închide harta","rp.pageTitle":"Măștile — Camerele de RolePlay","rp.title":"Măștile","rp.sub":"Camerele de RolePlay ale Insulei Interzise · 18+","rp.intro":"Alege o cameră, intră cu un personaj și scrieți împreună o poveste. Fiecare cameră are atmosfera ei.","rp.roomsH":"Camerele","rp.rulesH":"Regulile casei","rp.rule1":"Doar persoane adulte, cu personaje adulte.","rp.rule2":"Fără persoane reale și fără date personale, nici ale tale, nici ale altora.","rp.rule3":"Respect pentru oricine: fără hărțuire, fără ură.","rp.rule4":"Fără cont poți rămâne 10 minute; apoi te înregistrezi ca să continui.","rp.rule5":"Un mesaj nepotrivit? Atinge ⋯ și raportează-l: administrarea îl va verifica.","rp.guestLobby":"Cu un cont rămâi cât vrei și îți păstrezi personajul. Înregistrarea este gratuită.","rp.register":"Înregistrează-te","rp.login":"Autentificare","rp.backMap":"Înapoi la hartă","rp.loading":"Deschid camerele…","rp.noRooms":"Acum nu este deschisă nicio cameră.","rp.notReady":"Camerele se deschid curând: mai încearcă puțin mai târziu.","rp.retry":"Reîncearcă","rp.present0":"Goală, deocamdată","rp.present1":"1 persoană înăuntru","rp.presentN":"{n} persoane înăuntru","rp.onlyReg":"doar cu cont","rp.closed":"închisă","rp.enter":"Intră","rp.gateH":"Măștile sunt pentru persoane adulte","rp.gateP":"Ca să intri, confirmă că ai cel puțin 18 ani, ca la benzile desenate 18+.","rp.gateBtn":"Am 18 ani sau mai mult","rp.charH":"Personajul tău","rp.charName":"Numele personajului","rp.charNameHint":"Între 2 și 32 de caractere. Fără nume de persoane reale.","rp.charBio":"Cine este, într-un rând (opțional)","rp.charColor":"Culoarea numelui","rp.color":"Culoare","rp.adult":"Am cel puțin 18 ani și personajul meu este adult","rp.guestNote":"Intri fără cont: ai 10 minute. Ca să rămâi cât vrei, înregistrează-te: e gratuit.","rp.join":"Intră în cameră","rp.cancel":"Anulează","rp.backRooms":"Înapoi la camere","rp.leave":"Ieși","rp.people":"Cine e aici","rp.guest":"oaspete","rp.keeper":"Custode","rp.kindH":"Cum scrii","rp.kind.say":"Vorbește","rp.kind.act":"Acțiune","rp.kind.ooc":"În afara jocului","rp.ph.say":"Ce spune {name}?","rp.ph.act":"Ce face {name}?","rp.ph.ooc":"Scrie în afara jocului","rp.writeLabel":"Mesajul tău","rp.send":"Trimite","rp.newMsgs":"Mesaje noi ↓","rp.timer":"Oaspete · {t}","rp.timerAria":"Timp rămas: {t}","rp.warn2":"Mai ai 2 minute. Înregistrează-te ca să nu-ți pierzi locul.","rp.timeUpH":"Cele 10 minute ale tale s-au terminat","rp.timeUpP":"Ți-a plăcut? Înregistrează-te (e gratuit) sau autentifică-te și întoarce-te în cameră când vrei.","rp.keepChar":"Personajul tău {name} te așteaptă după autentificare.","rp.welcomeBack":"Te-ai autentificat: intră din nou cu personajul tău.","rp.more":"Mai mult","rp.report":"Raportează","rp.reportH":"Raportează acest mesaj","rp.reason.minori":"Implică minori","rp.reason.persone_reali":"Vorbește despre persoane reale","rp.reason.molestie":"Hărțuire","rp.reason.odio":"Ură sau insulte","rp.reason.spam":"Spam sau reclamă","rp.reason.altro":"Altceva","rp.reportNote":"Vrei să adaugi ceva? (opțional)","rp.reportSend":"Trimite raportul","rp.reported":"Mulțumim: administrarea îl va verifica.","rp.hide":"Ascunde mesajul","rp.unhide":"Readu mesajul","rp.ban":"Îndepărtează","rp.banH":"Îndepărtezi persoana {name}?","rp.ban10":"Pentru 10 minute","rp.banDay":"Pentru o zi","rp.banEver":"Pentru totdeauna","rp.banHide":"Ascunde și mesajele din ultimele 24 de ore","rp.banReason":"Motivul (îl vezi doar tu)","rp.done":"Gata.","rp.close":"Închide","rp.modH":"Moderare","rp.modReports":"Rapoarte","rp.modBanned":"Îndepărtări","rp.modRooms":"Camere","rp.modNone":"Niciun raport de verificat.","rp.modNoBan":"Nicio îndepărtare în curs.","rp.reportsN":"{n} rapoarte de verificat","rp.reportBy":"Raport trimis de {name}","rp.noteBy":"{name} scrie:","rp.closeReport":"Închide raportul","rp.unban":"Anulează îndepărtarea","rp.until":"până la: {t}","rp.forever":"pentru totdeauna","rp.roomNew":"Cameră nouă","rp.roomEdit":"Modifică","rp.roomSave":"Salvează","rp.roomName":"Numele camerei","rp.roomDesc":"Descriere","rp.roomTheme":"Desen și culoare","rp.roomOpen":"Deschisă","rp.roomGuests":"Și pentru cine nu are cont (10 minute)","rp.roomClear":"Curăță camera","rp.roomClearAsk":"Confirmi? Atinge din nou: ascund toate mesajele","rp.theme.taverna":"Tavernă","rp.theme.ballo":"Sală de bal","rp.theme.cripte":"Cripte","rp.theme.bosco":"Pădure","rp.theme.mare":"Mare","rp.theme.torre":"Turn","rp.sys.entra":"{name} intră în cameră","rp.sys.esce":"{name} iese din cameră","rp.sys.allontanato":"Administrarea a îndepărtat persoana {name}","rp.sys.pulita":"Administrarea a curățat camera","rp.room.taverna.n":"Taverna Măștilor","rp.room.taverna.d":"Joc liber: așază-te lângă foc și povestește cine ești.","rp.room.ballo.n":"Balul Casei Morningstar","rp.room.ballo.d":"Intrigi de curte, secrete și dansuri în palatul regal.","rp.room.cripte.n":"Criptele Eclipsei","rp.room.cripte.d":"Dark fantasy: torțe, umbre și pacte cu creaturile nopții.","rp.e.generic":"Ceva nu a mers: încearcă din nou.","rp.e.offline":"Fără rețea: reîncerc imediat ce revine.","rp.e.notready":"Camerele se deschid curând: mai încearcă puțin mai târziu.","rp.e.stanza":"Această cameră nu mai există.","rp.e.chiusa":"Această cameră este închisă acum.","rp.e.nome":"Numele personajului trebuie să aibă între 2 și 32 de caractere, fără linkuri.","rp.e.nome_riservato":"Acest nume este rezervat administrării site-ului: alege altul.","rp.e.eta":"În camerele 18+ fiecare personaj este adult: nu se poate vorbi despre minori. Rescrie textul.","rp.e.minore":"După data nașterii din profilul tău nu ai încă 18 ani: Măștile nu sunt deschise pentru tine.","rp.e.adulti":"Ca să intri, confirmă că ai cel puțin 18 ani.","rp.e.solo_registrati":"În această cameră se intră doar cu un cont.","rp.e.allontanato":"Deocamdată nu poți intra în camere: administrarea a decis o îndepărtare.","rp.e.tempo_finito":"Cele 10 minute ale tale s-au terminat: înregistrează-te ca să continui.","rp.e.troppi_ospiti":"Acum intră prea multe persoane fără cont: înregistrează-te ca să intri imediat.","rp.e.entra":"Ești în afara camerei: intră din nou din salon.","rp.e.vuoto":"Scrie ceva înainte să trimiți.","rp.e.lungo":"Mesajul este prea lung (cel mult 1200 de caractere).","rp.e.piano":"Mai încet: așteaptă o clipă înainte de următorul mesaj.","rp.e.doppio":"Tocmai ai scris același mesaj.","rp.e.motivo":"Alege un motiv.","rp.e.messaggio":"Acest mesaj nu poate fi raportat.","rp.e.tuo":"Nu poți raporta un mesaj al tău.","rp.e.solo_admin":"Doar administrarea poate face asta.","rp.e.persona":"Această persoană nu poate fi îndepărtată."});
+Object.assign(STR.ru, {"map.p.corvi":"Башня Воронов","map.d.corvi":"Твои сообщения: чаты с друзьями и группами","map.p.ritratti":"Портреты","map.d.ritratti":"Галерея Портретов: твой профиль","map.p.tesoreria":"Сокровищница","map.d.tesoreria":"Поддержать LUX COMICS","map.p.fontana":"Фонтан","map.d.fontana":"Фонтан Ответов: частые вопросы","map.p.orologio":"Часовая башня","map.d.orologio":"Часовая башня: как сейчас работает сайт","map.p.leggi":"Двор","map.d.leggi":"Двор Законов: правила сайта, конфиденциальность и доступность","map.laws.rules":"Правила сайта","map.laws.privacy":"Конфиденциальность","map.laws.access":"Доступность","map.profileLogin":"Галерея Портретов — это твой профиль: войди, чтобы попасть внутрь.","map.login":"Войти","map.l.albero":"Древнее Древо","map.l.cerchio":"Каменный Круг","map.l.torremago":"Башня Мага","map.l.rovine":"Руины","map.l.cascata":"Водопад","map.l.gorgo":"Водоворот","map.l.relitto":"Затонувший корабль","map.l.isolavolante":"Летающий Остров","map.l.sirene":"Скала Сирен","map.l.nido":"Логово Дракона","map.l.ossa":"Кости Колосса","map.l.porta":"Звёздные Врата","map.wakeHint":"Коснись пергамента, чтобы разбудить его","map.wakeBtn":"Разбудить карту","map.spellOpen":"Светом Утренней звезды — откройся.","map.spellClose":"Чернила, засыпайте снова.","map.closeMap":"Закрыть карту","rp.pageTitle":"Маски — комнаты для RolePlay","rp.title":"Маски","rp.sub":"Комнаты для RolePlay на Запретном острове · 18+","rp.intro":"Выбери комнату, войди в роли персонажа и пишите историю вместе. У каждой комнаты своя атмосфера.","rp.roomsH":"Комнаты","rp.rulesH":"Правила дома","rp.rule1":"Только взрослые люди и взрослые персонажи.","rp.rule2":"Никаких реальных людей и личных данных — ни своих, ни чужих.","rp.rule3":"Уважение ко всем: никаких домогательств и ненависти.","rp.rule4":"Без аккаунта можно остаться на 10 минут, потом нужно зарегистрироваться.","rp.rule5":"Неуместное сообщение? Нажми ⋯ и пожалуйся: администрация проверит.","rp.guestLobby":"С аккаунтом можно оставаться сколько угодно и сохранить персонажа. Регистрация бесплатна.","rp.register":"Зарегистрироваться","rp.login":"Войти","rp.backMap":"Вернуться к карте","rp.loading":"Открываю комнаты…","rp.noRooms":"Сейчас нет открытых комнат.","rp.notReady":"Комнаты вот-вот откроются: попробуй чуть позже.","rp.retry":"Повторить","rp.present0":"Пока пусто","rp.present1":"Внутри 1 человек","rp.presentN":"Внутри: {n}","rp.onlyReg":"только с аккаунтом","rp.closed":"закрыта","rp.enter":"Войти","rp.gateH":"Маски — только для взрослых","rp.gateP":"Чтобы войти, подтверди, что тебе есть 18 лет, как для комиксов 18+.","rp.gateBtn":"Мне 18 или больше","rp.charH":"Твой персонаж","rp.charName":"Имя персонажа","rp.charNameHint":"От 2 до 32 символов. Без имён реальных людей.","rp.charBio":"Кто это, одной строкой (необязательно)","rp.charColor":"Цвет имени","rp.color":"Цвет","rp.adult":"Мне есть 18 лет, и мой персонаж — взрослый","rp.guestNote":"Ты входишь без аккаунта: у тебя 10 минут. Чтобы оставаться сколько хочешь, зарегистрируйся — это бесплатно.","rp.join":"Войти в комнату","rp.cancel":"Отмена","rp.backRooms":"Назад к комнатам","rp.leave":"Выйти","rp.people":"Кто здесь","rp.guest":"гость","rp.keeper":"Хранитель","rp.kindH":"Как ты пишешь","rp.kind.say":"Речь","rp.kind.act":"Действие","rp.kind.ooc":"Вне игры","rp.ph.say":"Что говорит {name}?","rp.ph.act":"Что делает {name}?","rp.ph.ooc":"Напиши вне игры","rp.writeLabel":"Твоё сообщение","rp.send":"Отправить","rp.newMsgs":"Новые сообщения ↓","rp.timer":"Гость · {t}","rp.timerAria":"Осталось времени: {t}","rp.warn2":"Осталось 2 минуты. Зарегистрируйся, чтобы не потерять место.","rp.timeUpH":"Твои 10 минут закончились","rp.timeUpP":"Понравилось? Зарегистрируйся (бесплатно) или войди и возвращайся в комнату, когда захочешь.","rp.keepChar":"Твой персонаж {name} ждёт тебя после входа.","rp.welcomeBack":"Вход выполнен: возвращайся со своим персонажем.","rp.more":"Ещё","rp.report":"Пожаловаться","rp.reportH":"Пожаловаться на это сообщение","rp.reason.minori":"Касается несовершеннолетних","rp.reason.persone_reali":"О реальных людях","rp.reason.molestie":"Домогательства","rp.reason.odio":"Ненависть или оскорбления","rp.reason.spam":"Спам или реклама","rp.reason.altro":"Другое","rp.reportNote":"Хочешь что-то добавить? (необязательно)","rp.reportSend":"Отправить жалобу","rp.reported":"Спасибо: администрация проверит.","rp.hide":"Скрыть сообщение","rp.unhide":"Вернуть сообщение","rp.ban":"Удалить из комнат","rp.banH":"Удалить {name} из комнат?","rp.ban10":"На 10 минут","rp.banDay":"На день","rp.banEver":"Навсегда","rp.banHide":"Скрыть и сообщения за последние 24 часа","rp.banReason":"Причина (видишь только ты)","rp.done":"Готово.","rp.close":"Закрыть","rp.modH":"Модерация","rp.modReports":"Жалобы","rp.modBanned":"Удаления","rp.modRooms":"Комнаты","rp.modNone":"Нет жалоб для проверки.","rp.modNoBan":"Сейчас никто не удалён.","rp.reportsN":"Жалоб для проверки: {n}","rp.reportBy":"Жалоба от {name}","rp.noteBy":"{name} пишет:","rp.closeReport":"Закрыть жалобу","rp.unban":"Снять удаление","rp.until":"до: {t}","rp.forever":"навсегда","rp.roomNew":"Новая комната","rp.roomEdit":"Изменить","rp.roomSave":"Сохранить","rp.roomName":"Название комнаты","rp.roomDesc":"Описание","rp.roomTheme":"Рисунок и цвет","rp.roomOpen":"Открыта","rp.roomGuests":"Также для тех, у кого нет аккаунта (10 минут)","rp.roomClear":"Очистить комнату","rp.roomClearAsk":"Точно? Нажми ещё раз — скрою все сообщения","rp.theme.taverna":"Таверна","rp.theme.ballo":"Бальный зал","rp.theme.cripte":"Склепы","rp.theme.bosco":"Лес","rp.theme.mare":"Море","rp.theme.torre":"Башня","rp.sys.entra":"{name} входит в комнату","rp.sys.esce":"{name} выходит из комнаты","rp.sys.allontanato":"Администрация удалила {name} из комнат","rp.sys.pulita":"Администрация очистила комнату","rp.room.taverna.n":"Таверна Масок","rp.room.taverna.d":"Свободная игра: садись у огня и расскажи, кто ты.","rp.room.ballo.n":"Бал дома Морнингстар","rp.room.ballo.d":"Придворные интриги, тайны и танцы в королевском дворце.","rp.room.cripte.n":"Склепы Затмения","rp.room.cripte.d":"Тёмное фэнтези: факелы, тени и сделки с созданиями ночи.","rp.e.generic":"Что-то пошло не так: попробуй ещё раз.","rp.e.offline":"Нет сети: попробую снова, как только она появится.","rp.e.notready":"Комнаты вот-вот откроются: попробуй чуть позже.","rp.e.stanza":"Этой комнаты больше нет.","rp.e.chiusa":"Эта комната сейчас закрыта.","rp.e.nome":"Имя персонажа должно быть от 2 до 32 символов, без ссылок.","rp.e.nome_riservato":"Это имя зарезервировано для администрации сайта: выбери другое.","rp.e.eta":"В комнатах 18+ каждый персонаж взрослый: нельзя говорить о несовершеннолетних. Перепиши текст.","rp.e.minore":"По дате рождения в твоём профиле тебе ещё нет 18: Маски для тебя закрыты.","rp.e.adulti":"Чтобы войти, подтверди, что тебе есть 18 лет.","rp.e.solo_registrati":"В эту комнату можно войти только с аккаунтом.","rp.e.allontanato":"Сейчас ты не можешь входить в комнаты: администрация временно тебя удалила.","rp.e.tempo_finito":"Твои 10 минут закончились: зарегистрируйся, чтобы продолжить.","rp.e.troppi_ospiti":"Сейчас входит слишком много людей без аккаунта: зарегистрируйся, чтобы войти сразу.","rp.e.entra":"Ты вне комнаты: войди снова из зала.","rp.e.vuoto":"Напиши что-нибудь перед отправкой.","rp.e.lungo":"Сообщение слишком длинное (не больше 1200 символов).","rp.e.piano":"Помедленнее: подожди немного перед следующим сообщением.","rp.e.doppio":"Ты только что отправил(а) то же сообщение.","rp.e.motivo":"Выбери причину.","rp.e.messaggio":"На это сообщение нельзя пожаловаться.","rp.e.tuo":"Нельзя пожаловаться на своё сообщение.","rp.e.solo_admin":"Это может сделать только администрация.","rp.e.persona":"Этого человека нельзя удалить."});
+Object.assign(STR.zh, {"map.p.corvi":"渡鸦塔","map.d.corvi":"你的消息：与朋友和群组的聊天","map.p.ritratti":"肖像馆","map.d.ritratti":"肖像画廊：你的个人资料","map.p.tesoreria":"宝库","map.d.tesoreria":"支持 LUX COMICS","map.p.fontana":"喷泉","map.d.fontana":"解答之泉：常见问题","map.p.orologio":"钟楼","map.d.orologio":"钟楼：网站现在的状态","map.p.leggi":"法庭","map.d.leggi":"律法之庭：网站规则、隐私与无障碍","map.laws.rules":"网站规则","map.laws.privacy":"隐私","map.laws.access":"无障碍","map.profileLogin":"肖像画廊就是你的个人资料：登录后即可进入。","map.login":"登录","map.l.albero":"远古之树","map.l.cerchio":"石阵","map.l.torremago":"法师之塔","map.l.rovine":"遗迹","map.l.cascata":"瀑布","map.l.gorgo":"漩涡","map.l.relitto":"沉船","map.l.isolavolante":"浮空岛","map.l.sirene":"人鱼礁","map.l.nido":"巨龙巢穴","map.l.ossa":"巨像之骨","map.l.porta":"星辰之门","map.wakeHint":"触碰羊皮纸，唤醒它","map.wakeBtn":"唤醒地图","map.spellOpen":"以晨星之光，现出你的真容。","map.spellClose":"墨水，回去沉睡吧。","map.closeMap":"关闭地图","rp.pageTitle":"面具——角色扮演房间","rp.title":"面具","rp.sub":"禁忌之岛的角色扮演房间 · 18+","rp.intro":"选择一个房间，以一个角色进入，大家一起写一个故事。每个房间都有自己的氛围。","rp.roomsH":"房间","rp.rulesH":"房间规则","rp.rule1":"仅限成年人，并扮演成年角色。","rp.rule2":"不涉及真实人物，不透露个人信息，无论是你的还是别人的。","rp.rule3":"尊重每一个人：不骚扰，不仇恨。","rp.rule4":"没有账号可以停留 10 分钟，之后注册即可继续。","rp.rule5":"有不当消息？点 ⋯ 举报：网站管理员会查看。","rp.guestLobby":"有账号就能想待多久待多久，还能保留你的角色。注册免费。","rp.register":"注册","rp.login":"登录","rp.backMap":"返回地图","rp.loading":"正在打开房间…","rp.noRooms":"现在没有开放的房间。","rp.notReady":"房间即将开放：请稍后再试。","rp.retry":"重试","rp.present0":"暂时没有人","rp.present1":"里面有 1 人","rp.presentN":"里面有 {n} 人","rp.onlyReg":"需要账号","rp.closed":"已关闭","rp.enter":"进入","rp.gateH":"面具仅对成年人开放","rp.gateP":"进入前请确认你已年满 18 岁，与 18+ 漫画相同。","rp.gateBtn":"我已年满 18 岁","rp.charH":"你的角色","rp.charName":"角色名","rp.charNameHint":"2 到 32 个字符。不能用真实人物的名字。","rp.charBio":"一句话介绍（可选）","rp.charColor":"名字的颜色","rp.color":"颜色","rp.adult":"我已年满 18 岁，我的角色也是成年人","rp.guestNote":"你没有账号进入：你有 10 分钟。想一直留下，就注册吧：免费。","rp.join":"进入房间","rp.cancel":"取消","rp.backRooms":"返回房间列表","rp.leave":"离开","rp.people":"在场的人","rp.guest":"访客","rp.keeper":"守护者","rp.kindH":"写作方式","rp.kind.say":"说话","rp.kind.act":"动作","rp.kind.ooc":"戏外","rp.ph.say":"{name} 说了什么？","rp.ph.act":"{name} 做了什么？","rp.ph.ooc":"在戏外说点什么","rp.writeLabel":"你的消息","rp.send":"发送","rp.newMsgs":"新消息 ↓","rp.timer":"访客 · {t}","rp.timerAria":"剩余时间：{t}","rp.warn2":"还剩 2 分钟。注册一下，别丢了你的位置。","rp.timeUpH":"你的 10 分钟已经结束","rp.timeUpP":"喜欢吗？注册（免费）或登录，随时回到房间。","rp.keepChar":"登录后，你的角色 {name} 还在等你。","rp.welcomeBack":"已登录：带着你的角色回到房间吧。","rp.more":"更多","rp.report":"举报","rp.reportH":"举报这条消息","rp.reason.minori":"涉及未成年人","rp.reason.persone_reali":"涉及真实人物","rp.reason.molestie":"骚扰","rp.reason.odio":"仇恨或辱骂","rp.reason.spam":"垃圾信息或广告","rp.reason.altro":"其他","rp.reportNote":"还想补充什么吗？（可选）","rp.reportSend":"提交举报","rp.reported":"谢谢：网站管理员会查看。","rp.hide":"隐藏消息","rp.unhide":"恢复消息","rp.ban":"移出房间","rp.banH":"要把 {name} 移出房间吗？","rp.ban10":"10 分钟","rp.banDay":"一天","rp.banEver":"永久","rp.banHide":"同时隐藏其最近 24 小时的消息","rp.banReason":"原因（只有你能看到）","rp.done":"完成。","rp.close":"关闭","rp.modH":"管理","rp.modReports":"举报","rp.modBanned":"移出记录","rp.modRooms":"房间","rp.modNone":"没有需要处理的举报。","rp.modNoBan":"目前没有人被移出。","rp.reportsN":"{n} 条举报待处理","rp.reportBy":"举报人：{name}","rp.noteBy":"{name} 写道：","rp.closeReport":"关闭举报","rp.unban":"取消移出","rp.until":"直到：{t}","rp.forever":"永久","rp.roomNew":"新房间","rp.roomEdit":"修改","rp.roomSave":"保存","rp.roomName":"房间名","rp.roomDesc":"描述","rp.roomTheme":"图案与颜色","rp.roomOpen":"开放","rp.roomGuests":"也对没有账号的人开放（10 分钟）","rp.roomClear":"清空房间","rp.roomClearAsk":"确定吗？再点一次：隐藏所有消息","rp.theme.taverna":"酒馆","rp.theme.ballo":"舞厅","rp.theme.cripte":"地穴","rp.theme.bosco":"森林","rp.theme.mare":"大海","rp.theme.torre":"高塔","rp.sys.entra":"{name} 进入了房间","rp.sys.esce":"{name} 离开了房间","rp.sys.allontanato":"管理员将 {name} 移出了房间","rp.sys.pulita":"管理员清空了房间","rp.room.taverna.n":"面具酒馆","rp.room.taverna.d":"自由扮演：坐到火边，讲讲你是谁。","rp.room.ballo.n":"晨星家族的舞会","rp.room.ballo.d":"王宫里的宫廷阴谋、秘密与舞蹈。","rp.room.cripte.n":"日蚀地穴","rp.room.cripte.d":"黑暗奇幻：火把、阴影，以及与夜之生物的契约。","rp.e.generic":"出了点问题：请再试一次。","rp.e.offline":"没有网络：恢复后我会再试。","rp.e.notready":"房间即将开放：请稍后再试。","rp.e.stanza":"这个房间已经不存在了。","rp.e.chiusa":"这个房间现在关闭了。","rp.e.nome":"角色名需要 2 到 32 个字符，不能有链接。","rp.e.nome_riservato":"这个名字留给网站管理员：请换一个。","rp.e.eta":"在 18+ 房间里，每个角色都是成年人：不能提及未成年人。请重写。","rp.e.minore":"根据你个人资料里的出生日期，你还未满 18 岁：面具不对你开放。","rp.e.adulti":"进入前请确认你已年满 18 岁。","rp.e.solo_registrati":"这个房间只有账号用户才能进入。","rp.e.allontanato":"你暂时不能进入房间：管理员决定暂时将你移出。","rp.e.tempo_finito":"你的 10 分钟已经结束：注册后即可继续。","rp.e.troppi_ospiti":"现在没有账号进入的人太多：注册即可马上进入。","rp.e.entra":"你在房间外面：请从大厅重新进入。","rp.e.vuoto":"发送前先写点什么。","rp.e.lungo":"消息太长了（最多 1200 个字符）。","rp.e.piano":"慢一点：等一下再发下一条。","rp.e.doppio":"你刚刚发过同样的消息。","rp.e.motivo":"请选择原因。","rp.e.messaggio":"这条消息不能举报。","rp.e.tuo":"不能举报自己的消息。","rp.e.solo_admin":"只有管理员才能这样做。","rp.e.persona":"不能移出这个人。"});
+Object.assign(STR.ja, {"map.p.corvi":"カラスの塔","map.d.corvi":"あなたのメッセージ：友だちやグループとのチャット","map.p.ritratti":"肖像の間","map.d.ritratti":"肖像画のギャラリー：あなたのプロフィール","map.p.tesoreria":"宝物庫","map.d.tesoreria":"LUX COMICS を応援する","map.p.fontana":"泉","map.d.fontana":"答えの泉：よくある質問","map.p.orologio":"時計塔","map.d.orologio":"時計塔：サイトのいまの状態","map.p.leggi":"法廷","map.d.leggi":"法の法廷：サイトのルール、プライバシー、アクセシビリティ","map.laws.rules":"サイトのルール","map.laws.privacy":"プライバシー","map.laws.access":"アクセシビリティ","map.profileLogin":"肖像画のギャラリーはあなたのプロフィールです。ログインすると入れます。","map.login":"ログイン","map.l.albero":"古の大樹","map.l.cerchio":"環状列石","map.l.torremago":"魔術師の塔","map.l.rovine":"古代遺跡","map.l.cascata":"大滝","map.l.gorgo":"大渦","map.l.relitto":"難破船","map.l.isolavolante":"浮遊島","map.l.sirene":"人魚の岩","map.l.nido":"竜の巣","map.l.ossa":"巨人の骨","map.l.porta":"星の門","map.wakeHint":"羊皮紙にふれて目覚めさせよう","map.wakeBtn":"地図を目覚めさせる","map.spellOpen":"明けの明星の光にかけて、姿を現せ。","map.spellClose":"インクよ、ふたたび眠れ。","map.closeMap":"地図を閉じる","rp.pageTitle":"仮面の館 — ロールプレイの部屋","rp.title":"仮面の館","rp.sub":"禁断の島のロールプレイ部屋 · 18+","rp.intro":"部屋を選び、キャラクターとして入って、みんなで物語を書きましょう。部屋ごとに雰囲気が違います。","rp.roomsH":"部屋","rp.rulesH":"館のルール","rp.rule1":"大人だけが、大人のキャラクターで参加します。","rp.rule2":"実在の人物や個人情報は禁止です。自分のものも他人のものも。","rp.rule3":"誰に対しても敬意を：嫌がらせやヘイトは禁止です。","rp.rule4":"アカウントなしでは10分間いられます。続けるには登録してください。","rp.rule5":"問題のあるメッセージは ⋯ から報告を。サイトの管理者が確認します。","rp.guestLobby":"アカウントがあれば好きなだけいられて、キャラクターも保存されます。登録は無料です。","rp.register":"登録する","rp.login":"ログイン","rp.backMap":"地図に戻る","rp.loading":"部屋を開いています…","rp.noRooms":"いま開いている部屋はありません。","rp.notReady":"まもなく部屋が開きます。少ししてからもう一度お試しください。","rp.retry":"もう一度","rp.present0":"いまは誰もいません","rp.present1":"1人がいます","rp.presentN":"{n}人がいます","rp.onlyReg":"アカウントが必要","rp.closed":"閉鎖中","rp.enter":"入る","rp.gateH":"仮面の館は大人専用です","rp.gateP":"入るには、18+のマンガと同じように18歳以上であることを確認してください。","rp.gateBtn":"18歳以上です","rp.charH":"あなたのキャラクター","rp.charName":"キャラクター名","rp.charNameHint":"2〜32文字。実在の人物の名前は使えません。","rp.charBio":"どんな人物か、1行で（任意）","rp.charColor":"名前の色","rp.color":"色","rp.adult":"私は18歳以上で、キャラクターも大人です","rp.guestNote":"アカウントなしで入ります。時間は10分です。好きなだけいたいなら登録を（無料）。","rp.join":"部屋に入る","rp.cancel":"キャンセル","rp.backRooms":"部屋の一覧に戻る","rp.leave":"出る","rp.people":"いる人","rp.guest":"ゲスト","rp.keeper":"番人","rp.kindH":"書き方","rp.kind.say":"話す","rp.kind.act":"行動","rp.kind.ooc":"ゲーム外","rp.ph.say":"{name}は何と言う？","rp.ph.act":"{name}は何をする？","rp.ph.ooc":"ゲームの外で書く","rp.writeLabel":"あなたのメッセージ","rp.send":"送信","rp.newMsgs":"新しいメッセージ ↓","rp.timer":"ゲスト · {t}","rp.timerAria":"残り時間：{t}","rp.warn2":"残り2分です。席を失わないように登録しましょう。","rp.timeUpH":"10分が終わりました","rp.timeUpP":"楽しめましたか？登録（無料）またはログインして、いつでも部屋に戻ってきてください。","rp.keepChar":"ログインすると、キャラクターの{name}が待っています。","rp.welcomeBack":"ログインしました。キャラクターと一緒にもう一度入りましょう。","rp.more":"その他","rp.report":"報告","rp.reportH":"このメッセージを報告","rp.reason.minori":"未成年者が関わる","rp.reason.persone_reali":"実在の人物の話","rp.reason.molestie":"嫌がらせ","rp.reason.odio":"ヘイトや侮辱","rp.reason.spam":"スパムや宣伝","rp.reason.altro":"その他","rp.reportNote":"何か付け加えますか？（任意）","rp.reportSend":"報告を送る","rp.reported":"ありがとうございます。サイトの管理者が確認します。","rp.hide":"メッセージを非表示","rp.unhide":"メッセージを戻す","rp.ban":"退出させる","rp.banH":"{name}を退出させますか？","rp.ban10":"10分間","rp.banDay":"1日","rp.banEver":"無期限","rp.banHide":"直近24時間のメッセージも非表示にする","rp.banReason":"理由（あなただけに見えます）","rp.done":"完了しました。","rp.close":"閉じる","rp.modH":"モデレーション","rp.modReports":"報告","rp.modBanned":"退出処分","rp.modRooms":"部屋","rp.modNone":"確認する報告はありません。","rp.modNoBan":"いま退出処分中の人はいません。","rp.reportsN":"確認する報告：{n}件","rp.reportBy":"{name}からの報告","rp.noteBy":"{name}のコメント：","rp.closeReport":"報告を閉じる","rp.unban":"退出処分を解く","rp.until":"{t}まで","rp.forever":"無期限","rp.roomNew":"新しい部屋","rp.roomEdit":"変更","rp.roomSave":"保存","rp.roomName":"部屋の名前","rp.roomDesc":"説明","rp.roomTheme":"絵と色","rp.roomOpen":"開いている","rp.roomGuests":"アカウントがない人も入れる（10分）","rp.roomClear":"部屋を片づける","rp.roomClearAsk":"よろしいですか？もう一度押すと、すべてのメッセージを非表示にします","rp.theme.taverna":"酒場","rp.theme.ballo":"舞踏室","rp.theme.cripte":"地下墓所","rp.theme.bosco":"森","rp.theme.mare":"海","rp.theme.torre":"塔","rp.sys.entra":"{name}が部屋に入りました","rp.sys.esce":"{name}が部屋を出ました","rp.sys.allontanato":"管理者が{name}を退出させました","rp.sys.pulita":"管理者が部屋を片づけました","rp.room.taverna.n":"仮面の酒場","rp.room.taverna.d":"自由なロールプレイ：暖炉のそばに座って、あなたが誰なのか語りましょう。","rp.room.ballo.n":"モーニングスター家の舞踏会","rp.room.ballo.d":"王宮での宮廷の陰謀、秘密、そしてダンス。","rp.room.cripte.n":"日蝕の地下墓所","rp.room.cripte.d":"ダークファンタジー：松明、影、そして夜の生き物との契約。","rp.e.generic":"うまくいきませんでした。もう一度お試しください。","rp.e.offline":"ネットにつながっていません。戻りしだい再試行します。","rp.e.notready":"まもなく部屋が開きます。少ししてからもう一度お試しください。","rp.e.stanza":"この部屋はもうありません。","rp.e.chiusa":"この部屋はいま閉まっています。","rp.e.nome":"キャラクター名は2〜32文字で、リンクは使えません。","rp.e.nome_riservato":"この名前はサイトの管理者用です。別の名前を選んでください。","rp.e.eta":"18+の部屋ではキャラクターは全員大人です。未成年者のことは書けません。書き直してください。","rp.e.minore":"プロフィールの生年月日によると、まだ18歳になっていません。仮面の館には入れません。","rp.e.adulti":"入るには18歳以上であることを確認してください。","rp.e.solo_registrati":"この部屋にはアカウントがある人だけが入れます。","rp.e.allontanato":"いまは部屋に入れません。管理者が一時的な退出を決めました。","rp.e.tempo_finito":"10分が終わりました。続けるには登録してください。","rp.e.troppi_ospiti":"いまアカウントなしで入る人が多すぎます。登録すればすぐに入れます。","rp.e.entra":"部屋の外にいます。ホールからもう一度入ってください。","rp.e.vuoto":"送信する前に何か書いてください。","rp.e.lungo":"メッセージが長すぎます（最大1200文字）。","rp.e.piano":"ゆっくり：次のメッセージまで少し待ってください。","rp.e.doppio":"同じメッセージを送ったばかりです。","rp.e.motivo":"理由を選んでください。","rp.e.messaggio":"このメッセージは報告できません。","rp.e.tuo":"自分のメッセージは報告できません。","rp.e.solo_admin":"それができるのは管理者だけです。","rp.e.persona":"この人は退出させられません。"});
+Object.assign(STR.hi, {"map.p.corvi":"कौवों की मीनार","map.d.corvi":"तुम्हारे संदेश: दोस्तों और समूहों के साथ चैट","map.p.ritratti":"चित्रशाला","map.d.ritratti":"चित्रों की गैलरी: तुम्हारी प्रोफ़ाइल","map.p.tesoreria":"ख़ज़ाना","map.d.tesoreria":"LUX COMICS का साथ दो","map.p.fontana":"फव्वारा","map.d.fontana":"जवाबों का फव्वारा: अक्सर पूछे जाने वाले सवाल","map.p.orologio":"घंटाघर","map.d.orologio":"घंटाघर: साइट अभी कैसी चल रही है","map.p.leggi":"दरबार","map.d.leggi":"क़ानूनों का दरबार: साइट के नियम, गोपनीयता और सुलभता","map.laws.rules":"साइट के नियम","map.laws.privacy":"गोपनीयता","map.laws.access":"सुलभता","map.profileLogin":"चित्रों की गैलरी तुम्हारी प्रोफ़ाइल है: अंदर जाने के लिए लॉग इन करो।","map.login":"लॉग इन","map.l.albero":"प्राचीन वृक्ष","map.l.cerchio":"पत्थरों का घेरा","map.l.torremago":"जादूगर की मीनार","map.l.rovine":"खंडहर","map.l.cascata":"झरना","map.l.gorgo":"भँवर","map.l.relitto":"टूटा जहाज़","map.l.isolavolante":"उड़ता द्वीप","map.l.sirene":"जलपरियों की चट्टान","map.l.nido":"ड्रैगन की माँद","map.l.ossa":"महादानव की हड्डियाँ","map.l.porta":"तारों का द्वार","map.wakeHint":"चर्मपत्र को छूकर जगाओ","map.wakeBtn":"नक्शा जगाओ","map.spellOpen":"भोर के तारे की रोशनी की क़सम, प्रकट हो जाओ।","map.spellClose":"स्याही, फिर सो जाओ।","map.closeMap":"नक्शा बंद करो","rp.pageTitle":"मुखौटे — रोलप्ले कमरे","rp.title":"मुखौटे","rp.sub":"वर्जित द्वीप के रोलप्ले कमरे · 18+","rp.intro":"एक कमरा चुनो, किसी किरदार के रूप में अंदर आओ और मिलकर एक कहानी लिखो। हर कमरे का अपना माहौल है।","rp.roomsH":"कमरे","rp.rulesH":"घर के नियम","rp.rule1":"सिर्फ़ वयस्क लोग, वयस्क किरदारों के साथ।","rp.rule2":"असली लोग और निजी जानकारी नहीं, न तुम्हारी, न किसी और की।","rp.rule3":"हर किसी का सम्मान: न उत्पीड़न, न नफ़रत।","rp.rule4":"बिना खाते के 10 मिनट रह सकते हो, फिर जारी रखने के लिए रजिस्टर करो।","rp.rule5":"कोई संदेश ठीक नहीं लगा? ⋯ दबाकर रिपोर्ट करो: साइट का प्रबंधन उसे देखेगा।","rp.guestLobby":"खाते के साथ जितना चाहो रहो और अपना किरदार रखो। रजिस्टर करना मुफ़्त है।","rp.register":"रजिस्टर करो","rp.login":"लॉग इन","rp.backMap":"नक्शे पर लौटो","rp.loading":"कमरे खोल रहा हूँ…","rp.noRooms":"अभी कोई कमरा खुला नहीं है।","rp.notReady":"कमरे बस खुलने वाले हैं: थोड़ी देर में फिर कोशिश करो।","rp.retry":"फिर कोशिश करो","rp.present0":"अभी ख़ाली","rp.present1":"अंदर 1 व्यक्ति","rp.presentN":"अंदर {n} लोग","rp.onlyReg":"सिर्फ़ खाते के साथ","rp.closed":"बंद","rp.enter":"अंदर जाओ","rp.gateH":"मुखौटे वयस्कों के लिए हैं","rp.gateP":"अंदर जाने के लिए पुष्टि करो कि तुम्हारी उम्र कम से कम 18 साल है, जैसे 18+ कॉमिक्स के लिए।","rp.gateBtn":"मेरी उम्र 18 या उससे ज़्यादा है","rp.charH":"तुम्हारा किरदार","rp.charName":"किरदार का नाम","rp.charNameHint":"2 से 32 अक्षर। असली लोगों के नाम नहीं।","rp.charBio":"वह कौन है, एक पंक्ति में (वैकल्पिक)","rp.charColor":"नाम का रंग","rp.color":"रंग","rp.adult":"मेरी उम्र कम से कम 18 साल है और मेरा किरदार वयस्क है","rp.guestNote":"तुम बिना खाते के आ रहे हो: तुम्हारे पास 10 मिनट हैं। जितना चाहो रुकने के लिए रजिस्टर करो: मुफ़्त है।","rp.join":"कमरे में जाओ","rp.cancel":"रद्द करो","rp.backRooms":"कमरों पर लौटो","rp.leave":"बाहर निकलो","rp.people":"कौन है","rp.guest":"मेहमान","rp.keeper":"संरक्षक","rp.kindH":"कैसे लिखते हो","rp.kind.say":"बोलो","rp.kind.act":"क्रिया","rp.kind.ooc":"खेल से बाहर","rp.ph.say":"{name} क्या कहता है?","rp.ph.act":"{name} क्या करता है?","rp.ph.ooc":"खेल से बाहर लिखो","rp.writeLabel":"तुम्हारा संदेश","rp.send":"भेजो","rp.newMsgs":"नए संदेश ↓","rp.timer":"मेहमान · {t}","rp.timerAria":"बचा हुआ समय: {t}","rp.warn2":"2 मिनट बचे हैं। अपनी जगह न खोने के लिए रजिस्टर करो।","rp.timeUpH":"तुम्हारे 10 मिनट पूरे हो गए","rp.timeUpP":"अच्छा लगा? रजिस्टर करो (मुफ़्त) या लॉग इन करो, और जब चाहो कमरे में लौट आओ।","rp.keepChar":"लॉग इन के बाद तुम्हारा किरदार {name} तुम्हारा इंतज़ार करेगा।","rp.welcomeBack":"लॉग इन हो गया: अपने किरदार के साथ फिर अंदर आओ।","rp.more":"और","rp.report":"रिपोर्ट करो","rp.reportH":"इस संदेश की रिपोर्ट करो","rp.reason.minori":"नाबालिगों से जुड़ा है","rp.reason.persone_reali":"असली लोगों के बारे में है","rp.reason.molestie":"उत्पीड़न","rp.reason.odio":"नफ़रत या अपमान","rp.reason.spam":"स्पैम या विज्ञापन","rp.reason.altro":"कुछ और","rp.reportNote":"कुछ जोड़ना चाहते हो? (वैकल्पिक)","rp.reportSend":"रिपोर्ट भेजो","rp.reported":"धन्यवाद: साइट का प्रबंधन इसे देखेगा।","rp.hide":"संदेश छिपाओ","rp.unhide":"संदेश वापस लाओ","rp.ban":"हटाओ","rp.banH":"{name} को हटाना है?","rp.ban10":"10 मिनट के लिए","rp.banDay":"एक दिन के लिए","rp.banEver":"हमेशा के लिए","rp.banHide":"पिछले 24 घंटों के उनके संदेश भी छिपाओ","rp.banReason":"कारण (सिर्फ़ तुम्हें दिखेगा)","rp.done":"हो गया।","rp.close":"बंद करो","rp.modH":"मॉडरेशन","rp.modReports":"रिपोर्टें","rp.modBanned":"हटाए गए लोग","rp.modRooms":"कमरे","rp.modNone":"देखने के लिए कोई रिपोर्ट नहीं।","rp.modNoBan":"अभी कोई हटाया नहीं गया है।","rp.reportsN":"देखने के लिए {n} रिपोर्टें","rp.reportBy":"{name} की रिपोर्ट","rp.noteBy":"{name} लिखता है:","rp.closeReport":"रिपोर्ट बंद करो","rp.unban":"हटाना ख़त्म करो","rp.until":"तक: {t}","rp.forever":"हमेशा के लिए","rp.roomNew":"नया कमरा","rp.roomEdit":"बदलो","rp.roomSave":"सहेजो","rp.roomName":"कमरे का नाम","rp.roomDesc":"विवरण","rp.roomTheme":"चित्र और रंग","rp.roomOpen":"खुला","rp.roomGuests":"बिना खाते वालों के लिए भी (10 मिनट)","rp.roomClear":"कमरा साफ़ करो","rp.roomClearAsk":"पक्का? फिर दबाओ: सारे संदेश छिपा दूँगा","rp.theme.taverna":"सराय","rp.theme.ballo":"नृत्य कक्ष","rp.theme.cripte":"तहख़ाने","rp.theme.bosco":"जंगल","rp.theme.mare":"समुद्र","rp.theme.torre":"मीनार","rp.sys.entra":"{name} कमरे में आया","rp.sys.esce":"{name} कमरे से गया","rp.sys.allontanato":"प्रबंधन ने {name} को हटा दिया","rp.sys.pulita":"प्रबंधन ने कमरा साफ़ कर दिया","rp.room.taverna.n":"मुखौटों की सराय","rp.room.taverna.d":"खुला खेल: आग के पास बैठो और बताओ तुम कौन हो।","rp.room.ballo.n":"मॉर्निंगस्टार घराने का नृत्य-समारोह","rp.room.ballo.d":"शाही महल में दरबारी साज़िशें, राज़ और नृत्य।","rp.room.cripte.n":"ग्रहण के तहख़ाने","rp.room.cripte.d":"डार्क फ़ैंटेसी: मशालें, परछाइयाँ और रात के जीवों से समझौते।","rp.e.generic":"कुछ गड़बड़ हुई: फिर कोशिश करो।","rp.e.offline":"नेटवर्क नहीं है: लौटते ही फिर कोशिश करूँगा।","rp.e.notready":"कमरे बस खुलने वाले हैं: थोड़ी देर में फिर कोशिश करो।","rp.e.stanza":"यह कमरा अब नहीं है।","rp.e.chiusa":"यह कमरा अभी बंद है।","rp.e.nome":"किरदार के नाम में 2 से 32 अक्षर होने चाहिए, बिना लिंक के।","rp.e.nome_riservato":"यह नाम साइट के प्रबंधन के लिए आरक्षित है: कोई और चुनो।","rp.e.eta":"18+ कमरों में हर किरदार वयस्क है: नाबालिगों की बात नहीं हो सकती। फिर से लिखो।","rp.e.minore":"तुम्हारी प्रोफ़ाइल की जन्मतिथि के अनुसार तुम्हारी उम्र अभी 18 नहीं है: मुखौटे तुम्हारे लिए खुले नहीं हैं।","rp.e.adulti":"अंदर जाने के लिए पुष्टि करो कि तुम्हारी उम्र कम से कम 18 साल है।","rp.e.solo_registrati":"इस कमरे में सिर्फ़ खाते के साथ जा सकते हैं।","rp.e.allontanato":"अभी तुम कमरों में नहीं जा सकते: प्रबंधन ने कुछ समय के लिए हटाया है।","rp.e.tempo_finito":"तुम्हारे 10 मिनट पूरे हो गए: जारी रखने के लिए रजिस्टर करो।","rp.e.troppi_ospiti":"अभी बहुत से लोग बिना खाते के आ रहे हैं: तुरंत अंदर जाने के लिए रजिस्टर करो।","rp.e.entra":"तुम कमरे से बाहर हो: हॉल से फिर अंदर आओ।","rp.e.vuoto":"भेजने से पहले कुछ लिखो।","rp.e.lungo":"संदेश बहुत लंबा है (ज़्यादा से ज़्यादा 1200 अक्षर)।","rp.e.piano":"धीरे: अगले संदेश से पहले थोड़ा रुको।","rp.e.doppio":"तुमने अभी यही संदेश लिखा था।","rp.e.motivo":"कोई कारण चुनो।","rp.e.messaggio":"इस संदेश की रिपोर्ट नहीं हो सकती।","rp.e.tuo":"अपने संदेश की रिपोर्ट नहीं कर सकते।","rp.e.solo_admin":"यह सिर्फ़ प्रबंधन कर सकता है।","rp.e.persona":"इस व्यक्ति को हटाया नहीं जा सकता।"});
+Object.assign(STR.bn, {"map.p.corvi":"দাঁড়কাকের মিনার","map.d.corvi":"তোমার বার্তা: বন্ধু আর গ্রুপের সঙ্গে চ্যাট","map.p.ritratti":"প্রতিকৃতিশালা","map.d.ritratti":"প্রতিকৃতির গ্যালারি: তোমার প্রোফাইল","map.p.tesoreria":"কোষাগার","map.d.tesoreria":"LUX COMICS-এর পাশে দাঁড়াও","map.p.fontana":"ঝরনা","map.d.fontana":"উত্তরের ঝরনা: সাধারণ প্রশ্ন","map.p.orologio":"ঘড়িঘর","map.d.orologio":"ঘড়িঘর: সাইট এখন কেমন চলছে","map.p.leggi":"দরবার","map.d.leggi":"আইনের দরবার: সাইটের নিয়ম, গোপনীয়তা আর সহজলভ্যতা","map.laws.rules":"সাইটের নিয়ম","map.laws.privacy":"গোপনীয়তা","map.laws.access":"সহজলভ্যতা","map.profileLogin":"প্রতিকৃতির গ্যালারি তোমার প্রোফাইল: ভেতরে যেতে লগ ইন করো।","map.login":"লগ ইন","map.l.albero":"প্রাচীন বৃক্ষ","map.l.cerchio":"পাথরের বৃত্ত","map.l.torremago":"জাদুকরের মিনার","map.l.rovine":"ধ্বংসাবশেষ","map.l.cascata":"জলপ্রপাত","map.l.gorgo":"ঘূর্ণি","map.l.relitto":"ভাঙা জাহাজ","map.l.isolavolante":"ভাসমান দ্বীপ","map.l.sirene":"মৎস্যকন্যার পাথর","map.l.nido":"ড্রাগনের গুহা","map.l.ossa":"দানবের হাড়","map.l.porta":"তারার দরজা","map.wakeHint":"চামড়ার পাতাটা ছুঁয়ে জাগাও","map.wakeBtn":"মানচিত্র জাগাও","map.spellOpen":"শুকতারার আলোর নামে, প্রকাশিত হও।","map.spellClose":"কালি, আবার ঘুমিয়ে পড়ো।","map.closeMap":"মানচিত্র বন্ধ করো","rp.pageTitle":"মুখোশ — রোলপ্লে ঘর","rp.title":"মুখোশ","rp.sub":"নিষিদ্ধ দ্বীপের রোলপ্লে ঘর · 18+","rp.intro":"একটা ঘর বেছে নাও, একটা চরিত্র হয়ে ঢোকো, আর সবাই মিলে একটা গল্প লেখো। প্রতিটি ঘরের নিজের আবহ আছে।","rp.roomsH":"ঘরগুলো","rp.rulesH":"বাড়ির নিয়ম","rp.rule1":"শুধু প্রাপ্তবয়স্ক মানুষ, প্রাপ্তবয়স্ক চরিত্র নিয়ে।","rp.rule2":"কোনো বাস্তব মানুষ বা ব্যক্তিগত তথ্য নয়, তোমার বা অন্য কারও নয়।","rp.rule3":"সবার প্রতি সম্মান: হয়রানি নয়, ঘৃণা নয়।","rp.rule4":"অ্যাকাউন্ট ছাড়া 10 মিনিট থাকা যায়; তারপর চালিয়ে যেতে নিবন্ধন করো।","rp.rule5":"কোনো বার্তা সীমা ছাড়িয়েছে? ⋯ চেপে রিপোর্ট করো: সাইটের পরিচালনা দেখবে।","rp.guestLobby":"অ্যাকাউন্ট থাকলে যতক্ষণ খুশি থাকো আর চরিত্রটা রেখে দাও। নিবন্ধন বিনামূল্যে।","rp.register":"নিবন্ধন করো","rp.login":"লগ ইন","rp.backMap":"মানচিত্রে ফেরো","rp.loading":"ঘরগুলো খুলছি…","rp.noRooms":"এখন কোনো ঘর খোলা নেই।","rp.notReady":"ঘরগুলো এখনই খুলবে: একটু পরে আবার চেষ্টা করো।","rp.retry":"আবার চেষ্টা করো","rp.present0":"এখন ফাঁকা","rp.present1":"ভেতরে 1 জন","rp.presentN":"ভেতরে {n} জন","rp.onlyReg":"শুধু অ্যাকাউন্ট দিয়ে","rp.closed":"বন্ধ","rp.enter":"ঢোকো","rp.gateH":"মুখোশ প্রাপ্তবয়স্কদের জন্য","rp.gateP":"ঢুকতে নিশ্চিত করো যে তোমার বয়স অন্তত 18, যেমন 18+ কমিকসের জন্য।","rp.gateBtn":"আমার বয়স 18 বা তার বেশি","rp.charH":"তোমার চরিত্র","rp.charName":"চরিত্রের নাম","rp.charNameHint":"2 থেকে 32 অক্ষর। বাস্তব মানুষের নাম নয়।","rp.charBio":"সে কে, এক লাইনে (ঐচ্ছিক)","rp.charColor":"নামের রং","rp.color":"রং","rp.adult":"আমার বয়স অন্তত 18 আর আমার চরিত্র প্রাপ্তবয়স্ক","rp.guestNote":"তুমি অ্যাকাউন্ট ছাড়া ঢুকছ: তোমার কাছে 10 মিনিট। যতক্ষণ খুশি থাকতে নিবন্ধন করো: বিনামূল্যে।","rp.join":"ঘরে ঢোকো","rp.cancel":"বাতিল","rp.backRooms":"ঘরগুলোতে ফেরো","rp.leave":"বেরোও","rp.people":"কে আছে","rp.guest":"অতিথি","rp.keeper":"রক্ষক","rp.kindH":"কীভাবে লেখো","rp.kind.say":"বলো","rp.kind.act":"কাজ","rp.kind.ooc":"খেলার বাইরে","rp.ph.say":"{name} কী বলে?","rp.ph.act":"{name} কী করে?","rp.ph.ooc":"খেলার বাইরে লেখো","rp.writeLabel":"তোমার বার্তা","rp.send":"পাঠাও","rp.newMsgs":"নতুন বার্তা ↓","rp.timer":"অতিথি · {t}","rp.timerAria":"বাকি সময়: {t}","rp.warn2":"আর 2 মিনিট বাকি। জায়গা না হারাতে নিবন্ধন করো।","rp.timeUpH":"তোমার 10 মিনিট শেষ","rp.timeUpP":"ভালো লেগেছে? নিবন্ধন করো (বিনামূল্যে) বা লগ ইন করো, আর যখন খুশি ঘরে ফিরে এসো।","rp.keepChar":"লগ ইন করার পর তোমার চরিত্র {name} তোমার অপেক্ষায় থাকবে।","rp.welcomeBack":"লগ ইন হয়েছে: তোমার চরিত্র নিয়ে আবার ঢোকো।","rp.more":"আরও","rp.report":"রিপোর্ট করো","rp.reportH":"এই বার্তা রিপোর্ট করো","rp.reason.minori":"অপ্রাপ্তবয়স্ক জড়িত","rp.reason.persone_reali":"বাস্তব মানুষ নিয়ে","rp.reason.molestie":"হয়রানি","rp.reason.odio":"ঘৃণা বা অপমান","rp.reason.spam":"স্প্যাম বা বিজ্ঞাপন","rp.reason.altro":"অন্য কিছু","rp.reportNote":"কিছু যোগ করতে চাও? (ঐচ্ছিক)","rp.reportSend":"রিপোর্ট পাঠাও","rp.reported":"ধন্যবাদ: সাইটের পরিচালনা এটা দেখবে।","rp.hide":"বার্তা লুকাও","rp.unhide":"বার্তা ফিরিয়ে আনো","rp.ban":"সরিয়ে দাও","rp.banH":"{name}-কে সরিয়ে দেবে?","rp.ban10":"10 মিনিটের জন্য","rp.banDay":"এক দিনের জন্য","rp.banEver":"চিরকালের জন্য","rp.banHide":"গত 24 ঘণ্টার বার্তাগুলোও লুকাও","rp.banReason":"কারণ (শুধু তুমি দেখবে)","rp.done":"হয়ে গেছে।","rp.close":"বন্ধ করো","rp.modH":"মডারেশন","rp.modReports":"রিপোর্ট","rp.modBanned":"সরানো","rp.modRooms":"ঘর","rp.modNone":"দেখার মতো কোনো রিপোর্ট নেই।","rp.modNoBan":"এখন কাউকে সরানো হয়নি।","rp.reportsN":"দেখার জন্য {n}টি রিপোর্ট","rp.reportBy":"{name}-এর রিপোর্ট","rp.noteBy":"{name} লেখে:","rp.closeReport":"রিপোর্ট বন্ধ করো","rp.unban":"সরানো তুলে নাও","rp.until":"পর্যন্ত: {t}","rp.forever":"চিরকালের জন্য","rp.roomNew":"নতুন ঘর","rp.roomEdit":"বদলাও","rp.roomSave":"সংরক্ষণ করো","rp.roomName":"ঘরের নাম","rp.roomDesc":"বিবরণ","rp.roomTheme":"ছবি আর রং","rp.roomOpen":"খোলা","rp.roomGuests":"অ্যাকাউন্ট ছাড়াও (10 মিনিট)","rp.roomClear":"ঘর পরিষ্কার করো","rp.roomClearAsk":"নিশ্চিত? আবার চাপো: সব বার্তা লুকিয়ে দেব","rp.theme.taverna":"সরাইখানা","rp.theme.ballo":"নাচঘর","rp.theme.cripte":"সমাধিকক্ষ","rp.theme.bosco":"বন","rp.theme.mare":"সমুদ্র","rp.theme.torre":"মিনার","rp.sys.entra":"{name} ঘরে ঢুকল","rp.sys.esce":"{name} ঘর থেকে বেরোল","rp.sys.allontanato":"পরিচালনা {name}-কে সরিয়ে দিয়েছে","rp.sys.pulita":"পরিচালনা ঘর পরিষ্কার করেছে","rp.room.taverna.n":"মুখোশের সরাইখানা","rp.room.taverna.d":"মুক্ত খেলা: আগুনের পাশে বসো আর বলো তুমি কে।","rp.room.ballo.n":"মর্নিংস্টার বংশের নাচের আসর","rp.room.ballo.d":"রাজপ্রাসাদে দরবারের ষড়যন্ত্র, গোপন কথা আর নাচ।","rp.room.cripte.n":"গ্রহণের সমাধিকক্ষ","rp.room.cripte.d":"ডার্ক ফ্যান্টাসি: মশাল, ছায়া আর রাতের প্রাণীদের সঙ্গে চুক্তি।","rp.e.generic":"কিছু একটা ভুল হয়েছে: আবার চেষ্টা করো।","rp.e.offline":"নেটওয়ার্ক নেই: ফিরলেই আবার চেষ্টা করব।","rp.e.notready":"ঘরগুলো এখনই খুলবে: একটু পরে আবার চেষ্টা করো।","rp.e.stanza":"এই ঘরটা আর নেই।","rp.e.chiusa":"এই ঘর এখন বন্ধ।","rp.e.nome":"চরিত্রের নামে 2 থেকে 32 অক্ষর থাকতে হবে, লিংক ছাড়া।","rp.e.nome_riservato":"এই নাম সাইটের পরিচালনার জন্য সংরক্ষিত: অন্য একটা বেছে নাও।","rp.e.eta":"18+ ঘরে প্রতিটি চরিত্র প্রাপ্তবয়স্ক: অপ্রাপ্তবয়স্কদের কথা বলা যাবে না। আবার লেখো।","rp.e.minore":"তোমার প্রোফাইলের জন্মতারিখ অনুযায়ী তোমার বয়স এখনও 18 হয়নি: মুখোশ তোমার জন্য খোলা নয়।","rp.e.adulti":"ঢুকতে নিশ্চিত করো যে তোমার বয়স অন্তত 18।","rp.e.solo_registrati":"এই ঘরে শুধু অ্যাকাউন্ট দিয়ে ঢোকা যায়।","rp.e.allontanato":"এখন তুমি ঘরে ঢুকতে পারবে না: পরিচালনা কিছু সময়ের জন্য সরিয়ে দিয়েছে।","rp.e.tempo_finito":"তোমার 10 মিনিট শেষ: চালিয়ে যেতে নিবন্ধন করো।","rp.e.troppi_ospiti":"এখন অ্যাকাউন্ট ছাড়া অনেক মানুষ ঢুকছে: সঙ্গে সঙ্গে ঢুকতে নিবন্ধন করো।","rp.e.entra":"তুমি ঘরের বাইরে: হলঘর থেকে আবার ঢোকো।","rp.e.vuoto":"পাঠানোর আগে কিছু লেখো।","rp.e.lungo":"বার্তাটা খুব লম্বা (সর্বোচ্চ 1200 অক্ষর)।","rp.e.piano":"ধীরে: পরের বার্তার আগে একটু অপেক্ষা করো।","rp.e.doppio":"তুমি এইমাত্র একই বার্তা লিখেছ।","rp.e.motivo":"একটা কারণ বেছে নাও।","rp.e.messaggio":"এই বার্তা রিপোর্ট করা যায় না।","rp.e.tuo":"নিজের বার্তা রিপোর্ট করা যায় না।","rp.e.solo_admin":"এটা শুধু পরিচালনা করতে পারে।","rp.e.persona":"এই মানুষটিকে সরানো যায় না।"});
+Object.assign(STR.ar, {"map.p.corvi":"برج الغربان","map.d.corvi":"رسائلك: المحادثات مع الأصدقاء والمجموعات","map.p.ritratti":"قاعة الصور","map.d.ritratti":"معرض الصور الشخصية: ملفك الشخصي","map.p.tesoreria":"الخزانة","map.d.tesoreria":"ادعم LUX COMICS","map.p.fontana":"النافورة","map.d.fontana":"نافورة الأجوبة: الأسئلة الشائعة","map.p.orologio":"برج الساعة","map.d.orologio":"برج الساعة: حالة الموقع الآن","map.p.leggi":"الديوان","map.d.leggi":"ديوان القوانين: قواعد الموقع والخصوصية وإمكانية الوصول","map.laws.rules":"قواعد الموقع","map.laws.privacy":"الخصوصية","map.laws.access":"إمكانية الوصول","map.profileLogin":"معرض الصور هو ملفك الشخصي: سجّل الدخول لتدخل.","map.login":"تسجيل الدخول","map.l.albero":"الشجرة العتيقة","map.l.cerchio":"دائرة الحجارة","map.l.torremago":"برج الساحر","map.l.rovine":"الأطلال","map.l.cascata":"الشلال","map.l.gorgo":"الدوامة","map.l.relitto":"حطام السفينة","map.l.isolavolante":"الجزيرة الطائرة","map.l.sirene":"صخرة الحوريات","map.l.nido":"عرين التنين","map.l.ossa":"عظام العملاق","map.l.porta":"بوابة النجوم","map.wakeHint":"المس الرقّ لتوقظه","map.wakeBtn":"أيقظ الخريطة","map.spellOpen":"بنور نجمة الصباح، اكشفي عن نفسك.","map.spellClose":"أيها الحبر، عد إلى النوم.","map.closeMap":"أغلق الخريطة","rp.pageTitle":"الأقنعة — غرف لعب الأدوار","rp.title":"الأقنعة","rp.sub":"غرف لعب الأدوار في الجزيرة المحرّمة · 18+","rp.intro":"اختر غرفة، وادخل بشخصية، واكتبوا معًا قصة. لكل غرفة أجواؤها.","rp.roomsH":"الغرف","rp.rulesH":"قواعد الدار","rp.rule1":"للبالغين فقط، بشخصيات بالغة.","rp.rule2":"لا أشخاص حقيقيين ولا بيانات شخصية، لا لك ولا لغيرك.","rp.rule3":"احترام الجميع: لا تحرّش ولا كراهية.","rp.rule4":"من دون حساب يمكنك البقاء 10 دقائق، ثم سجّل لتتابع.","rp.rule5":"رسالة غير لائقة؟ اضغط ⋯ وأبلغ عنها: إدارة الموقع ستراجعها.","rp.guestLobby":"مع حساب تبقى كما تشاء وتحتفظ بشخصيتك. التسجيل مجاني.","rp.register":"سجّل","rp.login":"تسجيل الدخول","rp.backMap":"العودة إلى الخريطة","rp.loading":"أفتح الغرف…","rp.noRooms":"لا توجد غرف مفتوحة الآن.","rp.notReady":"الغرف على وشك أن تُفتح: حاول بعد قليل.","rp.retry":"حاول مجددًا","rp.present0":"فارغة الآن","rp.present1":"شخص واحد في الداخل","rp.presentN":"في الداخل: {n}","rp.onlyReg":"بحساب فقط","rp.closed":"مغلقة","rp.enter":"ادخل","rp.gateH":"الأقنعة للبالغين","rp.gateP":"لتدخل، أكّد أن عمرك 18 عامًا على الأقل، كما في قصص 18+.","rp.gateBtn":"عمري 18 عامًا أو أكثر","rp.charH":"شخصيتك","rp.charName":"اسم الشخصية","rp.charNameHint":"من 2 إلى 32 حرفًا. لا أسماء لأشخاص حقيقيين.","rp.charBio":"من هي، في سطر واحد (اختياري)","rp.charColor":"لون الاسم","rp.color":"اللون","rp.adult":"عمري 18 عامًا على الأقل وشخصيتي بالغة","rp.guestNote":"تدخل بلا حساب: لديك 10 دقائق. لتبقى كما تشاء، سجّل: مجانًا.","rp.join":"ادخل الغرفة","rp.cancel":"إلغاء","rp.backRooms":"العودة إلى الغرف","rp.leave":"اخرج","rp.people":"من هنا","rp.guest":"ضيف","rp.keeper":"الحارس","rp.kindH":"طريقة الكتابة","rp.kind.say":"كلام","rp.kind.act":"فعل","rp.kind.ooc":"خارج اللعب","rp.ph.say":"ماذا يقول {name}؟","rp.ph.act":"ماذا يفعل {name}؟","rp.ph.ooc":"اكتب خارج اللعب","rp.writeLabel":"رسالتك","rp.send":"أرسل","rp.newMsgs":"رسائل جديدة ↓","rp.timer":"ضيف · {t}","rp.timerAria":"الوقت المتبقي: {t}","rp.warn2":"بقيت دقيقتان. سجّل حتى لا تفقد مكانك.","rp.timeUpH":"انتهت دقائقك العشر","rp.timeUpP":"هل أعجبك؟ سجّل (مجانًا) أو سجّل الدخول، وعد إلى الغرفة متى شئت.","rp.keepChar":"شخصيتك {name} في انتظارك بعد تسجيل الدخول.","rp.welcomeBack":"تم تسجيل الدخول: ادخل من جديد بشخصيتك.","rp.more":"المزيد","rp.report":"إبلاغ","rp.reportH":"أبلغ عن هذه الرسالة","rp.reason.minori":"تتعلق بقاصرين","rp.reason.persone_reali":"تتحدث عن أشخاص حقيقيين","rp.reason.molestie":"تحرّش","rp.reason.odio":"كراهية أو شتائم","rp.reason.spam":"رسائل مزعجة أو إعلانات","rp.reason.altro":"شيء آخر","rp.reportNote":"هل تريد إضافة شيء؟ (اختياري)","rp.reportSend":"أرسل البلاغ","rp.reported":"شكرًا: ستراجعه إدارة الموقع.","rp.hide":"أخفِ الرسالة","rp.unhide":"أعد الرسالة","rp.ban":"إبعاد","rp.banH":"إبعاد {name}؟","rp.ban10":"لمدة 10 دقائق","rp.banDay":"ليوم واحد","rp.banEver":"إلى الأبد","rp.banHide":"أخفِ أيضًا رسائله في آخر 24 ساعة","rp.banReason":"السبب (تراه أنت فقط)","rp.done":"تم.","rp.close":"إغلاق","rp.modH":"الإشراف","rp.modReports":"البلاغات","rp.modBanned":"حالات الإبعاد","rp.modRooms":"الغرف","rp.modNone":"لا توجد بلاغات للمراجعة.","rp.modNoBan":"لا يوجد إبعاد الآن.","rp.reportsN":"بلاغات للمراجعة: {n}","rp.reportBy":"بلاغ من {name}","rp.noteBy":"يكتب {name}:","rp.closeReport":"أغلق البلاغ","rp.unban":"ارفع الإبعاد","rp.until":"حتى: {t}","rp.forever":"إلى الأبد","rp.roomNew":"غرفة جديدة","rp.roomEdit":"تعديل","rp.roomSave":"حفظ","rp.roomName":"اسم الغرفة","rp.roomDesc":"الوصف","rp.roomTheme":"الرسم واللون","rp.roomOpen":"مفتوحة","rp.roomGuests":"أيضًا لمن ليس لديه حساب (10 دقائق)","rp.roomClear":"نظّف الغرفة","rp.roomClearAsk":"متأكد؟ اضغط مرة أخرى: سأخفي كل الرسائل","rp.theme.taverna":"حانة","rp.theme.ballo":"قاعة رقص","rp.theme.cripte":"سراديب","rp.theme.bosco":"غابة","rp.theme.mare":"بحر","rp.theme.torre":"برج","rp.sys.entra":"دخل {name} الغرفة","rp.sys.esce":"خرج {name} من الغرفة","rp.sys.allontanato":"أبعدت الإدارة {name}","rp.sys.pulita":"نظّفت الإدارة الغرفة","rp.room.taverna.n":"حانة الأقنعة","rp.room.taverna.d":"لعب حر: اجلس قرب النار واحكِ من أنت.","rp.room.ballo.n":"حفل آل مورنينغستار","rp.room.ballo.d":"مؤامرات البلاط والأسرار والرقص في القصر الملكي.","rp.room.cripte.n":"سراديب الكسوف","rp.room.cripte.d":"فانتازيا مظلمة: مشاعل وظلال ومواثيق مع مخلوقات الليل.","rp.e.generic":"حدث خطأ: حاول مجددًا.","rp.e.offline":"لا توجد شبكة: سأحاول مجددًا فور عودتها.","rp.e.notready":"الغرف على وشك أن تُفتح: حاول بعد قليل.","rp.e.stanza":"هذه الغرفة لم تعد موجودة.","rp.e.chiusa":"هذه الغرفة مغلقة الآن.","rp.e.nome":"يجب أن يكون اسم الشخصية من 2 إلى 32 حرفًا، بلا روابط.","rp.e.nome_riservato":"هذا الاسم محجوز لإدارة الموقع: اختر اسمًا آخر.","rp.e.eta":"في غرف 18+ كل الشخصيات بالغة: لا يجوز الحديث عن قاصرين. أعد كتابة النص.","rp.e.minore":"بحسب تاريخ الميلاد في ملفك، لم تبلغ 18 عامًا بعد: الأقنعة غير مفتوحة لك.","rp.e.adulti":"لتدخل، أكّد أن عمرك 18 عامًا على الأقل.","rp.e.solo_registrati":"لا يُدخل هذه الغرفة إلا بحساب.","rp.e.allontanato":"لا يمكنك دخول الغرف الآن: قررت الإدارة إبعادًا مؤقتًا.","rp.e.tempo_finito":"انتهت دقائقك العشر: سجّل لتتابع.","rp.e.troppi_ospiti":"يدخل الآن عدد كبير جدًا من الأشخاص بلا حساب: سجّل لتدخل فورًا.","rp.e.entra":"أنت خارج الغرفة: ادخل من جديد من القاعة.","rp.e.vuoto":"اكتب شيئًا قبل الإرسال.","rp.e.lungo":"الرسالة طويلة جدًا (1200 حرف على الأكثر).","rp.e.piano":"على مهل: انتظر قليلًا قبل الرسالة التالية.","rp.e.doppio":"كتبت للتو الرسالة نفسها.","rp.e.motivo":"اختر سببًا.","rp.e.messaggio":"لا يمكن الإبلاغ عن هذه الرسالة.","rp.e.tuo":"لا يمكنك الإبلاغ عن رسالتك.","rp.e.solo_admin":"الإدارة وحدها تستطيع ذلك.","rp.e.persona":"لا يمكن إبعاد هذا الشخص."});
+Object.assign(STR.pnb, {"map.p.corvi":"کانواں دا مینار","map.d.corvi":"تہاڈے سنیہے: یاراں تے گروپاں نال گل بات","map.p.ritratti":"تصویراں دا گھر","map.d.ritratti":"تصویراں دی گیلری: تہاڈی پروفائل","map.p.tesoreria":"خزانہ","map.d.tesoreria":"LUX COMICS دا ساتھ دیو","map.p.fontana":"فوارہ","map.d.fontana":"جواباں دا فوارہ: اکثر پچھے جان والے سوال","map.p.orologio":"گھنٹہ گھر","map.d.orologio":"گھنٹہ گھر: سائٹ ہن کیویں چل رہی اے","map.p.leggi":"دربار","map.d.leggi":"قانوناں دا دربار: سائٹ دے اصول، رازداری تے رسائی","map.laws.rules":"سائٹ دے اصول","map.laws.privacy":"رازداری","map.laws.access":"رسائی","map.profileLogin":"تصویراں دی گیلری تہاڈی پروفائل اے: اندر جان لئی لاگ ان کرو۔","map.login":"لاگ ان","map.l.albero":"پرانا رکھ","map.l.cerchio":"پتھراں دا گھیرا","map.l.torremago":"جادوگر دا مینار","map.l.rovine":"کھنڈر","map.l.cascata":"آبشار","map.l.gorgo":"گھمن گھیری","map.l.relitto":"ٹٹا جہاز","map.l.isolavolante":"اڈدا جزیرہ","map.l.sirene":"جل پریاں دی چٹان","map.l.nido":"اژدہے دی کھڈ","map.l.ossa":"دیو دیاں ہڈیاں","map.l.porta":"تاریاں دا بوہا","map.wakeHint":"چمڑے دے کاغذ نوں چھوہ کے جگاؤ","map.wakeBtn":"نقشہ جگاؤ","map.spellOpen":"صبح دے تارے دی لو دی قسم، ظاہر ہو جا۔","map.spellClose":"سیاہی، فیر سوں جا۔","map.closeMap":"نقشہ بند کرو","rp.pageTitle":"مکھوٹے — رول پلے کمرے","rp.title":"مکھوٹے","rp.sub":"منع کیتے جزیرے دے رول پلے کمرے · 18+","rp.intro":"اک کمرہ چنو، کسے کردار بن کے اندر آؤ تے رل کے اک کہانی لکھو۔ ہر کمرے دا اپنا ماحول اے۔","rp.roomsH":"کمرے","rp.rulesH":"گھر دے اصول","rp.rule1":"صرف بالغ لوک، بالغ کرداراں نال۔","rp.rule2":"اصلی لوک تے ذاتی معلومات نہیں، نہ تہاڈیاں نہ کسے ہور دیاں۔","rp.rule3":"ہر کسے دی عزت: نہ تنگ کرنا، نہ نفرت۔","rp.rule4":"اکاؤنٹ توں بغیر 10 منٹ رہ سکدے او، فیر جاری رکھن لئی رجسٹر کرو۔","rp.rule5":"کوئی سنیہا ٹھیک نہیں؟ ⋯ دبا کے رپورٹ کرو: سائٹ دی انتظامیہ ویکھے گی۔","rp.guestLobby":"اکاؤنٹ نال جنا چاہو رہو تے اپنا کردار سنبھال کے رکھو۔ رجسٹر کرنا مفت اے۔","rp.register":"رجسٹر کرو","rp.login":"لاگ ان","rp.backMap":"نقشے تے واپس جاؤ","rp.loading":"کمرے کھول رہیا آں…","rp.noRooms":"ہن کوئی کمرہ کھلا نہیں۔","rp.notReady":"کمرے بس کھلن والے نیں: تھوڑی دیر بعد فیر کوشش کرو۔","rp.retry":"فیر کوشش کرو","rp.present0":"ہلے خالی","rp.present1":"اندر 1 بندہ","rp.presentN":"اندر {n} لوک","rp.onlyReg":"صرف اکاؤنٹ نال","rp.closed":"بند","rp.enter":"اندر جاؤ","rp.gateH":"مکھوٹے بالغاں لئی نیں","rp.gateP":"اندر جان لئی پکا کرو کہ تہاڈی عمر گھٹ توں گھٹ 18 سال اے، جیویں 18+ کامکس لئی۔","rp.gateBtn":"میری عمر 18 یا ایس توں ودھ اے","rp.charH":"تہاڈا کردار","rp.charName":"کردار دا ناں","rp.charNameHint":"2 توں 32 اکھر۔ اصلی لوکاں دے ناں نہیں۔","rp.charBio":"اوہ کون اے، اک سطر وچ (مرضی نال)","rp.charColor":"ناں دا رنگ","rp.color":"رنگ","rp.adult":"میری عمر گھٹ توں گھٹ 18 سال اے تے میرا کردار بالغ اے","rp.guestNote":"تسیں اکاؤنٹ توں بغیر آ رہے او: تہاڈے کول 10 منٹ نیں۔ جنا چاہو رہن لئی رجسٹر کرو: مفت اے۔","rp.join":"کمرے وچ جاؤ","rp.cancel":"رہن دیو","rp.backRooms":"کمریاں ول واپس","rp.leave":"باہر جاؤ","rp.people":"کون اے","rp.guest":"مہمان","rp.keeper":"رکھوالا","rp.kindH":"کیویں لکھدے او","rp.kind.say":"بولو","rp.kind.act":"کم","rp.kind.ooc":"کھیڈ توں باہر","rp.ph.say":"{name} کی کہندا اے؟","rp.ph.act":"{name} کی کردا اے؟","rp.ph.ooc":"کھیڈ توں باہر لکھو","rp.writeLabel":"تہاڈا سنیہا","rp.send":"بھیجو","rp.newMsgs":"نویں سنیہے ↓","rp.timer":"مہمان · {t}","rp.timerAria":"بچیا ہویا ویلا: {t}","rp.warn2":"2 منٹ بچے نیں۔ اپنی تھاں نہ گوان لئی رجسٹر کرو۔","rp.timeUpH":"تہاڈے 10 منٹ پورے ہو گئے","rp.timeUpP":"چنگا لگیا؟ رجسٹر کرو (مفت) یا لاگ ان کرو، تے جدوں چاہو کمرے وچ واپس آؤ۔","rp.keepChar":"لاگ ان توں بعد تہاڈا کردار {name} تہاڈی اڈیک کرے گا۔","rp.welcomeBack":"لاگ ان ہو گیا: اپنے کردار نال فیر اندر آؤ۔","rp.more":"ہور","rp.report":"رپورٹ کرو","rp.reportH":"ایس سنیہے دی رپورٹ کرو","rp.reason.minori":"نابالغاں نال جڑیا اے","rp.reason.persone_reali":"اصلی لوکاں بارے اے","rp.reason.molestie":"تنگ کرنا","rp.reason.odio":"نفرت یا گالھاں","rp.reason.spam":"سپیم یا اشتہار","rp.reason.altro":"کجھ ہور","rp.reportNote":"کجھ ہور دسنا اے؟ (مرضی نال)","rp.reportSend":"رپورٹ بھیجو","rp.reported":"شکریہ: سائٹ دی انتظامیہ ویکھے گی۔","rp.hide":"سنیہا لکاؤ","rp.unhide":"سنیہا واپس لیاؤ","rp.ban":"دور کرو","rp.banH":"{name} نوں دور کرنا اے؟","rp.ban10":"10 منٹ لئی","rp.banDay":"اک دن لئی","rp.banEver":"ہمیشہ لئی","rp.banHide":"پچھلے 24 گھنٹیاں دے سنیہے وی لکاؤ","rp.banReason":"وجہ (صرف تسیں ویکھو گے)","rp.done":"ہو گیا۔","rp.close":"بند کرو","rp.modH":"نگرانی","rp.modReports":"رپورٹاں","rp.modBanned":"دور کیتے لوک","rp.modRooms":"کمرے","rp.modNone":"ویکھن لئی کوئی رپورٹ نہیں۔","rp.modNoBan":"ہن کوئی دور نہیں کیتا گیا۔","rp.reportsN":"ویکھن لئی {n} رپورٹاں","rp.reportBy":"{name} دی رپورٹ","rp.noteBy":"{name} لکھدا اے:","rp.closeReport":"رپورٹ بند کرو","rp.unban":"دوری مکاؤ","rp.until":"تیکر: {t}","rp.forever":"ہمیشہ لئی","rp.roomNew":"نواں کمرہ","rp.roomEdit":"بدلو","rp.roomSave":"سانبھو","rp.roomName":"کمرے دا ناں","rp.roomDesc":"تفصیل","rp.roomTheme":"تصویر تے رنگ","rp.roomOpen":"کھلا","rp.roomGuests":"اکاؤنٹ توں بغیر لوکاں لئی وی (10 منٹ)","rp.roomClear":"کمرہ صاف کرو","rp.roomClearAsk":"پکا؟ فیر دباؤ: سارے سنیہے لکا دیاں گا","rp.theme.taverna":"سرائے","rp.theme.ballo":"ناچ گھر","rp.theme.cripte":"تہہ خانے","rp.theme.bosco":"جنگل","rp.theme.mare":"سمندر","rp.theme.torre":"مینار","rp.sys.entra":"{name} کمرے وچ آیا","rp.sys.esce":"{name} کمرے وچوں گیا","rp.sys.allontanato":"انتظامیہ نے {name} نوں دور کر دتا","rp.sys.pulita":"انتظامیہ نے کمرہ صاف کر دتا","rp.room.taverna.n":"مکھوٹیاں دی سرائے","rp.room.taverna.d":"کھلی کھیڈ: اگ کول بیٹھو تے دسو تسیں کون او۔","rp.room.ballo.n":"مارننگ سٹار گھرانے دا ناچ","rp.room.ballo.d":"شاہی محل وچ درباری سازشاں، راز تے ناچ۔","rp.room.cripte.n":"گرہن دے تہہ خانے","rp.room.cripte.d":"ڈارک فینٹسی: مشعلاں، پرچھاویں تے رات دیاں مخلوقاں نال معاہدے۔","rp.e.generic":"کجھ گڑبڑ ہو گئی: فیر کوشش کرو۔","rp.e.offline":"نیٹ ورک نہیں: واپس آندے ای فیر کوشش کراں گا۔","rp.e.notready":"کمرے بس کھلن والے نیں: تھوڑی دیر بعد فیر کوشش کرو۔","rp.e.stanza":"ایہہ کمرہ ہن نہیں رہیا۔","rp.e.chiusa":"ایہہ کمرہ ہن بند اے۔","rp.e.nome":"کردار دے ناں وچ 2 توں 32 اکھر ہون، لنک توں بغیر۔","rp.e.nome_riservato":"ایہہ ناں سائٹ دی انتظامیہ لئی رکھیا اے: کوئی ہور چنو۔","rp.e.eta":"18+ کمریاں وچ ہر کردار بالغ اے: نابالغاں دی گل نہیں ہو سکدی۔ فیر لکھو۔","rp.e.minore":"تہاڈی پروفائل دی جم تریخ موجب تہاڈی عمر ہلے 18 نہیں: مکھوٹے تہاڈے لئی کھلے نہیں۔","rp.e.adulti":"اندر جان لئی پکا کرو کہ تہاڈی عمر گھٹ توں گھٹ 18 سال اے۔","rp.e.solo_registrati":"ایس کمرے وچ صرف اکاؤنٹ نال جا سکدے او۔","rp.e.allontanato":"ہن تسیں کمریاں وچ نہیں جا سکدے: انتظامیہ نے کجھ ویلے لئی دور کیتا اے۔","rp.e.tempo_finito":"تہاڈے 10 منٹ پورے ہو گئے: جاری رکھن لئی رجسٹر کرو۔","rp.e.troppi_ospiti":"ہن بہت سارے لوک اکاؤنٹ توں بغیر آ رہے نیں: فوراً اندر جان لئی رجسٹر کرو۔","rp.e.entra":"تسیں کمرے توں باہر او: ہال وچوں فیر اندر آؤ۔","rp.e.vuoto":"بھیجن توں پہلاں کجھ لکھو۔","rp.e.lungo":"سنیہا بہت لما اے (ودھ توں ودھ 1200 اکھر)۔","rp.e.piano":"ہولی: اگلے سنیہے توں پہلاں تھوڑا رکو۔","rp.e.doppio":"تسیں ہنے ایہو سنیہا لکھیا سی۔","rp.e.motivo":"کوئی وجہ چنو۔","rp.e.messaggio":"ایس سنیہے دی رپورٹ نہیں ہو سکدی۔","rp.e.tuo":"اپنے سنیہے دی رپورٹ نہیں کر سکدے۔","rp.e.solo_admin":"ایہہ صرف انتظامیہ کر سکدی اے۔","rp.e.persona":"ایس بندے نوں دور نہیں کیتا جا سکدا۔"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1715,6 +1730,7 @@ function setLang(lang){
   try { luxMeteoRelang(); } catch(e){} // v282: il meteo (v284: il bollino accanto al logo e la sua finestra)
   try { luxV288Relang(); } catch(e){} // v288: il quiz aperto, «Tutti i fumetti»
   try { luxMapRelang(); } catch(e){} // v312: la mappa
+  try { luxRpRelang(); } catch(e){} // v314: le Maschere
   try { luxRadioRelang(); } catch(e){} // v285: la Radio aperta, la barretta, le righe della Radio in Luxtify
 }
 var titleModalRelang = false; // v227: la scheda si rifà per la lingua, non è una nuova apertura
@@ -1872,7 +1888,7 @@ var luxCoverResizeT = 0;
 
 function luxCoverBot(){ return /bot|crawl|spider|slurp|headless|lighthouse|bingpreview|facebookexternalhit|embedly/i.test(navigator.userAgent || ''); }
 function luxCoverSkipPage(){
-  return !!(document.getElementById('luxtifySection') || document.getElementById('legalSection') || document.getElementById('statusSection') || document.getElementById('blogSection') || document.getElementById('mapSection')); // v263: anche il blog (v312: e la mappa)
+  return !!(document.getElementById('luxtifySection') || document.getElementById('legalSection') || document.getElementById('statusSection') || document.getElementById('blogSection') || document.getElementById('mapSection') || document.getElementById('rpSection')); // v263: anche il blog (v312: e la mappa; v314: e le Maschere)
 }
 // v312: dal castello della mappa (index.html?entrata=1) l'ingresso c'è anche se oggi era già stato aperto
 function luxCoverAsked(){
@@ -5813,6 +5829,7 @@ function luxNudgeOpen(id){ var x = document.getElementById(id); return !!(x && !
 // i due inviti aspettano anche che si chiuda il fumetto o la finestra aperta (l'avviso dei 5 minuti no)
 function luxNudgeBlocked(i){
   if(luxCoverEl || document.getElementById('entryModeGate')) return true;
+  if(document.getElementById('mapSection')) return true; // v314: la mappa sta fuori dal sito
   if(luxNewsOpen()) return true; // v266: né sopra «Ultima notizia»
   if(['authModal', 'matureModal', 'maintenanceLock', 'nightClosureLock', 'luxResetModal'].some(luxNudgeOpen)) return true;
   var tu = document.getElementById('appTuSheet');
@@ -6477,6 +6494,7 @@ function setMatureVisible(on){
   refreshMusicLibraryIfOpen();
   var onMap = false;
   try { onMap = luxMapMatureChanged(); } catch(e){} // v312: sulla mappa la nebbia dell'isola si dirada (e si resta lì)
+  try { if(luxRpMatureChanged()) onMap = true; } catch(e){} // v314: nelle Maschere si resta lì (si entra nel salone)
   if(on && !onMap) scrollToMatureContent();
 }
 
@@ -16216,9 +16234,9 @@ function luxPdfdFileName(item, opts){
   return base + (opts && opts.descr ? '_' + (LUX_PDFD_L[opts.descr.lang] || LUX_PDFD_L.en).file : '') + '.pdf';
 }
 
-var LUX_MAP_DATA = {"W":1700,"H":1200,"places":{"castello":[780,548],"schedario":[700,652],"dossier":[664,560],"stamperia":[930,646],"novita":[836,700],"societa":[756,742],"colombaia":[902,540],"mieicomic":[604,724],"fondatore":[604,474],"oracolo":[572,610],"admin":[858,470],"radio":[1044,546],"luxtify":[1012,724],"faro":[868,1094],"maschere":[1514,344],"archivio18":[1470,482]},"caps":{"morningstar":[1064,352],"darkfantasy":[612,330],"horror":[300,432],"thriller":[246,640],"crossover":[586,790],"marvel":[262,912],"dc":[514,958],"funny":[830,930],"pixai":[1114,874],"acinfernale":[1286,716],"plotA":[1538,724],"plotB":[102,280],"plotD":[1080,96]},"banners":{"darkfantasy":[520,404],"morningstar":[1150,432],"acinfernale":[1262,806],"pixai":[1120,968],"funny":[740,1012],"crossover":[548,868],"marvel":[254,1018],"dc":[536,1044],"thriller":[252,742],"horror":[290,512],"isola":[1508,420],"plotA":[1538,770],"plotB":[128,340],"plotD":[1080,140]},"borgo":[900,812],"seas":{"west":[[92,1010],[78,790],[86,600],[110,420],[128,360]],"south":[[880,1166],[1060,1150],[1240,1158],[1380,1170]],"east":[[1180,168],[1330,144],[1480,146],[1640,178]],"gulf":[[770,250],[830,214],[900,222],[940,250]],"strait":[[1368,260],[1362,380],[1370,500],[1380,560]],"bay":[[382,880],[390,970],[404,1076]],"lake":[[474,592],[450,668],[474,736]]},"emblems":{"morningstar":"<path class=\"em-gold\" d=\"M-6 3h12l1.5 -8l-4.5 3l-3 -6l-3 6l-4.5 -3z\"/><path class=\"em-gold\" d=\"M0 -9.5l1 2.4l2.6.2-2 1.7.7 2.5-2.3-1.4-2.3 1.4.7-2.5-2-1.7 2.6-.2z\"/>","darkfantasy":"<path class=\"em-ink\" d=\"M-6 6l2 -10l2 4l2 -9l2 9l2 -4l2 10z\"/><path class=\"em-line\" d=\"M-7 6h14\"/>","horror":"<path class=\"em-bone\" d=\"M-5.5 -1q0 -7 5.5 -7q5.5 0 5.5 7q0 3 -2 4v3h-7v-3q-2 -1 -2 -4z\"/><circle class=\"em-ink\" cx=\"-2.2\" cy=\"-2\" r=\"1.5\"/><circle class=\"em-ink\" cx=\"2.2\" cy=\"-2\" r=\"1.5\"/><path class=\"em-line\" d=\"M-1.5 4v2M1.5 4v2M0 1l-.8 1.6h1.6z\"/>","thriller":"<path class=\"em-paper\" d=\"M-7 0q7 -7 14 0q-7 7 -14 0z\"/><circle class=\"em-ink\" cx=\"0\" cy=\"0\" r=\"2.6\"/><circle class=\"em-paper\" cx=\"0.8\" cy=\"-0.8\" r=\"0.7\"/>","crossover":"<path class=\"em-gold\" d=\"M0 -8l2 4h-1.2v3h3v-1.2l4 2l-4 2v-1.2h-3v3h1.2l-2 4l-2 -4h1.2v-3h-3v1.2l-4 -2l4 -2v1.2h3v-3h-1.2z\"/>","marvel":"<circle class=\"em-gold\" cx=\"0\" cy=\"0\" r=\"3.6\"/><path class=\"em-ray\" d=\"M5 0l3 0M3.5 3.5l2.1 2.1M0 5l0 3M-3.5 3.5l-2.1 2.1M-5 0l-3 0M-3.5 -3.5l-2.1 -2.1M0 -5l0 -3M3.5 -3.5l2.1 -2.1\"/>","dc":"<path class=\"em-moon\" d=\"M1.5 -7.5a7 7 0 1 0 6 9.5a5.4 5.4 0 1 1 -6 -9.5z\"/>","funny":"<path class=\"em-red\" d=\"M-7 4q1 -7 7 -9q6 2 7 9z\"/><path class=\"em-line\" d=\"M0 -5q-4 -3 -8 -1M0 -5q4 -3 8 -1\"/><circle class=\"em-gold\" cx=\"-8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"0\" cy=\"-6\" r=\"1.4\"/>","pixai":"<path class=\"em-cry\" d=\"M0 -8L5 -2L0 8L-5 -2z\"/><path class=\"em-line\" d=\"M-5 -2h10M0 -8l-2 6l2 10l2 -10z\"/>","acinfernale":"<path class=\"em-fire\" d=\"M0 8q-6 -2 -5 -8q1 -4 3 -6q0 3 2 4q1 -5 4 -6q-1 4 1 7q2 4 -1 7q-1 2 -4 2z\"/>","isola":"<path class=\"em-paper\" d=\"M-7 -3q0 -4 7 -4q7 0 7 4q-1 7 -7 8q-6 -1 -7 -8z\"/><circle class=\"em-ink\" cx=\"-2.6\" cy=\"-2.2\" r=\"1.2\"/><circle class=\"em-ink\" cx=\"2.6\" cy=\"-2.2\" r=\"1.2\"/><path class=\"em-line\" d=\"M-3 2q3 2.4 6 0\"/>","plot":"<text class=\"em-q\" x=\"0\" y=\"3.6\">?</text>"}};
+var LUX_MAP_DATA = {"W":1700,"H":1200,"places":{"castello":[780,548],"schedario":[700,652],"dossier":[664,560],"stamperia":[930,646],"novita":[836,700],"societa":[756,742],"colombaia":[902,540],"mieicomic":[604,724],"fondatore":[604,474],"oracolo":[572,610],"admin":[858,470],"radio":[1044,546],"luxtify":[1012,724],"faro":[868,1094],"maschere":[1514,344],"archivio18":[1470,482],"corvi":[975,590],"fontana":[852,628],"orologio":[882,760],"tesoreria":[682,500],"ritratti":[662,796],"leggi":[516,546]},"caps":{"morningstar":[1064,352],"darkfantasy":[612,330],"horror":[300,432],"thriller":[246,640],"crossover":[586,790],"marvel":[262,912],"dc":[514,958],"funny":[830,930],"pixai":[1114,874],"acinfernale":[1286,716],"plotA":[1538,724],"plotB":[102,280],"plotD":[1080,96]},"banners":{"darkfantasy":[520,404],"morningstar":[1150,432],"acinfernale":[1262,806],"pixai":[1120,968],"funny":[740,1012],"crossover":[548,868],"marvel":[254,1018],"dc":[536,1044],"thriller":[252,742],"horror":[290,512],"isola":[1508,420],"plotA":[1538,770],"plotB":[128,340],"plotD":[1080,140]},"borgo":[900,812],"seas":{"west":[[92,1010],[78,790],[86,600],[110,420],[128,360]],"south":[[880,1166],[1060,1150],[1240,1158],[1380,1170]],"east":[[1180,168],[1330,144],[1480,146],[1640,178]],"gulf":[[770,250],[830,214],[900,222],[940,250]],"strait":[[1368,260],[1362,380],[1370,500],[1380,560]],"bay":[[382,880],[390,970],[404,1076]],"lake":[[474,592],[450,668],[474,736]]},"emblems":{"morningstar":"<path class=\"em-gold\" d=\"M-6 3h12l1.5 -8l-4.5 3l-3 -6l-3 6l-4.5 -3z\"/><path class=\"em-gold\" d=\"M0 -9.5l1 2.4l2.6.2-2 1.7.7 2.5-2.3-1.4-2.3 1.4.7-2.5-2-1.7 2.6-.2z\"/>","darkfantasy":"<path class=\"em-ink\" d=\"M-6 6l2 -10l2 4l2 -9l2 9l2 -4l2 10z\"/><path class=\"em-line\" d=\"M-7 6h14\"/>","horror":"<path class=\"em-bone\" d=\"M-5.5 -1q0 -7 5.5 -7q5.5 0 5.5 7q0 3 -2 4v3h-7v-3q-2 -1 -2 -4z\"/><circle class=\"em-ink\" cx=\"-2.2\" cy=\"-2\" r=\"1.5\"/><circle class=\"em-ink\" cx=\"2.2\" cy=\"-2\" r=\"1.5\"/><path class=\"em-line\" d=\"M-1.5 4v2M1.5 4v2M0 1l-.8 1.6h1.6z\"/>","thriller":"<path class=\"em-paper\" d=\"M-7 0q7 -7 14 0q-7 7 -14 0z\"/><circle class=\"em-ink\" cx=\"0\" cy=\"0\" r=\"2.6\"/><circle class=\"em-paper\" cx=\"0.8\" cy=\"-0.8\" r=\"0.7\"/>","crossover":"<path class=\"em-gold\" d=\"M0 -8l2 4h-1.2v3h3v-1.2l4 2l-4 2v-1.2h-3v3h1.2l-2 4l-2 -4h1.2v-3h-3v1.2l-4 -2l4 -2v1.2h3v-3h-1.2z\"/>","marvel":"<circle class=\"em-gold\" cx=\"0\" cy=\"0\" r=\"3.6\"/><path class=\"em-ray\" d=\"M5 0l3 0M3.5 3.5l2.1 2.1M0 5l0 3M-3.5 3.5l-2.1 2.1M-5 0l-3 0M-3.5 -3.5l-2.1 -2.1M0 -5l0 -3M3.5 -3.5l2.1 -2.1\"/>","dc":"<path class=\"em-moon\" d=\"M1.5 -7.5a7 7 0 1 0 6 9.5a5.4 5.4 0 1 1 -6 -9.5z\"/>","funny":"<path class=\"em-red\" d=\"M-7 4q1 -7 7 -9q6 2 7 9z\"/><path class=\"em-line\" d=\"M0 -5q-4 -3 -8 -1M0 -5q4 -3 8 -1\"/><circle class=\"em-gold\" cx=\"-8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"0\" cy=\"-6\" r=\"1.4\"/>","pixai":"<path class=\"em-cry\" d=\"M0 -8L5 -2L0 8L-5 -2z\"/><path class=\"em-line\" d=\"M-5 -2h10M0 -8l-2 6l2 10l2 -10z\"/>","acinfernale":"<path class=\"em-fire\" d=\"M0 8q-6 -2 -5 -8q1 -4 3 -6q0 3 2 4q1 -5 4 -6q-1 4 1 7q2 4 -1 7q-1 2 -4 2z\"/>","isola":"<path class=\"em-paper\" d=\"M-7 -3q0 -4 7 -4q7 0 7 4q-1 7 -7 8q-6 -1 -7 -8z\"/><circle class=\"em-ink\" cx=\"-2.6\" cy=\"-2.2\" r=\"1.2\"/><circle class=\"em-ink\" cx=\"2.6\" cy=\"-2.2\" r=\"1.2\"/><path class=\"em-line\" d=\"M-3 2q3 2.4 6 0\"/>","plot":"<text class=\"em-q\" x=\"0\" y=\"3.6\">?</text>"},"lore":{"albero":[1128,656],"cerchio":[440,536],"torremago":[734,316],"rovine":[932,413],"cascata":[676,396],"gorgo":[1292,1126],"relitto":[302,1130],"isolavolante":[140,1096],"sirene":[1400,630],"nido":[1250,342],"ossa":[1200,918],"porta":[330,344]}};
 var LUX_MAP_ICON = '<svg class="lxc-map-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.6l5.5-2.1 6 2.1 5.5-2.1v12.8l-5.5 2.1-6-2.1-5.5 2.1z"/><path d="M9 4.5v12.8M15 6.6v12.8"/></svg>';
-/* ============ v312–v313 · LA MAPPA DELLE TERRE DI LUX ============
+/* ============ v312–v314 · LA MAPPA DELLE TERRE DI LUX ============
    Una mappa fantasy (mappa.html) con tutti i luoghi del sito: il castello porta all'ingresso, gli altri luoghi alle
    loro pagine, ogni categoria dei fumetti è una regione (le nuove compaiono da sole sulle «terre inesplorate»).
    L'Isola Proibita (18+) resta nella nebbia finché non si attivano i contenuti 18+.
@@ -16233,9 +16251,15 @@ var LUX_MAP_PLACES = {
   stamperia: { href: 'blog.html' }, novita: { href: 'novita.html' }, societa: { href: 'community.html#communitySection' },
   colombaia: { href: 'contatti.html#contattiSection' }, mieicomic: { href: 'mycomics.html#mycomics' }, fondatore: { href: 'founder.html#founder' },
   oracolo: { href: 'quiz/' }, admin: { href: 'admin.html', admin: true }, radio: { href: 'luxtify.html?radio=1' }, luxtify: { href: 'luxtify.html' },
-  faro: { href: 'guida.html' }, maschere: { isle: 1 }, archivio18: { isle: 1 }
+  faro: { href: 'guida.html' }, maschere: { isle: 1 }, archivio18: { isle: 1 },
+  // v314: tutte le stanze del sito
+  corvi: { href: 'chat.html' }, ritratti: { profile: 1 }, tesoreria: { href: 'patreon.html' }, fontana: { href: 'faq.html' },
+  orologio: { href: 'status.html' }, leggi: { laws: 1 }
 };
-var LUXMAP = { root: null, stage: null, world: null, s: 1, tx: 0, ty: 0, minS: .2, maxS: 4, ptr: {}, moved: 0, ready: false, assign: {}, raf: 0, fine: false };
+var LUX_MAP_LAWS = [['termini.html', 'map.laws.rules'], ['privacy.html', 'map.laws.privacy'], ['accessibilita.html', 'map.laws.access']];
+// il profilo: quello di chi è entrato (o l'accesso)
+function luxMapProfileHref(){ try { if(typeof isSignedIn === 'function' && isSignedIn() && typeof currentUserId === 'function' && currentUserId()) return 'profile.html?user=' + encodeURIComponent(currentUserId()); } catch(e){} return ''; }
+var LUXMAP = { root: null, stage: null, world: null, s: 1, tx: 0, ty: 0, minS: .2, maxS: 4, ptr: {}, moved: 0, ready: false, assign: {}, raf: 0, fine: false, life: false };
 var LM_NS = 'http://www.w3.org/2000/svg';
 
 function luxMapLite(){
@@ -16283,19 +16307,34 @@ function luxMapInit(){
   if(!sec || LUXMAP.root) return;
   LUXMAP.root = sec;
   document.body.classList.add('lux-map-page');
+  document.documentElement.classList.add('lux-map-full'); // v314: la mappa sta fuori dal sito (di solito l'ha già messo loader.js)
+  LUXMAP.asleep = true;
+  sec.classList.add('lm-asleep', 'lm-still');
   sec.innerHTML =
     '<h1 class="lm-h1" data-lmt="map.pageTitle">' + luxMapEsc(t('map.pageTitle')) + '</h1>' +
+    '<div class="lm-blank" aria-hidden="true"></div>' +
     '<div class="lm-stage" id="lmStage" tabindex="0" role="region" data-lmt-aria="map.aria" aria-label="' + luxMapEsc(t('map.aria')) + '" aria-describedby="lmHint">' +
       '<div class="lm-world" id="lmWorld">' +
         '<img class="lm-wash lm-wash-day" alt="" decoding="async" draggable="false">' +
         '<img class="lm-wash lm-wash-night" alt="" decoding="async" draggable="false">' +
         '<div class="lm-art lm-ink" aria-hidden="true"></div><div class="lm-art lm-fine" aria-hidden="true"></div>' +
+        '<div class="lm-shadows" aria-hidden="true"></div>' +
         '<svg class="lm-top" id="lmTop" viewBox="0 0 1700 1200" xmlns="http://www.w3.org/2000/svg"></svg>' +
+        '<div class="lm-sky" aria-hidden="true"></div>' +
         '<div class="lm-fogs" aria-hidden="true"></div>' +
         '<svg class="lm-top lm-top2" id="lmTop2" viewBox="0 0 1700 1200" xmlns="http://www.w3.org/2000/svg"><defs></defs><g class="lm-labels2" aria-hidden="true"></g><g class="lm-banners"></g></svg>' +
+        '<div class="lm-air" aria-hidden="true"></div>' +
       '</div>' +
-      '<div class="lm-loading" id="lmLoading" role="status">' + luxMapEsc(t('map.loading')) + '</div>' +
     '</div>' +
+    '<div class="lm-inkfront" aria-hidden="true"></div>' +
+    '<div class="lm-loading" id="lmLoading" role="status">' + luxMapEsc(t('map.loading')) + '</div>' +
+    // v314: la pergamena dorme finché non la si tocca
+    '<div class="lm-wake" id="lmWake">' + LUX_MAP_ROSE +
+      '<p class="lm-wake-p" data-lmt="map.wakeHint">' + luxMapEsc(t('map.wakeHint')) + '</p>' +
+      '<button type="button" class="lm-wake-btn" id="lmWakeBtn" data-lmt="map.wakeBtn">' + luxMapEsc(t('map.wakeBtn')) + '</button>' +
+    '</div>' +
+    '<p class="lm-spell" id="lmSpell" aria-live="polite" hidden></p>' +
+    '<button type="button" class="lm-exit" id="lmExit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span data-lmt="map.closeMap">' + luxMapEsc(t('map.closeMap')) + '</span></button>' +
     '<div class="lm-ctl" role="group" data-lmt-aria="map.ctl" aria-label="' + luxMapEsc(t('map.ctl')) + '">' +
       '<button type="button" class="lm-btn" data-lm="in" data-lmt-aria="map.zoomIn" data-lmt-title="map.zoomIn" aria-label="' + luxMapEsc(t('map.zoomIn')) + '" title="' + luxMapEsc(t('map.zoomIn')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>' +
       '<button type="button" class="lm-btn" data-lm="out" data-lmt-aria="map.zoomOut" data-lmt-title="map.zoomOut" aria-label="' + luxMapEsc(t('map.zoomOut')) + '" title="' + luxMapEsc(t('map.zoomOut')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>' +
@@ -16307,9 +16346,17 @@ function luxMapInit(){
     '<div class="lm-card" id="lmCard" hidden role="dialog" aria-modal="false" aria-labelledby="lmCardH"></div>' +
     '<div class="lm-list" id="lmList" hidden role="dialog" aria-modal="true" aria-labelledby="lmListH"></div>';
   LUXMAP.stage = document.getElementById('lmStage'); LUXMAP.world = document.getElementById('lmWorld');
-  luxMapSizeSection();
+  LUXMAP.stage.setAttribute('inert', ''); // (v314: mentre dorme, la mappa non si tocca e non si raggiunge con la tastiera)
   luxMapLoad();
   luxMapBindStage();
+  // v314: si sveglia dal punto toccato (col pulsante: dal pulsante); «Chiudi la mappa»
+  document.getElementById('lmWake').addEventListener('click', function(e){
+    var z = sec.getBoundingClientRect(), b = e.target.closest ? e.target.closest('.lm-wake-btn') : null;
+    if(b || !e.clientX && !e.clientY){ var br = (b || document.getElementById('lmWakeBtn')).getBoundingClientRect(); luxMapWake(br.left + br.width / 2 - z.left, br.top + br.height / 2 - z.top); return; }
+    luxMapWake(e.clientX - z.left, e.clientY - z.top);
+  });
+  document.getElementById('lmExit').addEventListener('click', luxMapExit);
+  window.addEventListener('pageshow', function(e){ if(e.persisted) luxMapReset(); }); // (tornando indietro alla mappa: di nuovo vuota)
   sec.querySelector('.lm-ctl').addEventListener('click', function(e){
     var b = e.target.closest ? e.target.closest('[data-lm]') : null;
     if(!b) return;
@@ -16320,11 +16367,10 @@ function luxMapInit(){
     else if(k === 'fit') luxMapFit(true);
     else if(k === 'list') luxMapListOpen(b);
   });
-  window.addEventListener('resize', function(){ clearTimeout(LUXMAP._rz); LUXMAP._rz = setTimeout(function(){ luxMapSizeSection(); luxMapRefit(); }, 120); });
+  window.addEventListener('resize', function(){ clearTimeout(LUXMAP._rz); LUXMAP._rz = setTimeout(luxMapRefit, 120); });
   try {
     if(window.ResizeObserver) new ResizeObserver(function(){ clearTimeout(LUXMAP._ro); LUXMAP._ro = setTimeout(luxMapRefit, 80); }).observe(LUXMAP.stage);
   } catch(e){}
-  setTimeout(luxMapSizeSection, 400); setTimeout(luxMapSizeSection, 1500); // (l'intestazione può cambiare altezza quando arrivano i caratteri)
   // il tema cambia: la mappa passa dal giorno alla notte (e si accende)
   try {
     new MutationObserver(function(){ luxMapTheme(true); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
@@ -16333,19 +16379,26 @@ function luxMapInit(){
 
 function luxMapFetch(url){ return fetch(url).then(function(r){ if(!r.ok) throw new Error(url + ' ' + r.status); return r.text(); }); }
 function luxMapLoad(){
-  var v = '?v=' + (window.LUX_VERSION || '313');
+  var v = '?v=' + (window.LUX_VERSION || '314');
   var ld = document.getElementById('lmLoading');
   if(ld){ ld.hidden = false; ld.textContent = t('map.loading'); }
   var wd = LUXMAP.world.querySelector('.lm-wash-day'), wn = LUXMAP.world.querySelector('.lm-wash-night');
   LUXMAP.washSrc = { day: 'mappa-giorno.webp' + v, night: 'mappa-notte.webp' + v };
+  LUXMAP.root.classList.remove('lm-err');
+  // v314: la mappa si sveglia solo col disegno di fondo già arrivato (al massimo si aspettano 6 secondi)
+  [wd, wn].forEach(function(img){ img.addEventListener('load', luxMapWashCheck); img.addEventListener('error', luxMapWashCheck); });
+  clearTimeout(LUXMAP._washT); LUXMAP._washT = setTimeout(function(){ LUXMAP.washOk = true; luxMapWakeIfWanted(); }, 6000);
   luxMapTheme(false);
   Promise.all([luxMapFetch('mappa-terre.svg' + v), luxMapFetch('mappa-luoghi.svg' + v)]).then(function(res){
     LUXMAP.world.querySelector('.lm-ink').innerHTML = res[0];
     luxMapBuildTop(res[1]);
+    try { luxMapLife(); } catch(e){ console.warn('[mappa viva]', e); } // v314
+    if(LUXMAP.asleep) luxMapStill(true); // (v314: mentre dorme, tutto fermo)
     LUXMAP.ready = true;
     if(ld) ld.hidden = true;
     luxMapFit(false);
     luxMapRefresh();
+    luxMapWashCheck(); // (v314: se era già stata toccata, adesso si sveglia)
     // i cartigli si misurano sulla scritta: quando arrivano i caratteri veri, si rifanno
     try {
       if(document.fonts && document.fonts.load) Promise.all([document.fonts.load('700 15px Cinzel'), document.fonts.load('600 13px Cinzel'), document.fonts.load("italic 600 11px 'Crimson Pro'")]).then(luxMapRefresh, function(){});
@@ -16353,11 +16406,12 @@ function luxMapLoad(){
     } catch(e){}
     // i dettagli (alberi, campi, tratteggi) dopo, e non con la rete lenta o il risparmio dati
     if(!luxMapLite()) setTimeout(function(){
-      luxMapFetch('mappa-dettagli.svg' + v).then(function(txt){ LUXMAP.world.querySelector('.lm-fine').innerHTML = txt; LUXMAP.fine = true; }).catch(function(){});
+      luxMapFetch('mappa-dettagli.svg' + v).then(function(txt){ LUXMAP.world.querySelector('.lm-fine').innerHTML = txt; LUXMAP.fine = true; if(LUXMAP.asleep) luxMapStill(true); }).catch(function(){});
     }, 60);
     try { luxMapHashFocus(); } catch(e){}
   }).catch(function(err){
     console.warn('[mappa]', err);
+    LUXMAP.root.classList.add('lm-err');
     if(ld){
       ld.hidden = false;
       ld.innerHTML = luxMapEsc(t('map.error')) + ' <button type="button" class="lm-retry">' + luxMapEsc(t('map.retry')) + '</button>';
@@ -16370,9 +16424,11 @@ function luxMapTheme(anim){
   var night = luxMapNight(), wd = LUXMAP.world.querySelector('.lm-wash-day'), wn = LUXMAP.world.querySelector('.lm-wash-night');
   var want = night ? wn : wd;
   if(want && !want.getAttribute('src')) want.setAttribute('src', LUXMAP.washSrc[night ? 'night' : 'day']);
+  if(want && want.complete && want.naturalWidth) setTimeout(luxMapWashCheck, 0);
   if(LUXMAP._night === night) return;
   LUXMAP._night = night;
   LUXMAP.root.classList.toggle('lm-night', night);
+  try { luxMapLifeTheme(); } catch(e){}
   LUXMAP.root.classList.toggle('lm-lighting', !!(anim && night && !luxMapReduced()));
   clearTimeout(LUXMAP._lt);
   if(anim && night) LUXMAP._lt = setTimeout(function(){ LUXMAP.root.classList.remove('lm-lighting'); }, 3200);
@@ -16396,13 +16452,15 @@ function luxMapBuildTop(svgText){
     g.removeAttribute('style');
     if(!luxMapReduced()) luxMapEl('animateTransform', { attributeName: 'transform', type: 'rotate', from: '0 14 -28', to: '360 14 -28', dur: '9s', repeatCount: 'indefinite' }, g);
   });
+  if(luxMapReduced()) Array.prototype.slice.call(top.querySelectorAll('animateTransform')).forEach(function(n){ n.parentNode.removeChild(n); }); // (v314: le navi, il gorgo, le lancette restano fermi)
   if(regions) regions.setAttribute('aria-hidden', 'true');
   var deco = top.querySelector('#lm-deco'); if(deco) deco.setAttribute('aria-hidden', 'true');
   // i luoghi diventano link (si toccano, si raggiungono con la tastiera)
   Object.keys(LUX_MAP_PLACES).forEach(function(k){
     var g = top.querySelector('#lm-ic-' + k);
     if(!g) return;
-    var a = luxMapEl('a', { 'class': 'lm-place', 'data-place': k, href: LUX_MAP_PLACES[k].href || null, role: LUX_MAP_PLACES[k].isle ? 'button' : null, tabindex: LUX_MAP_PLACES[k].isle ? '0' : null });
+    var btn = LUX_MAP_PLACES[k].isle || LUX_MAP_PLACES[k].laws || LUX_MAP_PLACES[k].profile;
+    var a = luxMapEl('a', { 'class': 'lm-place', 'data-place': k, href: LUX_MAP_PLACES[k].href || null, role: btn ? 'button' : null, tabindex: btn ? '0' : null });
     g.parentNode.insertBefore(a, g); a.appendChild(g);
     var p = D.places[k];
     // (il nome si ingrandisce dal suo punto, appena sotto il disegno: vedi luxMapLabelScale)
@@ -16434,6 +16492,12 @@ function luxMapBuildTop(svgText){
     var tp = luxMapEl('textPath', { href: '#lmSea-' + k, startOffset: '50%', 'text-anchor': 'middle', 'data-lmt': 'map.s.' + k }, tx);
     tp.textContent = t('map.s.' + k);
   });
+  // v314: i nomi delle meraviglie
+  Object.keys(D.lore || {}).forEach(function(k){
+    var q = D.lore[k];
+    var tl = luxMapEl('text', { 'class': 'lm-lore-name', x: q[0], y: q[1] + 9, 'text-anchor': 'middle', 'data-lmt': 'map.l.' + k, 'data-ax': q[0], 'data-ay': q[1] }, labels);
+    tl.textContent = t('map.l.' + k);
+  });
   // il titolo, il Borgo, la legenda
   var tt = luxMapEl('text', { 'class': 'lm-title', x: 214, y: 150, 'data-lmt': 'map.title' }, labels); tt.textContent = t('map.title');
   var st = luxMapEl('text', { 'class': 'lm-subtitle', x: 218, y: 184, 'data-lmt': 'map.sub' }, labels); st.textContent = t('map.sub');
@@ -16447,7 +16511,7 @@ function luxMapBuildTop(svgText){
     });
     var sc = luxMapEl('text', { 'class': 'lg-t lg-sc', x: 124, y: 192 }, lg); sc.textContent = '100 ' + t('map.lg.scala'); LUXMAP.scaleEl = sc;
   }
-  LUXMAP.lsLabels = Array.prototype.slice.call(LUXMAP.root.querySelectorAll('.lm-pname,.lm-sea'));
+  LUXMAP.lsLabels = Array.prototype.slice.call(LUXMAP.root.querySelectorAll('.lm-pname,.lm-sea,.lm-lore-name'));
   LUXMAP.ls = 0; // (le scritte nuove prendono subito la scala giusta)
   // le luci della notte: un alone dietro ogni luogo con le finestre
   var glows = top.querySelector('.lm-glows'), i = 0;
@@ -16541,6 +16605,14 @@ function luxMapFit(anim){
   LUXMAP.tx = z.w / 2 - cx * s; LUXMAP.ty = z.h / 2 - cy * s;
   luxMapClamp(); luxMapApply(anim);
 }
+function luxMapBusy(){
+  LUXMAP.root.classList.add('lm-busy');
+  clearTimeout(LUXMAP._busyT);
+  LUXMAP._busyT = setTimeout(function chk(){
+    if(LUXMAP.down || LUXMAP.pinch){ LUXMAP._busyT = setTimeout(chk, 300); return; }
+    LUXMAP.root.classList.remove('lm-busy');
+  }, 300);
+}
 function luxMapRefit(){
   if(!LUXMAP.ready) return;
   var z = luxMapSize();
@@ -16560,6 +16632,7 @@ function luxMapApply(anim){
   LUXMAP.world.classList.toggle('lm-anim', !!anim && !luxMapReduced());
   LUXMAP.world.style.transform = 'translate(' + LUXMAP.tx.toFixed(1) + 'px,' + LUXMAP.ty.toFixed(1) + 'px) scale(' + LUXMAP.s.toFixed(4) + ')';
   LUXMAP.root.classList.toggle('lm-far', LUXMAP.s < .5);
+  if(LUXMAP.down || LUXMAP.pinch) luxMapBusy(); // (v314: mentre si trascina, la mappa viva si ferma un attimo)
   LUXMAP.root.classList.toggle('lm-vfar', LUXMAP.s < .3); // (v313: da lontanissimo, sul telefono, i nomi dei luoghi si leggono solo avvicinandosi)
   LUXMAP.root.classList.toggle('lm-near', LUXMAP.s > 1.4);
   luxMapLabelScale(false);
@@ -16604,13 +16677,19 @@ function luxMapBindStage(){
     LUXMAP.ptr[e.pointerId] = { x: e.clientX, y: e.clientY };
     LUXMAP.down = { x: e.clientX, y: e.clientY, t: Date.now(), tx: LUXMAP.tx, ty: LUXMAP.ty };
     LUXMAP.moved = 0;
+    if(Object.keys(LUXMAP.ptr).length === 1) LUXMAP.capt = false;
     if(Object.keys(LUXMAP.ptr).length === 2){ var p = luxMapPinch(); LUXMAP.pinch = { d: p.d, s: LUXMAP.s, mx: p.mx, my: p.my, tx: LUXMAP.tx, ty: LUXMAP.ty }; }
     LUXMAP.world.classList.remove('lm-anim');
-    try { st.setPointerCapture(e.pointerId); } catch(err){}
+    // v314: il dito (o il mouse) si «aggancia» alla mappa solo quando trascina o allarga: agganciato subito, in Chrome il
+    // tocco su un luogo arrivava alla mappa e non al luogo (col mouse i luoghi non si aprivano)
   });
   st.addEventListener('pointermove', function(e){
     if(!LUXMAP.ptr[e.pointerId]) return;
     LUXMAP.ptr[e.pointerId] = { x: e.clientX, y: e.clientY };
+    if(!LUXMAP.capt && LUXMAP.down && (Object.keys(LUXMAP.ptr).length >= 2 || Math.abs(e.clientX - LUXMAP.down.x) + Math.abs(e.clientY - LUXMAP.down.y) >= 6)){
+      LUXMAP.capt = true;
+      Object.keys(LUXMAP.ptr).forEach(function(id){ try { st.setPointerCapture(+id); } catch(err){} });
+    }
     var n = Object.keys(LUXMAP.ptr).length, z = luxMapSize();
     if(n >= 2 && LUXMAP.pinch){
       var p = luxMapPinch(), s1 = Math.max(LUXMAP.minS, Math.min(LUXMAP.maxS, LUXMAP.pinch.s * p.d / LUXMAP.pinch.d));
@@ -16638,7 +16717,7 @@ function luxMapBindStage(){
     if(n === 1){ var k = Object.keys(LUXMAP.ptr)[0]; LUXMAP.down = { x: LUXMAP.ptr[k].x, y: LUXMAP.ptr[k].y, t: Date.now(), tx: LUXMAP.tx, ty: LUXMAP.ty }; }
     if(n === 0){ st.classList.remove('lm-dragging'); LUXMAP.down = null; if(LUXMAP.moved >= 6) LUXMAP.dragEnd = Date.now(); }
   };
-  st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
+  window.addEventListener('pointerup', up, true); window.addEventListener('pointercancel', up, true); // (v314: anche lasciato fuori dalla mappa)
   st.addEventListener('wheel', function(e){
     e.preventDefault();
     LUXMAP.touched = true;
@@ -16651,11 +16730,15 @@ function luxMapBindStage(){
   });
   // un tocco su un luogo, una regione o un cartiglio (non dopo aver trascinato)
   st.addEventListener('click', function(e){
-    var a = e.target.closest ? e.target.closest('a') : null;
+    var tg = e.target;
+    // (v314: se il tocco arriva alla mappa intera, si cerca cosa c'è sotto il dito)
+    if((tg === st || tg === LUXMAP.world) && e.clientX != null && document.elementFromPoint){ var under = document.elementFromPoint(e.clientX, e.clientY); if(under && st.contains(under)) tg = under; }
+    var a = tg.closest ? tg.closest('a') : null;
+    if(LUXMAP.asleep || LUXMAP.leaving){ e.preventDefault(); return; } // (v314: la mappa dorme, o sta già andando)
     if(LUXMAP.moved >= 6 && Date.now() - (LUXMAP.dragEnd || 0) < 500){ e.preventDefault(); LUXMAP.moved = 0; return; } // (dopo aver trascinato non si apre niente)
     LUXMAP.moved = 0;
     if(!a){
-      var hit = e.target.closest ? e.target.closest('.lm-hit') : null;
+      var hit = tg.closest ? tg.closest('.lm-hit') : null;
       if(hit){ e.preventDefault(); luxMapRegion(hit.getAttribute('data-rg'), hit); }
       else luxMapCardClose();
       return;
@@ -16663,7 +16746,7 @@ function luxMapBindStage(){
     e.preventDefault(); luxMapActivate(a);
   });
   st.addEventListener('keydown', function(e){
-    if(e.target !== st) return;
+    if(e.target !== st || LUXMAP.asleep || LUXMAP.leaving) return;
     var step = 80, z = luxMapSize();
     LUXMAP.touched = true;
     if(e.key === 'ArrowLeft') LUXMAP.tx += step; else if(e.key === 'ArrowRight') LUXMAP.tx -= step;
@@ -16686,22 +16769,14 @@ function luxMapActivate(a){
   if(place){
     var P = LUX_MAP_PLACES[place];
     if(P.isle){ luxMapIsle(a); return; }
-    luxMapGo(P.href, place === 'castello');
+    if(P.laws){ luxMapLaws(a); return; }
+    if(P.profile){ var ph = luxMapProfileHref(); if(ph) luxMapGo(ph, a); else luxMapCard(a, '<h3 id="lmCardH">' + luxMapEsc(t('map.p.ritratti')) + '</h3><p>' + luxMapEsc(t('map.profileLogin')) + '</p><div class="lm-card-acts"><button type="button" class="lm-card-btn lm-card-main" data-act="login">' + luxMapEsc(t('map.login')) + '</button></div>'); return; }
+    luxMapGo(P.href, a);
     return;
   }
   if(region) luxMapRegion(region, a);
 }
-function luxMapGo(href, zoomIn){
-  if(zoomIn && !luxMapReduced() && LUXMAP.ready){
-    var p = LUX_MAP_DATA.places.castello, z = luxMapSize(), s1 = Math.min(LUXMAP.maxS, LUXMAP.s * 2.4);
-    LUXMAP.tx = z.w / 2 - p[0] * s1; LUXMAP.ty = z.h / 2 - (p[1] - 40) * s1; LUXMAP.s = s1;
-    luxMapApply(true);
-    LUXMAP.root.classList.add('lm-leaving');
-    setTimeout(function(){ window.location.href = href; }, 520);
-    return;
-  }
-  window.location.href = href;
-}
+function luxMapGo(href, from){ luxMapLeave(href, luxMapPt(from)); }
 function luxMapRegion(rk, from){
   if(rk === 'isola'){ luxMapIsle(from); return; }
   if(rk === 'borgo') return;
@@ -16709,7 +16784,11 @@ function luxMapRegion(rk, from){
   if(!cat){ luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(t('map.plot')) + '</h3><p>' + luxMapEsc(t('map.plotNote')) + '</p>'); return; }
   var n = luxMapCount(cat.id);
   if(n === 0){ luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(luxMapCatName(cat)) + '</h3><p>' + luxMapEsc(t('map.empty')) + '</p>'); return; }
-  window.location.href = 'schedario.html?genere=' + encodeURIComponent(cat.id) + '#library';
+  luxMapGo('schedario.html?genere=' + encodeURIComponent(cat.id) + '#library', from);
+}
+function luxMapLaws(from){
+  luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(t('map.p.leggi')) + '</h3><p>' + luxMapEsc(t('map.d.leggi')) + '</p><div class="lm-card-acts">' +
+    LUX_MAP_LAWS.map(function(x, i){ return '<button type="button" class="lm-card-btn' + (i ? '' : ' lm-card-main') + '" data-act="go" data-href="' + luxMapEsc(x[0]) + '">' + luxMapEsc(t(x[1])) + '</button>'; }).join('') + '</div>');
 }
 function luxMapIsle(from){
   var mature = luxMapMature(), h;
@@ -16741,7 +16820,7 @@ function luxMapCard(from, html){
     } else { c.style.left = ''; c.style.top = ''; c.classList.add('lm-card-sheet'); }
   } catch(e){}
   c.querySelector('.lm-card-x').addEventListener('click', luxMapCardClose);
-  c.querySelectorAll('[data-act]').forEach(function(b){ b.addEventListener('click', function(){ luxMapCardAct(b.getAttribute('data-act')); }); });
+  c.querySelectorAll('[data-act]').forEach(function(b){ b.addEventListener('click', function(){ luxMapCardAct(b.getAttribute('data-act'), b); }); });
   var first = c.querySelector('.lm-card-main') || c.querySelector('.lm-card-x');
   try { first.focus({ preventScroll: true }); } catch(e){}
   c.onkeydown = function(e){ if(e.key === 'Escape'){ e.preventDefault(); luxMapCardClose(); } };
@@ -16753,9 +16832,12 @@ function luxMapCardClose(){
   var f = LUXMAP.cardFrom; LUXMAP.cardFrom = null;
   try { if(f && f.focus) f.focus({ preventScroll: true }); } catch(e){}
 }
-function luxMapCardAct(act){
-  if(act === 'comics'){ window.location.href = 'schedario.html?genere=adulti#library'; return; }
-  if(act === 'rooms'){ if(window.LUX_RP_READY) window.location.href = 'roleplay.html'; return; }
+function luxMapCardAct(act, btn){
+  var from = LUXMAP.cardFrom;
+  if(act === 'go' && btn){ luxMapGo(btn.getAttribute('data-href'), from); return; }
+  if(act === 'login'){ luxMapCardClose(); if(typeof openAuth === 'function') openAuth('login'); return; }
+  if(act === 'comics'){ luxMapGo('schedario.html?genere=adulti#library', from); return; }
+  if(act === 'rooms'){ if(window.LUX_RP_READY) luxMapGo('roleplay.html', from); return; }
   if(act === 'unlock'){
     luxMapCardClose();
     LUXMAP.wantMature = true;
@@ -16830,6 +16912,8 @@ function luxMapListFill(){
     var P = LUX_MAP_PLACES[k];
     if(P.admin && !admin) return;
     if(P.isle) return;
+    if(P.laws){ LUX_MAP_LAWS.forEach(function(x){ h += '<li><a href="' + luxMapEsc(x[0]) + '"><b>' + luxMapEsc(t(x[1])) + '</b><span>' + luxMapEsc(t('map.p.leggi')) + '</span></a></li>'; }); return; }
+    if(P.profile){ var ph = luxMapProfileHref(); h += '<li><a href="' + luxMapEsc(ph || 'mappa.html#ritratti') + '"' + (ph ? '' : ' data-login="1"') + '><b>' + luxMapEsc(t('map.p.' + k)) + '</b><span>' + luxMapEsc(t('map.d.' + k)) + '</span></a></li>'; return; }
     h += '<li><a href="' + luxMapEsc(P.href) + '"><b>' + luxMapEsc(t('map.p.' + k)) + '</b><span>' + luxMapEsc(t('map.d.' + k)) + '</span></a></li>';
   });
   h += '</ul><h3>' + luxMapEsc(t('map.regionsH')) + '</h3><ul>';
@@ -16845,8 +16929,16 @@ function luxMapListFill(){
   L.innerHTML = h;
   L.querySelector('.lm-list-x').addEventListener('click', luxMapListClose);
   L.addEventListener('click', function(e){ if(e.target === L) luxMapListClose(); });
+  var lg = L.querySelector('[data-login]');
+  if(lg) lg.addEventListener('click', function(e){ e.preventDefault(); luxMapListClose(); if(typeof openAuth === 'function') openAuth('login'); });
   var isle = L.querySelector('[data-isle]');
   if(isle) isle.addEventListener('click', function(e){ e.preventDefault(); luxMapListClose(); luxMapIsle(document.querySelector('.lm-place[data-place="maschere"]')); });
+  L.querySelectorAll('a[href]:not([data-login]):not([data-isle])').forEach(function(a){
+    a.addEventListener('click', function(e){
+      if(e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // (in un'altra scheda: come sempre)
+      e.preventDefault(); luxMapListClose(); luxMapLeave(a.getAttribute('href'), null);
+    });
+  });
 }
 // mappa.html#isola, #castello…: si arriva già vicini a quel posto
 function luxMapHashFocus(){
@@ -16858,17 +16950,6 @@ function luxMapHashFocus(){
   LUXMAP.s = s; LUXMAP.tx = z.w / 2 - p[0] * s; LUXMAP.ty = z.h / 2 - p[1] * s; luxMapClamp(); luxMapApply(false);
 }
 
-// la sezione riempie lo spazio fra l'intestazione e la barra in basso del telefono
-function luxMapSizeSection(){
-  var sec = LUXMAP.root;
-  if(!sec) return;
-  var top = sec.getBoundingClientRect().top + (window.pageYOffset || 0), gap = 0;
-  var bar = document.getElementById('appTabbar');
-  try {
-    if(bar && getComputedStyle(bar).display !== 'none'){ var br = bar.getBoundingClientRect(); if(br.top > window.innerHeight / 2) gap = Math.max(0, window.innerHeight - br.top); }
-  } catch(e){}
-  sec.style.setProperty('--lm-h', Math.max(320, Math.round(window.innerHeight - top - gap)) + 'px');
-}
 // la lingua cambia mentre la mappa è aperta
 function luxMapRelang(){
   if(!LUXMAP.root) return;
@@ -16880,12 +16961,988 @@ function luxMapRelang(){
   var c = document.getElementById('lmCard'); if(c && !c.hidden) luxMapCardClose();
   luxMapRefresh();
 }
+// ---------- v314: LA PERGAMENA CHE DORME ----------
+// La mappa parte vuota. Toccata (col dito o col mouse) l'inchiostro si allarga da quel punto: la scena si scopre con un cerchio
+// che cresce (clip-path) e sul bordo c'è un anello d'inchiostro (di notte, di luce) piccolo e ingrandito, leggero da muovere.
+// Mentre dorme, la mappa viva è ferma (niente lavoro per il telefono).
+var LUX_MAP_ROSE = '<svg class="lm-wake-rose" viewBox="-60 -60 120 120" aria-hidden="true"><circle r="47"/><circle r="41" stroke-dasharray="2 3"/><circle r="9"/>' +
+  '<path class="rf" d="M0-57L5-5L0 0ZM57 0L5 5L0 0ZM0 57L-5 5L0 0ZM-57 0L-5-5L0 0Z"/><path d="M0-57L-5-5L0 0M57 0L5-5M0 57L5 5M-57 0L-5 5"/>' +
+  '<path d="M30-30L4-4M30 30L4 4M-30 30L-4 4M-30-30L-4-4" stroke-dasharray="3 2"/></svg>';
+function luxMapWashCheck(){
+  if(!LUXMAP.world) return;
+  var night = luxMapNight(), img = LUXMAP.world.querySelector(night ? '.lm-wash-night' : '.lm-wash-day');
+  if(!LUXMAP.washOk && img && img.complete && img.getAttribute('src')) LUXMAP.washOk = true;
+  luxMapWakeIfWanted();
+}
+function luxMapWakeIfWanted(){
+  var w = LUXMAP.wantWake;
+  if(w && LUXMAP.ready && LUXMAP.washOk){ LUXMAP.wantWake = null; luxMapWake(w[0], w[1], w[2]); }
+}
+// il punto di un luogo (o di una scheda) sullo schermo della mappa
+function luxMapPt(el){
+  try {
+    if(!el || !el.getBoundingClientRect || !LUXMAP.root) return null;
+    var r = el.getBoundingClientRect(), z = LUXMAP.root.getBoundingClientRect();
+    if(!r.width && !r.height) return null;
+    return [r.left + r.width / 2 - z.left, r.top + r.height / 2 - z.top];
+  } catch(e){ return null; }
+}
+function luxMapFar(x, y){ var z = LUXMAP.root.getBoundingClientRect(); return Math.ceil(Math.sqrt(Math.pow(Math.max(x, z.width - x), 2) + Math.pow(Math.max(y, z.height - y), 2))) + 30; }
+function luxMapClip(x, y, r, ms, ease){
+  var st = LUXMAP.stage;
+  if(x == null){ st.style.transition = ''; st.style.webkitClipPath = ''; st.style.clipPath = ''; return; }
+  var v = 'circle(' + Math.max(0, Math.round(r)) + 'px at ' + Math.round(x) + 'px ' + Math.round(y) + 'px)';
+  st.style.transition = ms ? 'clip-path ' + ms + 'ms ' + ease + ',-webkit-clip-path ' + ms + 'ms ' + ease : 'none';
+  st.style.webkitClipPath = v; st.style.clipPath = v;
+}
+function luxMapInkFront(x, y, r0, r1, ms, ease, fade){
+  var f = LUXMAP.root.querySelector('.lm-inkfront');
+  if(!f) return;
+  f.style.transition = 'none';
+  f.style.left = Math.round(x) + 'px'; f.style.top = Math.round(y) + 'px';
+  f.style.transform = 'scale(' + (r0 / 128).toFixed(3) + ')'; f.style.opacity = '1';
+  void f.offsetWidth;
+  f.style.transition = 'transform ' + ms + 'ms ' + ease + (fade ? ',opacity ' + Math.round(ms * .45) + 'ms ease ' + Math.round(ms * .58) + 'ms' : '');
+  f.style.transform = 'scale(' + (r1 / 128).toFixed(3) + ')';
+  if(fade) f.style.opacity = '0';
+}
+// le parole dell'incantesimo, una dopo l'altra (in cinese e giapponese, un segno dopo l'altro)
+function luxMapSpell(key, hold){
+  var el = document.getElementById('lmSpell');
+  if(!el) return;
+  var txt = t(key), parts = /\s/.test(txt) ? txt.split(/(\s+)/) : (Array.from ? Array.from(txt) : txt.split(''));
+  var words = parts.filter(function(p){ return /\S/.test(p); }).length, step = Math.min(170, 1150 / Math.max(1, words)), n = 0;
+  el.innerHTML = parts.map(function(p){ return /\S/.test(p) ? '<span style="animation-delay:' + Math.round(n++ * step) + 'ms">' + luxMapEsc(p) + '</span>' : p; }).join('');
+  el.classList.remove('lm-spell-out'); el.hidden = false;
+  clearTimeout(LUXMAP._spT);
+  LUXMAP._spT = setTimeout(function(){
+    el.classList.add('lm-spell-out');
+    LUXMAP._spT = setTimeout(function(){ el.hidden = true; el.innerHTML = ''; el.classList.remove('lm-spell-out'); }, 750);
+  }, hold || 2600);
+}
+// le scintille e la goccia d'inchiostro dove si tocca
+function luxMapSparkle(x, y){
+  var R = LUXMAP.root;
+  if(!R || luxMapReduced() || !Element.prototype.animate) return;
+  var box = document.createElement('div');
+  box.className = 'lm-sparks'; box.style.left = Math.round(x) + 'px'; box.style.top = Math.round(y) + 'px';
+  var drop = document.createElement('b'); box.appendChild(drop);
+  drop.animate([{ transform: 'scale(.15)', opacity: 1 }, { transform: 'scale(2.4)', opacity: 0 }], { duration: 1100, easing: 'cubic-bezier(.2,.7,.3,1)', fill: 'forwards' });
+  for(var i = 0; i < 11; i++){
+    var sp = document.createElement('i'), a = i / 11 * Math.PI * 2 + Math.random() * .45, d = 36 + Math.random() * 74;
+    box.appendChild(sp);
+    sp.animate([{ transform: 'translate(0,0) scale(.35)', opacity: 1 }, { transform: 'translate(' + (Math.cos(a) * d).toFixed(1) + 'px,' + (Math.sin(a) * d).toFixed(1) + 'px) scale(1)', opacity: 0 }],
+      { duration: 650 + Math.random() * 550, easing: 'cubic-bezier(.2,.7,.3,1)', fill: 'forwards' });
+  }
+  R.appendChild(box);
+  setTimeout(function(){ if(box.parentNode) box.parentNode.removeChild(box); }, 1400);
+}
+// la mappa viva ferma (mentre dorme) o di nuovo in moto
+function luxMapStill(on){
+  var R = LUXMAP.root;
+  if(!R) return;
+  R.classList.toggle('lm-still', !!on);
+  R.querySelectorAll('#lmTop, #lmTop2, .lm-art > svg').forEach(function(sv){ try { if(on) sv.pauseAnimations(); else sv.unpauseAnimations(); } catch(e){} });
+}
+// svegliarla dal punto (x, y) della mappa; instant: subito, senza l'inchiostro che si allarga (le prove, «riduci il movimento»)
+function luxMapWake(x, y, instant){
+  var R = LUXMAP.root;
+  if(!R || !LUXMAP.asleep || LUXMAP.waking || LUXMAP.leaving) return false;
+  var z = R.getBoundingClientRect();
+  if(x == null || isNaN(x)){ x = z.width / 2; y = z.height / 2; }
+  if(!LUXMAP.ready || !LUXMAP.washOk){ LUXMAP.wantWake = [x, y, !!instant]; R.classList.add('lm-wantwake'); return false; } // (arriva fra poco: si sveglia appena c'è)
+  LUXMAP.waking = true; LUXMAP.wantWake = null;
+  R.classList.remove('lm-wantwake');
+  var st = LUXMAP.stage;
+  var done = function(){
+    if(!LUXMAP.waking) return;
+    LUXMAP.waking = false; LUXMAP.asleep = false;
+    luxMapClip(null);
+    st.removeAttribute('inert');
+    luxMapStill(false); // (l'inchiostro scopre un disegno fermo, che poi prende vita: le nuvole, gli uccelli, il drago)
+    R.classList.remove('lm-asleep', 'lm-waking'); R.classList.add('lm-awake');
+    try { var c = document.getElementById('lmCard'), l = document.getElementById('lmList'); if((!c || c.hidden) && (!l || l.hidden)) st.focus({ preventScroll: true }); } catch(e){}
+  };
+  if(instant || luxMapReduced()){ R.classList.remove('lm-asleep'); done(); return true; }
+  var far = luxMapFar(x, y);
+  luxMapClip(x, y, 0, 0);
+  R.classList.add('lm-waking'); R.classList.remove('lm-asleep');
+  void st.offsetWidth;
+  luxMapClip(x, y, far, 2200, 'cubic-bezier(.4,.05,.2,1)');
+  luxMapInkFront(x, y, 0, far, 2200, 'cubic-bezier(.4,.05,.2,1)', true);
+  luxMapSpell('map.spellOpen', 2500);
+  luxMapSparkle(x, y);
+  clearTimeout(LUXMAP._wakeT); LUXMAP._wakeT = setTimeout(done, 2250);
+  return true;
+}
+// l'inchiostro torna nel punto (x, y) e la mappa si riaddormenta; poi cb
+function luxMapSleepTo(x, y, ms, cb){
+  var R = LUXMAP.root, far = luxMapFar(x, y), ease = 'cubic-bezier(.55,0,.8,.45)';
+  luxMapCardClose();
+  var tip = document.getElementById('lmTip'); if(tip) tip.hidden = true;
+  R.classList.remove('lm-awake'); R.classList.add('lm-sleeping');
+  luxMapClip(x, y, far, 0);
+  void LUXMAP.stage.offsetWidth;
+  luxMapClip(x, y, 0, ms, ease);
+  luxMapInkFront(x, y, far, 0, ms, ease, false);
+  setTimeout(function(){
+    LUXMAP.asleep = true;
+    LUXMAP.stage.setAttribute('inert', '');
+    R.classList.remove('lm-sleeping'); R.classList.add('lm-asleep', 'lm-gone');
+    var f = R.querySelector('.lm-inkfront'); if(f){ f.style.transition = 'none'; f.style.opacity = '0'; }
+    luxMapStill(true);
+    if(cb) cb();
+  }, ms + 30);
+}
+// andare in un luogo: l'inchiostro rientra lì, poi la pagina (che arriva sotto la tenda)
+function luxMapLeave(href, pt){
+  if(!href || LUXMAP.leaving || !LUXMAP.root) return;
+  LUXMAP.leaving = true;
+  luxCurtainMark(href);
+  var go = function(){ window.location.href = href; };
+  clearTimeout(LUXMAP._leaveT);
+  LUXMAP._leaveT = setTimeout(function(){ if(document.visibilityState !== 'hidden') luxMapReset(); }, 9000); // (se la pagina non cambia, la mappa torna come prima)
+  if(LUXMAP.asleep || luxMapReduced()){ go(); return; }
+  var z = LUXMAP.root.getBoundingClientRect();
+  if(!pt) pt = [z.width / 2, z.height / 2];
+  luxMapSleepTo(pt[0], pt[1], 620, go);
+}
+// «Chiudi la mappa»: «Inchiostro, torna a dormire.», la mappa si svuota e si torna dov'eri (o all'ingresso)
+function luxMapExit(){
+  if(LUXMAP.leaving || !LUXMAP.root) return;
+  var back = luxMapBackHref(), R = LUXMAP.root;
+  LUXMAP.leaving = true;
+  luxCurtainMark(back);
+  var go = function(){ window.location.href = back; };
+  clearTimeout(LUXMAP._leaveT);
+  LUXMAP._leaveT = setTimeout(function(){ if(document.visibilityState !== 'hidden') luxMapReset(); }, 9000);
+  if(luxMapReduced()){ go(); return; }
+  luxMapSpell('map.spellClose', 1500);
+  if(LUXMAP.asleep){ R.classList.add('lm-gone'); setTimeout(go, 1300); return; }
+  try { luxMapListClose(); } catch(e){}
+  var z = R.getBoundingClientRect();
+  luxMapSleepTo(z.width / 2, z.height / 2, 1250, function(){ setTimeout(go, 300); });
+}
+function luxMapBackHref(){
+  var f = '';
+  try { f = sessionStorage.getItem('lux_map_from') || ''; } catch(e){}
+  if(!f || /^[a-z][a-z0-9+.-]*:|^\/\/|^\/?mappa\.html/i.test(f)) f = 'index.html';
+  return f;
+}
+// di nuovo vuota e addormentata (tornando indietro alla mappa)
+function luxMapReset(){
+  var R = LUXMAP.root;
+  if(!R) return;
+  clearTimeout(LUXMAP._wakeT); clearTimeout(LUXMAP._leaveT);
+  LUXMAP.leaving = false; LUXMAP.waking = false; LUXMAP.asleep = true; LUXMAP.wantWake = null;
+  luxMapClip(null);
+  LUXMAP.stage.setAttribute('inert', '');
+  R.classList.remove('lm-awake', 'lm-waking', 'lm-sleeping', 'lm-gone', 'lm-wantwake');
+  R.classList.add('lm-asleep');
+  luxMapStill(true);
+  var f = R.querySelector('.lm-inkfront'); if(f){ f.style.transition = 'none'; f.style.opacity = '0'; }
+  var sp = document.getElementById('lmSpell'); if(sp){ sp.hidden = true; sp.innerHTML = ''; }
+}
+
+// ---------- v314: LA TENDA ----------
+// La pagina scelta sulla mappa arriva coperta dalla pergamena, che si alza appena è pronta (loader.js: curtain314). Qui si
+// segna quale pagina aspetta la tenda; e sulle altre pagine, andando alla mappa, la tenda scende prima di cambiare pagina.
+function luxCurtainMark(href){
+  try {
+    var u = String(href || '').split('#')[0].split('?')[0];
+    if(/^[a-z][a-z0-9+.-]*:|^\/\//i.test(u)) return;
+    if(u.charAt(0) !== '/') u = '/' + u.replace(/^\.\//, '');
+    sessionStorage.setItem('lux_curtain', JSON.stringify({ t: Date.now(), p: u }));
+  } catch(e){}
+}
+function luxHerePath(){
+  var n = window.__LUXC && window.__LUXC.nav;
+  if(n && n.page) return n.page + (n.search || '') + (n.hash || '');
+  return (window.location.pathname.replace(/^.*\//, '') || 'index.html') + window.location.search + window.location.hash;
+}
+// (lo stesso disegno della tenda di loader.js)
+function luxCurtainEl(){
+  var night = !document.body.classList.contains('theme-light'), el = document.createElement('div'), rod = document.createElement('div');
+  el.id = 'luxCurtain'; el.className = 'lux-curtain'; el.setAttribute('aria-hidden', 'true');
+  el.style.cssText = 'position:fixed;left:0;right:0;top:0;height:100vh;height:100lvh;z-index:2147483000;visibility:visible;pointer-events:auto;' +
+    'background:' + (night ? '#4f3f2e url(mappa-pergamena-notte.webp)' : '#dbc9a4 url(mappa-pergamena.webp)') + ' center/cover no-repeat;' +
+    'box-shadow:inset 0 0 130px rgba(' + (night ? '8,5,2,.75' : '92,56,22,.5') + '),inset 0 0 28px rgba(' + (night ? '8,5,2,.7' : '80,46,16,.45') + '),0 16px 30px rgba(0,0,0,.42);' +
+    'transform:translate3d(0,0,0);transition:transform .95s cubic-bezier(.65,0,.3,1);will-change:transform';
+  rod.style.cssText = 'position:absolute;left:-1%;right:-1%;bottom:0;height:16px;border-radius:8px;background:linear-gradient(#8a6238,#5a3a1e 52%,#2c1a0c);box-shadow:0 5px 12px rgba(0,0,0,.45)';
+  el.appendChild(rod);
+  return el;
+}
+function luxCurtainLiftEl(el){
+  if(!el) return;
+  el.style.pointerEvents = 'none';
+  el.style.transition = 'transform .9s cubic-bezier(.65,0,.3,1)';
+  requestAnimationFrame(function(){ el.style.transform = 'translate3d(0,-104%,0)'; setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 1000); });
+}
+function luxCurtainDrop(href){
+  try { sessionStorage.setItem('lux_map_from', luxHerePath()); } catch(e){}
+  var reduce = false;
+  try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch(e){}
+  if(reduce || document.getElementById('luxCurtain') || !document.body){ window.location.href = href; return; }
+  var el = luxCurtainEl();
+  el.style.transform = 'translate3d(0,-104%,0)'; el.style.transition = 'transform .62s cubic-bezier(.55,0,.35,1)';
+  document.body.appendChild(el);
+  void el.offsetWidth;
+  el.style.transform = 'translate3d(0,0,0)';
+  setTimeout(function(){ window.location.href = href; }, 660);
+  setTimeout(function(){ if(el.parentNode && document.visibilityState !== 'hidden') luxCurtainLiftEl(el); }, 9000); // (se la pagina non cambia)
+}
+// i link alla mappa (in alto, nel menu, nella barra in basso, nell'ingresso, dalle Maschere): la tenda scende, poi la mappa
+document.addEventListener('click', function(e){
+  if(e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  if(e.defaultPrevented && !window.__LUXC) return; // (qualcun altro l'ha già gestito; nell'anteprima la cornice ferma tutti i link)
+  if(document.getElementById('mapSection')) return;
+  var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+  if(!a || (a.target && a.target !== '_self') || a.hasAttribute('download')) return;
+  var h = a.getAttribute('href') || '';
+  if(!/^(?:\.\/|\/)?mappa\.html(?:[?#]|$)/i.test(h)) return;
+  e.preventDefault();
+  luxCurtainDrop(h);
+});
+// tornando indietro su una pagina lasciata con la tenda abbassata: la tenda si rialza
+window.addEventListener('pageshow', function(e){
+  if(!e.persisted) return;
+  try { sessionStorage.removeItem('lux_curtain'); } catch(err){}
+  var el = document.getElementById('luxCurtain');
+  if(el && !document.getElementById('mapSection')) luxCurtainLiftEl(el);
+});
+
 // per le prove (e per chi cerca un problema dalla console): com'è la mappa adesso, e una vista a scelta
+// ---------- v314: LA MAPPA VIVA — le nuvole con la loro ombra, il vento, gli stormi, i gabbiani, il drago, le lucciole ----------
+// Tutto è dentro il mondo della mappa (si sposta e si ingrandisce con lei) e si muove solo con trasformazioni sugli elementi
+// HTML e con la trasparenza (niente trasformazioni CSS sugli elementi SVG: su iPhone partirebbero dall'angolo della mappa).
+// Con «riduci il movimento» resta tutto fermo; con la rete lenta o il risparmio dati niente nuvole (sono immagini).
+var LUX_MAP_CLOUDS = [ // [y, larghezza, durata in secondi, ritardo, quale delle tre]
+  [150, 400, 240, -40, 0], [400, 320, 300, -170, 1], [700, 440, 270, -95, 2], [960, 350, 320, -230, 0], [560, 360, 350, -290, 1]
+];
+var LUX_MAP_WIND = [ // [x, y, ritardo in secondi]: i soffi di vento (sul mare e sulle pianure)
+  [150, 760, 0], [1220, 210, 3.2], [560, 1100, 6.1], [880, 300, 8.8], [1470, 600, 11.5], [300, 190, 14.2], [980, 840, 17], [1320, 1010, 19.6]
+];
+var LUX_MAP_FLIES = [[700, 430], [800, 432], [1090, 560], [1150, 625], [1170, 660], [740, 955], [850, 962], [290, 600], [460, 780], [1470, 525], [995, 388], [1270, 670], [380, 960], [620, 940]];
+var LUX_MAP_GLINTS = [[200, 880], [1250, 1130], [960, 1170], [1350, 200], [420, 1150], [1600, 960]];
+
+function luxMapBirdSvg(n, cls, seed){
+  // uno stormo: n uccelli, ognuno con le ali su e giù (due disegni che si alternano)
+  var h = '<svg class="lm-flock-svg ' + cls + '" viewBox="-40 -30 80 60" aria-hidden="true">', r = seed || 1;
+  for(var i = 0; i < n; i++){
+    r = (r * 9301 + 49297) % 233280; var x = (i % 2 ? 1 : -1) * Math.ceil(i / 2) * 9 + (r / 233280 - .5) * 4;
+    r = (r * 9301 + 49297) % 233280; var y = Math.ceil(i / 2) * 6 - 10 + (r / 233280 - .5) * 4, s = .8 + (r / 233280) * .4;
+    var d = (r / 233280 * .5).toFixed(2);
+    h += '<g style="--fd:-' + d + 's"><path class="lm-wa" d="M' + (x - 4 * s).toFixed(1) + ' ' + y.toFixed(1) + 'q' + (2 * s).toFixed(1) + ' ' + (-3 * s).toFixed(1) + ' ' + (4 * s).toFixed(1) + ' 0q' + (2 * s).toFixed(1) + ' ' + (-3 * s).toFixed(1) + ' ' + (4 * s).toFixed(1) + ' 0"/>' +
+         '<path class="lm-wb" d="M' + (x - 4 * s).toFixed(1) + ' ' + (y - 1).toFixed(1) + 'q' + (2 * s).toFixed(1) + ' ' + (2 * s).toFixed(1) + ' ' + (4 * s).toFixed(1) + ' 1q' + (2 * s).toFixed(1) + ' ' + (-1 * s).toFixed(1) + ' ' + (4 * s).toFixed(1) + ' -1"/></g>';
+  }
+  return h + '</svg>';
+}
+// il drago (disegno nostro): vola verso destra; le ali su e giù si alternano
+var LUX_MAP_DRAGON = '<svg class="lm-dragon-svg" viewBox="-8 -10 128 66" aria-hidden="true">' +
+  '<g class="lm-dw lm-wa"><path class="dg-far" d="M67 25Q71 9 82 1Q78 11 76 15Q82 11 88 11Q82 17 77 22Z"/><path class="dg-wing" d="M57 28Q55 11 43 -3Q49 5 51 9Q45 5 37 3Q43 9 45 13Q39 11 31 12Q39 17 43 21Q50 25 57 28Z"/>' +
+    '<path class="dg-bone" d="M57 28L43 -3M54 24L37 3M50 23L31 12"/></g>' +
+  '<g class="lm-dw lm-wb"><path class="dg-far" d="M68 30Q74 42 84 50Q78 42 77 38Q83 40 88 40Q81 35 76 32Z"/><path class="dg-wing" d="M57 30Q49 44 35 54Q43 46 45 42Q39 44 31 44Q39 40 43 36Q37 36 31 34Q43 32 57 30Z"/>' +
+    '<path class="dg-bone" d="M57 30L35 54M53 32L31 44M49 33L31 34"/></g>' +
+  '<path class="dg-body" d="M2 36Q20 30 34 32Q48 34 60 29Q72 24 84 20Q92 16 100 15L108 13L104 16Q112 17 116 20Q110 22 104 22Q96 24 90 28Q78 34 64 36Q48 39 34 37Q18 35 2 36Z"/>' +
+  '<path class="dg-body" d="M2 36L-5 32L-3 37L-6 41Z"/><path class="dg-body" d="M99 15.5L96 9L102.5 13.5ZM103 14.5L103.5 8L106.5 13.5Z"/>' +
+  '<path class="dg-line" d="M56 36l-3 7l3 -1M67 34l-2 7l3 -1M40 34q10 2 22 -1"/><circle class="dg-eye" cx="106.5" cy="17" r="1.1"/></svg>';
+var LUX_MAP_GULL = '<svg class="lm-gull-svg" viewBox="-12 -8 24 14" aria-hidden="true"><g class="lm-wa"><path class="gl-u" d="M-9 0Q-4.5 -6 0 0Q4.5 -6 9 0"/><path class="gl" d="M-9 0Q-4.5 -6 0 0Q4.5 -6 9 0"/></g>' +
+  '<g class="lm-wb"><path class="gl-u" d="M-9 -1Q-4.5 3 0 0Q4.5 3 9 -1"/><path class="gl" d="M-9 -1Q-4.5 3 0 0Q4.5 3 9 -1"/></g></svg>';
+
+function luxMapLife(){
+  var W = LUXMAP.world, v = '?v=' + (window.LUX_VERSION || '314');
+  var sh = W.querySelector('.lm-shadows'), sky = W.querySelector('.lm-sky'), air = W.querySelector('.lm-air');
+  if(!sh || !sky || !air || LUXMAP.life) return;
+  LUXMAP.life = true;
+  var lite = luxMapLite(), h1 = '', h2 = '', h3 = ''; // (rete lenta, risparmio dati, poca memoria: meno cose che si muovono)
+  // le nuvole e le loro ombre (a sud-est, sulla terra): stessa durata e stesso ritardo, così si muovono insieme
+  if(!lite){
+    // (le immagini nello stile di ogni nuvola: un indirizzo relativo vale per la pagina, in Safari come in Chrome)
+    LUXMAP.cloudImg = { day: 'mappa-nuvole.webp' + v, night: 'mappa-nuvole-notte.webp' + v, sh: 'mappa-ombre.webp' + v };
+    LUX_MAP_CLOUDS.forEach(function(c, i){
+      var w = c[1], hh = Math.round(w / 2), st = 'top:' + c[0] + 'px;width:' + w + 'px;height:' + hh + 'px;animation-duration:' + c[2] + 's;animation-delay:' + c[3] + 's;background-position:' + (c[4] * 50) + '% 0';
+      h1 += '<i class="lm-cloud-sh" style="' + st + ';margin-top:' + Math.round(hh * .55) + 'px;margin-left:' + Math.round(w * .12) + 'px;background-image:url(\'' + LUXMAP.cloudImg.sh + '\')"></i>';
+      h2 += '<i class="lm-cloud" style="' + st + '"></i>';
+    });
+  }
+  // il vento: soffi che appaiono, scivolano e svaniscono, uno dopo l'altro
+  if(!lite) LUX_MAP_WIND.forEach(function(p){
+    h2 += '<div class="lm-wind" style="left:' + p[0] + 'px;top:' + p[1] + 'px;animation-delay:' + p[2] + 's"><svg viewBox="0 -40 200 60" aria-hidden="true">' +
+          '<path d="M0 0c26 -10 52 10 78 0s52 -10 78 0c18 -7 26 -24 12 -30c-12 -5 -22 6 -12 14"/><path d="M22 12c22 -8 44 8 66 0s40 -8 58 0"/></svg></div>';
+  });
+  // il gorgo: la spirale nel Mare d'Inchiostro, che gira piano
+  var sp = function(n, a0, r0, dr){ var d = ''; for(var k = 0; k < n; k++){ var a = a0 + k * .2, r = r0 + k * dr; d += (k ? 'L' : 'M') + (60 + Math.cos(a) * r).toFixed(1) + ' ' + (33 + Math.sin(a) * r * .55).toFixed(1); } return d; };
+  var gp = (LUX_MAP_DATA.lore || {}).gorgo, gx = gp ? gp[0] : 1292, gy = gp ? gp[1] - 22 : 1104;
+  h1 += '<div class="lm-gorgo" style="left:' + gx + 'px;top:' + gy + 'px"><svg viewBox="0 0 120 66" aria-hidden="true"><path class="w1" d="' + sp(90, 0, 2.2, .29) + '"/><path class="w2" d="' + sp(70, 2.6, 3.3, .24) + '"/></svg></div>';
+  // gli stormi, i gabbiani sulle coste, il drago con la sua ombra
+  h3 += '<div class="lm-flock lm-flock-1">' + luxMapBirdSvg(7, 'lm-birds', 7) + '</div>' +
+        '<div class="lm-flock lm-flock-3">' + luxMapBirdSvg(9, 'lm-birds', 29) + '</div>';
+  [[1380, 980, 0], [330, 1060, -7], [790, 230, -4]].forEach(function(g, i){
+    h3 += '<div class="lm-gull-ring" style="left:' + g[0] + 'px;top:' + g[1] + 'px;animation-delay:' + g[2] + 's"><div class="lm-gull" style="--fd:-' + (i * .23).toFixed(2) + 's">' + LUX_MAP_GULL + '</div></div>';
+  });
+  h1 += '<div class="lm-dragon-path lm-dragon-sh"><div class="lm-dragon">' + LUX_MAP_DRAGON + '</div></div>';
+  h3 += '<div class="lm-dragon-path"><div class="lm-dragon">' + LUX_MAP_DRAGON + '</div></div>';
+  // di notte le lucciole nei boschi; di giorno i riflessi del sole sul mare
+  if(!lite) LUX_MAP_FLIES.forEach(function(p, i){ h3 += '<i class="lm-ff" style="left:' + p[0] + 'px;top:' + p[1] + 'px;animation-delay:-' + ((i * 1.37) % 5).toFixed(2) + 's"></i>'; });
+  if(!lite) LUX_MAP_GLINTS.forEach(function(p, i){ h1 += '<i class="lm-glint" style="left:' + p[0] + 'px;top:' + p[1] + 'px;animation-delay:-' + ((i * 2.1) % 7).toFixed(1) + 's"></i>'; });
+  sh.innerHTML = h1; sky.innerHTML = h2; air.innerHTML = h3;
+  luxMapLifeTheme();
+}
+// di notte le nuvole grigio-azzurre
+function luxMapLifeTheme(){
+  if(!LUXMAP.cloudImg || !LUXMAP.world) return;
+  var u = 'url(\'' + (luxMapNight() ? LUXMAP.cloudImg.night : LUXMAP.cloudImg.day) + '\')';
+  LUXMAP.world.querySelectorAll('.lm-cloud').forEach(function(e){ e.style.backgroundImage = u; });
+}
+
 window.__luxMap = {
-  state: function(){ return { ready: !!LUXMAP.ready, fine: !!LUXMAP.fine, s: LUXMAP.s, tx: LUXMAP.tx, ty: LUXMAP.ty }; },
+  state: function(){ return { ready: !!LUXMAP.ready, fine: !!LUXMAP.fine, s: LUXMAP.s, tx: LUXMAP.tx, ty: LUXMAP.ty, asleep: !!LUXMAP.asleep, waking: !!LUXMAP.waking, leaving: !!LUXMAP.leaving, wash: !!LUXMAP.washOk }; },
+  wake: function(instant){ return luxMapWake(null, null, instant !== false); },
   view: function(s, tx, ty){ if(!LUXMAP.ready) return; LUXMAP.s = s; LUXMAP.tx = tx; LUXMAP.ty = ty; luxMapClamp(); luxMapApply(false); },
   fit: function(){ if(LUXMAP.ready) luxMapFit(false); }
 };
+
+/* ============ v314 · LE MASCHERE: LE STANZE ROLEPLAY (roleplay.html, sull'Isola Proibita, 18+) ============
+   Si entra con un personaggio (nome, una riga, colore). Chi è registrato resta quanto vuole e ritrova il suo
+   personaggio; chi non è registrato riceve un pass di 10 minuti (il pass resta nel browser; finito il tempo, per
+   continuare ci si registra). Si parla, si fanno azioni o si scrive fuori dal gioco. Chiunque segnala un messaggio;
+   chi amministra nasconde i messaggi, allontana le persone, apre, chiude e pulisce le stanze.
+   Tutto passa dalle funzioni del database rp_* (file roleplay_v314.sql): il sito non legge le tabelle. La stanza si
+   aggiorna ogni 3 secondi (ogni 12 quando la pagina non si vede). Gli errori arrivano come codici «rp:…». */
+window.LUX_RP_READY = true; // (la scheda dell'Isola Proibita, sulla mappa, porta qui)
+var LUX_RP = { root: null, view: '', rooms: [], roomId: '', room: null, me: null, last: 0, ids: {}, kind: 'say', people: [], poll: 0,
+  busy: false, sending: false, off: 0, offset: 0, warned: false, expT: 0, authT: 0, overview: null, modTab: 'reports', lastFocus: null };
+var LUX_RP_COLORS = ['#e3c273', '#e2675f', '#e8954a', '#8cc46a', '#56b8b2', '#7d9bf0', '#b48cf0', '#ea7fbd'];
+var LUX_RP_THEMES = ['taverna', 'ballo', 'cripte', 'bosco', 'mare', 'torre'];
+var LUX_RP_KINDS = ['say', 'act', 'ooc'];
+var LUX_RP_REASONS = ['minori', 'persone_reali', 'molestie', 'odio', 'spam', 'altro'];
+var LUX_RP_GUEST_MS = 10 * 60 * 1000;
+// (i disegni delle stanze: linee semplici, nello stile dei luoghi della mappa)
+var LUX_RP_ICON = {
+  taverna: '<path d="M7 9h9v9a3 3 0 0 1-3 3h-3a3 3 0 0 1-3-3z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M9 6c0-1.2 1-1.6 1-2.8M12.5 6c0-1.2 1-1.6 1-2.8"/>',
+  ballo: '<path d="M12 3v3"/><path d="M5 9h14l-2 4H7z"/><path d="M8 13l-1 5M16 13l1 5M12 13v6"/><circle cx="7" cy="19" r="1"/><circle cx="17" cy="19" r="1"/><circle cx="12" cy="20" r="1"/>',
+  cripte: '<path d="M5 21V10a7 7 0 0 1 14 0v11"/><path d="M9 21v-6a3 3 0 0 1 6 0v6"/><path d="M12 4.5c1.2 1.2 1.2 2.3 0 3.2-1.2-.9-1.2-2 0-3.2z"/>',
+  bosco: '<path d="M12 3l5 7h-3l4 6H6l4-6H7z"/><path d="M12 16v5"/>',
+  mare: '<path d="M3 15c2 0 2-1.6 4.5-1.6S9.5 15 12 15s2-1.6 4.5-1.6S19 15 21 15"/><path d="M3 19c2 0 2-1.6 4.5-1.6S9.5 19 12 19s2-1.6 4.5-1.6S19 19 21 19"/><path d="M8 11l4-7 4 7"/>',
+  torre: '<path d="M7 21V8h10v13"/><path d="M6 8V4h2v2h2V4h4v2h2V4h2v4"/><path d="M10.5 21v-4a1.5 1.5 0 0 1 3 0v4"/><path d="M11 11h2"/>'
+};
+var LUX_RP_MASK = '<svg class="rp-mask" viewBox="-6 -16 132 66" aria-hidden="true">' +
+  '<path class="rp-mask-l" d="M108 13q7 -13 3 -26M112 16q10 -9 11 -24M104 12q2 -12 -2 -22"/>' +
+  '<path class="rp-mask-f" d="M4 20C14 8 40 4 60 14C80 4 106 8 116 20C114 34 104 44 90 46C78 47 70 42 64 36Q60 31 56 36C50 42 42 47 30 46C16 44 6 34 4 20Z"/>' +
+  '<path class="rp-mask-e" d="M26 26C32 19 44 19 50 26C44 31 32 31 26 26ZM70 26C76 19 88 19 94 26C88 31 76 31 70 26Z"/>' +
+  '<path class="rp-mask-l" d="M60 14q-6 -9 -16 -8M60 14q6 -9 16 -8M60 14v6M38 38q-8 3 -16 -1M82 38q8 3 16 -1M4 20q-5 10 -3 22M116 20q5 10 3 22"/></svg>';
+
+function luxRpEsc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function luxRpT(k, o){ var s = t(k); if(o) Object.keys(o).forEach(function(x){ s = s.split('{' + x + '}').join(o[x]); }); return s; }
+function luxRpGet(k){ try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch(e){ return null; } }
+function luxRpSet(k, v){ try { if(v == null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+function luxRpNow(){ return Date.now() + (LUX_RP.offset || 0); }
+function luxRpSigned(){ return typeof isSignedIn === 'function' && isSignedIn(); }
+function luxRpIsAdmin(){ return typeof isAdmin === 'function' && isAdmin(); }
+function luxRpMature(){ try { return typeof matureOnThisVisit === 'function' ? matureOnThisVisit() : false; } catch(e){ return false; } }
+function luxRpGuest(){ var g = luxRpGet('lux_rp_guest'); return g && g.token ? g : null; }
+function luxRpRoomName(r){ if(!r) return ''; var k = 'rp.room.' + r.id + '.n', s = t(k); return s !== k ? s : r.name; }
+function luxRpRoomDesc(r){ if(!r) return ''; var k = 'rp.room.' + r.id + '.d', s = t(k); return s !== k ? s : (r.description || ''); }
+function luxRpIcon(theme, cls){ return '<svg class="' + (cls || 'rp-ic') + '" viewBox="0 0 24 24" aria-hidden="true">' + (LUX_RP_ICON[theme] || LUX_RP_ICON.taverna) + '</svg>'; }
+function luxRpTimeLeft(){ var g = LUX_RP.me; if(!g || !g.guest || !g.expires_at) return null; return new Date(g.expires_at).getTime() - luxRpNow(); }
+function luxRpMMSS(ms){ ms = Math.max(0, ms); var s = Math.ceil(ms / 1000); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+
+// una funzione del database; gli errori diventano codici (rp:…, offline, notready)
+function luxRpCall(name, args){
+  var p = luxRpSigned() && typeof refreshSessionIfNeeded === 'function' ? refreshSessionIfNeeded() : Promise.resolve();
+  return p.then(function(){
+    if(!luxRpSigned()){ var g = luxRpGuest(); if(g && args && !('p_token' in args)) args.p_token = g.token; }
+    return luxRpc(name, args || {});
+  }).then(function(d){ LUX_RP.off = 0; return d; }, function(e){
+    var m = String((e && e.body && e.body.message) || (e && e.message) || ''), code = 'generic';
+    var mm = /rp:([a-z_]+)/.exec(m);
+    if(mm) code = mm[1];
+    else if(e && (e.status === 404 || (e.body && e.body.code === 'PGRST202'))) code = 'notready';
+    else if(!e || !e.status) code = 'offline';
+    var err = new Error(code); err.code = code; throw err;
+  });
+}
+function luxRpErrText(code){ var k = 'rp.e.' + code, s = t(k); return s !== k ? s : t('rp.e.generic'); }
+
+// ---------------------------------------------------------------- l'avvio
+function luxRpInit(){
+  var sec = document.getElementById('rpSection');
+  if(!sec || LUX_RP.root) return;
+  LUX_RP.root = sec;
+  document.body.classList.add('lux-rp-page');
+  sec.innerHTML = '<div class="rp-wrap" id="rpWrap"></div><div class="rp-dlg" id="rpDlg" hidden role="dialog" aria-modal="true" aria-labelledby="rpDlgH"></div>';
+  luxRpSize();
+  window.addEventListener('resize', function(){ clearTimeout(LUX_RP._rz); LUX_RP._rz = setTimeout(luxRpSize, 120); });
+  try { if(window.visualViewport) window.visualViewport.addEventListener('resize', function(){ clearTimeout(LUX_RP._vv); LUX_RP._vv = setTimeout(luxRpSize, 60); }); } catch(e){}
+  setTimeout(luxRpSize, 400); setTimeout(luxRpSize, 1500);
+  document.addEventListener('visibilitychange', function(){ if(LUX_RP.view === 'room') luxRpSchedule(document.hidden ? 12000 : 300); });
+  window.addEventListener('pagehide', function(){ if(LUX_RP.view === 'room') luxRpLeaveQuiet(); });
+  sec.addEventListener('click', luxRpClick);
+  sec.addEventListener('keydown', luxRpKey);
+  sec.addEventListener('input', luxRpInput);
+  luxRpStart();
+}
+// la pagina riempie lo spazio fra l'intestazione e la barra in basso (e si accorcia con la tastiera del telefono)
+function luxRpSize(){
+  var sec = LUX_RP.root; if(!sec) return;
+  var top = sec.getBoundingClientRect().top + (window.pageYOffset || 0), gap = 0, vh = window.innerHeight;
+  var bar = document.getElementById('appTabbar');
+  try { if(bar && getComputedStyle(bar).display !== 'none'){ var br = bar.getBoundingClientRect(); if(br.top > vh / 2) gap = Math.max(0, vh - br.top); } } catch(e){}
+  var vv = window.visualViewport, typing = document.activeElement && document.activeElement.id === 'rpText';
+  if(vv && typing && vv.height < vh - 80){ vh = vv.height + (vv.offsetTop || 0); gap = 0; }
+  sec.style.setProperty('--rp-h', Math.max(380, Math.round(vh - top - gap)) + 'px');
+}
+function luxRpStart(){
+  clearTimeout(LUX_RP.poll);
+  if(!luxRpMature()){ luxRpGate(); return; }
+  var want = (window.location.search.match(/[?&]stanza=([a-z0-9-]{2,32})/) || [])[1];
+  luxRpLobby(want);
+}
+// il 18+ si accende (con la conferma dell'età di sempre): dal cancello si entra nel salone
+function luxRpMatureChanged(){
+  if(!LUX_RP.root) return false;
+  if(luxRpMature() && LUX_RP.view === 'gate') luxRpStart();
+  if(!luxRpMature() && LUX_RP.view !== 'gate'){ luxRpLeaveQuiet(); luxRpGate(); }
+  return true;
+}
+function luxRpWrap(){ return document.getElementById('rpWrap'); }
+
+// ---------------------------------------------------------------- il cancello (18+)
+function luxRpGate(){
+  LUX_RP.view = 'gate';
+  LUX_RP.root.setAttribute('data-view', 'gate');
+  luxRpWrap().innerHTML = '<div class="rp-gate">' + LUX_RP_MASK +
+    '<h1 class="rp-h1">' + luxRpEsc(t('rp.gateH')) + '</h1><p>' + luxRpEsc(t('rp.gateP')) + '</p>' +
+    '<div class="rp-row"><button type="button" class="rp-btn rp-btn-main" data-rp="unlock">' + luxRpEsc(t('rp.gateBtn')) + '</button>' +
+    '<a class="rp-btn" href="mappa.html#isola">' + luxRpEsc(t('rp.backMap')) + '</a></div></div>';
+}
+
+// ---------------------------------------------------------------- il salone: le stanze
+function luxRpLobby(openId){
+  LUX_RP.view = 'lobby'; LUX_RP.roomId = ''; LUX_RP.room = null;
+  LUX_RP.root.setAttribute('data-view', 'lobby');
+  luxRpWrap().innerHTML = '<div class="rp-lobby">' +
+    '<header class="rp-head">' + LUX_RP_MASK + '<div><h1 class="rp-h1">' + luxRpEsc(t('rp.title')) + '</h1><p class="rp-sub">' + luxRpEsc(t('rp.sub')) + '</p></div></header>' +
+    '<p class="rp-intro">' + luxRpEsc(t('rp.intro')) + '</p>' +
+    '<div class="rp-lobby-grid"><section class="rp-rooms" aria-labelledby="rpRoomsH"><div class="rp-rooms-top"><h2 id="rpRoomsH">' + luxRpEsc(t('rp.roomsH')) + '</h2>' +
+      (luxRpIsAdmin() ? '<button type="button" class="rp-btn rp-btn-small" data-rp="mod"><span>' + luxRpEsc(t('rp.modH')) + '</span><b class="rp-badge" id="rpModBadge" hidden></b></button>' : '') + '</div>' +
+      '<div class="rp-room-list" id="rpRoomList"><p class="rp-wait" role="status">' + luxRpEsc(t('rp.loading')) + '</p></div></section>' +
+    '<aside class="rp-rules" aria-labelledby="rpRulesH"><h2 id="rpRulesH">' + luxRpEsc(t('rp.rulesH')) + '</h2><ul>' +
+      ['rule1', 'rule2', 'rule3', 'rule4', 'rule5'].map(function(k){ return '<li>' + luxRpEsc(t('rp.' + k)) + '</li>'; }).join('') + '</ul>' +
+      (luxRpSigned() ? '' : '<div class="rp-reg"><p>' + luxRpEsc(t('rp.guestLobby')) + '</p><div class="rp-row"><button type="button" class="rp-btn rp-btn-main" data-rp="register">' + luxRpEsc(t('rp.register')) + '</button>' +
+        '<button type="button" class="rp-btn" data-rp="login">' + luxRpEsc(t('rp.login')) + '</button></div></div>') +
+      '<a class="rp-maplink" href="mappa.html#isola">' + luxRpEsc(t('rp.backMap')) + '</a></aside></div></div>';
+  luxRpLoadRooms(openId);
+}
+function luxRpLoadRooms(openId){
+  var list = document.getElementById('rpRoomList');
+  luxRpCall('rp_rooms_list', {}).then(function(rooms){
+    LUX_RP.rooms = Array.isArray(rooms) ? rooms : [];
+    if(!list || !list.isConnected) return;
+    if(!LUX_RP.rooms.length){ list.innerHTML = '<p class="rp-wait">' + luxRpEsc(t('rp.noRooms')) + '</p>'; return; }
+    list.innerHTML = LUX_RP.rooms.map(luxRpRoomCard).join('');
+    if(luxRpIsAdmin()) luxRpModBadge();
+    if(openId){ var r = LUX_RP.rooms.filter(function(x){ return x.id === openId; })[0]; if(r && r.open) luxRpJoinDlg(r.id); }
+  }).catch(function(e){
+    if(!list || !list.isConnected) return;
+    list.innerHTML = '<p class="rp-wait">' + luxRpEsc(e.code === 'notready' ? t('rp.notReady') : luxRpErrText(e.code)) + '</p>' +
+      '<button type="button" class="rp-btn" data-rp="reload">' + luxRpEsc(t('rp.retry')) + '</button>';
+  });
+}
+function luxRpRoomCard(r){
+  var n = +r.present || 0, guestNo = !r.guests && !luxRpSigned();
+  var people = n === 0 ? t('rp.present0') : (n === 1 ? t('rp.present1') : luxRpT('rp.presentN', { n: n }));
+  return '<article class="rp-room rp-th-' + luxRpEsc(r.theme) + (r.open ? '' : ' rp-room-closed') + '">' +
+    '<div class="rp-arch">' + luxRpIcon(r.theme, 'rp-ic rp-ic-big') + '</div>' +
+    '<div class="rp-room-tx"><h3>' + luxRpEsc(luxRpRoomName(r)) + '</h3><p>' + luxRpEsc(luxRpRoomDesc(r)) + '</p>' +
+      '<p class="rp-room-meta"><span class="rp-live' + (n ? ' on' : '') + '" aria-hidden="true"></span>' + luxRpEsc(people) +
+      (r.guests ? '' : ' · <span class="rp-tag">' + luxRpEsc(t('rp.onlyReg')) + '</span>') + (r.open ? '' : ' · <span class="rp-tag">' + luxRpEsc(t('rp.closed')) + '</span>') + '</p></div>' +
+    '<button type="button" class="rp-btn rp-btn-main" data-rp="pick" data-room="' + luxRpEsc(r.id) + '"' + (guestNo ? ' data-reg="1"' : '') + '>' +
+      luxRpEsc(guestNo ? t('rp.register') : t('rp.enter')) + '<span class="rp-sr"> · ' + luxRpEsc(luxRpRoomName(r)) + '</span></button></article>';
+}
+
+// ---------------------------------------------------------------- il personaggio
+function luxRpJoinDlg(roomId){
+  var r = LUX_RP.rooms.filter(function(x){ return x.id === roomId; })[0];
+  if(!r) return;
+  var g = luxRpGuest(), signed = luxRpSigned();
+  // chi non è registrato e ha già usato i suoi 10 minuti (oggi): niente pass nuovo, solo «registrati»
+  var used = luxRpGet('lux_rp_guest_day');
+  if(!signed && used && Date.now() - used < 24 * 3600 * 1000 && (!g || g.exp < Date.now())){ luxRpTimeUp(); return; }
+  var c = luxRpGet('lux_rp_char') || {}, color = LUX_RP_COLORS.indexOf(c.color) >= 0 ? c.color : LUX_RP_COLORS[0];
+  luxRpDialog('<form class="rp-form" data-rpform="join" data-room="' + luxRpEsc(r.id) + '" novalidate>' +
+    '<h2 id="rpDlgH">' + luxRpEsc(t('rp.charH')) + '</h2><p class="rp-dlg-sub">' + luxRpIcon(r.theme) + ' ' + luxRpEsc(luxRpRoomName(r)) + '</p>' +
+    '<label class="rp-lab" for="rpName">' + luxRpEsc(t('rp.charName')) + '</label>' +
+    '<input id="rpName" class="rp-in" maxlength="32" autocomplete="off" spellcheck="false" required value="' + luxRpEsc(c.name || '') + '" aria-describedby="rpNameHint">' +
+    '<p class="rp-hint" id="rpNameHint">' + luxRpEsc(t('rp.charNameHint')) + '</p>' +
+    '<label class="rp-lab" for="rpBio">' + luxRpEsc(t('rp.charBio')) + '</label>' +
+    '<input id="rpBio" class="rp-in" maxlength="200" autocomplete="off" value="' + luxRpEsc(c.bio || '') + '">' +
+    '<fieldset class="rp-colors"><legend class="rp-lab">' + luxRpEsc(t('rp.charColor')) + '</legend>' +
+      LUX_RP_COLORS.map(function(x, i){ return '<label class="rp-sw" style="--c:' + x + '"><input type="radio" name="rpColor" value="' + x + '"' + (x === color ? ' checked' : '') + '><span class="rp-sr">' + luxRpEsc(t('rp.color') + ' ' + (i + 1)) + '</span></label>'; }).join('') +
+    '</fieldset>' +
+    '<label class="rp-check"><input type="checkbox" id="rpAdult"' + (c.adult ? ' checked' : '') + '> <span>' + luxRpEsc(t('rp.adult')) + '</span></label>' +
+    (signed ? '' : '<div class="rp-guestnote"><p>' + luxRpEsc(t('rp.guestNote')) + '</p><button type="button" class="rp-link" data-rp="register">' + luxRpEsc(t('rp.register')) + '</button> · <button type="button" class="rp-link" data-rp="login">' + luxRpEsc(t('rp.login')) + '</button></div>') +
+    '<p class="rp-err" id="rpJoinErr" role="alert" hidden></p>' +
+    '<div class="rp-row rp-row-end"><button type="button" class="rp-btn" data-rp="dlgclose">' + luxRpEsc(t('rp.cancel')) + '</button>' +
+    '<button type="submit" class="rp-btn rp-btn-main">' + luxRpEsc(t('rp.join')) + '</button></div></form>', 'rpName');
+}
+function luxRpJoinSubmit(form){
+  if(LUX_RP.busy) return;
+  var roomId = form.getAttribute('data-room'), err = document.getElementById('rpJoinErr');
+  var name = document.getElementById('rpName').value.trim(), bio = document.getElementById('rpBio').value.trim();
+  var col = (form.querySelector('input[name="rpColor"]:checked') || {}).value || LUX_RP_COLORS[0], adult = document.getElementById('rpAdult').checked;
+  var show = function(code){ err.textContent = luxRpErrText(code); err.hidden = false; };
+  if(name.length < 2){ show('nome'); document.getElementById('rpName').focus(); return; }
+  if(!adult){ show('adulti'); document.getElementById('rpAdult').focus(); return; }
+  LUX_RP.busy = true; err.hidden = true;
+  var g = luxRpGuest(), args = { p_room: roomId, p_name: name, p_bio: bio, p_color: col, p_adult: adult };
+  if(!luxRpSigned() && g) args.p_token = g.token;
+  luxRpCall('rp_join', args).then(function(d){
+    LUX_RP.busy = false;
+    LUX_RP.offset = new Date(d.now).getTime() - Date.now();
+    luxRpSet('lux_rp_char', { name: d.name, bio: d.bio, color: d.color, adult: true });
+    if(d.guest){
+      var cur = luxRpGuest();
+      var tok = d.token || (cur && cur.token);
+      luxRpSet('lux_rp_guest', { token: tok, exp: new Date(d.expires_at).getTime() - LUX_RP.offset, person: d.person, room: roomId });
+      if(d.token) luxRpSet('lux_rp_guest_day', Date.now());
+    }
+    LUX_RP.me = { person: d.person, guest: d.guest, admin: d.admin, expires_at: d.expires_at, name: d.name };
+    luxRpDialogClose();
+    luxRpEnter(roomId);
+  }).catch(function(e){
+    LUX_RP.busy = false;
+    if(e.code === 'tempo_finito'){ luxRpDialogClose(); luxRpTimeUp(); return; }
+    show(e.code === 'notready' ? 'notready' : e.code);
+  });
+}
+
+// ---------------------------------------------------------------- la stanza
+function luxRpEnter(roomId){
+  LUX_RP.view = 'room'; LUX_RP.roomId = roomId; LUX_RP.last = 0; LUX_RP.ids = {}; LUX_RP.warned = false; LUX_RP.people = [];
+  var r = LUX_RP.rooms.filter(function(x){ return x.id === roomId; })[0] || { id: roomId, theme: 'taverna', name: roomId };
+  LUX_RP.room = r;
+  LUX_RP.root.setAttribute('data-view', 'room');
+  var me = LUX_RP.me || {};
+  luxRpWrap().innerHTML = '<div class="rp-room-view rp-th-' + luxRpEsc(r.theme) + '">' +
+    '<div class="rp-bar">' +
+      '<button type="button" class="rp-icbtn" data-rp="back" aria-label="' + luxRpEsc(t('rp.backRooms')) + '" title="' + luxRpEsc(t('rp.backRooms')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>' +
+      '<div class="rp-bar-t">' + luxRpIcon(r.theme) + '<h1 class="rp-h1" id="rpRoomH">' + luxRpEsc(luxRpRoomName(r)) + '</h1></div>' +
+      (me.guest ? '<span class="rp-timer" id="rpTimer" role="timer" aria-live="off"></span>' : '') +
+      (me.admin ? '<button type="button" class="rp-btn rp-btn-small" data-rp="mod"><span>' + luxRpEsc(t('rp.modH')) + '</span><b class="rp-badge" id="rpModBadge" hidden></b></button>' : '') +
+      '<button type="button" class="rp-btn rp-btn-small" data-rp="people" aria-expanded="false" aria-controls="rpPeople"><span id="rpPeopleN">' + luxRpEsc(t('rp.people')) + '</span></button>' +
+      '<button type="button" class="rp-btn rp-btn-small" data-rp="leave">' + luxRpEsc(t('rp.leave')) + '</button>' +
+    '</div>' +
+    '<div class="rp-body"><div class="rp-scroll" id="rpScroll"><ol class="rp-log" id="rpLog" role="log" aria-live="polite" aria-relevant="additions" aria-labelledby="rpRoomH"></ol>' +
+      '<button type="button" class="rp-newmsg" id="rpNew" data-rp="bottom" hidden>' + luxRpEsc(t('rp.newMsgs')) + '</button></div>' +
+      '<aside class="rp-people" id="rpPeople" hidden aria-label="' + luxRpEsc(t('rp.people')) + '"><h2>' + luxRpEsc(t('rp.people')) + '</h2><ul id="rpPeopleList"></ul></aside></div>' +
+    '<form class="rp-composer" data-rpform="send" novalidate>' +
+      '<div class="rp-kinds" role="radiogroup" aria-label="' + luxRpEsc(t('rp.kindH')) + '">' +
+        LUX_RP_KINDS.map(function(k){ return '<button type="button" role="radio" class="rp-kind" data-kind="' + k + '" aria-checked="' + (LUX_RP.kind === k) + '" tabindex="' + (LUX_RP.kind === k ? '0' : '-1') + '">' + luxRpEsc(t('rp.kind.' + k)) + '</button>'; }).join('') +
+      '</div>' +
+      '<div class="rp-write"><label class="rp-sr" for="rpText">' + luxRpEsc(t('rp.writeLabel')) + '</label>' +
+        '<textarea id="rpText" class="rp-text" rows="1" maxlength="1200" placeholder="' + luxRpEsc(luxRpPh()) + '"></textarea>' +
+        '<button type="submit" class="rp-send" aria-label="' + luxRpEsc(t('rp.send')) + '" title="' + luxRpEsc(t('rp.send')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/><path d="M11.5 13.5L20 4"/></svg></button></div>' +
+      '<p class="rp-err" id="rpSendErr" role="alert" hidden></p><span class="rp-count" id="rpCount" aria-hidden="true"></span>' +
+    '</form></div>';
+  var sc = document.getElementById('rpScroll');
+  sc.addEventListener('scroll', function(){ if(luxRpAtBottom()) document.getElementById('rpNew').hidden = true; }, { passive: true });
+  luxRpSize();
+  luxRpTick();
+  luxRpRead(true);
+  setTimeout(function(){ var tx = document.getElementById('rpText'); if(tx && !matchMedia('(pointer: coarse)').matches) tx.focus(); }, 60);
+}
+function luxRpPh(){ var n = (LUX_RP.me && LUX_RP.me.name) || ''; return LUX_RP.kind === 'ooc' ? t('rp.ph.ooc') : luxRpT('rp.ph.' + LUX_RP.kind, { name: n }); }
+function luxRpSchedule(ms){ clearTimeout(LUX_RP.poll); LUX_RP.poll = setTimeout(function(){ luxRpRead(false); }, ms); }
+function luxRpRead(first){
+  if(LUX_RP.view !== 'room') return;
+  var roomId = LUX_RP.roomId;
+  luxRpCall('rp_read', { p_room: roomId, p_after: LUX_RP.last }).then(function(d){
+    if(LUX_RP.view !== 'room' || LUX_RP.roomId !== roomId) return;
+    LUX_RP.offset = new Date(d.now).getTime() - Date.now();
+    if(d.me){ LUX_RP.me = Object.assign(LUX_RP.me || {}, { person: d.me.person, guest: d.me.guest, admin: d.me.admin, expires_at: d.me.expires_at, name: d.me.name }); }
+    luxRpAddMessages(d.messages || [], first);
+    (d.hidden || []).forEach(function(id){ var li = document.querySelector('.rp-m[data-id="' + id + '"]'); if(li) li.remove(); });
+    LUX_RP.last = Math.max(LUX_RP.last, +d.last || 0);
+    luxRpPeople(d.people || []);
+    if(d.reports != null) luxRpModBadge(d.reports);
+    luxRpSchedule(document.hidden ? 12000 : 3000);
+  }).catch(function(e){
+    if(LUX_RP.view !== 'room' || LUX_RP.roomId !== roomId) return;
+    if(e.code === 'tempo_finito'){ luxRpTimeUp(); return; }
+    if(e.code === 'allontanato' || e.code === 'chiusa' || e.code === 'stanza' || e.code === 'entra'){
+      LUX_RP.view = ''; clearTimeout(LUX_RP.poll);
+      luxRpLobby(); luxToast(luxRpErrText(e.code)); return;
+    }
+    LUX_RP.off++;
+    if(LUX_RP.off === 2) luxRpSendErr(luxRpErrText(e.code === 'notready' ? 'notready' : 'offline'));
+    luxRpSchedule(Math.min(20000, 3000 * LUX_RP.off));
+  });
+}
+function luxRpAtBottom(){ var sc = document.getElementById('rpScroll'); return !sc || sc.scrollHeight - sc.scrollTop - sc.clientHeight < 60; }
+function luxRpToBottom(){ var sc = document.getElementById('rpScroll'); if(sc) sc.scrollTop = sc.scrollHeight; var n = document.getElementById('rpNew'); if(n) n.hidden = true; }
+function luxRpAddMessages(list, first){
+  var log = document.getElementById('rpLog'); if(!log || !list.length) return;
+  var stick = first || luxRpAtBottom(), mine = false, frag = document.createDocumentFragment();
+  list.forEach(function(m){
+    if(LUX_RP.ids[m.id]) return;
+    LUX_RP.ids[m.id] = 1;
+    if(LUX_RP.me && m.p === LUX_RP.me.person && m.k !== 'system') mine = true;
+    frag.appendChild(luxRpMsgEl(m));
+  });
+  log.appendChild(frag);
+  while(log.children.length > 300) log.removeChild(log.firstChild);
+  if(stick || mine) luxRpToBottom(); else document.getElementById('rpNew').hidden = false;
+}
+function luxRpMsgEl(m){
+  var li = document.createElement('li');
+  li.className = 'rp-m rp-k-' + m.k + (LUX_RP.me && m.p === LUX_RP.me.person ? ' rp-mine' : '');
+  li.setAttribute('data-id', m.id);
+  if(m.p) li.setAttribute('data-p', m.p);
+  li.style.setProperty('--c', /^#[0-9a-f]{6}$/i.test(m.c) ? m.c : '#e3c273');
+  var time = '';
+  try { time = new Date(m.t).toLocaleTimeString(typeof currentLang === 'string' ? currentLang : 'it', { hour: '2-digit', minute: '2-digit' }); } catch(e){}
+  if(m.k === 'system'){
+    var key = 'rp.sys.' + m.b, txt = t(key);
+    li.textContent = (txt !== key ? txt : m.b).split('{name}').join(m.n);
+    return li;
+  }
+  var head = document.createElement('span'); head.className = 'rp-who';
+  var nm = document.createElement('span'); nm.className = 'rp-n'; nm.textContent = m.n; head.appendChild(nm);
+  if(m.a){ var k = document.createElement('span'); k.className = 'rp-tag rp-tag-keeper'; k.textContent = t('rp.keeper'); head.appendChild(k); }
+  else if(m.g){ var g = document.createElement('span'); g.className = 'rp-tag'; g.textContent = t('rp.guest'); head.appendChild(g); }
+  var tm = document.createElement('time'); tm.className = 'rp-t'; tm.textContent = time; try { tm.dateTime = m.t; } catch(e){}
+  var b = document.createElement('span'); b.className = 'rp-b'; b.textContent = m.b; b.dir = 'auto';
+  var more = document.createElement('button'); more.type = 'button'; more.className = 'rp-more'; more.setAttribute('data-rp', 'more');
+  more.setAttribute('aria-label', t('rp.more') + ' · ' + m.n); more.setAttribute('aria-haspopup', 'menu');
+  more.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>';
+  if(m.k === 'ooc'){ var o = document.createElement('span'); o.className = 'rp-ooc'; o.textContent = t('rp.kind.ooc'); li.appendChild(o); }
+  li.appendChild(head); li.appendChild(tm); li.appendChild(b); li.appendChild(more);
+  return li;
+}
+function luxRpPeople(list){
+  LUX_RP.people = list;
+  var n = document.getElementById('rpPeopleN'); if(n) n.textContent = t('rp.people') + ' · ' + list.length;
+  var ul = document.getElementById('rpPeopleList'); if(!ul) return;
+  ul.innerHTML = '';
+  list.forEach(function(p){
+    var li = document.createElement('li'); li.style.setProperty('--c', /^#[0-9a-f]{6}$/i.test(p.c) ? p.c : '#e3c273');
+    var nm = document.createElement('span'); nm.className = 'rp-n'; nm.textContent = p.n; li.appendChild(nm);
+    if(p.a){ var k = document.createElement('span'); k.className = 'rp-tag rp-tag-keeper'; k.textContent = t('rp.keeper'); li.appendChild(k); }
+    else if(p.g){ var g = document.createElement('span'); g.className = 'rp-tag'; g.textContent = t('rp.guest'); li.appendChild(g); }
+    if(p.d){ var d = document.createElement('span'); d.className = 'rp-pd'; d.textContent = p.d; d.dir = 'auto'; li.appendChild(d); }
+    if(LUX_RP.me && LUX_RP.me.admin && !p.a && p.p !== LUX_RP.me.person){
+      var bb = document.createElement('button'); bb.type = 'button'; bb.className = 'rp-link'; bb.setAttribute('data-rp', 'banp'); bb.setAttribute('data-p', p.p); bb.setAttribute('data-n', p.n);
+      bb.textContent = t('rp.ban'); li.appendChild(bb);
+    }
+    ul.appendChild(li);
+  });
+}
+// il tempo di chi non è registrato (e l'avviso a 2 minuti dalla fine)
+function luxRpTick(){
+  clearTimeout(LUX_RP.expT);
+  if(LUX_RP.view !== 'room') return;
+  var left = luxRpTimeLeft(), el = document.getElementById('rpTimer');
+  if(left == null){ if(el) el.hidden = true; return; }
+  if(el){ el.hidden = false; el.textContent = luxRpT('rp.timer', { t: luxRpMMSS(left) }); el.setAttribute('aria-label', luxRpT('rp.timerAria', { t: luxRpMMSS(left) })); el.classList.toggle('rp-timer-low', left < 120000); }
+  if(left <= 0){ luxRpTimeUp(); return; }
+  if(left < 120000 && !LUX_RP.warned){ LUX_RP.warned = true; luxToast(t('rp.warn2')); }
+  LUX_RP.expT = setTimeout(luxRpTick, 1000);
+}
+// finiti i 10 minuti: fuori dalla stanza, «registrati o accedi»; appena si fa l'accesso si rientra
+function luxRpTimeUp(){
+  clearTimeout(LUX_RP.poll); clearTimeout(LUX_RP.expT);
+  LUX_RP.view = 'timeup';
+  LUX_RP.root.setAttribute('data-view', 'timeup');
+  var c = luxRpGet('lux_rp_char') || {};
+  luxRpDialogClose();
+  luxRpWrap().innerHTML = '<div class="rp-gate rp-timeup">' + LUX_RP_MASK + '<h1 class="rp-h1">' + luxRpEsc(t('rp.timeUpH')) + '</h1>' +
+    '<p>' + luxRpEsc(t('rp.timeUpP')) + '</p>' + (c.name ? '<p class="rp-keep">' + luxRpEsc(luxRpT('rp.keepChar', { name: c.name })) + '</p>' : '') +
+    '<div class="rp-row"><button type="button" class="rp-btn rp-btn-main" data-rp="register">' + luxRpEsc(t('rp.register')) + '</button>' +
+    '<button type="button" class="rp-btn" data-rp="login">' + luxRpEsc(t('rp.login')) + '</button></div>' +
+    '<a class="rp-maplink" href="mappa.html#isola">' + luxRpEsc(t('rp.backMap')) + '</a></div>';
+  luxRpWaitAuth();
+}
+function luxRpWaitAuth(){
+  clearInterval(LUX_RP.authT);
+  LUX_RP.authT = setInterval(function(){
+    if(!luxRpSigned()) return;
+    clearInterval(LUX_RP.authT);
+    luxRpSet('lux_rp_guest', null);
+    if(LUX_RP.view === 'timeup' || LUX_RP.view === 'lobby') luxRpLobby(LUX_RP.roomId || null);
+    luxToast(t('rp.welcomeBack'));
+  }, 1500);
+}
+function luxRpLeaveQuiet(){
+  clearTimeout(LUX_RP.poll); clearTimeout(LUX_RP.expT);
+  if(LUX_RP.view !== 'room') return;
+  try {
+    var g = luxRpGuest(), body = JSON.stringify(luxRpSigned() ? {} : { p_token: g && g.token });
+    var s = typeof getSession === 'function' ? getSession() : null;
+    fetch(SUPABASE_URL + '/rest/v1/rpc/rp_leave', { method: 'POST', keepalive: true, body: body,
+      headers: { 'Content-Type': 'application/json', 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + (s && s.access_token ? s.access_token : SUPABASE_ANON_KEY) } }).catch(function(){});
+  } catch(e){}
+}
+function luxRpLeave(){
+  clearTimeout(LUX_RP.poll); clearTimeout(LUX_RP.expT);
+  var go = function(){ luxRpLobby(); };
+  luxRpCall('rp_leave', {}).then(go, go);
+  LUX_RP.view = 'leaving';
+}
+
+// ---------------------------------------------------------------- scrivere
+function luxRpSendErr(msg){ var e = document.getElementById('rpSendErr'); if(!e) return; e.textContent = msg || ''; e.hidden = !msg; clearTimeout(LUX_RP._se); if(msg) LUX_RP._se = setTimeout(function(){ e.hidden = true; }, 6000); }
+function luxRpSend(){
+  if(LUX_RP.sending) return;
+  var tx = document.getElementById('rpText'); if(!tx) return;
+  var body = tx.value.trim();
+  if(!body){ luxRpSendErr(luxRpErrText('vuoto')); return; }
+  LUX_RP.sending = true; luxRpSendErr('');
+  var btn = document.querySelector('.rp-send'); if(btn) btn.disabled = true;
+  luxRpCall('rp_send', { p_room: LUX_RP.roomId, p_body: body, p_kind: LUX_RP.kind }).then(function(m){
+    LUX_RP.sending = false; if(btn) btn.disabled = false;
+    tx.value = ''; luxRpGrow(tx); luxRpCount();
+    luxRpAddMessages([m], false); luxRpToBottom();
+    LUX_RP.last = Math.max(LUX_RP.last, +m.id || 0);
+    luxRpSchedule(1500);
+  }).catch(function(e){
+    LUX_RP.sending = false; if(btn) btn.disabled = false;
+    if(e.code === 'tempo_finito'){ luxRpTimeUp(); return; }
+    luxRpSendErr(luxRpErrText(e.code));
+  });
+}
+function luxRpGrow(tx){ tx.style.height = 'auto'; tx.style.height = Math.min(160, tx.scrollHeight + 2) + 'px'; }
+function luxRpCount(){ var tx = document.getElementById('rpText'), c = document.getElementById('rpCount'); if(!tx || !c) return; var n = tx.value.length; c.textContent = n > 1000 ? n + '/1200' : ''; }
+function luxRpSetKind(k){
+  if(LUX_RP_KINDS.indexOf(k) < 0) return;
+  LUX_RP.kind = k;
+  document.querySelectorAll('.rp-kind').forEach(function(b){ var on = b.getAttribute('data-kind') === k; b.setAttribute('aria-checked', on); b.tabIndex = on ? 0 : -1; });
+  var tx = document.getElementById('rpText'); if(tx) tx.placeholder = luxRpPh();
+  var f = document.querySelector('.rp-composer'); if(f) f.setAttribute('data-kind', k);
+}
+
+// ---------------------------------------------------------------- il menu di un messaggio, segnalare, allontanare
+function luxRpMore(btn){
+  var li = btn.closest('.rp-m'); if(!li) return;
+  var id = +li.getAttribute('data-id'), p = li.getAttribute('data-p'), n = (li.querySelector('.rp-n') || {}).textContent || '';
+  var mine = LUX_RP.me && p === LUX_RP.me.person, admin = LUX_RP.me && LUX_RP.me.admin;
+  var h = '<div class="rp-menu-card"><h2 id="rpDlgH">' + luxRpEsc(n) + '</h2><blockquote class="rp-quote" dir="auto">' + luxRpEsc((li.querySelector('.rp-b') || {}).textContent || '') + '</blockquote><div class="rp-menu">';
+  if(!mine) h += '<button type="button" class="rp-btn" data-rp="report" data-id="' + id + '">' + luxRpEsc(t('rp.report')) + '</button>';
+  if(admin){
+    h += '<button type="button" class="rp-btn" data-rp="hide" data-id="' + id + '">' + luxRpEsc(t('rp.hide')) + '</button>';
+    if(p && !mine && !li.querySelector('.rp-tag-keeper')) h += '<button type="button" class="rp-btn" data-rp="banp" data-p="' + luxRpEsc(p) + '" data-n="' + luxRpEsc(n) + '">' + luxRpEsc(t('rp.ban')) + '</button>';
+  }
+  h += '<button type="button" class="rp-btn" data-rp="dlgclose">' + luxRpEsc(t('rp.close')) + '</button></div></div>';
+  luxRpDialog(h, null, btn);
+}
+function luxRpReportDlg(id){
+  luxRpDialog('<form class="rp-form" data-rpform="report" data-id="' + id + '"><h2 id="rpDlgH">' + luxRpEsc(t('rp.reportH')) + '</h2>' +
+    '<fieldset class="rp-reasons"><legend class="rp-sr">' + luxRpEsc(t('rp.reportH')) + '</legend>' +
+    LUX_RP_REASONS.map(function(r, i){ return '<label class="rp-radio"><input type="radio" name="rpReason" value="' + r + '"' + (i === 0 ? ' checked' : '') + '> <span>' + luxRpEsc(t('rp.reason.' + r)) + '</span></label>'; }).join('') +
+    '</fieldset><label class="rp-lab" for="rpRepNote">' + luxRpEsc(t('rp.reportNote')) + '</label><textarea id="rpRepNote" class="rp-in" rows="2" maxlength="300"></textarea>' +
+    '<p class="rp-err" id="rpRepErr" role="alert" hidden></p>' +
+    '<div class="rp-row rp-row-end"><button type="button" class="rp-btn" data-rp="dlgclose">' + luxRpEsc(t('rp.cancel')) + '</button><button type="submit" class="rp-btn rp-btn-main">' + luxRpEsc(t('rp.reportSend')) + '</button></div></form>', 'rpRepNote');
+}
+function luxRpReportSubmit(form){
+  var id = +form.getAttribute('data-id'), reason = (form.querySelector('input[name="rpReason"]:checked') || {}).value || 'altro';
+  luxRpCall('rp_report', { p_message: id, p_reason: reason, p_note: document.getElementById('rpRepNote').value.trim() }).then(function(d){
+    luxRpDialogClose(); luxToast(t('rp.reported'));
+    if(d && d.hidden){ var li = document.querySelector('.rp-m[data-id="' + id + '"]'); if(li) li.remove(); }
+  }).catch(function(e){ var er = document.getElementById('rpRepErr'); er.textContent = luxRpErrText(e.code); er.hidden = false; });
+}
+function luxRpBanDlg(p, n){
+  luxRpDialog('<form class="rp-form" data-rpform="ban" data-p="' + luxRpEsc(p) + '"><h2 id="rpDlgH">' + luxRpEsc(luxRpT('rp.banH', { name: n })) + '</h2>' +
+    '<fieldset class="rp-reasons"><legend class="rp-sr">' + luxRpEsc(t('rp.ban')) + '</legend>' +
+    [['10', 'rp.ban10'], ['1440', 'rp.banDay'], ['0', 'rp.banEver']].map(function(x, i){ return '<label class="rp-radio"><input type="radio" name="rpBanT" value="' + x[0] + '"' + (i === 0 ? ' checked' : '') + '> <span>' + luxRpEsc(t(x[1])) + '</span></label>'; }).join('') +
+    '</fieldset><label class="rp-check"><input type="checkbox" id="rpBanHide" checked> <span>' + luxRpEsc(t('rp.banHide')) + '</span></label>' +
+    '<label class="rp-lab" for="rpBanWhy">' + luxRpEsc(t('rp.banReason')) + '</label><input id="rpBanWhy" class="rp-in" maxlength="200">' +
+    '<p class="rp-err" id="rpBanErr" role="alert" hidden></p>' +
+    '<div class="rp-row rp-row-end"><button type="button" class="rp-btn" data-rp="dlgclose">' + luxRpEsc(t('rp.cancel')) + '</button><button type="submit" class="rp-btn rp-btn-main rp-btn-danger">' + luxRpEsc(t('rp.ban')) + '</button></div></form>');
+}
+function luxRpBanSubmit(form){
+  var p = form.getAttribute('data-p'), mins = +((form.querySelector('input[name="rpBanT"]:checked') || {}).value || 10);
+  luxRpCall('rp_admin_ban', { p_person: p, p_minutes: mins, p_reason: document.getElementById('rpBanWhy').value.trim(), p_hide: document.getElementById('rpBanHide').checked }).then(function(){
+    var hide = document.getElementById('rpBanHide').checked;
+    luxRpDialogClose(); luxToast(t('rp.done'));
+    if(hide) document.querySelectorAll('.rp-m[data-p="' + p + '"]').forEach(function(li){ if(!li.classList.contains('rp-k-system')) li.remove(); });
+    if(LUX_RP.view === 'room') luxRpSchedule(400);
+    if(LUX_RP.fromMod){ LUX_RP.fromMod = false; luxRpMod(); }
+  }).catch(function(e){ var er = document.getElementById('rpBanErr'); if(er){ er.textContent = luxRpErrText(e.code); er.hidden = false; } });
+}
+function luxRpHide(id, hidden){
+  return luxRpCall('rp_admin_hide', { p_message: id, p_hidden: hidden !== false }).then(function(){
+    if(hidden !== false){ var li = document.querySelector('.rp-m[data-id="' + id + '"]'); if(li) li.remove(); }
+    luxToast(t('rp.done'));
+  }).catch(function(e){ luxToast(luxRpErrText(e.code)); });
+}
+
+// ---------------------------------------------------------------- la moderazione (chi amministra)
+function luxRpModBadge(n){
+  var b = document.getElementById('rpModBadge'); if(!b) return;
+  if(n == null){ luxRpCall('rp_admin_overview', {}).then(function(o){ LUX_RP.overview = o; luxRpModBadge((o.reports || []).length); }).catch(function(){}); return; }
+  b.hidden = !n; b.textContent = n; b.setAttribute('aria-label', luxRpT('rp.reportsN', { n: n }));
+}
+function luxRpMod(){
+  luxRpDialog('<div class="rp-mod"><h2 id="rpDlgH">' + luxRpEsc(t('rp.modH')) + '</h2><div class="rp-tabs" role="tablist">' +
+    [['reports', 'rp.modReports'], ['banned', 'rp.modBanned'], ['rooms', 'rp.modRooms']].map(function(x){
+      return '<button type="button" role="tab" class="rp-tab" data-rp="modtab" data-tab="' + x[0] + '" aria-selected="' + (LUX_RP.modTab === x[0]) + '">' + luxRpEsc(t(x[1])) + '</button>'; }).join('') +
+    '</div><div class="rp-mod-body" id="rpModBody" role="tabpanel"><p class="rp-wait">' + luxRpEsc(t('rp.loading')) + '</p></div>' +
+    '<div class="rp-row rp-row-end"><button type="button" class="rp-btn" data-rp="dlgclose">' + luxRpEsc(t('rp.close')) + '</button></div></div>', null, null, true);
+  luxRpModLoad();
+}
+function luxRpModLoad(){
+  luxRpCall('rp_admin_overview', {}).then(function(o){ LUX_RP.overview = o; luxRpModBadge((o.reports || []).length); luxRpModRender(); })
+    .catch(function(e){ var b = document.getElementById('rpModBody'); if(b) b.innerHTML = '<p class="rp-err">' + luxRpEsc(luxRpErrText(e.code)) + '</p>'; });
+}
+function luxRpModRender(){
+  var b = document.getElementById('rpModBody'), o = LUX_RP.overview; if(!b || !o) return;
+  document.querySelectorAll('.rp-tab').forEach(function(x){ x.setAttribute('aria-selected', x.getAttribute('data-tab') === LUX_RP.modTab); });
+  var fmt = function(ts){ try { var d = new Date(ts); return isFinite(d) ? d.toLocaleString(typeof currentLang === 'string' ? currentLang : 'it', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : ''; } catch(e){ return ''; } };
+  var h = '';
+  if(LUX_RP.modTab === 'reports'){
+    h = !(o.reports || []).length ? '<p class="rp-wait">' + luxRpEsc(t('rp.modNone')) + '</p>' : '<ul class="rp-mod-list">' + o.reports.map(function(r){
+      return '<li><p class="rp-mod-h"><b>' + luxRpEsc(r.name || '—') + '</b>' + (r.username ? ' <span class="rp-tag">@' + luxRpEsc(r.username) + '</span>' : (r.guest ? ' <span class="rp-tag">' + luxRpEsc(t('rp.guest')) + '</span>' : '')) +
+        ' · ' + luxRpEsc(t('rp.reason.' + r.reason)) + ' · ' + luxRpEsc(fmt(r.t)) + '</p>' +
+        '<blockquote class="rp-quote" dir="auto">' + luxRpEsc(r.body || '') + '</blockquote>' +
+        (r.note ? '<p class="rp-mod-note">' + luxRpEsc(luxRpT('rp.noteBy', { name: r.by || '—' })) + ' <span dir="auto">' + luxRpEsc(r.note) + '</span></p>' : '<p class="rp-mod-note">' + luxRpEsc(luxRpT('rp.reportBy', { name: r.by || '—' })) + '</p>') +
+        '<div class="rp-row">' + (r.message ? (r.hidden ? '<button type="button" class="rp-btn rp-btn-small" data-rp="modunhide" data-id="' + r.message + '">' + luxRpEsc(t('rp.unhide')) + '</button>'
+          : '<button type="button" class="rp-btn rp-btn-small" data-rp="modhide" data-id="' + r.message + '">' + luxRpEsc(t('rp.hide')) + '</button>') : '') +
+        (r.person && !r.banned ? '<button type="button" class="rp-btn rp-btn-small" data-rp="banp" data-p="' + luxRpEsc(r.person) + '" data-n="' + luxRpEsc(r.name || '') + '">' + luxRpEsc(t('rp.ban')) + '</button>' : '') +
+        '<button type="button" class="rp-btn rp-btn-small" data-rp="modclose" data-id="' + r.id + '">' + luxRpEsc(t('rp.closeReport')) + '</button></div></li>';
+    }).join('') + '</ul>';
+  } else if(LUX_RP.modTab === 'banned'){
+    h = !(o.banned || []).length ? '<p class="rp-wait">' + luxRpEsc(t('rp.modNoBan')) + '</p>' : '<ul class="rp-mod-list">' + o.banned.map(function(p){
+      var ever = !isFinite(new Date(p.until).getTime()) || /infinity/i.test(String(p.until)) || new Date(p.until).getFullYear() > 3000;
+      return '<li><p class="rp-mod-h"><b>' + luxRpEsc(p.name) + '</b>' + (p.username ? ' <span class="rp-tag">@' + luxRpEsc(p.username) + '</span>' : (p.guest ? ' <span class="rp-tag">' + luxRpEsc(t('rp.guest')) + '</span>' : '')) +
+        ' · ' + luxRpEsc(ever ? t('rp.forever') : luxRpT('rp.until', { t: fmt(p.until) })) + '</p>' + (p.reason ? '<p class="rp-mod-note" dir="auto">' + luxRpEsc(p.reason) + '</p>' : '') +
+        '<div class="rp-row"><button type="button" class="rp-btn rp-btn-small" data-rp="unban" data-p="' + luxRpEsc(p.person) + '">' + luxRpEsc(t('rp.unban')) + '</button></div></li>';
+    }).join('') + '</ul>';
+  } else {
+    h = '<ul class="rp-mod-list">' + (o.rooms || []).map(function(r){
+      return '<li><p class="rp-mod-h">' + luxRpIcon(r.theme) + ' <b>' + luxRpEsc(luxRpRoomName(r)) + '</b> · ' + luxRpEsc(r.open ? t('rp.roomOpen') : t('rp.closed')) +
+        (r.guests ? '' : ' · ' + luxRpEsc(t('rp.onlyReg'))) + '</p><div class="rp-row"><button type="button" class="rp-btn rp-btn-small" data-rp="roomedit" data-room="' + luxRpEsc(r.id) + '">' + luxRpEsc(t('rp.roomEdit')) + '</button>' +
+        '<button type="button" class="rp-btn rp-btn-small" data-rp="roomclear" data-room="' + luxRpEsc(r.id) + '">' + luxRpEsc(t('rp.roomClear')) + '</button></div></li>';
+    }).join('') + '</ul><button type="button" class="rp-btn rp-btn-main" data-rp="roomedit" data-room="">' + luxRpEsc(t('rp.roomNew')) + '</button>';
+  }
+  b.innerHTML = h;
+}
+function luxRpRoomEdit(id){
+  var o = LUX_RP.overview || {}, r = (o.rooms || []).filter(function(x){ return x.id === id; })[0] || { id: '', name: '', description: '', theme: 'taverna', open: true, guests: true };
+  var b = document.getElementById('rpModBody'); if(!b) return;
+  b.innerHTML = '<form class="rp-form" data-rpform="room" data-room="' + luxRpEsc(r.id) + '">' +
+    '<label class="rp-lab" for="rpRoomName">' + luxRpEsc(t('rp.roomName')) + '</label><input id="rpRoomName" class="rp-in" maxlength="60" required value="' + luxRpEsc(r.id ? luxRpRoomName(r) : '') + '">' +
+    '<label class="rp-lab" for="rpRoomDesc">' + luxRpEsc(t('rp.roomDesc')) + '</label><input id="rpRoomDesc" class="rp-in" maxlength="300" value="' + luxRpEsc(r.id ? luxRpRoomDesc(r) : '') + '">' +
+    '<fieldset class="rp-themes"><legend class="rp-lab">' + luxRpEsc(t('rp.roomTheme')) + '</legend>' + LUX_RP_THEMES.map(function(th){
+      return '<label class="rp-theme rp-th-' + th + '"><input type="radio" name="rpTheme" value="' + th + '"' + (th === r.theme ? ' checked' : '') + '>' + luxRpIcon(th) + '<span>' + luxRpEsc(t('rp.theme.' + th)) + '</span></label>'; }).join('') + '</fieldset>' +
+    '<label class="rp-check"><input type="checkbox" id="rpRoomOpen"' + (r.open ? ' checked' : '') + '> <span>' + luxRpEsc(t('rp.roomOpen')) + '</span></label>' +
+    '<label class="rp-check"><input type="checkbox" id="rpRoomGuests"' + (r.guests ? ' checked' : '') + '> <span>' + luxRpEsc(t('rp.roomGuests')) + '</span></label>' +
+    '<p class="rp-err" id="rpRoomErr" role="alert" hidden></p>' +
+    '<div class="rp-row rp-row-end"><button type="button" class="rp-btn" data-rp="modtab" data-tab="rooms">' + luxRpEsc(t('rp.cancel')) + '</button><button type="submit" class="rp-btn rp-btn-main">' + luxRpEsc(t('rp.roomSave')) + '</button></div></form>';
+  document.getElementById('rpRoomName').focus();
+}
+function luxRpRoomSubmit(form){
+  var id = form.getAttribute('data-room'), name = document.getElementById('rpRoomName').value.trim();
+  if(!id){ id = name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 32); if(id.length < 2) id = 'stanza-' + Date.now().toString(36).slice(-5); }
+  luxRpCall('rp_admin_room_save', { p_id: id, p_name: name, p_description: document.getElementById('rpRoomDesc').value.trim(),
+    p_theme: (form.querySelector('input[name="rpTheme"]:checked') || {}).value || 'taverna', p_open: document.getElementById('rpRoomOpen').checked,
+    p_guests: document.getElementById('rpRoomGuests').checked }).then(function(){
+    luxToast(t('rp.done')); LUX_RP.modTab = 'rooms'; luxRpModLoad(); if(LUX_RP.view === 'lobby') luxRpLoadRooms();
+  }).catch(function(e){ var er = document.getElementById('rpRoomErr'); er.textContent = luxRpErrText(e.code); er.hidden = false; });
+}
+function luxRpRoomClear(id, btn){
+  if(!btn.getAttribute('data-sure')){ btn.setAttribute('data-sure', '1'); btn.textContent = t('rp.roomClearAsk'); btn.classList.add('rp-btn-danger'); return; }
+  luxRpCall('rp_admin_room_clear', { p_room: id }).then(function(){ luxToast(t('rp.done')); luxRpModLoad(); if(LUX_RP.view === 'room' && LUX_RP.roomId === id){ document.getElementById('rpLog').innerHTML = ''; LUX_RP.ids = {}; luxRpSchedule(300); } })
+    .catch(function(e){ luxToast(luxRpErrText(e.code)); });
+}
+
+// ---------------------------------------------------------------- la finestra (dialogo) e i tasti
+function luxRpDialog(html, focusId, from, wide){
+  var d = document.getElementById('rpDlg'); if(!d) return;
+  LUX_RP.lastFocus = from || document.activeElement;
+  d.innerHTML = '<div class="rp-dlg-card' + (wide ? ' rp-dlg-wide' : '') + '">' + html + '</div>';
+  d.hidden = false;
+  document.body.classList.add('rp-dlg-open');
+  setTimeout(function(){ var f = focusId ? document.getElementById(focusId) : d.querySelector('button, input, textarea, [tabindex]'); if(f) f.focus(); }, 30);
+}
+function luxRpDialogClose(){
+  var d = document.getElementById('rpDlg'); if(!d || d.hidden) return;
+  d.hidden = true; d.innerHTML = ''; document.body.classList.remove('rp-dlg-open');
+  var f = LUX_RP.lastFocus; LUX_RP.lastFocus = null;
+  if(f && f.isConnected && f.focus) try { f.focus(); } catch(e){}
+}
+function luxRpClick(e){
+  var d = document.getElementById('rpDlg');
+  if(e.target === d){ luxRpDialogClose(); return; }
+  var b = e.target.closest ? e.target.closest('[data-rp],[data-kind]') : null;
+  if(!b) return;
+  if(b.hasAttribute('data-kind') && !b.hasAttribute('data-rp')){ luxRpSetKind(b.getAttribute('data-kind')); return; }
+  var a = b.getAttribute('data-rp');
+  if(a === 'unlock'){
+    var sw = document.getElementById('matureSwitch');
+    if(sw){ sw.checked = true; sw.dispatchEvent(new Event('change', { bubbles: true })); } else if(typeof openMatureModal === 'function') openMatureModal();
+  }
+  else if(a === 'pick'){ if(b.getAttribute('data-reg')){ if(typeof openAuth === 'function') openAuth('register'); luxRpWaitAuth(); } else luxRpJoinDlg(b.getAttribute('data-room')); }
+  else if(a === 'register' || a === 'login'){ if(typeof openAuth === 'function') openAuth(a); luxRpWaitAuth(); }
+  else if(a === 'reload') luxRpLoadRooms();
+  else if(a === 'dlgclose') luxRpDialogClose();
+  else if(a === 'back' || a === 'leave') luxRpLeave();
+  else if(a === 'people'){ var p = document.getElementById('rpPeople'); p.hidden = !p.hidden; b.setAttribute('aria-expanded', !p.hidden); }
+  else if(a === 'bottom') luxRpToBottom();
+  else if(a === 'more') luxRpMore(b);
+  else if(a === 'report') luxRpReportDlg(+b.getAttribute('data-id'));
+  else if(a === 'hide'){ luxRpDialogClose(); luxRpHide(+b.getAttribute('data-id'), true); }
+  else if(a === 'banp'){ LUX_RP.fromMod = !!b.closest('.rp-mod'); luxRpBanDlg(b.getAttribute('data-p'), b.getAttribute('data-n') || ''); }
+  else if(a === 'mod') luxRpMod();
+  else if(a === 'modtab'){ LUX_RP.modTab = b.getAttribute('data-tab'); luxRpModRender(); }
+  else if(a === 'modhide') luxRpHide(+b.getAttribute('data-id'), true).then(luxRpModLoad);
+  else if(a === 'modunhide') luxRpHide(+b.getAttribute('data-id'), false).then(luxRpModLoad);
+  else if(a === 'modclose') luxRpCall('rp_admin_report_close', { p_report: +b.getAttribute('data-id') }).then(luxRpModLoad, function(er){ luxToast(luxRpErrText(er.code)); });
+  else if(a === 'unban') luxRpCall('rp_admin_unban', { p_person: b.getAttribute('data-p') }).then(function(){ luxToast(t('rp.done')); luxRpModLoad(); }, function(er){ luxToast(luxRpErrText(er.code)); });
+  else if(a === 'roomedit') luxRpRoomEdit(b.getAttribute('data-room'));
+  else if(a === 'roomclear') luxRpRoomClear(b.getAttribute('data-room'), b);
+}
+function luxRpKey(e){
+  if(e.key === 'Escape'){ var d = document.getElementById('rpDlg'); if(d && !d.hidden){ e.preventDefault(); luxRpDialogClose(); } return; }
+  if(e.target && e.target.id === 'rpText' && e.key === 'Enter' && !e.shiftKey && !e.isComposing && !matchMedia('(pointer: coarse)').matches){ e.preventDefault(); luxRpSend(); return; }
+  if(e.target && e.target.classList && e.target.classList.contains('rp-kind') && (e.key === 'ArrowRight' || e.key === 'ArrowLeft' || e.key === 'ArrowDown' || e.key === 'ArrowUp')){
+    e.preventDefault();
+    var i = LUX_RP_KINDS.indexOf(LUX_RP.kind), rtl = document.documentElement.classList.contains('lux-rtl');
+    var step = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : -1; if(rtl && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) step = -step;
+    luxRpSetKind(LUX_RP_KINDS[(i + step + 3) % 3]);
+    var nb = document.querySelector('.rp-kind[data-kind="' + LUX_RP.kind + '"]'); if(nb) nb.focus();
+  }
+  if(e.key === 'Tab'){ // il fuoco resta nella finestra aperta
+    var dd = document.getElementById('rpDlg'); if(!dd || dd.hidden) return;
+    var f = Array.prototype.filter.call(dd.querySelectorAll('button:not([disabled]), input, textarea, a[href]'), function(x){ return x.offsetParent !== null; });
+    if(!f.length) return;
+    if(e.shiftKey && document.activeElement === f[0]){ e.preventDefault(); f[f.length - 1].focus(); }
+    else if(!e.shiftKey && document.activeElement === f[f.length - 1]){ e.preventDefault(); f[0].focus(); }
+  }
+}
+function luxRpInput(e){
+  if(e.target && e.target.id === 'rpText'){ luxRpGrow(e.target); luxRpCount(); }
+}
+document.addEventListener('submit', function(e){
+  var f = e.target; if(!f || !f.getAttribute || !f.getAttribute('data-rpform')) return;
+  e.preventDefault();
+  var k = f.getAttribute('data-rpform');
+  if(k === 'join') luxRpJoinSubmit(f); else if(k === 'send') luxRpSend(); else if(k === 'report') luxRpReportSubmit(f);
+  else if(k === 'ban') luxRpBanSubmit(f); else if(k === 'room') luxRpRoomSubmit(f);
+}, true);
+// la lingua cambia mentre la pagina è aperta
+function luxRpRelang(){
+  if(!LUX_RP.root) return;
+  if(LUX_RP.view === 'gate') luxRpGate();
+  else if(LUX_RP.view === 'lobby') luxRpLobby();
+  else if(LUX_RP.view === 'timeup') luxRpTimeUp();
+  else if(LUX_RP.view === 'room'){
+    var h = document.getElementById('rpRoomH'); if(h) h.textContent = luxRpRoomName(LUX_RP.room);
+    document.querySelectorAll('.rp-kind').forEach(function(b){ b.textContent = t('rp.kind.' + b.getAttribute('data-kind')); });
+    var tx = document.getElementById('rpText'); if(tx) tx.placeholder = luxRpPh();
+    luxRpPeople(LUX_RP.people || []);
+  }
+}
+window.__luxRp = { state: function(){ return { view: LUX_RP.view, room: LUX_RP.roomId, me: LUX_RP.me, last: LUX_RP.last, kind: LUX_RP.kind, offset: LUX_RP.offset }; } };
 
 /* ============ FAVORITES ============ */
 var favoriteIds = new Set();
@@ -18047,6 +19104,7 @@ function closeBottomCard(id){
 }
 function a2hsBlockedNow(){
   // mai sopra il lettore, la chat a schermo intero o una finestra aperta
+  if(document.getElementById('mapSection')) return true; // v314: né sulla mappa (sta fuori dal sito)
   if(luxCoverEl) return true; // v237: né sopra la copertina
   if(luxNewsOpen()) return true; // v266: né sopra «Ultima notizia»
   var reader = document.getElementById('pageReader');
@@ -40013,7 +41071,7 @@ function luxAppAfterInit(){
     var n = 0;
     (function tryOpen(){
       if(luxCoverEl) return; // (l'albo è chiuso: prima si entra)
-      if(document.documentElement.classList.contains('lux-ready')){ setTimeout(function(){ try { if(!luxCoverEl) luxSearchOpen(); } catch(e){} }, 300); return; }
+      if(document.documentElement.classList.contains('lux-ready')){  setTimeout(function(){ try { if(!luxCoverEl) luxSearchOpen(); } catch(e){} }, 300); return; }
       if(++n < 60) setTimeout(tryOpen, 150);
     })();
   }
@@ -45714,6 +46772,7 @@ function __appInit(){
   ensureSectionHeadingStyle();
   initAppShell(); // barra in basso e foglio "Tu" (solo telefono)
   try { luxMapInit(); } catch(e){ console.warn('[mappa]', e); } // v312: la mappa (mappa.html)
+  try { luxRpInit(); } catch(e){ console.warn('[maschere]', e); } // v314: le stanze RolePlay (roleplay.html)
   luxSearchInit(); // v250: la lente in alto
   syncAdminErrorFlag(); // riquadro rosso degli errori: solo per l'admin (vedi loader.js)
   initSmallnoxAutoHide(); // SmallNox non copre i contenuti mentre scorri
@@ -45734,6 +46793,7 @@ function __appInit(){
   var grid = document.getElementById('catalogGrid');
   if(grid) grid.innerHTML = '<div class="mono" style="padding:20px;color:var(--parchment-dim);">…</div>';
   checkCharacterDeepLink();
+  try { if(window.luxCurtainLift) window.luxCurtainLift(); } catch(e){} // v314: la tenda della mappa si alza
 
   // Restore a still-valid session (refreshing the token first if it's close
   // to expiring) before deciding what the header/admin area should show —

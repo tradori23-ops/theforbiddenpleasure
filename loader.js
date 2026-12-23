@@ -3,6 +3,62 @@
 // Così header/footer/modali restano scritti UNA SOLA VOLTA (in chrome-top.html,
 // chrome-footer.html, chrome-modals.html) invece di essere copiati in ogni pagina:
 // se li modifichi, li modifichi in un punto solo e tutte le pagine si aggiornano.
+// v314 · LA TENDA. La mappa è una tenda davanti al sito: scelto un luogo, la pagina nuova parte coperta dalla stessa
+// pergamena, che si alza (come una tenda) appena la pagina è pronta. Sulla mappa la pagina è tutta mappa: niente
+// intestazione, niente menu ai lati, niente barra in basso (lux-map-full, prima ancora che arrivi lo stile).
+(function () {
+  var d = document.documentElement;
+  if (document.getElementById("mapSection")) d.classList.add("lux-map-full");
+  var c = null;
+  try { c = JSON.parse(sessionStorage.getItem("lux_curtain") || "null"); if (c) sessionStorage.removeItem("lux_curtain"); } catch (e) { return; }
+  if (!c || !(Date.now() - (+c.t || 0) < 8000) || document.getElementById("luxCurtain")) return;
+  // solo sulla pagina scelta (non su un'altra aperta subito dopo)
+  var nav = window.__LUXC && window.__LUXC.nav, here = nav && nav.page ? "/" + nav.page : location.pathname, want = String(c.p || "");
+  here = here.replace(/index\.html$/, ""); want = want.replace(/index\.html$/, "");
+  if (!want || here.slice(-want.length) !== want) return;
+  try { if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return; } catch (e) {}
+  var night = true;
+  try {
+    var th = localStorage.getItem("lux_theme");
+    if (!th && window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) th = "light";
+    night = th !== "light";
+  } catch (e) {}
+  var el = document.createElement("div");
+  el.id = "luxCurtain";
+  el.className = "lux-curtain";
+  el.setAttribute("aria-hidden", "true");
+  // (lo stile è scritto qui: style.css non è ancora arrivato)
+  el.style.cssText = "position:fixed;left:0;right:0;top:0;height:100vh;height:100lvh;z-index:2147483000;visibility:visible;pointer-events:auto;" +
+    "background:" + (night ? "#4f3f2e url(mappa-pergamena-notte.webp)" : "#dbc9a4 url(mappa-pergamena.webp)") + " center/cover no-repeat;" +
+    "box-shadow:inset 0 0 130px rgba(" + (night ? "8,5,2,.75" : "92,56,22,.5") + "),inset 0 0 28px rgba(" + (night ? "8,5,2,.7" : "80,46,16,.45") + "),0 16px 30px rgba(0,0,0,.42);" +
+    "transform:translate3d(0,0,0);transition:transform .95s cubic-bezier(.65,0,.3,1);will-change:transform";
+  var rod = document.createElement("div");
+  rod.style.cssText = "position:absolute;left:-1%;right:-1%;bottom:0;height:16px;border-radius:8px;" +
+    "background:linear-gradient(#8a6238,#5a3a1e 52%,#2c1a0c);box-shadow:0 5px 12px rgba(0,0,0,.45)";
+  el.appendChild(rod);
+  document.body.appendChild(el);
+  var t0 = Date.now(), done = false, app = false;
+  function lift() {
+    if (done) return;
+    done = true;
+    setTimeout(function () {
+      var go = function () {
+        el.style.pointerEvents = "none";
+        el.style.transform = "translate3d(0,-104%,0)";
+        setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 1150);
+      };
+      if (window.requestAnimationFrame) window.requestAnimationFrame(go); else setTimeout(go, 16);
+    }, Math.max(0, 260 - (Date.now() - t0)));
+  }
+  function check() { if (app && d.classList.contains("lux-ready")) lift(); }
+  // la chiama app.js quando la pagina è disegnata; se non arriva, la tenda si alza comunque
+  window.luxCurtainLift = function () {
+    app = true;
+    check();
+    if (!done && window.MutationObserver) new MutationObserver(check).observe(d, { attributes: true, attributeFilter: ["class"] });
+  };
+  setTimeout(lift, 4000);
+})();
 (async function () {
   "use strict";
   // v254: la barra del telefono subito del colore del sito (scura, o chiara col tema chiaro), non rosso vino come
@@ -92,7 +148,7 @@
   // hai visto live sul sito prima di caricare — questo file parte da una
   // copia salvata in sessione e potrebbe non riflettere bump fatti nel
   // frattempo direttamente su GitHub.
-  var V = "313";
+  var V = "314";
 
   // style.css iniettato qui (non più con un <link> scritto a mano in ogni
   // pagina) così la sua versione segue sempre la stessa V di app.js,
@@ -225,7 +281,7 @@
     } catch (e) { return; }
     if (navigator.onLine === false) return;
     if (/bot|crawl|spider|slurp|headless|lighthouse|bingpreview|facebookexternalhit|embedly/i.test(navigator.userAgent || "")) return;
-    if (document.getElementById("luxtifySection") || document.getElementById("legalSection") || document.getElementById("statusSection") || document.getElementById("blogSection") || document.getElementById("mapSection")) return; // v263: il blog è aperto a tutti (v312: e la mappa)
+    if (document.getElementById("luxtifySection") || document.getElementById("legalSection") || document.getElementById("statusSection") || document.getElementById("blogSection") || document.getElementById("mapSection") || document.getElementById("rpSection")) return; // v263: il blog è aperto a tutti (v312: e la mappa; v314: e le Maschere)
     document.documentElement.classList.add("lux-cover-wait");
     // l'immagine della copertina parte subito (non su 2G: lì ha la precedenza app.js)
     if (NET !== "slow" && !/[?&](?:title=|radio(?:[=&]|$)|quiz(?:[=&]|$))/.test(location.search || "")) { // (v288: e dal link del quiz) // v252: dal link di un capitolo si va dritti alle pagine (la copertina, di solito, non c'è; v285: e dal link della Radio, alla Radio)
