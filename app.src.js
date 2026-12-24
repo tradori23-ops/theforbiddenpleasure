@@ -1642,6 +1642,21 @@ Object.assign(STR.hi, {"notif.rpJoin":"ने मुखौटे में प�
 Object.assign(STR.bn, {"notif.rpJoin":"মুখোশে প্রবেশ করেছেন: «{room}»","notif.rpGuest":"অ্যাকাউন্ট ছাড়া"});
 Object.assign(STR.ar, {"notif.rpJoin":"دخول إلى الأقنعة: «{room}»","notif.rpGuest":"بدون حساب"});
 Object.assign(STR.pnb, {"notif.rpJoin":"نے مکھوٹیاں وچ قدم رکھیا: «{room}»","notif.rpGuest":"بغیر اکاؤنٹ دے"});
+// v316: le terre della Casa Reale sulla mappa
+Object.assign(STR.it, {"map.dom.edimburgo":"Contea di Edimburgo","map.dom.naery":"Terre di NaeRy e Nagi","map.dom.nottingham":"Contea di Nottingham","map.dom.sussex":"Contea di Sussex","map.domsub.edimburgo":"Principessa Samantha","map.domsub.naery":"Casa Reale Morningstar","map.domsub.nottingham":"il Duca di Hel","map.domsub.sussex":"Duchessa Romy Bloom","map.domrul.edimburgo":"Principessa Samantha, Duchessa di Edimburgo","map.domrul.naery":"NaeRy e Nagi","map.domrul.nottingham":"Il Duca di Hel, Conte di Nottingham","map.domrul.sussex":"Duchessa Romy Bloom, Contessa di Sussex","map.domNote":"Una delle terre della Casa Reale Morningstar.","map.domComics":"I fumetti della Casa Reale","map.domHouse":"Vai alla Casa Reale","map.domsH":"Le terre della Casa Reale","map.lg.dominio":"Terra della Casa Reale"});
+Object.assign(STR.en, {"map.dom.edimburgo":"County of Edinburgh","map.dom.naery":"Lands of NaeRy and Nagi","map.dom.nottingham":"County of Nottingham","map.dom.sussex":"County of Sussex","map.domsub.edimburgo":"Princess Samantha","map.domsub.naery":"Morningstar Royal House","map.domsub.nottingham":"the Duke of Hel","map.domsub.sussex":"Duchess Romy Bloom","map.domrul.edimburgo":"Princess Samantha, Duchess of Edinburgh","map.domrul.naery":"NaeRy and Nagi","map.domrul.nottingham":"The Duke of Hel, Count of Nottingham","map.domrul.sussex":"Duchess Romy Bloom, Countess of Sussex","map.domNote":"One of the lands of the Morningstar Royal House.","map.domComics":"The Royal House comics","map.domHouse":"Go to the Royal House","map.domsH":"The lands of the Royal House","map.lg.dominio":"A land of the Royal House"});
+Object.assign(STR.es, {"map.dom.edimburgo":"Condado de Edimburgo","map.dom.naery":"Tierras de NaeRy y Nagi","map.dom.nottingham":"Condado de Nottingham","map.dom.sussex":"Condado de Sussex","map.domsub.edimburgo":"Princesa Samantha","map.domsub.naery":"Casa Real Morningstar","map.domsub.nottingham":"el Duque de Hel","map.domsub.sussex":"Duquesa Romy Bloom","map.domrul.edimburgo":"Princesa Samantha, duquesa de Edimburgo","map.domrul.naery":"NaeRy y Nagi","map.domrul.nottingham":"El Duque de Hel, conde de Nottingham","map.domrul.sussex":"Duquesa Romy Bloom, condesa de Sussex","map.domNote":"Una de las tierras de la Casa Real Morningstar.","map.domComics":"Los cómics de la Casa Real","map.domHouse":"Ir a la Casa Real","map.domsH":"Las tierras de la Casa Real","map.lg.dominio":"Tierra de la Casa Real"});
+Object.assign(STR.fr, {"map.dom.edimburgo":"Comté d'Édimbourg","map.dom.naery":"Terres de NaeRy et Nagi","map.dom.nottingham":"Comté de Nottingham","map.dom.sussex":"Comté de Sussex","map.domsub.edimburgo":"Princesse Samantha","map.domsub.naery":"Maison royale Morningstar","map.domsub.nottingham":"le Duc de Hel","map.domsub.sussex":"Duchesse Romy Bloom","map.domrul.edimburgo":"Princesse Samantha, duchesse d'Édimbourg","map.domrul.naery":"NaeRy et Nagi","map.domrul.nottingham":"Le Duc de Hel, comte de Nottingham","map.domrul.sussex":"Duchesse Romy Bloom, comtesse de Sussex","map.domNote":"L'une des terres de la Maison royale Morningstar.","map.domComics":"Les BD de la Maison royale","map.domHouse":"Aller à la Maison royale","map.domsH":"Les terres de la Maison royale","map.lg.dominio":"Terre de la Maison royale"});
+Object.assign(STR.de, {"map.dom.edimburgo":"Grafschaft Edinburgh","map.dom.naery":"Lande von NaeRy und Nagi","map.dom.nottingham":"Grafschaft Nottingham","map.dom.sussex":"Grafschaft Sussex","map.domsub.edimburgo":"Prinzessin Samantha","map.domsub.naery":"Königshaus Morningstar","map.domsub.nottingham":"der Herzog von Hel","map.domsub.sussex":"Herzogin Romy Bloom","map.domrul.edimburgo":"Prinzessin Samantha, Herzogin von Edinburgh","map.domrul.naery":"NaeRy und Nagi","map.domrul.nottingham":"Der Herzog von Hel, Graf von Nottingham","map.domrul.sussex":"Herzogin Romy Bloom, Gräfin von Sussex","map.domNote":"Eines der Länder des Königshauses Morningstar.","map.domComics":"Die Comics des Königshauses","map.domHouse":"Zum Königshaus","map.domsH":"Die Länder des Königshauses","map.lg.dominio":"Land des Königshauses"});
+Object.assign(STR.pt, {"map.dom.edimburgo":"Condado de Edimburgo","map.dom.naery":"Terras de NaeRy e Nagi","map.dom.nottingham":"Condado de Nottingham","map.dom.sussex":"Condado de Sussex","map.domsub.edimburgo":"Princesa Samantha","map.domsub.naery":"Casa Real Morningstar","map.domsub.nottingham":"o Duque de Hel","map.domsub.sussex":"Duquesa Romy Bloom","map.domrul.edimburgo":"Princesa Samantha, duquesa de Edimburgo","map.domrul.naery":"NaeRy e Nagi","map.domrul.nottingham":"O Duque de Hel, conde de Nottingham","map.domrul.sussex":"Duquesa Romy Bloom, condessa de Sussex","map.domNote":"Uma das terras da Casa Real Morningstar.","map.domComics":"Os quadrinhos da Casa Real","map.domHouse":"Ir para a Casa Real","map.domsH":"As terras da Casa Real","map.lg.dominio":"Terra da Casa Real"});
+Object.assign(STR.ro, {"map.dom.edimburgo":"Comitatul Edinburgh","map.dom.naery":"Ținuturile lui NaeRy și Nagi","map.dom.nottingham":"Comitatul Nottingham","map.dom.sussex":"Comitatul Sussex","map.domsub.edimburgo":"Prințesa Samantha","map.domsub.naery":"Casa Regală Morningstar","map.domsub.nottingham":"Ducele de Hel","map.domsub.sussex":"Ducesa Romy Bloom","map.domrul.edimburgo":"Prințesa Samantha, ducesă de Edinburgh","map.domrul.naery":"NaeRy și Nagi","map.domrul.nottingham":"Ducele de Hel, conte de Nottingham","map.domrul.sussex":"Ducesa Romy Bloom, contesă de Sussex","map.domNote":"Unul dintre ținuturile Casei Regale Morningstar.","map.domComics":"Benzile desenate ale Casei Regale","map.domHouse":"Mergi la Casa Regală","map.domsH":"Ținuturile Casei Regale","map.lg.dominio":"Ținut al Casei Regale"});
+Object.assign(STR.ru, {"map.dom.edimburgo":"Графство Эдинбург","map.dom.naery":"Земли NaeRy и Nagi","map.dom.nottingham":"Графство Ноттингем","map.dom.sussex":"Графство Сассекс","map.domsub.edimburgo":"Принцесса Samantha","map.domsub.naery":"Королевский дом Morningstar","map.domsub.nottingham":"Герцог Hel","map.domsub.sussex":"Герцогиня Romy Bloom","map.domrul.edimburgo":"Принцесса Samantha, герцогиня Эдинбургская","map.domrul.naery":"NaeRy и Nagi","map.domrul.nottingham":"Герцог Hel, граф Ноттингемский","map.domrul.sussex":"Герцогиня Romy Bloom, графиня Сассекская","map.domNote":"Одна из земель Королевского дома Morningstar.","map.domComics":"Комиксы Королевского дома","map.domHouse":"К Королевскому дому","map.domsH":"Земли Королевского дома","map.lg.dominio":"Земля Королевского дома"});
+Object.assign(STR.zh, {"map.dom.edimburgo":"爱丁堡郡","map.dom.naery":"NaeRy 与 Nagi 之地","map.dom.nottingham":"诺丁汉郡","map.dom.sussex":"苏塞克斯郡","map.domsub.edimburgo":"Samantha 公主","map.domsub.naery":"Morningstar 王室","map.domsub.nottingham":"Hel 公爵","map.domsub.sussex":"Romy Bloom 公爵夫人","map.domrul.edimburgo":"Samantha 公主，爱丁堡公爵夫人","map.domrul.naery":"NaeRy 与 Nagi","map.domrul.nottingham":"Hel 公爵，诺丁汉伯爵","map.domrul.sussex":"Romy Bloom 公爵夫人，苏塞克斯伯爵夫人","map.domNote":"Morningstar 王室的领地之一。","map.domComics":"王室的漫画","map.domHouse":"前往王室","map.domsH":"王室的领地","map.lg.dominio":"王室领地"});
+Object.assign(STR.ja, {"map.dom.edimburgo":"エディンバラ伯爵領","map.dom.naery":"NaeRy と Nagi の地","map.dom.nottingham":"ノッティンガム伯爵領","map.dom.sussex":"サセックス伯爵領","map.domsub.edimburgo":"Samantha 王女","map.domsub.naery":"Morningstar 王家","map.domsub.nottingham":"Hel 公爵","map.domsub.sussex":"Romy Bloom 公爵夫人","map.domrul.edimburgo":"Samantha 王女、エディンバラ公爵夫人","map.domrul.naery":"NaeRy と Nagi","map.domrul.nottingham":"Hel 公爵、ノッティンガム伯爵","map.domrul.sussex":"Romy Bloom 公爵夫人、サセックス伯爵夫人","map.domNote":"Morningstar 王家の領地のひとつ。","map.domComics":"王家のコミック","map.domHouse":"王家へ行く","map.domsH":"王家の領地","map.lg.dominio":"王家の領地"});
+Object.assign(STR.hi, {"map.dom.edimburgo":"एडिनबर्ग काउंटी","map.dom.naery":"NaeRy और Nagi की धरती","map.dom.nottingham":"नॉटिंघम काउंटी","map.dom.sussex":"ससेक्स काउंटी","map.domsub.edimburgo":"राजकुमारी Samantha","map.domsub.naery":"Morningstar राजघराना","map.domsub.nottingham":"Hel के ड्यूक","map.domsub.sussex":"डचेस Romy Bloom","map.domrul.edimburgo":"राजकुमारी Samantha, एडिनबर्ग की डचेस","map.domrul.naery":"NaeRy और Nagi","map.domrul.nottingham":"Hel के ड्यूक, नॉटिंघम के काउंट","map.domrul.sussex":"डचेस Romy Bloom, ससेक्स की काउंटेस","map.domNote":"Morningstar राजघराने की धरतियों में से एक।","map.domComics":"राजघराने के कॉमिक्स","map.domHouse":"राजघराने पर जाएँ","map.domsH":"राजघराने की धरतियाँ","map.lg.dominio":"राजघराने की धरती"});
+Object.assign(STR.bn, {"map.dom.edimburgo":"এডিনবরা কাউন্টি","map.dom.naery":"NaeRy ও Nagi-র ভূমি","map.dom.nottingham":"নটিংহাম কাউন্টি","map.dom.sussex":"সাসেক্স কাউন্টি","map.domsub.edimburgo":"রাজকুমারী Samantha","map.domsub.naery":"Morningstar রাজপরিবার","map.domsub.nottingham":"Hel-এর ডিউক","map.domsub.sussex":"ডাচেস Romy Bloom","map.domrul.edimburgo":"রাজকুমারী Samantha, এডিনবরার ডাচেস","map.domrul.naery":"NaeRy ও Nagi","map.domrul.nottingham":"Hel-এর ডিউক, নটিংহামের কাউন্ট","map.domrul.sussex":"ডাচেস Romy Bloom, সাসেক্সের কাউন্টেস","map.domNote":"Morningstar রাজপরিবারের ভূমিগুলোর একটি।","map.domComics":"রাজপরিবারের কমিক","map.domHouse":"রাজপরিবারে যান","map.domsH":"রাজপরিবারের ভূমি","map.lg.dominio":"রাজপরিবারের ভূমি"});
+Object.assign(STR.ar, {"map.dom.edimburgo":"مقاطعة إدنبرة","map.dom.naery":"أراضي NaeRy وNagi","map.dom.nottingham":"مقاطعة نوتنغهام","map.dom.sussex":"مقاطعة ساسكس","map.domsub.edimburgo":"الأميرة Samantha","map.domsub.naery":"البيت الملكي Morningstar","map.domsub.nottingham":"دوق Hel","map.domsub.sussex":"الدوقة Romy Bloom","map.domrul.edimburgo":"الأميرة Samantha، دوقة إدنبرة","map.domrul.naery":"NaeRy وNagi","map.domrul.nottingham":"دوق Hel، كونت نوتنغهام","map.domrul.sussex":"الدوقة Romy Bloom، كونتيسة ساسكس","map.domNote":"إحدى أراضي البيت الملكي Morningstar.","map.domComics":"قصص البيت الملكي المصورة","map.domHouse":"اذهب إلى البيت الملكي","map.domsH":"أراضي البيت الملكي","map.lg.dominio":"أرض البيت الملكي"});
+Object.assign(STR.pnb, {"map.dom.edimburgo":"ایڈنبرا کاؤنٹی","map.dom.naery":"NaeRy تے Nagi دی دھرتی","map.dom.nottingham":"ناٹنگھم کاؤنٹی","map.dom.sussex":"سسیکس کاؤنٹی","map.domsub.edimburgo":"شہزادی Samantha","map.domsub.naery":"Morningstar شاہی گھرانہ","map.domsub.nottingham":"Hel دا ڈیوک","map.domsub.sussex":"ڈچز Romy Bloom","map.domrul.edimburgo":"شہزادی Samantha، ایڈنبرا دی ڈچز","map.domrul.naery":"NaeRy تے Nagi","map.domrul.nottingham":"Hel دا ڈیوک، ناٹنگھم دا کاؤنٹ","map.domrul.sussex":"ڈچز Romy Bloom، سسیکس دی کاؤنٹیس","map.domNote":"Morningstar شاہی گھرانے دیاں دھرتیاں وچوں اک۔","map.domComics":"شاہی گھرانے دے کامکس","map.domHouse":"شاہی گھرانے ول جاؤ","map.domsH":"شاہی گھرانے دیاں دھرتیاں","map.lg.dominio":"شاہی گھرانے دی دھرتی"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -16279,7 +16294,7 @@ function luxPdfdFileName(item, opts){
   return base + (opts && opts.descr ? '_' + (LUX_PDFD_L[opts.descr.lang] || LUX_PDFD_L.en).file : '') + '.pdf';
 }
 
-var LUX_MAP_DATA = {"W":1700,"H":1200,"places":{"castello":[780,548],"schedario":[700,652],"dossier":[664,560],"stamperia":[930,646],"novita":[836,700],"societa":[756,742],"colombaia":[902,540],"mieicomic":[604,724],"fondatore":[604,474],"oracolo":[572,610],"admin":[858,470],"radio":[1044,546],"luxtify":[1012,724],"faro":[868,1094],"maschere":[1514,344],"archivio18":[1470,482],"corvi":[975,590],"fontana":[852,628],"orologio":[882,760],"tesoreria":[682,500],"ritratti":[662,796],"leggi":[516,546]},"caps":{"morningstar":[1064,352],"darkfantasy":[612,330],"horror":[300,432],"thriller":[246,640],"crossover":[586,790],"marvel":[262,912],"dc":[514,958],"funny":[830,930],"pixai":[1114,874],"acinfernale":[1286,716],"plotA":[1538,724],"plotB":[102,280],"plotD":[1080,96]},"banners":{"darkfantasy":[520,404],"morningstar":[1150,432],"acinfernale":[1262,806],"pixai":[1120,968],"funny":[740,1012],"crossover":[548,868],"marvel":[254,1018],"dc":[536,1044],"thriller":[252,742],"horror":[290,512],"isola":[1508,420],"plotA":[1538,770],"plotB":[128,340],"plotD":[1080,140]},"borgo":[900,812],"seas":{"west":[[92,1010],[78,790],[86,600],[110,420],[128,360]],"south":[[880,1166],[1060,1150],[1240,1158],[1380,1170]],"east":[[1180,168],[1330,144],[1480,146],[1640,178]],"gulf":[[770,250],[830,214],[900,222],[940,250]],"strait":[[1368,260],[1362,380],[1370,500],[1380,560]],"bay":[[382,880],[390,970],[404,1076]],"lake":[[474,592],[450,668],[474,736]]},"emblems":{"morningstar":"<path class=\"em-gold\" d=\"M-6 3h12l1.5 -8l-4.5 3l-3 -6l-3 6l-4.5 -3z\"/><path class=\"em-gold\" d=\"M0 -9.5l1 2.4l2.6.2-2 1.7.7 2.5-2.3-1.4-2.3 1.4.7-2.5-2-1.7 2.6-.2z\"/>","darkfantasy":"<path class=\"em-ink\" d=\"M-6 6l2 -10l2 4l2 -9l2 9l2 -4l2 10z\"/><path class=\"em-line\" d=\"M-7 6h14\"/>","horror":"<path class=\"em-bone\" d=\"M-5.5 -1q0 -7 5.5 -7q5.5 0 5.5 7q0 3 -2 4v3h-7v-3q-2 -1 -2 -4z\"/><circle class=\"em-ink\" cx=\"-2.2\" cy=\"-2\" r=\"1.5\"/><circle class=\"em-ink\" cx=\"2.2\" cy=\"-2\" r=\"1.5\"/><path class=\"em-line\" d=\"M-1.5 4v2M1.5 4v2M0 1l-.8 1.6h1.6z\"/>","thriller":"<path class=\"em-paper\" d=\"M-7 0q7 -7 14 0q-7 7 -14 0z\"/><circle class=\"em-ink\" cx=\"0\" cy=\"0\" r=\"2.6\"/><circle class=\"em-paper\" cx=\"0.8\" cy=\"-0.8\" r=\"0.7\"/>","crossover":"<path class=\"em-gold\" d=\"M0 -8l2 4h-1.2v3h3v-1.2l4 2l-4 2v-1.2h-3v3h1.2l-2 4l-2 -4h1.2v-3h-3v1.2l-4 -2l4 -2v1.2h3v-3h-1.2z\"/>","marvel":"<circle class=\"em-gold\" cx=\"0\" cy=\"0\" r=\"3.6\"/><path class=\"em-ray\" d=\"M5 0l3 0M3.5 3.5l2.1 2.1M0 5l0 3M-3.5 3.5l-2.1 2.1M-5 0l-3 0M-3.5 -3.5l-2.1 -2.1M0 -5l0 -3M3.5 -3.5l2.1 -2.1\"/>","dc":"<path class=\"em-moon\" d=\"M1.5 -7.5a7 7 0 1 0 6 9.5a5.4 5.4 0 1 1 -6 -9.5z\"/>","funny":"<path class=\"em-red\" d=\"M-7 4q1 -7 7 -9q6 2 7 9z\"/><path class=\"em-line\" d=\"M0 -5q-4 -3 -8 -1M0 -5q4 -3 8 -1\"/><circle class=\"em-gold\" cx=\"-8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"0\" cy=\"-6\" r=\"1.4\"/>","pixai":"<path class=\"em-cry\" d=\"M0 -8L5 -2L0 8L-5 -2z\"/><path class=\"em-line\" d=\"M-5 -2h10M0 -8l-2 6l2 10l2 -10z\"/>","acinfernale":"<path class=\"em-fire\" d=\"M0 8q-6 -2 -5 -8q1 -4 3 -6q0 3 2 4q1 -5 4 -6q-1 4 1 7q2 4 -1 7q-1 2 -4 2z\"/>","isola":"<path class=\"em-paper\" d=\"M-7 -3q0 -4 7 -4q7 0 7 4q-1 7 -7 8q-6 -1 -7 -8z\"/><circle class=\"em-ink\" cx=\"-2.6\" cy=\"-2.2\" r=\"1.2\"/><circle class=\"em-ink\" cx=\"2.6\" cy=\"-2.2\" r=\"1.2\"/><path class=\"em-line\" d=\"M-3 2q3 2.4 6 0\"/>","plot":"<text class=\"em-q\" x=\"0\" y=\"3.6\">?</text>"},"lore":{"albero":[1128,656],"cerchio":[440,536],"torremago":[734,316],"rovine":[932,413],"cascata":[676,396],"gorgo":[1292,1126],"relitto":[302,1130],"isolavolante":[140,1096],"sirene":[1400,630],"nido":[1250,342],"ossa":[1200,918],"porta":[330,344]}};
+var LUX_MAP_DATA = {"W":1700,"H":1200,"places":{"castello":[780,548],"schedario":[700,652],"dossier":[664,560],"stamperia":[930,646],"novita":[836,700],"societa":[756,742],"colombaia":[902,540],"mieicomic":[604,724],"fondatore":[604,474],"oracolo":[572,610],"admin":[858,470],"radio":[1044,546],"luxtify":[1012,724],"faro":[868,1094],"maschere":[1514,344],"archivio18":[1470,482],"corvi":[975,590],"fontana":[852,628],"orologio":[882,760],"tesoreria":[682,500],"ritratti":[662,796],"leggi":[516,546]},"caps":{"morningstar":[1064,352],"darkfantasy":[612,330],"horror":[300,432],"thriller":[246,640],"crossover":[586,790],"marvel":[262,912],"dc":[514,958],"funny":[830,930],"pixai":[1114,874],"acinfernale":[1286,716],"plotA":[1538,724],"plotB":[102,280],"plotD":[1080,96]},"banners":{"darkfantasy":[520,404],"morningstar":[1150,432],"acinfernale":[1262,806],"pixai":[1120,968],"funny":[740,1012],"crossover":[548,868],"marvel":[254,1018],"dc":[536,1044],"thriller":[252,742],"horror":[290,512],"isola":[1508,420],"plotA":[1538,770],"plotB":[128,340],"plotD":[1080,140]},"borgo":[900,812],"seas":{"west":[[92,1010],[78,790],[86,600],[110,420],[128,360]],"south":[[880,1166],[1060,1150],[1240,1158],[1380,1170]],"east":[[1180,168],[1330,144],[1480,146],[1640,178]],"gulf":[[770,250],[830,214],[900,222],[940,250]],"strait":[[1368,260],[1362,380],[1370,500],[1380,560]],"bay":[[382,880],[390,970],[404,1076]],"lake":[[474,592],[450,668],[474,736]]},"emblems":{"morningstar":"<path class=\"em-gold\" d=\"M-6 3h12l1.5 -8l-4.5 3l-3 -6l-3 6l-4.5 -3z\"/><path class=\"em-gold\" d=\"M0 -9.5l1 2.4l2.6.2-2 1.7.7 2.5-2.3-1.4-2.3 1.4.7-2.5-2-1.7 2.6-.2z\"/>","darkfantasy":"<path class=\"em-ink\" d=\"M-6 6l2 -10l2 4l2 -9l2 9l2 -4l2 10z\"/><path class=\"em-line\" d=\"M-7 6h14\"/>","horror":"<path class=\"em-bone\" d=\"M-5.5 -1q0 -7 5.5 -7q5.5 0 5.5 7q0 3 -2 4v3h-7v-3q-2 -1 -2 -4z\"/><circle class=\"em-ink\" cx=\"-2.2\" cy=\"-2\" r=\"1.5\"/><circle class=\"em-ink\" cx=\"2.2\" cy=\"-2\" r=\"1.5\"/><path class=\"em-line\" d=\"M-1.5 4v2M1.5 4v2M0 1l-.8 1.6h1.6z\"/>","thriller":"<path class=\"em-paper\" d=\"M-7 0q7 -7 14 0q-7 7 -14 0z\"/><circle class=\"em-ink\" cx=\"0\" cy=\"0\" r=\"2.6\"/><circle class=\"em-paper\" cx=\"0.8\" cy=\"-0.8\" r=\"0.7\"/>","crossover":"<path class=\"em-gold\" d=\"M0 -8l2 4h-1.2v3h3v-1.2l4 2l-4 2v-1.2h-3v3h1.2l-2 4l-2 -4h1.2v-3h-3v1.2l-4 -2l4 -2v1.2h3v-3h-1.2z\"/>","marvel":"<circle class=\"em-gold\" cx=\"0\" cy=\"0\" r=\"3.6\"/><path class=\"em-ray\" d=\"M5 0l3 0M3.5 3.5l2.1 2.1M0 5l0 3M-3.5 3.5l-2.1 2.1M-5 0l-3 0M-3.5 -3.5l-2.1 -2.1M0 -5l0 -3M3.5 -3.5l2.1 -2.1\"/>","dc":"<path class=\"em-moon\" d=\"M1.5 -7.5a7 7 0 1 0 6 9.5a5.4 5.4 0 1 1 -6 -9.5z\"/>","funny":"<path class=\"em-red\" d=\"M-7 4q1 -7 7 -9q6 2 7 9z\"/><path class=\"em-line\" d=\"M0 -5q-4 -3 -8 -1M0 -5q4 -3 8 -1\"/><circle class=\"em-gold\" cx=\"-8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"8\" cy=\"-6\" r=\"1.4\"/><circle class=\"em-gold\" cx=\"0\" cy=\"-6\" r=\"1.4\"/>","pixai":"<path class=\"em-cry\" d=\"M0 -8L5 -2L0 8L-5 -2z\"/><path class=\"em-line\" d=\"M-5 -2h10M0 -8l-2 6l2 10l2 -10z\"/>","acinfernale":"<path class=\"em-fire\" d=\"M0 8q-6 -2 -5 -8q1 -4 3 -6q0 3 2 4q1 -5 4 -6q-1 4 1 7q2 4 -1 7q-1 2 -4 2z\"/>","isola":"<path class=\"em-paper\" d=\"M-7 -3q0 -4 7 -4q7 0 7 4q-1 7 -7 8q-6 -1 -7 -8z\"/><circle class=\"em-ink\" cx=\"-2.6\" cy=\"-2.2\" r=\"1.2\"/><circle class=\"em-ink\" cx=\"2.6\" cy=\"-2.2\" r=\"1.2\"/><path class=\"em-line\" d=\"M-3 2q3 2.4 6 0\"/>","plot":"<text class=\"em-q\" x=\"0\" y=\"3.6\">?</text>"},"lore":{"albero":[1128,656],"cerchio":[440,536],"torremago":[734,316],"rovine":[932,413],"cascata":[676,396],"gorgo":[1292,1126],"relitto":[302,1130],"isolavolante":[140,1096],"sirene":[1400,630],"nido":[1250,342],"ossa":[1200,918],"porta":[330,344]},"doms":{"edimburgo":{"s":[380,622],"b":[372,694]},"naery":{"s":[952,292],"b":[898,346]},"nottingham":{"s":[1192,566],"b":[1150,714]},"sussex":{"s":[962,846],"b":[978,888]}},"models":{"sheet":[2036,396],"m":{"p:castello":{"k":"castello","x":780,"y":548,"s":[299,0,361,194],"o":[-83.2,-89.0],"a":[83.2,54.8],"b":[-81.2,-87.0,163.0,91.5]},"p:schedario":{"k":"schedario","x":700,"y":652,"s":[1245,222,122,79],"o":[-26.8,-33.0],"a":[26.8,22.4],"b":[-24.8,-31.0,49.5,35.5]},"p:dossier":{"k":"dossier","x":664,"y":560,"s":[200,324,106,70],"o":[-22.5,-28.5],"a":[22.5,19.5],"b":[-20.5,-27.0,41.5,31.5]},"p:stamperia":{"k":"stamperia","x":930,"y":646,"s":[706,324,104,65],"o":[-22.6,-26.0],"a":[22.6,18.0],"b":[-20.6,-26.0,41.5,30.5]},"p:novita":{"k":"novita","x":836,"y":700,"s":[1794,324,70,44],"o":[-16.9,-15.5],"a":[16.9,11.7],"b":[-14.9,-14.0,30.0,18.5]},"p:societa":{"k":"societa","x":756,"y":742,"s":[1122,222,121,80],"o":[-27.2,-33.5],"a":[27.2,23.2],"b":[-25.2,-31.5,50.5,36.0]},"p:colombaia":{"k":"colombaia","x":902,"y":540,"s":[1158,324,85,58],"o":[-15.4,-22.5],"a":[15.4,17.4],"b":[-13.4,-21.0,27.5,25.5]},"p:mieicomic":{"k":"mieicomic","x":604,"y":724,"s":[987,324,90,62],"o":[-21.0,-24.5],"a":[21.0,16.5],"b":[-19.0,-22.5,38.5,27.0]},"p:fondatore":{"k":"fondatore","x":604,"y":474,"s":[1699,222,106,76],"o":[-15.1,-31.5],"a":[15.1,26.3],"b":[-13.1,-31.0,26.5,35.5]},"p:oracolo":{"k":"oracolo","x":572,"y":610,"s":[1079,324,77,59],"o":[-16.9,-23.0],"a":[16.9,16.7],"b":[-14.9,-21.5,30.0,26.0]},"p:admin":{"k":"admin","x":858,"y":470,"s":[0,324,101,71],"o":[-16.9,-29.0],"a":[16.9,22.8],"b":[-14.9,-28.0,30.0,32.5]},"p:radio":{"k":"radio","x":1044,"y":546,"s":[1478,222,109,77],"o":[-15.4,-32.0],"a":[15.4,26.9],"b":[-13.4,-32.0,27.0,36.5]},"p:luxtify":{"k":"luxtify","x":1012,"y":724,"s":[812,324,82,63],"o":[-18.4,-25.0],"a":[18.4,17.5],"b":[-16.4,-23.5,33.0,28.0]},"p:faro":{"k":"faro","x":868,"y":1094,"s":[103,324,95,71],"o":[-15.4,-29.0],"a":[15.4,23.8],"b":[-13.4,-27.0,27.5,31.5]},"p:maschere":{"k":"maschere","x":1514,"y":344,"s":[1027,222,93,82],"o":[-19.9,-34.5],"a":[19.9,26.1],"b":[-17.9,-33.5,36.0,38.0]},"p:archivio18":{"k":"archivio18","x":1470,"y":482,"s":[618,324,86,66],"o":[-18.3,-26.5],"a":[18.3,19.8],"b":[-16.3,-24.5,33.0,29.0]},"p:corvi":{"k":"corvi","x":975,"y":590,"s":[914,222,111,85],"o":[-18.2,-36.0],"a":[18.2,28.2],"b":[-16.2,-34.5,33.0,39.0]},"p:fontana":{"k":"fontana","x":852,"y":628,"s":[1656,324,64,48],"o":[-15.4,-17.5],"a":[15.4,12.3],"b":[-13.4,-16.0,27.0,20.5]},"p:orologio":{"k":"orologio","x":882,"y":760,"s":[1589,222,108,77],"o":[-13.8,-32.0],"a":[13.8,28.0],"b":[-11.8,-32.0,25.0,36.5]},"p:tesoreria":{"k":"tesoreria","x":682,"y":500,"s":[528,324,88,68],"o":[-18.4,-27.5],"a":[18.4,20.1],"b":[-16.4,-25.5,33.0,30.0]},"p:ritratti":{"k":"ritratti","x":662,"y":796,"s":[308,324,114,70],"o":[-25.8,-28.5],"a":[25.8,19.6],"b":[-23.8,-27.0,47.5,31.5]},"p:leggi":{"k":"leggi","x":516,"y":546,"s":[1909,222,126,73],"o":[-24.2,-30.0],"a":[24.2,21.2],"b":[-22.2,-29.0,44.5,33.5]},"c:morningstar":{"k":"cap_morningstar","x":1064,"y":352,"s":[0,0,297,220],"o":[-72.0,-103.5],"a":[72.0,58.9],"b":[-70.0,-102.0,141.5,106.5]},"c:darkfantasy":{"k":"cap_darkfantasy","x":612,"y":330,"s":[662,0,223,160],"o":[-41.8,-73.5],"a":[41.8,50.2],"b":[-39.8,-72.0,80.5,76.5]},"c:horror":{"k":"cap_horror","x":300,"y":432,"s":[447,222,153,94],"o":[-34.9,-40.5],"a":[34.9,24.7],"b":[-32.9,-40.0,65.5,44.5]},"c:thriller":{"k":"cap_thriller","x":246,"y":640,"s":[0,222,165,100],"o":[-34.3,-43.5],"a":[34.3,29.1],"b":[-32.3,-41.5,65.0,46.0]},"c:crossover":{"k":"cap_crossover","x":586,"y":790,"s":[167,222,151,100],"o":[-33.3,-43.5],"a":[33.3,27.1],"b":[-31.3,-41.5,63.0,46.0]},"c:marvel":{"k":"cap_marvel","x":262,"y":912,"s":[1453,0,159,113],"o":[-31.6,-49.5],"a":[31.6,35.6],"b":[-29.6,-47.5,59.5,52.0]},"c:dc":{"k":"cap_dc","x":514,"y":958,"s":[1098,0,181,130],"o":[-31.6,-58.0],"a":[31.6,44.1],"b":[-29.6,-55.5,59.5,60.0]},"c:funny":{"k":"cap_funny","x":830,"y":930,"s":[752,222,160,89],"o":[-34.8,-38.0],"a":[34.8,23.2],"b":[-32.8,-36.5,65.5,41.0]},"c:pixai":{"k":"cap_pixai","x":1114,"y":874,"s":[320,222,125,95],"o":[-27.3,-41.0],"a":[27.3,28.7],"b":[-25.3,-39.5,51.0,44.0]},"c:acinfernale":{"k":"cap_acinfernale","x":1286,"y":716,"s":[1786,0,156,106],"o":[-27.1,-46.5],"a":[27.1,35.0],"b":[-25.1,-44.5,50.5,49.0]},"c:plotA":{"k":"cap_plot","x":1538,"y":724,"s":[1573,324,81,49],"o":[-16.6,-18.0],"a":[16.6,12.7],"b":[-14.6,-16.5,29.5,21.0]},"c:plotB":{"k":"cap_plot","x":102,"y":280,"s":[1573,324,81,49],"o":[-16.6,-18.0],"a":[16.6,12.7],"b":[-14.6,-16.5,29.5,21.0]},"c:plotD":{"k":"cap_plot","x":1080,"y":96,"s":[1573,324,81,49],"o":[-16.6,-18.0],"a":[16.6,12.7],"b":[-14.6,-16.5,29.5,21.0]},"d:edimburgo":{"k":"dom_edimburgo","x":380,"y":622,"s":[887,0,209,140],"o":[-48.6,-62.0],"a":[48.6,35.5],"b":[-46.6,-60.0,91.0,65.5]},"d:naery":{"k":"dom_naery","x":952,"y":292,"s":[1614,0,170,107],"o":[-28.7,-46.0],"a":[28.7,34.6],"b":[-26.7,-45.0,53.5,50.5]},"d:nottingham":{"k":"dom_nottingham","x":1192,"y":566,"s":[1281,0,170,115],"o":[-36.2,-49.0],"a":[36.2,34.4],"b":[-34.2,-47.5,68.5,53.0]},"d:sussex":{"k":"dom_sussex","x":962,"y":846,"s":[602,222,148,94],"o":[-33.2,-39.5],"a":[33.2,25.7],"b":[-31.2,-38.0,63.0,43.5]},"l:albero":{"k":"albero","x":1128,"y":642,"s":[1807,222,100,74],"o":[-21.4,-31.5],"a":[21.4,22.0],"b":[-19.4,-29.5,39.0,33.0]},"l:cerchio":{"k":"cerchio","x":440,"y":520,"s":[896,324,89,63],"o":[-21.4,-26.0],"a":[21.4,16.3],"b":[-19.4,-24.5,39.5,28.0]},"l:torremago":{"k":"torremago","x":734,"y":302,"s":[1369,222,107,79],"o":[-12.4,-34.0],"a":[12.4,30.6],"b":[-10.4,-32.0,21.5,35.5]},"l:rovine":{"k":"rovine","x":932,"y":400,"s":[1322,324,80,57],"o":[-19.5,-23.0],"a":[19.5,15.3],"b":[-17.5,-21.0,35.0,24.5]},"l:relitto":{"k":"relitto","x":302,"y":1116,"s":[1496,324,75,51],"o":[-18.6,-20.5],"a":[18.6,12.7],"b":[-16.6,-19.0,34.5,22.5]},"l:isolavolante":{"k":"isolavolante","x":140,"y":1046,"s":[424,324,102,69],"o":[-14.5,-22.5],"a":[14.5,27.7],"b":[-12.5,-21.5,26.0,25.0]},"l:sirene":{"k":"sirene","x":1400,"y":616,"s":[1866,324,58,38],"o":[-13.9,-13.5],"a":[13.9,10.0],"b":[-11.9,-12.5,24.5,16.0]},"l:nido":{"k":"nido","x":1250,"y":330,"s":[1245,324,75,58],"o":[-16.9,-23.5],"a":[16.9,17.6],"b":[-14.9,-21.5,30.0,25.0]},"l:ossa":{"k":"ossa","x":1200,"y":906,"s":[1404,324,90,57],"o":[-20.5,-23.0],"a":[20.5,14.6],"b":[-18.5,-21.5,37.5,25.0]},"l:porta":{"k":"porta","x":330,"y":330,"s":[1722,324,70,47],"o":[-13.9,-18.0],"a":[13.9,14.4],"b":[-11.9,-16.5,24.5,20.0]}}},"walks":[[780.0,600.0,79,781.4,607.0,79,782.8,614.0,79,784.2,620.9,79,785.6,627.9,79,787.2,634.9,75,789.2,641.7,73,791.4,648.5,70,793.9,655.1,68,796.8,661.7,66,799.9,668.0,61,803.4,674.2,58,807.3,680.2,55,811.8,685.7,47,816.9,690.7,37,822.9,694.5,23,829.4,697.3,23,836.0,700.0,23],[836.0,700.0,94,835.5,707.1,94,834.9,714.3,94,834.4,721.4,94,833.9,728.6,94,833.3,735.7,94,832.8,742.8,94,832.3,750.0,94,831.8,757.1,94,831.3,764.2,94,830.8,771.4,94,830.3,778.5,94,829.9,785.7,93,829.5,792.8,93,829.1,800.0,93,828.7,807.1,93,828.3,814.3,93,827.9,821.4,93,827.6,828.6,92,827.3,835.7,92,827.1,842.9,92,827.0,850.0,91,827.0,857.2,90,827.1,864.3,89,827.4,871.5,88,827.9,878.6,84,828.6,885.8,84,829.3,892.9,84,830.0,900.0,84],[830.0,930.0,74,831.9,936.7,74,833.9,943.5,74,835.8,950.2,74,837.7,957.0,74,839.6,963.7,74,841.6,970.5,75,843.4,977.3,75,845.2,984.0,75,847.0,990.8,76,848.7,997.6,76,850.4,1004.5,77,852.0,1011.3,77,853.5,1018.2,77,855.0,1025.0,78,856.4,1031.9,79,857.7,1038.8,79,859.1,1045.7,79,860.4,1052.6,79,861.8,1059.5,79,863.1,1066.4,80,864.3,1073.3,80,865.6,1080.2,80,866.8,1087.1,80,868.0,1094.0,80],[740.0,560.0,177,732.4,560.4,177,724.8,560.8,177,717.2,561.2,178,709.6,561.5,179,702.0,561.5,180,694.4,561.4,-179,686.8,561.1,-178,679.2,560.8,-177,671.6,560.4,-177,664.0,560.0,-177],[664.0,560.0,-132,659.3,554.8,-132,654.6,549.6,-132,649.9,544.3,-132,645.2,539.1,-132,640.6,533.8,-130,636.2,528.3,-128,631.9,522.7,-127,627.9,517.0,-125,624.1,511.1,-122,620.4,505.1,-119,617.0,498.9,-118,613.8,492.7,-118,610.5,486.5,-118,607.3,480.2,-118,604.0,474.0,-118],[604.0,474.0,-70,606.5,467.2,-70,609.0,460.4,-70,611.6,453.6,-70,614.1,446.8,-70,616.4,439.9,-72,618.5,433.0,-75,620.1,425.9,-78,621.4,418.8,-81,622.2,411.6,-88,622.3,404.3,-91,621.9,397.1,-95,621.2,389.9,-96,620.3,382.7,-98,619.3,375.5,-99,618.1,368.4,-100,616.7,361.2,-101,615.1,354.2,-103,613.6,347.1,-103,612.0,340.0,-103],[820.0,552.0,-9,827.5,550.9,-9,834.9,549.8,-9,842.4,548.6,-9,849.8,547.5,-8,857.3,546.4,-8,864.7,545.3,-8,872.2,544.3,-8,879.6,543.2,-8,887.1,542.1,-8,894.5,541.1,-8,902.0,540.0,-8],[902.0,540.0,7,909.1,540.8,7,916.1,541.7,7,923.2,542.5,7,930.3,543.3,7,937.3,544.2,7,944.4,544.9,6,951.5,545.6,5,958.6,546.1,3,965.7,546.5,3,972.8,546.8,2,979.9,547.1,1,987.1,547.2,0,994.2,547.2,-1,1001.3,547.1,-1,1008.4,547.0,-2,1015.5,546.8,-2,1022.7,546.6,-2,1029.8,546.4,-2,1036.9,546.2,-2,1044.0,546.0,-2],[1044.0,546.0,-17,1050.8,543.9,-17,1057.6,541.9,-17,1064.4,539.8,-17,1071.2,537.8,-17,1078.0,535.7,-17,1084.8,533.6,-17,1091.5,531.5,-18,1098.3,529.3,-18,1105.0,527.1,-18,1111.8,524.8,-19,1118.5,522.5,-19,1125.2,520.2,-20,1131.9,517.8,-20,1138.5,515.4,-20,1145.2,512.9,-20,1151.9,510.5,-19,1158.6,508.1,-19,1165.3,505.9,-18,1172.1,503.8,-17,1178.9,501.7,-16,1185.7,499.7,-16,1192.5,497.8,-15,1199.4,496.0,-14,1206.3,494.2,-14,1213.2,492.6,-14,1220.1,491.0,-13,1227.0,489.4,-12,1234.0,487.9,-12,1240.9,486.5,-12,1247.9,485.1,-11,1254.8,483.7,-11,1261.8,482.4,-10,1268.8,481.2,-10,1275.8,480.0,-9,1282.8,478.9,-9,1289.9,477.9,-8,1296.9,476.9,-8,1303.9,475.9,-8,1311.0,475.0,-8,1318.0,474.0,-8],[1406.0,474.0,10,1413.1,475.2,10,1420.1,476.5,10,1427.2,477.7,9,1434.3,478.8,8,1441.4,479.7,7,1448.5,480.5,6,1455.7,481.0,4,1462.8,481.5,4,1470.0,482.0,4],[1470.0,482.0,-65,1473.1,475.4,-65,1476.1,468.7,-65,1479.2,462.1,-65,1482.2,455.5,-65,1485.2,448.9,-66,1488.2,442.2,-66,1491.1,435.5,-67,1493.8,428.7,-68,1496.5,421.9,-69,1499.1,415.1,-70,1501.6,408.2,-71,1503.9,401.3,-72,1506.0,394.3,-74,1507.9,387.3,-76,1509.5,380.2,-79,1510.8,373.0,-80,1511.8,365.8,-84,1512.5,358.5,-84,1513.3,351.3,-84,1514.0,344.0,-84],[858.0,470.0,-40,863.4,465.5,-40,868.8,461.0,-40,874.2,456.5,-40,879.6,452.0,-40,885.0,447.5,-39,890.6,443.3,-37,896.3,439.3,-35,902.2,435.5,-32,908.2,431.8,-30,914.3,428.4,-28,920.6,425.1,-28,926.9,422.1,-26,933.3,419.1,-24,939.7,416.3,-22,946.2,413.7,-22,952.7,411.0,-23,959.2,408.3,-23,965.6,405.6,-23,972.1,402.7,-24,978.5,399.9,-24,984.9,397.0,-25,991.3,394.1,-25,997.6,391.1,-25,1003.9,388.0,-26,1010.2,384.9,-27,1016.5,381.7,-27,1022.7,378.5,-28,1028.9,375.2,-29,1035.0,371.8,-30,1041.1,368.2,-31,1047.0,364.5,-34,1052.8,360.4,-37,1058.4,356.2,-37,1064.0,352.0,-37],[836.0,700.0,-9,843.2,698.9,-9,850.5,697.7,-9,857.7,696.6,-9,864.9,695.5,-9,872.2,694.3,-10,879.4,693.1,-10,886.5,691.7,-12,893.7,690.0,-14,900.7,688.1,-16,907.7,685.9,-19,914.5,683.2,-25,920.8,679.6,-39,926.0,674.4,-56,929.1,667.9,-74,930.0,660.6,-90,930.0,653.3,-90,930.0,646.0,-90],[836.0,700.0,14,842.9,701.7,14,849.8,703.5,14,856.7,705.2,14,863.7,706.9,14,870.6,708.6,14,877.5,710.3,13,884.5,711.8,12,891.5,713.2,11,898.5,714.6,10,905.5,715.8,9,912.5,716.9,8,919.6,717.8,7,926.7,718.7,6,933.8,719.4,6,940.8,720.0,5,947.9,720.7,5,955.1,721.2,5,962.2,721.7,4,969.3,722.2,3,976.4,722.6,3,983.5,722.9,2,990.6,723.2,2,997.8,723.5,2,1004.9,723.7,2,1012.0,724.0,2],[1012.0,724.0,42,1017.3,728.7,42,1022.6,733.4,42,1027.9,738.2,42,1033.3,742.9,42,1038.6,747.6,42,1043.8,752.4,44,1049.0,757.3,45,1053.9,762.4,46,1058.7,767.7,48,1063.3,773.1,50,1067.8,778.6,53,1072.1,784.3,55,1076.2,790.1,55,1080.0,796.1,57,1083.7,802.2,60,1087.2,808.3,61,1090.6,814.6,62,1093.9,820.9,63,1097.0,827.3,65,1100.0,833.7,66,1102.8,840.3,68,1105.3,846.9,70,1107.5,853.7,72,1109.7,860.4,72,1111.8,867.2,72,1114.0,874.0,72],[1180.0,500.0,53,1184.3,505.7,53,1188.6,511.5,53,1192.9,517.2,53,1197.2,522.9,53,1201.5,528.6,53,1205.8,534.4,53,1210.1,540.1,53,1214.4,545.8,54,1218.5,551.7,54,1222.6,557.6,56,1226.6,563.5,56,1230.5,569.5,57,1234.3,575.6,59,1238.0,581.7,59,1241.6,587.9,61,1245.0,594.2,63,1248.3,600.6,63,1251.4,607.0,65,1254.4,613.5,67,1257.2,620.1,68,1259.9,626.8,68,1262.5,633.4,69,1265.0,640.1,70,1267.4,646.9,71,1269.7,653.7,72,1271.8,660.5,73,1273.9,667.4,74,1275.8,674.3,75,1277.6,681.2,76,1279.3,688.2,76,1280.9,695.1,76,1282.6,702.1,76,1284.3,709.0,76,1286.0,716.0,76],[700.0,652.0,-167,693.1,650.3,-167,686.2,648.7,-167,679.3,647.0,-167,672.4,645.4,-167,665.5,643.6,-165,658.7,641.7,-164,651.9,639.7,-163,645.1,637.5,-162,638.4,635.2,-161,631.7,632.8,-160,625.1,630.2,-159,618.5,627.7,-159,611.8,625.1,-159,605.2,622.5,-159,598.6,620.0,-159,591.9,617.5,-159,585.3,615.0,-159,578.6,612.5,-159,572.0,610.0,-159],[700.0,652.0,130,695.4,657.5,130,690.8,663.0,130,686.2,668.5,130,681.7,674.0,130,677.1,679.5,130,672.5,685.0,130,667.8,690.5,130,663.2,695.9,130,658.5,701.4,131,653.9,706.8,131,649.2,712.2,131,644.5,717.6,131,639.8,723.0,131,635.0,728.4,131,630.3,733.8,131,625.7,739.2,130,621.1,744.7,130,616.5,750.2,129,612.0,755.8,129,607.6,761.4,128,603.2,767.1,128,598.9,772.8,127,594.6,778.5,127,590.3,784.3,127,586.0,790.0,127],[586.0,790.0,110,583.6,796.6,110,581.1,803.2,110,578.7,809.8,110,576.2,816.4,110,573.8,823.0,110,571.3,829.6,111,568.8,836.1,111,566.2,842.7,112,563.5,849.2,113,560.8,855.7,113,558.0,862.1,113,555.2,868.6,114,552.2,875.0,115,549.2,881.3,116,546.2,887.7,117,543.0,893.9,116,539.9,900.3,116,536.8,906.6,116,533.8,912.9,116,530.8,919.3,115,527.9,925.7,115,525.0,932.1,114,522.2,938.5,113,519.5,945.0,113,516.7,951.5,113,514.0,958.0,113],[586.0,790.0,141,580.6,794.4,141,575.1,798.8,141,569.7,803.3,141,564.3,807.7,141,558.8,812.1,141,553.4,816.5,141,548.0,820.9,141,542.6,825.4,141,537.1,829.8,143,531.5,834.0,143,525.9,838.1,146,520.1,842.0,146,514.2,845.9,149,508.2,849.5,149,502.2,853.0,152,496.0,856.3,152,489.7,859.3,155,483.3,862.2,158,476.8,864.8,158,470.2,867.1,162,463.5,869.1,166,456.7,870.8,166,449.9,872.4,168,443.0,873.8,169,436.1,875.1,169,429.2,876.2,171,422.3,877.2,173,415.3,878.1,173,408.4,878.7,175,401.4,879.3,176,394.4,879.7,178,387.4,879.9,178,380.4,880.0,180,373.4,880.0,179,366.4,880.1,179,359.4,880.4,178,352.4,880.7,177,345.4,881.1,176,338.4,881.7,174,331.5,882.4,173,324.5,883.3,171,317.6,884.5,169,310.8,885.9,166,304.0,887.6,164,297.3,889.8,161,290.8,892.3,157,284.5,895.4,150,278.6,899.1,146,273.0,903.3,142,267.5,907.7,142,262.0,912.0,142],[586.0,790.0,-164,579.2,788.1,-164,572.4,786.2,-164,565.6,784.2,-164,558.8,782.3,-164,552.0,780.4,-164,545.2,778.5,-164,538.4,776.5,-164,531.7,774.6,-164,524.9,772.7,-163,518.1,770.7,-163,511.3,768.6,-163,504.6,766.5,-163,497.9,764.4,-162,491.2,762.2,-162,484.5,760.0,-161,477.8,757.7,-161,471.1,755.4,-160,464.4,753.1,-160,457.8,750.7,-160,451.2,748.2,-160,444.6,745.7,-159,438.0,743.2,-159,431.4,740.6,-158,424.9,738.0,-158,418.3,735.3,-158,411.8,732.6,-158,405.3,729.9,-157,398.8,727.1,-157,392.3,724.3,-157,385.9,721.5,-156,379.4,718.6,-156,373.0,715.7,-155,366.5,712.8,-155,360.2,709.8,-155,353.8,706.8,-154,347.4,703.7,-154,341.1,700.5,-153,334.8,697.4,-153,328.5,694.1,-152,322.3,690.8,-151,316.1,687.4,-151,310.0,683.9,-150,303.9,680.4,-149,297.8,676.7,-148,291.8,673.0,-148,285.9,669.1,-147,280.1,665.1,-145,274.4,661.0,-143,268.7,656.8,-143,263.0,652.6,-143,257.3,648.4,-143,251.7,644.2,-143,246.0,640.0,-143],[246.0,640.0,-86,246.5,632.8,-86,247.0,625.6,-86,247.4,618.4,-86,247.9,611.3,-86,248.5,604.1,-84,249.4,596.9,-81,250.6,589.8,-78,252.1,582.8,-76,253.8,575.8,-74,255.9,568.9,-73,258.2,562.1,-71,260.7,555.4,-69,263.5,548.7,-67,266.3,542.1,-68,269.0,535.4,-69,271.5,528.7,-70,273.9,521.9,-70,276.2,515.1,-71,278.5,508.2,-72,280.7,501.4,-73,282.7,494.5,-73,284.8,487.6,-74,286.7,480.6,-75,288.6,473.7,-75,290.5,466.7,-75,292.4,459.8,-75,294.3,452.8,-75,296.2,445.9,-75,298.1,438.9,-75,300.0,432.0,-75],[604.0,724.0,-36,609.7,719.8,-36,615.4,715.6,-36,621.0,711.4,-36,626.7,707.2,-36,632.4,703.0,-37,638.0,698.8,-37,643.7,694.6,-37,649.4,690.4,-37,655.0,686.1,-37,660.6,681.9,-37,666.3,677.6,-37,671.9,673.4,-37,677.5,669.1,-37,683.1,664.8,-37,688.8,660.5,-37,694.4,656.3,-37,700.0,652.0,-37],[756.0,742.0,-33,762.3,737.9,-33,768.7,733.8,-33,775.0,729.6,-33,781.4,725.6,-32,787.9,721.7,-30,794.5,718.1,-28,801.2,714.6,-26,808.0,711.4,-25,815.0,708.4,-22,822.0,705.6,-22,829.0,702.8,-22,836.0,700.0,-22],[780.0,600.0,140,774.3,604.7,140,768.7,609.4,140,763.0,614.2,140,757.3,618.8,142,751.4,623.2,144,745.4,627.5,147,739.2,631.4,149,732.8,635.2,150,726.4,638.8,152,719.8,642.1,153,713.2,645.4,153,706.6,648.7,153,700.0,652.0,153]],"storm":{"box":[352,196,488,268],"clouds":[[8,0,230,118,0,0],[150,-18,250,124,0,122],[262,4,220,112,0,250],[70,92,150,84,0,366]],"sheet":[250,454],"rain":96,"bolts":{"w":120,"h":300,"n":3,"gap":4,"scale":2},"strikes":[[450,300],[540,286],[690,300],[760,350],[420,360],[580,380]]},"beam":[868.0,1068.7]};
 var LUX_MAP_ICON = '<svg class="lxc-map-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.6l5.5-2.1 6 2.1 5.5-2.1v12.8l-5.5 2.1-6-2.1-5.5 2.1z"/><path d="M9 4.5v12.8M15 6.6v12.8"/></svg>';
 /* ============ v312–v314 · LA MAPPA DELLE TERRE DI LUX ============
    Una mappa fantasy (mappa.html) con tutti i luoghi del sito: il castello porta all'ingresso, gli altri luoghi alle
@@ -16364,6 +16379,7 @@ function luxMapInit(){
         '<img class="lm-wash lm-wash-night" alt="" decoding="async" draggable="false">' +
         '<div class="lm-art lm-ink" aria-hidden="true"></div><div class="lm-art lm-fine" aria-hidden="true"></div>' +
         '<div class="lm-shadows" aria-hidden="true"></div>' +
+        '<div class="lm-feet" aria-hidden="true"></div><div class="lm-models" aria-hidden="true"></div><div class="lm-storm" aria-hidden="true"></div>' + // v316
         '<svg class="lm-top" id="lmTop" viewBox="0 0 1700 1200" xmlns="http://www.w3.org/2000/svg"></svg>' +
         '<div class="lm-sky" aria-hidden="true"></div>' +
         '<div class="lm-fogs" aria-hidden="true"></div>' +
@@ -16429,6 +16445,7 @@ function luxMapLoad(){
   if(ld){ ld.hidden = false; ld.textContent = t('map.loading'); }
   var wd = LUXMAP.world.querySelector('.lm-wash-day'), wn = LUXMAP.world.querySelector('.lm-wash-night');
   LUXMAP.washSrc = { day: 'mappa-giorno.webp' + v, night: 'mappa-notte.webp' + v };
+  LUXMAP.washHd = { day: 'mappa-giorno-hd.webp' + v, night: 'mappa-notte-hd.webp' + v }; // v316: il rilievo più fine, dopo
   LUXMAP.root.classList.remove('lm-err');
   // v314: la mappa si sveglia solo col disegno di fondo già arrivato (al massimo si aspettano 6 secondi)
   [wd, wn].forEach(function(img){ img.addEventListener('load', luxMapWashCheck); img.addEventListener('error', luxMapWashCheck); });
@@ -16436,8 +16453,11 @@ function luxMapLoad(){
   luxMapTheme(false);
   Promise.all([luxMapFetch('mappa-terre.svg' + v), luxMapFetch('mappa-luoghi.svg' + v)]).then(function(res){
     LUXMAP.world.querySelector('.lm-ink').innerHTML = res[0];
+    try { luxMapModels(); } catch(e){ console.warn('[modellini]', e); } // v316
     luxMapBuildTop(res[1]);
     try { luxMapLife(); } catch(e){ console.warn('[mappa viva]', e); } // v314
+    try { luxMapStorm(); } catch(e){ console.warn('[temporale]', e); } // v316
+    try { luxMapFeet(); } catch(e){ console.warn('[passi]', e); }
     if(LUXMAP.asleep) luxMapStill(true); // (v314: mentre dorme, tutto fermo)
     LUXMAP.ready = true;
     if(ld) ld.hidden = true;
@@ -16474,6 +16494,7 @@ function luxMapTheme(anim){
   LUXMAP._night = night;
   LUXMAP.root.classList.toggle('lm-night', night);
   try { luxMapLifeTheme(); } catch(e){}
+  try { luxMapModelsTheme(); luxMapHd(); } catch(e){} // v316
   LUXMAP.root.classList.toggle('lm-lighting', !!(anim && night && !luxMapReduced()));
   clearTimeout(LUXMAP._lt);
   if(anim && night) LUXMAP._lt = setTimeout(function(){ LUXMAP.root.classList.remove('lm-lighting'); }, 3200);
@@ -16507,6 +16528,7 @@ function luxMapBuildTop(svgText){
     var btn = LUX_MAP_PLACES[k].isle || LUX_MAP_PLACES[k].laws || LUX_MAP_PLACES[k].profile;
     var a = luxMapEl('a', { 'class': 'lm-place', 'data-place': k, href: LUX_MAP_PLACES[k].href || null, role: btn ? 'button' : null, tabindex: btn ? '0' : null });
     g.parentNode.insertBefore(a, g); a.appendChild(g);
+    luxMapModelHit(a, g, 'p:' + k); // v316
     var p = D.places[k];
     // (il nome si ingrandisce dal suo punto, appena sotto il disegno: vedi luxMapLabelScale)
     var lab = luxMapEl('text', { 'class': 'lm-pname', x: p[0], y: p[1] + 16, 'text-anchor': 'middle', 'data-ax': p[0], 'data-ay': p[1] + 6 }, a);
@@ -16520,6 +16542,7 @@ function luxMapBuildTop(svgText){
     if(!g) return;
     var a = luxMapEl('a', { 'class': 'lm-region-cap', 'data-region': rk, role: 'button', tabindex: '-1' }); // (con la tastiera si usa il cartiglio)
     g.parentNode.insertBefore(a, g); a.appendChild(g);
+    luxMapModelHit(a, g, 'c:' + rk); // v316
   });
   // i nomi dei mari lungo le loro curve
   var defs = top2.querySelector('defs');
@@ -16543,6 +16566,7 @@ function luxMapBuildTop(svgText){
     var tl = luxMapEl('text', { 'class': 'lm-lore-name', x: q[0], y: q[1] + 9, 'text-anchor': 'middle', 'data-lmt': 'map.l.' + k, 'data-ax': q[0], 'data-ay': q[1] }, labels);
     tl.textContent = t('map.l.' + k);
   });
+  luxMapLoreHide(top); // v316: le meraviglie che adesso sono modellini
   // il titolo, il Borgo, la legenda
   var tt = luxMapEl('text', { 'class': 'lm-title', x: 214, y: 150, 'data-lmt': 'map.title' }, labels); tt.textContent = t('map.title');
   var st = luxMapEl('text', { 'class': 'lm-subtitle', x: 218, y: 184, 'data-lmt': 'map.sub' }, labels); st.textContent = t('map.sub');
@@ -16550,11 +16574,11 @@ function luxMapBuildTop(svgText){
   var lg = top.querySelector('#lm-legend');
   if(lg){
     var lh = luxMapEl('text', { 'class': 'lg-h', x: 131, y: 28, 'text-anchor': 'middle', 'data-lmt': 'map.lg.title' }, lg); lh.textContent = t('map.lg.title');
-    var ys = { castello: 50, luogo: 76, regione: 100, strada: 122, confine: 144, nebbia: 166 };
+    var ys = { castello: 50, luogo: 76, regione: 100, strada: 122, confine: 144, nebbia: 166, dominio: 188 }; // (v316: le terre della Casa Reale)
     Object.keys(ys).forEach(function(k){
       var tx2 = luxMapEl('text', { 'class': 'lg-t', x: 48, y: ys[k], 'data-lmt': 'map.lg.' + k }, lg); tx2.textContent = t('map.lg.' + k);
     });
-    var sc = luxMapEl('text', { 'class': 'lg-t lg-sc', x: 124, y: 192 }, lg); sc.textContent = '100 ' + t('map.lg.scala'); LUXMAP.scaleEl = sc;
+    var sc = luxMapEl('text', { 'class': 'lg-t lg-sc', x: 124, y: 214 }, lg); sc.textContent = '100 ' + t('map.lg.scala'); LUXMAP.scaleEl = sc;
   }
   LUXMAP.lsLabels = Array.prototype.slice.call(LUXMAP.root.querySelectorAll('.lm-pname,.lm-sea,.lm-lore-name'));
   LUXMAP.ls = 0; // (le scritte nuove prendono subito la scala giusta)
@@ -16576,7 +16600,8 @@ function luxMapBuildTop(svgText){
   fogs.innerHTML = fh;
   [top, top2].forEach(function(el){
     el.addEventListener('mouseover', luxMapHover); el.addEventListener('mouseout', luxMapHoverOut);
-    el.addEventListener('focusin', function(e){ var a = e.target.closest && e.target.closest('a'); if(a) luxMapEnsureVisible(a); });
+    el.addEventListener('focusin', function(e){ var a = e.target.closest && e.target.closest('a'); if(a){ luxMapEnsureVisible(a); luxMapModelHot(a); } });
+    el.addEventListener('focusout', function(){ luxMapModelHot(null); }); // v316
     el.addEventListener('keydown', function(e){
       if(e.key !== 'Enter' && e.key !== ' ') return;
       var a = e.target.closest && e.target.closest('a'); if(!a) return;
@@ -16615,6 +16640,7 @@ function luxMapRefresh(){
     a.setAttribute('aria-label', name + (sub ? ' — ' + sub : ''));
     if(cat) a.setAttribute('data-cat', cat.id);
   });
+  luxMapDomBanners(bwrap); // v316
   // i nomi dei luoghi seguono la lingua (se cambia mentre la mappa è aperta)
   top.querySelectorAll('.lm-place').forEach(function(a){
     var k = a.getAttribute('data-place'), lab = a.querySelector('.lm-pname');
@@ -16696,7 +16722,7 @@ function luxMapLabelScale(force){
   LUXMAP.ls = ls; LUXMAP.lsAt = now;
   LUXMAP.root.style.setProperty('--lm-ls', ls.toFixed(3));
   var L = ls.toFixed(3), t = 'scale(' + L + ')', k = 1 - ls;
-  LUXMAP.root.querySelectorAll('.lm-bscale').forEach(function(g){ g.setAttribute('transform', t); });
+  LUXMAP.root.querySelectorAll('.lm-bscale').forEach(function(g){ var kk = +g.getAttribute('data-k') || 1; g.setAttribute('transform', kk === 1 ? t : 'scale(' + (ls * kk).toFixed(3) + ')'); });
   (LUXMAP.lsLabels || []).forEach(function(el){
     var ax = +el.getAttribute('data-ax') || 0, ay = +el.getAttribute('data-ay') || 0;
     el.setAttribute('transform', 'matrix(' + L + ' 0 0 ' + L + ' ' + (ax * k).toFixed(1) + ' ' + (ay * k).toFixed(1) + ')');
@@ -16823,6 +16849,7 @@ function luxMapActivate(a){
 }
 function luxMapGo(href, from){ luxMapLeave(href, luxMapPt(from)); }
 function luxMapRegion(rk, from){
+  if(rk && rk.indexOf('dom:') === 0){ luxMapDomain(rk.slice(4), from); return; } // v316
   if(rk === 'isola'){ luxMapIsle(from); return; }
   if(rk === 'borgo') return;
   var cat = LUXMAP.assign[rk];
@@ -16880,6 +16907,7 @@ function luxMapCardClose(){
 function luxMapCardAct(act, btn){
   var from = LUXMAP.cardFrom;
   if(act === 'go' && btn){ luxMapGo(btn.getAttribute('data-href'), from); return; }
+  if(act === 'mshouse'){ luxMapCardClose(); luxMapLookAt(LUX_MAP_DATA.caps.morningstar, 1.1); return; } // v316
   if(act === 'login'){ luxMapCardClose(); if(typeof openAuth === 'function') openAuth('login'); return; }
   if(act === 'comics'){ luxMapGo('schedario.html?genere=adulti#library', from); return; }
   if(act === 'rooms'){ if(window.LUX_RP_READY) luxMapGo('roleplay.html', from); return; }
@@ -16910,7 +16938,9 @@ function luxMapHover(e){
   var a = e.target.closest ? e.target.closest('a') : null, tip = document.getElementById('lmTip');
   if(!a || !tip) return;
   var k = a.getAttribute('data-place'), rk = a.getAttribute('data-region'), h = '';
+  luxMapModelHot(a); // v316
   if(k) h = '<b>' + luxMapEsc(t('map.p.' + k)) + '</b><span>' + luxMapEsc(t('map.d.' + k)) + '</span>';
+  else if(rk && rk.indexOf('dom:') === 0) h = '<b>' + luxMapEsc(t('map.dom.' + rk.slice(4))) + '</b><span>' + luxMapEsc(t('map.domrul.' + rk.slice(4))) + '</span>';
   else if(rk){
     if(rk === 'isola') h = '<b>' + luxMapEsc(t('map.isola')) + '</b><span>' + luxMapEsc(t('map.d.isola')) + '</span>';
     else { var c = LUXMAP.assign[rk]; h = c ? '<b>' + luxMapEsc(luxMapCatName(c)) + '</b><span>' + luxMapEsc(luxMapCountText(luxMapCount(c.id))) + '</span>' : '<b>' + luxMapEsc(t('map.plot')) + '</b>'; }
@@ -16925,7 +16955,7 @@ function luxMapHover(e){
 }
 function luxMapHoverOut(e){
   var tip = document.getElementById('lmTip');
-  if(tip && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('a') === (e.target.closest && e.target.closest('a')))) tip.hidden = true;
+  if(tip && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('a') === (e.target.closest && e.target.closest('a')))){ tip.hidden = true; luxMapModelHot(null); }
 }
 
 // ---------- l'elenco dei luoghi (anche per chi usa la tastiera o un lettore di schermo) ----------
@@ -16970,6 +17000,8 @@ function luxMapListFill(){
   (LUXMAP.extra || []).forEach(function(c){
     h += '<li><a href="schedario.html?genere=' + encodeURIComponent(c.id) + '#library"><b>' + luxMapEsc(luxMapCatName(c)) + '</b><span>' + luxMapEsc(luxMapCountText(luxMapCount(c.id))) + '</span></a></li>';
   });
+  h += '</ul><h3>' + luxMapEsc(t('map.domsH')) + '</h3><ul>'; // v316
+  LUX_MAP_DOMS.forEach(function(k){ h += '<li><a href="mappa.html#dom-' + k + '" data-dom="' + k + '"><b>' + luxMapEsc(t('map.dom.' + k)) + '</b><span>' + luxMapEsc(t('map.domrul.' + k)) + '</span></a></li>'; });
   h += '</ul><h3>' + luxMapEsc(t('map.isola')) + '</h3><ul><li><a href="mappa.html#isola" data-isle="1"><b>' + luxMapEsc(t('map.isola')) + '</b><span>' + luxMapEsc(t('map.d.isola')) + '</span></a></li></ul></div>';
   L.innerHTML = h;
   L.querySelector('.lm-list-x').addEventListener('click', luxMapListClose);
@@ -16978,7 +17010,15 @@ function luxMapListFill(){
   if(lg) lg.addEventListener('click', function(e){ e.preventDefault(); luxMapListClose(); if(typeof openAuth === 'function') openAuth('login'); });
   var isle = L.querySelector('[data-isle]');
   if(isle) isle.addEventListener('click', function(e){ e.preventDefault(); luxMapListClose(); luxMapIsle(document.querySelector('.lm-place[data-place="maschere"]')); });
-  L.querySelectorAll('a[href]:not([data-login]):not([data-isle])').forEach(function(a){
+  L.querySelectorAll('a[data-dom]').forEach(function(a){ // v316: si va a vedere la terra e si apre la sua scheda
+    a.addEventListener('click', function(e){
+      e.preventDefault(); luxMapListClose();
+      var k = a.getAttribute('data-dom'), d = (LUX_MAP_DATA.doms || {})[k]; if(!d) return;
+      luxMapLookAt(d.s, 1.2);
+      setTimeout(function(){ luxMapDomain(k, LUXMAP.root.querySelector('.lm-banner-dom[data-region="dom:' + k + '"]')); }, luxMapReduced() ? 0 : 420);
+    });
+  });
+  L.querySelectorAll('a[href]:not([data-login]):not([data-isle]):not([data-dom])').forEach(function(a){
     a.addEventListener('click', function(e){
       if(e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // (in un'altra scheda: come sempre)
       e.preventDefault(); luxMapListClose(); luxMapLeave(a.getAttribute('href'), null);
@@ -16989,7 +17029,7 @@ function luxMapListFill(){
 function luxMapHashFocus(){
   var k = (window.location.hash || '').slice(1);
   if(!k) return;
-  var p = LUX_MAP_DATA.places[k] || LUX_MAP_DATA.caps[k] || (k === 'isola' ? [1508, 400] : null);
+  var p = LUX_MAP_DATA.places[k] || LUX_MAP_DATA.caps[k] || (k === 'isola' ? [1508, 400] : null) || (/^dom-/.test(k) && LUX_MAP_DATA.doms && LUX_MAP_DATA.doms[k.slice(4)] ? LUX_MAP_DATA.doms[k.slice(4)].s : null);
   if(!p) return;
   var z = luxMapSize(), s = Math.max(LUXMAP.s, Math.min(1.3, LUXMAP.maxS));
   LUXMAP.s = s; LUXMAP.tx = z.w / 2 - p[0] * s; LUXMAP.ty = z.h / 2 - p[1] * s; luxMapClamp(); luxMapApply(false);
@@ -17017,6 +17057,7 @@ function luxMapWashCheck(){
   if(!LUXMAP.world) return;
   var night = luxMapNight(), img = LUXMAP.world.querySelector(night ? '.lm-wash-night' : '.lm-wash-day');
   if(!LUXMAP.washOk && img && img.complete && img.getAttribute('src')) LUXMAP.washOk = true;
+  if(LUXMAP.washOk) try { luxMapHd(); } catch(e){} // v316
   luxMapWakeIfWanted();
 }
 function luxMapWakeIfWanted(){
@@ -17340,11 +17381,204 @@ function luxMapLifeTheme(){
   LUXMAP.world.querySelectorAll('.lm-cloud').forEach(function(e){ e.style.backgroundImage = u; });
 }
 
+/* ============ v316 · LA MAPPA IN RILIEVO ============
+   Le montagne sono in rilievo (nel disegno di fondo), gli edifici sono modellini 3D che fluttuano piano sopra la loro ombra
+   (stessa luce delle montagne; di notte le finestre accese), le quattro terre della Casa Reale Morningstar sparse nella mappa,
+   le impronte di passi che camminano sulle strade, il temporale su Dark Fantasy (lampi leggeri: al massimo uno ogni 5 secondi,
+   niente con «riduci il movimento»). */
+var LUX_MAP_DOMS = ['edimburgo', 'naery', 'nottingham', 'sussex'];
+function luxMapV(){ return '?v=' + (window.LUX_VERSION || '316'); }
+
+// ---------- i modellini ----------
+function luxMapModels(){
+  var W = LUXMAP.world, box = W && W.querySelector('.lm-models'), M = LUX_MAP_DATA.models;
+  if(!box || !M || LUXMAP.models) return;
+  LUXMAP.models = {};
+  var h = '', sw = M.sheet[0] / 2, sh = M.sheet[1] / 2;
+  Object.keys(M.m).forEach(function(id, i){
+    var m = M.m[id], s = m.s;
+    var st = 'left:' + (m.x + m.o[0]).toFixed(1) + 'px;top:' + (m.y + m.o[1]).toFixed(1) + 'px;width:' + (s[2] / 2) + 'px;height:' + (s[3] / 2) + 'px;' +
+             '--bp:-' + (s[0] / 2) + 'px -' + (s[1] / 2) + 'px;--fd:-' + ((i * 1.37) % 6).toFixed(2) + 's;--fp:' + (4.4 + (i * .73) % 2.6).toFixed(2) + 's';
+    h += '<div class="lm-m" data-m="' + id + '" style="' + st + '"><i class="lm-m-sh"></i><i class="lm-m-f"><b class="lm-m-d"></b><b class="lm-m-n"></b></i></div>';
+  });
+  if(LUX_MAP_DATA.beam) h += '<i class="lm-beam" style="left:' + LUX_MAP_DATA.beam[0] + 'px;top:' + LUX_MAP_DATA.beam[1] + 'px"></i>'; // (il faro, di notte)
+  box.innerHTML = h;
+  W.style.setProperty('--lm-ms', sw + 'px ' + sh + 'px');
+  W.style.setProperty('--lm-md', 'url("mappa-modelli.webp' + luxMapV() + '")');
+  W.style.setProperty('--lm-msh', 'url("mappa-modelli-ombre.webp' + luxMapV() + '")');
+  box.querySelectorAll('.lm-m').forEach(function(el){ LUXMAP.models[el.getAttribute('data-m')] = el; });
+  LUXMAP.root.classList.add('lm-3d');
+  luxMapModelsTheme();
+}
+// il foglio della notte arriva solo quando serve
+function luxMapModelsTheme(){
+  if(!LUXMAP.models || LUXMAP.mNight || !luxMapNight()) return;
+  LUXMAP.mNight = true;
+  LUXMAP.world.style.setProperty('--lm-mn', 'url("mappa-modelli-notte.webp' + luxMapV() + '")');
+}
+// il vecchio disegno del luogo resta solo come zona da toccare, grande quanto il modellino
+function luxMapModelHit(a, g, id){
+  var m = LUX_MAP_DATA.models && LUX_MAP_DATA.models.m[id];
+  if(!m || !LUXMAP.models || !LUXMAP.models[id]) return;
+  g.classList.add('lm-ic-off');
+  var r = luxMapEl('rect', { 'class': 'lm-mhit', x: (m.x + m.b[0]).toFixed(1), y: (m.y + m.b[1]).toFixed(1), width: m.b[2], height: m.b[3], rx: 3 });
+  a.insertBefore(r, a.firstChild);
+}
+function luxMapLoreHide(top){
+  if(!LUXMAP.models) return;
+  Object.keys(LUXMAP.models).forEach(function(id){
+    if(id.indexOf('l:') !== 0) return;
+    var g = top.querySelector('#lm-lore-' + id.slice(2));
+    if(g) g.classList.add('lm-ic-off');
+  });
+}
+function luxMapModelOf(a){
+  if(!a || !LUXMAP.models) return null;
+  var k = a.getAttribute('data-place'), rk = a.getAttribute('data-region');
+  if(k) return LUXMAP.models['p:' + k] || null;
+  if(rk && a.classList.contains('lm-region-cap')) return LUXMAP.models['c:' + rk] || null;
+  return null;
+}
+// la luce attorno al modellino sotto il mouse (o col fuoco della tastiera)
+function luxMapModelHot(a){
+  var el = luxMapModelOf(a);
+  if(LUXMAP.hotM && LUXMAP.hotM !== el) LUXMAP.hotM.classList.remove('lm-m-hot');
+  LUXMAP.hotM = el;
+  if(el) el.classList.add('lm-m-hot');
+}
+
+// ---------- il rilievo più fine (2x), dopo, se la rete e il telefono lo permettono ----------
+function luxMapHd(){
+  if(!LUXMAP.world || luxMapLite() || !LUXMAP.washHd) return;
+  var night = luxMapNight(), img = LUXMAP.world.querySelector(night ? '.lm-wash-night' : '.lm-wash-day'), src = LUXMAP.washHd[night ? 'night' : 'day'];
+  if(!img || img.getAttribute('data-hd') || !img.complete || !img.naturalWidth) return;
+  img.setAttribute('data-hd', '1');
+  var pre = new Image();
+  pre.decoding = 'async';
+  pre.onload = function(){
+    var go = function(){ img.src = src; };
+    try { if(pre.decode) pre.decode().then(go, go); else go(); } catch(e){ go(); }
+  };
+  pre.onerror = function(){ img.removeAttribute('data-hd'); };
+  setTimeout(function(){ pre.src = src; }, 900);
+}
+
+// ---------- le terre della Casa Reale ----------
+function luxMapDomBanners(bwrap){
+  var D = LUX_MAP_DATA.doms || {};
+  LUX_MAP_DOMS.forEach(function(k){
+    var d = D[k]; if(!d) return;
+    var b = d.b, name = t('map.dom.' + k), sub = t('map.domsub.' + k);
+    var a = luxMapEl('a', { 'class': 'lm-banner lm-banner-dom', 'data-region': 'dom:' + k, role: 'button', tabindex: '0' }, bwrap);
+    var g0 = luxMapEl('g', { transform: 'translate(' + b[0] + ' ' + b[1] + ')' }, a);
+    var g = luxMapEl('g', { 'class': 'lm-bscale', transform: 'scale(' + ((LUXMAP.ls || 1) * .9).toFixed(3) + ')', 'data-k': '.9' }, g0);
+    var tx = luxMapEl('text', { 'class': 'lm-bname', x: 7, y: 5, 'text-anchor': 'middle' }, g); tx.textContent = name;
+    var w = luxMapTextW(tx, name, 14.5), half = Math.max(46, w / 2 + 16);
+    g.insertBefore(luxMapEl('path', { 'class': 'lm-ban-tail', d: luxMapRibbonTails(half) }), tx);
+    g.insertBefore(luxMapEl('path', { 'class': 'lm-ban', d: luxMapRibbon(half) }), tx);
+    var seal = luxMapEl('g', { 'class': 'lm-seal', transform: 'translate(' + (-half + 4) + ' 0)' }, g);
+    luxMapEl('circle', { r: 11, 'class': 'lm-seal-c' }, seal);
+    var eg = luxMapEl('g', { 'class': 'lm-emblem', transform: 'scale(.95)' }, seal); eg.innerHTML = LUX_MAP_DATA.emblems.morningstar;
+    var st = luxMapEl('text', { 'class': 'lm-bsub', x: 7, y: 25, 'text-anchor': 'middle' }, g); st.textContent = sub;
+    a.setAttribute('aria-label', name + ' — ' + t('map.domrul.' + k));
+  });
+}
+function luxMapDomain(k, from){
+  var cat = LUXMAP.assign && LUXMAP.assign.morningstar, n = cat ? luxMapCount(cat.id) : 0;
+  luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(t('map.dom.' + k)) + '</h3>' +
+    '<p class="lm-card-who">' + luxMapEsc(t('map.domrul.' + k)) + '</p><p>' + luxMapEsc(t('map.domNote')) + '</p>' +
+    '<div class="lm-card-acts"><button type="button" class="lm-card-btn' + (cat && n ? '' : ' lm-card-main') + '" data-act="mshouse">' + luxMapEsc(t('map.domHouse')) + '</button>' +
+    (cat && n ? '<button type="button" class="lm-card-btn lm-card-main" data-act="go" data-href="' + luxMapEsc('schedario.html?genere=' + encodeURIComponent(cat.id) + '#library') + '">' + luxMapEsc(t('map.domComics')) + '</button>' : '') +
+    '</div>');
+}
+// porta la vista su un punto del mondo (con l'animazione, se si può)
+function luxMapLookAt(p, s){
+  var z = luxMapSize(); s = Math.max(LUXMAP.s, s || 1);
+  LUXMAP.s = Math.min(LUXMAP.maxS, s); LUXMAP.tx = z.w / 2 - p[0] * LUXMAP.s; LUXMAP.ty = z.h / 2 - p[1] * LUXMAP.s;
+  luxMapClamp(); luxMapApply(!luxMapReduced());
+}
+
+// ---------- i passi sulle strade ----------
+function luxMapFeet(){
+  var W = LUXMAP.world, R = LUX_MAP_DATA.walks;
+  if(!W || !R || !R.length || LUXMAP.feet || luxMapReduced() || luxMapLite()) return;
+  var box = W.querySelector('.lm-feet'); if(!box) return;
+  LUXMAP.feet = { box: box, walkers: [] };
+  for(var i = 0; i < 3; i++) LUXMAP.feet.walkers.push({ next: Date.now() + 1200 + i * 2300 });
+  LUXMAP.feet.timer = setInterval(luxMapFeetTick, 140);
+}
+function luxMapFeetTick(){
+  var F = LUXMAP.feet;
+  if(!F || LUXMAP.asleep || LUXMAP.leaving || document.hidden) return;
+  var now = Date.now(), R = LUX_MAP_DATA.walks;
+  F.walkers.forEach(function(w){
+    if(now < w.next) return;
+    if(!w.r){
+      w.r = R[Math.floor(Math.random() * R.length)]; w.dir = Math.random() < .5 ? 1 : -1;
+      w.i = w.dir > 0 ? 0 : w.r.length / 3 - 1; w.side = 1;
+    }
+    var n = w.r.length / 3;
+    if(w.i < 0 || w.i >= n){ w.r = null; w.next = now + 1800 + Math.random() * 4200; return; }
+    var a = w.r[w.i * 3 + 2] + (w.dir < 0 ? 180 : 0), rad = a * Math.PI / 180, off = 1.9 * w.side;
+    var x = w.r[w.i * 3] - Math.sin(rad) * off, y = w.r[w.i * 3 + 1] + Math.cos(rad) * off;
+    var el = document.createElement('i');
+    el.className = 'lm-foot';
+    el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px) rotate(' + (a + 90) + 'deg)' + (w.side > 0 ? '' : ' scale(-1,1)');
+    F.box.appendChild(el);
+    setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 3600);
+    w.side = -w.side; w.i += w.dir; w.next = now + 440;
+  });
+}
+
+// ---------- il temporale su Dark Fantasy ----------
+function luxMapStorm(){
+  var W = LUXMAP.world, S = LUX_MAP_DATA.storm;
+  if(!W || !S || LUXMAP.storm) return;
+  var box = W.querySelector('.lm-storm'); if(!box) return;
+  var v = luxMapV(), b = S.box, red = luxMapReduced(), lite = luxMapLite();
+  box.style.cssText = 'left:' + b[0] + 'px;top:' + b[1] + 'px;width:' + b[2] + 'px;height:' + b[3] + 'px';
+  var h = '<i class="lm-st-dark"></i>';
+  if(!red) h += '<i class="lm-st-lit" style="background-image:url(mappa-lampo.webp' + v + ')"></i>';
+  if(!red && !lite) h += '<i class="lm-st-rain"><i style="background-image:url(mappa-pioggia.webp' + v + ')"></i></i>';
+  S.clouds.forEach(function(c, i){
+    h += '<i class="lm-st-c lm-st-c' + (i + 1) + '" style="left:' + c[0] + 'px;top:' + c[1] + 'px;width:' + c[2] + 'px;height:' + c[3] + 'px;' +
+         'background-image:url(mappa-temporale.webp' + v + ');background-position:-' + c[4] + 'px -' + c[5] + 'px;background-size:' + S.sheet[0] + 'px ' + S.sheet[1] + 'px"></i>';
+  });
+  if(!red) h += '<i class="lm-st-glow"></i><i class="lm-st-bolt"></i>';
+  box.innerHTML = h;
+  LUXMAP.storm = { box: box, bolt: box.querySelector('.lm-st-bolt'), glow: box.querySelector('.lm-st-glow') };
+  if(red || !LUXMAP.storm.bolt) return;
+  var B = S.bolts, bl = LUXMAP.storm.bolt.style;
+  bl.backgroundImage = 'url("mappa-fulmini.webp' + v + '")';
+  bl.width = (B.w / B.scale) + 'px'; bl.height = (B.h / B.scale) + 'px';
+  bl.backgroundSize = ((B.w + B.gap) * B.n / B.scale) + 'px ' + (B.h / B.scale) + 'px';
+  luxMapStormNext(2600);
+}
+function luxMapStormNext(ms){
+  clearTimeout(LUXMAP._stT);
+  LUXMAP._stT = setTimeout(luxMapStrike, ms || (5200 + Math.random() * 6800));
+}
+function luxMapStrike(at){
+  var S = LUX_MAP_DATA.storm, T = LUXMAP.storm;
+  if(!T || !T.bolt) return;
+  if(LUXMAP.asleep || LUXMAP.leaving || document.hidden || luxMapReduced()){ luxMapStormNext(); return; }
+  var p = S.strikes[typeof at === 'number' ? at % S.strikes.length : Math.floor(Math.random() * S.strikes.length)], B = S.bolts, k = typeof at === 'number' ? at % B.n : Math.floor(Math.random() * B.n);
+  var b = S.box, bw = B.w / B.scale, bh = B.h / B.scale;
+  T.bolt.style.left = (p[0] - b[0] - bw / 2).toFixed(1) + 'px'; T.bolt.style.top = (p[1] - b[1] - bh).toFixed(1) + 'px';
+  T.bolt.style.backgroundPosition = '-' + (k * (B.w + B.gap) / B.scale) + 'px 0';
+  T.glow.style.left = (p[0] - b[0]).toFixed(1) + 'px'; T.glow.style.top = (p[1] - b[1] - bh * .82).toFixed(1) + 'px';
+  T.box.classList.remove('lm-st-flash'); void T.box.offsetWidth; T.box.classList.add('lm-st-flash');
+  clearTimeout(LUXMAP._stF); LUXMAP._stF = setTimeout(function(){ T.box.classList.remove('lm-st-flash'); }, 900);
+  luxMapStormNext();
+}
+
 window.__luxMap = {
   state: function(){ return { ready: !!LUXMAP.ready, fine: !!LUXMAP.fine, s: LUXMAP.s, tx: LUXMAP.tx, ty: LUXMAP.ty, asleep: !!LUXMAP.asleep, waking: !!LUXMAP.waking, leaving: !!LUXMAP.leaving, wash: !!LUXMAP.washOk }; },
   wake: function(instant){ return luxMapWake(null, null, instant !== false); },
   view: function(s, tx, ty){ if(!LUXMAP.ready) return; LUXMAP.s = s; LUXMAP.tx = tx; LUXMAP.ty = ty; luxMapClamp(); luxMapApply(false); },
-  fit: function(){ if(LUXMAP.ready) luxMapFit(false); }
+  fit: function(){ if(LUXMAP.ready) luxMapFit(false); },
+  strike: function(i){ luxMapStrike(i); },                                                   // v316 (per le prove)
+  models: function(){ return LUXMAP.models ? Object.keys(LUXMAP.models).length : 0; }
 };
 
 /* ============ v314 · LE MASCHERE: LE STANZE ROLEPLAY (roleplay.html, sull'Isola Proibita, 18+) ============
