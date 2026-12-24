@@ -1687,6 +1687,21 @@ Object.assign(STR.hi, {"rg.def.naery":"NaeRy और Nagi का राज्य"
 Object.assign(STR.bn, {"rg.def.naery":"NaeRy আর Nagi-র রাজ্য","rg.def.edimburgo":"Samantha-র রাজ্য","rg.house":"রাজবংশ Morningstar","rg.keepers":"রক্ষক: {names}","rg.noKeepers":"রক্ষকের অপেক্ষায়","rg.edit":"রাজ্য বদলান","rg.back":"মানচিত্রে ফিরুন","rg.loading":"রাজ্যের দরজা খুলছে…","rg.loadErr":"রাজ্য খোলেনি।","rg.retry":"আবার চেষ্টা করুন","rg.notready":"রাজ্যগুলো শিগগির খুলবে: একটু পরে আসুন।","rg.offline":"আপনি অফলাইন: নেটওয়ার্ক ফিরলেই রাজ্য খুলবে।","rg.tab.biblioteca":"গ্রন্থাগার","rg.tab.schedario":"তালিকা","rg.tab.bacheca":"নোটিশ বোর্ড","rg.tab.galleria":"গ্যালারি","rg.empty.biblioteca":"গ্রন্থাগার এখনও খালি: শিগগির রাজ্যের কমিক আসবে।","rg.emptyK.biblioteca":"তাকগুলো রাজ্যের প্রথম কমিকের অপেক্ষায়।","rg.empty.schedario":"তালিকা খালি: এখানে প্রতিটি প্রকাশিত কমিক ক্রম অনুযায়ী জায়গা পায়।","rg.empty.bacheca":"নোটিশ বোর্ড খালি: এখানে রাজ্যের ঘোষণা দেখা যাবে।","rg.emptyK.bacheca":"নোটিশ বোর্ড রাজ্যের প্রথম ঘোষণার অপেক্ষায়।","rg.empty.galleria":"গ্যালারি তার চরিত্রদের অপেক্ষায়।","rg.emptyK.galleria":"ফ্রেমগুলো প্রথম চরিত্রের অপেক্ষায়।","rg.addWork":"কমিক প্রকাশ করুন","rg.addPost":"ঘোষণা লিখুন","rg.addChar":"চরিত্র যোগ করুন","rg.editItem":"বদলান","rg.draft":"খসড়া","rg.pinned":"উপরে আটকানো","rg.pages":"{n} পাতা","rg.page1":"১ পাতা","rg.chapter":"অধ্যায় {n}","rg.views":"{n} বার পড়া","rg.by":"{name}-এর","rg.read":"পড়ুন","rg.col.title":"শিরোনাম","rg.col.series":"সিরিজ","rg.col.pages":"পাতা","rg.col.date":"প্রকাশ","rg.col.views":"পড়া","rg.col.state":"অবস্থা","rg.state.pub":"প্রকাশিত","rg.state.draft":"খসড়া","rg.w.new":"নতুন কমিক","rg.w.edit":"কমিক বদলান","rg.p.new":"নতুন ঘোষণা","rg.p.edit":"ঘোষণা বদলান","rg.c.new":"নতুন চরিত্র","rg.c.edit":"চরিত্র বদলান","rg.r.edit":"রাজ্য বদলান","rg.f.title":"শিরোনাম","rg.f.series":"সিরিজ (ঐচ্ছিক)","rg.f.chapter":"অধ্যায়","rg.f.synopsis":"কাহিনির সারাংশ","rg.f.genres":"ধরন (কমা দিয়ে আলাদা, সর্বোচ্চ ৬টি)","rg.f.mature":"প্রাপ্তবয়স্কদের জন্য (18+)","rg.f.cover":"প্রচ্ছদ","rg.f.pages":"পাতা","rg.f.pagesHelp":"পাতার ছবিগুলো বাছুন: নাম অনুযায়ী সাজানো হয় আর আপনি সরাতে পারেন।","rg.f.addPages":"পাতা যোগ করুন","rg.f.choose":"একটি ছবি বাছুন","rg.f.change":"ছবি বদলান","rg.f.remove":"সরান","rg.f.up":"আগে আনুন","rg.f.down":"পরে নিন","rg.f.pageN":"পাতা {n}","rg.f.body":"লেখা","rg.f.image":"ছবি (ঐচ্ছিক)","rg.f.pinned":"নোটিশ বোর্ডের একদম উপরে আটকে রাখুন","rg.f.name":"নাম","rg.f.epithet":"উপাধি বা ডাকনাম","rg.f.about":"তার গল্প","rg.f.portrait":"প্রতিকৃতি","rg.f.sort":"গ্যালারিতে স্থান (ছোট সংখ্যা আগে আসে)","rg.f.realmName":"রাজ্যের নাম","rg.f.motto":"মূলমন্ত্র","rg.f.aboutRealm":"আমাদের কথা","rg.f.banner":"পতাকা (উপরের ছবি)","rg.saveDraft":"খসড়া হিসেবে রাখুন","rg.publish":"প্রকাশ করুন","rg.update":"হালনাগাদ করুন","rg.unpublish":"ফিরিয়ে নিন (আবার খসড়া)","rg.save":"রাখুন","rg.cancel":"বাতিল","rg.del":"মুছুন","rg.delSure":"হ্যাঁ, চিরতরে মুছুন","rg.close":"বন্ধ করুন","rg.uploading":"ছবি পাঠানো হচ্ছে: {n}টির মধ্যে {i}…","rg.saving":"রাখা হচ্ছে…","rg.saved":"খসড়া রাখা হয়েছে","rg.published":"প্রকাশিত!","rg.savedRealm":"রাজ্য হালনাগাদ হয়েছে","rg.deleted":"মুছে ফেলা হয়েছে","rg.reader.page":"পাতা {i} / {n}","rg.reader.end":"শেষ","rg.reader.backLib":"গ্রন্থাগারে ফিরুন","rg.mature.h":"প্রাপ্তবয়স্কদের জন্য","rg.mature.p":"এই কমিকটি 18+ চিহ্নিত। দেখতে চাইলে সাইটের অন্য জায়গার মতোই বয়স নিশ্চিত করুন।","rg.mature.btn":"18+ বিষয়বস্তু দেখান","rg.pausedK":"রাজ্য বিরতিতে আছে: দর্শকেরা দেখতে পায় না। সাইটের মালিক থামিয়েছেন।","rg.pausedWhy":"কারণ: {note}","rg.pausedWork":"আপনি কাজ চালিয়ে যেতে পারেন: কাজগুলো যেমন আছে তেমনই থাকে।","rg.pausedH":"রাজ্য আপাতত বন্ধ","rg.pausedP":"দরজা শিগগির আবার খুলবে।","rg.logK":"রাজ্যের খাতা","rg.logEmpty":"এখনও কোনো কাজ হয়নি।","rg.log.pubblica":"প্রকাশ করেছেন","rg.log.salva":"রেখেছেন","rg.log.ritira":"ফিরিয়ে নিয়েছেন","rg.log.elimina":"মুছেছেন","rg.log.regno":"রাজ্য বদলেছেন","rg.log.pausa":"রাজ্য বিরতিতে রেখেছেন","rg.log.riapre":"রাজ্য আবার খুলেছেন","rg.log.custodeAdd":"রাজ্যের ভার দিয়েছেন:","rg.log.custodeRem":"রাজ্য থেকে সরিয়েছেন:","rg.kindL.fumetto":"কমিক","rg.kindL.avviso":"ঘোষণা","rg.kindL.personaggio":"চরিত্র","rg.e.solo_custodi":"শুধু রাজ্যের রক্ষকেরা এটা করতে পারেন।","rg.e.solo_admin":"শুধু সাইটের মালিক এটা করতে পারেন।","rg.e.regno":"এই রাজ্যটি নেই।","rg.e.lavoro":"আর পাওয়া যাচ্ছে না: হয়তো সরানো হয়েছে।","rg.e.titolo":"একটি শিরোনাম লিখুন।","rg.e.nome":"একটি নাম লিখুন।","rg.e.senza_pagine":"কমিক প্রকাশ করতে অন্তত একটি পাতা লাগবে।","rg.e.troppe_pagine":"প্রতি কমিকে সর্বোচ্চ ৩০০ পাতা।","rg.e.troppo_lungo":"একটি লেখা খুব লম্বা: একটু ছোট করুন।","rg.e.immagine":"একটি ছবি ঠিক নেই: আবার বাছুন।","rg.e.pagine":"পাতাগুলো ঠিক নেই: আবার বাছুন।","rg.e.capitolo":"অধ্যায় ০ থেকে ৯৯৯৯-এর মধ্যে একটি সংখ্যা হতে হবে।","rg.e.utente":"এই ব্যবহারকারী নামে কাউকে পাচ্ছি না।","rg.e.admin_custode":"সাইটের মালিক রাজ্যের রক্ষক হতে পারেন না: এভাবে কাজগুলো শুধু রক্ষকদেরই থাকে।","rg.e.upload":"একটি ছবি পাঠানো যায়নি: নেটওয়ার্ক দেখে আবার চেষ্টা করুন।","rg.e.big":"একটি ছবি খুব বড় (সর্বোচ্চ 12 MB)।","rg.e.offline":"আপনি অফলাইন: একটু পরে চেষ্টা করুন।","rg.e.notready":"রাজ্যগুলো এখনও তৈরি হয়নি।","rg.e.login":"এটা করতে আবার লগ ইন করুন।","rg.e.generic":"কিছু একটা গোলমাল হয়েছে: আবার চেষ্টা করুন।","map.domRealm":"রাজ্যে প্রবেশ করুন","notif.realmPub":"রাজ্যে প্রকাশ করেছেন: «{title}»","notif.realmPost":"রাজ্যের নোটিশ বোর্ডে লিখেছেন: «{title}»","notif.realmPause":"রাজ্য বিরতিতে রেখেছেন","notif.realmOpen":"রাজ্য আবার খুলেছেন","notif.realmKeeper":"আপনাকে রাজবংশের একটি রাজ্যের ভার দিয়েছেন","rg.q":"«{t}»"});
 Object.assign(STR.ar, {"rg.def.naery":"مملكة NaeRy وNagi","rg.def.edimburgo":"مملكة Samantha","rg.house":"البيت الملكي Morningstar","rg.keepers":"يحرسها {names}","rg.noKeepers":"تنتظر من يحرسها","rg.edit":"تعديل المملكة","rg.back":"العودة إلى الخريطة","rg.loading":"تُفتح أبواب المملكة…","rg.loadErr":"لم تُفتح المملكة.","rg.retry":"أعد المحاولة","rg.notready":"ستُفتح الممالك قريبًا: عد بعد قليل.","rg.offline":"أنت بلا اتصال: ستُفتح المملكة فور عودة الشبكة.","rg.tab.biblioteca":"المكتبة","rg.tab.schedario":"الفهرس","rg.tab.bacheca":"لوحة الإعلانات","rg.tab.galleria":"المعرض","rg.empty.biblioteca":"المكتبة ما زالت فارغة: ستصل قصص المملكة المصورة قريبًا.","rg.emptyK.biblioteca":"الرفوف تنتظر أول قصة مصورة في المملكة.","rg.empty.schedario":"الفهرس فارغ: هنا تجد كل قصة مصورة منشورة مكانها بالترتيب.","rg.empty.bacheca":"لوحة الإعلانات فارغة: هنا ستظهر إعلانات المملكة.","rg.emptyK.bacheca":"لوحة الإعلانات تنتظر أول إعلان في المملكة.","rg.empty.galleria":"المعرض ينتظر شخصياته.","rg.emptyK.galleria":"الإطارات تنتظر أول شخصية.","rg.addWork":"انشر قصة مصورة","rg.addPost":"اكتب إعلانًا","rg.addChar":"أضف شخصية","rg.editItem":"تعديل","rg.draft":"مسودة","rg.pinned":"مثبّت","rg.pages":"{n} صفحات","rg.page1":"صفحة واحدة","rg.chapter":"الفصل {n}","rg.views":"{n} قراءة","rg.by":"بقلم {name}","rg.read":"اقرأ","rg.col.title":"العنوان","rg.col.series":"السلسلة","rg.col.pages":"الصفحات","rg.col.date":"الصدور","rg.col.views":"القراءات","rg.col.state":"الحالة","rg.state.pub":"منشور","rg.state.draft":"مسودة","rg.w.new":"قصة مصورة جديدة","rg.w.edit":"تعديل القصة المصورة","rg.p.new":"إعلان جديد","rg.p.edit":"تعديل الإعلان","rg.c.new":"شخصية جديدة","rg.c.edit":"تعديل الشخصية","rg.r.edit":"تعديل المملكة","rg.f.title":"العنوان","rg.f.series":"السلسلة (اختياري)","rg.f.chapter":"الفصل","rg.f.synopsis":"الملخص","rg.f.genres":"الأنواع (مفصولة بفواصل، 6 على الأكثر)","rg.f.mature":"محتوى للبالغين (18+)","rg.f.cover":"الغلاف","rg.f.pages":"الصفحات","rg.f.pagesHelp":"اختر صور الصفحات: تُرتب حسب الاسم ويمكنك تحريكها.","rg.f.addPages":"أضف صفحات","rg.f.choose":"اختر صورة","rg.f.change":"غيّر الصورة","rg.f.remove":"أزل","rg.f.up":"حرّك إلى الأمام","rg.f.down":"حرّك إلى الخلف","rg.f.pageN":"الصفحة {n}","rg.f.body":"النص","rg.f.image":"صورة (اختياري)","rg.f.pinned":"ثبّته في أعلى اللوحة","rg.f.name":"الاسم","rg.f.epithet":"اللقب","rg.f.about":"قصتها","rg.f.portrait":"صورة شخصية","rg.f.sort":"المكان في المعرض (الأرقام الأصغر أولًا)","rg.f.realmName":"اسم المملكة","rg.f.motto":"الشعار","rg.f.aboutRealm":"من نحن","rg.f.banner":"الراية (الصورة في الأعلى)","rg.saveDraft":"احفظ كمسودة","rg.publish":"انشر","rg.update":"حدّث","rg.unpublish":"اسحب (تعود مسودة)","rg.save":"احفظ","rg.cancel":"إلغاء","rg.del":"احذف","rg.delSure":"نعم، احذف نهائيًا","rg.close":"إغلاق","rg.uploading":"جارٍ رفع الصور: {i} من {n}…","rg.saving":"جارٍ الحفظ…","rg.saved":"حُفظت المسودة","rg.published":"نُشر!","rg.savedRealm":"حُدّثت المملكة","rg.deleted":"حُذف","rg.reader.page":"الصفحة {i} من {n}","rg.reader.end":"النهاية","rg.reader.backLib":"العودة إلى المكتبة","rg.mature.h":"محتوى للبالغين","rg.mature.p":"هذه القصة المصورة مصنفة 18+. لرؤيتها أكّد عمرك كما في باقي الموقع.","rg.mature.btn":"أظهر محتوى 18+","rg.pausedK":"المملكة متوقفة مؤقتًا: الزوار لا يرونها. أوقفها صاحب الموقع.","rg.pausedWhy":"السبب: {note}","rg.pausedWork":"يمكنك متابعة العمل: الأعمال تبقى كما هي.","rg.pausedH":"المملكة مغلقة حاليًا","rg.pausedP":"ستُفتح الأبواب مجددًا قريبًا.","rg.logK":"سجل المملكة","rg.logEmpty":"لا توجد إجراءات بعد.","rg.log.pubblica":"نشر","rg.log.salva":"حفظ","rg.log.ritira":"سحب","rg.log.elimina":"حذف","rg.log.regno":"عدّل المملكة","rg.log.pausa":"أوقف المملكة مؤقتًا","rg.log.riapre":"أعاد فتح المملكة","rg.log.custodeAdd":"عهد بالمملكة إلى","rg.log.custodeRem":"أزال من المملكة","rg.kindL.fumetto":"قصة مصورة","rg.kindL.avviso":"إعلان","rg.kindL.personaggio":"شخصية","rg.e.solo_custodi":"وحدهم حرّاس المملكة يمكنهم فعل ذلك.","rg.e.solo_admin":"وحده صاحب الموقع يمكنه فعل ذلك.","rg.e.regno":"هذه المملكة غير موجودة.","rg.e.lavoro":"لم يعد موجودًا: ربما أُزيل.","rg.e.titolo":"اكتب عنوانًا.","rg.e.nome":"اكتب اسمًا.","rg.e.senza_pagine":"لنشر قصة مصورة تلزم صفحة واحدة على الأقل.","rg.e.troppe_pagine":"300 صفحة على الأكثر لكل قصة مصورة.","rg.e.troppo_lungo":"أحد النصوص طويل جدًا: اختصره قليلًا.","rg.e.immagine":"إحدى الصور غير مناسبة: اخترها من جديد.","rg.e.pagine":"الصفحات غير مناسبة: اخترها من جديد.","rg.e.capitolo":"يجب أن يكون الفصل رقمًا من 0 إلى 9999.","rg.e.utente":"لا أجد أحدًا بهذا الاسم.","rg.e.admin_custode":"لا يمكن لصاحب الموقع أن يحرس مملكة: هكذا تبقى الأعمال لحرّاسها وحدهم.","rg.e.upload":"لم تُرفع إحدى الصور: تحقق من الاتصال وأعد المحاولة.","rg.e.big":"إحدى الصور كبيرة جدًا (12 ميغابايت على الأكثر).","rg.e.offline":"أنت بلا اتصال: أعد المحاولة بعد قليل.","rg.e.notready":"الممالك ليست جاهزة بعد.","rg.e.login":"سجّل الدخول من جديد لفعل ذلك.","rg.e.generic":"حدث خطأ ما: أعد المحاولة.","map.domRealm":"ادخل المملكة","notif.realmPub":"نشر في المملكة: «{title}»","notif.realmPost":"كتب في لوحة إعلانات المملكة: «{title}»","notif.realmPause":"أوقف المملكة مؤقتًا","notif.realmOpen":"أعاد فتح المملكة","notif.realmKeeper":"عهد إليك بمملكة من البيت الملكي","rg.q":"«{t}»"});
 Object.assign(STR.pnb, {"rg.def.naery":"NaeRy تے Nagi دی بادشاہی","rg.def.edimburgo":"Samantha دی بادشاہی","rg.house":"شاہی گھرانا Morningstar","rg.keepers":"رکھوالے: {names}","rg.noKeepers":"اپنے رکھوالیاں دی اڈیک وچ","rg.edit":"بادشاہی بدلو","rg.back":"نقشے تے واپس","rg.loading":"بادشاہی دے بوہے کھل رہے نیں…","rg.loadErr":"بادشاہی نئیں کھلی۔","rg.retry":"فیر کوشش کرو","rg.notready":"بادشاہیاں چھیتی کھلن گیاں: تھوڑی دیر بعد آؤ۔","rg.offline":"تسیں آف لائن او: نیٹ ورک پرتدیاں ای بادشاہی کھل جاوے گی۔","rg.tab.biblioteca":"کتب خانہ","rg.tab.schedario":"فہرست","rg.tab.bacheca":"اعلان بورڈ","rg.tab.galleria":"گیلری","rg.empty.biblioteca":"کتب خانہ حالے خالی اے: چھیتی بادشاہی دے کامکس آن گے۔","rg.emptyK.biblioteca":"شیلفاں بادشاہی دے پہلے کامک دی اڈیک وچ نیں۔","rg.empty.schedario":"فہرست خالی اے: ایتھے ہر چھپیا کامک ترتیب نال اپنی تھاں لبھدا اے۔","rg.empty.bacheca":"اعلان بورڈ خالی اے: ایتھے بادشاہی دے اعلان آن گے۔","rg.emptyK.bacheca":"اعلان بورڈ بادشاہی دے پہلے اعلان دی اڈیک وچ اے۔","rg.empty.galleria":"گیلری اپنے کرداراں دی اڈیک وچ اے۔","rg.emptyK.galleria":"فریم پہلے کردار دی اڈیک وچ نیں۔","rg.addWork":"کامک چھاپو","rg.addPost":"اعلان لکھو","rg.addChar":"کردار جوڑو","rg.editItem":"بدلو","rg.draft":"کچا خاکہ","rg.pinned":"اُتے ٹنگیا","rg.pages":"{n} صفحے","rg.page1":"1 صفحہ","rg.chapter":"باب {n}","rg.views":"{n} وار پڑھیا گیا","rg.by":"{name} ولوں","rg.read":"پڑھو","rg.col.title":"سرخی","rg.col.series":"لڑی","rg.col.pages":"صفحے","rg.col.date":"چھپائی","rg.col.views":"پڑھائیاں","rg.col.state":"حالت","rg.state.pub":"چھپیا ہویا","rg.state.draft":"کچا خاکہ","rg.w.new":"نواں کامک","rg.w.edit":"کامک بدلو","rg.p.new":"نواں اعلان","rg.p.edit":"اعلان بدلو","rg.c.new":"نواں کردار","rg.c.edit":"کردار بدلو","rg.r.edit":"بادشاہی بدلو","rg.f.title":"سرخی","rg.f.series":"لڑی (مرضی نال)","rg.f.chapter":"باب","rg.f.synopsis":"کہانی دا خلاصہ","rg.f.genres":"قسماں (کامیاں نال وکھ، ودھ توں ودھ 6)","rg.f.mature":"بالغاں لئی مواد (18+)","rg.f.cover":"سرورق","rg.f.pages":"صفحے","rg.f.pagesHelp":"صفحیاں دیاں تصویراں چنو: ناں دی ترتیب نال لگدیاں نیں تے تسیں اوہناں نوں ہلا سکدے او۔","rg.f.addPages":"صفحے جوڑو","rg.f.choose":"تصویر چنو","rg.f.change":"تصویر بدلو","rg.f.remove":"ہٹاؤ","rg.f.up":"پہلاں کرو","rg.f.down":"بعد وچ کرو","rg.f.pageN":"صفحہ {n}","rg.f.body":"لکھت","rg.f.image":"تصویر (مرضی نال)","rg.f.pinned":"اعلان بورڈ دے سب توں اُتے ٹنگیا رکھو","rg.f.name":"ناں","rg.f.epithet":"لقب یا چھوٹا ناں","rg.f.about":"اوہدی کہانی","rg.f.portrait":"تصویر","rg.f.sort":"گیلری وچ تھاں (چھوٹے نمبر پہلاں آندے نیں)","rg.f.realmName":"بادشاہی دا ناں","rg.f.motto":"نعرہ","rg.f.aboutRealm":"ساڈے بارے","rg.f.banner":"جھنڈا (اُتے والی تصویر)","rg.saveDraft":"کچا خاکہ سانبھو","rg.publish":"چھاپو","rg.update":"تازہ کرو","rg.unpublish":"واپس لو (فیر کچا خاکہ)","rg.save":"سانبھو","rg.cancel":"رہن دیو","rg.del":"مٹاؤ","rg.delSure":"ہاں، ہمیشہ لئی مٹاؤ","rg.close":"بند کرو","rg.uploading":"تصویراں چڑھ رہیاں نیں: {n} وچوں {i}…","rg.saving":"سانبھ رہے آں…","rg.saved":"کچا خاکہ سانبھیا گیا","rg.published":"چھپ گیا!","rg.savedRealm":"بادشاہی تازہ ہو گئی","rg.deleted":"مٹ گیا","rg.reader.page":"صفحہ {i} / {n}","rg.reader.end":"مُک گیا","rg.reader.backLib":"کتب خانے تے واپس","rg.mature.h":"بالغاں لئی مواد","rg.mature.p":"ایہ کامک 18+ اے۔ ویکھن لئی اپنی عمر دی تصدیق کرو، جیویں سائٹ تے باقی تھاواں تے۔","rg.mature.btn":"18+ مواد وکھاؤ","rg.pausedK":"بادشاہی رکی ہوئی اے: آن والے اینوں نئیں ویکھدے۔ سائٹ دے مالک نے روکی اے۔","rg.pausedWhy":"وجہ: {note}","rg.pausedWork":"تسیں کم جاری رکھ سکدے او: کم جیویں نیں اوویں ای رہندے نیں۔","rg.pausedH":"بادشاہی حالے بند اے","rg.pausedP":"بوہے چھیتی فیر کھلن گے۔","rg.logK":"بادشاہی دا رجسٹر","rg.logEmpty":"حالے کوئی کم نئیں ہویا۔","rg.log.pubblica":"نے چھاپیا","rg.log.salva":"نے سانبھیا","rg.log.ritira":"نے واپس لیا","rg.log.elimina":"نے مٹایا","rg.log.regno":"نے بادشاہی بدلی","rg.log.pausa":"نے بادشاہی روکی","rg.log.riapre":"نے بادشاہی فیر کھولی","rg.log.custodeAdd":"نے بادشاہی سونپی:","rg.log.custodeRem":"نے بادشاہی توں ہٹایا:","rg.kindL.fumetto":"کامک","rg.kindL.avviso":"اعلان","rg.kindL.personaggio":"کردار","rg.e.solo_custodi":"ایہ صرف بادشاہی دے رکھوالے کر سکدے نیں۔","rg.e.solo_admin":"ایہ صرف سائٹ دا مالک کر سکدا اے۔","rg.e.regno":"ایہ بادشاہی نئیں ہے۔","rg.e.lavoro":"ہن نئیں لبھدا: شاید ہٹا دتا گیا۔","rg.e.titolo":"سرخی لکھو۔","rg.e.nome":"ناں لکھو۔","rg.e.senza_pagine":"کامک چھاپن لئی گھٹ توں گھٹ اک صفحہ چاہیدا اے۔","rg.e.troppe_pagine":"اک کامک وچ ودھ توں ودھ 300 صفحے۔","rg.e.troppo_lungo":"اک لکھت بہت لمی اے: تھوڑی چھوٹی کرو۔","rg.e.immagine":"اک تصویر ٹھیک نئیں: فیر چنو۔","rg.e.pagine":"صفحے ٹھیک نئیں: فیر چنو۔","rg.e.capitolo":"باب 0 توں 9999 تک دا نمبر ہونا چاہیدا اے۔","rg.e.utente":"ایس ناں والا کوئی نئیں لبھا۔","rg.e.admin_custode":"سائٹ دا مالک بادشاہی دا رکھوالا نئیں بن سکدا: انج کم صرف رکھوالیاں دے رہندے نیں۔","rg.e.upload":"اک تصویر نئیں چڑھی: نیٹ ورک ویکھو تے فیر کوشش کرو۔","rg.e.big":"اک تصویر بہت وڈی اے (ودھ توں ودھ 12 MB)۔","rg.e.offline":"تسیں آف لائن او: تھوڑی دیر بعد کوشش کرو۔","rg.e.notready":"بادشاہیاں حالے تیار نئیں۔","rg.e.login":"ایہ کرن لئی فیر لاگ ان کرو۔","rg.e.generic":"کجھ گڑبڑ ہو گئی: فیر کوشش کرو۔","map.domRealm":"بادشاہی وچ وڑو","notif.realmPub":"نے بادشاہی وچ چھاپیا: «{title}»","notif.realmPost":"نے بادشاہی دے اعلان بورڈ تے لکھیا: «{title}»","notif.realmPause":"نے بادشاہی روکی","notif.realmOpen":"نے بادشاہی فیر کھولی","notif.realmKeeper":"نے تہانوں شاہی گھرانے دی اک بادشاہی سونپی","rg.q":"«{t}»"});
+// v319: le novità di SmallNox (48 ore) e il Natale
+Object.assign(STR.it, {"smallnoxUpdates.none":"Non ci sono aggiornamenti al momento.","smallnoxUpdates.subXmas":"Buone feste! Ecco cosa c’è di nuovo sotto l’albero — te lo riassumo io.","smallnoxUpdates.subXmasNone":"Buone feste dall’Archivio!"});
+Object.assign(STR.en, {"smallnoxUpdates.none":"There are no updates at the moment.","smallnoxUpdates.subXmas":"Happy holidays! Here’s what’s new under the tree — let me sum it up.","smallnoxUpdates.subXmasNone":"Happy holidays from the Archive!"});
+Object.assign(STR.es, {"smallnoxUpdates.none":"No hay novedades por el momento.","smallnoxUpdates.subXmas":"¡Felices fiestas! Esto es lo nuevo bajo el árbol — te lo resumo yo.","smallnoxUpdates.subXmasNone":"¡Felices fiestas desde el Archivo!"});
+Object.assign(STR.fr, {"smallnoxUpdates.none":"Il n’y a pas de nouveautés pour le moment.","smallnoxUpdates.subXmas":"Joyeuses fêtes ! Voici les nouveautés sous le sapin — je vous fais le résumé.","smallnoxUpdates.subXmasNone":"Joyeuses fêtes de la part de l’Archive !"});
+Object.assign(STR.de, {"smallnoxUpdates.none":"Im Moment gibt es keine Neuigkeiten.","smallnoxUpdates.subXmas":"Frohe Feiertage! Das ist neu unter dem Baum — ich fasse es zusammen.","smallnoxUpdates.subXmasNone":"Frohe Feiertage aus dem Archiv!"});
+Object.assign(STR.pt, {"smallnoxUpdates.none":"Não há novidades no momento.","smallnoxUpdates.subXmas":"Boas festas! Veja o que há de novo debaixo da árvore — eu resumo para você.","smallnoxUpdates.subXmasNone":"Boas festas do Acervo!"});
+Object.assign(STR.ro, {"smallnoxUpdates.none":"Nu există noutăți momentan.","smallnoxUpdates.subXmas":"Sărbători fericite! Iată ce e nou sub brad — ți-l rezum eu.","smallnoxUpdates.subXmasNone":"Sărbători fericite din partea Arhivei!"});
+Object.assign(STR.ru, {"smallnoxUpdates.none":"Сейчас обновлений нет.","smallnoxUpdates.subXmas":"С праздниками! Вот что нового под ёлкой — сейчас коротко расскажу.","smallnoxUpdates.subXmasNone":"С праздниками от архива!"});
+Object.assign(STR.zh, {"smallnoxUpdates.none":"目前没有新的动态。","smallnoxUpdates.subXmas":"节日快乐！看看圣诞树下有什么新东西——我来给你概括一下。","smallnoxUpdates.subXmasNone":"档案馆祝你节日快乐！"});
+Object.assign(STR.ja, {"smallnoxUpdates.none":"今のところ新しいお知らせはありません。","smallnoxUpdates.subXmas":"楽しいホリデーを！ツリーの下に届いた新しいことを、ぼくがまとめてお伝えします。","smallnoxUpdates.subXmasNone":"アーカイブより、楽しいホリデーを！"});
+Object.assign(STR.hi, {"smallnoxUpdates.none":"अभी कोई नई ख़बर नहीं है।","smallnoxUpdates.subXmas":"त्योहारों की शुभकामनाएँ! देखिए क्रिसमस ट्री के नीचे क्या नया है — इसका सार मैं बता देता हूं।","smallnoxUpdates.subXmasNone":"आर्काइव की ओर से त्योहारों की शुभकामनाएँ!"});
+Object.assign(STR.bn, {"smallnoxUpdates.none":"এই মুহূর্তে কোনো নতুন আপডেট নেই।","smallnoxUpdates.subXmas":"শুভ উৎসব! ক্রিসমাস ট্রির নিচে নতুন কী এসেছে — আমি সংক্ষেপে বলে দিচ্ছি।","smallnoxUpdates.subXmasNone":"আর্কাইভের পক্ষ থেকে শুভ উৎসব!"});
+Object.assign(STR.ar, {"smallnoxUpdates.none":"لا توجد تحديثات في الوقت الحالي.","smallnoxUpdates.subXmas":"أعياد سعيدة! إليك الجديد تحت شجرة الميلاد — سأوجزه لك.","smallnoxUpdates.subXmasNone":"أعياد سعيدة من الأرشيف!"});
+Object.assign(STR.pnb, {"smallnoxUpdates.none":"ایس ویلے کوئی نویں خبر نئیں۔","smallnoxUpdates.subXmas":"تہواراں دیاں مبارکاں! کرسمس ٹری تھلے کیہ نواں آیا اے — خلاصہ میں دسدا آں۔","smallnoxUpdates.subXmasNone":"آرکائیو ولوں تہواراں دیاں مبارکاں!"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -24491,16 +24506,142 @@ function formatVersion(dateStr){
   return d.getFullYear() + '.' + mm + '.' + dd;
 }
 
-function checkForSiteUpdates(){
-  if(!isSignedIn()) return;
-  var lastShown = localStorage.getItem('lux_updates_last_shown');
-  var dayMs = 24 * 60 * 60 * 1000;
-  if(lastShown && (Date.now() - new Date(lastShown).getTime()) < dayMs) return; // già visto meno di 24h fa
+/* ============ v319: le novità di SmallNox durano 48 ore, e a Natale SmallNox si veste a festa ============
+   Le novità (tabella site_updates) restano nella finestra per 48 ore dal momento in cui sono scritte: nelle ultime 12
+   l'inchiostro sbiadisce piano, poi spariscono (nel database restano). Quando non ce n'è nessuna, la finestra dice
+   «Non ci sono aggiornamenti al momento.». Il pallino su SmallNox e la finestra che si apre da sola compaiono solo se
+   c'è una novità delle ultime 48 ore che non hai ancora visto.
+   Le traduzioni scritte a mano stanno nella colonna «i18n» ({"en": {"title": "…"}, …}, come le notizie e il blog);
+   se per la tua lingua non c'è, si traduce con DeepL come prima.
+   A Natale (dal 1° dicembre al 6 gennaio, come il castello): la ghirlanda con le lucine, la neve che cade, il cappello
+   di Babbo Natale a SmallNox (nelle sue finestre e sul pulsante in basso), i numeri come palline dell'albero e un
+   po' di neve sopra ogni riquadro. Con ?natale=0 / ?natale=1 nell'indirizzo si prova fuori stagione. */
+var LUX_NEWS_TTL = 48 * 3600000, LUX_NEWS_FADE = 12 * 3600000;
+var LUX_NEWS_ROWS = [], LUX_NEWS_TICK = 0;
+var LUX_SNX_HAT = 'data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2050%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22r%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f0444c%22%2F%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%23c3141f%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%237d0a12%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22w%22%20cx%3D%22.38%22%20cy%3D%22.32%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%2F%3E%3Cstop%20offset%3D%22.7%22%20stop-color%3D%22%23eef1f6%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9d1de%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M9%2036%20C%2010%2022%2C%2018%209%2C%2033%206%20C%2044%204%2C%2053%209%2C%2057%2019%20C%2053%2015%2C%2047%2013%2C%2043%2015%20C%2040%2021%2C%2044%2029%2C%2049%2036%20Z%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Cpath%20d%3D%22M33%206%20C%2044%204%2C%2053%209%2C%2057%2019%20C%2054%2016%2C%2050%2014%2C%2046%2014%20C%2044%2010%2C%2039%207%2C%2033%206%20Z%22%20fill%3D%22%23000%22%20opacity%3D%22.16%22%2F%3E%3Cpath%20d%3D%22M14%2030%20C%2017%2020%2C%2024%2012%2C%2033%209%22%20fill%3D%22none%22%20stroke%3D%22%23ff9aa0%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22%2F%3E%3Ccircle%20cx%3D%2257.5%22%20cy%3D%2221%22%20r%3D%226%22%20fill%3D%22url%28%23w%29%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%2232%22%20width%3D%2250%22%20height%3D%2212%22%20rx%3D%226%22%20fill%3D%22url%28%23w%29%22%2F%3E%3Cpath%20d%3D%22M9%2036.5%20q4%20-2.4%208%200%20q4%202.4%208%200%20q4%20-2.4%208%200%20q4%202.4%208%200%20q4%20-2.4%208%200%22%20fill%3D%22none%22%20stroke%3D%22%23c9d1de%22%20stroke-width%3D%221.1%22%20opacity%3D%22.8%22%2F%3E%3C%2Fsvg%3E';
+var LUX_SNX_ICON_XMAS = '<svg class="snx-none-ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs>' +
+  '<radialGradient id="snxNoneBall" cx=".35" cy=".32" r=".75"><stop offset="0" stop-color="#ff8f8f"/><stop offset=".45" stop-color="#c8161f"/><stop offset="1" stop-color="#5c0710"/></radialGradient>' +
+  '<linearGradient id="snxNoneCap" x1="0" x2="1"><stop offset="0" stop-color="#8a6416"/><stop offset=".5" stop-color="#f1d27a"/><stop offset="1" stop-color="#8a6416"/></linearGradient></defs>' +
+  '<path d="M32 14V27" stroke="#c9a24d" stroke-width="1.3"/>' +
+  '<path d="M32 13C26 6 18 8 13 4c1.5 5-1.5 7-4.5 8 5 2 6 5 5 8 6-3 13-2 18.5-7z" fill="#2e8a4e"/>' +
+  '<path d="M32 13c6-7 14-5 19-9-1.5 5 1.5 7 4.5 8-5 2-6 5-5 8-6-3-13-2-18.5-7z" fill="#3a9d5c"/>' +
+  '<circle cx="28.6" cy="12.4" r="3" fill="#d1121e"/><circle cx="35.4" cy="12.4" r="3" fill="#e42530"/><circle cx="32" cy="8.8" r="2.7" fill="#b30f19"/>' +
+  '<rect x="27.5" y="26" width="9" height="5.5" rx="1.4" fill="url(#snxNoneCap)"/><circle cx="32" cy="44.5" r="14" fill="url(#snxNoneBall)"/>' +
+  '<path d="M19 43q13 6 26 0" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2"/><ellipse cx="26" cy="38.5" rx="3.2" ry="5.2" fill="#fff" opacity=".42" transform="rotate(-28 26 38.5)"/></svg>';
+var LUX_SNX_ICON_QUILL = '<svg class="snx-none-ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false">' +
+  '<path d="M33.5 41C36 28 44 14 55 5c-3 13-9 25-19 36z" fill="#e8dcc2" stroke="#c9a24d" stroke-width="1"/><path d="M34.5 41L53 8.5" stroke="#9c7a35" stroke-width="1"/>' +
+  '<path d="M19 41h26l-3.4 16H22.4z" fill="#2a1a14" stroke="#c9a24d" stroke-width="1.5" stroke-linejoin="round"/>' +
+  '<ellipse cx="32" cy="41" rx="13" ry="3.2" fill="#120a0b" stroke="#c9a24d" stroke-width="1.5"/></svg>';
+var LUX_SNX_HOLLY = '<svg class="snx-holly" viewBox="0 0 30 18" aria-hidden="true" focusable="false"><path d="M15 10C11 4 5 6 1 3c1 4-1 6-1 7 4 1 5 3 4 6 4-3 8-3 11-6z" fill="#2e8a4e"/>' +
+  '<path d="M15 10c4-6 10-4 14-7-1 4 1 6 1 7-4 1-5 3-4 6-4-3-8-3-11-6z" fill="#3a9d5c"/><circle cx="12.6" cy="9.6" r="2.2" fill="#d1121e"/><circle cx="17.4" cy="9.6" r="2.2" fill="#e42530"/><circle cx="15" cy="7" r="2" fill="#b30f19"/></svg>';
 
-  fetch(SUPABASE_URL + '/rest/v1/site_updates?select=title,created_at&order=created_at.desc&limit=50', { headers: communityHeaders() })
+// le novità delle ultime 48 ore (le più nuove prima)
+function luxNewsFetch(limit){
+  var cut = new Date(Date.now() - LUX_NEWS_TTL).toISOString();
+  return fetch(SUPABASE_URL + '/rest/v1/site_updates?select=*&created_at=gte.' + encodeURIComponent(cut) + '&order=created_at.desc&limit=' + (limit || 50), { headers: communityHeaders() })
     .then(function(r){ if(!r.ok) throw new Error('site updates read failed'); return r.json(); })
     .then(function(rows){
-      if(rows.length === 0) return;
+      var now = Date.now();
+      return (Array.isArray(rows) ? rows : []).filter(function(r){ var at = new Date(r.created_at).getTime(); return isFinite(at) && now - at < LUX_NEWS_TTL; });
+    });
+}
+// c'è una novità che non hai ancora visto?
+function luxNewsUnseen(rows){
+  if(!rows || !rows.length) return false;
+  var lastShown = null;
+  try { lastShown = localStorage.getItem('lux_updates_last_shown'); } catch(e){}
+  return !lastShown || new Date(rows[0].created_at).getTime() > new Date(lastShown).getTime();
+}
+function luxNewsOwnTr(row){ return currentLang === 'it' || !!(row && row.i18n && row.i18n[currentLang] && row.i18n[currentLang].title); }
+function luxNewsTitle(row){ return (luxLocalized(row, ['title']) || row).title || row.title || ''; }
+// l'inchiostro che sbiadisce nelle ultime 12 ore (fino a metà, mai illeggibile)
+function luxNewsInk(panel, age){
+  var k = (age - (LUX_NEWS_TTL - LUX_NEWS_FADE)) / LUX_NEWS_FADE;
+  if(k <= 0){ panel.classList.remove('snx-fading'); panel.style.opacity = ''; return; }
+  panel.classList.add('snx-fading');
+  panel.style.opacity = Math.max(0.55, 1 - 0.45 * Math.min(1, k)).toFixed(3);
+}
+// una volta al minuto, mentre la finestra è aperta: le novità che compiono 48 ore svaniscono
+function luxNewsTickStart(){
+  if(LUX_NEWS_TICK) clearInterval(LUX_NEWS_TICK);
+  LUX_NEWS_TICK = setInterval(luxNewsTick, 60000);
+}
+function luxNewsTick(){
+  var list = document.getElementById('smallnoxUpdatesList'), modal = document.getElementById('smallnoxUpdatesModal');
+  if(!list || !modal || modal.classList.contains('hidden')){ clearInterval(LUX_NEWS_TICK); LUX_NEWS_TICK = 0; return; }
+  var now = Date.now(), gone = [];
+  Array.prototype.forEach.call(list.querySelectorAll('.snx-panel[data-snx-at]'), function(p){
+    if(p.classList.contains('snx-gone')) return;
+    var age = now - Number(p.getAttribute('data-snx-at'));
+    if(age >= LUX_NEWS_TTL) gone.push(p); else luxNewsInk(p, age);
+  });
+  if(!gone.length) return;
+  gone.forEach(function(p){ p.classList.add('snx-gone'); });
+  setTimeout(function(){
+    gone.forEach(function(p){ if(p.parentNode) p.parentNode.removeChild(p); });
+    LUX_NEWS_ROWS = LUX_NEWS_ROWS.filter(function(r){ return Date.now() - new Date(r.created_at).getTime() < LUX_NEWS_TTL; });
+    if(!list.querySelector('.snx-panel')){ renderSiteUpdatesModal([]); return; }
+    Array.prototype.forEach.call(list.querySelectorAll('[data-snx-head]'), function(h){ // (le date rimaste senza novità)
+      var n = h.nextElementSibling;
+      if(!n || !n.classList.contains('snx-panel')) h.parentNode.removeChild(h);
+    });
+  }, 1300);
+}
+// «Non ci sono aggiornamenti al momento.»
+function luxNewsEmpty(list, xmas){
+  var d = document.createElement('div');
+  d.className = 'snx-none smallnox-comic-span';
+  d.innerHTML = (xmas ? LUX_SNX_ICON_XMAS : LUX_SNX_ICON_QUILL) + '<p dir="auto" data-i18n="smallnoxUpdates.none">' + escapeHtml(t('smallnoxUpdates.none')) + '</p>';
+  list.appendChild(d);
+}
+// il cappello di Babbo Natale sull'immagine di SmallNox (le sue due finestre)
+function luxSnxHat(img, on){
+  if(!img || !img.parentNode) return;
+  var w = img.parentNode.classList && img.parentNode.classList.contains('snx-ava') ? img.parentNode : null;
+  if(!on){ if(w) w.classList.remove('on'); return; }
+  if(!w){
+    var mb = '';
+    try { mb = getComputedStyle(img).marginBottom; } catch(e){}
+    w = document.createElement('span');
+    w.className = 'snx-ava';
+    if(mb) w.style.marginBottom = mb;
+    img.parentNode.insertBefore(w, img);
+    w.appendChild(img);
+    var hat = document.createElement('img');
+    hat.className = 'snx-hat'; hat.alt = ''; hat.setAttribute('aria-hidden', 'true'); hat.src = LUX_SNX_HAT;
+    w.appendChild(hat);
+  }
+  w.classList.add('on');
+}
+// la finestra delle novità vestita a festa (o di nuovo com'era, fuori stagione)
+function luxSnxDress(hasRows){
+  var modal = document.getElementById('smallnoxUpdatesModal');
+  var box = modal && modal.querySelector('.modal');
+  if(!box) return;
+  var xmas = luxXmasOn();
+  box.classList.toggle('snx-xmas', xmas);
+  var sub = box.querySelector('[data-i18n^="smallnoxUpdates.sub"]');
+  if(sub){
+    var k = xmas ? (hasRows ? 'smallnoxUpdates.subXmas' : 'smallnoxUpdates.subXmasNone') : 'smallnoxUpdates.sub';
+    sub.setAttribute('data-i18n', k);
+    sub.textContent = t(k);
+  }
+  var g = box.querySelector('.snx-garland'), sn = box.querySelector('.snx-snow');
+  if(xmas){
+    if(!sn){ sn = document.createElement('div'); sn.className = 'snx-snow'; sn.setAttribute('aria-hidden', 'true'); sn.innerHTML = '<i></i><i class="b"></i>'; box.insertBefore(sn, box.firstChild); }
+    if(!g){ g = document.createElement('div'); g.className = 'snx-garland'; g.setAttribute('aria-hidden', 'true'); g.innerHTML = '<i class="g"></i><i class="l a"></i><i class="l b"></i>'; box.insertBefore(g, box.firstChild); }
+  } else {
+    if(g) g.parentNode.removeChild(g);
+    if(sn) sn.parentNode.removeChild(sn);
+  }
+  luxSnxHat(box.querySelector('img[alt="SmallNox"]'), xmas);
+}
+
+function checkForSiteUpdates(){
+  if(!isSignedIn()) return;
+  luxNewsFetch(50) // v319: solo le novità delle ultime 48 ore, e solo se ce n'è una che non hai ancora visto (niente più «una volta al giorno»)
+    .then(function(rows){
+      if(!luxNewsUnseen(rows)) return;
       luxNewsAfter(function(){ // v266: se c'è «Ultima notizia», dopo
         renderSiteUpdatesModal(rows);
         document.getElementById('smallnoxUpdatesModal').classList.remove('hidden');
@@ -24515,15 +24656,8 @@ function checkForSiteUpdates(){
 function refreshSmallNoxBadge(){
   var badge = document.getElementById('smallnoxBadge');
   if(!badge) return;
-  fetch(SUPABASE_URL + '/rest/v1/site_updates?select=created_at&order=created_at.desc&limit=1', { headers: communityHeaders() })
-    .then(function(r){ return r.ok ? r.json() : []; })
-    .then(function(rows){
-      if(rows.length === 0){ badge.classList.add('hidden'); return; }
-      var latest = new Date(rows[0].created_at).getTime();
-      var lastShown = localStorage.getItem('lux_updates_last_shown');
-      var unseen = !lastShown || latest > new Date(lastShown).getTime();
-      badge.classList.toggle('hidden', !unseen);
-    })
+  luxNewsFetch(1) // v319: acceso solo per una novità delle ultime 48 ore che non hai ancora visto
+    .then(function(rows){ badge.classList.toggle('hidden', !luxNewsUnseen(rows)); })
     .catch(function(){ badge.classList.add('hidden'); });
 }
 
@@ -24532,14 +24666,10 @@ function refreshSmallNoxBadge(){
 function openSmallNoxAssistant(){
   document.getElementById('smallnoxModal').classList.remove('hidden');
   ensureSmallNoxHistoryButton();
-  fetch(SUPABASE_URL + '/rest/v1/site_updates?select=title,created_at&order=created_at.desc&limit=50', { headers: communityHeaders() })
-    .then(function(r){ return r.ok ? r.json() : []; })
+  luxSnxHat(document.querySelector('#smallnoxModal img[alt="SmallNox"]'), luxXmasOn()); // v319: a Natale col cappello
+  luxNewsFetch(50) // v319: le novità delle ultime 48 ore
     .then(function(rows){
-      if(rows.length === 0) return;
-      var latest = new Date(rows[0].created_at).getTime();
-      var lastShown = localStorage.getItem('lux_updates_last_shown');
-      var unseen = !lastShown || latest > new Date(lastShown).getTime();
-      if(!unseen) return;
+      if(!luxNewsUnseen(rows)) return;
       renderSiteUpdatesModal(rows);
       var vt = document.getElementById('smallnoxVersionTag');
       if(vt) vt.textContent = 'v' + formatVersion(rows[0].created_at);
@@ -24554,10 +24684,8 @@ function openSmallNoxAssistant(){
    storico (vecchie e nuove voci insieme, come già fa renderSiteUpdatesModal
    raggruppandole per data), a prescindere da cosa è già stato visto. */
 function showSiteUpdatesHistory(){
-  fetch(SUPABASE_URL + '/rest/v1/site_updates?select=title,created_at&order=created_at.desc&limit=50', { headers: communityHeaders() })
-    .then(function(r){ return r.ok ? r.json() : []; })
+  luxNewsFetch(50) // v319: le novità delle ultime 48 ore; se non ce n'è, «Non ci sono aggiornamenti al momento.»
     .then(function(rows){
-      if(rows.length === 0) return;
       renderSiteUpdatesModal(rows);
       document.getElementById('smallnoxUpdatesModal').classList.remove('hidden');
     })
@@ -24671,6 +24799,8 @@ function animateComicPanelFrame(panel, color, delayMs){
         pencil.style.transition = 'opacity 280ms ease';
         pencil.style.opacity = 0;
       }, delayMs + drawMs);
+      var snowCap = panel.querySelector('.snx-cap'); // v319: a Natale
+      if(snowCap) setTimeout(function(){ snowCap.classList.add('on'); }, delayMs + drawMs);
     });
   });
 }
@@ -24718,23 +24848,31 @@ function widenSmallNoxUpdatesBox(list){
 function renderSiteUpdatesModal(rows){
   var list = document.getElementById('smallnoxUpdatesList');
   if(!list) return;
+  rows = Array.isArray(rows) ? rows : [];
+  var xmas = luxXmasOn(); // v319: dal 1° dicembre al 6 gennaio
   var vt = document.getElementById('smallnoxVersionTag');
-  if(vt && rows.length) vt.textContent = 'v' + formatVersion(rows[0].created_at);
+  if(vt) vt.textContent = rows.length ? 'v' + formatVersion(rows[0].created_at) : '';
   ensureSmallNoxComicStyle();
   widenSmallNoxUpdatesBox(list);
+  luxSnxDress(rows.length > 0); // v319: ghirlanda, neve, cappello e il sottotitolo delle feste
+  LUX_NEWS_ROWS = rows.slice();
 
   // Stile "tavola a fumetti": pannelli con un numero cerchiato che sporge
   // dall'angolo, come un numero di uscita — font del sito (Cinzel per il
   // numero, Crimson Pro per il testo). Il bordo di ogni pannello si disegna
   // da solo come tracciato a matita (vedi animateComicPanelFrame). Sfondo a
   // due livelli: il dipinto delle due sorelle in trasparenza, con sopra il
-  // retino a puntini animato. Griglia a colonne flessibili (auto-fit) così la lista resta
-  // compatta invece di allungarsi in verticale.
+  // retino a puntini. Griglia a colonne flessibili (auto-fit) così la lista resta
+  // compatta invece di allungarsi in verticale. (v319: a Natale i numeri sono palline dell'albero)
   list.innerHTML = '';
-  list.className = (list.className ? list.className + ' ' : '') + 'smallnox-comic-bg';
+  if(!list.classList.contains('smallnox-comic-bg')) list.classList.add('smallnox-comic-bg');
   list.style.cssText = 'padding:14px;';
+  luxNewsTickStart();
+  if(!rows.length){ luxNewsEmpty(list, xmas); return; } // v319: dopo 48 ore non resta niente
 
-  var accentColors = ['#c9a24d', '#5dcaa5', '#e2916b'];
+  var accentColors = xmas ? ['#d6464d', '#4aa86b', '#d4ad55'] : ['#c9a24d', '#5dcaa5', '#e2916b'];
+  var ballBg = { '#d6464d': 'radial-gradient(circle at 35% 30%,#ff9a9a 0,#c8161f 45%,#5c0710 100%)',
+    '#4aa86b': 'radial-gradient(circle at 35% 30%,#b6f0c6 0,#2e8a4e 45%,#0f3d22 100%)', '#d4ad55': 'radial-gradient(circle at 35% 30%,#fff3c2 0,#e0b040 45%,#7a5410 100%)' };
   var groups = {};
   var order = [];
   rows.forEach(function(row){
@@ -24745,11 +24883,12 @@ function renderSiteUpdatesModal(rows){
   });
 
   var rowEls = [];
-  var counter = 0;
+  var counter = 0, now = Date.now();
   order.forEach(function(key, gi){
     var g = groups[key];
     var head = document.createElement('div');
     head.className = 'smallnox-comic-span';
+    head.setAttribute('data-snx-head', '1');
     head.style.cssText = 'font-family:"Space Mono",monospace;font-size:11px;letter-spacing:0.06em;color:var(--gold);margin:' + (gi===0?'0':'12px') + ' 0 4px;';
     head.textContent = g.date.toLocaleDateString() + ' — ' + g.date.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
     list.appendChild(head);
@@ -24757,19 +24896,33 @@ function renderSiteUpdatesModal(rows){
     g.items.forEach(function(row){
       counter++;
       var color = accentColors[(counter-1) % accentColors.length];
+      var at = new Date(row.created_at).getTime();
       var panel = document.createElement('div');
+      panel.className = 'snx-panel';
+      panel.setAttribute('data-snx-at', String(at));
       panel.style.cssText = 'position:relative;border-radius:10px;background:rgba(21,13,14,0.82);padding:16px 16px 16px 36px;';
       var badge = document.createElement('div');
-      badge.style.cssText = 'position:absolute;top:-16px;left:12px;width:32px;height:32px;border-radius:50%;background:' + color +
-        ';border:3px solid #150d0e;display:flex;align-items:center;justify-content:center;font-family:"Cinzel Decorative",serif;font-weight:700;font-size:14px;color:#150d0e;';
+      if(xmas){
+        badge.className = 'snx-ball';
+        badge.style.cssText = 'position:absolute;top:-14px;left:12px;width:32px;height:32px;border-radius:50%;background:' + ballBg[color] +
+          ';border:2px solid #150d0e;display:flex;align-items:center;justify-content:center;font-family:"Cinzel Decorative",serif;font-weight:700;font-size:14px;color:' +
+          (color === '#d4ad55' ? '#2a1606' : '#fff8ee') + ';text-shadow:0 1px 2px rgba(0,0,0,.4);';
+      } else {
+        badge.style.cssText = 'position:absolute;top:-16px;left:12px;width:32px;height:32px;border-radius:50%;background:' + color +
+          ';border:3px solid #150d0e;display:flex;align-items:center;justify-content:center;font-family:"Cinzel Decorative",serif;font-weight:700;font-size:14px;color:#150d0e;';
+      }
       badge.textContent = String(counter);
       var titleEl = document.createElement('div');
+      titleEl.className = 'snx-text';
+      titleEl.setAttribute('dir', 'auto'); // v319: l'arabo e il punjabi da destra, con la punteggiatura al suo posto
       titleEl.style.cssText = 'font-family:"Crimson Pro",serif;font-size:15px;line-height:1.45;color:#f0e4cd;';
-      titleEl.textContent = row.title;
+      titleEl.textContent = luxNewsTitle(row); // v319: la traduzione scritta a mano, se c'è
       panel.appendChild(badge);
       panel.appendChild(titleEl);
+      if(xmas){ var cap = document.createElement('span'); cap.className = 'snx-cap'; cap.setAttribute('aria-hidden', 'true'); panel.appendChild(cap); }
+      luxNewsInk(panel, now - at); // v319: nelle ultime 12 ore l'inchiostro sbiadisce
       list.appendChild(panel);
-      rowEls.push({ el: titleEl, original: row.title });
+      if(!luxNewsOwnTr(row)) rowEls.push({ el: titleEl, original: row.title });
       animateComicPanelFrame(panel, color, (counter - 1) * 260);
     });
   });
@@ -24778,9 +24931,12 @@ function renderSiteUpdatesModal(rows){
   signature.className = 'smallnox-comic-span';
   signature.style.cssText = 'font-family:"Crimson Pro",serif;font-style:italic;font-size:18px;color:var(--gold);text-align:right;margin:8px 6px 0;';
   signature.textContent = '— Nox Morningstar';
+  if(xmas) signature.insertAdjacentHTML('beforeend', LUX_SNX_HOLLY);
   list.appendChild(signature);
 
-  var uniqueTitles = rows.map(function(r){ return r.title; }).filter(function(v,i,a){ return a.indexOf(v)===i; });
+  // le voci senza la traduzione scritta a mano: DeepL, come prima
+  var uniqueTitles = rowEls.map(function(r){ return r.original; }).filter(function(v,i,a){ return a.indexOf(v)===i; });
+  if(!uniqueTitles.length) return;
   translateUpdateTitles(uniqueTitles).then(function(map){
     rowEls.forEach(function(r){
       if(map[r.original] && map[r.original] !== r.original) r.el.textContent = map[r.original];
@@ -24791,6 +24947,7 @@ function renderSiteUpdatesModal(rows){
 function dismissSiteUpdates(){
   localStorage.setItem('lux_updates_last_shown', new Date().toISOString());
   document.getElementById('smallnoxUpdatesModal').classList.add('hidden');
+  if(LUX_NEWS_TICK){ clearInterval(LUX_NEWS_TICK); LUX_NEWS_TICK = 0; } // v319
   var badge = document.getElementById('smallnoxBadge');
   if(badge) badge.classList.add('hidden');
 }
