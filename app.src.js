@@ -1672,6 +1672,21 @@ Object.assign(STR.hi, {"map.snd":"प्रकृति की आवाज़�
 Object.assign(STR.bn, {"map.snd":"প্রকৃতির শব্দ","map.sndOn":"প্রকৃতির শব্দ চালু করুন","map.sndOff":"প্রকৃতির শব্দ বন্ধ করুন","map.p.biblioteca":"Lux গ্রন্থাগার","map.d.biblioteca":"মানচিত্রের হৃদয়: সব কমিক নিয়ে পাঠকক্ষ"});
 Object.assign(STR.ar, {"map.snd":"أصوات الطبيعة","map.sndOn":"تشغيل أصوات الطبيعة","map.sndOff":"إيقاف أصوات الطبيعة","map.p.biblioteca":"مكتبة Lux","map.d.biblioteca":"قلب الخريطة: قاعة القراءة مع كل القصص المصورة"});
 Object.assign(STR.pnb, {"map.snd":"قدرت دیاں آوازاں","map.sndOn":"قدرت دیاں آوازاں چلاؤ","map.sndOff":"قدرت دیاں آوازاں بند کرو","map.p.biblioteca":"Lux لائبریری","map.d.biblioteca":"نقشے دا دل: سارے کامکس والا پڑھن کمرہ"});
+// v318: i regni della Casa Reale
+Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
+Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
+Object.assign(STR.es, {"rg.def.naery":"El Reino de NaeRy y Nagi","rg.def.edimburgo":"El Reino de Samantha","rg.house":"Casa Real Morningstar","rg.keepers":"Custodiado por {names}","rg.noKeepers":"Espera a quien lo custodie","rg.edit":"Editar el reino","rg.back":"Volver al mapa","rg.loading":"Se abren las puertas del reino…","rg.loadErr":"El reino no se abrió.","rg.retry":"Reintentar","rg.notready":"Los reinos están por abrir: vuelve pronto.","rg.offline":"Estás sin conexión: el reino se abrirá en cuanto vuelva.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Fichero","rg.tab.bacheca":"Tablón","rg.tab.galleria":"Galería","rg.empty.biblioteca":"La biblioteca aún está vacía: pronto llegarán los cómics del reino.","rg.emptyK.biblioteca":"Los estantes esperan el primer cómic del reino.","rg.empty.schedario":"El fichero está vacío: aquí cada cómic publicado encuentra su sitio, en orden.","rg.empty.bacheca":"El tablón está vacío: aquí aparecerán los avisos del reino.","rg.emptyK.bacheca":"El tablón espera el primer aviso del reino.","rg.empty.galleria":"La galería espera a sus personajes.","rg.emptyK.galleria":"Los marcos esperan al primer personaje.","rg.addWork":"Publicar un cómic","rg.addPost":"Escribir un aviso","rg.addChar":"Añadir un personaje","rg.editItem":"Editar","rg.draft":"Borrador","rg.pinned":"Destacado","rg.pages":"{n} páginas","rg.page1":"1 página","rg.chapter":"Capítulo {n}","rg.views":"{n} lecturas","rg.by":"de {name}","rg.read":"Leer","rg.col.title":"Título","rg.col.series":"Serie","rg.col.pages":"Páginas","rg.col.date":"Salida","rg.col.views":"Lecturas","rg.col.state":"Estado","rg.state.pub":"Publicado","rg.state.draft":"Borrador","rg.w.new":"Un cómic nuevo","rg.w.edit":"Editar el cómic","rg.p.new":"Un aviso nuevo","rg.p.edit":"Editar el aviso","rg.c.new":"Un personaje nuevo","rg.c.edit":"Editar el personaje","rg.r.edit":"Editar el reino","rg.f.title":"Título","rg.f.series":"Serie (opcional)","rg.f.chapter":"Capítulo","rg.f.synopsis":"Sinopsis","rg.f.genres":"Géneros (separados por comas, máximo 6)","rg.f.mature":"Contenido para personas adultas (18+)","rg.f.cover":"Portada","rg.f.pages":"Páginas","rg.f.pagesHelp":"Elige las imágenes de las páginas: se ordenan por nombre y puedes moverlas.","rg.f.addPages":"Añadir páginas","rg.f.choose":"Elige una imagen","rg.f.change":"Cambiar imagen","rg.f.remove":"Quitar","rg.f.up":"Mover antes","rg.f.down":"Mover después","rg.f.pageN":"Página {n}","rg.f.body":"Texto","rg.f.image":"Imagen (opcional)","rg.f.pinned":"Mantenerlo destacado, arriba del tablón","rg.f.name":"Nombre","rg.f.epithet":"Título o apodo","rg.f.about":"Su historia","rg.f.portrait":"Retrato","rg.f.sort":"Lugar en la galería (los números más bajos van primero)","rg.f.realmName":"Nombre del reino","rg.f.motto":"Lema","rg.f.aboutRealm":"Quiénes somos","rg.f.banner":"Estandarte (la imagen de arriba)","rg.saveDraft":"Guardar como borrador","rg.publish":"Publicar","rg.update":"Actualizar","rg.unpublish":"Retirar (vuelve a borrador)","rg.save":"Guardar","rg.cancel":"Cancelar","rg.del":"Eliminar","rg.delSure":"Sí, eliminar para siempre","rg.close":"Cerrar","rg.uploading":"Subiendo imágenes: {i} de {n}…","rg.saving":"Guardando…","rg.saved":"Borrador guardado","rg.published":"¡Publicado!","rg.savedRealm":"El reino está actualizado","rg.deleted":"Eliminado","rg.reader.page":"Página {i} de {n}","rg.reader.end":"Fin","rg.reader.backLib":"Volver a la biblioteca","rg.mature.h":"Contenido para personas adultas","rg.mature.p":"Este cómic está marcado 18+. Para verlo confirma tu edad, como en el resto del sitio.","rg.mature.btn":"Mostrar contenido 18+","rg.pausedK":"El reino está en pausa: quien visita no lo ve. Lo detuvo quien posee el sitio.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puedes seguir trabajando: los trabajos quedan como están.","rg.pausedH":"El reino está cerrado, por ahora","rg.pausedP":"Las puertas volverán a abrirse pronto.","rg.logK":"El registro del reino","rg.logEmpty":"Todavía ninguna acción.","rg.log.pubblica":"publicó","rg.log.salva":"guardó","rg.log.ritira":"retiró","rg.log.elimina":"eliminó","rg.log.regno":"cambió el reino","rg.log.pausa":"puso en pausa el reino","rg.log.riapre":"reabrió el reino","rg.log.custodeAdd":"confió el reino a","rg.log.custodeRem":"quitó del reino","rg.kindL.fumetto":"Cómic","rg.kindL.avviso":"Aviso","rg.kindL.personaggio":"Personaje","rg.e.solo_custodi":"Solo quien custodia el reino puede hacerlo.","rg.e.solo_admin":"Solo quien posee el sitio puede hacerlo.","rg.e.regno":"Este reino no existe.","rg.e.lavoro":"Ya no se encuentra: quizá se quitó.","rg.e.titolo":"Escribe un título.","rg.e.nome":"Escribe un nombre.","rg.e.senza_pagine":"Para publicar un cómic hace falta al menos una página.","rg.e.troppe_pagine":"Máximo 300 páginas por cómic.","rg.e.troppo_lungo":"Un texto es demasiado largo: acórtalo un poco.","rg.e.immagine":"Una imagen no sirve: vuelve a elegirla.","rg.e.pagine":"Las páginas no sirven: vuelve a elegirlas.","rg.e.capitolo":"El capítulo debe ser un número de 0 a 9999.","rg.e.utente":"No encuentro a nadie con este nombre de usuario.","rg.e.admin_custode":"Quien posee el sitio no puede custodiar un reino: así los trabajos son solo de quien lo custodia.","rg.e.upload":"Una imagen no se subió: revisa la conexión y vuelve a intentarlo.","rg.e.big":"Una imagen es demasiado grande (máximo 12 MB).","rg.e.offline":"Estás sin conexión: inténtalo pronto.","rg.e.notready":"Los reinos aún no están listos.","rg.e.login":"Vuelve a iniciar sesión para hacerlo.","rg.e.generic":"Algo salió mal: vuelve a intentarlo.","map.domRealm":"Entrar en el reino","notif.realmPub":"publicó en el reino: «{title}»","notif.realmPost":"escribió en el tablón del reino: «{title}»","notif.realmPause":"puso en pausa el reino","notif.realmOpen":"reabrió el reino","notif.realmKeeper":"te confió un reino de la Casa Real","rg.q":"«{t}»"});
+Object.assign(STR.fr, {"rg.def.naery":"Le Royaume de NaeRy et Nagi","rg.def.edimburgo":"Le Royaume de Samantha","rg.house":"Maison Royale Morningstar","rg.keepers":"Gardé par {names}","rg.noKeepers":"Attend ses gardiens","rg.edit":"Modifier le royaume","rg.back":"Retour à la carte","rg.loading":"Les portes du royaume s’ouvrent…","rg.loadErr":"Le royaume ne s’est pas ouvert.","rg.retry":"Réessayer","rg.notready":"Les royaumes vont bientôt ouvrir : reviens un peu plus tard.","rg.offline":"Tu es hors ligne : le royaume s’ouvrira dès que le réseau reviendra.","rg.tab.biblioteca":"Bibliothèque","rg.tab.schedario":"Fichier","rg.tab.bacheca":"Tableau","rg.tab.galleria":"Galerie","rg.empty.biblioteca":"La bibliothèque est encore vide : les BD du royaume arriveront bientôt.","rg.emptyK.biblioteca":"Les étagères attendent la première BD du royaume.","rg.empty.schedario":"Le fichier est vide : chaque BD publiée y trouve sa place, dans l’ordre.","rg.empty.bacheca":"Le tableau est vide : les annonces du royaume apparaîtront ici.","rg.emptyK.bacheca":"Le tableau attend la première annonce du royaume.","rg.empty.galleria":"La galerie attend ses personnages.","rg.emptyK.galleria":"Les cadres attendent le premier personnage.","rg.addWork":"Publier une BD","rg.addPost":"Écrire une annonce","rg.addChar":"Ajouter un personnage","rg.editItem":"Modifier","rg.draft":"Brouillon","rg.pinned":"Épinglé","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapitre {n}","rg.views":"{n} lectures","rg.by":"par {name}","rg.read":"Lire","rg.col.title":"Titre","rg.col.series":"Série","rg.col.pages":"Pages","rg.col.date":"Sortie","rg.col.views":"Lectures","rg.col.state":"État","rg.state.pub":"Publié","rg.state.draft":"Brouillon","rg.w.new":"Une nouvelle BD","rg.w.edit":"Modifier la BD","rg.p.new":"Une nouvelle annonce","rg.p.edit":"Modifier l’annonce","rg.c.new":"Un nouveau personnage","rg.c.edit":"Modifier le personnage","rg.r.edit":"Modifier le royaume","rg.f.title":"Titre","rg.f.series":"Série (facultatif)","rg.f.chapter":"Chapitre","rg.f.synopsis":"Résumé","rg.f.genres":"Genres (séparés par des virgules, 6 au maximum)","rg.f.mature":"Contenu pour adultes (18+)","rg.f.cover":"Couverture","rg.f.pages":"Pages","rg.f.pagesHelp":"Choisis les images des pages : elles sont classées par nom et tu peux les déplacer.","rg.f.addPages":"Ajouter des pages","rg.f.choose":"Choisir une image","rg.f.change":"Changer l’image","rg.f.remove":"Retirer","rg.f.up":"Déplacer avant","rg.f.down":"Déplacer après","rg.f.pageN":"Page {n}","rg.f.body":"Texte","rg.f.image":"Image (facultative)","rg.f.pinned":"L’épingler en haut du tableau","rg.f.name":"Nom","rg.f.epithet":"Titre ou surnom","rg.f.about":"Son histoire","rg.f.portrait":"Portrait","rg.f.sort":"Place dans la galerie (les plus petits nombres viennent d’abord)","rg.f.realmName":"Nom du royaume","rg.f.motto":"Devise","rg.f.aboutRealm":"Qui sommes-nous","rg.f.banner":"Étendard (l’image en haut)","rg.saveDraft":"Enregistrer comme brouillon","rg.publish":"Publier","rg.update":"Mettre à jour","rg.unpublish":"Retirer (redevient brouillon)","rg.save":"Enregistrer","rg.cancel":"Annuler","rg.del":"Supprimer","rg.delSure":"Oui, supprimer pour toujours","rg.close":"Fermer","rg.uploading":"Envoi des images : {i} sur {n}…","rg.saving":"Enregistrement…","rg.saved":"Brouillon enregistré","rg.published":"Publié !","rg.savedRealm":"Le royaume est à jour","rg.deleted":"Supprimé","rg.reader.page":"Page {i} sur {n}","rg.reader.end":"Fin","rg.reader.backLib":"Retour à la bibliothèque","rg.mature.h":"Contenu pour adultes","rg.mature.p":"Cette BD est marquée 18+. Pour la voir, confirme ton âge, comme partout sur le site.","rg.mature.btn":"Afficher le contenu 18+","rg.pausedK":"Le royaume est en pause : les visites ne le voient pas. La personne propriétaire du site l’a arrêté.","rg.pausedWhy":"Motif : {note}","rg.pausedWork":"Tu peux continuer à travailler : les œuvres restent telles quelles.","rg.pausedH":"Le royaume est fermé, pour l’instant","rg.pausedP":"Les portes rouvriront bientôt.","rg.logK":"Le registre du royaume","rg.logEmpty":"Aucune action pour l’instant.","rg.log.pubblica":"a publié","rg.log.salva":"a enregistré","rg.log.ritira":"a retiré","rg.log.elimina":"a supprimé","rg.log.regno":"a modifié le royaume","rg.log.pausa":"a mis le royaume en pause","rg.log.riapre":"a rouvert le royaume","rg.log.custodeAdd":"a confié le royaume à","rg.log.custodeRem":"a retiré du royaume","rg.kindL.fumetto":"BD","rg.kindL.avviso":"Annonce","rg.kindL.personaggio":"Personnage","rg.e.solo_custodi":"Seuls les gardiens du royaume peuvent le faire.","rg.e.solo_admin":"Seule la personne propriétaire du site peut le faire.","rg.e.regno":"Ce royaume n’existe pas.","rg.e.lavoro":"Introuvable : il a peut-être été retiré.","rg.e.titolo":"Écris un titre.","rg.e.nome":"Écris un nom.","rg.e.senza_pagine":"Pour publier une BD, il faut au moins une page.","rg.e.troppe_pagine":"300 pages au maximum par BD.","rg.e.troppo_lungo":"Un texte est trop long : raccourcis-le un peu.","rg.e.immagine":"Une image ne convient pas : choisis-la de nouveau.","rg.e.pagine":"Les pages ne conviennent pas : choisis-les de nouveau.","rg.e.capitolo":"Le chapitre doit être un nombre de 0 à 9999.","rg.e.utente":"Je ne trouve personne avec ce nom d’utilisateur.","rg.e.admin_custode":"La personne propriétaire du site ne peut pas garder un royaume : ainsi les œuvres restent à ses gardiens.","rg.e.upload":"Une image ne s’est pas envoyée : vérifie la connexion et réessaie.","rg.e.big":"Une image est trop grande (12 Mo au maximum).","rg.e.offline":"Tu es hors ligne : réessaie bientôt.","rg.e.notready":"Les royaumes ne sont pas encore prêts.","rg.e.login":"Reconnecte-toi pour le faire.","rg.e.generic":"Quelque chose n’a pas marché : réessaie.","map.domRealm":"Entrer dans le royaume","notif.realmPub":"a publié dans le royaume : « {title} »","notif.realmPost":"a écrit sur le tableau du royaume : « {title} »","notif.realmPause":"a mis le royaume en pause","notif.realmOpen":"a rouvert le royaume","notif.realmKeeper":"t’a confié un royaume de la Maison Royale","rg.q":"« {t} »"});
+Object.assign(STR.de, {"rg.def.naery":"Das Reich von NaeRy und Nagi","rg.def.edimburgo":"Samanthas Reich","rg.house":"Königshaus Morningstar","rg.keepers":"Gehütet von {names}","rg.noKeepers":"Wartet auf seine Hüter","rg.edit":"Reich bearbeiten","rg.back":"Zurück zur Karte","rg.loading":"Die Tore des Reichs öffnen sich…","rg.loadErr":"Das Reich hat sich nicht geöffnet.","rg.retry":"Erneut versuchen","rg.notready":"Die Reiche öffnen bald: schau später wieder vorbei.","rg.offline":"Du bist offline: das Reich öffnet sich, sobald das Netz zurück ist.","rg.tab.biblioteca":"Bibliothek","rg.tab.schedario":"Kartei","rg.tab.bacheca":"Anschlagbrett","rg.tab.galleria":"Galerie","rg.empty.biblioteca":"Die Bibliothek ist noch leer: bald kommen die Comics des Reichs.","rg.emptyK.biblioteca":"Die Regale warten auf den ersten Comic des Reichs.","rg.empty.schedario":"Die Kartei ist leer: hier findet jeder veröffentlichte Comic seinen Platz, der Reihe nach.","rg.empty.bacheca":"Das Anschlagbrett ist leer: hier erscheinen die Neuigkeiten des Reichs.","rg.emptyK.bacheca":"Das Anschlagbrett wartet auf die erste Nachricht des Reichs.","rg.empty.galleria":"Die Galerie wartet auf ihre Figuren.","rg.emptyK.galleria":"Die Rahmen warten auf die erste Figur.","rg.addWork":"Comic veröffentlichen","rg.addPost":"Nachricht schreiben","rg.addChar":"Figur hinzufügen","rg.editItem":"Bearbeiten","rg.draft":"Entwurf","rg.pinned":"Angeheftet","rg.pages":"{n} Seiten","rg.page1":"1 Seite","rg.chapter":"Kapitel {n}","rg.views":"{n}-mal gelesen","rg.by":"von {name}","rg.read":"Lesen","rg.col.title":"Titel","rg.col.series":"Reihe","rg.col.pages":"Seiten","rg.col.date":"Erschienen","rg.col.views":"Gelesen","rg.col.state":"Status","rg.state.pub":"Veröffentlicht","rg.state.draft":"Entwurf","rg.w.new":"Ein neuer Comic","rg.w.edit":"Comic bearbeiten","rg.p.new":"Eine neue Nachricht","rg.p.edit":"Nachricht bearbeiten","rg.c.new":"Eine neue Figur","rg.c.edit":"Figur bearbeiten","rg.r.edit":"Reich bearbeiten","rg.f.title":"Titel","rg.f.series":"Reihe (optional)","rg.f.chapter":"Kapitel","rg.f.synopsis":"Handlung","rg.f.genres":"Genres (mit Kommas getrennt, höchstens 6)","rg.f.mature":"Inhalt für Erwachsene (18+)","rg.f.cover":"Cover","rg.f.pages":"Seiten","rg.f.pagesHelp":"Wähle die Bilder der Seiten: sie werden nach Namen sortiert und du kannst sie verschieben.","rg.f.addPages":"Seiten hinzufügen","rg.f.choose":"Bild wählen","rg.f.change":"Bild ändern","rg.f.remove":"Entfernen","rg.f.up":"Nach vorne","rg.f.down":"Nach hinten","rg.f.pageN":"Seite {n}","rg.f.body":"Text","rg.f.image":"Bild (optional)","rg.f.pinned":"Oben am Anschlagbrett anheften","rg.f.name":"Name","rg.f.epithet":"Titel oder Beiname","rg.f.about":"Ihre Geschichte","rg.f.portrait":"Porträt","rg.f.sort":"Platz in der Galerie (kleinere Zahlen kommen zuerst)","rg.f.realmName":"Name des Reichs","rg.f.motto":"Wahlspruch","rg.f.aboutRealm":"Über uns","rg.f.banner":"Banner (das Bild oben)","rg.saveDraft":"Als Entwurf speichern","rg.publish":"Veröffentlichen","rg.update":"Aktualisieren","rg.unpublish":"Zurückziehen (wieder Entwurf)","rg.save":"Speichern","rg.cancel":"Abbrechen","rg.del":"Löschen","rg.delSure":"Ja, endgültig löschen","rg.close":"Schließen","rg.uploading":"Bilder werden hochgeladen: {i} von {n}…","rg.saving":"Wird gespeichert…","rg.saved":"Entwurf gespeichert","rg.published":"Veröffentlicht!","rg.savedRealm":"Das Reich ist aktualisiert","rg.deleted":"Gelöscht","rg.reader.page":"Seite {i} von {n}","rg.reader.end":"Ende","rg.reader.backLib":"Zurück zur Bibliothek","rg.mature.h":"Inhalt für Erwachsene","rg.mature.p":"Dieser Comic ist ab 18. Um ihn zu sehen, bestätige dein Alter, wie überall auf der Seite.","rg.mature.btn":"Inhalte ab 18 zeigen","rg.pausedK":"Das Reich ist pausiert: Besuch sieht es nicht. Die Person, der die Seite gehört, hat es angehalten.","rg.pausedWhy":"Grund: {note}","rg.pausedWork":"Du kannst weiterarbeiten: die Werke bleiben, wie sie sind.","rg.pausedH":"Das Reich ist vorerst geschlossen","rg.pausedP":"Die Tore öffnen sich bald wieder.","rg.logK":"Das Protokoll des Reichs","rg.logEmpty":"Noch keine Aktionen.","rg.log.pubblica":"hat veröffentlicht","rg.log.salva":"hat gespeichert","rg.log.ritira":"hat zurückgezogen","rg.log.elimina":"hat gelöscht","rg.log.regno":"hat das Reich geändert","rg.log.pausa":"hat das Reich pausiert","rg.log.riapre":"hat das Reich wieder geöffnet","rg.log.custodeAdd":"hat das Reich anvertraut:","rg.log.custodeRem":"hat aus dem Reich entfernt:","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Nachricht","rg.kindL.personaggio":"Figur","rg.e.solo_custodi":"Nur die Hüter des Reichs können das tun.","rg.e.solo_admin":"Nur die Person, der die Seite gehört, kann das tun.","rg.e.regno":"Dieses Reich gibt es nicht.","rg.e.lavoro":"Nicht mehr zu finden: vielleicht wurde es entfernt.","rg.e.titolo":"Schreib einen Titel.","rg.e.nome":"Schreib einen Namen.","rg.e.senza_pagine":"Für einen Comic braucht es mindestens eine Seite.","rg.e.troppe_pagine":"Höchstens 300 Seiten pro Comic.","rg.e.troppo_lungo":"Ein Text ist zu lang: kürze ihn ein wenig.","rg.e.immagine":"Ein Bild passt nicht: wähle es noch einmal.","rg.e.pagine":"Die Seiten passen nicht: wähle sie noch einmal.","rg.e.capitolo":"Das Kapitel muss eine Zahl von 0 bis 9999 sein.","rg.e.utente":"Ich finde niemanden mit diesem Benutzernamen.","rg.e.admin_custode":"Die Person, der die Seite gehört, kann kein Reich hüten: so gehören die Werke nur seinen Hütern.","rg.e.upload":"Ein Bild wurde nicht hochgeladen: prüfe die Verbindung und versuche es erneut.","rg.e.big":"Ein Bild ist zu groß (höchstens 12 MB).","rg.e.offline":"Du bist offline: versuche es gleich noch einmal.","rg.e.notready":"Die Reiche sind noch nicht bereit.","rg.e.login":"Melde dich erneut an, um das zu tun.","rg.e.generic":"Etwas ist schiefgelaufen: versuche es erneut.","map.domRealm":"Das Reich betreten","notif.realmPub":"hat im Reich veröffentlicht: „{title}“","notif.realmPost":"hat ans Anschlagbrett des Reichs geschrieben: „{title}“","notif.realmPause":"hat das Reich pausiert","notif.realmOpen":"hat das Reich wieder geöffnet","notif.realmKeeper":"hat dir ein Reich des Königshauses anvertraut","rg.q":"„{t}“"});
+Object.assign(STR.pt, {"rg.def.naery":"O Reino de NaeRy e Nagi","rg.def.edimburgo":"O Reino de Samantha","rg.house":"Casa Real Morningstar","rg.keepers":"Guardado por {names}","rg.noKeepers":"Espera por quem vai guardá-lo","rg.edit":"Editar o reino","rg.back":"Voltar ao mapa","rg.loading":"As portas do reino se abrem…","rg.loadErr":"O reino não abriu.","rg.retry":"Tentar de novo","rg.notready":"Os reinos vão abrir em breve: volte daqui a pouco.","rg.offline":"Você está sem internet: o reino abre assim que ela voltar.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Fichário","rg.tab.bacheca":"Mural","rg.tab.galleria":"Galeria","rg.empty.biblioteca":"A biblioteca ainda está vazia: logo chegarão os quadrinhos do reino.","rg.emptyK.biblioteca":"As estantes esperam o primeiro quadrinho do reino.","rg.empty.schedario":"O fichário está vazio: aqui cada quadrinho publicado encontra seu lugar, em ordem.","rg.empty.bacheca":"O mural está vazio: aqui vão aparecer os avisos do reino.","rg.emptyK.bacheca":"O mural espera o primeiro aviso do reino.","rg.empty.galleria":"A galeria espera seus personagens.","rg.emptyK.galleria":"As molduras esperam o primeiro personagem.","rg.addWork":"Publicar um quadrinho","rg.addPost":"Escrever um aviso","rg.addChar":"Adicionar um personagem","rg.editItem":"Editar","rg.draft":"Rascunho","rg.pinned":"Em destaque","rg.pages":"{n} páginas","rg.page1":"1 página","rg.chapter":"Capítulo {n}","rg.views":"{n} leituras","rg.by":"de {name}","rg.read":"Ler","rg.col.title":"Título","rg.col.series":"Série","rg.col.pages":"Páginas","rg.col.date":"Lançamento","rg.col.views":"Leituras","rg.col.state":"Situação","rg.state.pub":"Publicado","rg.state.draft":"Rascunho","rg.w.new":"Um quadrinho novo","rg.w.edit":"Editar o quadrinho","rg.p.new":"Um aviso novo","rg.p.edit":"Editar o aviso","rg.c.new":"Um personagem novo","rg.c.edit":"Editar o personagem","rg.r.edit":"Editar o reino","rg.f.title":"Título","rg.f.series":"Série (opcional)","rg.f.chapter":"Capítulo","rg.f.synopsis":"Sinopse","rg.f.genres":"Gêneros (separados por vírgulas, no máximo 6)","rg.f.mature":"Conteúdo para adultos (18+)","rg.f.cover":"Capa","rg.f.pages":"Páginas","rg.f.pagesHelp":"Escolha as imagens das páginas: elas ficam em ordem de nome e você pode movê-las.","rg.f.addPages":"Adicionar páginas","rg.f.choose":"Escolher uma imagem","rg.f.change":"Trocar imagem","rg.f.remove":"Tirar","rg.f.up":"Mover para antes","rg.f.down":"Mover para depois","rg.f.pageN":"Página {n}","rg.f.body":"Texto","rg.f.image":"Imagem (opcional)","rg.f.pinned":"Manter em destaque, no alto do mural","rg.f.name":"Nome","rg.f.epithet":"Título ou apelido","rg.f.about":"Sua história","rg.f.portrait":"Retrato","rg.f.sort":"Lugar na galeria (os números menores vêm primeiro)","rg.f.realmName":"Nome do reino","rg.f.motto":"Lema","rg.f.aboutRealm":"Quem somos","rg.f.banner":"Estandarte (a imagem no alto)","rg.saveDraft":"Salvar como rascunho","rg.publish":"Publicar","rg.update":"Atualizar","rg.unpublish":"Retirar (volta a rascunho)","rg.save":"Salvar","rg.cancel":"Cancelar","rg.del":"Excluir","rg.delSure":"Sim, excluir para sempre","rg.close":"Fechar","rg.uploading":"Enviando imagens: {i} de {n}…","rg.saving":"Salvando…","rg.saved":"Rascunho salvo","rg.published":"Publicado!","rg.savedRealm":"O reino foi atualizado","rg.deleted":"Excluído","rg.reader.page":"Página {i} de {n}","rg.reader.end":"Fim","rg.reader.backLib":"Voltar à biblioteca","rg.mature.h":"Conteúdo para adultos","rg.mature.p":"Este quadrinho está marcado 18+. Para vê-lo, confirme sua idade, como no resto do site.","rg.mature.btn":"Mostrar conteúdo 18+","rg.pausedK":"O reino está em pausa: quem visita não o vê. Quem é dono do site o parou.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Você pode continuar trabalhando: os trabalhos ficam como estão.","rg.pausedH":"O reino está fechado, por enquanto","rg.pausedP":"As portas vão reabrir em breve.","rg.logK":"O registro do reino","rg.logEmpty":"Nenhuma ação ainda.","rg.log.pubblica":"publicou","rg.log.salva":"salvou","rg.log.ritira":"retirou","rg.log.elimina":"excluiu","rg.log.regno":"mudou o reino","rg.log.pausa":"pôs o reino em pausa","rg.log.riapre":"reabriu o reino","rg.log.custodeAdd":"confiou o reino a","rg.log.custodeRem":"tirou do reino","rg.kindL.fumetto":"Quadrinho","rg.kindL.avviso":"Aviso","rg.kindL.personaggio":"Personagem","rg.e.solo_custodi":"Só quem guarda o reino pode fazer isso.","rg.e.solo_admin":"Só quem é dono do site pode fazer isso.","rg.e.regno":"Este reino não existe.","rg.e.lavoro":"Não se encontra mais: talvez tenha sido retirado.","rg.e.titolo":"Escreva um título.","rg.e.nome":"Escreva um nome.","rg.e.senza_pagine":"Para publicar um quadrinho é preciso pelo menos uma página.","rg.e.troppe_pagine":"No máximo 300 páginas por quadrinho.","rg.e.troppo_lungo":"Um texto está longo demais: encurte um pouco.","rg.e.immagine":"Uma imagem não serve: escolha de novo.","rg.e.pagine":"As páginas não servem: escolha de novo.","rg.e.capitolo":"O capítulo deve ser um número de 0 a 9999.","rg.e.utente":"Não encontro ninguém com esse nome de usuário.","rg.e.admin_custode":"Quem é dono do site não pode guardar um reino: assim os trabalhos são só de quem o guarda.","rg.e.upload":"Uma imagem não foi enviada: verifique a internet e tente de novo.","rg.e.big":"Uma imagem é grande demais (no máximo 12 MB).","rg.e.offline":"Você está sem internet: tente daqui a pouco.","rg.e.notready":"Os reinos ainda não estão prontos.","rg.e.login":"Entre de novo para fazer isso.","rg.e.generic":"Algo deu errado: tente de novo.","map.domRealm":"Entrar no reino","notif.realmPub":"publicou no reino: «{title}»","notif.realmPost":"escreveu no mural do reino: «{title}»","notif.realmPause":"pôs o reino em pausa","notif.realmOpen":"reabriu o reino","notif.realmKeeper":"confiou a você um reino da Casa Real","rg.q":"«{t}»"});
+Object.assign(STR.ro, {"rg.def.naery":"Regatul lui NaeRy și Nagi","rg.def.edimburgo":"Regatul Samanthei","rg.house":"Casa Regală Morningstar","rg.keepers":"Păzit de {names}","rg.noKeepers":"Își așteaptă păzitorii","rg.edit":"Modifică regatul","rg.back":"Înapoi la hartă","rg.loading":"Se deschid porțile regatului…","rg.loadErr":"Regatul nu s-a deschis.","rg.retry":"Încearcă din nou","rg.notready":"Regatele se deschid curând: revino puțin mai târziu.","rg.offline":"Ești fără rețea: regatul se deschide imediat ce revine.","rg.tab.biblioteca":"Bibliotecă","rg.tab.schedario":"Fișier","rg.tab.bacheca":"Avizier","rg.tab.galleria":"Galerie","rg.empty.biblioteca":"Biblioteca e încă goală: în curând vor sosi benzile desenate ale regatului.","rg.emptyK.biblioteca":"Rafturile așteaptă prima bandă desenată a regatului.","rg.empty.schedario":"Fișierul e gol: aici fiecare bandă desenată publicată își găsește locul, în ordine.","rg.empty.bacheca":"Avizierul e gol: aici vor apărea anunțurile regatului.","rg.emptyK.bacheca":"Avizierul așteaptă primul anunț al regatului.","rg.empty.galleria":"Galeria își așteaptă personajele.","rg.emptyK.galleria":"Ramele așteaptă primul personaj.","rg.addWork":"Publică o bandă desenată","rg.addPost":"Scrie un anunț","rg.addChar":"Adaugă un personaj","rg.editItem":"Modifică","rg.draft":"Ciornă","rg.pinned":"Fixat sus","rg.pages":"{n} pagini","rg.page1":"1 pagină","rg.chapter":"Capitolul {n}","rg.views":"{n} citiri","rg.by":"de {name}","rg.read":"Citește","rg.col.title":"Titlu","rg.col.series":"Serie","rg.col.pages":"Pagini","rg.col.date":"Apariție","rg.col.views":"Citiri","rg.col.state":"Stare","rg.state.pub":"Publicat","rg.state.draft":"Ciornă","rg.w.new":"O bandă desenată nouă","rg.w.edit":"Modifică banda desenată","rg.p.new":"Un anunț nou","rg.p.edit":"Modifică anunțul","rg.c.new":"Un personaj nou","rg.c.edit":"Modifică personajul","rg.r.edit":"Modifică regatul","rg.f.title":"Titlu","rg.f.series":"Serie (opțional)","rg.f.chapter":"Capitol","rg.f.synopsis":"Rezumat","rg.f.genres":"Genuri (separate prin virgulă, cel mult 6)","rg.f.mature":"Conținut pentru adulți (18+)","rg.f.cover":"Copertă","rg.f.pages":"Pagini","rg.f.pagesHelp":"Alege imaginile paginilor: se pun în ordinea numelui și le poți muta.","rg.f.addPages":"Adaugă pagini","rg.f.choose":"Alege o imagine","rg.f.change":"Schimbă imaginea","rg.f.remove":"Scoate","rg.f.up":"Mută înainte","rg.f.down":"Mută după","rg.f.pageN":"Pagina {n}","rg.f.body":"Text","rg.f.image":"Imagine (opțional)","rg.f.pinned":"Ține-l fixat sus pe avizier","rg.f.name":"Nume","rg.f.epithet":"Titlu sau poreclă","rg.f.about":"Povestea lui","rg.f.portrait":"Portret","rg.f.sort":"Locul în galerie (numerele mai mici vin primele)","rg.f.realmName":"Numele regatului","rg.f.motto":"Deviză","rg.f.aboutRealm":"Cine suntem","rg.f.banner":"Stindard (imaginea de sus)","rg.saveDraft":"Salvează ca ciornă","rg.publish":"Publică","rg.update":"Actualizează","rg.unpublish":"Retrage (redevine ciornă)","rg.save":"Salvează","rg.cancel":"Anulează","rg.del":"Șterge","rg.delSure":"Da, șterge definitiv","rg.close":"Închide","rg.uploading":"Încarc imaginile: {i} din {n}…","rg.saving":"Salvez…","rg.saved":"Ciornă salvată","rg.published":"Publicat!","rg.savedRealm":"Regatul e actualizat","rg.deleted":"Șters","rg.reader.page":"Pagina {i} din {n}","rg.reader.end":"Sfârșit","rg.reader.backLib":"Înapoi la bibliotecă","rg.mature.h":"Conținut pentru adulți","rg.mature.p":"Această bandă desenată e marcată 18+. Ca s-o vezi, confirmă-ți vârsta, ca în restul site-ului.","rg.mature.btn":"Arată conținutul 18+","rg.pausedK":"Regatul e în pauză: vizitatorii nu-l văd. L-a oprit persoana care deține site-ul.","rg.pausedWhy":"Motiv: {note}","rg.pausedWork":"Poți lucra mai departe: lucrările rămân cum sunt.","rg.pausedH":"Regatul e închis, deocamdată","rg.pausedP":"Porțile se vor redeschide curând.","rg.logK":"Registrul regatului","rg.logEmpty":"Încă nicio acțiune.","rg.log.pubblica":"a publicat","rg.log.salva":"a salvat","rg.log.ritira":"a retras","rg.log.elimina":"a șters","rg.log.regno":"a schimbat regatul","rg.log.pausa":"a pus regatul în pauză","rg.log.riapre":"a redeschis regatul","rg.log.custodeAdd":"a încredințat regatul lui","rg.log.custodeRem":"a scos din regat","rg.kindL.fumetto":"Bandă desenată","rg.kindL.avviso":"Anunț","rg.kindL.personaggio":"Personaj","rg.e.solo_custodi":"Doar păzitorii regatului pot face asta.","rg.e.solo_admin":"Doar persoana care deține site-ul poate face asta.","rg.e.regno":"Acest regat nu există.","rg.e.lavoro":"Nu se mai găsește: poate a fost scos.","rg.e.titolo":"Scrie un titlu.","rg.e.nome":"Scrie un nume.","rg.e.senza_pagine":"Ca să publici o bandă desenată îți trebuie cel puțin o pagină.","rg.e.troppe_pagine":"Cel mult 300 de pagini pe bandă desenată.","rg.e.troppo_lungo":"Un text e prea lung: scurtează-l puțin.","rg.e.immagine":"O imagine nu e bună: alege-o din nou.","rg.e.pagine":"Paginile nu sunt bune: alege-le din nou.","rg.e.capitolo":"Capitolul trebuie să fie un număr de la 0 la 9999.","rg.e.utente":"Nu găsesc pe nimeni cu acest nume de utilizator.","rg.e.admin_custode":"Persoana care deține site-ul nu poate păzi un regat: așa lucrările rămân doar ale păzitorilor.","rg.e.upload":"O imagine nu s-a încărcat: verifică rețeaua și încearcă din nou.","rg.e.big":"O imagine e prea mare (cel mult 12 MB).","rg.e.offline":"Ești fără rețea: încearcă puțin mai târziu.","rg.e.notready":"Regatele nu sunt încă gata.","rg.e.login":"Autentifică-te din nou ca să faci asta.","rg.e.generic":"Ceva n-a mers: încearcă din nou.","map.domRealm":"Intră în regat","notif.realmPub":"a publicat în regat: „{title}”","notif.realmPost":"a scris pe avizierul regatului: „{title}”","notif.realmPause":"a pus regatul în pauză","notif.realmOpen":"a redeschis regatul","notif.realmKeeper":"ți-a încredințat un regat al Casei Regale","rg.q":"„{t}”"});
+Object.assign(STR.ru, {"rg.def.naery":"Королевство NaeRy и Nagi","rg.def.edimburgo":"Королевство Samantha","rg.house":"Королевский дом Morningstar","rg.keepers":"Хранители: {names}","rg.noKeepers":"Ждёт своих хранителей","rg.edit":"Изменить королевство","rg.back":"Назад к карте","rg.loading":"Ворота королевства открываются…","rg.loadErr":"Королевство не открылось.","rg.retry":"Повторить","rg.notready":"Королевства скоро откроются: загляните чуть позже.","rg.offline":"Нет сети: королевство откроется, как только она вернётся.","rg.tab.biblioteca":"Библиотека","rg.tab.schedario":"Каталог","rg.tab.bacheca":"Доска","rg.tab.galleria":"Галерея","rg.empty.biblioteca":"Библиотека пока пуста: скоро здесь появятся комиксы королевства.","rg.emptyK.biblioteca":"Полки ждут первый комикс королевства.","rg.empty.schedario":"Каталог пуст: здесь каждый опубликованный комикс найдёт своё место, по порядку.","rg.empty.bacheca":"Доска пуста: здесь появятся объявления королевства.","rg.emptyK.bacheca":"Доска ждёт первое объявление королевства.","rg.empty.galleria":"Галерея ждёт своих персонажей.","rg.emptyK.galleria":"Рамы ждут первого персонажа.","rg.addWork":"Опубликовать комикс","rg.addPost":"Написать объявление","rg.addChar":"Добавить персонажа","rg.editItem":"Изменить","rg.draft":"Черновик","rg.pinned":"Закреплено","rg.pages":"Страниц: {n}","rg.page1":"1 страница","rg.chapter":"Глава {n}","rg.views":"Прочтений: {n}","rg.by":"автор: {name}","rg.read":"Читать","rg.col.title":"Название","rg.col.series":"Серия","rg.col.pages":"Страницы","rg.col.date":"Выход","rg.col.views":"Прочтения","rg.col.state":"Статус","rg.state.pub":"Опубликовано","rg.state.draft":"Черновик","rg.w.new":"Новый комикс","rg.w.edit":"Изменить комикс","rg.p.new":"Новое объявление","rg.p.edit":"Изменить объявление","rg.c.new":"Новый персонаж","rg.c.edit":"Изменить персонажа","rg.r.edit":"Изменить королевство","rg.f.title":"Название","rg.f.series":"Серия (необязательно)","rg.f.chapter":"Глава","rg.f.synopsis":"Сюжет","rg.f.genres":"Жанры (через запятую, не больше 6)","rg.f.mature":"Контент для взрослых (18+)","rg.f.cover":"Обложка","rg.f.pages":"Страницы","rg.f.pagesHelp":"Выберите изображения страниц: они встанут по порядку имён, и их можно переставить.","rg.f.addPages":"Добавить страницы","rg.f.choose":"Выбрать изображение","rg.f.change":"Сменить изображение","rg.f.remove":"Убрать","rg.f.up":"Переместить выше","rg.f.down":"Переместить ниже","rg.f.pageN":"Страница {n}","rg.f.body":"Текст","rg.f.image":"Изображение (необязательно)","rg.f.pinned":"Закрепить вверху доски","rg.f.name":"Имя","rg.f.epithet":"Титул или прозвище","rg.f.about":"Его история","rg.f.portrait":"Портрет","rg.f.sort":"Место в галерее (меньшие числа идут первыми)","rg.f.realmName":"Название королевства","rg.f.motto":"Девиз","rg.f.aboutRealm":"О нас","rg.f.banner":"Штандарт (изображение вверху)","rg.saveDraft":"Сохранить черновик","rg.publish":"Опубликовать","rg.update":"Обновить","rg.unpublish":"Снять (снова черновик)","rg.save":"Сохранить","rg.cancel":"Отмена","rg.del":"Удалить","rg.delSure":"Да, удалить навсегда","rg.close":"Закрыть","rg.uploading":"Загружаю изображения: {i} из {n}…","rg.saving":"Сохраняю…","rg.saved":"Черновик сохранён","rg.published":"Опубликовано!","rg.savedRealm":"Королевство обновлено","rg.deleted":"Удалено","rg.reader.page":"Страница {i} из {n}","rg.reader.end":"Конец","rg.reader.backLib":"Назад в библиотеку","rg.mature.h":"Контент для взрослых","rg.mature.p":"Этот комикс помечен 18+. Чтобы его увидеть, подтвердите свой возраст, как и везде на сайте.","rg.mature.btn":"Показать контент 18+","rg.pausedK":"Королевство на паузе: посетители его не видят. Его остановил владелец сайта.","rg.pausedWhy":"Причина: {note}","rg.pausedWork":"Можно продолжать работу: всё остаётся как есть.","rg.pausedH":"Королевство пока закрыто","rg.pausedP":"Ворота скоро откроются снова.","rg.logK":"Журнал королевства","rg.logEmpty":"Пока никаких действий.","rg.log.pubblica":"опубликовал(а)","rg.log.salva":"сохранил(а)","rg.log.ritira":"снял(а)","rg.log.elimina":"удалил(а)","rg.log.regno":"изменил(а) королевство","rg.log.pausa":"поставил(а) королевство на паузу","rg.log.riapre":"снова открыл(а) королевство","rg.log.custodeAdd":"доверил(а) королевство:","rg.log.custodeRem":"убрал(а) из королевства:","rg.kindL.fumetto":"Комикс","rg.kindL.avviso":"Объявление","rg.kindL.personaggio":"Персонаж","rg.e.solo_custodi":"Это могут сделать только хранители королевства.","rg.e.solo_admin":"Это может сделать только владелец сайта.","rg.e.regno":"Такого королевства нет.","rg.e.lavoro":"Больше не найдено: возможно, это убрали.","rg.e.titolo":"Напишите название.","rg.e.nome":"Напишите имя.","rg.e.senza_pagine":"Чтобы опубликовать комикс, нужна хотя бы одна страница.","rg.e.troppe_pagine":"Не больше 300 страниц в комиксе.","rg.e.troppo_lungo":"Текст слишком длинный: сократите его немного.","rg.e.immagine":"Изображение не подходит: выберите его снова.","rg.e.pagine":"Страницы не подходят: выберите их снова.","rg.e.capitolo":"Глава должна быть числом от 0 до 9999.","rg.e.utente":"Не нахожу никого с таким именем пользователя.","rg.e.admin_custode":"Владелец сайта не может быть хранителем: так работы принадлежат только хранителям.","rg.e.upload":"Изображение не загрузилось: проверьте сеть и попробуйте снова.","rg.e.big":"Изображение слишком большое (не больше 12 МБ).","rg.e.offline":"Нет сети: попробуйте чуть позже.","rg.e.notready":"Королевства ещё не готовы.","rg.e.login":"Войдите снова, чтобы это сделать.","rg.e.generic":"Что-то пошло не так: попробуйте снова.","map.domRealm":"Войти в королевство","notif.realmPub":"опубликовал(а) в королевстве: «{title}»","notif.realmPost":"написал(а) на доске королевства: «{title}»","notif.realmPause":"поставил(а) королевство на паузу","notif.realmOpen":"снова открыл(а) королевство","notif.realmKeeper":"доверил(а) вам королевство Королевского дома","rg.q":"«{t}»"});
+Object.assign(STR.zh, {"rg.def.naery":"NaeRy 与 Nagi 的王国","rg.def.edimburgo":"Samantha 的王国","rg.house":"Morningstar 王室","rg.keepers":"守护者：{names}","rg.noKeepers":"等待守护者","rg.edit":"编辑王国","rg.back":"返回地图","rg.loading":"王国之门正在打开…","rg.loadErr":"王国没有打开。","rg.retry":"重试","rg.notready":"王国即将开放：请稍后再来。","rg.offline":"你已离线：网络恢复后王国就会打开。","rg.tab.biblioteca":"图书馆","rg.tab.schedario":"目录","rg.tab.bacheca":"公告栏","rg.tab.galleria":"画廊","rg.empty.biblioteca":"图书馆还是空的：王国的漫画很快就会到来。","rg.emptyK.biblioteca":"书架在等待王国的第一部漫画。","rg.empty.schedario":"目录是空的：每部发布的漫画都会按顺序在这里找到位置。","rg.empty.bacheca":"公告栏是空的：王国的公告会出现在这里。","rg.emptyK.bacheca":"公告栏在等待王国的第一条公告。","rg.empty.galleria":"画廊在等待它的角色。","rg.emptyK.galleria":"画框在等待第一个角色。","rg.addWork":"发布漫画","rg.addPost":"写公告","rg.addChar":"添加角色","rg.editItem":"编辑","rg.draft":"草稿","rg.pinned":"置顶","rg.pages":"{n} 页","rg.page1":"1 页","rg.chapter":"第 {n} 章","rg.views":"{n} 次阅读","rg.by":"作者：{name}","rg.read":"阅读","rg.col.title":"标题","rg.col.series":"系列","rg.col.pages":"页数","rg.col.date":"发布","rg.col.views":"阅读","rg.col.state":"状态","rg.state.pub":"已发布","rg.state.draft":"草稿","rg.w.new":"新漫画","rg.w.edit":"编辑漫画","rg.p.new":"新公告","rg.p.edit":"编辑公告","rg.c.new":"新角色","rg.c.edit":"编辑角色","rg.r.edit":"编辑王国","rg.f.title":"标题","rg.f.series":"系列（可选）","rg.f.chapter":"章节","rg.f.synopsis":"简介","rg.f.genres":"类型（用逗号分隔，最多 6 个）","rg.f.mature":"成人内容（18+）","rg.f.cover":"封面","rg.f.pages":"页面","rg.f.pagesHelp":"选择页面图片：它们会按文件名排序，你也可以移动它们。","rg.f.addPages":"添加页面","rg.f.choose":"选择图片","rg.f.change":"更换图片","rg.f.remove":"移除","rg.f.up":"上移","rg.f.down":"下移","rg.f.pageN":"第 {n} 页","rg.f.body":"正文","rg.f.image":"图片（可选）","rg.f.pinned":"置顶在公告栏最上方","rg.f.name":"名字","rg.f.epithet":"称号或绰号","rg.f.about":"他的故事","rg.f.portrait":"肖像","rg.f.sort":"在画廊中的位置（数字小的在前）","rg.f.realmName":"王国名称","rg.f.motto":"格言","rg.f.aboutRealm":"关于我们","rg.f.banner":"旗帜（顶部的图片）","rg.saveDraft":"存为草稿","rg.publish":"发布","rg.update":"更新","rg.unpublish":"撤回（变回草稿）","rg.save":"保存","rg.cancel":"取消","rg.del":"删除","rg.delSure":"是的，永久删除","rg.close":"关闭","rg.uploading":"正在上传图片：第 {i} 张，共 {n} 张…","rg.saving":"正在保存…","rg.saved":"草稿已保存","rg.published":"已发布！","rg.savedRealm":"王国已更新","rg.deleted":"已删除","rg.reader.page":"第 {i} 页，共 {n} 页","rg.reader.end":"完","rg.reader.backLib":"返回图书馆","rg.mature.h":"成人内容","rg.mature.p":"这部漫画标为 18+。要查看，请像在网站其他地方一样确认你的年龄。","rg.mature.btn":"显示 18+ 内容","rg.pausedK":"王国已暂停：访客看不到它。网站所有者暂停了它。","rg.pausedWhy":"原因：{note}","rg.pausedWork":"你可以继续工作：作品保持原样。","rg.pausedH":"王国暂时关闭","rg.pausedP":"大门很快会重新打开。","rg.logK":"王国日志","rg.logEmpty":"还没有任何操作。","rg.log.pubblica":"发布了","rg.log.salva":"保存了","rg.log.ritira":"撤回了","rg.log.elimina":"删除了","rg.log.regno":"修改了王国","rg.log.pausa":"暂停了王国","rg.log.riapre":"重新开放了王国","rg.log.custodeAdd":"把王国托付给","rg.log.custodeRem":"从王国移除了","rg.kindL.fumetto":"漫画","rg.kindL.avviso":"公告","rg.kindL.personaggio":"角色","rg.e.solo_custodi":"只有王国的守护者可以这样做。","rg.e.solo_admin":"只有网站所有者可以这样做。","rg.e.regno":"这个王国不存在。","rg.e.lavoro":"找不到了：可能已被移除。","rg.e.titolo":"请写一个标题。","rg.e.nome":"请写一个名字。","rg.e.senza_pagine":"发布漫画至少需要一页。","rg.e.troppe_pagine":"每部漫画最多 300 页。","rg.e.troppo_lungo":"有段文字太长了：请缩短一点。","rg.e.immagine":"有张图片不合适：请重新选择。","rg.e.pagine":"页面不合适：请重新选择。","rg.e.capitolo":"章节必须是 0 到 9999 之间的数字。","rg.e.utente":"找不到使用这个用户名的人。","rg.e.admin_custode":"网站所有者不能守护王国：这样作品只属于它的守护者。","rg.e.upload":"有张图片没有上传成功：请检查网络后重试。","rg.e.big":"有张图片太大了（最大 12 MB）。","rg.e.offline":"你已离线：请稍后再试。","rg.e.notready":"王国还没有准备好。","rg.e.login":"请重新登录后再操作。","rg.e.generic":"出了点问题：请重试。","map.domRealm":"进入王国","notif.realmPub":"在王国发布了：「{title}」","notif.realmPost":"在王国公告栏写道：「{title}」","notif.realmPause":"暂停了王国","notif.realmOpen":"重新开放了王国","notif.realmKeeper":"把王室的一个王国托付给了你","rg.q":"「{t}」"});
+Object.assign(STR.ja, {"rg.def.naery":"NaeRy と Nagi の王国","rg.def.edimburgo":"Samantha の王国","rg.house":"モーニングスター王家","rg.keepers":"守り手：{names}","rg.noKeepers":"守り手を待っています","rg.edit":"王国を編集","rg.back":"地図に戻る","rg.loading":"王国の門が開いています…","rg.loadErr":"王国が開きませんでした。","rg.retry":"もう一度","rg.notready":"王国はまもなく開きます：少ししてからまた来てください。","rg.offline":"オフラインです：つながったらすぐに王国が開きます。","rg.tab.biblioteca":"図書館","rg.tab.schedario":"目録","rg.tab.bacheca":"掲示板","rg.tab.galleria":"ギャラリー","rg.empty.biblioteca":"図書館はまだ空っぽです：もうすぐ王国のコミックが届きます。","rg.emptyK.biblioteca":"本棚が王国の最初のコミックを待っています。","rg.empty.schedario":"目録は空っぽです：公開されたコミックはここに順番に並びます。","rg.empty.bacheca":"掲示板は空っぽです：王国のお知らせがここに出ます。","rg.emptyK.bacheca":"掲示板が王国の最初のお知らせを待っています。","rg.empty.galleria":"ギャラリーがキャラクターを待っています。","rg.emptyK.galleria":"額縁が最初のキャラクターを待っています。","rg.addWork":"コミックを公開","rg.addPost":"お知らせを書く","rg.addChar":"キャラクターを追加","rg.editItem":"編集","rg.draft":"下書き","rg.pinned":"固定","rg.pages":"{n} ページ","rg.page1":"1 ページ","rg.chapter":"第 {n} 章","rg.views":"{n} 回読まれました","rg.by":"作：{name}","rg.read":"読む","rg.col.title":"タイトル","rg.col.series":"シリーズ","rg.col.pages":"ページ","rg.col.date":"公開日","rg.col.views":"閲覧","rg.col.state":"状態","rg.state.pub":"公開中","rg.state.draft":"下書き","rg.w.new":"新しいコミック","rg.w.edit":"コミックを編集","rg.p.new":"新しいお知らせ","rg.p.edit":"お知らせを編集","rg.c.new":"新しいキャラクター","rg.c.edit":"キャラクターを編集","rg.r.edit":"王国を編集","rg.f.title":"タイトル","rg.f.series":"シリーズ（任意）","rg.f.chapter":"章","rg.f.synopsis":"あらすじ","rg.f.genres":"ジャンル（カンマ区切り、6 つまで）","rg.f.mature":"成人向けの内容（18+）","rg.f.cover":"表紙","rg.f.pages":"ページ","rg.f.pagesHelp":"ページの画像を選んでください：ファイル名の順に並び、あとで動かせます。","rg.f.addPages":"ページを追加","rg.f.choose":"画像を選ぶ","rg.f.change":"画像を変える","rg.f.remove":"外す","rg.f.up":"前へ移動","rg.f.down":"後ろへ移動","rg.f.pageN":"{n} ページ目","rg.f.body":"本文","rg.f.image":"画像（任意）","rg.f.pinned":"掲示板のいちばん上に固定する","rg.f.name":"名前","rg.f.epithet":"称号またはあだ名","rg.f.about":"その物語","rg.f.portrait":"肖像","rg.f.sort":"ギャラリーでの順番（小さい数字が先）","rg.f.realmName":"王国の名前","rg.f.motto":"モットー","rg.f.aboutRealm":"わたしたちについて","rg.f.banner":"旗（上の画像）","rg.saveDraft":"下書き保存","rg.publish":"公開","rg.update":"更新","rg.unpublish":"取り下げる（下書きに戻す）","rg.save":"保存","rg.cancel":"キャンセル","rg.del":"削除","rg.delSure":"はい、完全に削除","rg.close":"閉じる","rg.uploading":"画像をアップロード中：{i} / {n}…","rg.saving":"保存中…","rg.saved":"下書きを保存しました","rg.published":"公開しました！","rg.savedRealm":"王国を更新しました","rg.deleted":"削除しました","rg.reader.page":"{i} / {n} ページ","rg.reader.end":"おわり","rg.reader.backLib":"図書館に戻る","rg.mature.h":"成人向けの内容","rg.mature.p":"このコミックは 18+ です。見るには、サイトのほかの場所と同じように年齢を確認してください。","rg.mature.btn":"18+ の内容を表示","rg.pausedK":"王国は一時停止中です：訪れた人には見えません。サイトの所有者が止めました。","rg.pausedWhy":"理由：{note}","rg.pausedWork":"作業は続けられます：作品はそのままです。","rg.pausedH":"王国はいま閉まっています","rg.pausedP":"門はまもなく再び開きます。","rg.logK":"王国の記録","rg.logEmpty":"まだ何もありません。","rg.log.pubblica":"が公開しました","rg.log.salva":"が保存しました","rg.log.ritira":"が取り下げました","rg.log.elimina":"が削除しました","rg.log.regno":"が王国を変更しました","rg.log.pausa":"が王国を一時停止しました","rg.log.riapre":"が王国を再開しました","rg.log.custodeAdd":"が王国を託しました：","rg.log.custodeRem":"が王国から外しました：","rg.kindL.fumetto":"コミック","rg.kindL.avviso":"お知らせ","rg.kindL.personaggio":"キャラクター","rg.e.solo_custodi":"王国の守り手だけができます。","rg.e.solo_admin":"サイトの所有者だけができます。","rg.e.regno":"この王国はありません。","rg.e.lavoro":"見つかりません：外されたのかもしれません。","rg.e.titolo":"タイトルを書いてください。","rg.e.nome":"名前を書いてください。","rg.e.senza_pagine":"コミックを公開するには少なくとも 1 ページ必要です。","rg.e.troppe_pagine":"コミック 1 つにつき 300 ページまでです。","rg.e.troppo_lungo":"文章が長すぎます：少し短くしてください。","rg.e.immagine":"画像が合いません：もう一度選んでください。","rg.e.pagine":"ページが合いません：もう一度選んでください。","rg.e.capitolo":"章は 0 から 9999 の数字にしてください。","rg.e.utente":"このユーザー名の人が見つかりません。","rg.e.admin_custode":"サイトの所有者は王国の守り手になれません：作品は守り手だけのものです。","rg.e.upload":"画像がアップロードできませんでした：接続を確かめてもう一度。","rg.e.big":"画像が大きすぎます（12 MB まで）。","rg.e.offline":"オフラインです：少ししてからもう一度。","rg.e.notready":"王国はまだ準備中です。","rg.e.login":"もう一度ログインしてください。","rg.e.generic":"うまくいきませんでした：もう一度。","map.domRealm":"王国に入る","notif.realmPub":"が王国で公開しました：「{title}」","notif.realmPost":"が王国の掲示板に書きました：「{title}」","notif.realmPause":"が王国を一時停止しました","notif.realmOpen":"が王国を再開しました","notif.realmKeeper":"があなたに王家の王国を託しました","rg.q":"「{t}」"});
+Object.assign(STR.hi, {"rg.def.naery":"NaeRy और Nagi का राज्य","rg.def.edimburgo":"Samantha का राज्य","rg.house":"शाही घराना Morningstar","rg.keepers":"संरक्षक: {names}","rg.noKeepers":"अपने संरक्षकों की राह देख रहा है","rg.edit":"राज्य बदलें","rg.back":"नक्शे पर वापस","rg.loading":"राज्य के द्वार खुल रहे हैं…","rg.loadErr":"राज्य नहीं खुला।","rg.retry":"फिर से कोशिश करें","rg.notready":"राज्य जल्द खुलेंगे: थोड़ी देर बाद आइए।","rg.offline":"आप ऑफ़लाइन हैं: नेटवर्क लौटते ही राज्य खुल जाएगा।","rg.tab.biblioteca":"पुस्तकालय","rg.tab.schedario":"सूची","rg.tab.bacheca":"सूचना-पट","rg.tab.galleria":"गैलरी","rg.empty.biblioteca":"पुस्तकालय अभी खाली है: जल्द ही राज्य की कॉमिक्स आएँगी।","rg.emptyK.biblioteca":"अलमारियाँ राज्य की पहली कॉमिक की राह देख रही हैं।","rg.empty.schedario":"सूची खाली है: यहाँ हर प्रकाशित कॉमिक को क्रम से जगह मिलती है।","rg.empty.bacheca":"सूचना-पट खाली है: यहाँ राज्य की सूचनाएँ दिखेंगी।","rg.emptyK.bacheca":"सूचना-पट राज्य की पहली सूचना की राह देख रहा है।","rg.empty.galleria":"गैलरी अपने पात्रों की राह देख रही है।","rg.emptyK.galleria":"फ़्रेम पहले पात्र की राह देख रहे हैं।","rg.addWork":"कॉमिक प्रकाशित करें","rg.addPost":"सूचना लिखें","rg.addChar":"पात्र जोड़ें","rg.editItem":"बदलें","rg.draft":"मसौदा","rg.pinned":"ऊपर टँगा","rg.pages":"{n} पन्ने","rg.page1":"1 पन्ना","rg.chapter":"अध्याय {n}","rg.views":"{n} बार पढ़ा गया","rg.by":"{name} द्वारा","rg.read":"पढ़ें","rg.col.title":"शीर्षक","rg.col.series":"शृंखला","rg.col.pages":"पन्ने","rg.col.date":"प्रकाशन","rg.col.views":"पढ़ा गया","rg.col.state":"स्थिति","rg.state.pub":"प्रकाशित","rg.state.draft":"मसौदा","rg.w.new":"नई कॉमिक","rg.w.edit":"कॉमिक बदलें","rg.p.new":"नई सूचना","rg.p.edit":"सूचना बदलें","rg.c.new":"नया पात्र","rg.c.edit":"पात्र बदलें","rg.r.edit":"राज्य बदलें","rg.f.title":"शीर्षक","rg.f.series":"शृंखला (वैकल्पिक)","rg.f.chapter":"अध्याय","rg.f.synopsis":"कहानी का सार","rg.f.genres":"शैलियाँ (अल्पविराम से अलग, अधिकतम 6)","rg.f.mature":"वयस्कों के लिए सामग्री (18+)","rg.f.cover":"आवरण","rg.f.pages":"पन्ने","rg.f.pagesHelp":"पन्नों की तस्वीरें चुनें: वे नाम के क्रम में लगती हैं और आप उन्हें खिसका सकते हैं।","rg.f.addPages":"पन्ने जोड़ें","rg.f.choose":"तस्वीर चुनें","rg.f.change":"तस्वीर बदलें","rg.f.remove":"हटाएँ","rg.f.up":"पहले करें","rg.f.down":"बाद में करें","rg.f.pageN":"पन्ना {n}","rg.f.body":"पाठ","rg.f.image":"तस्वीर (वैकल्पिक)","rg.f.pinned":"सूचना-पट पर सबसे ऊपर टाँगे रखें","rg.f.name":"नाम","rg.f.epithet":"उपाधि या उपनाम","rg.f.about":"उसकी कहानी","rg.f.portrait":"चित्र","rg.f.sort":"गैलरी में स्थान (छोटे अंक पहले आते हैं)","rg.f.realmName":"राज्य का नाम","rg.f.motto":"आदर्श-वाक्य","rg.f.aboutRealm":"हमारे बारे में","rg.f.banner":"ध्वज (ऊपर की तस्वीर)","rg.saveDraft":"मसौदा सहेजें","rg.publish":"प्रकाशित करें","rg.update":"अपडेट करें","rg.unpublish":"वापस लें (फिर से मसौदा)","rg.save":"सहेजें","rg.cancel":"रद्द करें","rg.del":"मिटाएँ","rg.delSure":"हाँ, हमेशा के लिए मिटाएँ","rg.close":"बंद करें","rg.uploading":"तस्वीरें भेज रहे हैं: {n} में से {i}…","rg.saving":"सहेज रहे हैं…","rg.saved":"मसौदा सहेजा गया","rg.published":"प्रकाशित!","rg.savedRealm":"राज्य अपडेट हो गया","rg.deleted":"मिटा दिया","rg.reader.page":"पन्ना {i} / {n}","rg.reader.end":"समाप्त","rg.reader.backLib":"पुस्तकालय पर वापस","rg.mature.h":"वयस्कों के लिए सामग्री","rg.mature.p":"यह कॉमिक 18+ चिह्नित है। इसे देखने के लिए अपनी उम्र की पुष्टि करें, जैसे साइट पर बाकी जगह।","rg.mature.btn":"18+ सामग्री दिखाएँ","rg.pausedK":"राज्य रुका हुआ है: आने वाले इसे नहीं देखते। साइट के मालिक ने इसे रोका है।","rg.pausedWhy":"कारण: {note}","rg.pausedWork":"आप काम जारी रख सकते हैं: रचनाएँ जैसी हैं वैसी रहती हैं।","rg.pausedH":"राज्य अभी बंद है","rg.pausedP":"द्वार जल्द फिर खुलेंगे।","rg.logK":"राज्य का रजिस्टर","rg.logEmpty":"अभी कोई काम नहीं हुआ।","rg.log.pubblica":"ने प्रकाशित किया","rg.log.salva":"ने सहेजा","rg.log.ritira":"ने वापस लिया","rg.log.elimina":"ने मिटाया","rg.log.regno":"ने राज्य बदला","rg.log.pausa":"ने राज्य रोका","rg.log.riapre":"ने राज्य फिर खोला","rg.log.custodeAdd":"ने राज्य सौंपा:","rg.log.custodeRem":"ने राज्य से हटाया:","rg.kindL.fumetto":"कॉमिक","rg.kindL.avviso":"सूचना","rg.kindL.personaggio":"पात्र","rg.e.solo_custodi":"यह केवल राज्य के संरक्षक कर सकते हैं।","rg.e.solo_admin":"यह केवल साइट का मालिक कर सकता है।","rg.e.regno":"यह राज्य मौजूद नहीं है।","rg.e.lavoro":"अब नहीं मिल रहा: शायद हटा दिया गया।","rg.e.titolo":"शीर्षक लिखें।","rg.e.nome":"नाम लिखें।","rg.e.senza_pagine":"कॉमिक प्रकाशित करने के लिए कम से कम एक पन्ना चाहिए।","rg.e.troppe_pagine":"एक कॉमिक में अधिकतम 300 पन्ने।","rg.e.troppo_lungo":"एक पाठ बहुत लंबा है: थोड़ा छोटा करें।","rg.e.immagine":"एक तस्वीर ठीक नहीं है: उसे फिर से चुनें।","rg.e.pagine":"पन्ने ठीक नहीं हैं: उन्हें फिर से चुनें।","rg.e.capitolo":"अध्याय 0 से 9999 के बीच की संख्या होनी चाहिए।","rg.e.utente":"इस उपयोगकर्ता नाम वाला कोई नहीं मिला।","rg.e.admin_custode":"साइट का मालिक राज्य का संरक्षक नहीं बन सकता: इस तरह रचनाएँ केवल संरक्षकों की रहती हैं।","rg.e.upload":"एक तस्वीर नहीं भेजी जा सकी: नेटवर्क जाँचें और फिर कोशिश करें।","rg.e.big":"एक तस्वीर बहुत बड़ी है (अधिकतम 12 MB)।","rg.e.offline":"आप ऑफ़लाइन हैं: थोड़ी देर बाद कोशिश करें।","rg.e.notready":"राज्य अभी तैयार नहीं हैं।","rg.e.login":"यह करने के लिए फिर से लॉग इन करें।","rg.e.generic":"कुछ गड़बड़ हुई: फिर से कोशिश करें।","map.domRealm":"राज्य में प्रवेश करें","notif.realmPub":"ने राज्य में प्रकाशित किया: «{title}»","notif.realmPost":"ने राज्य के सूचना-पट पर लिखा: «{title}»","notif.realmPause":"ने राज्य रोका","notif.realmOpen":"ने राज्य फिर खोला","notif.realmKeeper":"ने आपको शाही घराने का एक राज्य सौंपा","rg.q":"«{t}»"});
+Object.assign(STR.bn, {"rg.def.naery":"NaeRy আর Nagi-র রাজ্য","rg.def.edimburgo":"Samantha-র রাজ্য","rg.house":"রাজবংশ Morningstar","rg.keepers":"রক্ষক: {names}","rg.noKeepers":"রক্ষকের অপেক্ষায়","rg.edit":"রাজ্য বদলান","rg.back":"মানচিত্রে ফিরুন","rg.loading":"রাজ্যের দরজা খুলছে…","rg.loadErr":"রাজ্য খোলেনি।","rg.retry":"আবার চেষ্টা করুন","rg.notready":"রাজ্যগুলো শিগগির খুলবে: একটু পরে আসুন।","rg.offline":"আপনি অফলাইন: নেটওয়ার্ক ফিরলেই রাজ্য খুলবে।","rg.tab.biblioteca":"গ্রন্থাগার","rg.tab.schedario":"তালিকা","rg.tab.bacheca":"নোটিশ বোর্ড","rg.tab.galleria":"গ্যালারি","rg.empty.biblioteca":"গ্রন্থাগার এখনও খালি: শিগগির রাজ্যের কমিক আসবে।","rg.emptyK.biblioteca":"তাকগুলো রাজ্যের প্রথম কমিকের অপেক্ষায়।","rg.empty.schedario":"তালিকা খালি: এখানে প্রতিটি প্রকাশিত কমিক ক্রম অনুযায়ী জায়গা পায়।","rg.empty.bacheca":"নোটিশ বোর্ড খালি: এখানে রাজ্যের ঘোষণা দেখা যাবে।","rg.emptyK.bacheca":"নোটিশ বোর্ড রাজ্যের প্রথম ঘোষণার অপেক্ষায়।","rg.empty.galleria":"গ্যালারি তার চরিত্রদের অপেক্ষায়।","rg.emptyK.galleria":"ফ্রেমগুলো প্রথম চরিত্রের অপেক্ষায়।","rg.addWork":"কমিক প্রকাশ করুন","rg.addPost":"ঘোষণা লিখুন","rg.addChar":"চরিত্র যোগ করুন","rg.editItem":"বদলান","rg.draft":"খসড়া","rg.pinned":"উপরে আটকানো","rg.pages":"{n} পাতা","rg.page1":"১ পাতা","rg.chapter":"অধ্যায় {n}","rg.views":"{n} বার পড়া","rg.by":"{name}-এর","rg.read":"পড়ুন","rg.col.title":"শিরোনাম","rg.col.series":"সিরিজ","rg.col.pages":"পাতা","rg.col.date":"প্রকাশ","rg.col.views":"পড়া","rg.col.state":"অবস্থা","rg.state.pub":"প্রকাশিত","rg.state.draft":"খসড়া","rg.w.new":"নতুন কমিক","rg.w.edit":"কমিক বদলান","rg.p.new":"নতুন ঘোষণা","rg.p.edit":"ঘোষণা বদলান","rg.c.new":"নতুন চরিত্র","rg.c.edit":"চরিত্র বদলান","rg.r.edit":"রাজ্য বদলান","rg.f.title":"শিরোনাম","rg.f.series":"সিরিজ (ঐচ্ছিক)","rg.f.chapter":"অধ্যায়","rg.f.synopsis":"কাহিনির সারাংশ","rg.f.genres":"ধরন (কমা দিয়ে আলাদা, সর্বোচ্চ ৬টি)","rg.f.mature":"প্রাপ্তবয়স্কদের জন্য (18+)","rg.f.cover":"প্রচ্ছদ","rg.f.pages":"পাতা","rg.f.pagesHelp":"পাতার ছবিগুলো বাছুন: নাম অনুযায়ী সাজানো হয় আর আপনি সরাতে পারেন।","rg.f.addPages":"পাতা যোগ করুন","rg.f.choose":"একটি ছবি বাছুন","rg.f.change":"ছবি বদলান","rg.f.remove":"সরান","rg.f.up":"আগে আনুন","rg.f.down":"পরে নিন","rg.f.pageN":"পাতা {n}","rg.f.body":"লেখা","rg.f.image":"ছবি (ঐচ্ছিক)","rg.f.pinned":"নোটিশ বোর্ডের একদম উপরে আটকে রাখুন","rg.f.name":"নাম","rg.f.epithet":"উপাধি বা ডাকনাম","rg.f.about":"তার গল্প","rg.f.portrait":"প্রতিকৃতি","rg.f.sort":"গ্যালারিতে স্থান (ছোট সংখ্যা আগে আসে)","rg.f.realmName":"রাজ্যের নাম","rg.f.motto":"মূলমন্ত্র","rg.f.aboutRealm":"আমাদের কথা","rg.f.banner":"পতাকা (উপরের ছবি)","rg.saveDraft":"খসড়া হিসেবে রাখুন","rg.publish":"প্রকাশ করুন","rg.update":"হালনাগাদ করুন","rg.unpublish":"ফিরিয়ে নিন (আবার খসড়া)","rg.save":"রাখুন","rg.cancel":"বাতিল","rg.del":"মুছুন","rg.delSure":"হ্যাঁ, চিরতরে মুছুন","rg.close":"বন্ধ করুন","rg.uploading":"ছবি পাঠানো হচ্ছে: {n}টির মধ্যে {i}…","rg.saving":"রাখা হচ্ছে…","rg.saved":"খসড়া রাখা হয়েছে","rg.published":"প্রকাশিত!","rg.savedRealm":"রাজ্য হালনাগাদ হয়েছে","rg.deleted":"মুছে ফেলা হয়েছে","rg.reader.page":"পাতা {i} / {n}","rg.reader.end":"শেষ","rg.reader.backLib":"গ্রন্থাগারে ফিরুন","rg.mature.h":"প্রাপ্তবয়স্কদের জন্য","rg.mature.p":"এই কমিকটি 18+ চিহ্নিত। দেখতে চাইলে সাইটের অন্য জায়গার মতোই বয়স নিশ্চিত করুন।","rg.mature.btn":"18+ বিষয়বস্তু দেখান","rg.pausedK":"রাজ্য বিরতিতে আছে: দর্শকেরা দেখতে পায় না। সাইটের মালিক থামিয়েছেন।","rg.pausedWhy":"কারণ: {note}","rg.pausedWork":"আপনি কাজ চালিয়ে যেতে পারেন: কাজগুলো যেমন আছে তেমনই থাকে।","rg.pausedH":"রাজ্য আপাতত বন্ধ","rg.pausedP":"দরজা শিগগির আবার খুলবে।","rg.logK":"রাজ্যের খাতা","rg.logEmpty":"এখনও কোনো কাজ হয়নি।","rg.log.pubblica":"প্রকাশ করেছেন","rg.log.salva":"রেখেছেন","rg.log.ritira":"ফিরিয়ে নিয়েছেন","rg.log.elimina":"মুছেছেন","rg.log.regno":"রাজ্য বদলেছেন","rg.log.pausa":"রাজ্য বিরতিতে রেখেছেন","rg.log.riapre":"রাজ্য আবার খুলেছেন","rg.log.custodeAdd":"রাজ্যের ভার দিয়েছেন:","rg.log.custodeRem":"রাজ্য থেকে সরিয়েছেন:","rg.kindL.fumetto":"কমিক","rg.kindL.avviso":"ঘোষণা","rg.kindL.personaggio":"চরিত্র","rg.e.solo_custodi":"শুধু রাজ্যের রক্ষকেরা এটা করতে পারেন।","rg.e.solo_admin":"শুধু সাইটের মালিক এটা করতে পারেন।","rg.e.regno":"এই রাজ্যটি নেই।","rg.e.lavoro":"আর পাওয়া যাচ্ছে না: হয়তো সরানো হয়েছে।","rg.e.titolo":"একটি শিরোনাম লিখুন।","rg.e.nome":"একটি নাম লিখুন।","rg.e.senza_pagine":"কমিক প্রকাশ করতে অন্তত একটি পাতা লাগবে।","rg.e.troppe_pagine":"প্রতি কমিকে সর্বোচ্চ ৩০০ পাতা।","rg.e.troppo_lungo":"একটি লেখা খুব লম্বা: একটু ছোট করুন।","rg.e.immagine":"একটি ছবি ঠিক নেই: আবার বাছুন।","rg.e.pagine":"পাতাগুলো ঠিক নেই: আবার বাছুন।","rg.e.capitolo":"অধ্যায় ০ থেকে ৯৯৯৯-এর মধ্যে একটি সংখ্যা হতে হবে।","rg.e.utente":"এই ব্যবহারকারী নামে কাউকে পাচ্ছি না।","rg.e.admin_custode":"সাইটের মালিক রাজ্যের রক্ষক হতে পারেন না: এভাবে কাজগুলো শুধু রক্ষকদেরই থাকে।","rg.e.upload":"একটি ছবি পাঠানো যায়নি: নেটওয়ার্ক দেখে আবার চেষ্টা করুন।","rg.e.big":"একটি ছবি খুব বড় (সর্বোচ্চ 12 MB)।","rg.e.offline":"আপনি অফলাইন: একটু পরে চেষ্টা করুন।","rg.e.notready":"রাজ্যগুলো এখনও তৈরি হয়নি।","rg.e.login":"এটা করতে আবার লগ ইন করুন।","rg.e.generic":"কিছু একটা গোলমাল হয়েছে: আবার চেষ্টা করুন।","map.domRealm":"রাজ্যে প্রবেশ করুন","notif.realmPub":"রাজ্যে প্রকাশ করেছেন: «{title}»","notif.realmPost":"রাজ্যের নোটিশ বোর্ডে লিখেছেন: «{title}»","notif.realmPause":"রাজ্য বিরতিতে রেখেছেন","notif.realmOpen":"রাজ্য আবার খুলেছেন","notif.realmKeeper":"আপনাকে রাজবংশের একটি রাজ্যের ভার দিয়েছেন","rg.q":"«{t}»"});
+Object.assign(STR.ar, {"rg.def.naery":"مملكة NaeRy وNagi","rg.def.edimburgo":"مملكة Samantha","rg.house":"البيت الملكي Morningstar","rg.keepers":"يحرسها {names}","rg.noKeepers":"تنتظر من يحرسها","rg.edit":"تعديل المملكة","rg.back":"العودة إلى الخريطة","rg.loading":"تُفتح أبواب المملكة…","rg.loadErr":"لم تُفتح المملكة.","rg.retry":"أعد المحاولة","rg.notready":"ستُفتح الممالك قريبًا: عد بعد قليل.","rg.offline":"أنت بلا اتصال: ستُفتح المملكة فور عودة الشبكة.","rg.tab.biblioteca":"المكتبة","rg.tab.schedario":"الفهرس","rg.tab.bacheca":"لوحة الإعلانات","rg.tab.galleria":"المعرض","rg.empty.biblioteca":"المكتبة ما زالت فارغة: ستصل قصص المملكة المصورة قريبًا.","rg.emptyK.biblioteca":"الرفوف تنتظر أول قصة مصورة في المملكة.","rg.empty.schedario":"الفهرس فارغ: هنا تجد كل قصة مصورة منشورة مكانها بالترتيب.","rg.empty.bacheca":"لوحة الإعلانات فارغة: هنا ستظهر إعلانات المملكة.","rg.emptyK.bacheca":"لوحة الإعلانات تنتظر أول إعلان في المملكة.","rg.empty.galleria":"المعرض ينتظر شخصياته.","rg.emptyK.galleria":"الإطارات تنتظر أول شخصية.","rg.addWork":"انشر قصة مصورة","rg.addPost":"اكتب إعلانًا","rg.addChar":"أضف شخصية","rg.editItem":"تعديل","rg.draft":"مسودة","rg.pinned":"مثبّت","rg.pages":"{n} صفحات","rg.page1":"صفحة واحدة","rg.chapter":"الفصل {n}","rg.views":"{n} قراءة","rg.by":"بقلم {name}","rg.read":"اقرأ","rg.col.title":"العنوان","rg.col.series":"السلسلة","rg.col.pages":"الصفحات","rg.col.date":"الصدور","rg.col.views":"القراءات","rg.col.state":"الحالة","rg.state.pub":"منشور","rg.state.draft":"مسودة","rg.w.new":"قصة مصورة جديدة","rg.w.edit":"تعديل القصة المصورة","rg.p.new":"إعلان جديد","rg.p.edit":"تعديل الإعلان","rg.c.new":"شخصية جديدة","rg.c.edit":"تعديل الشخصية","rg.r.edit":"تعديل المملكة","rg.f.title":"العنوان","rg.f.series":"السلسلة (اختياري)","rg.f.chapter":"الفصل","rg.f.synopsis":"الملخص","rg.f.genres":"الأنواع (مفصولة بفواصل، 6 على الأكثر)","rg.f.mature":"محتوى للبالغين (18+)","rg.f.cover":"الغلاف","rg.f.pages":"الصفحات","rg.f.pagesHelp":"اختر صور الصفحات: تُرتب حسب الاسم ويمكنك تحريكها.","rg.f.addPages":"أضف صفحات","rg.f.choose":"اختر صورة","rg.f.change":"غيّر الصورة","rg.f.remove":"أزل","rg.f.up":"حرّك إلى الأمام","rg.f.down":"حرّك إلى الخلف","rg.f.pageN":"الصفحة {n}","rg.f.body":"النص","rg.f.image":"صورة (اختياري)","rg.f.pinned":"ثبّته في أعلى اللوحة","rg.f.name":"الاسم","rg.f.epithet":"اللقب","rg.f.about":"قصتها","rg.f.portrait":"صورة شخصية","rg.f.sort":"المكان في المعرض (الأرقام الأصغر أولًا)","rg.f.realmName":"اسم المملكة","rg.f.motto":"الشعار","rg.f.aboutRealm":"من نحن","rg.f.banner":"الراية (الصورة في الأعلى)","rg.saveDraft":"احفظ كمسودة","rg.publish":"انشر","rg.update":"حدّث","rg.unpublish":"اسحب (تعود مسودة)","rg.save":"احفظ","rg.cancel":"إلغاء","rg.del":"احذف","rg.delSure":"نعم، احذف نهائيًا","rg.close":"إغلاق","rg.uploading":"جارٍ رفع الصور: {i} من {n}…","rg.saving":"جارٍ الحفظ…","rg.saved":"حُفظت المسودة","rg.published":"نُشر!","rg.savedRealm":"حُدّثت المملكة","rg.deleted":"حُذف","rg.reader.page":"الصفحة {i} من {n}","rg.reader.end":"النهاية","rg.reader.backLib":"العودة إلى المكتبة","rg.mature.h":"محتوى للبالغين","rg.mature.p":"هذه القصة المصورة مصنفة 18+. لرؤيتها أكّد عمرك كما في باقي الموقع.","rg.mature.btn":"أظهر محتوى 18+","rg.pausedK":"المملكة متوقفة مؤقتًا: الزوار لا يرونها. أوقفها صاحب الموقع.","rg.pausedWhy":"السبب: {note}","rg.pausedWork":"يمكنك متابعة العمل: الأعمال تبقى كما هي.","rg.pausedH":"المملكة مغلقة حاليًا","rg.pausedP":"ستُفتح الأبواب مجددًا قريبًا.","rg.logK":"سجل المملكة","rg.logEmpty":"لا توجد إجراءات بعد.","rg.log.pubblica":"نشر","rg.log.salva":"حفظ","rg.log.ritira":"سحب","rg.log.elimina":"حذف","rg.log.regno":"عدّل المملكة","rg.log.pausa":"أوقف المملكة مؤقتًا","rg.log.riapre":"أعاد فتح المملكة","rg.log.custodeAdd":"عهد بالمملكة إلى","rg.log.custodeRem":"أزال من المملكة","rg.kindL.fumetto":"قصة مصورة","rg.kindL.avviso":"إعلان","rg.kindL.personaggio":"شخصية","rg.e.solo_custodi":"وحدهم حرّاس المملكة يمكنهم فعل ذلك.","rg.e.solo_admin":"وحده صاحب الموقع يمكنه فعل ذلك.","rg.e.regno":"هذه المملكة غير موجودة.","rg.e.lavoro":"لم يعد موجودًا: ربما أُزيل.","rg.e.titolo":"اكتب عنوانًا.","rg.e.nome":"اكتب اسمًا.","rg.e.senza_pagine":"لنشر قصة مصورة تلزم صفحة واحدة على الأقل.","rg.e.troppe_pagine":"300 صفحة على الأكثر لكل قصة مصورة.","rg.e.troppo_lungo":"أحد النصوص طويل جدًا: اختصره قليلًا.","rg.e.immagine":"إحدى الصور غير مناسبة: اخترها من جديد.","rg.e.pagine":"الصفحات غير مناسبة: اخترها من جديد.","rg.e.capitolo":"يجب أن يكون الفصل رقمًا من 0 إلى 9999.","rg.e.utente":"لا أجد أحدًا بهذا الاسم.","rg.e.admin_custode":"لا يمكن لصاحب الموقع أن يحرس مملكة: هكذا تبقى الأعمال لحرّاسها وحدهم.","rg.e.upload":"لم تُرفع إحدى الصور: تحقق من الاتصال وأعد المحاولة.","rg.e.big":"إحدى الصور كبيرة جدًا (12 ميغابايت على الأكثر).","rg.e.offline":"أنت بلا اتصال: أعد المحاولة بعد قليل.","rg.e.notready":"الممالك ليست جاهزة بعد.","rg.e.login":"سجّل الدخول من جديد لفعل ذلك.","rg.e.generic":"حدث خطأ ما: أعد المحاولة.","map.domRealm":"ادخل المملكة","notif.realmPub":"نشر في المملكة: «{title}»","notif.realmPost":"كتب في لوحة إعلانات المملكة: «{title}»","notif.realmPause":"أوقف المملكة مؤقتًا","notif.realmOpen":"أعاد فتح المملكة","notif.realmKeeper":"عهد إليك بمملكة من البيت الملكي","rg.q":"«{t}»"});
+Object.assign(STR.pnb, {"rg.def.naery":"NaeRy تے Nagi دی بادشاہی","rg.def.edimburgo":"Samantha دی بادشاہی","rg.house":"شاہی گھرانا Morningstar","rg.keepers":"رکھوالے: {names}","rg.noKeepers":"اپنے رکھوالیاں دی اڈیک وچ","rg.edit":"بادشاہی بدلو","rg.back":"نقشے تے واپس","rg.loading":"بادشاہی دے بوہے کھل رہے نیں…","rg.loadErr":"بادشاہی نئیں کھلی۔","rg.retry":"فیر کوشش کرو","rg.notready":"بادشاہیاں چھیتی کھلن گیاں: تھوڑی دیر بعد آؤ۔","rg.offline":"تسیں آف لائن او: نیٹ ورک پرتدیاں ای بادشاہی کھل جاوے گی۔","rg.tab.biblioteca":"کتب خانہ","rg.tab.schedario":"فہرست","rg.tab.bacheca":"اعلان بورڈ","rg.tab.galleria":"گیلری","rg.empty.biblioteca":"کتب خانہ حالے خالی اے: چھیتی بادشاہی دے کامکس آن گے۔","rg.emptyK.biblioteca":"شیلفاں بادشاہی دے پہلے کامک دی اڈیک وچ نیں۔","rg.empty.schedario":"فہرست خالی اے: ایتھے ہر چھپیا کامک ترتیب نال اپنی تھاں لبھدا اے۔","rg.empty.bacheca":"اعلان بورڈ خالی اے: ایتھے بادشاہی دے اعلان آن گے۔","rg.emptyK.bacheca":"اعلان بورڈ بادشاہی دے پہلے اعلان دی اڈیک وچ اے۔","rg.empty.galleria":"گیلری اپنے کرداراں دی اڈیک وچ اے۔","rg.emptyK.galleria":"فریم پہلے کردار دی اڈیک وچ نیں۔","rg.addWork":"کامک چھاپو","rg.addPost":"اعلان لکھو","rg.addChar":"کردار جوڑو","rg.editItem":"بدلو","rg.draft":"کچا خاکہ","rg.pinned":"اُتے ٹنگیا","rg.pages":"{n} صفحے","rg.page1":"1 صفحہ","rg.chapter":"باب {n}","rg.views":"{n} وار پڑھیا گیا","rg.by":"{name} ولوں","rg.read":"پڑھو","rg.col.title":"سرخی","rg.col.series":"لڑی","rg.col.pages":"صفحے","rg.col.date":"چھپائی","rg.col.views":"پڑھائیاں","rg.col.state":"حالت","rg.state.pub":"چھپیا ہویا","rg.state.draft":"کچا خاکہ","rg.w.new":"نواں کامک","rg.w.edit":"کامک بدلو","rg.p.new":"نواں اعلان","rg.p.edit":"اعلان بدلو","rg.c.new":"نواں کردار","rg.c.edit":"کردار بدلو","rg.r.edit":"بادشاہی بدلو","rg.f.title":"سرخی","rg.f.series":"لڑی (مرضی نال)","rg.f.chapter":"باب","rg.f.synopsis":"کہانی دا خلاصہ","rg.f.genres":"قسماں (کامیاں نال وکھ، ودھ توں ودھ 6)","rg.f.mature":"بالغاں لئی مواد (18+)","rg.f.cover":"سرورق","rg.f.pages":"صفحے","rg.f.pagesHelp":"صفحیاں دیاں تصویراں چنو: ناں دی ترتیب نال لگدیاں نیں تے تسیں اوہناں نوں ہلا سکدے او۔","rg.f.addPages":"صفحے جوڑو","rg.f.choose":"تصویر چنو","rg.f.change":"تصویر بدلو","rg.f.remove":"ہٹاؤ","rg.f.up":"پہلاں کرو","rg.f.down":"بعد وچ کرو","rg.f.pageN":"صفحہ {n}","rg.f.body":"لکھت","rg.f.image":"تصویر (مرضی نال)","rg.f.pinned":"اعلان بورڈ دے سب توں اُتے ٹنگیا رکھو","rg.f.name":"ناں","rg.f.epithet":"لقب یا چھوٹا ناں","rg.f.about":"اوہدی کہانی","rg.f.portrait":"تصویر","rg.f.sort":"گیلری وچ تھاں (چھوٹے نمبر پہلاں آندے نیں)","rg.f.realmName":"بادشاہی دا ناں","rg.f.motto":"نعرہ","rg.f.aboutRealm":"ساڈے بارے","rg.f.banner":"جھنڈا (اُتے والی تصویر)","rg.saveDraft":"کچا خاکہ سانبھو","rg.publish":"چھاپو","rg.update":"تازہ کرو","rg.unpublish":"واپس لو (فیر کچا خاکہ)","rg.save":"سانبھو","rg.cancel":"رہن دیو","rg.del":"مٹاؤ","rg.delSure":"ہاں، ہمیشہ لئی مٹاؤ","rg.close":"بند کرو","rg.uploading":"تصویراں چڑھ رہیاں نیں: {n} وچوں {i}…","rg.saving":"سانبھ رہے آں…","rg.saved":"کچا خاکہ سانبھیا گیا","rg.published":"چھپ گیا!","rg.savedRealm":"بادشاہی تازہ ہو گئی","rg.deleted":"مٹ گیا","rg.reader.page":"صفحہ {i} / {n}","rg.reader.end":"مُک گیا","rg.reader.backLib":"کتب خانے تے واپس","rg.mature.h":"بالغاں لئی مواد","rg.mature.p":"ایہ کامک 18+ اے۔ ویکھن لئی اپنی عمر دی تصدیق کرو، جیویں سائٹ تے باقی تھاواں تے۔","rg.mature.btn":"18+ مواد وکھاؤ","rg.pausedK":"بادشاہی رکی ہوئی اے: آن والے اینوں نئیں ویکھدے۔ سائٹ دے مالک نے روکی اے۔","rg.pausedWhy":"وجہ: {note}","rg.pausedWork":"تسیں کم جاری رکھ سکدے او: کم جیویں نیں اوویں ای رہندے نیں۔","rg.pausedH":"بادشاہی حالے بند اے","rg.pausedP":"بوہے چھیتی فیر کھلن گے۔","rg.logK":"بادشاہی دا رجسٹر","rg.logEmpty":"حالے کوئی کم نئیں ہویا۔","rg.log.pubblica":"نے چھاپیا","rg.log.salva":"نے سانبھیا","rg.log.ritira":"نے واپس لیا","rg.log.elimina":"نے مٹایا","rg.log.regno":"نے بادشاہی بدلی","rg.log.pausa":"نے بادشاہی روکی","rg.log.riapre":"نے بادشاہی فیر کھولی","rg.log.custodeAdd":"نے بادشاہی سونپی:","rg.log.custodeRem":"نے بادشاہی توں ہٹایا:","rg.kindL.fumetto":"کامک","rg.kindL.avviso":"اعلان","rg.kindL.personaggio":"کردار","rg.e.solo_custodi":"ایہ صرف بادشاہی دے رکھوالے کر سکدے نیں۔","rg.e.solo_admin":"ایہ صرف سائٹ دا مالک کر سکدا اے۔","rg.e.regno":"ایہ بادشاہی نئیں ہے۔","rg.e.lavoro":"ہن نئیں لبھدا: شاید ہٹا دتا گیا۔","rg.e.titolo":"سرخی لکھو۔","rg.e.nome":"ناں لکھو۔","rg.e.senza_pagine":"کامک چھاپن لئی گھٹ توں گھٹ اک صفحہ چاہیدا اے۔","rg.e.troppe_pagine":"اک کامک وچ ودھ توں ودھ 300 صفحے۔","rg.e.troppo_lungo":"اک لکھت بہت لمی اے: تھوڑی چھوٹی کرو۔","rg.e.immagine":"اک تصویر ٹھیک نئیں: فیر چنو۔","rg.e.pagine":"صفحے ٹھیک نئیں: فیر چنو۔","rg.e.capitolo":"باب 0 توں 9999 تک دا نمبر ہونا چاہیدا اے۔","rg.e.utente":"ایس ناں والا کوئی نئیں لبھا۔","rg.e.admin_custode":"سائٹ دا مالک بادشاہی دا رکھوالا نئیں بن سکدا: انج کم صرف رکھوالیاں دے رہندے نیں۔","rg.e.upload":"اک تصویر نئیں چڑھی: نیٹ ورک ویکھو تے فیر کوشش کرو۔","rg.e.big":"اک تصویر بہت وڈی اے (ودھ توں ودھ 12 MB)۔","rg.e.offline":"تسیں آف لائن او: تھوڑی دیر بعد کوشش کرو۔","rg.e.notready":"بادشاہیاں حالے تیار نئیں۔","rg.e.login":"ایہ کرن لئی فیر لاگ ان کرو۔","rg.e.generic":"کجھ گڑبڑ ہو گئی: فیر کوشش کرو۔","map.domRealm":"بادشاہی وچ وڑو","notif.realmPub":"نے بادشاہی وچ چھاپیا: «{title}»","notif.realmPost":"نے بادشاہی دے اعلان بورڈ تے لکھیا: «{title}»","notif.realmPause":"نے بادشاہی روکی","notif.realmOpen":"نے بادشاہی فیر کھولی","notif.realmKeeper":"نے تہانوں شاہی گھرانے دی اک بادشاہی سونپی","rg.q":"«{t}»"});
 var CHAR_META = {
   Lucifer:{role:{it:"Il Portatore di Luce",en:"The Light-Bearer",es:"El Portador de Luz",fr:"Le Porteur de Lumière",de:"Der Lichtträger"},
     bio:{it:"Sovrano della collana ammiraglia: potere, caduta e desiderio raccontati su grande scala.",
@@ -1776,6 +1791,7 @@ function setLang(lang){
   try { luxV288Relang(); } catch(e){} // v288: il quiz aperto, «Tutti i fumetti»
   try { luxMapRelang(); } catch(e){} // v312: la mappa
   try { luxRpRelang(); } catch(e){} // v314: le Maschere
+  try { luxRealmRelang(); } catch(e){} // v318: i regni
   try { luxRadioRelang(); } catch(e){} // v285: la Radio aperta, la barretta, le righe della Radio in Luxtify
 }
 var titleModalRelang = false; // v227: la scheda si rifà per la lingua, non è una nuova apertura
@@ -6570,6 +6586,7 @@ function setMatureVisible(on){
   var onMap = false;
   try { onMap = luxMapMatureChanged(); } catch(e){} // v312: sulla mappa la nebbia dell'isola si dirada (e si resta lì)
   try { if(luxRpMatureChanged()) onMap = true; } catch(e){} // v314: nelle Maschere si resta lì (si entra nel salone)
+  try { if(luxRealmMatureChanged()) onMap = true; } catch(e){} // v318: nei regni si resta lì (si apre il fumetto)
   if(on && !onMap) scrollToMatureContent();
 }
 
@@ -17510,10 +17527,12 @@ function luxMapDomBanners(bwrap){
 }
 function luxMapDomain(k, from){
   var cat = LUXMAP.assign && LUXMAP.assign.morningstar, n = cat ? luxMapCount(cat.id) : 0;
+  var realm = typeof LUX_REALM_KEYS !== 'undefined' && LUX_REALM_KEYS.indexOf(k) >= 0; // v318
   luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(t('map.dom.' + k)) + '</h3>' +
     '<p class="lm-card-who">' + luxMapEsc(t('map.domrul.' + k)) + '</p><p>' + luxMapEsc(t('map.domNote')) + '</p>' +
-    '<div class="lm-card-acts"><button type="button" class="lm-card-btn' + (cat && n ? '' : ' lm-card-main') + '" data-act="mshouse">' + luxMapEsc(t('map.domHouse')) + '</button>' +
-    (cat && n ? '<button type="button" class="lm-card-btn lm-card-main" data-act="go" data-href="' + luxMapEsc('schedario.html?genere=' + encodeURIComponent(cat.id) + '#library') + '">' + luxMapEsc(t('map.domComics')) + '</button>' : '') +
+    '<div class="lm-card-acts"><button type="button" class="lm-card-btn' + (cat && n || realm ? '' : ' lm-card-main') + '" data-act="mshouse">' + luxMapEsc(t('map.domHouse')) + '</button>' +
+    (cat && n ? '<button type="button" class="lm-card-btn' + (realm ? '' : ' lm-card-main') + '" data-act="go" data-href="' + luxMapEsc('schedario.html?genere=' + encodeURIComponent(cat.id) + '#library') + '">' + luxMapEsc(t('map.domComics')) + '</button>' : '') +
+    (realm ? '<button type="button" class="lm-card-btn lm-card-main lm-card-realm" data-act="go" data-href="regno.html?r=' + luxMapEsc(k) + '">' + luxMapEsc(t('map.domRealm')) + '</button>' : '') + // v318: il regno
     '</div>');
 }
 // porta la vista su un punto del mondo (con l'animazione, se si può)
@@ -17862,6 +17881,749 @@ function luxMapSndBind(sec){
     if(!document.hidden && !S.live && LUXMAP.root && !LUXMAP.asleep && !LUXMAP.leaving) luxMapSndStart(); // (si torna alla scheda: riprende)
   });
   luxMapSndBtn();
+}
+
+// ================= v318: I REGNI DELLA CASA REALE (regno.html) =================
+// Ogni regno è una sezione gestita da chi lo custodisce (le persone «custodi»): la Biblioteca dei fumetti, lo Schedario
+// (gli stessi fumetti in ordine), la Bacheca delle novità e la Galleria dei personaggi. Si parte vuoti, pronti da riempire.
+// Chi possiede il sito sceglie i custodi, vede tutto (anche le bozze e il registro) e può solo mettere in pausa il regno:
+// le funzioni del database (realm_*) non gli permettono di modificare né di cancellare i lavori.
+// Le immagini vanno nello spazio «realm-files», in cartelle per regno e per persona (regno/persona/nome.jpg).
+var LUX_REALM_KEYS = ['naery', 'edimburgo'];
+var LUX_REALM_LOOK = { naery: { a: '#cfa3e6', b: '#251230', c: '#7a3f8f', crest: 'luna' }, edimburgo: { a: '#86c9b3', b: '#0f2629', c: '#2f6f66', crest: 'cardo' } };
+var LUX_REALM_TABS = ['biblioteca', 'schedario', 'bacheca', 'galleria'];
+var LUX_REALM_BUCKET = 'realm-files';
+var LUX_REALM = { root: null, key: '', d: null, tab: 'biblioteca', busy: false, edit: null, reader: null, lastFocus: null, delArm: 0, errT: 0 };
+var LUX_REALM_ICON = {
+  biblioteca: '<path d="M4 5h4v14H4zM9 5h3v14H9zM13.5 6.2l3-.8 3.4 12.6-3 .8z"/><path d="M3 20h18"/>',
+  schedario: '<rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 10h18M3 15h18M10 7h4M10 12.5h4M10 17.5h4"/>',
+  bacheca: '<rect x="3.5" y="4" width="17" height="13" rx="1"/><path d="M8 20l2-3M16 20l-2-3"/><path d="M7 8h6M7 11h9M7 14h5"/><circle cx="17.5" cy="7.5" r="1"/>',
+  galleria: '<rect x="4" y="3.5" width="16" height="17" rx="1"/><rect x="7" y="6.5" width="10" height="11" rx="5"/><path d="M9.5 15c.7-1.6 4.3-1.6 5 0M12 12.5a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2z"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>', pen: '<path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z"/><path d="M14.5 6.5l3 3"/>',
+  x: '<path d="M6 6l12 12M18 6L6 18"/>', up: '<path d="M12 5v14M6 11l6-6 6 6"/>', down: '<path d="M12 19V5M6 13l6 6 6-6"/>',
+  lock: '<rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>', back: '<path d="M15 5l-7 7 7 7"/>',
+  pin: '<path d="M9 4h6l-1 5 3 3H7l3-3z"/><path d="M12 12v8"/>', eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/>'
+};
+// gli stemmi: la luna e la rosa per NaeRy e Nagi, il cardo di Scozia per Samantha (disegni nostri, a linee)
+var LUX_REALM_CREST = {
+  luna: '<path d="M60 112c-28-10-44-30-44-58V22l44-12 44 12v32c0 28-16 48-44 58z"/><path d="M71 38a22 22 0 1 0 0 34 17 17 0 1 1 0-34z"/>' +
+    '<path d="M60 92c0-6 4-10 8-12M60 92c0-6-4-10-8-12M60 92v-8"/><circle cx="60" cy="80" r="4"/><path d="M42 8l6 6 6-8 6 8 6-8 6 8 6-6-2 9H44z"/>',
+  cardo: '<path d="M60 112c-28-10-44-30-44-58V22l44-12 44 12v32c0 28-16 48-44 58z"/><path d="M60 96V62"/><path d="M60 80c-8-2-14-8-16-16M60 76c8-2 14-8 16-16"/>' +
+    '<path d="M49 52c0-10 5-16 11-16s11 6 11 16z"/><path d="M50 36l-4-9M55 34l-2-10M60 33V22M65 34l2-10M70 36l4-9"/><path d="M42 8l6 6 6-8 6 8 6-8 6 8 6-6-2 9H44z"/>'
+};
+
+function luxRealmEsc(s){ return escapeHtml(s == null ? '' : String(s)); }
+function luxRealmIc(k, cls){ return '<svg class="' + (cls || 'rg-ic') + (k === 'back' ? ' rg-ic-back' : '') + '" viewBox="0 0 24 24" aria-hidden="true">' + (LUX_REALM_ICON[k] || '') + '</svg>'; }
+function luxRealmFile(path){
+  if(!path) return '';
+  return SUPABASE_URL + '/storage/v1/object/public/' + LUX_REALM_BUCKET + '/' + String(path).split('/').map(encodeURIComponent).join('/');
+}
+function luxRealmName(d){ return (d && d.name) || t('rg.def.' + (d ? d.key : LUX_REALM.key)); }
+function luxRealmList(names){
+  try { return new Intl.ListFormat(currentLang || 'it', { style: 'long', type: 'conjunction' }).format(names); } catch(e){ return names.join(', '); }
+}
+function luxRealmWho(p){ return p ? (p.name || p.username || '') : ''; }
+function luxRealmRole(){ return (LUX_REALM.d && LUX_REALM.d.role) || ''; }
+function luxRealmSeeAll(){ return luxRealmRole() !== ''; }
+function luxRealmMature(){ try { return typeof matureOnThisVisit === 'function' && matureOnThisVisit(); } catch(e){ return false; } }
+function luxRealmBody(s){ return luxRealmEsc(s).replace(/\n/g, '<br>'); }
+// una funzione del database; gli errori diventano codici (realm:…, offline, notready)
+function luxRealmCall(name, args){
+  var p = (typeof isSignedIn === 'function' && isSignedIn() && typeof refreshSessionIfNeeded === 'function') ? refreshSessionIfNeeded() : Promise.resolve();
+  return p.then(function(){ return luxRpc(name, args || {}); }).then(null, function(e){
+    var m = String((e && e.body && e.body.message) || (e && e.message) || ''), code = 'generic';
+    var mm = /realm:([a-z_]+)/.exec(m);
+    if(mm) code = mm[1];
+    else if(e && (e.status === 404 || (e.body && e.body.code === 'PGRST202'))) code = 'notready';
+    else if(e && (e.status === 401 || e.status === 403)) code = 'login';
+    else if(!e || !e.status) code = 'offline';
+    var err = new Error(code); err.code = code; throw err;
+  });
+}
+function luxRealmErr(code){ var k = 'rg.e.' + code, s = t(k); return s !== k ? s : t('rg.e.generic'); }
+
+// ---------------------------------------------------------------- l'avvio
+function luxRealmInit(){
+  var sec = document.getElementById('realmSection');
+  if(!sec || LUX_REALM.root) return;
+  LUX_REALM.root = sec;
+  document.body.classList.add('lux-realm-page');
+  var k = (/[?&]r=([a-z0-9-]{2,32})/.exec(window.location.search) || [])[1] || '';
+  LUX_REALM.key = LUX_REALM_KEYS.indexOf(k) >= 0 ? k : '';
+  var look = LUX_REALM_LOOK[LUX_REALM.key] || LUX_REALM_LOOK.naery;
+  sec.setAttribute('data-realm', LUX_REALM.key || 'nessuno');
+  sec.style.setProperty('--rg-a', look.a); sec.style.setProperty('--rg-b', look.b); sec.style.setProperty('--rg-c', look.c);
+  sec.innerHTML = '<div class="rg-wrap" id="rgWrap"></div>' +
+    '<div class="rg-dlg" id="rgDlg" hidden role="dialog" aria-modal="true" aria-labelledby="rgDlgH"></div>' +
+    '<div class="rg-reader" id="rgReader" hidden role="dialog" aria-modal="true" aria-labelledby="rgReaderH"></div>';
+  sec.addEventListener('click', luxRealmClick);
+  sec.addEventListener('change', luxRealmChange);
+  sec.addEventListener('submit', luxRealmSubmit);
+  document.addEventListener('keydown', luxRealmKey);
+  window.addEventListener('hashchange', function(){ luxRealmHash(false); });
+  var h = String(window.location.hash || '').slice(1);
+  if(LUX_REALM_TABS.indexOf(h) >= 0) LUX_REALM.tab = h;
+  if(!LUX_REALM.key){ luxRealmMissing(); return; }
+  luxRealmLoad(false);
+}
+function luxRealmWrap(){ return document.getElementById('rgWrap'); }
+function luxRealmMissing(){
+  luxRealmWrap().innerHTML = '<div class="rg-state"><h1 class="rg-h1">' + luxRealmEsc(t('rg.e.regno')) + '</h1>' +
+    '<a class="rg-btn" href="mappa.html">' + luxRealmIc('back') + luxRealmEsc(t('rg.back')) + '</a></div>';
+}
+function luxRealmLoad(quiet){
+  if(!quiet) luxRealmWrap().innerHTML = '<div class="rg-state rg-loading" role="status">' + luxRealmCrest() + '<p>' + luxRealmEsc(t('rg.loading')) + '</p></div>';
+  return luxRealmCall('realm_get', { p_key: LUX_REALM.key }).then(function(d){
+    LUX_REALM.d = d;
+    try { document.title = 'LUX COMICS — ' + luxRealmName(d); } catch(e){}
+    luxRealmRender();
+    luxRealmHash(true);
+    return d;
+  }, function(e){
+    if(quiet && LUX_REALM.d){ luxToast(luxRealmErr(e.code)); return null; }
+    var msg = e.code === 'notready' ? t('rg.notready') : (e.code === 'offline' ? t('rg.offline') : t('rg.loadErr'));
+    luxRealmWrap().innerHTML = '<div class="rg-state" role="alert">' + luxRealmCrest() + '<p>' + luxRealmEsc(msg) + '</p>' +
+      '<div class="rg-row"><button type="button" class="rg-btn rg-btn-main" data-rg="reload">' + luxRealmEsc(t('rg.retry')) + '</button>' +
+      '<a class="rg-btn" href="mappa.html#dom-' + luxRealmEsc(LUX_REALM.key) + '">' + luxRealmIc('back') + luxRealmEsc(t('rg.back')) + '</a></div></div>';
+    return null;
+  });
+}
+function luxRealmCrest(cls){
+  var look = LUX_REALM_LOOK[LUX_REALM.key] || LUX_REALM_LOOK.naery;
+  return '<svg class="' + (cls || 'rg-crest') + '" viewBox="0 0 120 120" aria-hidden="true">' + LUX_REALM_CREST[look.crest] + '</svg>';
+}
+
+// ---------------------------------------------------------------- la pagina
+function luxRealmRender(){
+  var d = LUX_REALM.d, role = d.role, w = luxRealmWrap();
+  LUX_REALM.root.setAttribute('data-role', role || 'ospite');
+  if(d.paused && !role){ luxRealmPausedView(); return; }
+  var html = luxRealmHero(d);
+  if(role === 'admin') html += luxRealmCtlHtml(d);
+  if(d.paused && role === 'custode') html += '<div class="rg-pausebar" role="status">' + luxRealmIc('lock') + '<div><b>' + luxRealmEsc(t('rg.pausedK')) + '</b>' +
+    (d.pause_note ? '<p>' + luxRealmEsc(t('rg.pausedWhy').replace('{note}', d.pause_note)) + '</p>' : '') + '<p>' + luxRealmEsc(t('rg.pausedWork')) + '</p></div></div>';
+  html += luxRealmTabsHtml(d) + '<div class="rg-panel" id="rgPanel" role="tabpanel" aria-labelledby="rgTab-' + LUX_REALM.tab + '">' + luxRealmPanel(LUX_REALM.tab) + '</div>';
+  if(role === 'custode') html += luxRealmLogHtml(d, t('rg.logK'));
+  html += '<p class="rg-foot"><a class="rg-link" href="mappa.html#dom-' + luxRealmEsc(d.key) + '">' + luxRealmIc('back') + luxRealmEsc(t('rg.back')) + '</a></p>';
+  w.innerHTML = html;
+}
+function luxRealmHero(d){
+  var role = d.role, ks = (d.keepers || []).filter(Boolean);
+  var who = ks.length ? luxRealmList(ks.map(function(k){ return '\u0001' + k.id + '\u0002' + luxRealmWho(k) + '\u0003'; })) : '';
+  // (i nomi diventano collegamenti al profilo dopo l'unione, così l'ordine delle parole resta quello della lingua)
+  who = luxRealmEsc(who).replace(/\u0001([0-9a-f-]{36})\u0002([^\u0003]*)\u0003/g, function(_, id, nm){ return '<a href="profile.html?user=' + id + '">' + nm + '</a>'; });
+  var keepTxt = ks.length ? luxRealmEsc(t('rg.keepers')).replace('{names}', who) : luxRealmEsc(t('rg.noKeepers'));
+  var cover = d.cover ? ' style="--rg-cover:url(\'' + luxRealmFile(d.cover).replace(/'/g, '%27') + '\')"' : '';
+  return '<header class="rg-hero' + (d.cover ? ' rg-hero-img' : '') + '"' + cover + '><div class="rg-hero-in">' + luxRealmCrest() +
+    '<p class="rg-house">' + luxRealmEsc(t('rg.house')) + '</p>' +
+    '<h1 class="rg-h1">' + luxRealmEsc(luxRealmName(d)) + '</h1>' +
+    (d.motto ? '<p class="rg-motto">' + luxRealmEsc(d.motto) + '</p>' : '') +
+    (d.about ? '<p class="rg-about">' + luxRealmBody(d.about) + '</p>' : '') +
+    '<p class="rg-keepers">' + keepTxt + '</p>' +
+    (role === 'custode' ? '<div class="rg-row"><button type="button" class="rg-btn" data-rg="editrealm">' + luxRealmIc('pen') + luxRealmEsc(t('rg.edit')) + '</button></div>' : '') +
+    '</div></header>';
+}
+function luxRealmTabsHtml(d){
+  var n = { biblioteca: d.works.length, schedario: d.works.length, bacheca: d.posts.length, galleria: d.chars.length };
+  return '<nav class="rg-tabs" role="tablist" aria-label="' + luxRealmEsc(luxRealmName(d)) + '">' + LUX_REALM_TABS.map(function(k){
+    var on = k === LUX_REALM.tab;
+    return '<a class="rg-tab' + (on ? ' on' : '') + '" role="tab" id="rgTab-' + k + '" href="#' + k + '" aria-selected="' + on + '" aria-controls="rgPanel">' +
+      luxRealmIc(k) + '<span>' + luxRealmEsc(t('rg.tab.' + k)) + '</span>' + (n[k] ? '<span class="rg-n">' + n[k] + '</span>' : '') + '</a>';
+  }).join('') + '</nav>';
+}
+function luxRealmPanel(k){
+  var d = LUX_REALM.d, keeper = d.role === 'custode', html = '';
+  var add = { biblioteca: ['addwork', 'rg.addWork'], bacheca: ['addpost', 'rg.addPost'], galleria: ['addchar', 'rg.addChar'] }[k];
+  if(keeper && add) html += '<div class="rg-tools"><button type="button" class="rg-btn rg-btn-main" data-rg="' + add[0] + '">' + luxRealmIc('plus') + luxRealmEsc(t(add[1])) + '</button></div>';
+  if(k === 'biblioteca') html += d.works.length ? '<div class="rg-grid">' + d.works.map(luxRealmWorkCard).join('') + '</div>' : luxRealmEmpty(k);
+  if(k === 'schedario') html += d.works.length ? luxRealmIndex() : luxRealmEmpty(k);
+  if(k === 'bacheca') html += d.posts.length ? '<div class="rg-posts">' + d.posts.map(luxRealmPost).join('') + '</div>' : luxRealmEmpty(k);
+  if(k === 'galleria') html += d.chars.length ? '<div class="rg-frames">' + d.chars.map(luxRealmCharCard).join('') + '</div>' : luxRealmEmpty(k);
+  return html;
+}
+// vuote ma pronte: gli scaffali, il cassetto, la bacheca e le cornici che aspettano
+function luxRealmEmpty(k){
+  var keeper = LUX_REALM.d.role === 'custode', key = (keeper && t('rg.emptyK.' + k) !== 'rg.emptyK.' + k) ? 'rg.emptyK.' + k : 'rg.empty.' + k;
+  var art = {
+    biblioteca: '<svg class="rg-empty-art" viewBox="0 0 240 120" aria-hidden="true"><path d="M10 104h220M14 110h212"/>' +
+      [0, 1, 2, 3, 4, 5].map(function(i){ var x = 28 + i * 33, h = 70 + (i % 3) * 8; return '<rect x="' + x + '" y="' + (104 - h) + '" width="24" height="' + h + '" rx="2" class="rg-ghost"/>'; }).join('') + '</svg>',
+    schedario: '<svg class="rg-empty-art" viewBox="0 0 240 120" aria-hidden="true"><rect x="50" y="34" width="140" height="70" rx="4"/><path d="M50 58h140"/><rect x="104" y="42" width="32" height="9" rx="2"/>' +
+      '<path d="M70 24h100l-6 10H76z" class="rg-ghost"/><circle cx="120" cy="82" r="5"/></svg>',
+    bacheca: '<svg class="rg-empty-art" viewBox="0 0 240 120" aria-hidden="true"><rect x="40" y="12" width="160" height="92" rx="4"/><rect x="92" y="28" width="56" height="60" rx="2" class="rg-ghost"/>' +
+      '<circle cx="120" cy="30" r="4"/><path d="M78 104l-8 12M162 104l8 12"/></svg>',
+    galleria: '<svg class="rg-empty-art" viewBox="0 0 240 120" aria-hidden="true">' + [0, 1, 2].map(function(i){ var x = 34 + i * 62;
+      return '<rect x="' + x + '" y="16" width="48" height="64" rx="3"/><rect x="' + (x + 7) + '" y="23" width="34" height="50" rx="17" class="rg-ghost"/>'; }).join('') +
+      '<path d="M20 100h200"/></svg>'
+  }[k];
+  return '<div class="rg-empty">' + art + '<p>' + luxRealmEsc(t(key)) + '</p></div>';
+}
+function luxRealmDraft(x){ return x.status === 'bozza' ? '<span class="rg-draft">' + luxRealmEsc(t('rg.draft')) + '</span>' : ''; }
+function luxRealmPagesTxt(n){ return n === 1 ? t('rg.page1') : t('rg.pages').replace('{n}', n); }
+function luxRealmWorkCard(w){
+  var veil = w.mature && !luxRealmMature();
+  var cover = w.cover ? '<img src="' + luxRealmEsc(luxRealmFile(w.cover)) + '" alt="" loading="lazy" decoding="async">' : '<span class="rg-init">' + luxRealmEsc(String(w.title || '?').charAt(0)) + '</span>';
+  var meta = [];
+  if(w.series) meta.push(luxRealmEsc(w.series) + (w.chapter != null ? ' · ' + luxRealmEsc(t('rg.chapter').replace('{n}', w.chapter)) : ''));
+  else if(w.chapter != null) meta.push(luxRealmEsc(t('rg.chapter').replace('{n}', w.chapter)));
+  meta.push(luxRealmEsc(luxRealmPagesTxt(w.n)));
+  return '<article class="rg-card' + (w.status === 'bozza' ? ' rg-is-draft' : '') + '" id="w-' + w.id + '">' +
+    '<a class="rg-card-cover' + (veil ? ' rg-veil' : '') + '" href="#w-' + w.id + '" aria-label="' + luxRealmEsc(t('rg.read') + ': ' + w.title) + '">' + cover +
+    (w.mature ? '<span class="mature">18+</span>' : '') + luxRealmDraft(w) + '</a>' +
+    '<div class="rg-card-plaque"><h3>' + luxRealmEsc(w.title) + '</h3><p>' + meta.join(' · ') + '</p>' +
+    (w.genres && w.genres.length ? '<p class="rg-genres">' + w.genres.map(function(g){ return '<span class="genre-tag">' + luxRealmEsc(g) + '</span>'; }).join('') + '</p>' : '') +
+    (luxRealmSeeAll() ? '<p class="rg-small">' + luxRealmIc('eye', 'rg-ic rg-ic-s') + luxRealmEsc(t('rg.views').replace('{n}', w.views || 0)) + '</p>' : '') + '</div>' +
+    (LUX_REALM.d.role === 'custode' ? '<button type="button" class="rg-mini" data-rg="editwork" data-id="' + w.id + '" aria-label="' + luxRealmEsc(t('rg.editItem') + ': ' + w.title) + '">' + luxRealmIc('pen') + '</button>' : '') +
+    '</article>';
+}
+function luxRealmIndex(){
+  var d = LUX_REALM.d, all = luxRealmSeeAll();
+  var rows = d.works.slice().sort(function(a, b){
+    var sa = (a.series || a.title || ''), sb = (b.series || b.title || ''), c = sa.localeCompare(sb, currentLang || 'it', { sensitivity: 'base', numeric: true });
+    if(c) return c;
+    var ca = a.chapter == null ? 1e9 : a.chapter, cb = b.chapter == null ? 1e9 : b.chapter;
+    if(ca !== cb) return ca - cb;
+    return String(a.published_at || a.updated_at || '').localeCompare(String(b.published_at || b.updated_at || ''));
+  });
+  return '<div class="rg-table-wrap"><table class="rg-table"><thead><tr><th scope="col">' + luxRealmEsc(t('rg.col.title')) + '</th><th scope="col">' + luxRealmEsc(t('rg.col.series')) +
+    '</th><th scope="col" class="rg-num">' + luxRealmEsc(t('rg.col.pages')) + '</th><th scope="col">' + luxRealmEsc(t('rg.col.date')) + '</th>' +
+    (all ? '<th scope="col" class="rg-num">' + luxRealmEsc(t('rg.col.views')) + '</th><th scope="col">' + luxRealmEsc(t('rg.col.state')) + '</th>' : '') + '</tr></thead><tbody>' +
+    rows.map(function(w){
+      return '<tr><th scope="row"><a href="#w-' + w.id + '">' + luxRealmEsc(w.title) + '</a>' + (w.mature ? ' <span class="rg-18">18+</span>' : '') + '</th>' +
+        '<td>' + luxRealmEsc(w.series || '—') + (w.chapter != null ? ' · ' + luxRealmEsc(t('rg.chapter').replace('{n}', w.chapter)) : '') + '</td>' +
+        '<td class="rg-num">' + (w.n || 0) + '</td><td>' + (w.published_at ? luxRealmEsc(luxNiceDate(w.published_at)) : '—') + '</td>' +
+        (all ? '<td class="rg-num">' + (w.views || 0) + '</td><td>' + luxRealmEsc(t(w.status === 'bozza' ? 'rg.state.draft' : 'rg.state.pub')) + '</td>' : '') + '</tr>';
+    }).join('') + '</tbody></table></div>';
+}
+function luxRealmPost(p){
+  return '<article class="rg-post' + (p.pinned ? ' rg-pinned' : '') + (p.status === 'bozza' ? ' rg-is-draft' : '') + '" id="p-' + p.id + '">' +
+    (p.image ? '<img class="rg-post-img" src="' + luxRealmEsc(luxRealmFile(p.image)) + '" alt="" loading="lazy" decoding="async">' : '') +
+    '<div class="rg-post-tx"><p class="rg-small">' + (p.pinned ? luxRealmIc('pin', 'rg-ic rg-ic-s') + luxRealmEsc(t('rg.pinned')) + ' · ' : '') +
+    luxRealmEsc(p.published_at ? luxNiceDate(p.published_at) : luxNiceDate(p.updated_at)) + (p.by ? ' · ' + luxRealmEsc(t('rg.by').replace('{name}', luxRealmWho(p.by))) : '') + luxRealmDraft(p) + '</p>' +
+    '<h3>' + luxRealmEsc(p.title) + '</h3>' + (p.body ? '<p>' + luxRealmBody(p.body) + '</p>' : '') + '</div>' +
+    (LUX_REALM.d.role === 'custode' ? '<button type="button" class="rg-mini" data-rg="editpost" data-id="' + p.id + '" aria-label="' + luxRealmEsc(t('rg.editItem') + ': ' + p.title) + '">' + luxRealmIc('pen') + '</button>' : '') +
+    '</article>';
+}
+function luxRealmCharCard(c){
+  return '<article class="rg-frame' + (c.status === 'bozza' ? ' rg-is-draft' : '') + '" id="c-' + c.id + '">' +
+    '<button type="button" class="rg-frame-pic" data-rg="showchar" data-id="' + c.id + '" aria-label="' + luxRealmEsc(c.name) + '">' +
+    (c.image ? '<img src="' + luxRealmEsc(luxRealmFile(c.image)) + '" alt="" loading="lazy" decoding="async">' : '<span class="rg-init">' + luxRealmEsc(String(c.name || '?').charAt(0)) + '</span>') + luxRealmDraft(c) + '</button>' +
+    '<h3>' + luxRealmEsc(c.name) + '</h3>' + (c.epithet ? '<p class="rg-small">' + luxRealmEsc(c.epithet) + '</p>' : '') +
+    (LUX_REALM.d.role === 'custode' ? '<button type="button" class="rg-mini" data-rg="editchar" data-id="' + c.id + '" aria-label="' + luxRealmEsc(t('rg.editItem') + ': ' + c.name) + '">' + luxRealmIc('pen') + '</button>' : '') +
+    '</article>';
+}
+function luxRealmPausedView(){
+  luxRealmWrap().innerHTML = '<div class="rg-state rg-closed">' + luxRealmCrest() + '<h1 class="rg-h1">' + luxRealmEsc(luxRealmName(LUX_REALM.d)) + '</h1>' +
+    '<p class="rg-big">' + luxRealmIc('lock') + luxRealmEsc(t('rg.pausedH')) + '</p><p>' + luxRealmEsc(t('rg.pausedP')) + '</p>' +
+    '<a class="rg-btn" href="mappa.html#dom-' + luxRealmEsc(LUX_REALM.key) + '">' + luxRealmIc('back') + luxRealmEsc(t('rg.back')) + '</a></div>';
+}
+
+// ---------------------------------------------------------------- il registro e il controllo di chi possiede il sito
+function luxRealmLogHtml(d, title){
+  var L = d.log || [];
+  var row = function(l){
+    var act = l.action === 'custode+' ? 'custodeAdd' : (l.action === 'custode-' ? 'custodeRem' : l.action);
+    var kind = l.kind && l.kind !== 'regno' ? '<span class="rg-chip">' + luxRealmEsc(t('rg.kindL.' + l.kind)) + '</span> ' : '';
+    return '<li><time datetime="' + luxRealmEsc(l.at) + '">' + luxRealmEsc(luxRealmWhen(l.at)) + '</time> <b>' + luxRealmEsc(luxRealmWho(l.who) || '—') + '</b> ' +
+      luxRealmEsc(t('rg.log.' + act)) + ' ' + kind + (!l.title ? '' : (act === 'custodeAdd' || act === 'custodeRem') ? '@' + luxRealmEsc(l.title) :
+        (act === 'pausa' ? '· ' + luxRealmEsc(t('rg.pausedWhy').replace('{note}', l.title)) : luxRealmEsc(t('rg.q').replace('{t}', l.title)))) + '</li>';
+  };
+  return '<details class="rg-log"><summary>' + luxRealmEsc(title) + ' <span class="rg-n">' + L.length + '</span></summary>' +
+    (L.length ? '<ol>' + L.map(row).join('') + '</ol>' : '<p class="rg-small">' + luxRealmEsc(t('rg.logEmpty')) + '</p>') + '</details>';
+}
+function luxRealmWhen(s){
+  var d = new Date(s);
+  if(isNaN(d.getTime())) return '';
+  try { return d.toLocaleString(currentLang || 'it', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); } catch(e){ return d.toISOString().slice(0, 16).replace('T', ' '); }
+}
+function luxRealmCtlHtml(d){
+  var ks = (d.keepers || []).filter(Boolean);
+  return '<section class="rg-ctl" aria-labelledby="rgCtlH"><h2 id="rgCtlH">' + luxRealmEsc(t('rg.ctl.h')) + '</h2>' +
+    '<p class="rg-small">' + luxRealmEsc(t('rg.ctl.note')) + '</p>' +
+    '<div class="rg-ctl-grid"><div><h3>' + luxRealmEsc(t('rg.ctl.state')) + '</h3>' +
+    (d.paused ? '<p class="rg-state-off">' + luxRealmIc('lock', 'rg-ic rg-ic-s') + luxRealmEsc(t('rg.ctl.paused').replace('{date}', luxRealmWhen(d.paused_at))) + '</p>' +
+        (d.pause_note ? '<p class="rg-small">' + luxRealmEsc(t('rg.pausedWhy').replace('{note}', d.pause_note)) + '</p>' : '') +
+        '<button type="button" class="rg-btn rg-btn-main" data-rg="unpause">' + luxRealmEsc(t('rg.ctl.unpause')) + '</button>'
+      : '<p class="rg-state-on">' + luxRealmEsc(t('rg.ctl.open')) + '</p><button type="button" class="rg-btn rg-btn-warn" data-rg="pause">' + luxRealmIc('lock') + luxRealmEsc(t('rg.ctl.pause')) + '</button>') +
+    '</div><div><h3>' + luxRealmEsc(t('rg.ctl.keepers')) + '</h3>' +
+    (ks.length ? '<ul class="rg-keep">' + ks.map(function(k){
+        return '<li><a href="profile.html?user=' + k.id + '">' + luxRealmEsc(luxRealmWho(k)) + '</a>' + (k.username ? ' <span class="rg-small">@' + luxRealmEsc(k.username) + '</span>' : '') +
+          ' <button type="button" class="rg-btn rg-btn-s" data-rg="rmkeeper" data-id="' + k.id + '" data-name="' + luxRealmEsc(luxRealmWho(k)) + '">' + luxRealmEsc(t('rg.ctl.removeKeeper')) + '</button></li>';
+      }).join('') + '</ul>' : '<p class="rg-small">' + luxRealmEsc(t('rg.ctl.noKeepers')) + '</p>') +
+    '<form class="rg-inline" data-rgf="addkeeper"><label class="rg-sr" for="rgKeeperIn">' + luxRealmEsc(t('rg.ctl.username')) + '</label>' +
+    '<input id="rgKeeperIn" name="u" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40" placeholder="' + luxRealmEsc(t('rg.ctl.username')) + '">' +
+    '<button type="submit" class="rg-btn">' + luxRealmIc('plus') + luxRealmEsc(t('rg.ctl.addKeeper')) + '</button></form><p class="rg-err" id="rgKeeperErr" hidden></p></div></div>' +
+    luxRealmLogHtml(d, t('rg.ctl.log')) + '</section>';
+}
+
+// ---------------------------------------------------------------- i passi fra le sezioni e il lettore (con l'indirizzo, così «indietro» funziona)
+function luxRealmHash(first){
+  var h = String(window.location.hash || '').slice(1), m;
+  if(!LUX_REALM.d) return;
+  if((m = /^w-([0-9a-f-]{36})$/.exec(h))){ LUX_REALM.tab = 'biblioteca'; luxRealmOpenWork(m[1]); return; }
+  if(LUX_REALM.reader) luxRealmCloseReader(true);
+  var tab = LUX_REALM_TABS.indexOf(h) >= 0 ? h : ((m = /^([pc])-[0-9a-f-]{36}$/.exec(h)) ? (m[1] === 'p' ? 'bacheca' : 'galleria') : '');
+  if(tab && tab !== LUX_REALM.tab){ LUX_REALM.tab = tab; luxRealmRender(); }
+  if(m && h.length > 2){ var el = document.getElementById(h); if(el) try { el.scrollIntoView({ block: 'center' }); el.classList.add('rg-flash'); setTimeout(function(){ el.classList.remove('rg-flash'); }, 1800); } catch(e){} }
+  else if(tab && !first){ var tb = document.getElementById('rgTab-' + tab); if(tb) try { tb.focus({ preventScroll: true }); } catch(e){} }
+}
+function luxRealmFind(list, id){ for(var i = 0; i < list.length; i++) if(list[i].id === id) return list[i]; return null; }
+function luxRealmOpenWork(id){
+  var w = luxRealmFind(LUX_REALM.d.works, id), box = document.getElementById('rgReader');
+  if(!w){ luxToast(luxRealmErr('lavoro')); return; }
+  LUX_REALM.lastFocus = LUX_REALM.lastFocus || document.activeElement;
+  LUX_REALM.reader = { id: id, w: w };
+  box.hidden = false;
+  document.documentElement.classList.add('rg-noscroll');
+  var head = '<div class="rg-reader-top"><button type="button" class="rg-mini rg-mini-light" data-rg="closereader" aria-label="' + luxRealmEsc(t('rg.close')) + '">' + luxRealmIc('x') + '</button>' +
+    '<h2 id="rgReaderH">' + luxRealmEsc(w.title) + '</h2><span class="rg-reader-n" id="rgReaderN" aria-live="polite"></span></div>';
+  if(w.mature && !luxRealmMature()){
+    box.innerHTML = head + '<div class="rg-reader-gate">' + luxRealmIc('lock', 'rg-ic rg-ic-l') + '<h3>' + luxRealmEsc(t('rg.mature.h')) + '</h3><p>' + luxRealmEsc(t('rg.mature.p')) + '</p>' +
+      '<button type="button" class="rg-btn rg-btn-main" data-rg="unlock">' + luxRealmEsc(t('rg.mature.btn')) + '</button></div>';
+    luxRealmFocus(box);
+    return;
+  }
+  box.innerHTML = head + '<div class="rg-reader-pages" id="rgReaderPages"><p class="rg-small rg-center">' + luxRealmEsc(t('rg.loading')) + '</p></div>';
+  luxRealmFocus(box);
+  luxRealmCall('realm_work', { p_key: LUX_REALM.key, p_id: id }).then(function(full){
+    if(!LUX_REALM.reader || LUX_REALM.reader.id !== id) return;
+    var pages = full.pages || [], el = document.getElementById('rgReaderPages');
+    if(!el) return;
+    w.views = full.views;
+    el.innerHTML = (full.synopsis ? '<p class="rg-reader-syn">' + luxRealmBody(full.synopsis) + '</p>' : '') +
+      pages.map(function(p, i){ return '<figure class="rg-page"><img src="' + luxRealmEsc(luxRealmFile(p)) + '" alt="' + luxRealmEsc(t('rg.reader.page').replace('{i}', i + 1).replace('{n}', pages.length)) + '"' + (i > 1 ? ' loading="lazy"' : '') + ' decoding="async" data-i="' + (i + 1) + '"></figure>'; }).join('') +
+      '<div class="rg-reader-end"><p>' + luxRealmEsc(t('rg.reader.end')) + '</p><button type="button" class="rg-btn" data-rg="closereader">' + luxRealmIc('back') + luxRealmEsc(t('rg.reader.backLib')) + '</button></div>';
+    LUX_REALM.reader.n = pages.length;
+    luxRealmReaderCount();
+    el.addEventListener('scroll', luxRealmReaderCount, { passive: true });
+    Array.prototype.forEach.call(el.querySelectorAll('img[data-i]'), function(im){ im.addEventListener('load', luxRealmReaderCount); });
+  }, function(e){
+    var el = document.getElementById('rgReaderPages');
+    if(el) el.innerHTML = '<p class="rg-err rg-center">' + luxRealmEsc(luxRealmErr(e.code)) + '</p>';
+  });
+}
+function luxRealmReaderCount(){
+  var R = LUX_REALM.reader, el = document.getElementById('rgReaderPages'), out = document.getElementById('rgReaderN');
+  if(!R || !el || !out || !R.n) return;
+  var imgs = el.querySelectorAll('img[data-i]'), mid = el.getBoundingClientRect().top + el.clientHeight / 2, cur = 1;
+  for(var i = 0; i < imgs.length; i++){ if(imgs[i].getBoundingClientRect().top <= mid) cur = i + 1; else break; }
+  var txt = t('rg.reader.page').replace('{i}', cur).replace('{n}', R.n);
+  if(out.textContent !== txt) out.textContent = txt;
+}
+function luxRealmCloseReader(fromHash){
+  var box = document.getElementById('rgReader');
+  LUX_REALM.reader = null;
+  if(box){ box.hidden = true; box.innerHTML = ''; }
+  document.documentElement.classList.remove('rg-noscroll');
+  if(!fromHash && /^#w-/.test(window.location.hash || '')){
+    try { history.replaceState(null, '', window.location.pathname + window.location.search + '#biblioteca'); } catch(e){}
+    if(LUX_REALM.tab !== 'biblioteca'){ LUX_REALM.tab = 'biblioteca'; luxRealmRender(); }
+  }
+  var f = LUX_REALM.lastFocus; LUX_REALM.lastFocus = null;
+  if(f && f.focus && document.body.contains(f)) try { f.focus({ preventScroll: true }); } catch(e){}
+}
+function luxRealmFocus(box){ var b = box.querySelector('button, a, input, textarea'); if(b) try { b.focus({ preventScroll: true }); } catch(e){} }
+// il 18+ si accende (con la conferma dell'età di sempre): si resta qui
+function luxRealmMatureChanged(){
+  if(!LUX_REALM.root || !LUX_REALM.d) return false;
+  var R = LUX_REALM.reader;
+  luxRealmRender();
+  if(R && luxRealmMature()){ LUX_REALM.reader = null; luxRealmOpenWork(R.id); }
+  return true;
+}
+
+// ---------------------------------------------------------------- le finestre di lavoro (fumetto, avviso, personaggio, regno, pausa)
+function luxRealmDialog(title, body){
+  var dlg = document.getElementById('rgDlg');
+  LUX_REALM.lastFocus = LUX_REALM.lastFocus || document.activeElement;
+  dlg.innerHTML = '<div class="rg-dlg-box"><div class="rg-dlg-top"><h2 id="rgDlgH">' + luxRealmEsc(title) + '</h2>' +
+    '<button type="button" class="rg-mini" data-rg="dlgclose" aria-label="' + luxRealmEsc(t('rg.close')) + '">' + luxRealmIc('x') + '</button></div>' + body + '</div>';
+  dlg.hidden = false;
+  document.documentElement.classList.add('rg-noscroll');
+  var f = dlg.querySelector('input:not([type=file]):not([type=checkbox]), textarea, button.rg-btn-main');
+  if(f) try { f.focus({ preventScroll: true }); } catch(e){}
+}
+function luxRealmDialogClose(){
+  var dlg = document.getElementById('rgDlg');
+  if(!dlg || dlg.hidden) return;
+  if(LUX_REALM.busy) return;
+  dlg.hidden = true; dlg.innerHTML = '';
+  if(LUX_REALM.edit) (LUX_REALM.edit.urls || []).forEach(function(u){ try { URL.revokeObjectURL(u); } catch(e){} });
+  LUX_REALM.edit = null;
+  document.documentElement.classList.remove('rg-noscroll');
+  var f = LUX_REALM.lastFocus; LUX_REALM.lastFocus = null;
+  if(f && f.focus && document.body.contains(f)) try { f.focus({ preventScroll: true }); } catch(e){}
+}
+function luxRealmField(id, label, input, help){
+  return '<div class="rg-field"><label for="' + id + '">' + luxRealmEsc(label) + '</label>' + input + (help ? '<p class="rg-small">' + luxRealmEsc(help) + '</p>' : '') + '</div>';
+}
+function luxRealmImgPick(slot, label, path){
+  var E = LUX_REALM.edit, url = path ? luxRealmFile(path) : '';
+  E.img[slot] = { path: path || null, file: null, url: url };
+  return '<div class="rg-field rg-pick" data-slot="' + slot + '"><span class="rg-label">' + luxRealmEsc(label) + '</span>' +
+    '<div class="rg-pick-row"><div class="rg-pick-prev" id="rgPrev-' + slot + '">' + (url ? '<img src="' + luxRealmEsc(url) + '" alt="">' : luxRealmIc('plus')) + '</div>' +
+    '<div class="rg-row"><label class="rg-btn rg-file">' + luxRealmEsc(t(url ? 'rg.f.change' : 'rg.f.choose')) +
+    '<input type="file" accept="image/jpeg,image/png,image/webp,image/gif" data-rgimg="' + slot + '"></label>' +
+    '<button type="button" class="rg-btn rg-btn-s" data-rg="clearimg" data-slot="' + slot + '"' + (url ? '' : ' hidden') + '>' + luxRealmEsc(t('rg.f.remove')) + '</button></div></div></div>';
+}
+function luxRealmActs(kind, item, canPublish){
+  var pub = item && item.status === 'pubblicato';
+  return '<p class="rg-err" id="rgDlgErr" role="alert" hidden></p><p class="rg-small" id="rgDlgBusy" role="status" aria-live="polite"></p>' +
+    '<div class="rg-dlg-acts">' +
+    (item ? '<button type="button" class="rg-btn rg-btn-s rg-btn-del" data-rg="delitem" data-kind="' + kind + '">' + luxRealmEsc(t('rg.del')) + '</button>' : '') +
+    '<span class="rg-grow"></span>' +
+    (canPublish ? '<button type="submit" class="rg-btn" data-mode="draft">' + luxRealmEsc(t(pub ? 'rg.unpublish' : 'rg.saveDraft')) + '</button>' +
+      '<button type="submit" class="rg-btn rg-btn-main" data-mode="publish">' + luxRealmEsc(t(pub ? 'rg.update' : 'rg.publish')) + '</button>'
+      : '<button type="submit" class="rg-btn rg-btn-main" data-mode="save">' + luxRealmEsc(t('rg.save')) + '</button>') + '</div>';
+}
+function luxRealmEditWork(id){
+  var w = id ? luxRealmFind(LUX_REALM.d.works, id) : null;
+  LUX_REALM.edit = { kind: 'work', id: id || null, img: {}, pages: [], urls: [], old: [], item: w };
+  var go = function(full){
+    var E = LUX_REALM.edit;
+    E.pages = (full && full.pages || []).map(function(p){ return { path: p, file: null, url: luxRealmFile(p) }; });
+    E.old = (full && full.pages || []).slice();
+    if(full && full.cover) E.old.push(full.cover);
+    var v = full || {};
+    luxRealmDialog(t(id ? 'rg.w.edit' : 'rg.w.new'), '<form class="rg-form" data-rgf="work" novalidate>' +
+      luxRealmField('rgFTitle', t('rg.f.title'), '<input id="rgFTitle" name="title" maxlength="120" required value="' + luxRealmEsc(v.title || '') + '">') +
+      '<div class="rg-two">' + luxRealmField('rgFSeries', t('rg.f.series'), '<input id="rgFSeries" name="series" maxlength="80" value="' + luxRealmEsc(v.series || '') + '">') +
+      luxRealmField('rgFChapter', t('rg.f.chapter'), '<input id="rgFChapter" name="chapter" type="number" inputmode="numeric" min="0" max="9999" step="1" value="' + (v.chapter != null ? v.chapter : '') + '">') + '</div>' +
+      luxRealmField('rgFSyn', t('rg.f.synopsis'), '<textarea id="rgFSyn" name="synopsis" rows="4" maxlength="4000">' + luxRealmEsc(v.synopsis || '') + '</textarea>') +
+      luxRealmField('rgFGenres', t('rg.f.genres'), '<input id="rgFGenres" name="genres" maxlength="200" value="' + luxRealmEsc((v.genres || []).join(', ')) + '">') +
+      '<label class="rg-check"><input type="checkbox" name="mature"' + (v.mature ? ' checked' : '') + '> ' + luxRealmEsc(t('rg.f.mature')) + '</label>' +
+      luxRealmImgPick('cover', t('rg.f.cover'), v.cover) +
+      '<div class="rg-field"><span class="rg-label">' + luxRealmEsc(t('rg.f.pages')) + '</span><p class="rg-small">' + luxRealmEsc(t('rg.f.pagesHelp')) + '</p>' +
+      '<ol class="rg-pages" id="rgPagesList"></ol><label class="rg-btn rg-file">' + luxRealmIc('plus') + luxRealmEsc(t('rg.f.addPages')) +
+      '<input type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple data-rgpages="1"></label></div>' +
+      luxRealmActs('work', w, true) + '</form>');
+    luxRealmPagesDraw();
+  };
+  if(!id){ go(null); return; }
+  luxRealmCall('realm_work', { p_key: LUX_REALM.key, p_id: id }).then(go, function(e){ LUX_REALM.edit = null; luxToast(luxRealmErr(e.code)); });
+}
+function luxRealmPagesDraw(){
+  var E = LUX_REALM.edit, ol = document.getElementById('rgPagesList');
+  if(!E || !ol) return;
+  ol.innerHTML = E.pages.map(function(p, i){
+    var n = t('rg.f.pageN').replace('{n}', i + 1);
+    return '<li><img src="' + luxRealmEsc(p.url) + '" alt="" loading="lazy"><span>' + luxRealmEsc(n) + '</span>' +
+      '<button type="button" class="rg-mini" data-rg="pgup" data-i="' + i + '" aria-label="' + luxRealmEsc(t('rg.f.up') + ': ' + n) + '"' + (i ? '' : ' disabled') + '>' + luxRealmIc('up') + '</button>' +
+      '<button type="button" class="rg-mini" data-rg="pgdown" data-i="' + i + '" aria-label="' + luxRealmEsc(t('rg.f.down') + ': ' + n) + '"' + (i < E.pages.length - 1 ? '' : ' disabled') + '>' + luxRealmIc('down') + '</button>' +
+      '<button type="button" class="rg-mini" data-rg="pgdel" data-i="' + i + '" aria-label="' + luxRealmEsc(t('rg.f.remove') + ': ' + n) + '">' + luxRealmIc('x') + '</button></li>';
+  }).join('');
+}
+function luxRealmEditPost(id){
+  var p = id ? luxRealmFind(LUX_REALM.d.posts, id) : null;
+  LUX_REALM.edit = { kind: 'post', id: id || null, img: {}, urls: [], old: p && p.image ? [p.image] : [], item: p };
+  var v = p || {};
+  luxRealmDialog(t(id ? 'rg.p.edit' : 'rg.p.new'), '<form class="rg-form" data-rgf="post" novalidate>' +
+    luxRealmField('rgFTitle', t('rg.f.title'), '<input id="rgFTitle" name="title" maxlength="120" required value="' + luxRealmEsc(v.title || '') + '">') +
+    luxRealmField('rgFBody', t('rg.f.body'), '<textarea id="rgFBody" name="body" rows="6" maxlength="6000">' + luxRealmEsc(v.body || '') + '</textarea>') +
+    luxRealmImgPick('image', t('rg.f.image'), v.image) +
+    '<label class="rg-check"><input type="checkbox" name="pinned"' + (v.pinned ? ' checked' : '') + '> ' + luxRealmEsc(t('rg.f.pinned')) + '</label>' +
+    luxRealmActs('post', p, true) + '</form>');
+}
+function luxRealmEditChar(id){
+  var c = id ? luxRealmFind(LUX_REALM.d.chars, id) : null;
+  LUX_REALM.edit = { kind: 'char', id: id || null, img: {}, urls: [], old: c && c.image ? [c.image] : [], item: c };
+  var v = c || { sort: LUX_REALM.d.chars.length + 1 };
+  luxRealmDialog(t(id ? 'rg.c.edit' : 'rg.c.new'), '<form class="rg-form" data-rgf="char" novalidate>' +
+    luxRealmField('rgFName', t('rg.f.name'), '<input id="rgFName" name="name" maxlength="80" required value="' + luxRealmEsc(v.name || '') + '">') +
+    luxRealmField('rgFEpi', t('rg.f.epithet'), '<input id="rgFEpi" name="epithet" maxlength="120" value="' + luxRealmEsc(v.epithet || '') + '">') +
+    luxRealmField('rgFAbout', t('rg.f.about'), '<textarea id="rgFAbout" name="about" rows="5" maxlength="3000">' + luxRealmEsc(v.about || '') + '</textarea>') +
+    luxRealmImgPick('image', t('rg.f.portrait'), v.image) +
+    luxRealmField('rgFSort', t('rg.f.sort'), '<input id="rgFSort" name="sort" type="number" inputmode="numeric" min="-9999" max="9999" step="1" value="' + (v.sort || 0) + '">') +
+    luxRealmActs('char', c, true) + '</form>');
+}
+function luxRealmEditRealm(){
+  var d = LUX_REALM.d;
+  LUX_REALM.edit = { kind: 'realm', img: {}, urls: [], old: d.cover ? [d.cover] : [] };
+  luxRealmDialog(t('rg.r.edit'), '<form class="rg-form" data-rgf="realm" novalidate>' +
+    luxRealmField('rgFRName', t('rg.f.realmName'), '<input id="rgFRName" name="name" maxlength="80" value="' + luxRealmEsc(d.name || '') + '" placeholder="' + luxRealmEsc(t('rg.def.' + d.key)) + '">') +
+    luxRealmField('rgFMotto', t('rg.f.motto'), '<input id="rgFMotto" name="motto" maxlength="160" value="' + luxRealmEsc(d.motto || '') + '">') +
+    luxRealmField('rgFRAbout', t('rg.f.aboutRealm'), '<textarea id="rgFRAbout" name="about" rows="4" maxlength="2000">' + luxRealmEsc(d.about || '') + '</textarea>') +
+    luxRealmImgPick('cover', t('rg.f.banner'), d.cover) + luxRealmActs('realm', null, false) + '</form>');
+}
+function luxRealmShowChar(id){
+  var c = luxRealmFind(LUX_REALM.d.chars, id);
+  if(!c) return;
+  luxRealmDialog(c.name, '<div class="rg-char-full">' + (c.image ? '<img src="' + luxRealmEsc(luxRealmFile(c.image)) + '" alt="">' : '') +
+    '<div>' + (c.epithet ? '<p class="rg-motto">' + luxRealmEsc(c.epithet) + '</p>' : '') + (c.about ? '<p>' + luxRealmBody(c.about) + '</p>' : '') + '</div></div>');
+}
+function luxRealmPauseDlg(){
+  luxRealmDialog(t('rg.ctl.pauseH'), '<form class="rg-form" data-rgf="pause" novalidate><p>' + luxRealmEsc(t('rg.ctl.pauseP')) + '</p>' +
+    luxRealmField('rgFReason', t('rg.ctl.reason'), '<textarea id="rgFReason" name="note" rows="3" maxlength="300"></textarea>') +
+    '<p class="rg-err" id="rgDlgErr" role="alert" hidden></p><div class="rg-dlg-acts"><span class="rg-grow"></span><button type="button" class="rg-btn" data-rg="dlgclose">' + luxRealmEsc(t('rg.cancel')) + '</button>' +
+    '<button type="submit" class="rg-btn rg-btn-warn">' + luxRealmEsc(t('rg.ctl.pauseGo')) + '</button></div></form>');
+}
+
+// ---------------------------------------------------------------- le immagini: leggere, poi su nello spazio del regno
+function luxRealmPrep(file, maxDim){
+  var okType = /^image\/(jpeg|png|webp|gif)$/.test(file.type || '');
+  if(file.size > 40 * 1024 * 1024) return Promise.reject(Object.assign(new Error('big'), { code: 'big' }));
+  if(file.type === 'image/gif' && file.size <= 8 * 1024 * 1024) return Promise.resolve(file); // (le gif animate restano com'erano)
+  return new Promise(function(res, rej){
+    var img = new Image(), url = URL.createObjectURL(file);
+    img.onload = function(){
+      URL.revokeObjectURL(url);
+      var w = img.naturalWidth, h = img.naturalHeight;
+      if(okType && w <= maxDim && h <= maxDim && file.size <= 3 * 1024 * 1024){ res(file); return; }
+      var k = Math.min(1, maxDim / Math.max(w, h)), c = document.createElement('canvas');
+      c.width = Math.max(1, Math.round(w * k)); c.height = Math.max(1, Math.round(h * k));
+      var g = c.getContext('2d'), png = file.type === 'image/png';
+      if(!png){ g.fillStyle = '#000'; g.fillRect(0, 0, c.width, c.height); }
+      g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
+      g.drawImage(img, 0, 0, c.width, c.height);
+      c.toBlob(function(b){ c.width = 0; c.height = 0; if(b && b.size) res(b); else rej(Object.assign(new Error('img'), { code: 'immagine' })); }, png ? 'image/png' : 'image/jpeg', .86);
+    };
+    img.onerror = function(){ URL.revokeObjectURL(url); rej(Object.assign(new Error('img'), { code: 'immagine' })); };
+    img.src = url;
+  });
+}
+function luxRealmUpload(file, maxDim){
+  return luxRealmPrep(file, maxDim).then(function(f){
+    var ext = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif' }[f.type] || 'jpg';
+    if(f.size > 12 * 1024 * 1024) throw Object.assign(new Error('big'), { code: 'big' });
+    var name = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10) + '.' + ext;
+    var path = LUX_REALM.key + '/' + currentUserId() + '/' + name;
+    return (typeof refreshSessionIfNeeded === 'function' ? refreshSessionIfNeeded() : Promise.resolve()).then(function(){
+      var s = getSession();
+      if(!s || !s.access_token) throw Object.assign(new Error('login'), { code: 'login' });
+      return fetch(SUPABASE_URL + '/storage/v1/object/' + LUX_REALM_BUCKET + '/' + path, { method: 'POST',
+        headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': f.type || 'image/jpeg', 'cache-control': 'max-age=31536000' }, body: f });
+    }).then(function(r){
+      if(!r.ok) throw Object.assign(new Error('upload ' + r.status), { code: r.status === 413 ? 'big' : (r.status === 401 ? 'login' : 'upload') });
+      return path;
+    }, function(e){ if(e && e.code) throw e; throw Object.assign(new Error('upload'), { code: 'offline' }); });
+  });
+}
+// (via i file che nessuno usa più: se non riesce, pazienza)
+function luxRealmRemoveFiles(paths){
+  paths = (paths || []).filter(function(p){ return p && p.indexOf(LUX_REALM.key + '/') === 0; });
+  var s = getSession();
+  if(!paths.length || !s || !s.access_token) return;
+  try {
+    fetch(SUPABASE_URL + '/storage/v1/object/' + LUX_REALM_BUCKET, { method: 'DELETE',
+      headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' }, body: JSON.stringify({ prefixes: paths }) }).catch(function(){});
+  } catch(e){}
+}
+function luxRealmBusy(txt){
+  var b = document.getElementById('rgDlgBusy'), dlg = document.getElementById('rgDlg');
+  if(b) b.textContent = txt || '';
+  if(dlg) dlg.classList.toggle('rg-busy', !!txt);
+  LUX_REALM.busy = !!txt;
+  if(dlg) Array.prototype.forEach.call(dlg.querySelectorAll('button, input, textarea'), function(x){ x.disabled = !!txt && !x.matches('[data-rg=dlgclose]'); });
+  if(!txt) luxRealmPagesDraw();
+}
+function luxRealmDlgErr(code){
+  var e = document.getElementById('rgDlgErr');
+  if(!e) { luxToast(luxRealmErr(code)); return; }
+  e.textContent = luxRealmErr(code); e.hidden = false;
+  try { e.scrollIntoView({ block: 'nearest' }); } catch(x){}
+  var dlg = document.getElementById('rgDlg');
+  if(dlg && !dlg.contains(document.activeElement)){ e.setAttribute('tabindex', '-1'); try { e.focus({ preventScroll: true }); } catch(x){} }
+}
+// carica (una alla volta) le immagini scelte e non ancora caricate; tiene il segno di quelle già su, così «riprova» non le rifà
+function luxRealmUploadAll(list, maxDim){
+  var todo = list.filter(function(x){ return x && x.file && !x.path; }), i = 0;
+  var next = function(){
+    if(i >= todo.length) return Promise.resolve();
+    var x = todo[i];
+    luxRealmBusy(t('rg.uploading').replace('{i}', i + 1).replace('{n}', todo.length));
+    return luxRealmUpload(x.file, maxDim).then(function(p){ x.path = p; i++; return next(); });
+  };
+  return next();
+}
+function luxRealmSave(form, mode){
+  var E = LUX_REALM.edit, kind = form.getAttribute('data-rgf'), f = form.elements, publish = mode === 'publish';
+  if(LUX_REALM.busy) return;
+  var errBox = document.getElementById('rgDlgErr'); if(errBox) errBox.hidden = true;
+  if(kind === 'pause'){ // (la finestra della pausa non ha un lavoro aperto)
+    LUX_REALM.busy = true;
+    luxRealmCall('realm_pause', { p_key: LUX_REALM.key, p_pause: true, p_note: f.note.value }).then(function(){
+      LUX_REALM.busy = false; luxRealmDialogClose(); luxToast(t('rg.ctl.pausedDone')); luxRealmLoad(true);
+    }, function(e){ LUX_REALM.busy = false; luxRealmDlgErr(e.code); });
+    return;
+  }
+  if(!E) return;
+  var title = (f.title || f.name) ? String((f.title || f.name).value || '').trim() : '';
+  if(kind !== 'realm' && !title){ luxRealmDlgErr(kind === 'char' ? 'nome' : 'titolo'); (f.title || f.name).focus(); return; }
+  if(kind === 'work' && publish && !E.pages.length){ luxRealmDlgErr('senza_pagine'); return; }
+  var chap = kind === 'work' && f.chapter.value !== '' ? parseInt(f.chapter.value, 10) : null;
+  if(kind === 'work' && chap != null && (isNaN(chap) || chap < 0 || chap > 9999)){ luxRealmDlgErr('capitolo'); f.chapter.focus(); return; }
+  var imgs = Object.keys(E.img).map(function(k){ return E.img[k]; });
+  var up = luxRealmUploadAll(imgs, kind === 'realm' ? 2000 : 1400).then(function(){ return kind === 'work' ? luxRealmUploadAll(E.pages, 2400) : null; });
+  up.then(function(){
+    luxRealmBusy(t('rg.saving'));
+    var K = LUX_REALM.key, I = function(s){ return E.img[s] ? E.img[s].path : null; };
+    if(kind === 'work') return luxRealmCall('realm_work_save', { p_key: K, p_id: E.id, p_title: title, p_synopsis: f.synopsis.value, p_cover: I('cover'),
+      p_pages: E.pages.map(function(p){ return p.path; }), p_mature: f.mature.checked, p_genres: String(f.genres.value || '').split(/[,;]/).map(function(s){ return s.trim(); }).filter(Boolean).slice(0, 6),
+      p_series: f.series.value, p_chapter: chap, p_publish: publish });
+    if(kind === 'post') return luxRealmCall('realm_post_save', { p_key: K, p_id: E.id, p_title: title, p_body: f.body.value, p_image: I('image'), p_pinned: f.pinned.checked, p_publish: publish });
+    if(kind === 'char') return luxRealmCall('realm_char_save', { p_key: K, p_id: E.id, p_name: title, p_epithet: f.epithet.value, p_about: f.about.value, p_image: I('image'),
+      p_sort: parseInt(f.sort.value, 10) || 0, p_publish: publish });
+    return luxRealmCall('realm_save', { p_key: K, p_name: f.name.value, p_motto: f.motto.value, p_about: f.about.value, p_cover: I('cover') });
+  }).then(function(r){
+    var keep = {};
+    Object.keys(E.img).forEach(function(k){ if(E.img[k].path) keep[E.img[k].path] = 1; });
+    (E.pages || []).forEach(function(p){ if(p.path) keep[p.path] = 1; });
+    luxRealmRemoveFiles((E.old || []).filter(function(p){ return !keep[p]; }));
+    luxRealmBusy('');
+    luxRealmDialogClose();
+    luxToast(t(kind === 'realm' ? 'rg.savedRealm' : (publish ? 'rg.published' : 'rg.saved')));
+    var tab = { work: 'biblioteca', post: 'bacheca', char: 'galleria' }[kind];
+    if(tab && tab !== LUX_REALM.tab){ LUX_REALM.tab = tab; try { history.replaceState(null, '', window.location.pathname + window.location.search + '#' + tab); } catch(e){} }
+    return luxRealmLoad(true).then(function(){
+      var id = r && r.id ? ({ work: 'w-', post: 'p-', char: 'c-' }[kind] || '') + r.id : '';
+      var el = id && document.getElementById(id);
+      if(el) try { el.scrollIntoView({ block: 'center' }); el.classList.add('rg-flash'); setTimeout(function(){ el.classList.remove('rg-flash'); }, 1800); } catch(e){}
+    });
+  }).then(null, function(e){ luxRealmBusy(''); luxRealmDlgErr((e && e.code) || 'generic'); });
+}
+function luxRealmDelete(kind){
+  var E = LUX_REALM.edit, btn = document.querySelector('#rgDlg [data-rg=delitem]');
+  if(!E || !E.id || LUX_REALM.busy) return;
+  if(!LUX_REALM.delArm || Date.now() - LUX_REALM.delArm > 5000){ // (prima un tocco per armare: niente finestre del browser)
+    LUX_REALM.delArm = Date.now();
+    if(btn){ btn.textContent = t('rg.delSure'); btn.classList.add('rg-armed'); }
+    setTimeout(function(){ if(btn && document.body.contains(btn) && Date.now() - LUX_REALM.delArm >= 5000){ btn.textContent = t('rg.del'); btn.classList.remove('rg-armed'); } }, 5200);
+    return;
+  }
+  LUX_REALM.delArm = 0;
+  luxRealmBusy(t('rg.saving'));
+  var fn = { work: 'realm_work_delete', post: 'realm_post_delete', char: 'realm_char_delete' }[kind];
+  luxRealmCall(fn, { p_key: LUX_REALM.key, p_id: E.id }).then(function(){
+    var files = (E.old || []).slice();
+    (E.pages || []).forEach(function(p){ if(p.path) files.push(p.path); });
+    Object.keys(E.img).forEach(function(k){ if(E.img[k].path) files.push(E.img[k].path); });
+    luxRealmRemoveFiles(files);
+    luxRealmBusy(''); luxRealmDialogClose(); luxToast(t('rg.deleted')); luxRealmLoad(true);
+  }, function(e){ luxRealmBusy(''); luxRealmDlgErr(e.code); });
+}
+
+// ---------------------------------------------------------------- i tocchi
+function luxRealmClick(ev){
+  var b = ev.target.closest ? ev.target.closest('[data-rg]') : null;
+  var dlg = document.getElementById('rgDlg');
+  if(!b){
+    if(ev.target === dlg) luxRealmDialogClose(); // (un tocco fuori dalla finestra la chiude)
+    return;
+  }
+  var a = b.getAttribute('data-rg'), id = b.getAttribute('data-id');
+  if(a === 'reload') luxRealmLoad(false);
+  else if(a === 'addwork') luxRealmEditWork(null);
+  else if(a === 'editwork') luxRealmEditWork(id);
+  else if(a === 'addpost') luxRealmEditPost(null);
+  else if(a === 'editpost') luxRealmEditPost(id);
+  else if(a === 'addchar') luxRealmEditChar(null);
+  else if(a === 'editchar') luxRealmEditChar(id);
+  else if(a === 'showchar') luxRealmShowChar(id);
+  else if(a === 'editrealm') luxRealmEditRealm();
+  else if(a === 'dlgclose') luxRealmDialogClose();
+  else if(a === 'closereader') luxRealmCloseReader(false);
+  else if(a === 'delitem') luxRealmDelete(b.getAttribute('data-kind'));
+  else if(a === 'pause') luxRealmPauseDlg();
+  else if(a === 'unpause') luxRealmCall('realm_pause', { p_key: LUX_REALM.key, p_pause: false, p_note: '' }).then(function(){ luxToast(t('rg.ctl.openDone')); luxRealmLoad(true); }, function(e){ luxToast(luxRealmErr(e.code)); });
+  else if(a === 'rmkeeper') luxRealmCall('realm_keeper_remove', { p_key: LUX_REALM.key, p_user: id }).then(function(){
+    luxToast(t('rg.ctl.removed').replace('{name}', b.getAttribute('data-name') || '')); luxRealmLoad(true); }, function(e){ luxToast(luxRealmErr(e.code)); });
+  else if(a === 'unlock'){
+    var sw = document.getElementById('matureSwitch');
+    if(sw){ sw.checked = true; sw.dispatchEvent(new Event('change', { bubbles: true })); } else if(typeof openMatureModal === 'function') openMatureModal();
+  }
+  else if(a === 'clearimg'){
+    var E = LUX_REALM.edit, s = b.getAttribute('data-slot');
+    if(E && E.img[s]){ E.img[s] = { path: null, file: null, url: '' }; var pv = document.getElementById('rgPrev-' + s); if(pv) pv.innerHTML = luxRealmIc('plus'); b.hidden = true; }
+  }
+  else if(a === 'pgup' || a === 'pgdown' || a === 'pgdel'){
+    var P = LUX_REALM.edit && LUX_REALM.edit.pages, i = +b.getAttribute('data-i');
+    if(!P || !P[i]) return;
+    if(a === 'pgdel') P.splice(i, 1);
+    else { var j = a === 'pgup' ? i - 1 : i + 1; if(j < 0 || j >= P.length) return; var x = P[i]; P[i] = P[j]; P[j] = x; }
+    luxRealmPagesDraw();
+    var f = document.querySelector('#rgPagesList [data-rg=' + a + '][data-i="' + (a === 'pgup' ? Math.max(0, i - 1) : (a === 'pgdown' ? Math.min(P.length - 1, i + 1) : Math.min(P.length - 1, i))) + '"]') ||
+      document.querySelector('#rgPagesList button');
+    if(f) try { f.focus({ preventScroll: true }); } catch(e){}
+  }
+}
+function luxRealmChange(ev){
+  var el = ev.target, E = LUX_REALM.edit;
+  if(!E || !el.files) return;
+  if(el.hasAttribute('data-rgimg')){
+    var s = el.getAttribute('data-rgimg'), file = el.files[0];
+    if(!file) return;
+    var u = URL.createObjectURL(file); E.urls.push(u);
+    E.img[s] = { path: null, file: file, url: u };
+    var pv = document.getElementById('rgPrev-' + s); if(pv) pv.innerHTML = '<img src="' + u + '" alt="">';
+    var cl = document.querySelector('#rgDlg [data-rg=clearimg][data-slot="' + s + '"]'); if(cl) cl.hidden = false;
+    el.value = '';
+  }
+  if(el.hasAttribute('data-rgpages')){
+    var fs = Array.prototype.slice.call(el.files).sort(function(a, b){ return a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: 'base' }); });
+    if(E.pages.length + fs.length > 300){ luxRealmDlgErr('troppe_pagine'); fs = fs.slice(0, Math.max(0, 300 - E.pages.length)); }
+    fs.forEach(function(file){ var u = URL.createObjectURL(file); E.urls.push(u); E.pages.push({ path: null, file: file, url: u }); });
+    el.value = '';
+    luxRealmPagesDraw();
+  }
+}
+function luxRealmSubmit(ev){
+  var form = ev.target;
+  if(!form || !form.getAttribute) return;
+  var kind = form.getAttribute('data-rgf');
+  if(!kind) return;
+  ev.preventDefault();
+  if(kind === 'addkeeper'){
+    var inp = form.elements.u, err = document.getElementById('rgKeeperErr'), v = String(inp.value || '').trim();
+    if(!v){ inp.focus(); return; }
+    err.hidden = true;
+    luxRealmCall('realm_keeper_add', { p_key: LUX_REALM.key, p_username: v }).then(function(r){
+      luxToast(t('rg.ctl.added').replace('{name}', luxRealmWho(r && r.who) || v)); luxRealmLoad(true);
+    }, function(e){ err.textContent = luxRealmErr(e.code); err.hidden = false; inp.focus(); });
+    return;
+  }
+  var sub = ev.submitter || document.activeElement, mode = sub && sub.getAttribute ? (sub.getAttribute('data-mode') || 'save') : 'save';
+  luxRealmSave(form, mode);
+}
+function luxRealmKey(ev){
+  if(ev.key !== 'Escape') return;
+  var dlg = document.getElementById('rgDlg');
+  if(dlg && !dlg.hidden){ ev.preventDefault(); luxRealmDialogClose(); return; }
+  if(LUX_REALM.reader){ ev.preventDefault(); luxRealmCloseReader(false); }
+}
+// cambia la lingua: si ridisegna tutto
+function luxRealmRelang(){ if(LUX_REALM.root && LUX_REALM.d && !LUX_REALM.edit && !LUX_REALM.reader) luxRealmRender(); }
+
+// ---------------------------------------------------------------- nel pannello di controllo: la scheda «Regni»
+function luxRealmTabInit(){
+  var tabs = document.getElementById('adminTabs');
+  if(!tabs || tabs.querySelector('.admin-tab[data-tab="realms"]')) return;
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'admin-tab'; b.setAttribute('data-tab', 'realms'); b.textContent = 'Regni';
+  var mod = tabs.querySelector('.admin-tab[data-tab="moderation"]');
+  tabs.insertBefore(b, mod ? mod.nextSibling : null);
+  var mp = document.querySelector('.admin-tab-panel[data-tab-panel="moderation"]') || document.querySelector('.admin-tab-panel');
+  if(!mp || !mp.parentNode) return;
+  var p = document.createElement('div');
+  p.className = 'admin-tab-panel hidden'; p.setAttribute('data-tab-panel', 'realms');
+  p.innerHTML = '<div class="rg-adm" id="luxRealmAdmin"></div>';
+  mp.parentNode.insertBefore(p, mp.nextSibling);
+}
+function luxRealmAdminRender(){
+  var box = document.getElementById('luxRealmAdmin');
+  if(!box) return;
+  box.innerHTML = '<p class="form-note">…</p>';
+  luxRealmCall('realm_overview', {}).then(function(list){
+    box.innerHTML = '<h3 class="rg-adm-h">' + luxRealmEsc(t('rg.adm.h')) + '</h3><p class="form-note">' + luxRealmEsc(t('rg.ctl.note')) + '</p>' +
+      '<div class="rg-adm-grid">' + (list || []).map(function(r){
+        var look = LUX_REALM_LOOK[r.key] || LUX_REALM_LOOK.naery, ks = (r.keepers || []).filter(Boolean);
+        return '<article class="rg-adm-card" style="--rg-a:' + look.a + ';--rg-b:' + look.b + '"><h4>' + luxRealmEsc(r.name || t('rg.def.' + r.key)) + '</h4>' +
+          '<p class="' + (r.paused ? 'rg-state-off' : 'rg-state-on') + '">' + luxRealmEsc(r.paused ? t('rg.ctl.paused').replace('{date}', luxRealmWhen(r.paused_at)) : t('rg.ctl.open')) + '</p>' +
+          '<p>' + luxRealmEsc(t('rg.ctl.keepers')) + ': ' + (ks.length ? luxRealmEsc(luxRealmList(ks.map(luxRealmWho))) : '<i>' + luxRealmEsc(t('rg.ctl.noKeepers')) + '</i>') + '</p>' +
+          '<p class="rg-small">' + [t('rg.adm.works').replace('{n}', r.works), t('rg.adm.drafts').replace('{n}', r.drafts), t('rg.adm.posts').replace('{n}', r.posts),
+            t('rg.adm.chars').replace('{n}', r.chars), t('rg.adm.views').replace('{n}', r.views)].map(luxRealmEsc).join(' · ') + '</p>' +
+          '<p class="rg-small">' + luxRealmEsc(r.last ? t('rg.adm.last').replace('{date}', luxRealmWhen(r.last)) : t('rg.adm.never')) + '</p>' +
+          '<a class="btn btn-secondary" href="regno.html?r=' + encodeURIComponent(r.key) + '">' + luxRealmEsc(t('rg.adm.open')) + '</a></article>';
+      }).join('') + '</div>';
+  }, function(e){ box.innerHTML = '<p class="form-note">' + luxRealmEsc(luxRealmErr(e.code)) + '</p>'; });
 }
 
 window.__luxMap = {
@@ -20359,7 +21121,7 @@ function renderNotifPanel(){
 function openNotification(n){
   deleteNotification(n.id);
   document.getElementById('notifPanel').classList.add('hidden');
-  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like|pdf_permesso|rp_join)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // v255: il gruppo, il post, il canale
+  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like|pdf_permesso|rp_join|realm_pub|realm_pausa|realm_custode)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // v255: il gruppo, il post, il canale
   if(n.type === 'dm_message' && n.source_id){
     if(document.getElementById('chatSection')){
       openChatWithUser(n.source_id, true);
@@ -39075,6 +39837,7 @@ function switchAdminTab(tabName){
   if(tabName === 'artists') renderAdminArtistsList();
   if(tabName === 'servers') loadServersAdminList();
   if(tabName === 'events') loadEventsAdminList();
+  if(tabName === 'realms') luxRealmAdminRender(); // v318: i regni
   if(tabName === 'maintenance'){ renderAdminStatusPanel(); try { luxSpaceMount(); } catch(e){ console.warn('Spazio su Supabase:', e); } } // v246
 }
 
@@ -42360,6 +43123,10 @@ function luxNotifText(n){
     var rpRoom = (/[?&]stanza=([a-z0-9-]+)/.exec(String(n.link || '')) || [])[1];
     return t('notif.rpJoin').replace('{room}', rpRoom ? luxRpRoomName({ id: rpRoom, name: m[1] }) : m[1]) + (m[2] ? ' (' + (m[2] === 'senza account' ? t('notif.rpGuest') : m[2]) + ')' : '');
   }
+  if(n.type === 'realm_pub' && (m = /^ha pubblicato nel regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmPub').replace('{title}', m[1]); // v318: i regni
+  if(n.type === 'realm_pub' && (m = /^ha scritto nella bacheca del regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmPost').replace('{title}', m[1]);
+  if(n.type === 'realm_pausa') return t(msg === 'ha riaperto il regno' ? 'notif.realmOpen' : 'notif.realmPause');
+  if(n.type === 'realm_custode') return t('notif.realmKeeper');
   if(n.type === 'group_message') return '— ' + msg.replace(/: 📷 Foto$/, ': 📷 ' + t('chat.photo')).replace(/: 📎 File$/, ': 📎 ' + t('chat.file'));
   return msg;
 }
@@ -47356,6 +48123,7 @@ function __appInit(){
   initAppShell(); // barra in basso e foglio "Tu" (solo telefono)
   try { luxMapInit(); } catch(e){ console.warn('[mappa]', e); } // v312: la mappa (mappa.html)
   try { luxRpInit(); } catch(e){ console.warn('[maschere]', e); } // v314: le stanze RolePlay (roleplay.html)
+  try { luxRealmInit(); } catch(e){ console.warn('[regni]', e); } // v318: i regni della Casa Reale (regno.html)
   luxSearchInit(); // v250: la lente in alto
   syncAdminErrorFlag(); // riquadro rosso degli errori: solo per l'admin (vedi loader.js)
   initSmallnoxAutoHide(); // SmallNox non copre i contenuti mentre scorri
@@ -47467,6 +48235,7 @@ function __appInit(){
 
   luxPromoTabInit(); // v251: Amministra › Link e QR
   luxBlogTabInit(); // v263: Amministra › Blog
+  luxRealmTabInit(); // v318: Amministra › Regni
   document.querySelectorAll('.admin-tab').forEach(function(btn){
     btn.addEventListener('click', function(){ switchAdminTab(btn.dataset.tab); });
   });
