@@ -9624,3 +9624,8 @@ body.rp-dlg-open{overflow:hidden}
   .lm-m-f,.lm-beam,.lm-st-c,.lm-st-rain > i{animation:none}
   .lm-st-rain,.lm-st-bolt,.lm-st-glow,.lm-st-lit,.lm-foot{display:none}
 }
+/* v317: il pulsante dei suoni della natura (l'altoparlante; barrato quando tace) */
+.lm-btn-snd .lm-spk{fill:currentColor;stroke-width:1.4}
+.lm-btn-snd[aria-pressed="false"] .lm-snd-on,.lm-btn-snd[aria-pressed="true"] .lm-snd-off{display:none}
+.lm-btn-snd[aria-pressed="false"]{opacity:.82}
+.lm-btn[hidden]{display:none!important}
