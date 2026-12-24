@@ -9541,3 +9541,86 @@ body.rp-dlg-open{overflow:hidden}
 .lxd-dc.fresh .lxd-dc-tag{animation:lxdTagIn .45s ease .5s both}
 @keyframes lxdTagIn{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.lxd-dc.fresh .lxd-dc-tag{animation:none}}
+
+/* ============ v316 · la mappa in rilievo: modellini 3D, terre della Casa Reale, passi, temporale ============ */
+/* i modellini: ombra ferma a terra, il modellino che fluttua piano sopra (un livello suo: niente da ridisegnare) */
+.lm-models,.lm-feet,.lm-storm{position:absolute;pointer-events:none}
+.lm-models,.lm-feet{inset:0}
+.lm-m{position:absolute;pointer-events:none}
+.lm-m i,.lm-m b{position:absolute;inset:0;display:block;background-repeat:no-repeat;background-size:var(--lm-ms);background-position:var(--bp)}
+.lm-m-sh{background-image:var(--lm-msh);opacity:.95}
+.lm-night .lm-m-sh{opacity:.7}
+.lm-m-f{transform:translate3d(0,-2px,0);animation:lmFloat var(--fp,5s) ease-in-out var(--fd,0s) infinite alternate;will-change:transform}
+.lm-m-d{background-image:var(--lm-md)}
+.lm-m-n{background-image:var(--lm-mn);opacity:0;transition:opacity 1.2s ease}
+.lm-night .lm-m-n{opacity:1}
+@keyframes lmFloat{from{transform:translate3d(0,-1.4px,0)}to{transform:translate3d(0,-4.2px,0)}}
+.lm-m[data-m="l:isolavolante"] .lm-m-f{animation-name:lmFloatHi;animation-duration:7.5s}
+@keyframes lmFloatHi{from{transform:translate3d(0,-1px,0)}to{transform:translate3d(0,-7px,0)}}
+.lm-m-hot .lm-m-f{filter:drop-shadow(0 0 2.2px rgba(255,236,170,.95)) drop-shadow(0 0 .8px #7a1a2b)}
+.lm-3d .lm-ic-off{display:none}
+.lm-mhit{fill:transparent;stroke:none}
+.lm-place:focus-visible .lm-mhit,.lm-region-cap:focus-visible .lm-mhit{stroke:#ffe9a8;stroke-width:2px;stroke-dasharray:4 3}
+.lm-m[data-m="p:admin"]{display:none}.lm-is-admin .lm-m[data-m="p:admin"]{display:block}
+#mapSection:not(.lm-mature) .lm-m[data-m="p:maschere"] .lm-m-f,#mapSection:not(.lm-mature) .lm-m[data-m="p:archivio18"] .lm-m-f{filter:blur(1.2px) grayscale(.5);opacity:.7}
+.lm-3d .lm-glow{opacity:0}
+.lm-3d.lm-night .lm-glow{opacity:.5}
+/* il faro: di notte il fascio di luce che gira piano */
+.lm-beam{position:absolute;left:0;top:0;width:240px;height:240px;margin:-120px 0 0 -120px;opacity:0;transition:opacity 1.4s ease;
+  background:conic-gradient(from 0deg,rgba(255,236,170,0) 0deg,rgba(255,236,170,.34) 9deg,rgba(255,236,170,0) 18deg,rgba(255,236,170,0) 180deg,rgba(255,236,170,.34) 189deg,rgba(255,236,170,0) 198deg);
+  -webkit-mask-image:radial-gradient(circle,#000 4%,rgba(0,0,0,.55) 30%,transparent 68%);mask-image:radial-gradient(circle,#000 4%,rgba(0,0,0,.55) 30%,transparent 68%);
+  animation:lmBeam2 9s linear infinite;will-change:transform}
+.lm-night .lm-beam{opacity:1}
+@keyframes lmBeam2{to{transform:rotate(360deg)}}
+
+/* le terre della Casa Reale: il velo, il confine (oro sotto, cremisi a tratti, puntini d'oro) */
+#mapSection .dmf{fill:rgba(122,26,43,.075)}
+#mapSection.lm-night .dmf{fill:rgba(214,169,67,.075)}
+#mapSection .dmb0{fill:none;stroke:#ecd9a0;stroke-width:5.5;opacity:.6;stroke-linejoin:round;stroke-linecap:round}
+#mapSection .dmb{fill:none;stroke:#7a1a2b;stroke-width:1.7;stroke-dasharray:7 3.5;stroke-linejoin:round;opacity:.92}
+#mapSection .dmd{fill:none;stroke:#c99a2e;stroke-width:2.5;stroke-dasharray:0 10.5;stroke-dashoffset:3.5;stroke-linecap:round}
+#mapSection .lg-dmf{fill:rgba(122,26,43,.08);stroke:none}
+.lm-dom-hit{cursor:pointer}
+.lm-banner-dom .lm-ban{fill:#7a1a2b;stroke:#d6a943;stroke-width:1.1}
+.lm-banner-dom .lm-ban-tail{fill:#5a1220;stroke:#d6a943;stroke-width:.9}
+.lm-banner-dom .lm-bname{fill:#f7e7bd}
+.lm-banner-dom .lm-seal-c{fill:#2a1c10;stroke:#d6a943}
+.lm-banner-dom:hover .lm-ban,.lm-banner-dom:focus-visible .lm-ban{fill:#8e2235;stroke:#f3d27a;stroke-width:1.6}
+.lm-card-who{font-style:italic;margin-top:-2px !important;color:#5a1220 !important}
+
+/* i passi: impronte d'inchiostro (di notte d'oro) che compaiono e svaniscono */
+.lm-foot{position:absolute;left:0;top:0;width:4px;height:8.4px;margin:-4.2px 0 0 -2px;opacity:0;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 21'%3E%3Cpath fill='%233a2716' d='M5 .5C8 .5 9.4 3 9.3 6.6 9.2 9.6 8.2 11.8 5.4 12.2 2.4 12.6 1 10.4.8 7.2.6 3.4 2 .5 5 .5Z'/%3E%3Cpath fill='%233a2716' d='M5.2 14c2.5 0 3.6 1.6 3.4 3.6-.2 2-1.6 2.9-3.6 2.9S1.6 19.4 1.5 17.4C1.4 15.4 2.7 14 5.2 14Z'/%3E%3C/svg%3E") center/contain no-repeat;
+  animation:lmStep 3.4s steps(12,end) forwards}
+.lm-night .lm-foot{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 21'%3E%3Cpath fill='%23f3cf74' d='M5 .5C8 .5 9.4 3 9.3 6.6 9.2 9.6 8.2 11.8 5.4 12.2 2.4 12.6 1 10.4.8 7.2.6 3.4 2 .5 5 .5Z'/%3E%3Cpath fill='%23f3cf74' d='M5.2 14c2.5 0 3.6 1.6 3.4 3.6-.2 2-1.6 2.9-3.6 2.9S1.6 19.4 1.5 17.4C1.4 15.4 2.7 14 5.2 14Z'/%3E%3C/svg%3E")}
+@keyframes lmStep{0%{opacity:0}7%{opacity:.82}55%{opacity:.6}100%{opacity:0}}
+
+/* il temporale */
+.lm-storm{overflow:visible}
+.lm-storm > i{position:absolute;display:block;pointer-events:none}
+.lm-st-dark{inset:-34px;background:radial-gradient(ellipse 52% 40% at 50% 30%,rgba(28,22,44,.24),rgba(28,22,44,.1) 58%,rgba(28,22,44,0) 100%)}
+.lm-night .lm-st-dark{background:radial-gradient(ellipse 52% 40% at 50% 30%,rgba(6,5,14,.34),rgba(6,5,14,.14) 58%,rgba(6,5,14,0) 100%)}
+.lm-st-lit{inset:0;background-size:100% 100%;background-repeat:no-repeat;opacity:0}
+.lm-st-rain{left:4%;right:4%;top:0;bottom:42%;overflow:hidden;opacity:.5;
+  -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 46%,#000 30%,transparent 70%);mask-image:radial-gradient(ellipse 50% 50% at 50% 46%,#000 30%,transparent 70%)}
+.lm-night .lm-st-rain{opacity:.36}
+.lm-st-rain > i{position:absolute;left:0;right:0;top:-96px;bottom:0;display:block;background-size:96px 96px;animation:lmRain .62s linear infinite;will-change:transform}
+@keyframes lmRain{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,96px,0)}}
+.lm-st-c{background-repeat:no-repeat;animation:lmCloudSway 64s ease-in-out infinite alternate;will-change:transform}
+.lm-st-c2{animation-duration:78s;animation-delay:-22s}.lm-st-c3{animation-duration:55s;animation-delay:-37s}.lm-st-c4{animation-duration:47s;animation-delay:-11s;opacity:.85}
+@keyframes lmCloudSway{from{transform:translate3d(-14px,0,0)}to{transform:translate3d(16px,-4px,0)}}
+.lm-night .lm-st-c{filter:brightness(.7)}
+.lm-st-glow{left:0;top:0;width:200px;height:130px;margin:-65px 0 0 -100px;opacity:0;
+  background:radial-gradient(ellipse at center,rgba(236,232,255,.8),rgba(204,194,255,.24) 42%,rgba(204,194,255,0) 70%)}
+.lm-st-bolt{left:0;top:0;background-repeat:no-repeat;opacity:0}
+.lm-st-flash .lm-st-lit{animation:lmLit .8s ease-out}
+.lm-st-flash .lm-st-glow{animation:lmGlow2 .8s ease-out}
+.lm-st-flash .lm-st-bolt{animation:lmBolt .8s linear}
+@keyframes lmLit{0%{opacity:0}6%{opacity:.46}13%{opacity:.1}22%{opacity:.38}55%{opacity:.06}100%{opacity:0}}
+@keyframes lmGlow2{0%{opacity:0}6%{opacity:.78}13%{opacity:.2}22%{opacity:.66}60%{opacity:0}100%{opacity:0}}
+@keyframes lmBolt{0%{opacity:0}5%{opacity:1}12%{opacity:.15}20%{opacity:.92}34%{opacity:0}100%{opacity:0}}
+
+@media (prefers-reduced-motion: reduce){
+  .lm-m-f,.lm-beam,.lm-st-c,.lm-st-rain > i{animation:none}
+  .lm-st-rain,.lm-st-bolt,.lm-st-glow,.lm-st-lit,.lm-foot{display:none}
+}
