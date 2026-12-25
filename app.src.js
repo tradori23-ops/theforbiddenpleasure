@@ -1687,6 +1687,21 @@ Object.assign(STR.hi, {"studio.enter":"अध्ययन-कक्ष में
 Object.assign(STR.bn, {"studio.enter":"অধ্যয়ন-কক্ষে ঢুকুন","studio.reading":"পাঠকক্ষ","studio.cardNote":"হলঘরের শেষে, আগুনের পাশে, Nox Morningstar-এর অধ্যয়ন-কক্ষ।","studio.title":"Nox Morningstar-এর অধ্যয়ন-কক্ষ","studio.back":"মানচিত্রে ফিরুন","studio.sndOn":"শব্দ চালু করুন","studio.sndOff":"শব্দ বন্ধ করুন","studio.s.natale":"বড়দিন","studio.s.inverno":"শীত","studio.s.primavera":"বসন্ত","studio.s.estate":"গ্রীষ্ম","studio.s.autunno":"শরৎ","studio.snd":"অধ্যয়ন-কক্ষের শব্দ","studio.slow":"ধীর নেটওয়ার্ক বা ডেটা সেভার: ডেটা বাঁচাতে অধ্যয়ন-কক্ষ স্থির থাকে।","studio.still":"কম নড়াচড়ার সেটিং: অধ্যয়ন-কক্ষ স্থির থাকে।","studio.play":"অধ্যয়ন-কক্ষ জীবন্ত করুন","studio.loading":"আগুন জ্বলছে…","studio.pan":"চারপাশ দেখতে টেনে আনুন","studio.desc":"বইয়ে ভরা একটি গথিক হলঘর, ফায়ারপ্লেস আর মোমবাতি সহ। আরামকেদারায়, পেছনের আলোয়, Nox Morningstar: শুধু ছোট শিং আর চোখ দেখা যায়, একটি লাল, একটি নীলচে-সবুজ। টেবিলে একটি বড় অলংকৃত বই খোলা।","studio.d.natale":"বাইরে তুষার পড়ছে; সোনালি বল আর লাল ফিতে দিয়ে সাজানো একটি ক্রিসমাস ট্রি আছে।","studio.d.inverno":"বাইরে চাঁদ আর তুষারের রাত; জানালার পাশে তুষারকণায় ঢাকা একটি ফার গাছ।","studio.d.primavera":"জানালা দিয়ে রোদ আসে; ফুটে থাকা চেরি ডাল আর মেঝেতে পাপড়ি।","studio.d.estate":"জানালা দিয়ে রোদের রেখা আসে; সূর্যমুখী, একটি লেবু গাছ আর লেবুর শরবত।","studio.d.autunno":"বাইরে গাছগুলো লাল; ম্যাপল পাতা ঝরছে, আর আছে কুমড়ো।","map.p.studio":"অধ্যয়ন-কক্ষ","map.d.studio":"আগুনের পাশে Nox Morningstar-এর ঘর"});
 Object.assign(STR.ar, {"studio.enter":"الدخول إلى المكتب","studio.reading":"قاعة القراءة","studio.cardNote":"في عمق القاعة، بجانب النار، يقع مكتب Nox Morningstar.","studio.title":"مكتب Nox Morningstar","studio.back":"العودة إلى الخريطة","studio.sndOn":"تشغيل الأصوات","studio.sndOff":"إيقاف الأصوات","studio.s.natale":"عيد الميلاد","studio.s.inverno":"الشتاء","studio.s.primavera":"الربيع","studio.s.estate":"الصيف","studio.s.autunno":"الخريف","studio.snd":"أصوات المكتب","studio.slow":"الشبكة بطيئة أو توفير البيانات مفعّل: يبقى المكتب ثابتًا لتوفير البيانات.","studio.still":"تقليل الحركة مفعّل: يبقى المكتب ثابتًا.","studio.play":"تحريك المكتب","studio.loading":"تُشعَل النار…","studio.pan":"يمكن السحب للنظر حول المكان","studio.desc":"قاعة قوطية مليئة بالكتب، فيها مدفأة وشموع. على الأريكة، في مواجهة الضوء، Nox Morningstar: لا يظهر إلا القرنان الصغيران والعينان، واحدة حمراء وأخرى فيروزية. وعلى الطاولة كتاب كبير مزخرف مفتوح.","studio.d.natale":"في الخارج يتساقط الثلج؛ وهناك شجرة ميلاد بكرات ذهبية وفيونكات حمراء.","studio.d.inverno":"في الخارج ليل وقمر وثلج؛ وبجانب النافذة شجرة تنوب يكسوها الصقيع.","studio.d.primavera":"تدخل الشمس من النافذة؛ وهناك أغصان كرز مزهرة وبتلات على الأرض.","studio.d.estate":"تدخل أشعة الشمس من النافذة؛ وهناك عباد شمس وشجرة ليمون وعصير ليمون.","studio.d.autunno":"في الخارج الأشجار حمراء؛ تتساقط أوراق القيقب وهناك قرع.","map.p.studio":"المكتب","map.d.studio":"غرفة Nox Morningstar بجانب النار"});
 Object.assign(STR.pnb, {"studio.enter":"سٹڈی وچ جاؤ","studio.reading":"پڑھن کمرہ","studio.cardNote":"ہال دے اخیر وچ، اگ کول، Nox Morningstar دی سٹڈی اے۔","studio.title":"Nox Morningstar دی سٹڈی","studio.back":"نقشے تے واپس","studio.sndOn":"آوازاں چالو کرو","studio.sndOff":"آوازاں بند کرو","studio.s.natale":"کرسمس","studio.s.inverno":"سیال","studio.s.primavera":"بہار","studio.s.estate":"گرمی","studio.s.autunno":"پت جھڑ","studio.snd":"سٹڈی دیاں آوازاں","studio.slow":"ہولی نیٹ ورک یا ڈیٹا سیور: ڈیٹا بچان لئی سٹڈی رکی رہندی اے۔","studio.still":"گھٹ حرکت: سٹڈی رکی رہندی اے۔","studio.play":"سٹڈی نوں جیوندا کرو","studio.loading":"اگ بل رہی اے…","studio.pan":"آلے دوالے ویکھن لئی گھسیٹو","studio.desc":"کتاباں نال بھریا اک گوتھک ہال، انگیٹھی تے موم بتیاں نال۔ آرام کرسی تے، پچھوں آندی روشنی وچ، Nox Morningstar: صرف نکے سنگ تے اکھاں دسدیاں نیں، اک لال تے اک فیروزی۔ میز اُتے اک وڈی سجی ہوئی کتاب کھلی اے۔","studio.d.natale":"باہر برف پے رہی اے؛ سنہری گیندوں تے لال ربناں والا کرسمس ٹری اے۔","studio.d.inverno":"باہر چن تے برف والی رات اے؛ باری کول کورے نال ڈھکیا دیودار اے۔","studio.d.primavera":"باری وچوں دھپ آندی اے؛ کھڑیاں چیری دیاں ٹاہنیاں تے فرش اُتے پتیاں۔","studio.d.estate":"باری وچوں دھپ دیاں کرناں آندیاں نیں؛ سورج مکھی، نمبو دا رکھ تے سکنجبین۔","studio.d.autunno":"باہر رکھ لال نیں؛ میپل دے پتے ڈگ رہے نیں تے کدو پئے نیں۔","map.p.studio":"سٹڈی","map.d.studio":"اگ کول Nox Morningstar دا کمرہ"});
+// v322: i personaggi dei regni nella campanella; la Radio dal computer
+Object.assign(STR.it, {"notif.realmChar":"ha aggiunto un personaggio nel regno: «{title}»","radio.cantPlayNet":"Da questa radio non arriva nessun suono. Se succede con tutte le radio e solo su questo computer, potrebbe bloccarle un antivirus (il controllo delle connessioni sicure) o un'estensione del browser."});
+Object.assign(STR.en, {"notif.realmChar":"added a character to the realm: “{title}”","radio.cantPlayNet":"No sound is reaching you from this station. If it happens with every station and only on this computer, an antivirus (secure-connection scanning) or a browser extension may be blocking live radio."});
+Object.assign(STR.es, {"notif.realmChar":"añadió un personaje al reino: «{title}»","radio.cantPlayNet":"No llega ningún sonido de esta emisora. Si pasa con todas las emisoras y solo en este ordenador, puede que las bloquee un antivirus (el análisis de conexiones seguras) o una extensión del navegador."});
+Object.assign(STR.fr, {"notif.realmChar":"a ajouté un personnage au royaume : « {title} »","radio.cantPlayNet":"Aucun son n'arrive de cette radio. Si cela arrive avec toutes les radios et seulement sur cet ordinateur, un antivirus (l'analyse des connexions sécurisées) ou une extension du navigateur les bloque peut-être."});
+Object.assign(STR.de, {"notif.realmChar":"hat dem Reich eine Figur hinzugefügt: „{title}“","radio.cantPlayNet":"Von diesem Sender kommt kein Ton an. Wenn das bei allen Sendern und nur auf diesem Computer passiert, blockiert vielleicht ein Virenschutz (die Prüfung sicherer Verbindungen) oder eine Browser-Erweiterung die Livestreams."});
+Object.assign(STR.pt, {"notif.realmChar":"adicionou um personagem ao reino: «{title}»","radio.cantPlayNet":"Não chega nenhum som desta rádio. Se acontecer com todas as rádios e só neste computador, um antivírus (a verificação de ligações seguras) ou uma extensão do navegador pode estar a bloqueá-las."});
+Object.assign(STR.ro, {"notif.realmChar":"a adăugat un personaj în regat: „{title}”","radio.cantPlayNet":"De la acest radio nu ajunge niciun sunet. Dacă se întâmplă cu toate radiourile și doar pe acest calculator, le poate bloca un antivirus (scanarea conexiunilor securizate) sau o extensie a browserului."});
+Object.assign(STR.ru, {"notif.realmChar":"добавил(а) персонажа в королевство: «{title}»","radio.cantPlayNet":"От этой радиостанции не приходит звук. Если так со всеми станциями и только на этом компьютере, их может блокировать антивирус (проверка защищённых соединений) или расширение браузера."});
+Object.assign(STR.zh, {"notif.realmChar":"在王国添加了角色：「{title}」","radio.cantPlayNet":"这个电台没有传来任何声音。如果所有电台都这样、而且只在这台电脑上，可能是杀毒软件（安全连接扫描）或浏览器扩展拦截了直播。"});
+Object.assign(STR.ja, {"notif.realmChar":"が王国にキャラクターを追加しました：「{title}」","radio.cantPlayNet":"このラジオ局から音が届いていません。どの局でも、このパソコンだけで同じことが起きるなら、ウイルス対策ソフト（安全な接続のスキャン）かブラウザの拡張機能がライブ放送を止めているかもしれません。"});
+Object.assign(STR.hi, {"notif.realmChar":"ने राज्य में एक पात्र जोड़ा: «{title}»","radio.cantPlayNet":"इस रेडियो से कोई आवाज़ नहीं आ रही। अगर ऐसा सभी रेडियो के साथ और सिर्फ़ इसी कंप्यूटर पर होता है, तो कोई एंटीवायरस (सुरक्षित कनेक्शन की जाँच) या ब्राउज़र एक्सटेंशन लाइव रेडियो को रोक रहा हो सकता है।"});
+Object.assign(STR.bn, {"notif.realmChar":"রাজ্যে একটি চরিত্র যোগ করেছেন: «{title}»","radio.cantPlayNet":"এই রেডিও থেকে কোনো শব্দ আসছে না। সব রেডিওতে আর শুধু এই কম্পিউটারেই এমন হলে, কোনো অ্যান্টিভাইরাস (নিরাপদ সংযোগ পরীক্ষা) বা ব্রাউজারের এক্সটেনশন লাইভ রেডিও আটকে দিতে পারে।"});
+Object.assign(STR.ar, {"notif.realmChar":"أضاف شخصية إلى المملكة: «{title}»","radio.cantPlayNet":"لا يصل أي صوت من هذه الإذاعة. إذا حدث ذلك مع كل الإذاعات وعلى هذا الكمبيوتر فقط، فقد يكون برنامج مكافحة فيروسات (فحص الاتصالات الآمنة) أو إضافة في المتصفح يحجب البث المباشر."});
+Object.assign(STR.pnb, {"notif.realmChar":"نے بادشاہی وچ اک کردار جوڑیا: «{title}»","radio.cantPlayNet":"ایس ریڈیو توں کوئی آواز نہیں آ رہی۔ جے ایہہ ساریاں ریڈیواں نال تے صرف ایسے کمپیوٹر تے ہوندا اے، تے کوئی اینٹی وائرس (محفوظ کنکشناں دی جانچ) یا براؤزر دی ایکسٹینشن لائیو ریڈیو نوں روک رہی ہو سکدی اے۔"});
 // v318: i regni della Casa Reale
 Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
 Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
@@ -17224,6 +17239,7 @@ function luxMapWake(x, y, instant){
     st.removeAttribute('inert');
     luxMapStill(false); // (l'inchiostro scopre un disegno fermo, che poi prende vita: le nuvole, gli uccelli, il drago)
     R.classList.remove('lm-asleep', 'lm-waking'); R.classList.add('lm-awake');
+    luxMapPerfWatch(); // v322: se il telefono fa fatica, la mappa calma
     try { var c = document.getElementById('lmCard'), l = document.getElementById('lmList'); if((!c || c.hidden) && (!l || l.hidden)) st.focus({ preventScroll: true }); } catch(e){}
   };
   if(instant || luxMapReduced()){ R.classList.remove('lm-asleep'); done(); return true; }
@@ -17579,10 +17595,43 @@ function luxMapLookAt(p, s){
   luxMapClamp(); luxMapApply(!luxMapReduced());
 }
 
+/* ---- v322: la mappa su un telefono che fa fatica ----
+   Un secondo e mezzo dopo che la mappa si è svegliata si contano i disegni per 3 secondi: sotto i 26 al secondo (il
+   risparmio energetico dell'iPhone ne fa 30: quello va bene) la mappa diventa «calma». I luoghi
+   non galleggiano più, spariscono i soffi di vento, i riflessi sul mare, le lucciole, le ombre delle nuvole e i passi, e
+   uccelli e drago planano senza battere le ali; restano il disegno, le nuvole, gli stormi, il drago, il temporale e i suoni.
+   (Su un telefono rallentato 4 volte: da 14 a 24 disegni al secondo.) Il telefono se lo ricorda per tre giorni, poi si
+   riprova. Con «riduci movimento» la mappa è già ferma: niente da contare. */
+function luxMapPerfWatch(){
+  if(LUXMAP.calm || LUXMAP.perfT || luxMapReduced() || !window.requestAnimationFrame) return;
+  try { var was = Number(localStorage.getItem('lux_map_calm') || 0); if(was && Date.now() - was < 3 * 864e5){ luxMapCalm(false); return; } } catch(e){}
+  var R = LUXMAP.root, t = [], t0 = 0;
+  var step = function(ts){
+    LUXMAP.perfT = 0;
+    if(!R || LUXMAP.root !== R || LUXMAP.asleep || LUXMAP.leaving || LUXMAP.calm) return;
+    if(document.hidden){ t = []; t0 = 0; LUXMAP.perfT = requestAnimationFrame(step); return; } // (nascosta: si ricomincia quando torna)
+    if(!t0) t0 = ts;
+    t.push(ts);
+    if(ts - t0 < 3000){ LUXMAP.perfT = requestAnimationFrame(step); return; }
+    var d = [];
+    for(var i = 1; i < t.length; i++) d.push(t[i] - t[i - 1]);
+    d.sort(function(a, b){ return a - b; });
+    var med = d.length ? d[d.length >> 1] : 0, fps = (t.length - 1) / ((ts - t0) / 1000);
+    if(fps < 26 || med > 38) luxMapCalm(true);
+  };
+  LUXMAP.perfT = setTimeout(function(){ LUXMAP.perfT = requestAnimationFrame(step); }, 1500); // (prima le immagini e i suoni che partono)
+}
+function luxMapCalm(remember){
+  LUXMAP.calm = true;
+  if(LUXMAP.root) LUXMAP.root.classList.add('lm-calm');
+  var F = LUXMAP.feet;
+  if(F){ clearInterval(F.timer); F.timer = 0; try { F.box.innerHTML = ''; } catch(e){} }
+  if(remember) try { localStorage.setItem('lux_map_calm', String(Date.now())); } catch(e){}
+}
 // ---------- i passi sulle strade ----------
 function luxMapFeet(){
   var W = LUXMAP.world, R = LUX_MAP_DATA.walks;
-  if(!W || !R || !R.length || LUXMAP.feet || luxMapReduced() || luxMapLite()) return;
+  if(!W || !R || !R.length || LUXMAP.feet || LUXMAP.calm || luxMapReduced() || luxMapLite()) return;
   var box = W.querySelector('.lm-feet'); if(!box) return;
   LUXMAP.feet = { box: box, walkers: [] };
   for(var i = 0; i < 3; i++) LUXMAP.feet.walkers.push({ next: Date.now() + 1200 + i * 2300 });
@@ -27570,6 +27619,7 @@ var LR = { st: null, playId: '', alt: -1, state: 'idle', now: '', nowArtist: '',
   nowAt: 0, nowKnown: false, hist: [], sleepAt: 0, sleepMin: 0 }; // (v274)
 LR.nowVer = -1; // v279: la versione di radio-now (dalle sue risposte; -1: non si sa ancora)
 LR.mode = 'direct'; LR.fixUrl = ''; LR.seeking = false; LR.findDone = false; LR.hlsJs = false; LR.bridgeOk = false; LR.bridgeWhy = ''; LR.bridgeGb = 0; LR.hls = null; LR.tried = {}; // v282
+LR.diag = []; LR.varAsk = false; LR.longTry = false; LR.waitLong = false; LR.scN = 0; LR.scBase = ''; LR.hlsErr = ''; // v322
 var LUX_RADIO_BRIDGE = false; // v287: il «ponte» è spento: l'audio non passa mai dai server del sito (ogni radio suona dal suo indirizzo)
 LR.liveCtl = null; LR.liveId = ''; LR.liveT = null; LR.liveDog = null; LR.liveSeen = 0; LR.liveFails = 0; LR.liveNo = false; LR.liveRest = ''; LR.nowPend = null; // v280: «in diretta»
 var LRV = { cc: '', q: '', all: false, list: [], offset: 0, more: false, loading: false, err: false, seq: 0, countries: null, byId: {}, home: [], rz: null, returnFocus: null, qTimer: null,
@@ -27902,6 +27952,7 @@ function luxRadioAudio(){
     if(!LR.st) return;
     if(luxRadioQPlaying()) return; // v305: suona (dopo una fermata, quanto è durata); se si è appena passati a un'altra versione, questo «playing» non conta
     if(LR.mode !== 'direct') luxRadioFixSet(LR.st.id, LR.mode, LR.fixUrl); // v282: il modo che funziona, per la prossima volta
+    else if(LR.alt >= 0 && LR.diag.some(function(c){ return /e\d|t\d+n/.test(c); })) luxRadioFixSet(LR.st.id, 'fix', luxRadioCand(LR.st, LR.alt).url); // v322: la versione che va, dopo una che non andava
     if(Date.now() - LR.okAt > 60000) LR.retries = 0; // suona da un po': si torna a poter riattaccare
     LR.okAt = Date.now();
     LR.state = 'playing';
@@ -27955,12 +28006,14 @@ function luxRadioStart(id, url){
   LR.switching = false;
   clearTimeout(LR.loadTimer);
   luxRadioQAttempt(); // v305
-  var waitMs = luxRadioWaitMs(LR.mode === 'bridge' ? 20000 : luxRadioLikelyFail(url) ? 6000 : 12000); // (v282: prima 15 s; v305: con la rete lenta, più pazienza)
+  var long = LR.waitLong; LR.waitLong = false; // v322: radio-now dice che questo indirizzo va: più pazienza
+  var waitMs = long ? 20000 : luxRadioWaitMs(LR.mode === 'bridge' ? 20000 : luxRadioLikelyFail(url) ? 6000 : 12000); // (v282: prima 15 s; v305: con la rete lenta, più pazienza)
+  var quick = !long && !luxRadioIsHls(url) && waitMs > 8000 && !!navigator.connection && (LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()) >= 3 ? 8000 : 0; // v322: quando il browser sa che la rete è veloce (il computer, Android), se in 8 secondi non arriva niente non arriverà più (l'iPhone non lo sa: con il GPRS il primo «progress» arriva anche dopo 8 secondi)
   LR.loadTimer = setTimeout(function again(){
     if(LR.playId !== id || LR.tryN !== n || LR.state !== 'loading') return;
     if(!LRQ.extended && LRQ.progAt > LRQ.startAt && Date.now() - LRQ.progAt < 4000){ LRQ.extended = true; LR.loadTimer = setTimeout(again, waitMs); return; } // v305: i dati arrivano, piano: ancora un po'
     LRQ.slow = LRQ.progAt > LRQ.startAt; luxRadioFail(); // (v305: i dati arrivavano, troppo piano; se non è arrivato niente, non è la rete lenta)
-  }, waitMs);
+  }, quick || waitMs);
   if(hls){ luxRadioHlsPlay(a, id, url, n); return; }
   var p = null;
   try { p = a.play(); } catch(e){}
@@ -28017,15 +28070,12 @@ function luxRadioFail(){
     setTimeout(function(){ if(LR.st === s && LR.playId === pid && LR.state === 'loading') luxRadioResume(); }, 1500);
     return;
   }
-  if(LR.mode === 'direct' && ++LRQ.tries <= 6){ var nx = luxRadioBestAlt(s, LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()); if(nx !== null){ LR.alt = nx; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } } // un altro indirizzo della stessa radio (v305: il prossimo adatto alla rete, fra quelli non ancora provati)
-  if(!LR.hlsJs && luxRadioIsHls(luxRadioCurUrl()) && luxRadioK().hls && luxRadioK().mse){ LR.hlsJs = true; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } // v282: l'HLS del browser non va: con hls.js
-  if(!LR.findDone){ luxRadioSeek(); return; } // v282: nessun indirizzo va: si chiede a radio-now
-  if(LUX_RADIO_BRIDGE && LR.mode === 'fix' && LR.bridgeOk){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; } // (v282: l'indirizzo sicuro non va: il ponte)
-  luxRadioGiveUp();
+  luxRadioNext(luxRadioDiagAdd()); // v322: il segno del tentativo, poi la prossima cosa da provare
 }
 // v282: non si riesce ad ascoltarla
 function luxRadioGiveUp(){
   if(!LR.st) return;
+  luxRadioGaveUp(LR.st); // v322
   if(LR.mode !== 'direct') luxRadioFixDrop(LR.st.id);
   LR.state = 'error'; LR.seeking = false;
   luxRadioQStop(); // v305
@@ -28037,6 +28087,87 @@ function luxRadioGiveUp(){
   LR.switching = false;
   luxRadioUi();
   luxRadioMediaMeta();
+}
+/* ---- v322: la Radio dal computer ----
+   Il 24 dicembre, da Edge su Windows, quattro radio non partivano (dal telefono e dal Mac, nella stessa casa, sì). Due
+   motivi possibili, e per tutti e due adesso il sito fa qualcosa:
+   - alcuni vecchi SHOUTcast al browser del computer («Mozilla…») mandano la loro pagina invece della musica (l'errore 4,
+     subito); Safari si presenta in un altro modo e riceve la musica. Con «/;» in fondo all'indirizzo mandano la musica;
+   - non arriva niente (né musica né un errore): lo fa per esempio un antivirus che controlla le connessioni sicure e tiene
+     per sé le dirette infinite, o una rete troppo lenta a cominciare. Si provano le altre versioni della stessa radio
+     (Radio Browser, con qualunque rete, non solo con quella lenta), poi radio-now; se radio-now dice che quell'indirizzo
+     va, ancora una volta con più pazienza; e se non arriva mai niente, un avviso che dice cosa controllare.
+   Ogni tentativo lascia un segno corto (LR.diag: «t8n» = 8 secondi senza dati, «e4» = formato non valido, «h…» = hls.js,
+   «f…» = l'indirizzo trovato da radio-now), che va a radio-now con la ricerca e quando ci si arrende: così dai registri di
+   Supabase si capisce cosa succede su un dispositivo che non si può vedere. Niente di personale: solo questi segni. */
+function luxRadioDiagAdd(){
+  var a = LR.audio, c;
+  if(LR.hlsErr){ c = 'h' + LR.hlsErr; LR.hlsErr = ''; }
+  else if(a && a.error) c = 'e' + a.error.code;
+  else c = 't' + Math.max(0, Math.round((Date.now() - LRQ.startAt) / 1000)) + (LRQ.progAt > LRQ.startAt ? 'p' : 'n');
+  if(LR.mode === 'fix') c = 'f' + c;
+  LR.diag.push(c);
+  if(LR.diag.length > 8) LR.diag.shift();
+  return c;
+}
+function luxRadioDiagQ(){ return LR.diag.length ? '&e=' + encodeURIComponent(LR.diag.join('.')) + '&k=' + (luxRadioK().hls ? 'n' : '') + (luxRadioK().mse ? 'm' : '') + (navigator.connection ? 'c' + Math.max(0, LRQ.lvl) : '') : ''; }
+// dopo un tentativo andato male: la prossima cosa da provare
+function luxRadioNext(dg){
+  var s = LR.st;
+  if(!s) return;
+  if(LR.mode === 'direct' && ++LRQ.tries <= 6){ var nx = luxRadioBestAlt(s, LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl()); if(nx !== null){ LR.alt = nx; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } } // un altro indirizzo della stessa radio (v305: il prossimo adatto alla rete, mai uno che ha dato errore)
+  if(!LR.hlsJs && luxRadioIsHls(luxRadioCurUrl()) && luxRadioK().hls && luxRadioK().mse){ LR.hlsJs = true; luxRadioStart(luxRadioCurId(), luxRadioCurUrl()); luxRadioUi(); return; } // v282: l'HLS del browser non va: con hls.js
+  var sc = /^f?e4$/.test(dg) ? luxRadioScVar() : ''; // v322: un vecchio SHOUTcast che manda la sua pagina
+  if(sc){ LR.mode = 'fix'; LR.fixUrl = sc; luxRadioStart(s.id, sc); luxRadioUi(); return; }
+  if(!LR.varAsk && !LRQ.found[s.id]){ luxRadioVarAsk(s); return; } // v322: le altre versioni della stessa radio
+  if(!LR.findDone){ luxRadioSeek(); return; } // v282: nessun indirizzo va: si chiede a radio-now
+  if(LUX_RADIO_BRIDGE && LR.mode === 'fix' && LR.bridgeOk){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; } // (v282: l'indirizzo sicuro non va: il ponte)
+  luxRadioGiveUp();
+}
+// l'indirizzo con «;» in fondo (al massimo due prove per radio)
+function luxRadioScVar(){
+  if(LR.scN >= 2) return '';
+  if(!LR.scN) LR.scBase = luxRadioSrc(luxRadioCurUrl());
+  var m = /^(https:\/\/[^\/?#]+)(\/[^?#]*)?$/i.exec(LR.scBase || '');
+  if(!m || /;/.test(m[2] || '') || !(/:\d+$/.test(m[1]) || /^\/(?:stream|live|listen)?\/?$/i.test(m[2] || '/'))) return '';
+  var c = [m[1] + '/;', m[1] + '/;stream.mp3'];
+  for(var i = 0; i < c.length; i++) if(!LR.tried[c[i]]){ LR.scN++; return c[i]; }
+  return '';
+}
+// le altre versioni della stessa radio, chieste a Radio Browser (una richiesta piccola, una volta per radio e per pagina)
+function luxRadioVarAsk(s){
+  LR.varAsk = true; LR.seeking = true; LR.state = 'loading';
+  clearTimeout(LR.loadTimer);
+  LR.switching = true;
+  luxRadioDetach();
+  try { LR.audio.pause(); LR.audio.removeAttribute('src'); LR.audio.load(); } catch(e){}
+  LR.switching = false;
+  luxRadioUi();
+  var pid = LR.playId, done = false;
+  var go = function(){
+    if(done) return;
+    done = true;
+    if(LR.st !== s || LR.playId !== pid || !LR.seeking) return;
+    LR.seeking = false; LR.mode = 'direct'; LR.fixUrl = ''; LRQ.tries = Math.min(LRQ.tries, 4);
+    luxRadioNext('');
+  };
+  setTimeout(go, 6000); // (Radio Browser non risponde: avanti lo stesso)
+  luxRadioVariants(s).then(go, go);
+}
+// ci si arrende: il segno di tutti i tentativi a radio-now (la risposta più leggera che ha: «info») e, se non è mai
+// arrivato niente da nessun indirizzo, sul computer, l'avviso con cosa controllare
+function luxRadioGaveUp(s){
+  var q = luxRadioDiagQ();
+  if(q && s && s.id) try { luxRadioNowFetch(s.id, '&info=1' + q).catch(function(){}); } catch(e){}
+  var none = LR.diag.length > 0 && LR.diag.every(function(c){ return /t\d+n$/.test(c); });
+  if(none && !/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '')) luxToast(t('radio.cantPlayNet'));
+}
+// l'errore di hls.js, corto: m/l/f (la lista, il livello, un pezzo che non arriva), b (il browser non lo prende), x (altro),
+// con il codice della risposta (0: la rete, o il sito della radio che non dà il permesso CORS)
+function luxRadioHlsCode(d){
+  var k = String((d && d.details) || ''), c = /manifest/i.test(k) ? 'm' : /level/i.test(k) ? 'l' : /frag/i.test(k) ? 'f' : /buffer/i.test(k) ? 'b' : 'x';
+  var r = d && d.response && typeof d.response.code === 'number' ? d.response.code : (d && d.networkDetails && typeof d.networkDetails.status === 'number' ? d.networkDetails.status : '');
+  return c + r;
 }
 function luxRadioPause(){
   if(!LR.st) return;
@@ -31157,6 +31288,7 @@ function luxRadioModeFor(s){
   var fx = s && s.id ? luxRadioFixGet(s.id) : null;
   LR.mode = fx ? fx.m : 'direct'; LR.fixUrl = fx && fx.m === 'fix' ? fx.u : '';
   LR.tried = {}; LR.findDone = false; LR.seeking = false; LR.hlsJs = false; LR.bridgeOk = LUX_RADIO_BRIDGE && !!(fx && fx.m === 'bridge');
+  LR.diag = []; LR.varAsk = false; LR.longTry = false; LR.waitLong = false; LR.scN = 0; LR.scBase = ''; LR.hlsErr = ''; // v322
 }
 function luxRadioBridgeUrl(s){ return SUPABASE_URL + '/functions/v1/radio-now?id=' + encodeURIComponent(s.id) + '&stream=1&b=' + Date.now().toString(36); }
 function luxRadioCurUrl(){
@@ -31183,13 +31315,14 @@ function luxRadioSeek(){
   var pid = LR.playId, done = false;
   var mine = function(){ return LR.st === s && LR.playId === pid && LR.seeking; };
   var guard = setTimeout(function(){ if(!done && mine()){ done = true; LR.seeking = false; luxRadioGiveUp(); } }, 20000);
-  luxRadioNowFetch(s.id, '&find=1&fv=282').then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+  luxRadioNowFetch(s.id, '&find=1&fv=282' + luxRadioDiagQ()).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
     if(done || !mine()) return;
     done = true; clearTimeout(guard); LR.seeking = false;
     if(d && Number(d.v) >= 282){
       LR.nowVer = Math.max(LR.nowVer, Number(d.v));
       LR.bridgeOk = LUX_RADIO_BRIDGE && !!d.bridge; LR.bridgeWhy = LR.bridgeOk || !LUX_RADIO_BRIDGE ? '' : String(d.why || ''); if(Number(d.bl) > 0) LR.bridgeGb = Number(d.bl);
       if(d.ok && /^https:\/\/[^\s"'<>]+$/i.test(String(d.url || '')) && !LR.tried[String(d.url)]){ LR.mode = 'fix'; LR.fixUrl = String(d.url); luxRadioStart(s.id, LR.fixUrl); luxRadioUi(); return; }
+      if(d.ok && LR.tried[String(d.url)] && !LR.longTry && /^f?t(?:\d+p|[1-9]n)$/.test(LR.diag[LR.diag.length - 1] || '')){ LR.longTry = true; LR.mode = 'fix'; LR.fixUrl = String(d.url); LR.waitLong = true; luxRadioStart(s.id, LR.fixUrl); luxRadioUi(); return; } // v322: radio-now la sente, qui non è partita in tempo: ancora una volta, con più pazienza
       if(LUX_RADIO_BRIDGE && d.bridge){ LR.mode = 'bridge'; luxRadioStart(s.id, luxRadioBridgeUrl(s)); luxRadioUi(); return; }
     } else if(d && d.v) LR.nowVer = Number(d.v); // (radio-now vecchia: per chi amministra, l'avviso)
     luxRadioGiveUp();
@@ -31225,12 +31358,12 @@ function luxRadioHlsLib(){
 function luxRadioHlsPlay(a, id, url, n){
   luxRadioHlsLib().then(function(Hls){
     if(LR.playId !== id || LR.tryN !== n || LR.state !== 'loading') return;
-    if(!Hls.isSupported()){ luxRadioFail(); return; }
+    if(!Hls.isSupported()){ LR.hlsErr = 'u'; luxRadioFail(); return; }
     var ql = LRQ.lvl >= 0 ? LRQ.lvl : luxRadioLvl();
     var h = new Hls({ enableWorker: true, lowLatencyMode: false, backBufferLength: 30, maxBufferLength: 30, // (v305: parte dalla qualità adatta alla rete, e con la rete lenta aspetta di più)
       abrEwmaDefaultEstimate: [40e3, 100e3, 600e3, 5e5][ql], manifestLoadingTimeOut: luxRadioWaitMs(10000), levelLoadingTimeOut: luxRadioWaitMs(10000), fragLoadingTimeOut: luxRadioWaitMs(20000) });
     LR.hls = h;
-    h.on(Hls.Events.ERROR, function(ev, data){ if(data && data.fatal && LR.hls === h){ luxRadioDetach(); if(LR.playId === id && LR.tryN === n) luxRadioFail(); } });
+    h.on(Hls.Events.ERROR, function(ev, data){ if(data && data.fatal && LR.hls === h){ LR.hlsErr = luxRadioHlsCode(data); luxRadioDetach(); if(LR.playId === id && LR.tryN === n) luxRadioFail(); } });
     h.on(Hls.Events.MANIFEST_PARSED, function(){
       if(LR.hls !== h || LR.playId !== id) return;
       var p = null;
@@ -31239,7 +31372,7 @@ function luxRadioHlsPlay(a, id, url, n){
     });
     h.loadSource(url);
     h.attachMedia(a);
-  }, function(){ if(LR.playId === id && LR.tryN === n) luxRadioFail(); });
+  }, function(){ if(LR.playId === id && LR.tryN === n){ LR.hlsErr = 'l'; luxRadioFail(); } });
 }
 /* ---- v282: le copertine fatte apposta per alcune radio (file del sito: nitide, e si possono sempre disegnare) ---- */
 var LUX_RADIO_OWN = [
@@ -43697,6 +43830,7 @@ function luxNotifText(n){
   }
   if(n.type === 'realm_pub' && (m = /^ha pubblicato nel regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmPub').replace('{title}', m[1]); // v318: i regni
   if(n.type === 'realm_pub' && (m = /^ha scritto nella bacheca del regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmPost').replace('{title}', m[1]);
+  if(n.type === 'realm_pub' && (m = /^ha aggiunto un personaggio nel regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmChar').replace('{title}', m[1]); // v322
   if(n.type === 'realm_pausa') return t(msg === 'ha riaperto il regno' ? 'notif.realmOpen' : 'notif.realmPause');
   if(n.type === 'realm_custode') return t('notif.realmKeeper');
   if(n.type === 'group_message') return '— ' + msg.replace(/: 📷 Foto$/, ': 📷 ' + t('chat.photo')).replace(/: 📎 File$/, ': 📎 ' + t('chat.file'));

@@ -9968,3 +9968,9 @@ html.lux-rtl .ls-back svg{transform:scaleX(-1)}
 /* la scheda della Biblioteca sulla mappa: la foto dello studio */
 .lm-card-pic{display:block;width:100%;height:auto;aspect-ratio:1152/608;object-fit:cover;border-radius:9px;border:1.5px solid #3a2716;margin:2px 0 10px;background:#2a1810;box-sizing:border-box}
 .lm-card .lm-card-note{font-style:italic;margin-top:-6px}
+/* v322: la mappa «calma», su un telefono che fa fatica: meno cose che si muovono */
+.lm-calm .lm-m-f{animation:none!important;will-change:auto!important}
+.lm-calm .lm-wind,.lm-calm .lm-glint,.lm-calm .lm-ff,.lm-calm .lm-cloud-sh,.lm-calm .lm-foot{display:none!important}
+.lm-calm svg .lm-wa,.lm-calm svg .lm-wb{animation:none!important}
+.lm-calm svg .lm-wa{opacity:1!important}
+.lm-calm svg .lm-wb{opacity:0!important}
