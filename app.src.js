@@ -1672,6 +1672,21 @@ Object.assign(STR.hi, {"map.snd":"प्रकृति की आवाज़�
 Object.assign(STR.bn, {"map.snd":"প্রকৃতির শব্দ","map.sndOn":"প্রকৃতির শব্দ চালু করুন","map.sndOff":"প্রকৃতির শব্দ বন্ধ করুন","map.p.biblioteca":"Lux গ্রন্থাগার","map.d.biblioteca":"মানচিত্রের হৃদয়: সব কমিক নিয়ে পাঠকক্ষ"});
 Object.assign(STR.ar, {"map.snd":"أصوات الطبيعة","map.sndOn":"تشغيل أصوات الطبيعة","map.sndOff":"إيقاف أصوات الطبيعة","map.p.biblioteca":"مكتبة Lux","map.d.biblioteca":"قلب الخريطة: قاعة القراءة مع كل القصص المصورة"});
 Object.assign(STR.pnb, {"map.snd":"قدرت دیاں آوازاں","map.sndOn":"قدرت دیاں آوازاں چلاؤ","map.sndOff":"قدرت دیاں آوازاں بند کرو","map.p.biblioteca":"Lux لائبریری","map.d.biblioteca":"نقشے دا دل: سارے کامکس والا پڑھن کمرہ"});
+// v321: lo studio della Biblioteca Lux
+Object.assign(STR.it, {"studio.enter":"Entra nello studio","studio.reading":"La sala di lettura","studio.cardNote":"In fondo alla sala c’è lo studio di Nox Morningstar, accanto al fuoco.","studio.title":"Lo studio di Nox Morningstar","studio.back":"Torna alla mappa","studio.sndOn":"Accendi i suoni","studio.sndOff":"Spegni i suoni","studio.s.natale":"Natale","studio.s.inverno":"Inverno","studio.s.primavera":"Primavera","studio.s.estate":"Estate","studio.s.autunno":"Autunno","studio.snd":"Suoni dello studio","studio.slow":"Rete lenta o risparmio dati: lo studio resta fermo per non consumare dati.","studio.still":"Movimento ridotto: lo studio resta fermo.","studio.play":"Anima lo studio","studio.loading":"Il fuoco si accende…","studio.pan":"Trascina per guardarti intorno","studio.desc":"Una sala gotica piena di libri, con il camino e le candele. Nox Morningstar siede in poltrona, in controluce: si vedono solo le piccole corna e gli occhi, uno rosso e uno verde-acqua. Sul tavolo c’è un grande libro miniato aperto.","studio.d.natale":"Fuori nevica; c’è l’albero di Natale con le palline d’oro e i fiocchi rossi.","studio.d.inverno":"Fuori è notte, con la luna e la neve; accanto alla finestra c’è un abete coperto di brina.","studio.d.primavera":"Dalla finestra entra il sole; ci sono i rami di ciliegio in fiore e i petali sul pavimento.","studio.d.estate":"Il sole entra a raggi dalla finestra; ci sono i girasoli, un albero di limoni e la limonata.","studio.d.autunno":"Fuori gli alberi sono rossi; cadono le foglie d’acero e ci sono le zucche.","map.p.studio":"Lo studio","map.d.studio":"La sala di Nox Morningstar, accanto al fuoco"});
+Object.assign(STR.en, {"studio.enter":"Enter the study","studio.reading":"The reading room","studio.cardNote":"At the back of the hall is Nox Morningstar’s study, by the fire.","studio.title":"Nox Morningstar’s study","studio.back":"Back to the map","studio.sndOn":"Turn sounds on","studio.sndOff":"Turn sounds off","studio.s.natale":"Christmas","studio.s.inverno":"Winter","studio.s.primavera":"Spring","studio.s.estate":"Summer","studio.s.autunno":"Autumn","studio.snd":"Study sounds","studio.slow":"Slow network or data saver: the study stays still to save data.","studio.still":"Reduced motion: the study stays still.","studio.play":"Bring the study to life","studio.loading":"The fire is being lit…","studio.pan":"Drag to look around","studio.desc":"A Gothic hall full of books, with a fireplace and candles. Nox Morningstar sits in the armchair, backlit: only the small horns and the eyes show, one red and one teal. A large illuminated book lies open on the table.","studio.d.natale":"Snow is falling outside; there is a Christmas tree with gold baubles and red bows.","studio.d.inverno":"It is night outside, with the moon and snow; by the window stands a frost-covered fir.","studio.d.primavera":"Sunlight comes through the window; there are cherry branches in bloom and petals on the floor.","studio.d.estate":"Sunbeams stream through the window; there are sunflowers, a lemon tree and lemonade.","studio.d.autunno":"The trees outside are red; maple leaves are falling and there are pumpkins.","map.p.studio":"The study","map.d.studio":"Nox Morningstar’s room, by the fire"});
+Object.assign(STR.es, {"studio.enter":"Entra en el estudio","studio.reading":"La sala de lectura","studio.cardNote":"Al fondo de la sala está el estudio de Nox Morningstar, junto al fuego.","studio.title":"El estudio de Nox Morningstar","studio.back":"Volver al mapa","studio.sndOn":"Activar los sonidos","studio.sndOff":"Desactivar los sonidos","studio.s.natale":"Navidad","studio.s.inverno":"Invierno","studio.s.primavera":"Primavera","studio.s.estate":"Verano","studio.s.autunno":"Otoño","studio.snd":"Sonidos del estudio","studio.slow":"Red lenta o ahorro de datos: el estudio se queda quieto para no gastar datos.","studio.still":"Movimiento reducido: el estudio se queda quieto.","studio.play":"Dar vida al estudio","studio.loading":"Se enciende el fuego…","studio.pan":"Arrastra para mirar alrededor","studio.desc":"Una sala gótica llena de libros, con chimenea y velas. Nox Morningstar ocupa el sillón, a contraluz: solo se ven los pequeños cuernos y los ojos, uno rojo y otro verde azulado. Sobre la mesa hay un gran libro iluminado abierto.","studio.d.natale":"Fuera nieva; hay un árbol de Navidad con bolas doradas y lazos rojos.","studio.d.inverno":"Fuera es de noche, con la luna y la nieve; junto a la ventana hay un abeto cubierto de escarcha.","studio.d.primavera":"Entra el sol por la ventana; hay ramas de cerezo en flor y pétalos en el suelo.","studio.d.estate":"Los rayos del sol entran por la ventana; hay girasoles, un limonero y limonada.","studio.d.autunno":"Fuera los árboles están rojos; caen hojas de arce y hay calabazas.","map.p.studio":"El estudio","map.d.studio":"La sala de Nox Morningstar, junto al fuego"});
+Object.assign(STR.fr, {"studio.enter":"Entrer dans le cabinet","studio.reading":"La salle de lecture","studio.cardNote":"Au fond de la salle se trouve le cabinet de Nox Morningstar, au coin du feu.","studio.title":"Le cabinet de Nox Morningstar","studio.back":"Retour à la carte","studio.sndOn":"Activer les sons","studio.sndOff":"Couper les sons","studio.s.natale":"Noël","studio.s.inverno":"Hiver","studio.s.primavera":"Printemps","studio.s.estate":"Été","studio.s.autunno":"Automne","studio.snd":"Sons du cabinet","studio.slow":"Réseau lent ou économie de données : le cabinet reste immobile pour économiser les données.","studio.still":"Animations réduites : le cabinet reste immobile.","studio.play":"Animer le cabinet","studio.loading":"On allume le feu…","studio.pan":"Faites glisser pour regarder autour","studio.desc":"Une salle gothique pleine de livres, avec une cheminée et des bougies. Nox Morningstar occupe le fauteuil, à contre-jour : on ne voit que les petites cornes et les yeux, l’un rouge, l’autre bleu-vert. Sur la table, un grand livre enluminé est ouvert.","studio.d.natale":"Dehors, il neige ; il y a un sapin de Noël avec des boules dorées et des nœuds rouges.","studio.d.inverno":"Dehors, c’est la nuit, avec la lune et la neige ; près de la fenêtre se dresse un sapin couvert de givre.","studio.d.primavera":"Le soleil entre par la fenêtre ; il y a des branches de cerisier en fleur et des pétales sur le sol.","studio.d.estate":"Les rayons du soleil entrent par la fenêtre ; il y a des tournesols, un citronnier et de la citronnade.","studio.d.autunno":"Dehors, les arbres sont rouges ; des feuilles d’érable tombent et il y a des citrouilles.","map.p.studio":"Le cabinet","map.d.studio":"La pièce de Nox Morningstar, au coin du feu"});
+Object.assign(STR.de, {"studio.enter":"Arbeitszimmer betreten","studio.reading":"Der Lesesaal","studio.cardNote":"Hinten im Saal liegt das Arbeitszimmer von Nox Morningstar, am Kamin.","studio.title":"Das Arbeitszimmer von Nox Morningstar","studio.back":"Zurück zur Karte","studio.sndOn":"Töne einschalten","studio.sndOff":"Töne ausschalten","studio.s.natale":"Weihnachten","studio.s.inverno":"Winter","studio.s.primavera":"Frühling","studio.s.estate":"Sommer","studio.s.autunno":"Herbst","studio.snd":"Geräusche im Arbeitszimmer","studio.slow":"Langsames Netz oder Datensparmodus: Das Arbeitszimmer bleibt still, um Daten zu sparen.","studio.still":"Reduzierte Bewegung: Das Arbeitszimmer bleibt still.","studio.play":"Arbeitszimmer beleben","studio.loading":"Das Feuer wird entzündet …","studio.pan":"Ziehen, um sich umzusehen","studio.desc":"Ein gotischer Saal voller Bücher, mit Kamin und Kerzen. Im Sessel sitzt Nox Morningstar im Gegenlicht: Zu sehen sind nur die kleinen Hörner und die Augen, eines rot, eines türkis. Auf dem Tisch liegt ein großes, aufgeschlagenes illuminiertes Buch.","studio.d.natale":"Draußen schneit es; es gibt einen Weihnachtsbaum mit goldenen Kugeln und roten Schleifen.","studio.d.inverno":"Draußen ist Nacht, mit Mond und Schnee; am Fenster steht eine bereifte Tanne.","studio.d.primavera":"Durch das Fenster scheint die Sonne; es gibt blühende Kirschzweige und Blütenblätter auf dem Boden.","studio.d.estate":"Sonnenstrahlen fallen durchs Fenster; es gibt Sonnenblumen, einen Zitronenbaum und Limonade.","studio.d.autunno":"Draußen sind die Bäume rot; Ahornblätter fallen, und es gibt Kürbisse.","map.p.studio":"Das Arbeitszimmer","map.d.studio":"Das Zimmer von Nox Morningstar, am Kamin"});
+Object.assign(STR.pt, {"studio.enter":"Entrar no estúdio","studio.reading":"A sala de leitura","studio.cardNote":"No fundo da sala fica o estúdio de Nox Morningstar, junto ao fogo.","studio.title":"O estúdio de Nox Morningstar","studio.back":"Voltar ao mapa","studio.sndOn":"Ligar os sons","studio.sndOff":"Desligar os sons","studio.s.natale":"Natal","studio.s.inverno":"Inverno","studio.s.primavera":"Primavera","studio.s.estate":"Verão","studio.s.autunno":"Outono","studio.snd":"Sons do estúdio","studio.slow":"Rede lenta ou economia de dados: o estúdio fica parado para não gastar dados.","studio.still":"Movimento reduzido: o estúdio fica parado.","studio.play":"Dar vida ao estúdio","studio.loading":"O fogo está acendendo…","studio.pan":"Arraste para olhar ao redor","studio.desc":"Uma sala gótica cheia de livros, com lareira e velas. Nox Morningstar ocupa a poltrona, contra a luz: só se veem os pequenos chifres e os olhos, um vermelho e um verde-azulado. Sobre a mesa há um grande livro iluminado aberto.","studio.d.natale":"Lá fora está nevando; há uma árvore de Natal com bolas douradas e laços vermelhos.","studio.d.inverno":"Lá fora é noite, com a lua e a neve; perto da janela há um pinheiro coberto de geada.","studio.d.primavera":"O sol entra pela janela; há galhos de cerejeira em flor e pétalas no chão.","studio.d.estate":"Os raios de sol entram pela janela; há girassóis, um limoeiro e limonada.","studio.d.autunno":"Lá fora as árvores estão vermelhas; caem folhas de bordo e há abóboras.","map.p.studio":"O estúdio","map.d.studio":"A sala de Nox Morningstar, junto ao fogo"});
+Object.assign(STR.ro, {"studio.enter":"Intră în studio","studio.reading":"Sala de lectură","studio.cardNote":"În fundul sălii se află studioul lui Nox Morningstar, lângă foc.","studio.title":"Studioul lui Nox Morningstar","studio.back":"Înapoi la hartă","studio.sndOn":"Pornește sunetele","studio.sndOff":"Oprește sunetele","studio.s.natale":"Crăciun","studio.s.inverno":"Iarnă","studio.s.primavera":"Primăvară","studio.s.estate":"Vară","studio.s.autunno":"Toamnă","studio.snd":"Sunetele studioului","studio.slow":"Rețea lentă sau economisire de date: studioul rămâne nemișcat ca să nu consume date.","studio.still":"Mișcare redusă: studioul rămâne nemișcat.","studio.play":"Însuflețește studioul","studio.loading":"Se aprinde focul…","studio.pan":"Trage ca să privești în jur","studio.desc":"O sală gotică plină de cărți, cu șemineu și lumânări. Nox Morningstar stă în fotoliu, în contralumină: se văd doar coarnele mici și ochii, unul roșu și unul verde-albăstrui. Pe masă e deschisă o carte mare, ilustrată.","studio.d.natale":"Afară ninge; e un brad de Crăciun cu globuri aurii și funde roșii.","studio.d.inverno":"Afară e noapte, cu lună și zăpadă; lângă fereastră e un brad acoperit de chiciură.","studio.d.primavera":"Soarele intră pe fereastră; sunt ramuri de cireș înflorite și petale pe jos.","studio.d.estate":"Razele soarelui intră pe fereastră; sunt floarea-soarelui, un lămâi și limonadă.","studio.d.autunno":"Afară copacii sunt roșii; cad frunze de arțar și sunt dovleci.","map.p.studio":"Studioul","map.d.studio":"Sala lui Nox Morningstar, lângă foc"});
+Object.assign(STR.ru, {"studio.enter":"Войти в кабинет","studio.reading":"Читальный зал","studio.cardNote":"В глубине зала — кабинет Nox Morningstar, у камина.","studio.title":"Кабинет Nox Morningstar","studio.back":"Назад к карте","studio.sndOn":"Включить звуки","studio.sndOff":"Выключить звуки","studio.s.natale":"Рождество","studio.s.inverno":"Зима","studio.s.primavera":"Весна","studio.s.estate":"Лето","studio.s.autunno":"Осень","studio.snd":"Звуки кабинета","studio.slow":"Медленная сеть или экономия трафика: кабинет остаётся неподвижным, чтобы не тратить данные.","studio.still":"Уменьшение движения: кабинет остаётся неподвижным.","studio.play":"Оживить кабинет","studio.loading":"Разжигается огонь…","studio.pan":"Перетащите, чтобы осмотреться","studio.desc":"Готический зал, полный книг, с камином и свечами. В кресле, против света, — Nox Morningstar: видны только маленькие рожки и глаза, один красный, другой бирюзовый. На столе раскрыта большая иллюминированная книга.","studio.d.natale":"За окном идёт снег; стоит рождественская ёлка с золотыми шарами и красными бантами.","studio.d.inverno":"За окном ночь, луна и снег; у окна — ель, покрытая инеем.","studio.d.primavera":"В окно светит солнце; цветущие ветки вишни и лепестки на полу.","studio.d.estate":"Сквозь окно падают солнечные лучи; подсолнухи, лимонное дерево и лимонад.","studio.d.autunno":"За окном красные деревья; падают кленовые листья, лежат тыквы.","map.p.studio":"Кабинет","map.d.studio":"Комната Nox Morningstar у камина"});
+Object.assign(STR.zh, {"studio.enter":"进入书房","studio.reading":"阅览室","studio.cardNote":"大厅深处，炉火旁，是 Nox Morningstar 的书房。","studio.title":"Nox Morningstar 的书房","studio.back":"返回地图","studio.sndOn":"打开声音","studio.sndOff":"关闭声音","studio.s.natale":"圣诞节","studio.s.inverno":"冬天","studio.s.primavera":"春天","studio.s.estate":"夏天","studio.s.autunno":"秋天","studio.snd":"书房的声音","studio.slow":"网络较慢或已开启省流量：书房保持静止，以节省流量。","studio.still":"已减少动态效果：书房保持静止。","studio.play":"让书房动起来","studio.loading":"正在生火……","studio.pan":"拖动以环顾四周","studio.desc":"一间摆满书的哥特式大厅，有壁炉和蜡烛。Nox Morningstar 坐在扶手椅上，逆着光：只看得见小小的角和一双眼睛，一只红色，一只青绿色。桌上摊开着一本泥金装饰的大书。","studio.d.natale":"窗外正在下雪；有一棵挂着金色彩球和红色蝴蝶结的圣诞树。","studio.d.inverno":"窗外是夜晚，有月亮和白雪；窗边立着一棵挂满白霜的冷杉。","studio.d.primavera":"阳光从窗户照进来；有盛开的樱花枝，地上落着花瓣。","studio.d.estate":"阳光一束束照进窗户；有向日葵、一棵柠檬树和柠檬水。","studio.d.autunno":"窗外的树都红了；枫叶飘落，还有南瓜。","map.p.studio":"书房","map.d.studio":"Nox Morningstar 的房间，就在炉火旁"});
+Object.assign(STR.ja, {"studio.enter":"書斎に入る","studio.reading":"閲覧室","studio.cardNote":"広間の奥、暖炉のそばに Nox Morningstar の書斎があります。","studio.title":"Nox Morningstar の書斎","studio.back":"地図に戻る","studio.sndOn":"音をオンにする","studio.sndOff":"音をオフにする","studio.s.natale":"クリスマス","studio.s.inverno":"冬","studio.s.primavera":"春","studio.s.estate":"夏","studio.s.autunno":"秋","studio.snd":"書斎の音","studio.slow":"回線が遅いか、データセーバーがオンです。データを節約するため、書斎は止まったままです。","studio.still":"視差効果を減らす設定のため、書斎は止まったままです。","studio.play":"書斎を動かす","studio.loading":"火を起こしています…","studio.pan":"ドラッグして見回す","studio.desc":"本でいっぱいのゴシック様式の広間に、暖炉とろうそく。肘掛け椅子には逆光の Nox Morningstar。見えるのは小さな角と、赤と青緑の二つの目だけ。テーブルには大きな彩飾写本が開かれています。","studio.d.natale":"外は雪。金色のオーナメントと赤いリボンのクリスマスツリーがあります。","studio.d.inverno":"外は月と雪の夜。窓辺には霜に覆われたモミの木。","studio.d.primavera":"窓から日が差し込み、満開の桜の枝と床に散った花びら。","studio.d.estate":"窓から日差しが差し込み、ひまわり、レモンの木、レモネード。","studio.d.autunno":"外の木々は真っ赤。カエデの葉が舞い落ち、かぼちゃがあります。","map.p.studio":"書斎","map.d.studio":"暖炉のそばの、Nox Morningstar の部屋"});
+Object.assign(STR.hi, {"studio.enter":"अध्ययन-कक्ष में जाएँ","studio.reading":"वाचनालय","studio.cardNote":"कक्ष के आख़िर में, अँगीठी के पास, Nox Morningstar का अध्ययन-कक्ष है।","studio.title":"Nox Morningstar का अध्ययन-कक्ष","studio.back":"नक्शे पर लौटें","studio.sndOn":"आवाज़ें चालू करें","studio.sndOff":"आवाज़ें बंद करें","studio.s.natale":"क्रिसमस","studio.s.inverno":"सर्दी","studio.s.primavera":"वसंत","studio.s.estate":"गर्मी","studio.s.autunno":"पतझड़","studio.snd":"अध्ययन-कक्ष की आवाज़ें","studio.slow":"धीमा नेटवर्क या डेटा सेवर: डेटा बचाने के लिए अध्ययन-कक्ष स्थिर रहता है।","studio.still":"कम गति वाली सेटिंग: अध्ययन-कक्ष स्थिर रहता है।","studio.play":"अध्ययन-कक्ष को जीवंत करें","studio.loading":"आग जल रही है…","studio.pan":"चारों ओर देखने के लिए खींचें","studio.desc":"किताबों से भरा एक गॉथिक कक्ष, अँगीठी और मोमबत्तियों के साथ। आरामकुर्सी पर, पीछे से आती रोशनी में, Nox Morningstar: सिर्फ़ छोटे सींग और आँखें दिखती हैं, एक लाल और एक फ़िरोज़ी। मेज़ पर एक बड़ी सचित्र किताब खुली है।","studio.d.natale":"बाहर बर्फ़ गिर रही है; सुनहरी गेंदों और लाल रिबन वाला क्रिसमस ट्री है।","studio.d.inverno":"बाहर चाँद और बर्फ़ वाली रात है; खिड़की के पास पाले से ढका देवदार है।","studio.d.primavera":"खिड़की से धूप आती है; खिली हुई चेरी की डालियाँ और फ़र्श पर पंखुड़ियाँ हैं।","studio.d.estate":"खिड़की से धूप की किरणें आती हैं; सूरजमुखी, नींबू का पेड़ और नींबू पानी है।","studio.d.autunno":"बाहर पेड़ लाल हैं; मेपल के पत्ते गिर रहे हैं और कद्दू रखे हैं।","map.p.studio":"अध्ययन-कक्ष","map.d.studio":"अँगीठी के पास, Nox Morningstar का कमरा"});
+Object.assign(STR.bn, {"studio.enter":"অধ্যয়ন-কক্ষে ঢুকুন","studio.reading":"পাঠকক্ষ","studio.cardNote":"হলঘরের শেষে, আগুনের পাশে, Nox Morningstar-এর অধ্যয়ন-কক্ষ।","studio.title":"Nox Morningstar-এর অধ্যয়ন-কক্ষ","studio.back":"মানচিত্রে ফিরুন","studio.sndOn":"শব্দ চালু করুন","studio.sndOff":"শব্দ বন্ধ করুন","studio.s.natale":"বড়দিন","studio.s.inverno":"শীত","studio.s.primavera":"বসন্ত","studio.s.estate":"গ্রীষ্ম","studio.s.autunno":"শরৎ","studio.snd":"অধ্যয়ন-কক্ষের শব্দ","studio.slow":"ধীর নেটওয়ার্ক বা ডেটা সেভার: ডেটা বাঁচাতে অধ্যয়ন-কক্ষ স্থির থাকে।","studio.still":"কম নড়াচড়ার সেটিং: অধ্যয়ন-কক্ষ স্থির থাকে।","studio.play":"অধ্যয়ন-কক্ষ জীবন্ত করুন","studio.loading":"আগুন জ্বলছে…","studio.pan":"চারপাশ দেখতে টেনে আনুন","studio.desc":"বইয়ে ভরা একটি গথিক হলঘর, ফায়ারপ্লেস আর মোমবাতি সহ। আরামকেদারায়, পেছনের আলোয়, Nox Morningstar: শুধু ছোট শিং আর চোখ দেখা যায়, একটি লাল, একটি নীলচে-সবুজ। টেবিলে একটি বড় অলংকৃত বই খোলা।","studio.d.natale":"বাইরে তুষার পড়ছে; সোনালি বল আর লাল ফিতে দিয়ে সাজানো একটি ক্রিসমাস ট্রি আছে।","studio.d.inverno":"বাইরে চাঁদ আর তুষারের রাত; জানালার পাশে তুষারকণায় ঢাকা একটি ফার গাছ।","studio.d.primavera":"জানালা দিয়ে রোদ আসে; ফুটে থাকা চেরি ডাল আর মেঝেতে পাপড়ি।","studio.d.estate":"জানালা দিয়ে রোদের রেখা আসে; সূর্যমুখী, একটি লেবু গাছ আর লেবুর শরবত।","studio.d.autunno":"বাইরে গাছগুলো লাল; ম্যাপল পাতা ঝরছে, আর আছে কুমড়ো।","map.p.studio":"অধ্যয়ন-কক্ষ","map.d.studio":"আগুনের পাশে Nox Morningstar-এর ঘর"});
+Object.assign(STR.ar, {"studio.enter":"الدخول إلى المكتب","studio.reading":"قاعة القراءة","studio.cardNote":"في عمق القاعة، بجانب النار، يقع مكتب Nox Morningstar.","studio.title":"مكتب Nox Morningstar","studio.back":"العودة إلى الخريطة","studio.sndOn":"تشغيل الأصوات","studio.sndOff":"إيقاف الأصوات","studio.s.natale":"عيد الميلاد","studio.s.inverno":"الشتاء","studio.s.primavera":"الربيع","studio.s.estate":"الصيف","studio.s.autunno":"الخريف","studio.snd":"أصوات المكتب","studio.slow":"الشبكة بطيئة أو توفير البيانات مفعّل: يبقى المكتب ثابتًا لتوفير البيانات.","studio.still":"تقليل الحركة مفعّل: يبقى المكتب ثابتًا.","studio.play":"تحريك المكتب","studio.loading":"تُشعَل النار…","studio.pan":"يمكن السحب للنظر حول المكان","studio.desc":"قاعة قوطية مليئة بالكتب، فيها مدفأة وشموع. على الأريكة، في مواجهة الضوء، Nox Morningstar: لا يظهر إلا القرنان الصغيران والعينان، واحدة حمراء وأخرى فيروزية. وعلى الطاولة كتاب كبير مزخرف مفتوح.","studio.d.natale":"في الخارج يتساقط الثلج؛ وهناك شجرة ميلاد بكرات ذهبية وفيونكات حمراء.","studio.d.inverno":"في الخارج ليل وقمر وثلج؛ وبجانب النافذة شجرة تنوب يكسوها الصقيع.","studio.d.primavera":"تدخل الشمس من النافذة؛ وهناك أغصان كرز مزهرة وبتلات على الأرض.","studio.d.estate":"تدخل أشعة الشمس من النافذة؛ وهناك عباد شمس وشجرة ليمون وعصير ليمون.","studio.d.autunno":"في الخارج الأشجار حمراء؛ تتساقط أوراق القيقب وهناك قرع.","map.p.studio":"المكتب","map.d.studio":"غرفة Nox Morningstar بجانب النار"});
+Object.assign(STR.pnb, {"studio.enter":"سٹڈی وچ جاؤ","studio.reading":"پڑھن کمرہ","studio.cardNote":"ہال دے اخیر وچ، اگ کول، Nox Morningstar دی سٹڈی اے۔","studio.title":"Nox Morningstar دی سٹڈی","studio.back":"نقشے تے واپس","studio.sndOn":"آوازاں چالو کرو","studio.sndOff":"آوازاں بند کرو","studio.s.natale":"کرسمس","studio.s.inverno":"سیال","studio.s.primavera":"بہار","studio.s.estate":"گرمی","studio.s.autunno":"پت جھڑ","studio.snd":"سٹڈی دیاں آوازاں","studio.slow":"ہولی نیٹ ورک یا ڈیٹا سیور: ڈیٹا بچان لئی سٹڈی رکی رہندی اے۔","studio.still":"گھٹ حرکت: سٹڈی رکی رہندی اے۔","studio.play":"سٹڈی نوں جیوندا کرو","studio.loading":"اگ بل رہی اے…","studio.pan":"آلے دوالے ویکھن لئی گھسیٹو","studio.desc":"کتاباں نال بھریا اک گوتھک ہال، انگیٹھی تے موم بتیاں نال۔ آرام کرسی تے، پچھوں آندی روشنی وچ، Nox Morningstar: صرف نکے سنگ تے اکھاں دسدیاں نیں، اک لال تے اک فیروزی۔ میز اُتے اک وڈی سجی ہوئی کتاب کھلی اے۔","studio.d.natale":"باہر برف پے رہی اے؛ سنہری گیندوں تے لال ربناں والا کرسمس ٹری اے۔","studio.d.inverno":"باہر چن تے برف والی رات اے؛ باری کول کورے نال ڈھکیا دیودار اے۔","studio.d.primavera":"باری وچوں دھپ آندی اے؛ کھڑیاں چیری دیاں ٹاہنیاں تے فرش اُتے پتیاں۔","studio.d.estate":"باری وچوں دھپ دیاں کرناں آندیاں نیں؛ سورج مکھی، نمبو دا رکھ تے سکنجبین۔","studio.d.autunno":"باہر رکھ لال نیں؛ میپل دے پتے ڈگ رہے نیں تے کدو پئے نیں۔","map.p.studio":"سٹڈی","map.d.studio":"اگ کول Nox Morningstar دا کمرہ"});
 // v318: i regni della Casa Reale
 Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
 Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
@@ -16354,7 +16369,7 @@ var LUX_MAP_REGIONS = { morningstar: 'The Morningstar Royal House', darkfantasy:
   crossover: 'Crossover', marvel: 'Marvel', dc: 'DC', funny: 'Funny Comics', pixai: 'PixAI', acinfernale: "Assassin's Creed Infernale" };
 var LUX_MAP_PLOTS = ['plotA', 'plotD', 'plotB']; // le terre inesplorate, in quest'ordine, per le categorie nuove
 var LUX_MAP_PLACES = {
-  castello: { href: 'index.html?entrata=1' }, biblioteca: { href: 'index.html' }, schedario: { href: 'schedario.html#library' }, dossier: { href: 'dossier.html#characters' },
+  castello: { href: 'index.html?entrata=1' }, biblioteca: { href: 'index.html', studio: 1 }, schedario: { href: 'schedario.html#library' }, dossier: { href: 'dossier.html#characters' },
   stamperia: { href: 'blog.html' }, novita: { href: 'novita.html' }, societa: { href: 'community.html#communitySection' },
   colombaia: { href: 'contatti.html#contattiSection' }, mieicomic: { href: 'mycomics.html#mycomics' }, fondatore: { href: 'founder.html#founder' },
   oracolo: { href: 'quiz/' }, admin: { href: 'admin.html', admin: true }, radio: { href: 'luxtify.html?radio=1' }, luxtify: { href: 'luxtify.html' },
@@ -16468,6 +16483,7 @@ function luxMapInit(){
     luxMapWake(e.clientX - z.left, e.clientY - z.top);
   });
   document.getElementById('lmExit').addEventListener('click', luxMapExit);
+  if(/^#studio$/.test(window.location.hash || '')) setTimeout(function(){ luxStudioOpen(null); }, 0); // v321: mappa.html#studio
   window.addEventListener('pageshow', function(e){ if(e.persisted) luxMapReset(); }); // (tornando indietro alla mappa: di nuovo vuota)
   sec.querySelector('.lm-ctl').addEventListener('click', function(e){
     var b = e.target.closest ? e.target.closest('[data-lm]') : null;
@@ -16895,6 +16911,7 @@ function luxMapActivate(a){
     var P = LUX_MAP_PLACES[place];
     if(P.isle){ luxMapIsle(a); return; }
     if(P.laws){ luxMapLaws(a); return; }
+    if(P.studio){ luxMapLibrary(a); return; } // v321: la sala di lettura o lo studio
     if(P.profile){ var ph = luxMapProfileHref(); if(ph) luxMapGo(ph, a); else luxMapCard(a, '<h3 id="lmCardH">' + luxMapEsc(t('map.p.ritratti')) + '</h3><p>' + luxMapEsc(t('map.profileLogin')) + '</p><div class="lm-card-acts"><button type="button" class="lm-card-btn lm-card-main" data-act="login">' + luxMapEsc(t('map.login')) + '</button></div>'); return; }
     luxMapGo(P.href, a);
     return;
@@ -16961,6 +16978,7 @@ function luxMapCardClose(){
 function luxMapCardAct(act, btn){
   var from = LUXMAP.cardFrom;
   if(act === 'go' && btn){ luxMapGo(btn.getAttribute('data-href'), from); return; }
+  if(act === 'studio'){ luxStudioOpen(from); return; } // v321
   if(act === 'mshouse'){ luxMapCardClose(); luxMapLookAt(LUX_MAP_DATA.caps.morningstar, 1.1); return; } // v316
   if(act === 'login'){ luxMapCardClose(); if(typeof openAuth === 'function') openAuth('login'); return; }
   if(act === 'comics'){ luxMapGo('schedario.html?genere=adulti#library', from); return; }
@@ -17044,6 +17062,7 @@ function luxMapListFill(){
     if(P.laws){ LUX_MAP_LAWS.forEach(function(x){ h += '<li><a href="' + luxMapEsc(x[0]) + '"><b>' + luxMapEsc(t(x[1])) + '</b><span>' + luxMapEsc(t('map.p.leggi')) + '</span></a></li>'; }); return; }
     if(P.profile){ var ph = luxMapProfileHref(); h += '<li><a href="' + luxMapEsc(ph || 'mappa.html#ritratti') + '"' + (ph ? '' : ' data-login="1"') + '><b>' + luxMapEsc(t('map.p.' + k)) + '</b><span>' + luxMapEsc(t('map.d.' + k)) + '</span></a></li>'; return; }
     h += '<li><a href="' + luxMapEsc(P.href) + '"><b>' + luxMapEsc(t('map.p.' + k)) + '</b><span>' + luxMapEsc(t('map.d.' + k)) + '</span></a></li>';
+    if(P.studio) h += '<li><a href="mappa.html#studio" data-studio="1"><b>' + luxMapEsc(t('map.p.studio')) + '</b><span>' + luxMapEsc(t('map.d.studio')) + '</span></a></li>'; // v321
   });
   h += '</ul><h3>' + luxMapEsc(t('map.regionsH')) + '</h3><ul>';
   Object.keys(LUX_MAP_REGIONS).concat(LUX_MAP_PLOTS).forEach(function(rk){
@@ -17072,7 +17091,9 @@ function luxMapListFill(){
       setTimeout(function(){ luxMapDomain(k, LUXMAP.root.querySelector('.lm-banner-dom[data-region="dom:' + k + '"]')); }, luxMapReduced() ? 0 : 420);
     });
   });
-  L.querySelectorAll('a[href]:not([data-login]):not([data-isle]):not([data-dom])').forEach(function(a){
+  var stu = L.querySelector('[data-studio]'); // v321: lo studio, dall'elenco
+  if(stu) stu.addEventListener('click', function(e){ e.preventDefault(); luxMapListClose(); luxStudioOpen(document.querySelector('.lm-place[data-place="biblioteca"]')); });
+  L.querySelectorAll('a[href]:not([data-login]):not([data-isle]):not([data-dom]):not([data-studio])').forEach(function(a){
     a.addEventListener('click', function(e){
       if(e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // (in un'altra scheda: come sempre)
       e.preventDefault(); luxMapListClose(); luxMapLeave(a.getAttribute('href'), null);
@@ -17083,7 +17104,7 @@ function luxMapListFill(){
 function luxMapHashFocus(){
   var k = (window.location.hash || '').slice(1);
   if(!k) return;
-  var p = LUX_MAP_DATA.places[k] || LUX_MAP_DATA.caps[k] || (k === 'isola' ? [1508, 400] : null) || (/^dom-/.test(k) && LUX_MAP_DATA.doms && LUX_MAP_DATA.doms[k.slice(4)] ? LUX_MAP_DATA.doms[k.slice(4)].s : null);
+  var p = LUX_MAP_DATA.places[k] || LUX_MAP_DATA.caps[k] || (k === 'isola' ? [1508, 400] : null) || (k === 'studio' ? LUX_MAP_DATA.places.biblioteca : null) || (/^dom-/.test(k) && LUX_MAP_DATA.doms && LUX_MAP_DATA.doms[k.slice(4)] ? LUX_MAP_DATA.doms[k.slice(4)].s : null);
   if(!p) return;
   var z = luxMapSize(), s = Math.max(LUXMAP.s, Math.min(1.3, LUXMAP.maxS));
   LUXMAP.s = s; LUXMAP.tx = z.w / 2 - p[0] * s; LUXMAP.ty = z.h / 2 - p[1] * s; luxMapClamp(); luxMapApply(false);
@@ -17091,6 +17112,7 @@ function luxMapHashFocus(){
 
 // la lingua cambia mentre la mappa è aperta
 function luxMapRelang(){
+  try { luxStudioRelang(); } catch(e){} // v321
   if(!LUXMAP.root) return;
   LUXMAP.root.querySelectorAll('[data-lmt]').forEach(function(el){ el.textContent = t(el.getAttribute('data-lmt')); });
   LUXMAP.root.querySelectorAll('[data-lmt-aria]').forEach(function(el){ el.setAttribute('aria-label', t(el.getAttribute('data-lmt-aria'))); });
@@ -17714,6 +17736,7 @@ function luxMapSndFetch(){
 }
 function luxMapSndStart(){
   var S = LUXSND;
+  if(LUXSTUDIO.open) return; // v321: nello studio suona lo studio
   if(S.live || !luxMapSndOn() || !luxMapSndOk() || !S.ctx || document.hidden) return;
   S.live = true; S.t0 = Date.now();
   try { if(S.ctx.state !== 'running'){ var pr = S.ctx.resume(); if(pr && pr.catch) pr.catch(function(){}); } } catch(e){}
@@ -17897,6 +17920,398 @@ function luxMapSndBind(sec){
   });
   luxMapSndBtn();
 }
+
+// ================= v321: LO STUDIO DELLA BIBLIOTECA LUX (dalla mappa) =================
+// Una stanza vera: la sala gotica dei video di chi possiede il sito, con il camino, le candele, il grande libro aperto
+// e Nox Morningstar in poltrona, in controluce (le piccole corna e gli occhi, uno rosso e uno verde-acqua, come Small Nox).
+// La stagione la sceglie il calendario: Natale dal 1° dicembre a Capodanno (come il resto del sito), poi inverno,
+// primavera, estate e autunno come il castello. Il formato lo sceglie lo schermo (in verticale il video del telefono,
+// altrimenti quello del computer); se lo schermo taglia la stanza, la si trascina per guardarsi intorno.
+// Con la rete lenta, il risparmio dati o il movimento ridotto resta la foto (con «Anima lo studio» si accende lo stesso).
+// I suoni: il camino (studio-camino.mp3) e, fuori dalla finestra, il vento, gli uccelli o il gufo secondo la stagione.
+// Si entra dalla Biblioteca Lux sulla mappa (o con mappa.html#studio); «Torna alla mappa», Esc o il tasto Indietro escono.
+var LUX_STUDIO_Q = '?v=321';
+var LUX_STUDIO_DIM = { tel: [688, 1008], pc: [1152, 608] };          // (la misura dei video e delle foto)
+var LUX_STUDIO_FOCUS = { tel: [0.4, 0.6], pc: [0.42, 0.58] };        // (il punto da tenere al centro: la poltrona)
+var LUX_STUDIO_SND = { camino: 'studio-camino.mp3' };
+var LUX_STUDIO_CAMINO = { loop: 16.0, pad: 0.5 };
+var LUX_STUDIO_MIX = {                                                // (quanto pesa ogni suono, stagione per stagione)
+  natale: { camino: .62, vento: .16 },
+  inverno: { camino: .62, vento: .22, gufo: 1 },
+  primavera: { camino: .22, uccelli: 1 },
+  estate: { uccelli: 1.25, vento: .05 },
+  autunno: { camino: .56, vento: .3 }
+};
+var LUXSTUDIO = { el: null, open: false, closing: false, season: '', fmt: '', pushed: false, from: null, inerted: [], ox: 0, oy: 0, W: 0, H: 0, dw: 0, dh: 0,
+                  panned: false, drag: null, wantVid: false, hintT: 0, rzT: 0,
+                  snd: { g: null, on: false, loops: {}, buf: {}, wait: {}, mixI: 0, birdT: 0, owlT: 0, offT: 0 } };
+
+function luxStudioSeason(){
+  try { var m = /[?&]stagione=(natale|inverno|primavera|estate|autunno)\b/.exec(window.location.search || ''); if(m) return m[1]; } catch(e){}
+  if(luxXmasOn()) return 'natale';
+  var mo = new Date().getMonth();
+  return mo === 11 || mo <= 1 ? 'inverno' : mo <= 4 ? 'primavera' : mo <= 7 ? 'estate' : 'autunno';
+}
+// il video che copre meglio lo schermo: quello del telefono (5:7) o quello del computer (circa 16:9)
+function luxStudioFmt(){ var w = window.innerWidth || 1, h = window.innerHeight || 1; return w / h < 1.13 ? 'tel' : 'pc'; }
+function luxStudioSrc(ext, s, f){ return 'studio-' + s + '-' + f + '.' + ext + LUX_STUDIO_Q; }
+function luxStudioLite(){
+  try { if(window.LUX_NET === 'slow') return 'slow'; var c = navigator.connection || navigator.mozConnection || navigator.webkitConnection; if(c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || ''))) return 'slow'; } catch(e){}
+  return luxMapReduced() ? 'still' : '';
+}
+function luxStudioIcon(k){
+  if(k === 'back') return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
+  return '<svg class="ls-on" viewBox="0 0 24 24" aria-hidden="true"><path class="ls-spk" d="M4 9.5v5h3.4l4.6 3.8V5.7L7.4 9.5z"/><path d="M15.6 9.2a4 4 0 0 1 0 5.6M18.2 6.6a7.6 7.6 0 0 1 0 10.8"/></svg>' +
+         '<svg class="ls-off" viewBox="0 0 24 24" aria-hidden="true"><path class="ls-spk" d="M4 9.5v5h3.4l4.6 3.8V5.7L7.4 9.5z"/><path d="M16 9.6l4.8 4.8M20.8 9.6L16 14.4"/></svg>';
+}
+
+// ---------- la scheda della Biblioteca Lux sulla mappa: la sala di lettura, o lo studio ----------
+function luxMapLibrary(from){
+  var pic = luxStudioLite() === 'slow' ? '' : '<img class="lm-card-pic" src="' + luxMapEsc(luxStudioSrc('webp', luxStudioSeason(), 'pc')) + '" alt="" width="1152" height="608" decoding="async" draggable="false">';
+  luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(t('map.p.biblioteca')) + '</h3>' + pic +
+    '<p>' + luxMapEsc(t('map.d.biblioteca')) + '</p><p class="lm-card-note">' + luxMapEsc(t('studio.cardNote')) + '</p>' +
+    '<div class="lm-card-acts"><button type="button" class="lm-card-btn lm-card-main" data-act="studio">' + luxMapEsc(t('studio.enter')) + '</button>' +
+    '<button type="button" class="lm-card-btn" data-act="go" data-href="index.html">' + luxMapEsc(t('studio.reading')) + '</button></div>');
+}
+
+// ---------- aprire e chiudere ----------
+function luxStudioOpen(from){
+  var S = LUXSTUDIO;
+  if(S.open) return;
+  S.open = true; S.closing = false; S.panned = false; S.drag = null;
+  S.from = from || null;
+  S.season = luxStudioSeason(); S.fmt = luxStudioFmt();
+  var lite = luxStudioLite(); S.wantVid = !lite;
+  try { luxMapCardClose(); } catch(e){}
+  try { if(LUXMAP.listOpen) luxMapListClose(); } catch(e){}
+  try { luxMapSndStop(350); } catch(e){}
+  var el = document.createElement('div'); S.el = el;
+  el.id = 'luxStudio'; el.className = 'lux-studio ls-' + S.season + ' ls-' + S.fmt;
+  el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-labelledby', 'lsTitle'); el.setAttribute('aria-describedby', 'lsDesc');
+  el.innerHTML =
+    '<div class="ls-room" aria-hidden="true"><div class="ls-pan"><img class="ls-poster" alt="" decoding="async" draggable="false">' +
+      '<video class="ls-video" muted playsinline loop preload="auto" disablepictureinpicture disableremoteplayback></video>' +
+      '<div class="ls-glow"></div><canvas class="ls-dust"></canvas></div><div class="ls-vig"></div></div>' +
+    '<p class="ls-loading" role="status" data-lst="studio.loading">' + luxMapEsc(t('studio.loading')) + '</p>' +
+    '<div class="ls-top">' +
+      '<button type="button" class="ls-back">' + luxStudioIcon('back') + '<span data-lst="studio.back">' + luxMapEsc(t('studio.back')) + '</span></button>' +
+      '<div class="ls-titles"><h2 id="lsTitle" data-lst="studio.title">' + luxMapEsc(t('studio.title')) + '</h2>' +
+        '<p class="ls-season" data-lst="studio.s.' + S.season + '">' + luxMapEsc(t('studio.s.' + S.season)) + '</p></div>' +
+      '<button type="button" class="ls-snd" aria-pressed="true" hidden>' + luxStudioIcon('snd') + '</button>' +
+    '</div>' +
+    '<p class="ls-desc" id="lsDesc"></p>' +
+    '<p class="ls-hint" hidden data-lst="studio.pan">' + luxMapEsc(t('studio.pan')) + '</p>' +
+    '<div class="ls-note" hidden><p></p><button type="button" class="ls-play" data-lst="studio.play">' + luxMapEsc(t('studio.play')) + '</button></div>';
+  el.querySelector('#lsDesc').textContent = t('studio.desc') + ' ' + t('studio.d.' + S.season);
+  document.body.appendChild(el);
+  document.documentElement.classList.add('lux-studio-open');
+  S.inerted = [];
+  Array.prototype.forEach.call(document.body.children, function(n){
+    if(n === el || n.tagName === 'SCRIPT' || n.hasAttribute('inert')) return;
+    n.setAttribute('inert', ''); S.inerted.push(n);
+  });
+  luxStudioBind(el);
+  luxStudioMedia();
+  luxStudioLayout();
+  if(lite) luxStudioNote(lite);
+  var go = function(){ el.classList.add('ls-in'); };
+  if(window.requestAnimationFrame) requestAnimationFrame(function(){ requestAnimationFrame(go); }); else go();
+  try { el.querySelector('.ls-back').focus({ preventScroll: true }); } catch(e){}
+  if(!/#studio$/.test(location.href)){ try { history.pushState({ luxStudio: 1 }, '', '#studio'); S.pushed = true; } catch(e){ S.pushed = false; } }
+  luxStudioSndUnlock();
+  luxStudioSndBtn();
+  luxStudioHintSoon();
+  luxStudioDust(true);
+}
+function luxStudioClose(fromPop){
+  var S = LUXSTUDIO, el = S.el;
+  if(!S.open || S.closing || !el) return;
+  S.closing = true;
+  luxStudioSndStop(300);
+  clearTimeout(S.hintT);
+  luxStudioDust(false);
+  el.classList.remove('ls-in'); el.classList.add('ls-out');
+  if(!fromPop){
+    try {
+      if(S.pushed && history.state && history.state.luxStudio) history.back();
+      else if(/#studio$/.test(location.href)) history.replaceState(null, '', location.href.replace(/#studio$/, ''));
+    } catch(e){}
+  }
+  S.pushed = false;
+  setTimeout(function(){
+    var v = el.querySelector('.ls-video');
+    try { v.pause(); v.removeAttribute('src'); v.load(); } catch(e){}
+    if(el.parentNode) el.parentNode.removeChild(el);
+    S.inerted.forEach(function(n){ n.removeAttribute('inert'); }); S.inerted = [];
+    document.documentElement.classList.remove('lux-studio-open');
+    S.el = null; S.open = false; S.closing = false;
+    var f = S.from; S.from = null;
+    try { if(f && f.focus) f.focus({ preventScroll: true }); else if(LUXMAP.stage && !LUXMAP.asleep) LUXMAP.stage.focus({ preventScroll: true }); } catch(e){}
+    try { if(LUXMAP.root && !LUXMAP.asleep && !LUXMAP.leaving) luxMapSndStart(); } catch(e){} // (la mappa riprende i suoi suoni)
+  }, luxMapReduced() ? 0 : 420);
+}
+function luxStudioBind(el){
+  var S = LUXSTUDIO, room = el.querySelector('.ls-room'), v = el.querySelector('.ls-video');
+  el.querySelector('.ls-back').addEventListener('click', function(){ luxStudioClose(false); });
+  el.querySelector('.ls-snd').addEventListener('click', luxStudioSndToggle);
+  el.querySelector('.ls-play').addEventListener('click', function(){
+    S.wantVid = true; luxStudioNote(null); luxStudioMedia(true);
+    try { el.querySelector('.ls-back').focus({ preventScroll: true }); } catch(e){}
+  });
+  v.addEventListener('playing', function(){ if(S.el === el){ el.classList.add('ls-live', 'ls-ready'); luxStudioNote(null); } });
+  v.addEventListener('error', function(){ el.classList.remove('ls-live'); });
+  // ogni tocco può dare il permesso di suonare (anche arrivando da mappa.html#studio, senza un tocco)
+  ['click', 'touchend', 'keydown'].forEach(function(ev){ el.addEventListener(ev, function(){ try { luxStudioSndUnlock(); } catch(e){} }, true); });
+  el.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ e.preventDefault(); luxStudioClose(false); return; }
+    if(e.key !== 'Tab') return;
+    var f = Array.prototype.filter.call(el.querySelectorAll('button'), function(b){ return !b.hidden && !b.closest('[hidden]') && !b.disabled; });
+    if(!f.length) return;
+    if(e.shiftKey && document.activeElement === f[0]){ e.preventDefault(); f[f.length - 1].focus(); }
+    else if(!e.shiftKey && document.activeElement === f[f.length - 1]){ e.preventDefault(); f[0].focus(); }
+    else if(f.indexOf(document.activeElement) === -1){ e.preventDefault(); f[0].focus(); }
+  });
+  // trascinare per guardarsi intorno (quando lo schermo taglia la stanza)
+  room.addEventListener('pointerdown', function(e){
+    if(!el.classList.contains('ls-pannable') || (e.button != null && e.button > 0)) return;
+    S.drag = { id: e.pointerId, x: e.clientX, y: e.clientY, ox: S.ox, oy: S.oy };
+    try { room.setPointerCapture(e.pointerId); } catch(err){}
+  });
+  room.addEventListener('pointermove', function(e){
+    var D = S.drag; if(!D || D.id !== e.pointerId) return;
+    S.ox = D.ox + (e.clientX - D.x); S.oy = D.oy + (e.clientY - D.y);
+    if(Math.abs(e.clientX - D.x) + Math.abs(e.clientY - D.y) > 4){ S.panned = true; var h = el.querySelector('.ls-hint'); if(h) h.hidden = true; }
+    luxStudioClamp(); luxStudioApply();
+  });
+  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function(ev){ room.addEventListener(ev, function(e){ if(S.drag && S.drag.id === e.pointerId) S.drag = null; }); });
+}
+// la foto subito, il video quando può (e se si vuole)
+function luxStudioMedia(byHand){
+  var S = LUXSTUDIO, el = S.el; if(!el) return;
+  var img = el.querySelector('.ls-poster'), v = el.querySelector('.ls-video');
+  el.classList.remove('ls-live');
+  img.onload = function(){ if(S.el === el){ el.classList.add('ls-ready'); luxStudioLayout(); } };
+  img.onerror = function(){ if(S.el === el) el.classList.add('ls-ready'); };
+  img.src = luxStudioSrc('webp', S.season, S.fmt);
+  if(!S.wantVid){ try { v.removeAttribute('src'); v.load(); } catch(e){} return; }
+  try {
+    v.muted = true; v.defaultMuted = true; v.playsInline = true;
+    v.src = luxStudioSrc('mp4', S.season, S.fmt);
+    var p = v.play();
+    if(p && p.catch) p.catch(function(){ // (l'iPhone a risparmio energetico non parte da solo: «Anima lo studio»; se il video manca, resta la foto)
+      setTimeout(function(){ if(S.el === el && !el.classList.contains('ls-live') && !v.error) luxStudioNote(''); }, 400);
+    });
+  } catch(e){}
+}
+function luxStudioNote(kind){
+  var el = LUXSTUDIO.el, n = el && el.querySelector('.ls-note'); if(!n) return;
+  if(kind == null){ n.hidden = true; return; }
+  var p = n.querySelector('p');
+  p.textContent = kind ? t('studio.' + kind) : ''; p.setAttribute('data-lst', kind ? 'studio.' + kind : '');
+  n.hidden = false;
+}
+// la stanza copre lo schermo (come una foto «a tutto schermo»); di partenza al centro c'è la poltrona
+function luxStudioLayout(){
+  var S = LUXSTUDIO, el = S.el; if(!el) return;
+  var pan = el.querySelector('.ls-pan'), W = el.clientWidth || window.innerWidth, H = el.clientHeight || window.innerHeight;
+  var d = LUX_STUDIO_DIM[S.fmt], sc = Math.max(W / d[0], H / d[1]);
+  S.W = W; S.H = H; S.dw = Math.ceil(d[0] * sc); S.dh = Math.ceil(d[1] * sc);
+  pan.style.width = S.dw + 'px'; pan.style.height = S.dh + 'px';
+  if(!S.panned){ var f = LUX_STUDIO_FOCUS[S.fmt]; S.ox = W / 2 - f[0] * S.dw; S.oy = H / 2 - f[1] * S.dh; }
+  luxStudioClamp(); luxStudioApply();
+  el.classList.toggle('ls-pannable', S.dw - W > 24 || S.dh - H > 24);
+  var cv = el.querySelector('.ls-dust');
+  if(cv){ var r = Math.min(window.devicePixelRatio || 1, 2); cv.width = Math.round(S.dw * r); cv.height = Math.round(S.dh * r); S.dustR = r; }
+}
+// la polvere che galleggia nella luce delle candele e del camino: pochi granelli, mai uguali (così il giro del video non si nota)
+function luxStudioDust(on){
+  var S = LUXSTUDIO, el = S.el;
+  if(window.cancelAnimationFrame) cancelAnimationFrame(S.dustRaf || 0);
+  S.dustRaf = 0;
+  if(!on || !el || luxMapReduced() || !window.requestAnimationFrame) return;
+  var cv = el.querySelector('.ls-dust'), c = cv && cv.getContext && cv.getContext('2d'); if(!c) return;
+  if(!S.dust){
+    S.dust = [];
+    for(var i = 0; i < 34; i++) S.dust.push({ x: Math.random(), y: Math.random(), r: .5 + Math.random() * 1.3, vx: (Math.random() - .5) * .006, vy: -.003 - Math.random() * .006, ph: Math.random() * 6.3, sp: .6 + Math.random() * 1.2 });
+  }
+  var last = 0;
+  var step = function(ts){
+    if(S.el !== el || !S.open || S.closing){ S.dustRaf = 0; return; }
+    S.dustRaf = requestAnimationFrame(step);
+    if(document.hidden || ts - last < 40) return; // (25 volte al secondo bastano)
+    var dt = last ? Math.min(.1, (ts - last) / 1000) : 0; last = ts;
+    var w = cv.width, h = cv.height, r = S.dustR || 1;
+    c.clearRect(0, 0, w, h);
+    S.dust.forEach(function(p){
+      p.x += p.vx * dt; p.y += p.vy * dt; p.ph += dt * p.sp;
+      if(p.y < -.02){ p.y = 1.02; p.x = Math.random(); } if(p.x < -.02) p.x = 1.02; else if(p.x > 1.02) p.x = -.02;
+      var a = .16 + .22 * (.5 + .5 * Math.sin(p.ph)), x = p.x * w, y = p.y * h, rr = p.r * r * 2.6;
+      var gr = c.createRadialGradient(x, y, 0, x, y, rr);
+      gr.addColorStop(0, 'rgba(255,226,170,' + a + ')'); gr.addColorStop(1, 'rgba(255,226,170,0)');
+      c.fillStyle = gr; c.beginPath(); c.arc(x, y, rr, 0, 6.2832); c.fill();
+    });
+  };
+  S.dustRaf = requestAnimationFrame(step);
+}
+function luxStudioClamp(){ var S = LUXSTUDIO; S.ox = Math.min(0, Math.max(S.W - S.dw, S.ox)); S.oy = Math.min(0, Math.max(S.H - S.dh, S.oy)); }
+function luxStudioApply(){ var S = LUXSTUDIO, p = S.el && S.el.querySelector('.ls-pan'); if(p) p.style.transform = 'translate3d(' + Math.round(S.ox) + 'px,' + Math.round(S.oy) + 'px,0)'; }
+function luxStudioHintSoon(){
+  var S = LUXSTUDIO; clearTimeout(S.hintT);
+  S.hintT = setTimeout(function(){
+    if(!S.open || S.closing || S.panned || !S.el || !S.el.classList.contains('ls-pannable')) return;
+    try { if(localStorage.getItem('lux_studio_pan') === '1') return; localStorage.setItem('lux_studio_pan', '1'); } catch(e){}
+    var h = S.el.querySelector('.ls-hint'); if(!h) return;
+    h.hidden = false; setTimeout(function(){ h.hidden = true; }, 4300);
+  }, 1500);
+}
+function luxStudioRelang(){
+  var el = LUXSTUDIO.el; if(!el) return;
+  el.querySelectorAll('[data-lst]').forEach(function(n){ var k = n.getAttribute('data-lst'); if(k) n.textContent = t(k); });
+  var d = el.querySelector('#lsDesc'); if(d) d.textContent = t('studio.desc') + ' ' + t('studio.d.' + LUXSTUDIO.season);
+  luxStudioSndBtn();
+}
+window.addEventListener('resize', function(){
+  var S = LUXSTUDIO; if(!S.open || !S.el) return;
+  clearTimeout(S.rzT);
+  S.rzT = setTimeout(function(){
+    if(!S.el) return;
+    var f = luxStudioFmt();
+    if(f !== S.fmt){ S.el.classList.remove('ls-' + S.fmt); S.fmt = f; S.el.classList.add('ls-' + f); S.panned = false; luxStudioMedia(); } // (il telefono girato: l'altro video)
+    luxStudioLayout();
+  }, 120);
+});
+window.addEventListener('popstate', function(){ if(LUXSTUDIO.open && !/#studio$/.test(location.href)) luxStudioClose(true); });
+document.addEventListener('visibilitychange', function(){
+  var S = LUXSTUDIO; if(!S.open || !S.el) return;
+  var v = S.el.querySelector('.ls-video');
+  if(document.hidden){ try { v.pause(); } catch(e){} luxStudioSndStop(120); return; }
+  try { if(S.wantVid && v.getAttribute('src')){ var p = v.play(); if(p && p.catch) p.catch(function(){}); } } catch(e){}
+  try { var c = LUXSND.ctx; if(c && c.state !== 'running'){ var pr = c.resume(); if(pr && pr.catch) pr.catch(function(){}); } } catch(e){}
+  luxStudioSndStart();
+});
+
+// ---------- i suoni dello studio (lo stesso motore della mappa: un contesto audio solo) ----------
+function luxStudioSndOn(){ try { return localStorage.getItem('lux_studio_sound') !== '0'; } catch(e){ return true; } }
+function luxStudioSndCtx(){
+  var c = luxMapSndCtx(), Z = LUXSTUDIO.snd; if(!c) return null;
+  if(!Z.g){ try { Z.g = c.createGain(); Z.g.gain.value = 0; Z.g.connect(c.destination); } catch(e){ return null; } }
+  return c;
+}
+function luxStudioSndUnlock(){
+  if(!LUXSTUDIO.open || !luxStudioSndOn() || !luxMapSndOk()) return;
+  var c = luxStudioSndCtx(); if(!c) return;
+  try {
+    if(c.state !== 'running'){
+      var s = c.createBufferSource(); s.buffer = c.createBuffer(1, 1, 22050); s.connect(c.destination); s.start(0); // (iPhone: un suono muto dentro il tocco)
+      var pr = c.resume ? c.resume() : null; if(pr && pr.catch) pr.catch(function(){});
+    }
+  } catch(e){}
+  luxStudioSndStart();
+}
+function luxStudioSndSrc(k){ return k === 'camino' ? LUX_STUDIO_SND.camino : k === 'gufo' ? LUX_DOOR_SOUNDS_MORE.gufo : LUX_MAP_SOUNDS[k]; }
+function luxStudioSndBuf(k){ return LUXSTUDIO.snd.buf[k] || (LUXSND.buf && LUXSND.buf[k]) || null; }
+function luxStudioSndFetch(k){
+  var Z = LUXSTUDIO.snd, c = luxStudioSndCtx(), src = luxStudioSndSrc(k);
+  if(!c || !src || luxStudioSndBuf(k) || Z.wait[k]) return;
+  Z.wait[k] = true;
+  luxMapSndGet(src).then(function(ab){
+    var ok = function(b){ Z.wait[k] = false; Z.buf[k] = b; luxStudioSndMix(); };
+    var ko = function(){ Z.wait[k] = false; };
+    try { var pr = c.decodeAudioData(ab, ok, ko); if(pr && pr.catch) pr.catch(ko); } catch(e){ ko(); }
+  }, function(){ Z.wait[k] = false; });
+}
+function luxStudioSndLoop(k, v){
+  var Z = LUXSTUDIO.snd, c = luxStudioSndCtx(), L = Z.loops[k], I = k === 'camino' ? LUX_STUDIO_CAMINO : LUX_MAP_SND[k], b = luxStudioSndBuf(k);
+  if(!c || !I || !Z.g) return;
+  if(!L){
+    if(v < .005 || !b) return;
+    try {
+      var src = c.createBufferSource(), g = c.createGain();
+      src.buffer = b; src.loop = true; src.loopStart = I.pad; src.loopEnd = I.pad + I.loop;
+      g.gain.value = 0;
+      if(k === 'vento' && c.createBiquadFilter){ var f = c.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 650; src.connect(f); f.connect(g); } // (il vento si sente da dentro, dietro i vetri)
+      else src.connect(g);
+      g.connect(Z.g);
+      src.start(c.currentTime + .03, I.pad + Math.random() * I.loop * .95);
+      L = Z.loops[k] = { src: src, g: g };
+    } catch(e){ return; }
+  }
+  try { L.g.gain.cancelScheduledValues(c.currentTime); L.g.gain.setTargetAtTime(v, c.currentTime, .7); } catch(e){ L.g.gain.value = v; }
+}
+function luxStudioSndMix(){
+  var Z = LUXSTUDIO.snd; if(!Z.on) return;
+  var M = LUX_STUDIO_MIX[LUXSTUDIO.season] || {}, t = Date.now() / 1000;
+  if(M.camino) luxStudioSndLoop('camino', M.camino * (.9 + .1 * Math.sin(t / 5.7)));
+  if(M.vento) luxStudioSndLoop('vento', M.vento * (.72 + .28 * Math.sin(t / 6.9)));
+}
+function luxStudioSndStart(){
+  var Z = LUXSTUDIO.snd, S = LUXSTUDIO;
+  if(Z.on || !S.open || S.closing || !luxStudioSndOn() || !luxMapSndOk() || document.hidden) return;
+  var c = luxStudioSndCtx(); if(!c) return;
+  Z.on = true;
+  try { if(c.state !== 'running'){ var pr = c.resume(); if(pr && pr.catch) pr.catch(function(){}); } } catch(e){}
+  var M = LUX_STUDIO_MIX[S.season] || {};
+  Object.keys(M).forEach(luxStudioSndFetch);
+  clearTimeout(Z.offT);
+  var g = Z.g.gain;
+  try { g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(1, c.currentTime + 1.6); } catch(e){ g.value = 1; }
+  luxStudioSndMix(); clearInterval(Z.mixI); Z.mixI = setInterval(luxStudioSndMix, 2500);
+  if(M.uccelli) luxStudioSndBirdNext(1600);
+  if(M.gufo) luxStudioSndOwlNext(6000);
+}
+function luxStudioSndStop(ms){
+  var Z = LUXSTUDIO.snd;
+  clearInterval(Z.mixI); clearTimeout(Z.birdT); clearTimeout(Z.owlT);
+  if(!Z.on) return;
+  Z.on = false;
+  var c = LUXSND.ctx; if(!c || !Z.g) return;
+  var tt = (ms == null ? 400 : ms) / 1000, g = Z.g.gain;
+  try { g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(0, c.currentTime + Math.max(.02, tt)); } catch(e){ g.value = 0; }
+  clearTimeout(Z.offT);
+  Z.offT = setTimeout(function(){
+    if(Z.on) return;
+    Object.keys(Z.loops).forEach(function(k){ try { Z.loops[k].src.stop(); Z.loops[k].g.disconnect(); } catch(e){} });
+    Z.loops = {};
+  }, (tt + .1) * 1000);
+}
+function luxStudioSndShot(k, part, gain, pan, lp){
+  var Z = LUXSTUDIO.snd, c = LUXSND.ctx, b = luxStudioSndBuf(k);
+  if(!Z.on || !c || !b || !Z.g) { if(!b) luxStudioSndFetch(k); return; }
+  try {
+    var s = c.createBufferSource(), g = c.createGain(), node = s;
+    s.buffer = b; g.gain.value = gain;
+    if(lp && c.createBiquadFilter){ var f = c.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = lp; node.connect(f); node = f; }
+    if(pan && c.createStereoPanner){ var p = c.createStereoPanner(); p.pan.value = pan; node.connect(p); node = p; }
+    node.connect(g); g.connect(Z.g);
+    if(part) s.start(c.currentTime + .02, part[0], part[1]); else s.start(c.currentTime + .02);
+  } catch(e){}
+}
+// gli uccelli fuori dalla finestra (primavera, estate) e il gufo nella notte d'inverno
+function luxStudioSndBirdNext(ms){ var Z = LUXSTUDIO.snd; clearTimeout(Z.birdT); Z.birdT = setTimeout(luxStudioSndBird, ms || (2800 + Math.random() * 6200)); }
+function luxStudioSndBird(){
+  var Z = LUXSTUDIO.snd; if(!Z.on) return;
+  var P = (LUX_MAP_SND.uccelli && LUX_MAP_SND.uccelli.parts) || {}, ks = Object.keys(P), M = LUX_STUDIO_MIX[LUXSTUDIO.season] || {};
+  if(ks.length) luxStudioSndShot('uccelli', P[ks[Math.floor(Math.random() * ks.length)]], .2 * (M.uccelli || 1), .35 + Math.random() * .4, 3400);
+  luxStudioSndBirdNext();
+}
+function luxStudioSndOwlNext(ms){ var Z = LUXSTUDIO.snd; clearTimeout(Z.owlT); Z.owlT = setTimeout(luxStudioSndOwl, ms || (18000 + Math.random() * 24000)); }
+function luxStudioSndOwl(){ var Z = LUXSTUDIO.snd; if(!Z.on) return; luxStudioSndShot('gufo', null, .2, .5, 2400); luxStudioSndOwlNext(); }
+function luxStudioSndBtn(){
+  var el = LUXSTUDIO.el, b = el && el.querySelector('.ls-snd'); if(!b) return;
+  if(!luxMapSndOk() || !(window.AudioContext || window.webkitAudioContext)){ b.hidden = true; return; }
+  var on = luxStudioSndOn(), k = on ? 'studio.sndOff' : 'studio.sndOn';
+  b.hidden = false;
+  b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  b.setAttribute('aria-label', t('studio.snd'));
+  b.title = t(k);
+}
+function luxStudioSndToggle(){
+  var on = !luxStudioSndOn();
+  try { localStorage.setItem('lux_studio_sound', on ? '1' : '0'); } catch(e){}
+  if(on) luxStudioSndUnlock(); else luxStudioSndStop(300);
+  luxStudioSndBtn();
+}
+window.__luxStudioOpen = luxStudioOpen; // (per le prove)
 
 // ================= v318: I REGNI DELLA CASA REALE (regno.html) =================
 // Ogni regno è una sezione gestita da chi lo custodisce (le persone «custodi»): la Biblioteca dei fumetti, lo Schedario
