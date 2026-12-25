@@ -1702,6 +1702,21 @@ Object.assign(STR.hi, {"notif.realmChar":"ने राज्य में ए�
 Object.assign(STR.bn, {"notif.realmChar":"রাজ্যে একটি চরিত্র যোগ করেছেন: «{title}»","radio.cantPlayNet":"এই রেডিও থেকে কোনো শব্দ আসছে না। সব রেডিওতে আর শুধু এই কম্পিউটারেই এমন হলে, কোনো অ্যান্টিভাইরাস (নিরাপদ সংযোগ পরীক্ষা) বা ব্রাউজারের এক্সটেনশন লাইভ রেডিও আটকে দিতে পারে।"});
 Object.assign(STR.ar, {"notif.realmChar":"أضاف شخصية إلى المملكة: «{title}»","radio.cantPlayNet":"لا يصل أي صوت من هذه الإذاعة. إذا حدث ذلك مع كل الإذاعات وعلى هذا الكمبيوتر فقط، فقد يكون برنامج مكافحة فيروسات (فحص الاتصالات الآمنة) أو إضافة في المتصفح يحجب البث المباشر."});
 Object.assign(STR.pnb, {"notif.realmChar":"نے بادشاہی وچ اک کردار جوڑیا: «{title}»","radio.cantPlayNet":"ایس ریڈیو توں کوئی آواز نہیں آ رہی۔ جے ایہہ ساریاں ریڈیواں نال تے صرف ایسے کمپیوٹر تے ہوندا اے، تے کوئی اینٹی وائرس (محفوظ کنکشناں دی جانچ) یا براؤزر دی ایکسٹینشن لائیو ریڈیو نوں روک رہی ہو سکدی اے۔"});
+// v323: i regni come un social (Mi piace, commenti, Condividi, il Diario, il profilo)
+Object.assign(STR.it, {"rg.likeA":"Mi piace: {n}","rg.commentsA":"Commenti: {n}","rg.share":"Condividi","rg.comments":"Commenti","rg.noComments":"Ancora nessun commento: scrivi il primo.","rg.commentPh":"Scrivi un commento…","rg.send":"Invia","rg.loginToComment":"Accedi per commentare","rg.cDel":"Togli il commento","rg.cDelQ":"Togliere questo commento?","rg.viewImg":"L'immagine intera","rg.openImg":"Apri l'immagine intera","rg.shareText":"«{title}» nel regno «{realm}», su LUX COMICS","rg.simg":"Immagine per i social","rg.simgSub":"Pronta per Instagram, Facebook e WhatsApp: scegli il formato.","rg.fmt.post":"Post 4:5","rg.fmt.square":"Quadrata 1:1","rg.fmt.story":"Storia 9:16","rg.simgWait":"Preparo l'immagine…","rg.simgDl":"Scarica","rg.simgShare":"Condividi l'immagine","rg.simgSaved":"Scaricata: la trovi nei download.","rg.simgFail":"Non riesco a preparare l'immagine: riprova.","rg.e.vuoto":"Scrivi qualcosa prima di inviare.","rg.e.troppi":"Troppi commenti in poco tempo: aspetta un minuto.","rg.e.pausa":"Il regno è in pausa: per ora non si commenta.","rg.e.permesso":"Puoi togliere solo i tuoi commenti.","diary.realm.opera":"ha pubblicato un fumetto nel regno «{realm}»","diary.realm.post":"ha scritto nella bacheca del regno «{realm}»","diary.realm.pers":"ha aggiunto un personaggio nel regno «{realm}»","diary.openRealm":"Apri nel regno","diary.kindRealm":"👑 Regni","profile.keeperOf":"Custode del regno «{name}»","notif.realmComment":"ha commentato nel regno: «{title}»"});
+Object.assign(STR.en, {"rg.likeA":"Likes: {n}","rg.commentsA":"Comments: {n}","rg.share":"Share","rg.comments":"Comments","rg.noComments":"No comments yet: write the first one.","rg.commentPh":"Write a comment…","rg.send":"Send","rg.loginToComment":"Sign in to comment","rg.cDel":"Remove comment","rg.cDelQ":"Remove this comment?","rg.viewImg":"The whole image","rg.openImg":"Open the whole image","rg.shareText":"“{title}” in the realm “{realm}”, on LUX COMICS","rg.simg":"Image for social media","rg.simgSub":"Ready for Instagram, Facebook and WhatsApp: choose the format.","rg.fmt.post":"Post 4:5","rg.fmt.square":"Square 1:1","rg.fmt.story":"Story 9:16","rg.simgWait":"Preparing the image…","rg.simgDl":"Download","rg.simgShare":"Share the image","rg.simgSaved":"Downloaded: you will find it in your downloads.","rg.simgFail":"I can't prepare the image: try again.","rg.e.vuoto":"Write something before sending.","rg.e.troppi":"Too many comments in a short time: wait a minute.","rg.e.pausa":"The realm is paused: no comments for now.","rg.e.permesso":"You can only remove your own comments.","diary.realm.opera":"published a comic in the realm “{realm}”","diary.realm.post":"posted on the notice board of the realm “{realm}”","diary.realm.pers":"added a character to the realm “{realm}”","diary.openRealm":"Open in the realm","diary.kindRealm":"👑 Realms","profile.keeperOf":"Keeper of the realm “{name}”","notif.realmComment":"commented in the realm: “{title}”"});
+Object.assign(STR.es, {"rg.likeA":"Me gusta: {n}","rg.commentsA":"Comentarios: {n}","rg.share":"Compartir","rg.comments":"Comentarios","rg.noComments":"Aún no hay comentarios: escribe el primero.","rg.commentPh":"Escribe un comentario…","rg.send":"Enviar","rg.loginToComment":"Inicia sesión para comentar","rg.cDel":"Quitar el comentario","rg.cDelQ":"¿Quitar este comentario?","rg.viewImg":"La imagen entera","rg.openImg":"Abrir la imagen entera","rg.shareText":"«{title}» en el reino «{realm}», en LUX COMICS","rg.simg":"Imagen para redes sociales","rg.simgSub":"Lista para Instagram, Facebook y WhatsApp: elige el formato.","rg.fmt.post":"Publicación 4:5","rg.fmt.square":"Cuadrada 1:1","rg.fmt.story":"Historia 9:16","rg.simgWait":"Preparando la imagen…","rg.simgDl":"Descargar","rg.simgShare":"Compartir la imagen","rg.simgSaved":"Descargada: la encontrarás en tus descargas.","rg.simgFail":"No consigo preparar la imagen: inténtalo de nuevo.","rg.e.vuoto":"Escribe algo antes de enviar.","rg.e.troppi":"Demasiados comentarios en poco tiempo: espera un minuto.","rg.e.pausa":"El reino está en pausa: por ahora no se puede comentar.","rg.e.permesso":"Solo puedes quitar tus propios comentarios.","diary.realm.opera":"publicó un cómic en el reino «{realm}»","diary.realm.post":"escribió en el tablón del reino «{realm}»","diary.realm.pers":"añadió un personaje al reino «{realm}»","diary.openRealm":"Abrir en el reino","diary.kindRealm":"👑 Reinos","profile.keeperOf":"Custodia el reino «{name}»","notif.realmComment":"comentó en el reino: «{title}»"});
+Object.assign(STR.fr, {"rg.likeA":"J'aime : {n}","rg.commentsA":"Commentaires : {n}","rg.share":"Partager","rg.comments":"Commentaires","rg.noComments":"Pas encore de commentaires : écrivez le premier.","rg.commentPh":"Écrivez un commentaire…","rg.send":"Envoyer","rg.loginToComment":"Connectez-vous pour commenter","rg.cDel":"Retirer le commentaire","rg.cDelQ":"Retirer ce commentaire ?","rg.viewImg":"L'image entière","rg.openImg":"Ouvrir l'image entière","rg.shareText":"« {title} » dans le royaume « {realm} », sur LUX COMICS","rg.simg":"Image pour les réseaux sociaux","rg.simgSub":"Prête pour Instagram, Facebook et WhatsApp : choisissez le format.","rg.fmt.post":"Publication 4:5","rg.fmt.square":"Carrée 1:1","rg.fmt.story":"Story 9:16","rg.simgWait":"Je prépare l'image…","rg.simgDl":"Télécharger","rg.simgShare":"Partager l'image","rg.simgSaved":"Téléchargée : elle est dans vos téléchargements.","rg.simgFail":"Impossible de préparer l'image : réessayez.","rg.e.vuoto":"Écrivez quelque chose avant d'envoyer.","rg.e.troppi":"Trop de commentaires en peu de temps : attendez une minute.","rg.e.pausa":"Le royaume est en pause : pas de commentaires pour le moment.","rg.e.permesso":"Vous ne pouvez retirer que vos propres commentaires.","diary.realm.opera":"a publié une BD dans le royaume « {realm} »","diary.realm.post":"a écrit sur le tableau du royaume « {realm} »","diary.realm.pers":"a ajouté un personnage au royaume « {realm} »","diary.openRealm":"Ouvrir dans le royaume","diary.kindRealm":"👑 Royaumes","profile.keeperOf":"Garde le royaume « {name} »","notif.realmComment":"a commenté dans le royaume : « {title} »"});
+Object.assign(STR.de, {"rg.likeA":"Gefällt mir: {n}","rg.commentsA":"Kommentare: {n}","rg.share":"Teilen","rg.comments":"Kommentare","rg.noComments":"Noch keine Kommentare: schreib den ersten.","rg.commentPh":"Schreib einen Kommentar…","rg.send":"Senden","rg.loginToComment":"Melde dich an, um zu kommentieren","rg.cDel":"Kommentar entfernen","rg.cDelQ":"Diesen Kommentar entfernen?","rg.viewImg":"Das ganze Bild","rg.openImg":"Das ganze Bild öffnen","rg.shareText":"„{title}“ im Reich „{realm}“, auf LUX COMICS","rg.simg":"Bild für soziale Netzwerke","rg.simgSub":"Fertig für Instagram, Facebook und WhatsApp: wähle das Format.","rg.fmt.post":"Beitrag 4:5","rg.fmt.square":"Quadratisch 1:1","rg.fmt.story":"Story 9:16","rg.simgWait":"Das Bild wird vorbereitet…","rg.simgDl":"Herunterladen","rg.simgShare":"Bild teilen","rg.simgSaved":"Heruntergeladen: du findest es in deinen Downloads.","rg.simgFail":"Das Bild lässt sich nicht vorbereiten: versuch es noch einmal.","rg.e.vuoto":"Schreib etwas, bevor du sendest.","rg.e.troppi":"Zu viele Kommentare in kurzer Zeit: warte eine Minute.","rg.e.pausa":"Das Reich ist pausiert: Kommentare sind gerade nicht möglich.","rg.e.permesso":"Du kannst nur deine eigenen Kommentare entfernen.","diary.realm.opera":"hat im Reich „{realm}“ einen Comic veröffentlicht","diary.realm.post":"hat am Schwarzen Brett des Reichs „{realm}“ geschrieben","diary.realm.pers":"hat dem Reich „{realm}“ eine Figur hinzugefügt","diary.openRealm":"Im Reich öffnen","diary.kindRealm":"👑 Reiche","profile.keeperOf":"Hütet das Reich „{name}“","notif.realmComment":"hat im Reich kommentiert: „{title}“"});
+Object.assign(STR.pt, {"rg.likeA":"Gostos: {n}","rg.commentsA":"Comentários: {n}","rg.share":"Partilhar","rg.comments":"Comentários","rg.noComments":"Ainda sem comentários: escreve o primeiro.","rg.commentPh":"Escreve um comentário…","rg.send":"Enviar","rg.loginToComment":"Inicia sessão para comentar","rg.cDel":"Remover o comentário","rg.cDelQ":"Remover este comentário?","rg.viewImg":"A imagem inteira","rg.openImg":"Abrir a imagem inteira","rg.shareText":"«{title}» no reino «{realm}», na LUX COMICS","rg.simg":"Imagem para as redes sociais","rg.simgSub":"Pronta para Instagram, Facebook e WhatsApp: escolhe o formato.","rg.fmt.post":"Publicação 4:5","rg.fmt.square":"Quadrada 1:1","rg.fmt.story":"Story 9:16","rg.simgWait":"A preparar a imagem…","rg.simgDl":"Descarregar","rg.simgShare":"Partilhar a imagem","rg.simgSaved":"Descarregada: está nas tuas transferências.","rg.simgFail":"Não consigo preparar a imagem: tenta de novo.","rg.e.vuoto":"Escreve alguma coisa antes de enviar.","rg.e.troppi":"Demasiados comentários em pouco tempo: espera um minuto.","rg.e.pausa":"O reino está em pausa: por agora não se comenta.","rg.e.permesso":"Só podes remover os teus comentários.","diary.realm.opera":"publicou uma BD no reino «{realm}»","diary.realm.post":"escreveu no mural do reino «{realm}»","diary.realm.pers":"adicionou uma personagem ao reino «{realm}»","diary.openRealm":"Abrir no reino","diary.kindRealm":"👑 Reinos","profile.keeperOf":"Guarda o reino «{name}»","notif.realmComment":"comentou no reino: «{title}»"});
+Object.assign(STR.ro, {"rg.likeA":"Aprecieri: {n}","rg.commentsA":"Comentarii: {n}","rg.share":"Distribuie","rg.comments":"Comentarii","rg.noComments":"Încă niciun comentariu: scrie-l pe primul.","rg.commentPh":"Scrie un comentariu…","rg.send":"Trimite","rg.loginToComment":"Conectează-te ca să comentezi","rg.cDel":"Șterge comentariul","rg.cDelQ":"Ștergi acest comentariu?","rg.viewImg":"Imaginea întreagă","rg.openImg":"Deschide imaginea întreagă","rg.shareText":"„{title}” în regatul „{realm}”, pe LUX COMICS","rg.simg":"Imagine pentru rețelele sociale","rg.simgSub":"Gata pentru Instagram, Facebook și WhatsApp: alege formatul.","rg.fmt.post":"Postare 4:5","rg.fmt.square":"Pătrată 1:1","rg.fmt.story":"Story 9:16","rg.simgWait":"Pregătesc imaginea…","rg.simgDl":"Descarcă","rg.simgShare":"Distribuie imaginea","rg.simgSaved":"Descărcată: o găsești în descărcări.","rg.simgFail":"Nu reușesc să pregătesc imaginea: încearcă din nou.","rg.e.vuoto":"Scrie ceva înainte să trimiți.","rg.e.troppi":"Prea multe comentarii în scurt timp: așteaptă un minut.","rg.e.pausa":"Regatul e în pauză: deocamdată nu se comentează.","rg.e.permesso":"Poți șterge doar comentariile tale.","diary.realm.opera":"a publicat o bandă desenată în regatul „{realm}”","diary.realm.post":"a scris la avizierul regatului „{realm}”","diary.realm.pers":"a adăugat un personaj în regatul „{realm}”","diary.openRealm":"Deschide în regat","diary.kindRealm":"👑 Regate","profile.keeperOf":"Păzește regatul „{name}”","notif.realmComment":"a comentat în regat: „{title}”"});
+Object.assign(STR.ru, {"rg.likeA":"Нравится: {n}","rg.commentsA":"Комментарии: {n}","rg.share":"Поделиться","rg.comments":"Комментарии","rg.noComments":"Комментариев пока нет: напишите первый.","rg.commentPh":"Напишите комментарий…","rg.send":"Отправить","rg.loginToComment":"Войдите, чтобы комментировать","rg.cDel":"Убрать комментарий","rg.cDelQ":"Убрать этот комментарий?","rg.viewImg":"Изображение целиком","rg.openImg":"Открыть изображение целиком","rg.shareText":"«{title}» в королевстве «{realm}» на LUX COMICS","rg.simg":"Изображение для соцсетей","rg.simgSub":"Готово для Instagram, Facebook и WhatsApp: выберите формат.","rg.fmt.post":"Пост 4:5","rg.fmt.square":"Квадрат 1:1","rg.fmt.story":"История 9:16","rg.simgWait":"Готовлю изображение…","rg.simgDl":"Скачать","rg.simgShare":"Поделиться изображением","rg.simgSaved":"Скачано: изображение в папке загрузок.","rg.simgFail":"Не удаётся подготовить изображение: попробуйте ещё раз.","rg.e.vuoto":"Напишите что-нибудь перед отправкой.","rg.e.troppi":"Слишком много комментариев за короткое время: подождите минуту.","rg.e.pausa":"Королевство на паузе: пока комментировать нельзя.","rg.e.permesso":"Можно убирать только свои комментарии.","diary.realm.opera":"опубликовал(а) комикс в королевстве «{realm}»","diary.realm.post":"написал(а) на доске королевства «{realm}»","diary.realm.pers":"добавил(а) персонажа в королевство «{realm}»","diary.openRealm":"Открыть в королевстве","diary.kindRealm":"👑 Королевства","profile.keeperOf":"Хранит королевство «{name}»","notif.realmComment":"прокомментировал(а) в королевстве: «{title}»"});
+Object.assign(STR.zh, {"rg.likeA":"赞：{n}","rg.commentsA":"评论：{n}","rg.share":"分享","rg.comments":"评论","rg.noComments":"还没有评论：来写第一条吧。","rg.commentPh":"写一条评论…","rg.send":"发送","rg.loginToComment":"登录后即可评论","rg.cDel":"删除评论","rg.cDelQ":"删除这条评论吗？","rg.viewImg":"完整图片","rg.openImg":"打开完整图片","rg.shareText":"LUX COMICS 王国「{realm}」中的「{title}」","rg.simg":"社交媒体图片","rg.simgSub":"适用于 Instagram、Facebook 和 WhatsApp：请选择尺寸。","rg.fmt.post":"帖子 4:5","rg.fmt.square":"方形 1:1","rg.fmt.story":"快拍 9:16","rg.simgWait":"正在生成图片…","rg.simgDl":"下载","rg.simgShare":"分享图片","rg.simgSaved":"已下载：可在下载文件夹中找到。","rg.simgFail":"无法生成图片：请重试。","rg.e.vuoto":"发送前请先写点内容。","rg.e.troppi":"短时间内评论太多：请等一分钟。","rg.e.pausa":"王国已暂停：暂时无法评论。","rg.e.permesso":"你只能删除自己的评论。","diary.realm.opera":"在王国「{realm}」发布了一部漫画","diary.realm.post":"在王国「{realm}」的公告板上发了帖","diary.realm.pers":"在王国「{realm}」添加了一个角色","diary.openRealm":"在王国中打开","diary.kindRealm":"👑 王国","profile.keeperOf":"王国「{name}」的守护者","notif.realmComment":"在王国中评论了：「{title}」"});
+Object.assign(STR.ja, {"rg.likeA":"いいね：{n}","rg.commentsA":"コメント：{n}","rg.share":"シェア","rg.comments":"コメント","rg.noComments":"まだコメントはありません。最初のコメントをどうぞ。","rg.commentPh":"コメントを書く…","rg.send":"送信","rg.loginToComment":"ログインしてコメント","rg.cDel":"コメントを削除","rg.cDelQ":"このコメントを削除しますか？","rg.viewImg":"画像の全体","rg.openImg":"画像の全体を開く","rg.shareText":"LUX COMICS の王国「{realm}」より「{title}」","rg.simg":"SNS用の画像","rg.simgSub":"Instagram・Facebook・WhatsApp 用：形式を選んでください。","rg.fmt.post":"投稿 4:5","rg.fmt.square":"正方形 1:1","rg.fmt.story":"ストーリー 9:16","rg.simgWait":"画像を準備しています…","rg.simgDl":"ダウンロード","rg.simgShare":"画像をシェア","rg.simgSaved":"ダウンロードしました。ダウンロードフォルダにあります。","rg.simgFail":"画像を準備できません。もう一度お試しください。","rg.e.vuoto":"送信する前に何か書いてください。","rg.e.troppi":"短時間にコメントが多すぎます。1分お待ちください。","rg.e.pausa":"王国は一時停止中です。いまはコメントできません。","rg.e.permesso":"削除できるのは自分のコメントだけです。","diary.realm.opera":"が王国「{realm}」でコミックを公開しました","diary.realm.post":"が王国「{realm}」の掲示板に書き込みました","diary.realm.pers":"が王国「{realm}」にキャラクターを追加しました","diary.openRealm":"王国で開く","diary.kindRealm":"👑 王国","profile.keeperOf":"王国「{name}」の守り手","notif.realmComment":"が王国でコメントしました：「{title}」"});
+Object.assign(STR.hi, {"rg.likeA":"पसंद: {n}","rg.commentsA":"टिप्पणियाँ: {n}","rg.share":"शेयर करें","rg.comments":"टिप्पणियाँ","rg.noComments":"अभी कोई टिप्पणी नहीं: पहली टिप्पणी लिखें।","rg.commentPh":"टिप्पणी लिखें…","rg.send":"भेजें","rg.loginToComment":"टिप्पणी करने के लिए साइन इन करें","rg.cDel":"टिप्पणी हटाएँ","rg.cDelQ":"यह टिप्पणी हटाएँ?","rg.viewImg":"पूरी तस्वीर","rg.openImg":"पूरी तस्वीर खोलें","rg.shareText":"LUX COMICS पर राज्य «{realm}» में «{title}»","rg.simg":"सोशल मीडिया के लिए तस्वीर","rg.simgSub":"Instagram, Facebook और WhatsApp के लिए तैयार: फ़ॉर्मैट चुनें।","rg.fmt.post":"पोस्ट 4:5","rg.fmt.square":"चौकोर 1:1","rg.fmt.story":"स्टोरी 9:16","rg.simgWait":"तस्वीर तैयार हो रही है…","rg.simgDl":"डाउनलोड","rg.simgShare":"तस्वीर शेयर करें","rg.simgSaved":"डाउनलोड हो गई: यह आपके डाउनलोड में है।","rg.simgFail":"तस्वीर तैयार नहीं हो पाई: फिर से कोशिश करें।","rg.e.vuoto":"भेजने से पहले कुछ लिखें।","rg.e.troppi":"थोड़े समय में बहुत सारी टिप्पणियाँ: एक मिनट रुकें।","rg.e.pausa":"राज्य रुका हुआ है: अभी टिप्पणी नहीं हो सकती।","rg.e.permesso":"आप सिर्फ़ अपनी टिप्पणियाँ हटा सकते हैं।","diary.realm.opera":"ने राज्य «{realm}» में एक कॉमिक प्रकाशित की","diary.realm.post":"ने राज्य «{realm}» के सूचना-पट पर लिखा","diary.realm.pers":"ने राज्य «{realm}» में एक पात्र जोड़ा","diary.openRealm":"राज्य में खोलें","diary.kindRealm":"👑 राज्य","profile.keeperOf":"राज्य «{name}» के संरक्षक","notif.realmComment":"ने राज्य में टिप्पणी की: «{title}»"});
+Object.assign(STR.bn, {"rg.likeA":"পছন্দ: {n}","rg.commentsA":"মন্তব্য: {n}","rg.share":"শেয়ার করুন","rg.comments":"মন্তব্য","rg.noComments":"এখনও কোনো মন্তব্য নেই: প্রথমটি লিখুন।","rg.commentPh":"একটি মন্তব্য লিখুন…","rg.send":"পাঠান","rg.loginToComment":"মন্তব্য করতে সাইন ইন করুন","rg.cDel":"মন্তব্য সরান","rg.cDelQ":"এই মন্তব্যটি সরাবেন?","rg.viewImg":"পুরো ছবি","rg.openImg":"পুরো ছবি খুলুন","rg.shareText":"LUX COMICS-এ «{realm}» রাজ্যে «{title}»","rg.simg":"সোশ্যাল মিডিয়ার জন্য ছবি","rg.simgSub":"Instagram, Facebook ও WhatsApp-এর জন্য তৈরি: ফরম্যাট বেছে নিন।","rg.fmt.post":"পোস্ট 4:5","rg.fmt.square":"বর্গাকার 1:1","rg.fmt.story":"স্টোরি 9:16","rg.simgWait":"ছবি তৈরি হচ্ছে…","rg.simgDl":"ডাউনলোড","rg.simgShare":"ছবি শেয়ার করুন","rg.simgSaved":"ডাউনলোড হয়েছে: আপনার ডাউনলোডে পাবেন।","rg.simgFail":"ছবি তৈরি করা গেল না: আবার চেষ্টা করুন।","rg.e.vuoto":"পাঠানোর আগে কিছু লিখুন।","rg.e.troppi":"অল্প সময়ে অনেক মন্তব্য: এক মিনিট অপেক্ষা করুন।","rg.e.pausa":"রাজ্যটি বিরতিতে আছে: এখন মন্তব্য করা যাবে না।","rg.e.permesso":"আপনি শুধু নিজের মন্তব্য সরাতে পারেন।","diary.realm.opera":"«{realm}» রাজ্যে একটি কমিক প্রকাশ করেছেন","diary.realm.post":"«{realm}» রাজ্যের নোটিশ বোর্ডে লিখেছেন","diary.realm.pers":"«{realm}» রাজ্যে একটি চরিত্র যোগ করেছেন","diary.openRealm":"রাজ্যে খুলুন","diary.kindRealm":"👑 রাজ্য","profile.keeperOf":"«{name}» রাজ্যের রক্ষক","notif.realmComment":"রাজ্যে মন্তব্য করেছেন: «{title}»"});
+Object.assign(STR.ar, {"rg.likeA":"إعجاب: {n}","rg.commentsA":"تعليقات: {n}","rg.share":"مشاركة","rg.comments":"التعليقات","rg.noComments":"لا توجد تعليقات بعد: اكتب أول تعليق.","rg.commentPh":"اكتب تعليقًا…","rg.send":"إرسال","rg.loginToComment":"سجّل الدخول للتعليق","rg.cDel":"إزالة التعليق","rg.cDelQ":"هل تريد إزالة هذا التعليق؟","rg.viewImg":"الصورة كاملة","rg.openImg":"افتح الصورة كاملة","rg.shareText":"«{title}» في مملكة «{realm}» على LUX COMICS","rg.simg":"صورة لوسائل التواصل","rg.simgSub":"جاهزة لإنستغرام وفيسبوك وواتساب: اختر المقاس.","rg.fmt.post":"منشور 4:5","rg.fmt.square":"مربعة 1:1","rg.fmt.story":"قصة 9:16","rg.simgWait":"جارٍ تجهيز الصورة…","rg.simgDl":"تنزيل","rg.simgShare":"مشاركة الصورة","rg.simgSaved":"تم التنزيل: ستجدها في التنزيلات.","rg.simgFail":"تعذّر تجهيز الصورة: حاول مرة أخرى.","rg.e.vuoto":"اكتب شيئًا قبل الإرسال.","rg.e.troppi":"تعليقات كثيرة في وقت قصير: انتظر دقيقة.","rg.e.pausa":"المملكة متوقفة مؤقتًا: لا تعليقات الآن.","rg.e.permesso":"يمكنك إزالة تعليقاتك فقط.","diary.realm.opera":"نشر قصة مصوّرة في مملكة «{realm}»","diary.realm.post":"كتب في لوحة مملكة «{realm}»","diary.realm.pers":"أضاف شخصية إلى مملكة «{realm}»","diary.openRealm":"افتح في المملكة","diary.kindRealm":"👑 الممالك","profile.keeperOf":"من حرّاس مملكة «{name}»","notif.realmComment":"علّق في المملكة: «{title}»"});
+Object.assign(STR.pnb, {"rg.likeA":"پسند: {n}","rg.commentsA":"تبصرے: {n}","rg.share":"شیئر کرو","rg.comments":"تبصرے","rg.noComments":"ہالے کوئی تبصرہ نہیں: پہلا تسی لکھو۔","rg.commentPh":"تبصرہ لکھو…","rg.send":"بھیجو","rg.loginToComment":"تبصرہ کرن لئی لاگ ان کرو","rg.cDel":"تبصرہ ہٹاؤ","rg.cDelQ":"ایہہ تبصرہ ہٹانا اے؟","rg.viewImg":"پوری تصویر","rg.openImg":"پوری تصویر کھولو","rg.shareText":"LUX COMICS تے بادشاہی «{realm}» وچ «{title}»","rg.simg":"سوشل میڈیا لئی تصویر","rg.simgSub":"Instagram، Facebook تے WhatsApp لئی تیار: فارمیٹ چنو۔","rg.fmt.post":"پوسٹ 4:5","rg.fmt.square":"چورس 1:1","rg.fmt.story":"سٹوری 9:16","rg.simgWait":"تصویر تیار ہو رہی اے…","rg.simgDl":"ڈاؤن لوڈ","rg.simgShare":"تصویر شیئر کرو","rg.simgSaved":"ڈاؤن لوڈ ہو گئی: تہاڈے ڈاؤن لوڈز وچ اے۔","rg.simgFail":"تصویر تیار نہیں ہو سکی: فیر کوشش کرو۔","rg.e.vuoto":"بھیجن توں پہلاں کجھ لکھو۔","rg.e.troppi":"تھوڑے ویلے وچ بہت سارے تبصرے: اک منٹ رکو۔","rg.e.pausa":"بادشاہی رکی ہوئی اے: ہالے تبصرہ نہیں ہو سکدا۔","rg.e.permesso":"تسی صرف اپنے تبصرے ہٹا سکدے او۔","diary.realm.opera":"نے بادشاہی «{realm}» وچ اک کامک چھاپی","diary.realm.post":"نے بادشاہی «{realm}» دے بورڈ تے لکھیا","diary.realm.pers":"نے بادشاہی «{realm}» وچ اک کردار جوڑیا","diary.openRealm":"بادشاہی وچ کھولو","diary.kindRealm":"👑 بادشاہیاں","profile.keeperOf":"بادشاہی «{name}» دے رکھوالیاں وچوں","notif.realmComment":"نے بادشاہی وچ تبصرہ کیتا: «{title}»"});
 // v318: i regni della Casa Reale
 Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
 Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
@@ -18362,6 +18377,375 @@ function luxStudioSndToggle(){
 }
 window.__luxStudioOpen = luxStudioOpen; // (per le prove)
 
+/* ================= v323: I REGNI COME UN SOCIAL =================
+   Nel regno: le immagini in un formato da social (quello dell'immagine, ma fra 4:5 in verticale e 1,91:1 in orizzontale;
+   toccandole si aprono intere), «Mi piace», commenti e «Condividi» sotto ogni lavoro pubblicato (fumetti, bacheca,
+   personaggi), con l'immagine pronta per Instagram, Facebook e WhatsApp in tre formati (post 4:5, quadrata, storia 9:16).
+   «Mi piace» e commenti sono quelli del Diario della community: ogni lavoro pubblicato in un regno compare lì da solo
+   (lo fa Supabase, regni_social_v323.sql), con gli stessi numeri. Sul profilo: «Custode del regno …».
+   Senza la parte di Supabase (non ancora installata) resta solo «Condividi»: niente si rompe. */
+var LUX_RG_SOC_IC = {
+  heart: '<svg class="rg-soc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2s-7.4-4.4-8.9-9.2C2 7.7 4.3 4.8 7.4 4.8c2 0 3.6 1.1 4.6 2.7 1-1.6 2.6-2.7 4.6-2.7 3.1 0 5.4 2.9 4.3 6.2-1.5 4.8-8.9 9.2-8.9 9.2z"/></svg>',
+  chat: '<svg class="rg-soc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h15a1.5 1.5 0 0 1 1.5 1.5v8.5a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.5V17h-1A1.5 1.5 0 0 1 3 15.5V7a1.5 1.5 0 0 1 1.5-1.5z"/></svg>',
+  share: '<svg class="rg-soc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11M8 7.5l4-4 4 4"/><path d="M5.5 11.5v7a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-7"/></svg>'
+};
+// ---- i numeri del regno (realm_social): per ogni lavoro pubblicato il suo post nel Diario, i «Mi piace», i commenti
+function luxRealmSocLoad(){
+  return luxRealmCall('realm_social', { p_key: LUX_REALM.key }).then(function(m){ LUX_REALM.soc = m && typeof m === 'object' && !Array.isArray(m) ? m : {}; return true; },
+    function(){ LUX_REALM.soc = null; return false; });
+}
+function luxRealmSoc(id){ return LUX_REALM.soc && id ? LUX_REALM.soc[id] || null : null; }
+// un lavoro come lo vede chi condivide (e come sta nel Diario): { key, name, kind, id, title, text, img, mature }
+function luxRealmShareItem(kind, x){
+  var d = LUX_REALM.d || {};
+  return { key: LUX_REALM.key, name: d.name || '', kind: kind, id: x.id, title: (kind === 'pers' ? x.name : x.title) || '',
+    text: kind === 'opera' ? (x.synopsis || '') : kind === 'post' ? (x.body || '') : (x.epithet || x.about || ''),
+    img: (kind === 'opera' ? x.cover : x.image) || '', mature: kind === 'opera' && !!x.mature };
+}
+function luxRealmItemHash(kind, id){ return (kind === 'opera' ? 'w-' : kind === 'post' ? 'p-' : 'c-') + id; }
+function luxRealmItemUrl(it){ return LUX_SITE + '/regno.html?r=' + encodeURIComponent(it.key) + '#' + luxRealmItemHash(it.kind, it.id); }
+function luxRealmNameOf(key, name){ return name || t('rg.def.' + key); }
+function luxRealmCrestFor(key, cls){
+  var look = LUX_REALM_LOOK[key] || LUX_REALM_LOOK.naery;
+  return '<svg class="' + (cls || 'rg-crest') + '" viewBox="0 0 120 120" aria-hidden="true">' + LUX_REALM_CREST[look.crest] + '</svg>';
+}
+function luxRealmLookStyle(key){ var l = LUX_REALM_LOOK[key] || LUX_REALM_LOOK.naery; return '--rg-a:' + l.a + ';--rg-b:' + l.b + ';--rg-c:' + l.c; }
+function luxRealmItemOf(kind, id){
+  var d = LUX_REALM.d; if(!d) return null;
+  return luxRealmFind(kind === 'opera' ? d.works : kind === 'post' ? d.posts : d.chars, id);
+}
+
+// ---- la barra sotto un lavoro pubblicato: ♥ «Mi piace», commenti, Condividi
+function luxRealmSocBar(kind, x, compact){
+  if(!x || x.status !== 'pubblicato') return '';
+  var s = luxRealmSoc(x.id), h = '<div class="rg-soc' + (compact ? ' rg-soc-s' : '') + '" data-kind="' + kind + '" data-id="' + x.id + '">';
+  if(s){
+    h += '<button type="button" class="rg-soc-b rg-like' + (s.liked ? ' on' : '') + '" data-rg="like" data-id="' + x.id + '" aria-pressed="' + (s.liked ? 'true' : 'false') + '" aria-label="' +
+        luxRealmEsc(t('rg.likeA').replace('{n}', s.likes || 0)) + '">' + LUX_RG_SOC_IC.heart + '<span class="n">' + (s.likes || 0) + '</span></button>' +
+      '<button type="button" class="rg-soc-b" data-rg="comments" data-kind="' + kind + '" data-id="' + x.id + '" aria-label="' + luxRealmEsc(t('rg.commentsA').replace('{n}', s.comments || 0)) + '">' +
+        LUX_RG_SOC_IC.chat + '<span class="n">' + (s.comments || 0) + '</span></button>';
+  }
+  h += '<button type="button" class="rg-soc-b rg-soc-share" data-rg="share" data-kind="' + kind + '" data-id="' + x.id + '" aria-label="' + luxRealmEsc(t('rg.share')) + '">' +
+    LUX_RG_SOC_IC.share + (compact ? '' : '<span>' + luxRealmEsc(t('rg.share')) + '</span>') + '</button>';
+  return h + '</div>';
+}
+function luxRealmCBox(kind, id){ return '<div class="rg-cbox" data-kind="' + kind + '" data-id="' + id + '" hidden></div>'; }
+function luxRealmSocPaint(id){
+  var s = luxRealmSoc(id); if(!s) return;
+  Array.prototype.forEach.call(document.querySelectorAll('.rg-soc[data-id="' + id + '"]'), function(bar){
+    var l = bar.querySelector('[data-rg=like]'), c = bar.querySelector('[data-rg=comments]');
+    if(l){ l.classList.toggle('on', !!s.liked); l.setAttribute('aria-pressed', s.liked ? 'true' : 'false'); l.querySelector('.n').textContent = s.likes || 0; l.setAttribute('aria-label', t('rg.likeA').replace('{n}', s.likes || 0)); }
+    if(c){ c.querySelector('.n').textContent = s.comments || 0; c.setAttribute('aria-label', t('rg.commentsA').replace('{n}', s.comments || 0)); }
+  });
+}
+// i tocchi nuovi del regno (true: gestito qui)
+function luxRealmSocClick(a, b, id){
+  if(a === 'like'){ luxRealmLike(id); return true; }
+  if(a === 'comments'){ luxRealmComments(b.getAttribute('data-kind'), id, b); return true; }
+  if(a === 'share'){ var k = b.getAttribute('data-kind'), x = luxRealmItemOf(k, id); if(x) luxRealmShareOpen(luxRealmShareItem(k, x)); return true; }
+  if(a === 'view'){ luxRealmView(b.getAttribute('data-src'), b.getAttribute('data-alt') || ''); return true; }
+  if(a === 'cdel'){ luxRealmCDel(id, b); return true; }
+  if(a === 'clogin'){ if(typeof openAuth === 'function') openAuth('login'); return true; }
+  return false;
+}
+function luxRealmLike(id){
+  if(!(typeof isSignedIn === 'function' && isSignedIn())){ if(typeof openAuth === 'function') openAuth('login'); return; }
+  var s = luxRealmSoc(id); if(!s || s.busy) return;
+  var on = !s.liked;
+  s.busy = true; s.liked = on; s.likes = Math.max(0, (s.likes || 0) + (on ? 1 : -1)); luxRealmSocPaint(id);
+  luxRealmCall('realm_like', { p_post: s.post, p_on: on }).then(function(r){ s.liked = !!(r && r.liked); if(r && typeof r.likes === 'number') s.likes = r.likes; },
+    function(e){ s.liked = !on; s.likes = Math.max(0, (s.likes || 0) + (on ? -1 : 1)); luxToast(luxRealmErr(e.code)); })
+    .then(function(){ s.busy = false; luxRealmSocPaint(id); });
+}
+// i commenti: sotto il messaggio della bacheca, in fondo al fumetto, nella scheda del personaggio
+function luxRealmComments(kind, id, b){
+  var host = b && b.closest ? b.closest('.rg-post, .rg-reader, .rg-dlg-box') : null, box = host ? host.querySelector('.rg-cbox[data-id="' + id + '"]') : null;
+  if(box){
+    if(box.hidden){ box.hidden = false; luxRealmCLoad(box); var ta0 = box.querySelector('textarea'); if(ta0) try { ta0.focus({ preventScroll: true }); } catch(e){} }
+    else box.hidden = true;
+    return;
+  }
+  LUX_REALM.openC = id; // (dalla scheda piccola: si apre il lavoro, con i commenti)
+  if(kind === 'opera') luxRealmOpenWork(id);
+  else if(kind === 'pers') luxRealmShowChar(id);
+  else { var p = document.getElementById('p-' + id), bb = p && p.querySelector('[data-rg=comments]'); if(bb) luxRealmComments(kind, id, bb); }
+}
+function luxRealmCOpenWanted(root){
+  var id = LUX_REALM.openC; if(!id || !root) return;
+  var box = root.querySelector('.rg-cbox[data-id="' + id + '"]');
+  if(!box) return;
+  LUX_REALM.openC = null; box.hidden = false; luxRealmCLoad(box);
+  setTimeout(function(){ try { box.scrollIntoView({ block: 'nearest' }); } catch(e){} }, 60);
+}
+function luxRealmCLoad(box){
+  var id = box.getAttribute('data-id'), s = luxRealmSoc(id);
+  if(!s){ box.hidden = true; return; }
+  box.innerHTML = '<p class="rg-small">' + luxRealmEsc(t('rg.loading')) + '</p>';
+  luxRealmCall('realm_comments', { p_post: s.post }).then(function(list){ luxRealmCDraw(box, Array.isArray(list) ? list : []); },
+    function(e){ box.innerHTML = '<p class="rg-err">' + luxRealmEsc(luxRealmErr(e.code)) + '</p>'; });
+}
+function luxRealmCDraw(box, list){
+  var id = box.getAttribute('data-id'), h = '<h3 class="rg-c-h">' + luxRealmEsc(t('rg.comments')) + '</h3>';
+  h += list.length ? '<ul class="rg-c-list">' + list.map(luxRealmCItem).join('') + '</ul>' : '<p class="rg-small rg-c-none">' + luxRealmEsc(t('rg.noComments')) + '</p>';
+  if(typeof isSignedIn === 'function' && isSignedIn()){
+    h += '<form class="rg-c-form" data-rgc="1" data-id="' + id + '"><label class="rg-sr" for="rgCT-' + id + '">' + luxRealmEsc(t('rg.commentPh')) + '</label>' +
+      '<textarea id="rgCT-' + id + '" maxlength="1000" rows="2" placeholder="' + luxRealmEsc(t('rg.commentPh')) + '"></textarea>' +
+      '<button type="submit" class="rg-btn rg-btn-main">' + luxRealmEsc(t('rg.send')) + '</button></form>';
+  } else h += '<button type="button" class="rg-btn" data-rg="clogin">' + luxRealmEsc(t('rg.loginToComment')) + '</button>';
+  box.innerHTML = h;
+}
+function luxRealmCItem(c){
+  var who = c.who || {}, name = who.name || who.username || t('notif.someone');
+  var nm = who.id ? '<a href="profile.html?user=' + encodeURIComponent(who.id) + '">' + luxRealmEsc(name) + '</a>' : '<b>' + luxRealmEsc(name) + '</b>';
+  return '<li class="rg-c" data-cid="' + luxRealmEsc(c.id) + '"><img class="rg-c-av" src="' + luxRealmEsc(avatarSrc(who.avatar, name, who.id || name, 64)) + '" alt="" loading="lazy" decoding="async">' +
+    '<div class="rg-c-b"><p class="rg-c-meta">' + nm + ' · <span>' + luxRealmEsc(notifTimeAgo(c.at)) + '</span></p><p class="rg-c-tx">' + renderBodyHtml(String(c.body || '')).replace(/\n/g, '<br>') + '</p></div>' +
+    (c.del ? '<button type="button" class="rg-mini rg-c-del" data-rg="cdel" data-id="' + luxRealmEsc(c.id) + '" aria-label="' + luxRealmEsc(t('rg.cDel')) + '">' + luxRealmIc('x') + '</button>' : '') + '</li>';
+}
+function luxRealmCSend(form){
+  var id = form.getAttribute('data-id'), s = luxRealmSoc(id), ta = form.querySelector('textarea'), btn = form.querySelector('button[type=submit]');
+  var tx = String((ta && ta.value) || '').trim();
+  if(!s || !tx || (btn && btn.disabled)) return;
+  if(btn) btn.disabled = true;
+  luxRealmCall('realm_comment_add', { p_post: s.post, p_body: tx }).then(function(c){
+    ta.value = '';
+    s.comments = (s.comments || 0) + 1; luxRealmSocPaint(id);
+    var box = form.closest('.rg-cbox'), ul = box && box.querySelector('.rg-c-list');
+    if(box && !ul){ ul = document.createElement('ul'); ul.className = 'rg-c-list'; var none = box.querySelector('.rg-c-none'); if(none) none.parentNode.replaceChild(ul, none); else box.insertBefore(ul, form); }
+    if(ul) ul.insertAdjacentHTML('beforeend', luxRealmCItem(c));
+  }, function(e){ luxToast(luxRealmErr(e.code)); }).then(function(){ if(btn) btn.disabled = false; });
+}
+function luxRealmCDel(cid, b){
+  if(!window.confirm(t('rg.cDelQ'))) return;
+  var li = b.closest('.rg-c'), box = b.closest('.rg-cbox'), id = box && box.getAttribute('data-id');
+  b.disabled = true;
+  luxRealmCall('realm_comment_del', { p_id: cid }).then(function(){
+    if(li) li.remove();
+    var s = luxRealmSoc(id); if(s){ s.comments = Math.max(0, (s.comments || 0) - 1); luxRealmSocPaint(id); }
+  }, function(e){ b.disabled = false; luxToast(luxRealmErr(e.code)); });
+}
+
+// ---- l'immagine intera (toccando una foto della bacheca o di un personaggio)
+function luxRealmView(src, alt){
+  if(!src) return;
+  var v = document.getElementById('rgView');
+  if(!v){
+    v = document.createElement('div'); v.id = 'rgView'; v.className = 'rg-view'; v.hidden = true;
+    v.setAttribute('role', 'dialog'); v.setAttribute('aria-modal', 'true'); v.setAttribute('aria-label', t('rg.viewImg'));
+    document.body.appendChild(v);
+    v.addEventListener('click', function(){ luxRealmViewClose(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !v.hidden){ e.stopPropagation(); luxRealmViewClose(); } }, true);
+  }
+  v._back = document.activeElement;
+  v.innerHTML = '<button type="button" class="rg-view-x" aria-label="' + luxRealmEsc(t('rg.close')) + '">' + luxRealmIc('x') + '</button><img src="' + luxRealmEsc(src) + '" alt="' + luxRealmEsc(alt) + '">';
+  v.hidden = false;
+  document.documentElement.classList.add('rg-noscroll');
+  try { v.querySelector('.rg-view-x').focus({ preventScroll: true }); } catch(e){}
+}
+function luxRealmViewClose(){
+  var v = document.getElementById('rgView'); if(!v || v.hidden) return;
+  v.hidden = true; v.innerHTML = '';
+  if(!document.querySelector('#rgDlg:not([hidden]), #rgReader:not([hidden])')) document.documentElement.classList.remove('rg-noscroll');
+  var f = v._back; v._back = null; if(f && f.focus && document.body.contains(f)) try { f.focus({ preventScroll: true }); } catch(e){}
+}
+// il formato: quello dell'immagine, ma fra 4:5 (in verticale) e 1,91:1 (in orizzontale), come nei social
+function luxFitImg(im){
+  var w = im.naturalWidth, h = im.naturalHeight, box = im.parentNode;
+  if(!w || !h || !box || !box.style) return;
+  var r = Math.max(0.8, Math.min(1.91, w / h));
+  box.style.aspectRatio = String(Math.round(r * 10000) / 10000);
+}
+function luxFitAll(root){ Array.prototype.forEach.call((root || document).querySelectorAll('img.lux-fit'), function(im){ if(im.complete && im.naturalWidth) luxFitImg(im); }); }
+document.addEventListener('load', function(e){ var im = e.target; if(im && im.tagName === 'IMG' && im.classList.contains('lux-fit')) luxFitImg(im); }, true);
+
+// ---- Condividi: le app, e l'immagine per i social in tre formati
+function luxRealmMatureOk(){ try { return typeof matureOnThisVisit === 'function' && matureOnThisVisit(); } catch(e){ return false; } }
+function luxRealmShareOpen(it){
+  var nm = luxRealmNameOf(it.key, it.name), hide = it.mature, img = it.img ? luxRealmFile(it.img) : '';
+  openSharePanel({ title: it.title, sub: nm, text: t('rg.shareText').replace('{title}', it.title).replace('{realm}', nm), url: luxRealmItemUrl(it),
+    image: hide ? '' : img, cover: hide ? '' : img, extra: function(box){ luxRealmShareExtra(box, it); } });
+}
+var LUX_RG_FMT = { post: [1080, 1350], square: [1080, 1080], story: [1080, 1920] };
+function luxRealmShareExtra(box, it){
+  var sheet = box.querySelector('.lux-share-sheet'), note = box.querySelector('.lux-share-note');
+  if(!sheet) return;
+  var sec = document.createElement('div');
+  sec.className = 'rg-simg';
+  sec.innerHTML = '<h4>' + luxRealmEsc(t('rg.simg')) + '</h4><p>' + luxRealmEsc(t('rg.simgSub')) + '</p>' +
+    '<div class="rg-simg-fmts" role="group" aria-label="' + luxRealmEsc(t('rg.simg')) + '">' + Object.keys(LUX_RG_FMT).map(function(k){
+      return '<button type="button" class="rg-simg-fmt" data-rgfmt="' + k + '"><i class="rg-simg-shape rg-simg-' + k + '"></i><span>' + luxRealmEsc(t('rg.fmt.' + k)) + '</span></button>'; }).join('') + '</div>' +
+    '<div class="rg-simg-stage" hidden><canvas width="1080" height="1350" role="img" aria-label="' + luxRealmEsc(t('rg.simg')) + '"></canvas><p class="rg-simg-wait" hidden>' + luxRealmEsc(t('rg.simgWait')) + '</p></div>' +
+    '<div class="rg-simg-acts" hidden><button type="button" class="btn btn-primary btn-sm" data-rgs="dl">' + luxRealmEsc(t('rg.simgDl')) + '</button>' +
+    '<button type="button" class="btn btn-ghost btn-sm" data-rgs="share" hidden>' + luxRealmEsc(t('rg.simgShare')) + '</button></div><p class="rg-simg-msg" hidden></p>';
+  if(note) sheet.insertBefore(sec, note); else sheet.appendChild(sec);
+  var cv = sec.querySelector('canvas'), cur = null, seq = 0;
+  var msg = function(s){ var m = sec.querySelector('.rg-simg-msg'); m.textContent = s || ''; m.hidden = !s; };
+  sec.addEventListener('click', function(e){
+    var f = e.target.closest('[data-rgfmt]'), a = e.target.closest('[data-rgs]');
+    if(f){
+      var k = f.getAttribute('data-rgfmt'), n = ++seq;
+      Array.prototype.forEach.call(sec.querySelectorAll('[data-rgfmt]'), function(x){ x.classList.toggle('on', x === f); x.setAttribute('aria-pressed', x === f ? 'true' : 'false'); });
+      sec.querySelector('.rg-simg-stage').hidden = false; sec.querySelector('.rg-simg-wait').hidden = false; sec.querySelector('.rg-simg-acts').hidden = true; msg('');
+      cv.className = 'rg-simg-cv-' + k;
+      luxRealmSocialDraw(cv, it, k).then(function(){
+        if(n !== seq) return;
+        cur = k; sec.querySelector('.rg-simg-wait').hidden = true; sec.querySelector('.rg-simg-acts').hidden = false;
+        sec.querySelector('[data-rgs=share]').hidden = !(navigator.share && navigator.canShare);
+      }, function(){ if(n !== seq) return; sec.querySelector('.rg-simg-wait').hidden = true; msg(t('rg.simgFail')); });
+      return;
+    }
+    if(a && cur){
+      var name = 'luxcomics-' + it.key + '-' + String(it.title || 'regno').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) + '-' + cur + '.png';
+      cv.toBlob(function(blob){
+        if(!blob){ msg(t('rg.simgFail')); return; }
+        if(a.getAttribute('data-rgs') === 'share'){
+          var file = new File([blob], name, { type: 'image/png' });
+          if(navigator.canShare && navigator.canShare({ files: [file] })) navigator.share({ files: [file], title: it.title, text: t('rg.shareText').replace('{title}', it.title).replace('{realm}', luxRealmNameOf(it.key, it.name)) + ' ' + luxRealmItemUrl(it) }).catch(function(){});
+          else msg(t('rg.simgFail'));
+          return;
+        }
+        var u = URL.createObjectURL(blob), l = document.createElement('a');
+        l.href = u; l.download = name; document.body.appendChild(l); l.click(); l.remove();
+        setTimeout(function(){ URL.revokeObjectURL(u); }, 4000);
+        msg(t('rg.simgSaved'));
+      }, 'image/png');
+    }
+  });
+}
+// l'immagine per i social: la foto intera in una cornice d'oro sul suo sfondo sfocato; in alto il regno, in basso il titolo
+// e il QR che porta al lavoro. Un fumetto 18+ resta sfocato, con il bollino. La storia lascia libero l'alto e il basso.
+function luxRealmSocialDraw(cv, it, fmt){
+  var W = LUX_RG_FMT[fmt][0], H = LUX_RG_FMT[fmt][1], look = LUX_REALM_LOOK[it.key] || LUX_REALM_LOOK.naery, x = cv.getContext('2d');
+  cv.width = W; cv.height = H;
+  var story = fmt === 'story', top = story ? 250 : (fmt === 'post' ? 70 : 56), bottom = story ? 330 : (fmt === 'post' ? 64 : 50);
+  var fonts = document.fonts && document.fonts.load ? Promise.all(['700 52px Cinzel', '400 40px "Crimson Pro"', '600 40px "Crimson Pro"'].map(function(f){ return document.fonts.load(f).catch(function(){}); })) : Promise.resolve();
+  var img = new Promise(function(res){
+    if(!it.img){ res(null); return; }
+    var im = new Image(); im.crossOrigin = 'anonymous'; im.decoding = 'async';
+    im.onload = function(){ res(im); }; im.onerror = function(){ res(null); };
+    im.src = luxRealmFile(it.img);
+  });
+  var crest = new Promise(function(res){
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240" fill="none" stroke="' + look.a + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' + LUX_REALM_CREST[look.crest] + '</svg>';
+    var im = new Image(); im.onload = function(){ res(im); }; im.onerror = function(){ res(null); };
+    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  });
+  return Promise.all([fonts, img, crest]).then(function(r){
+    var im = r[1], cr = r[2], veil = it.mature;
+    // lo sfondo: il colore del regno, la foto sfocata e scura
+    var g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, look.b); g.addColorStop(1, '#07040a');
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    if(im){ try { var b = ligBlurredCover(im, W, H); x.globalAlpha = 0.55; x.drawImage(b.canvas, 0, 0, W, H); x.globalAlpha = 1; } catch(e){} }
+    var sh = x.createLinearGradient(0, 0, 0, H); sh.addColorStop(0, 'rgba(8,4,10,.78)'); sh.addColorStop(0.3, 'rgba(8,4,10,.25)'); sh.addColorStop(0.7, 'rgba(8,4,10,.3)'); sh.addColorStop(1, 'rgba(8,4,10,.86)');
+    x.fillStyle = sh; x.fillRect(0, 0, W, H);
+    // in alto: lo stemma, la Casa Reale e il nome del regno
+    var y = top;
+    if(cr) x.drawImage(cr, 64, y - 6, 96, 96);
+    x.textBaseline = 'alphabetic'; x.textAlign = 'left';
+    x.fillStyle = look.a; x.font = '400 28px "Crimson Pro", Georgia, serif';
+    x.fillText(luxRgClip(x, String(t('rg.house')), W - 178 - 64), 178, y + 30);
+    x.fillStyle = '#f4e8d0'; x.font = '700 42px Cinzel, Georgia, serif';
+    luxRgFitLine(x, luxRealmNameOf(it.key, it.name), W - 178 - 64, 42, 26, 'Cinzel, Georgia, serif', '700');
+    x.fillText(luxRgClip(x, luxRealmNameOf(it.key, it.name), W - 178 - 64), 178, y + 80);
+    // in basso: il titolo, poi il sito e il QR
+    var qrS = story ? 200 : 168, textBot = H - bottom, titleMax = W - 128 - qrS - 32;
+    x.font = '700 50px Cinzel, Georgia, serif';
+    var lines = luxRgWrap(x, it.title || '', titleMax, 2);
+    var tH = lines.length * 60, ty = textBot - 72 - tH + 46;
+    x.fillStyle = '#ffffff';
+    lines.forEach(function(l, i){ x.fillText(l, 64, ty + i * 60); });
+    x.fillStyle = look.a; x.font = '600 34px "Crimson Pro", Georgia, serif';
+    x.fillText('noxmorningstar.com', 64, textBot - 8);
+    if(typeof qrcode !== 'undefined') try { var q = luxQrCanvas(luxRealmItemUrl(it), qrS); x.fillStyle = '#fff'; luxRgRound(x, W - 64 - qrS - 10, textBot - qrS - 10, qrS + 20, qrS + 20, 18); x.fill(); x.drawImage(q, W - 64 - qrS, textBot - qrS, qrS, qrS); } catch(e){}
+    // la foto: intera, nella cornice, fra l'alto e il basso
+    var areaT = y + 128, areaB = textBot - Math.max(qrS + 40, tH + 110), aw = W - 128, ah = Math.max(200, areaB - areaT);
+    if(im){
+      var s = Math.min(aw / im.naturalWidth, ah / im.naturalHeight), dw = Math.round(im.naturalWidth * s), dh = Math.round(im.naturalHeight * s);
+      var dx = Math.round((W - dw) / 2), dy = Math.round(areaT + (ah - dh) / 2);
+      x.save(); luxRgRound(x, dx, dy, dw, dh, 22); x.clip();
+      if(veil){ try { x.drawImage(ligBlurredCover(im, dw, dh).canvas, dx, dy, dw, dh); } catch(e){ x.fillStyle = look.c; x.fillRect(dx, dy, dw, dh); } }
+      else x.drawImage(im, dx, dy, dw, dh);
+      x.restore();
+      x.lineWidth = 6; x.strokeStyle = look.a; luxRgRound(x, dx - 3, dy - 3, dw + 6, dh + 6, 24); x.stroke();
+      if(veil){ // il bollino 18+
+        var cx0 = W / 2, cy0 = dy + dh / 2;
+        x.fillStyle = 'rgba(110,20,35,.92)'; x.beginPath(); x.arc(cx0, cy0, 92, 0, Math.PI * 2); x.fill();
+        x.lineWidth = 6; x.strokeStyle = '#f4e8d0'; x.stroke();
+        x.fillStyle = '#fff'; x.textAlign = 'center'; x.font = '700 64px Cinzel, Georgia, serif'; x.fillText('18+', cx0, cy0 + 22); x.textAlign = 'left';
+      }
+    } else if(cr){ x.globalAlpha = .9; x.drawImage(cr, (W - 360) / 2, areaT + (ah - 360) / 2, 360, 360); x.globalAlpha = 1; }
+    return true;
+  });
+}
+function luxRgRound(x, l, tp, w, h, r){ x.beginPath(); x.moveTo(l + r, tp); x.arcTo(l + w, tp, l + w, tp + h, r); x.arcTo(l + w, tp + h, l, tp + h, r); x.arcTo(l, tp + h, l, tp, r); x.arcTo(l, tp, l + w, tp, r); x.closePath(); }
+function luxRgFitLine(x, s, maxW, big, small, fam, wt){ for(var px = big; px > small; px -= 2){ x.font = wt + ' ' + px + 'px ' + fam; if(x.measureText(s).width <= maxW) return px; } return small; }
+function luxRgClip(x, s, maxW){ s = String(s || ''); if(x.measureText(s).width <= maxW) return s; while(s.length > 1 && x.measureText(s + '…').width > maxW) s = s.slice(0, -1); return s + '…'; }
+function luxRgWrap(x, s, maxW, maxLines){
+  var out = [], line = '';
+  String(s || '').split(/\s+/).filter(Boolean).forEach(function(w){
+    var tryL = line ? line + ' ' + w : w;
+    if(!line || x.measureText(tryL).width <= maxW) line = tryL;
+    else { out.push(line); line = w; }
+  });
+  if(line) out.push(line);
+  if(out.length > maxLines) out = out.slice(0, maxLines - 1).concat([out.slice(maxLines - 1).join(' ')]);
+  return out.map(function(l){ return luxRgClip(x, l, maxW); });
+}
+
+// ---- il Diario della community: un lavoro pubblicato in un regno
+function luxDiaryRealmCard(p, feed){
+  var r = p.realm || {}, key = r.key, id = r.id;
+  if(!key || !id || LUX_REALM_KEYS.indexOf(key) < 0) return null;
+  var authorId = p.author_id || p.user_id, nm = luxRealmNameOf(key, r.name), href = 'regno.html?r=' + encodeURIComponent(key) + '#' + luxRealmItemHash(r.kind, id);
+  var veil = r.mature && !luxRealmMatureOk(), img = r.img ? luxRealmFile(r.img) : '';
+  var act = { opera: 'diary.realm.opera', post: 'diary.realm.post', pers: 'diary.realm.pers' }[r.kind] || 'diary.realm.post';
+  var text = String(r.text || ''), short = text.length > 280 ? text.slice(0, 270).replace(/\s+\S*$/, '') + '…' : text;
+  var card = document.createElement('div');
+  card.className = 'diary-post diary-realm';
+  card.setAttribute('style', luxRealmLookStyle(key));
+  card.dataset.postId = p.id; card.dataset.postOwner = p.user_id || ''; card.dataset.postAuthor = authorId || '';
+  card.innerHTML =
+    '<div class="diary-post-head"><button type="button" class="diary-post-author" data-author="' + escapeHtml(authorId || '') + '">' + escapeHtml(t('notif.someone')) + '</button>' +
+      '<span class="diary-post-kind" aria-hidden="true">👑</span><span class="diary-post-when">' + escapeHtml(notifTimeAgo(p.created_at)) + '</span>' +
+      (isSignedIn() && isAdmin() ? '<button type="button" class="lux-del-btn diary-post-del" data-del-post="' + escapeHtml(p.id) + '">' + escapeHtml(t('common.delete')) + '</button>' : '') + '</div>' +
+    '<a class="diary-realm-line" href="regno.html?r=' + encodeURIComponent(key) + '">' + luxRealmCrestFor(key, 'diary-realm-crest') + '<span>' + escapeHtml(t(act).replace('{realm}', nm)) + '</span></a>' +
+    (img ? '<a class="diary-realm-media' + (veil ? ' diary-veil' : '') + '" href="' + href + '" aria-label="' + escapeHtml(r.title || nm) + '"><img class="lux-fit" src="' + escapeHtml(img) + '" alt="" loading="lazy" decoding="async">' +
+      (r.mature ? '<span class="mature">18+</span>' : '') + '</a>' : '') +
+    '<div class="diary-realm-tx"><h3><a href="' + href + '">' + escapeHtml(r.title || '') + '</a></h3>' + (short ? '<p>' + escapeHtml(short).replace(/\n/g, '<br>') + '</p>' : '') +
+      '<a class="diary-realm-open" href="' + href + '">' + escapeHtml(t('diary.openRealm')) + ' ›</a></div>' +
+    '<div class="diary-post-actions">' +
+      '<button type="button" class="diary-like-btn" data-like="' + escapeHtml(p.id) + '">♡ <span class="cnt">' + (p.like_count || 0) + '</span></button>' +
+      '<button type="button" class="diary-comment-toggle" data-comments="' + escapeHtml(p.id) + '">💬 <span class="cnt">' + (p.comment_count || 0) + '</span></button>' +
+      '<button type="button" class="diary-share-btn" data-rshare="1" aria-label="' + escapeHtml(t('rg.share')) + '">' + LUX_RG_SOC_IC.share + '<span>' + escapeHtml(t('rg.share')) + '</span></button>' +
+    '</div><div class="diary-comments hidden" id="diaryComments_' + escapeHtml(p.id) + '"></div>';
+  getDisplayName(authorId).then(function(name){ var a = card.querySelector('[data-author]'); if(a) a.textContent = name; });
+  card.querySelector('[data-like]').addEventListener('click', function(){ toggleDiaryLike(p.id, this); });
+  card.querySelector('[data-comments]').addEventListener('click', function(){ toggleDiaryComments(p.id); });
+  card.querySelector('[data-rshare]').addEventListener('click', function(){ luxRealmShareOpen(r); });
+  var del = card.querySelector('[data-del-post]');
+  if(del) del.addEventListener('click', function(){
+    if(!window.confirm(t('del.confirmPost'))) return;
+    del.disabled = true;
+    luxDelete('user_posts?id=eq.' + encodeURIComponent(p.id)).then(function(){ card.remove(); }).catch(function(err){ del.disabled = false; luxDeleteFail(err); });
+  });
+  return card;
+}
+
+// ---- il profilo: «Custode del regno …»
+function luxProfileRealms(uid){
+  var meta = document.getElementById('pubProfileMeta');
+  if(!meta || !uid) return;
+  var box = document.getElementById('pubProfileRealms');
+  if(!box){ box = document.createElement('div'); box.id = 'pubProfileRealms'; box.className = 'pub-realms'; meta.parentNode.insertBefore(box, meta.nextSibling); }
+  box.innerHTML = '';
+  luxRpc('realm_kept_by', { p_user: uid }).then(function(list){
+    if(!Array.isArray(list)) return;
+    box.innerHTML = list.filter(function(r){ return r && LUX_REALM_KEYS.indexOf(r.key) >= 0; }).map(function(r){
+      return '<a class="pub-realm" href="regno.html?r=' + encodeURIComponent(r.key) + '" style="' + luxRealmLookStyle(r.key) + '">' + luxRealmCrestFor(r.key, 'pub-realm-crest') +
+        '<span>' + escapeHtml(t('profile.keeperOf').replace('{name}', luxRealmNameOf(r.key, r.name))) + '</span></a>';
+    }).join('');
+  }).catch(function(){});
+}
+
 // ================= v318: I REGNI DELLA CASA REALE (regno.html) =================
 // Ogni regno è una sezione gestita da chi lo custodisce (le persone «custodi»): la Biblioteca dei fumetti, lo Schedario
 // (gli stessi fumetti in ordine), la Bacheca delle novità e la Galleria dei personaggi. Si parte vuoti, pronti da riempire.
@@ -18452,7 +18836,8 @@ function luxRealmMissing(){
 }
 function luxRealmLoad(quiet){
   if(!quiet) luxRealmWrap().innerHTML = '<div class="rg-state rg-loading" role="status">' + luxRealmCrest() + '<p>' + luxRealmEsc(t('rg.loading')) + '</p></div>';
-  return luxRealmCall('realm_get', { p_key: LUX_REALM.key }).then(function(d){
+  return Promise.all([luxRealmCall('realm_get', { p_key: LUX_REALM.key }), luxRealmSocLoad()]).then(function(rr){ // v323: anche «Mi piace» e commenti
+    var d = rr[0];
     LUX_REALM.d = d;
     try { document.title = 'LUX COMICS — ' + luxRealmName(d); } catch(e){}
     luxRealmRender();
@@ -18485,6 +18870,7 @@ function luxRealmRender(){
   if(role === 'custode') html += luxRealmLogHtml(d, t('rg.logK'));
   html += '<p class="rg-foot"><a class="rg-link" href="mappa.html#dom-' + luxRealmEsc(d.key) + '">' + luxRealmIc('back') + luxRealmEsc(t('rg.back')) + '</a></p>';
   w.innerHTML = html;
+  luxFitAll(w); // v323
 }
 function luxRealmHero(d){
   var role = d.role, ks = (d.keepers || []).filter(Boolean);
@@ -18551,6 +18937,7 @@ function luxRealmWorkCard(w){
     '<div class="rg-card-plaque"><h3>' + luxRealmEsc(w.title) + '</h3><p>' + meta.join(' · ') + '</p>' +
     (w.genres && w.genres.length ? '<p class="rg-genres">' + w.genres.map(function(g){ return '<span class="genre-tag">' + luxRealmEsc(g) + '</span>'; }).join('') + '</p>' : '') +
     (luxRealmSeeAll() ? '<p class="rg-small">' + luxRealmIc('eye', 'rg-ic rg-ic-s') + luxRealmEsc(t('rg.views').replace('{n}', w.views || 0)) + '</p>' : '') + '</div>' +
+    luxRealmSocBar('opera', w, true) + // v323
     (LUX_REALM.d.role === 'custode' ? '<button type="button" class="rg-mini" data-rg="editwork" data-id="' + w.id + '" aria-label="' + luxRealmEsc(t('rg.editItem') + ': ' + w.title) + '">' + luxRealmIc('pen') + '</button>' : '') +
     '</article>';
 }
@@ -18575,10 +18962,12 @@ function luxRealmIndex(){
 }
 function luxRealmPost(p){
   return '<article class="rg-post' + (p.pinned ? ' rg-pinned' : '') + (p.status === 'bozza' ? ' rg-is-draft' : '') + '" id="p-' + p.id + '">' +
-    (p.image ? '<img class="rg-post-img" src="' + luxRealmEsc(luxRealmFile(p.image)) + '" alt="" loading="lazy" decoding="async">' : '') +
+    (p.image ? '<button type="button" class="rg-post-media" data-rg="view" data-src="' + luxRealmEsc(luxRealmFile(p.image)) + '" data-alt="' + luxRealmEsc(p.title) + '" aria-label="' + luxRealmEsc(t('rg.openImg')) + '">' +
+      '<img class="lux-fit" src="' + luxRealmEsc(luxRealmFile(p.image)) + '" alt="" loading="lazy" decoding="async"></button>' : '') + // v323
     '<div class="rg-post-tx"><p class="rg-small">' + (p.pinned ? luxRealmIc('pin', 'rg-ic rg-ic-s') + luxRealmEsc(t('rg.pinned')) + ' · ' : '') +
     luxRealmEsc(p.published_at ? luxNiceDate(p.published_at) : luxNiceDate(p.updated_at)) + (p.by ? ' · ' + luxRealmEsc(t('rg.by').replace('{name}', luxRealmWho(p.by))) : '') + luxRealmDraft(p) + '</p>' +
     '<h3>' + luxRealmEsc(p.title) + '</h3>' + (p.body ? '<p>' + luxRealmBody(p.body) + '</p>' : '') + '</div>' +
+    luxRealmSocBar('post', p) + (p.status === 'pubblicato' && luxRealmSoc(p.id) ? luxRealmCBox('post', p.id) : '') + // v323
     (LUX_REALM.d.role === 'custode' ? '<button type="button" class="rg-mini" data-rg="editpost" data-id="' + p.id + '" aria-label="' + luxRealmEsc(t('rg.editItem') + ': ' + p.title) + '">' + luxRealmIc('pen') + '</button>' : '') +
     '</article>';
 }
@@ -18586,7 +18975,7 @@ function luxRealmCharCard(c){
   return '<article class="rg-frame' + (c.status === 'bozza' ? ' rg-is-draft' : '') + '" id="c-' + c.id + '">' +
     '<button type="button" class="rg-frame-pic" data-rg="showchar" data-id="' + c.id + '" aria-label="' + luxRealmEsc(c.name) + '">' +
     (c.image ? '<img src="' + luxRealmEsc(luxRealmFile(c.image)) + '" alt="" loading="lazy" decoding="async">' : '<span class="rg-init">' + luxRealmEsc(String(c.name || '?').charAt(0)) + '</span>') + luxRealmDraft(c) + '</button>' +
-    '<h3>' + luxRealmEsc(c.name) + '</h3>' + (c.epithet ? '<p class="rg-small">' + luxRealmEsc(c.epithet) + '</p>' : '') +
+    '<h3>' + luxRealmEsc(c.name) + '</h3>' + (c.epithet ? '<p class="rg-small">' + luxRealmEsc(c.epithet) + '</p>' : '') + luxRealmSocBar('pers', c, true) + // v323
     (LUX_REALM.d.role === 'custode' ? '<button type="button" class="rg-mini" data-rg="editchar" data-id="' + c.id + '" aria-label="' + luxRealmEsc(t('rg.editItem') + ': ' + c.name) + '">' + luxRealmIc('pen') + '</button>' : '') +
     '</article>';
 }
@@ -18670,10 +19059,12 @@ function luxRealmOpenWork(id){
     w.views = full.views;
     el.innerHTML = (full.synopsis ? '<p class="rg-reader-syn">' + luxRealmBody(full.synopsis) + '</p>' : '') +
       pages.map(function(p, i){ return '<figure class="rg-page"><img src="' + luxRealmEsc(luxRealmFile(p)) + '" alt="' + luxRealmEsc(t('rg.reader.page').replace('{i}', i + 1).replace('{n}', pages.length)) + '"' + (i > 1 ? ' loading="lazy"' : '') + ' decoding="async" data-i="' + (i + 1) + '"></figure>'; }).join('') +
-      '<div class="rg-reader-end"><p>' + luxRealmEsc(t('rg.reader.end')) + '</p><button type="button" class="rg-btn" data-rg="closereader">' + luxRealmIc('back') + luxRealmEsc(t('rg.reader.backLib')) + '</button></div>';
+      '<div class="rg-reader-end"><p>' + luxRealmEsc(t('rg.reader.end')) + '</p>' + luxRealmSocBar('opera', w) + (w.status === 'pubblicato' && luxRealmSoc(w.id) ? luxRealmCBox('opera', w.id) : '') + // v323
+      '<button type="button" class="rg-btn" data-rg="closereader">' + luxRealmIc('back') + luxRealmEsc(t('rg.reader.backLib')) + '</button></div>';
     LUX_REALM.reader.n = pages.length;
     luxRealmReaderCount();
     el.addEventListener('scroll', luxRealmReaderCount, { passive: true });
+    luxRealmCOpenWanted(el); // v323
     Array.prototype.forEach.call(el.querySelectorAll('img[data-i]'), function(im){ im.addEventListener('load', luxRealmReaderCount); });
   }, function(e){
     var el = document.getElementById('rgReaderPages');
@@ -18826,8 +19217,10 @@ function luxRealmEditRealm(){
 function luxRealmShowChar(id){
   var c = luxRealmFind(LUX_REALM.d.chars, id);
   if(!c) return;
-  luxRealmDialog(c.name, '<div class="rg-char-full">' + (c.image ? '<img src="' + luxRealmEsc(luxRealmFile(c.image)) + '" alt="">' : '') +
-    '<div>' + (c.epithet ? '<p class="rg-motto">' + luxRealmEsc(c.epithet) + '</p>' : '') + (c.about ? '<p>' + luxRealmBody(c.about) + '</p>' : '') + '</div></div>');
+  luxRealmDialog(c.name, '<div class="rg-char-full">' + (c.image ? '<button type="button" class="rg-char-view" data-rg="view" data-src="' + luxRealmEsc(luxRealmFile(c.image)) + '" data-alt="' + luxRealmEsc(c.name) + '" aria-label="' + luxRealmEsc(t('rg.openImg')) + '"><img src="' + luxRealmEsc(luxRealmFile(c.image)) + '" alt=""></button>' : '') +
+    '<div>' + (c.epithet ? '<p class="rg-motto">' + luxRealmEsc(c.epithet) + '</p>' : '') + (c.about ? '<p>' + luxRealmBody(c.about) + '</p>' : '') + '</div></div>' +
+    luxRealmSocBar('pers', c) + (c.status === 'pubblicato' && luxRealmSoc(c.id) ? luxRealmCBox('pers', c.id) : '')); // v323
+  luxRealmCOpenWanted(document.getElementById('rgDlg'));
 }
 function luxRealmPauseDlg(){
   luxRealmDialog(t('rg.ctl.pauseH'), '<form class="rg-form" data-rgf="pause" novalidate><p>' + luxRealmEsc(t('rg.ctl.pauseP')) + '</p>' +
@@ -18989,6 +19382,7 @@ function luxRealmClick(ev){
     return;
   }
   var a = b.getAttribute('data-rg'), id = b.getAttribute('data-id');
+  if(luxRealmSocClick(a, b, id)) return; // v323
   if(a === 'reload') luxRealmLoad(false);
   else if(a === 'addwork') luxRealmEditWork(null);
   else if(a === 'editwork') luxRealmEditWork(id);
@@ -19047,6 +19441,7 @@ function luxRealmChange(ev){
 function luxRealmSubmit(ev){
   var form = ev.target;
   if(!form || !form.getAttribute) return;
+  if(form.getAttribute('data-rgc')){ ev.preventDefault(); luxRealmCSend(form); return; } // v323: un commento
   var kind = form.getAttribute('data-rgf');
   if(!kind) return;
   ev.preventDefault();
@@ -23193,6 +23588,7 @@ function renderDiaryFeed(posts, containerId){
     });
   }
   posts.forEach(function(p){
+    if(p.kind === 'regno'){ var rc = p.realm ? luxDiaryRealmCard(p, feed) : null; if(rc) feed.appendChild(rc); return; } // v323: un lavoro di un regno
     // author_id è chi ha scritto per davvero (può differire da user_id quando è
     // un post lasciato sulla bacheca di un altro); sui post più vecchi, da prima
     // che questa colonna esistesse, ripiega su user_id — post "di sé", come sempre
@@ -23241,6 +23637,7 @@ function renderDiaryFeed(posts, containerId){
     feed.appendChild(card);
   });
 
+  luxFitAll(feed); // v323
   if(isSignedIn() && posts.length){
     var ids = posts.map(function(p){ return p.id; }).join(',');
     fetch(SUPABASE_URL + '/rest/v1/post_likes?select=post_id&user_id=eq.'+encodeURIComponent(currentUserId())+'&post_id=in.('+ids+')', { headers: communityHeaders() })
@@ -23422,6 +23819,7 @@ function renderPublicProfilePage(){
         if(!isNaN(joined)) metaParts.push('<span class="pub-profile-joined">' + t('pubProfile.memberSince').replace('{date}', joined.toLocaleDateString()) + '</span>');
       }
       document.getElementById('pubProfileMeta').innerHTML = metaParts.join(' ');
+      try { luxProfileRealms(userId); } catch(e){} // v323: «Custode del regno …»
 
       var favs = p.favorite_characters || [];
       var favsBox = document.getElementById('pubProfileFavs');
@@ -43831,6 +44229,7 @@ function luxNotifText(n){
   if(n.type === 'realm_pub' && (m = /^ha pubblicato nel regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmPub').replace('{title}', m[1]); // v318: i regni
   if(n.type === 'realm_pub' && (m = /^ha scritto nella bacheca del regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmPost').replace('{title}', m[1]);
   if(n.type === 'realm_pub' && (m = /^ha aggiunto un personaggio nel regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmChar').replace('{title}', m[1]); // v322
+  if(n.type === 'realm_comment' && (m = /^ha commentato nel regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmComment').replace('{title}', m[1]); // v323
   if(n.type === 'realm_pausa') return t(msg === 'ha riaperto il regno' ? 'notif.realmOpen' : 'notif.realmPause');
   if(n.type === 'realm_custode') return t('notif.realmKeeper');
   if(n.type === 'group_message') return '— ' + msg.replace(/: 📷 Foto$/, ': 📷 ' + t('chat.photo')).replace(/: 📎 File$/, ': 📎 ' + t('chat.file'));

@@ -9974,3 +9974,91 @@ html.lux-rtl .ls-back svg{transform:scaleX(-1)}
 .lm-calm svg .lm-wa,.lm-calm svg .lm-wb{animation:none!important}
 .lm-calm svg .lm-wa{opacity:1!important}
 .lm-calm svg .lm-wb{opacity:0!important}
+/* ================= v323: i regni come un social ================= */
+/* le immagini: nel formato dei social (4:5 … 1,91:1), toccandole si aprono intere */
+.rg-hero.rg-hero-img{background-position:0 0, 50% 22%;}
+.rg-frame-pic img{object-position:50% 18%;}
+.rg-post-media{display:block;position:relative;width:100%;aspect-ratio:4/5;max-height:min(78vh, 760px);overflow:hidden;padding:0;margin:0;border:0;border-bottom:1px solid var(--rg-line);background:var(--rg-b);cursor:zoom-in;}
+.rg-post-media img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block;}
+.rg-post-media:focus-visible{outline:2px solid var(--rg-a);outline-offset:-4px;}
+.rg-char-full .rg-char-view{display:block;padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden;}
+.rg-char-full .rg-char-view img{display:block;}
+.rg-view{position:fixed;inset:0;z-index:4000;display:grid;place-items:center;background:rgba(6,3,8,.94);padding:max(14px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));cursor:zoom-out;}
+.rg-view[hidden]{display:none;}
+.rg-view img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px;box-shadow:0 10px 50px rgba(0,0,0,.6);}
+.rg-view-x{position:absolute;top:max(12px, env(safe-area-inset-top));right:max(12px, env(safe-area-inset-right));width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(20,10,16,.7);color:#fff;display:grid;place-items:center;cursor:pointer;}
+.rg-view-x svg{width:22px;height:22px;}
+/* «Mi piace», commenti, Condividi */
+.rg-soc{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 16px 14px;}
+.rg-soc-b{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--rg-line);background:var(--rg-card);color:var(--rg-ink);font:inherit;font-size:.95rem;cursor:pointer;}
+.rg-soc-b:hover{border-color:var(--rg-a);}
+.rg-soc-b:focus-visible{outline:2px solid var(--rg-a);outline-offset:2px;}
+.rg-soc-ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;}
+.rg-like.on{color:#e0446a;border-color:color-mix(in srgb, #e0446a 55%, transparent);}
+.rg-like.on .rg-soc-ic{fill:currentColor;}
+.rg-soc-share{margin-inline-start:auto;}
+.rg-soc-s{padding:6px 10px 10px;gap:6px;}
+.rg-soc-s .rg-soc-b{min-height:34px;padding:0 10px;font-size:.88rem;}
+.rg-soc-s .rg-soc-ic{width:18px;height:18px;}
+.rg-frame .rg-soc-s{justify-content:center;padding:6px 0 0;}
+.rg-frame .rg-soc-s .rg-soc-share{margin-inline-start:0;}
+.rg-reader-end .rg-soc{justify-content:center;}
+.rg-reader-end .rg-soc-share{margin-inline-start:0;}
+.rg-cbox{border-top:1px solid var(--rg-line);padding:12px 16px 16px;display:grid;gap:10px;}
+.rg-cbox[hidden]{display:none;}
+.rg-reader-end .rg-cbox,.rg-dlg-box .rg-cbox{text-align:start;max-width:640px;margin:0 auto;width:100%;}
+.rg-reader-end .rg-cbox p{font:inherit;font-size:.95rem;line-height:1.45;color:inherit;}
+.rg-reader-end .rg-cbox .rg-c-meta{font-size:.85rem;}
+.rg-reader-end .rg-cbox{--rg-ink:#f4ecd8;--rg-card:rgba(255,248,230,.05);}
+.rg-frame .rg-soc-s{flex-wrap:nowrap;}
+.rg-frame .rg-soc-s .rg-soc-b{padding:0 8px;}
+.rg-c-h{font-size:1rem;margin:0;letter-spacing:.02em;}
+.rg-c-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+.rg-c{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:start;}
+.rg-c-av{width:34px;height:34px;border-radius:50%;object-fit:cover;}
+.rg-c-meta{margin:0;font-size:.85rem;opacity:.85;}
+.rg-c-meta a,.rg-c-meta b{color:var(--rg-a);font-weight:600;text-decoration:none;}
+.rg-c-tx{margin:2px 0 0;overflow-wrap:anywhere;line-height:1.45;}
+.rg-c-del{width:32px;height:32px;}
+.rg-c-del svg{width:16px;height:16px;}
+.rg-c-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;}
+.rg-c-form textarea{width:100%;min-height:44px;max-height:180px;resize:vertical;border-radius:12px;border:1px solid var(--rg-line);background:var(--rg-card);color:var(--rg-ink);padding:10px 12px;font:inherit;font-size:16px;}
+.rg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+/* l'immagine per i social, nel pannello di Condividi */
+.rg-simg{border-top:1px solid rgba(201,162,77,.25);margin-top:14px;padding-top:12px;display:grid;gap:8px;}
+.rg-simg h4{margin:0;font-size:1rem;}
+.rg-simg p{margin:0;font-size:.9rem;opacity:.85;}
+.rg-simg-fmts{display:flex;gap:8px;flex-wrap:wrap;}
+.rg-simg-fmt{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border-radius:12px;border:1px solid rgba(201,162,77,.35);background:transparent;color:inherit;font:inherit;cursor:pointer;}
+.rg-simg-fmt.on{border-color:#c9a24d;background:rgba(201,162,77,.14);}
+.rg-simg-shape{display:inline-block;border:2px solid currentColor;border-radius:3px;}
+.rg-simg-post{width:14px;height:18px;}.rg-simg-square{width:16px;height:16px;}.rg-simg-story{width:11px;height:20px;}
+.rg-simg-stage{position:relative;display:grid;place-items:center;background:rgba(0,0,0,.25);border-radius:12px;padding:10px;}
+.rg-simg-stage[hidden]{display:none;}
+.rg-simg-stage canvas{max-width:100%;max-height:46vh;height:auto;width:auto;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.45);}
+.rg-simg-wait{position:absolute;inset:auto 0 12px;text-align:center;font-size:.9rem;}
+.rg-simg-acts{display:flex;gap:8px;flex-wrap:wrap;}
+.rg-simg-acts[hidden],.rg-simg-msg[hidden],.rg-simg-wait[hidden]{display:none;}
+/* il Diario della community: un lavoro di un regno */
+.diary-realm{border-color:color-mix(in srgb, var(--rg-a) 45%, transparent);}
+.diary-realm-line{display:flex;align-items:center;gap:8px;margin:4px 0 10px;color:var(--rg-a);text-decoration:none;font-style:italic;}
+.diary-realm-line:hover span{text-decoration:underline;}
+.diary-realm-crest{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;}
+.diary-realm-media{display:block;position:relative;width:100%;aspect-ratio:4/5;max-height:min(78vh, 680px);overflow:hidden;border-radius:12px;background:var(--rg-b);margin-bottom:10px;}
+.diary-realm-media img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block;}
+.diary-realm-media .mature{position:absolute;top:8px;left:8px;}
+.diary-veil img{filter:blur(22px) brightness(.7);transform:scale(1.08);}
+.diary-realm-tx h3{margin:0 0 4px;font-size:1.15rem;}
+.diary-realm-tx h3 a{color:inherit;text-decoration:none;}
+.diary-realm-tx p{margin:0 0 6px;line-height:1.5;overflow-wrap:anywhere;}
+.diary-realm-open{color:var(--rg-a);font-weight:600;text-decoration:none;}
+.diary-share-btn{display:inline-flex;align-items:center;gap:6px;margin-inline-start:auto;background:none;border:1px solid rgba(201,162,77,.3);border-radius:999px;padding:4px 12px;color:inherit;font:inherit;cursor:pointer;}
+.diary-share-btn .rg-soc-ic{width:18px;height:18px;}
+/* il profilo: «Custode del regno …» */
+.pub-realms{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
+.pub-realms:empty{display:none;}
+.pub-realm{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;
+  color:#f6ecd8;background:linear-gradient(135deg, var(--rg-b), color-mix(in srgb, var(--rg-c) 70%, #000));border:1px solid var(--rg-a);box-shadow:0 2px 10px rgba(0,0,0,.25);}
+.pub-realm:hover{filter:brightness(1.12);}
+.pub-realm-crest{width:26px;height:26px;flex:none;fill:none;stroke:var(--rg-a);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;}
+@media (prefers-reduced-motion: reduce){.diary-veil img{transform:none;}}
