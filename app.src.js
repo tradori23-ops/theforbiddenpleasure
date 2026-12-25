@@ -2482,7 +2482,7 @@ function luxCastleWire(el){
   luxBatsLater(el);
 }
 
-/* ============ v304: Natale (dal 1° dicembre al 6 gennaio) ============
+/* ============ v304: Natale (dal 1° dicembre a Capodanno, il 1° gennaio compreso: v320; prima fino al 6 gennaio) ============
    Sul castello: la neve sui merli e per terra, la neve che cade, la ghirlanda con le lucine sull'arco del portale, le
    corone sulle ante, le palline sull'edera, il cappello al gufo. E le decorazioni di chi legge: «Decora il castello»
    (l'alberello in alto, accanto all'altoparlante; o il cerchio «Natale» nella Home): si sceglie una decorazione e si
@@ -2493,7 +2493,7 @@ function luxCastleWire(el){
 function luxXmasOn(){
   try { var m = /[?&]natale=([01])/.exec(window.location.search || ''); if(m) return m[1] === '1'; } catch(e){}
   var d = new Date();
-  return d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() <= 6);
+  return d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() === 1); // v320: fino a Capodanno compreso; dal 2 gennaio il sito normale
 }
 var LUX_DECO_KINDS = ['rossa', 'oro', 'blu', 'stella', 'fiocco', 'campana', 'bastone', 'pupazzo'];
 var LUX_DECO_NO = [[285, 835, 715, 1635], [130, 550, 870, 700], [300, 140, 700, 545]]; // il portone, il cartello, il rosone (x0, y0, x1, y1) (v306: il rosone al posto dello stemma)
@@ -24513,7 +24513,7 @@ function formatVersion(dateStr){
    c'è una novità delle ultime 48 ore che non hai ancora visto.
    Le traduzioni scritte a mano stanno nella colonna «i18n» ({"en": {"title": "…"}, …}, come le notizie e il blog);
    se per la tua lingua non c'è, si traduce con DeepL come prima.
-   A Natale (dal 1° dicembre al 6 gennaio, come il castello): la ghirlanda con le lucine, la neve che cade, il cappello
+   A Natale (dal 1° dicembre a Capodanno, come il castello): la ghirlanda con le lucine, la neve che cade, il cappello
    di Babbo Natale a SmallNox (nelle sue finestre e sul pulsante in basso), i numeri come palline dell'albero e un
    po' di neve sopra ogni riquadro. Con ?natale=0 / ?natale=1 nell'indirizzo si prova fuori stagione. */
 var LUX_NEWS_TTL = 48 * 3600000, LUX_NEWS_FADE = 12 * 3600000;
@@ -24849,7 +24849,7 @@ function renderSiteUpdatesModal(rows){
   var list = document.getElementById('smallnoxUpdatesList');
   if(!list) return;
   rows = Array.isArray(rows) ? rows : [];
-  var xmas = luxXmasOn(); // v319: dal 1° dicembre al 6 gennaio
+  var xmas = luxXmasOn(); // v319: dal 1° dicembre a Capodanno (v320)
   var vt = document.getElementById('smallnoxVersionTag');
   if(vt) vt.textContent = rows.length ? 'v' + formatVersion(rows[0].created_at) : '';
   ensureSmallNoxComicStyle();
