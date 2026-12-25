@@ -231,6 +231,10 @@ self.addEventListener('fetch', function(event){
   // MAI dalla cache: devono essere sempre live, non è "la corazza" del sito
   if(url.origin !== self.location.origin) return;
 
+  // v321: i video (lo studio) il browser li chiede a pezzi (Range): Safari vuole le risposte a pezzi, quindi
+  // non passano dalla cache del service worker (li tiene la cache normale del browser)
+  if(req.headers.has('range') || /\.(mp4|webm|m4v)$/i.test(url.pathname)) return;
+
   // Rete-prima per pagine e loader.js: se c'è connessione, sono SEMPRE
   // aggiornati. v219: se la rete non risponde entro pochi secondi si apre la
   // copia salvata; la risposta della rete, quando arriva, aggiorna la copia.
