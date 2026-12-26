@@ -10350,3 +10350,77 @@ body.theme-light .trp-skel i{background-image:linear-gradient(90deg,rgba(42,29,1
 @media (prefers-reduced-motion:reduce){
   .trp-skel i,.trp-nox-t .trp-ico,.trp-band.trp-hit > *{animation:none;}
 }
+/* ===== v326: le menzioni con l'elenco delle persone (@), e il menu a tendina di «Chi collabora» ===== */
+.lat-box{position:absolute;z-index:100500;display:flex;flex-direction:column;min-width:0;max-width:calc(100vw - 16px);
+  background:var(--void-2);color:var(--parchment);border:1px solid rgba(201,162,77,.42);border-radius:14px;
+  box-shadow:0 18px 44px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.35);overflow:hidden;font-family:'Crimson Pro',Georgia,serif;font-size:16px;line-height:1.25;}
+.lat-box[hidden]{display:none!important;}
+.lat-cap{margin:0;padding:9px 14px 8px;font-size:14px;font-style:italic;color:var(--parchment-dim);border-bottom:1px solid var(--line);flex:0 0 auto;}
+.lat-list{position:relative;flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:4px;}
+.lat-sec{margin:8px 10px 3px;font-family:'Cinzel',Georgia,serif;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--gold);}
+.lat-grp+.lat-grp{border-top:1px solid var(--line);margin-top:4px;padding-top:2px;}
+.lat-o{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:10px;min-height:48px;padding:6px 10px;border-radius:10px;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;}
+.lat-o.on{background:rgba(110,20,35,.62);box-shadow:inset 3px 0 0 var(--gold);}
+.lat-box[dir=rtl] .lat-o.on{box-shadow:inset -3px 0 0 var(--gold);}
+.lat-av{width:36px;height:36px;border-radius:50%;object-fit:cover;background:var(--wine-deep);box-shadow:0 0 0 1px rgba(201,162,77,.35);}
+.lat-av-bk{display:grid;place-items:center;color:var(--gold-bright);background:rgba(201,162,77,.12);}
+.lat-av-bk svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+.lat-nm{min-width:0;display:flex;flex-direction:column;gap:1px;}
+.lat-n1{display:flex;align-items:center;gap:4px;min-width:0;}
+.lat-n1 b{font-weight:600;color:var(--parchment);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;}
+.lat-l2{display:flex;align-items:baseline;gap:8px;min-width:0;}
+.lat-u{font-size:14px;color:var(--gold-bright);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto;}
+.lat-v{display:inline-flex;flex:0 0 auto;}
+.lat-tick{width:15px;height:15px;}
+.lat-tick-b{fill:#3b8fd9;}
+.lat-tick-v{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;}
+.lat-tag{font-size:13px;font-style:italic;color:var(--parchment-dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto;}
+.lat-empty{margin:0;padding:12px 14px;color:var(--parchment-dim);font-size:15px;}
+.lat-live{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+@media (hover:hover){.lat-o:hover{background:rgba(110,20,35,.4);}}
+@media (prefers-reduced-motion:no-preference){
+  .lat-box{animation:latIn .14s ease-out;}
+  .lat-box.lat-up{animation-name:latUp;}
+  @keyframes latIn{from{opacity:0;transform:translateY(-4px);}}
+  @keyframes latUp{from{opacity:0;transform:translateY(4px);}}
+}
+body.theme-light .lat-box{background:#fffdf7;border-color:rgba(138,26,44,.28);box-shadow:0 14px 34px rgba(80,60,40,.24),0 0 0 1px rgba(138,26,44,.06);}
+body.theme-light .lat-o.on{background:rgba(138,26,44,.1);}
+body.theme-light .lat-av{background:#efe4cc;}
+@media (hover:hover){body.theme-light .lat-o:hover{background:rgba(138,26,44,.06);}}
+@media (forced-colors:active){.lat-o.on{outline:2px solid Highlight;}}
+
+/* il pulsante @ (nei commenti dei regni; nei commenti dei titoli, nei canali e nella chat sta accanto all'emoji) */
+.rg-c-form{grid-template-columns:minmax(0,1fr) auto auto;}
+.rg-at{width:44px;height:44px;border-radius:50%;border:1px solid var(--rg-line);background:transparent;color:var(--rg-gold,var(--gold-bright));
+  font:600 21px/1 'Crimson Pro',Georgia,serif;cursor:pointer;display:grid;place-items:center;padding:0 0 3px;}
+.rg-at:hover{background:color-mix(in srgb,var(--rg-a,#cfa3e6) 14%,transparent);}
+.rg-at:focus-visible{outline:2px solid var(--rg-gold,var(--gold-bright));outline-offset:2px;}
+.composer-btn.lat-at-btn{font-weight:700;min-width:34px;}
+
+/* «Chi collabora»: ▾ dentro il campo, e sotto chi riceverà l'avviso */
+.lat-in{position:relative;min-width:0;}
+.lat-in>input{width:100%;box-sizing:border-box;padding-inline-end:52px!important;}
+.lat-open{position:absolute;top:50%;inset-inline-end:6px;transform:translateY(-50%);width:38px;height:34px;border-radius:9px;border:1px solid var(--line);
+  background:rgba(201,162,77,.08);color:var(--gold-bright);display:grid;place-items:center;cursor:pointer;padding:0;}
+.lat-open svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s;}
+.lat-open[aria-expanded=true] svg{transform:rotate(180deg);}
+.lat-open:hover{background:rgba(201,162,77,.18);}
+.collab-block .lat-cstat{grid-column:1/-1;order:9;margin:-4px 0 0;}
+.lat-cstat{display:flex;align-items:flex-start;gap:7px;font-size:14.5px;line-height:1.35;color:var(--parchment-dim);}
+.lat-cstat[hidden]{display:none;}
+.lat-cs-ic{flex:0 0 auto;width:18px;height:18px;margin-top:1px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.lat-cstat.lat-ok .lat-cs-ic{color:#6fbf8e;}
+.lat-cstat.lat-no .lat-cs-ic{color:var(--ember);}
+.lat-chip{display:inline-flex;align-items:center;gap:5px;vertical-align:middle;color:var(--parchment);}
+.lat-chip-av{width:20px;height:20px;border-radius:50%;object-fit:cover;}
+.lat-chip span{color:var(--gold-bright);}
+body.theme-light .lat-cstat.lat-ok .lat-cs-ic{color:#2f7a4c;}
+@media (max-width:640px){
+  .collab-block>.lat-in{order:0;}
+  .collab-block>.lat-cstat{order:1;margin:-2px 0 2px;}
+  .collab-block>input[type=url]{order:2;}
+  .collab-block>.mature-toggle{order:3;}
+  .collab-block>.rm{order:4;}
+}

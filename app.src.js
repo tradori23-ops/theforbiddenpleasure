@@ -1747,6 +1747,21 @@ Object.assign(STR.hi, {"trip.eyebrow":"यात्रा पर","trip.title":"
 Object.assign(STR.bn, {"trip.eyebrow":"ভ্রমণে","trip.title":"আপনি এখন {city} শহরে","trip.titleAbroad":"আপনি এখন বিদেশে","trip.sub":"এখানকার রেডিও আর আশপাশের কমিকস, মাঙ্গা ও অ্যানিমের দোকানগুলো দেখুন।","trip.radioBtn":"{city}-এর রেডিও","trip.radioBtnNoCity":"এখানকার রেডিও","trip.shopsBtn":"কাছাকাছি কমিকসের দোকান","trip.exactBtn":"সঠিক অবস্থান","trip.exactWhy":"আপনার অবস্থান এই ডিভাইসেই থাকে: ম্যাপ পরিষেবাগুলো শুধু এলাকাটা (প্রায় ১ কিমি) পায়।","trip.locating":"আপনি কোথায় আছেন খুঁজছি…","trip.locDenied":"অবস্থানের অনুমতি নেই: আপনার টাইম জোনের শহরটি ব্যবহার করছি।","trip.locFail":"অবস্থান পাওয়া যাচ্ছে না: আপনার টাইম জোনের শহরটি ব্যবহার করছি।","trip.notTraveling":"আমি ভ্রমণে নেই","trip.notTravelingDone":"ঠিক আছে: এখন থেকে এটিই আপনার দেশ।","trip.hide":"লুকান","trip.radioHead":"{city}-এর রেডিও","trip.radioSub":"সবার ওপরে, কারণ আপনি এখানে আছেন: এলাকার সবচেয়ে বেশি শোনা স্টেশন।","trip.radioSubVisit":"এলাকার সবচেয়ে বেশি শোনা স্টেশন।","trip.radioLoading":"{city}-এর রেডিও খুঁজছি…","trip.radioNone":"{city}-এর কোনো রেডিও পাওয়া যায়নি: নিচে পুরো দেশের স্টেশন আছে।","trip.radioErr":"{city}-এর রেডিও লোড করা যাচ্ছে না।","trip.radioAll":"সব দেখান ({n})","trip.radioLess":"কম দেখান","trip.shopsTitle":"{city}-এর কাছে কমিকস, মাঙ্গা ও অ্যানিমে","trip.shopsTitleHere":"আপনার কাছে কমিকস, মাঙ্গা ও অ্যানিমে","trip.shopsAround":"আশপাশে: {place}","trip.shopsAroundHere":"আপনার অবস্থানের আশপাশে","trip.shopsLoading":"ম্যাপে দোকান খুঁজছি…","trip.shopsCount":"পাওয়া দোকান: {n}","trip.shopsNone":"এখানে কাছাকাছি ম্যাপে কমিকস, মাঙ্গা বা অ্যানিমের কোনো দোকান চিহ্নিত নেই।","trip.shopsWider":"আরও দূরে খুঁজুন ({km} কিমি)","trip.shopsErr":"দোকানের ম্যাপের সঙ্গে সংযোগ করা যাচ্ছে না।","trip.shopsNoPlace":"কোথায় খুঁজব বলুন: সঠিক অবস্থান ব্যবহার করুন বা একটি শহরের নাম লিখুন।","trip.retry":"আবার চেষ্টা করুন","trip.searchPh":"অন্য শহরে খুঁজুন","trip.searchBtn":"খুঁজুন","trip.searchNone":"“{q}” পাওয়া যায়নি।","trip.kind.comics":"কমিকস","trip.kind.manga":"মাঙ্গা","trip.kind.anime":"অ্যানিমে","trip.kind.games":"গেম ও সংগ্রহযোগ্য","trip.openNow":"এখন খোলা","trip.openUntil":"এখন খোলা · {t}-এ বন্ধ হবে","trip.closedNow":"এখন বন্ধ","trip.opensAt":"এখন বন্ধ · {t}-এ খুলবে","trip.closedWord":"বন্ধ","trip.holidays":"ছুটির দিন","trip.directions":"পথনির্দেশ","trip.website":"ওয়েবসাইট","trip.call":"কল করুন","trip.osm":"দোকানগুলো এসেছে OpenStreetMap থেকে, একটি মুক্ত ম্যাপ যা যে-কেউ উন্নত করতে পারেন: কোনো দোকান বাদ পড়লে সেখানে যোগ করা যায়।","trip.menu":"কাছাকাছি কমিকসের দোকান","trip.notifyHead":"সাইট যাঁরা অনুসরণ করেন তাঁদের জানান","trip.notifyCity":"শহর","trip.notifyNote":"শুধু শহরের নাম যায়, সঠিক অবস্থান কখনো নয়: এটি দেখা যায় ঘণ্টায়, যাঁদের নোটিফিকেশন চালু তাঁদের ফোনে এবং হোমে।","trip.notifyBtn":"জানান","trip.notifySending":"বার্তা পাঠাচ্ছি…","trip.notifySent":"বার্তা পাঠানো হয়েছে। জানানো হয়েছে: {n} জনকে।","trip.notifyAlready":"{city}-এর বার্তা আগেই পাঠানো হয়েছে।","trip.notifySoon":"আপনি একটু আগেই বার্তা পাঠিয়েছেন: ঘণ্টা দুয়েক পরে আবার চেষ্টা করুন।","trip.notifyNoSql":"বার্তা পাঠাতে Supabase-এ v325-এর SQL ফাইল দরকার।","trip.notifyErr":"বার্তা পাঠানো যায়নি। আবার চেষ্টা করুন।","trip.notifyEnd":"বার্তা সরান","trip.notifyEnded":"হোম থেকে বার্তা সরানো হয়েছে।","trip.bannerTitle":"Nox এখন {city} শহরে আছেন","trip.bannerSince":"{date} থেকে","trip.bannerRadio":"{city}-এর রেডিও শুনুন","trip.notif":"এখন {city} শহরে আছেন"});
 Object.assign(STR.ar, {"trip.eyebrow":"في رحلة","trip.title":"أنت الآن في {city}","trip.titleAbroad":"أنت الآن خارج بلدك","trip.sub":"إليك محطات المكان ومتاجر القصص المصوّرة والمانغا والأنمي القريبة.","trip.radioBtn":"محطات {city}","trip.radioBtnNoCity":"محطات المكان","trip.shopsBtn":"متاجر قصص مصوّرة قريبة","trip.exactBtn":"الموقع الدقيق","trip.exactWhy":"يبقى موقعك على هذا الجهاز: لا تصل إلى خدمات الخرائط إلا المنطقة (نحو 1 كم).","trip.locating":"أبحث عن مكانك…","trip.locDenied":"الموقع غير مسموح: أستخدم مدينة منطقتك الزمنية.","trip.locFail":"تعذّر العثور على موقعك: أستخدم مدينة منطقتك الزمنية.","trip.notTraveling":"لست في رحلة","trip.notTravelingDone":"حسنًا: من الآن هذا هو بلدك.","trip.hide":"إخفاء","trip.radioHead":"محطات {city}","trip.radioSub":"في المقدّمة لأنك هنا: الأكثر استماعًا في المنطقة.","trip.radioSubVisit":"الأكثر استماعًا في المنطقة.","trip.radioLoading":"أبحث عن محطات {city}…","trip.radioNone":"لم أجد محطات في {city}: في الأسفل محطات البلد كلّه.","trip.radioErr":"تعذّر تحميل محطات {city}.","trip.radioAll":"عرض الكل ({n})","trip.radioLess":"عرض أقل","trip.shopsTitle":"قصص مصوّرة ومانغا وأنمي قرب {city}","trip.shopsTitleHere":"قصص مصوّرة ومانغا وأنمي بالقرب منك","trip.shopsAround":"حول: {place}","trip.shopsAroundHere":"حول موقعك","trip.shopsLoading":"أبحث عن المتاجر على الخريطة…","trip.shopsCount":"المتاجر التي وُجدت: {n}","trip.shopsNone":"لا توجد على الخريطة متاجر قصص مصوّرة أو مانغا أو أنمي قريبة من هنا.","trip.shopsWider":"ابحث أبعد ({km} كم)","trip.shopsErr":"تعذّر الاتصال بخريطة المتاجر.","trip.shopsNoPlace":"أخبرني أين أبحث: استخدم موقعك الدقيق أو اكتب اسم مدينة.","trip.retry":"إعادة المحاولة","trip.searchPh":"ابحث في مدينة أخرى","trip.searchBtn":"بحث","trip.searchNone":"لم أجد «{q}».","trip.kind.comics":"قصص مصوّرة","trip.kind.manga":"مانغا","trip.kind.anime":"أنمي","trip.kind.games":"ألعاب ومقتنيات","trip.openNow":"مفتوح الآن","trip.openUntil":"مفتوح الآن · يغلق عند {t}","trip.closedNow":"مغلق الآن","trip.opensAt":"مغلق الآن · يفتح عند {t}","trip.closedWord":"مغلق","trip.holidays":"العطل الرسمية","trip.directions":"الاتجاهات","trip.website":"الموقع","trip.call":"اتصال","trip.osm":"تأتي المتاجر من OpenStreetMap، الخريطة الحرة التي يمكن لأي شخص تحسينها: إن نقص متجر يمكن إضافته هناك.","trip.menu":"متاجر قصص مصوّرة قريبة","trip.notifyHead":"أبلغ من يتابعون الموقع","trip.notifyCity":"المدينة","trip.notifyNote":"تُرسل المدينة فقط، ولا يُرسل الموقع الدقيق أبدًا: يظهر الإشعار في الجرس، وعلى هواتف من فعّلوا الإشعارات، وفي الصفحة الرئيسية.","trip.notifyBtn":"أبلغ","trip.notifySending":"أرسل الإشعار…","trip.notifySent":"أُرسل الإشعار. عدد من أُبلغوا: {n}.","trip.notifyAlready":"أُرسل إشعار {city} من قبل.","trip.notifySoon":"أرسلت إشعارًا قبل قليل: حاول مجددًا بعد ساعتين تقريبًا.","trip.notifyNoSql":"لإرسال الإشعار يلزم ملف SQL الخاص بالإصدار v325 على Supabase.","trip.notifyErr":"لم يُرسل الإشعار. أعد المحاولة.","trip.notifyEnd":"إزالة الإشعار","trip.notifyEnded":"أُزيل الإشعار من الصفحة الرئيسية.","trip.bannerTitle":"Nox موجود الآن في {city}","trip.bannerSince":"منذ {date}","trip.bannerRadio":"استمع إلى محطات {city}","trip.notif":"موجود الآن في {city}"});
 Object.assign(STR.pnb, {"trip.eyebrow":"سفر وچ","trip.title":"تسیں ایس ویلے {city} وچ او","trip.titleAbroad":"تسیں ایس ویلے پردیس وچ او","trip.sub":"ایتھے دے ریڈیو سٹیشن تے نیڑے دیاں کامکس، مانگا تے اینیمے دیاں دکاناں ویکھو۔","trip.radioBtn":"{city} دے ریڈیو","trip.radioBtnNoCity":"ایتھے دے ریڈیو","trip.shopsBtn":"نیڑے دیاں کامکس دکاناں","trip.exactBtn":"ٹھیک تھاں","trip.exactWhy":"تہاڈی تھاں ایسے ڈیوائس تے رہندی اے: نقشے والیاں سروساں نوں صرف علاقہ (لگ بھگ 1 کلومیٹر) جاندا اے۔","trip.locating":"تہاڈی تھاں لبھ رہے آں…","trip.locDenied":"تھاں دی اجازت نئیں ملی: تہاڈے ٹائم زون والا شہر ورت رہے آں۔","trip.locFail":"تھاں نئیں لبھی: تہاڈے ٹائم زون والا شہر ورت رہے آں۔","trip.notTraveling":"میں سفر وچ نئیں آں","trip.notTravelingDone":"ٹھیک اے: ہݨ توں ایہہ تہاڈا دیس اے۔","trip.hide":"لکاؤ","trip.radioHead":"{city} دے ریڈیو","trip.radioSub":"سب توں اتے، کیوں جے تسیں ایتھے او: علاقے دے سب توں ودھ سُنے جان والے سٹیشن۔","trip.radioSubVisit":"علاقے دے سب توں ودھ سُنے جان والے سٹیشن۔","trip.radioLoading":"{city} دے ریڈیو لبھ رہے آں…","trip.radioNone":"{city} دا کوئی ریڈیو نئیں لبھیا: تھلے سارے دیس دے سٹیشن نیں۔","trip.radioErr":"{city} دے ریڈیو لوڈ نئیں ہو رہے۔","trip.radioAll":"سارے ویکھو ({n})","trip.radioLess":"گھٹ ویکھو","trip.shopsTitle":"{city} دے نیڑے کامکس، مانگا تے اینیمے","trip.shopsTitleHere":"تہاڈے نیڑے کامکس، مانگا تے اینیمے","trip.shopsAround":"آلے دوالے: {place}","trip.shopsAroundHere":"تہاڈی تھاں دے آلے دوالے","trip.shopsLoading":"نقشے تے دکاناں لبھ رہے آں…","trip.shopsCount":"لبھیاں دکاناں: {n}","trip.shopsNone":"ایتھے نیڑے نقشے تے کامکس، مانگا یا اینیمے دی کوئی دکان درج نئیں۔","trip.shopsWider":"ہور دور لبھو ({km} کلومیٹر)","trip.shopsErr":"دکاناں والے نقشے نال جُڑ نئیں سکدے۔","trip.shopsNoPlace":"دسو کتھے لبھیئے: ٹھیک تھاں ورتو یا کسے شہر دا ناں لکھو۔","trip.retry":"فیر کوشش کرو","trip.searchPh":"کسے ہور شہر وچ لبھو","trip.searchBtn":"لبھو","trip.searchNone":"«{q}» نئیں لبھیا۔","trip.kind.comics":"کامکس","trip.kind.manga":"مانگا","trip.kind.anime":"اینیمے","trip.kind.games":"گیماں تے کلیکٹیبلز","trip.openNow":"ہݨ کھلی اے","trip.openUntil":"ہݨ کھلی اے · {t} وجے بند ہووے گی","trip.closedNow":"ہݨ بند اے","trip.opensAt":"ہݨ بند اے · {t} وجے کھلے گی","trip.closedWord":"بند","trip.holidays":"چھٹیاں","trip.directions":"رستہ","trip.website":"ویب سائٹ","trip.call":"فون کرو","trip.osm":"دکاناں OpenStreetMap توں آندیاں نیں، اک مفت نقشہ جیہنوں کوئی وی بہتر بنا سکدا اے: جے کوئی دکان رہ گئی ہووے تے اوتھے پائی جا سکدی اے۔","trip.menu":"نیڑے دیاں کامکس دکاناں","trip.notifyHead":"سائٹ نوں فالو کرن والیاں نوں دسو","trip.notifyCity":"شہر","trip.notifyNote":"صرف شہر جاندا اے، ٹھیک تھاں کدی نئیں: ایہہ گھنٹی وچ، نوٹیفکیشن چالو رکھن والیاں دے فون تے تے ہوم تے دسدا اے۔","trip.notifyBtn":"دسو","trip.notifySending":"اطلاع گھل رہے آں…","trip.notifySent":"اطلاع گھل دتی۔ دسے گئے لوک: {n}۔","trip.notifyAlready":"{city} دی اطلاع پہلاں ای جا چکی اے۔","trip.notifySoon":"تسیں ہݨے ای اطلاع گھلی اے: دو کو گھنٹیاں بعد فیر کوشش کرو۔","trip.notifyNoSql":"اطلاع گھلن لئی Supabase تے v325 دی SQL فائل چاہیدی اے۔","trip.notifyErr":"اطلاع نئیں گئی۔ فیر کوشش کرو۔","trip.notifyEnd":"اطلاع ہٹاؤ","trip.notifyEnded":"اطلاع ہوم توں ہٹا دتی۔","trip.bannerTitle":"Nox ایس ویلے {city} وچ نیں","trip.bannerSince":"{date} توں","trip.bannerRadio":"{city} دے ریڈیو سنو","trip.notif":"ایس ویلے {city} وچ نیں"});
+// v326: le menzioni con l'elenco delle persone, e il menu a tendina di «Chi collabora»
+Object.assign(STR.it, {"at.cap":"Chi vuoi menzionare? Riceverà un avviso.","at.capCollab":"Scegli dalla rubrica o tra le persone del sito.","at.list":"Persone da menzionare","at.btn":"Menziona qualcuno","at.open":"Apri l’elenco delle persone","at.loading":"Cerco le persone…","at.none":"Nessuna persona trovata con «{q}».","at.empty":"Ancora nessuna persona da menzionare.","at.count":"Persone nell’elenco: {n}.","at.here":"ha scritto qui","at.keeper":"custode del regno","at.contact":"nei tuoi contatti","at.inBook":"in rubrica","at.secBook":"Dalla tua rubrica","at.secPeople":"Persone del sito","collab.ph":"Nome o @nickname","collab.will":"Riceverà l’avviso quando il capitolo esce: {name}","collab.nobody":"Nessuna persona del sito ha il nickname @{nick}: niente avviso, il nome resta nei crediti.","collab.mentionHint":"Tocca ▾ per scegliere dalla rubrica o tra le persone del sito, oppure scrivi @ e il nickname: quando il capitolo esce, la persona riceve l’avviso.","notif.mentionRealm":"ti ha menzionato in un commento nel regno «{title}»","collab.name":"Chi collabora (facoltativo)","collab.verified":"Profilo verificato (mostra la spunta blu)"});
+Object.assign(STR.en, {"at.cap":"Who do you want to mention? They’ll get a notification.","at.capCollab":"Pick from your address book or from the people on the site.","at.list":"People to mention","at.btn":"Mention someone","at.open":"Open the list of people","at.loading":"Looking for people…","at.none":"No one found for “{q}”.","at.empty":"No one to mention yet.","at.count":"People in the list: {n}.","at.here":"wrote here","at.keeper":"realm keeper","at.contact":"in your contacts","at.inBook":"in your address book","at.secBook":"From your address book","at.secPeople":"People on the site","collab.ph":"Name or @nickname","collab.will":"Gets a notification when the chapter comes out: {name}","collab.nobody":"No one on the site has the nickname @{nick}: no notification, the name stays in the credits.","collab.mentionHint":"Tap ▾ to pick from your address book or from the people on the site, or type @ and the nickname: when the chapter comes out, that person gets a notification.","notif.mentionRealm":"mentioned you in a comment in the realm “{title}”"});
+Object.assign(STR.es, {"at.cap":"¿A quién quieres mencionar? Recibirá un aviso.","at.capCollab":"Elige de tu agenda o entre las personas del sitio.","at.list":"Personas para mencionar","at.btn":"Mencionar a alguien","at.open":"Abrir la lista de personas","at.loading":"Buscando personas…","at.none":"No hay nadie con «{q}».","at.empty":"Todavía no hay nadie a quien mencionar.","at.count":"Personas en la lista: {n}.","at.here":"escribió aquí","at.keeper":"custodia el reino","at.contact":"en tus contactos","at.inBook":"en tu agenda","at.secBook":"De tu agenda","at.secPeople":"Personas del sitio","collab.ph":"Nombre o @nickname","collab.will":"Recibirá el aviso cuando salga el capítulo: {name}","collab.nobody":"Nadie en el sitio tiene el nickname @{nick}: no habrá aviso, el nombre queda en los créditos.","collab.mentionHint":"Toca ▾ para elegir de tu agenda o entre las personas del sitio, o escribe @ y el nickname: cuando salga el capítulo, esa persona recibirá el aviso.","notif.mentionRealm":"te mencionó en un comentario del reino «{title}»"});
+Object.assign(STR.fr, {"at.cap":"Qui voulez-vous mentionner ? La personne recevra une notification.","at.capCollab":"Choisissez dans votre carnet ou parmi les personnes du site.","at.list":"Personnes à mentionner","at.btn":"Mentionner quelqu’un","at.open":"Ouvrir la liste des personnes","at.loading":"Recherche des personnes…","at.none":"Personne ne correspond à « {q} ».","at.empty":"Personne à mentionner pour l’instant.","at.count":"Personnes dans la liste : {n}.","at.here":"a écrit ici","at.keeper":"garde le royaume","at.contact":"dans vos contacts","at.inBook":"dans votre carnet","at.secBook":"De votre carnet d’adresses","at.secPeople":"Personnes du site","collab.ph":"Nom ou @pseudo","collab.will":"Recevra une notification à la sortie du chapitre : {name}","collab.nobody":"Personne sur le site n’a le pseudo @{nick} : pas de notification, le nom reste dans les crédits.","collab.mentionHint":"Touchez ▾ pour choisir dans votre carnet ou parmi les personnes du site, ou tapez @ et le pseudo : à la sortie du chapitre, la personne reçoit une notification.","notif.mentionRealm":"vous a mentionné dans un commentaire du royaume « {title} »"});
+Object.assign(STR.de, {"at.cap":"Wen möchtest du erwähnen? Die Person bekommt eine Benachrichtigung.","at.capCollab":"Wähle aus deinem Adressbuch oder unter den Leuten auf der Seite.","at.list":"Personen zum Erwähnen","at.btn":"Jemanden erwähnen","at.open":"Liste der Personen öffnen","at.loading":"Suche Personen…","at.none":"Niemand gefunden für „{q}“.","at.empty":"Noch niemand zum Erwähnen.","at.count":"Personen in der Liste: {n}.","at.here":"hat hier geschrieben","at.keeper":"hütet das Reich","at.contact":"in deinen Kontakten","at.inBook":"im Adressbuch","at.secBook":"Aus deinem Adressbuch","at.secPeople":"Leute auf der Seite","collab.ph":"Name oder @Nickname","collab.will":"Bekommt eine Benachrichtigung, wenn das Kapitel erscheint: {name}","collab.nobody":"Niemand auf der Seite hat den Nickname @{nick}: keine Benachrichtigung, der Name bleibt in den Credits.","collab.mentionHint":"Tippe auf ▾, um aus deinem Adressbuch oder unter den Leuten auf der Seite zu wählen, oder schreib @ und den Nickname: Wenn das Kapitel erscheint, bekommt die Person eine Benachrichtigung.","notif.mentionRealm":"hat dich in einem Kommentar im Reich „{title}“ erwähnt"});
+Object.assign(STR.pt, {"at.cap":"Quem você quer mencionar? A pessoa vai receber um aviso.","at.capCollab":"Escolha na sua agenda ou entre as pessoas do site.","at.list":"Pessoas para mencionar","at.btn":"Mencionar alguém","at.open":"Abrir a lista de pessoas","at.loading":"Procurando pessoas…","at.none":"Ninguém encontrado com «{q}».","at.empty":"Ainda não há ninguém para mencionar.","at.count":"Pessoas na lista: {n}.","at.here":"escreveu aqui","at.keeper":"guarda o reino","at.contact":"nos seus contatos","at.inBook":"na sua agenda","at.secBook":"Da sua agenda","at.secPeople":"Pessoas do site","collab.ph":"Nome ou @nickname","collab.will":"Vai receber o aviso quando o capítulo sair: {name}","collab.nobody":"Ninguém no site tem o nickname @{nick}: sem aviso, o nome fica nos créditos.","collab.mentionHint":"Toque em ▾ para escolher na sua agenda ou entre as pessoas do site, ou escreva @ e o nickname: quando o capítulo sair, a pessoa recebe o aviso.","notif.mentionRealm":"mencionou você em um comentário do reino «{title}»"});
+Object.assign(STR.ro, {"at.cap":"Pe cine vrei să menționezi? Persoana va primi o notificare.","at.capCollab":"Alege din agenda ta sau dintre persoanele de pe site.","at.list":"Persoane de menționat","at.btn":"Menționează pe cineva","at.open":"Deschide lista de persoane","at.loading":"Caut persoanele…","at.none":"Nicio persoană găsită pentru „{q}”.","at.empty":"Încă nu e nimeni de menționat.","at.count":"Persoane în listă: {n}.","at.here":"a scris aici","at.keeper":"păzește regatul","at.contact":"în contactele tale","at.inBook":"în agenda ta","at.secBook":"Din agenda ta","at.secPeople":"Persoane de pe site","collab.ph":"Nume sau @poreclă","collab.will":"Va primi anunțul când apare capitolul: {name}","collab.nobody":"Nimeni de pe site nu are porecla @{nick}: niciun anunț, numele rămâne în credite.","collab.mentionHint":"Atinge ▾ ca să alegi din agendă sau dintre persoanele de pe site, ori scrie @ și porecla: când apare capitolul, persoana primește anunțul.","notif.mentionRealm":"te-a menționat într-un comentariu din regatul „{title}”"});
+Object.assign(STR.ru, {"at.cap":"Кого вы хотите упомянуть? Человек получит уведомление.","at.capCollab":"Выберите из адресной книги или среди людей на сайте.","at.list":"Кого можно упомянуть","at.btn":"Упомянуть кого-нибудь","at.open":"Открыть список людей","at.loading":"Ищем людей…","at.none":"Никого не найдено по запросу «{q}».","at.empty":"Пока некого упомянуть.","at.count":"Людей в списке: {n}.","at.here":"писал(а) здесь","at.keeper":"хранит королевство","at.contact":"в ваших контактах","at.inBook":"в адресной книге","at.secBook":"Из адресной книги","at.secPeople":"Люди на сайте","collab.ph":"Имя или @никнейм","collab.will":"Получит уведомление, когда глава выйдет: {name}","collab.nobody":"На сайте нет никого с никнеймом @{nick}: уведомления не будет, имя останется в титрах.","collab.mentionHint":"Нажмите ▾, чтобы выбрать из адресной книги или среди людей на сайте, или напишите @ и никнейм: когда глава выйдет, человек получит уведомление.","notif.mentionRealm":"упомянул(а) вас в комментарии в королевстве «{title}»"});
+Object.assign(STR.zh, {"at.cap":"想提到谁？对方会收到通知。","at.capCollab":"从通讯录或本站成员中选择。","at.list":"可提到的人","at.btn":"提到某人","at.open":"打开人员列表","at.loading":"正在查找…","at.none":"没有找到「{q}」。","at.empty":"暂时没有可以提到的人。","at.count":"列表中有 {n} 人。","at.here":"在这里留过言","at.keeper":"王国守护者","at.contact":"你的联系人","at.inBook":"在通讯录中","at.secBook":"来自你的通讯录","at.secPeople":"本站成员","collab.ph":"名字或 @昵称","collab.will":"章节发布时会收到通知：{name}","collab.nobody":"本站没有人使用昵称 @{nick}：不会发通知，名字仍会出现在署名中。","collab.mentionHint":"点 ▾ 从通讯录或本站成员中选择，或输入 @ 和昵称：章节发布时，对方会收到通知。","notif.mentionRealm":"在王国「{title}」的评论中提到了你"});
+Object.assign(STR.ja, {"at.cap":"誰をメンションしますか？相手に通知が届きます。","at.capCollab":"アドレス帳かサイトのメンバーから選んでください。","at.list":"メンションできる人","at.btn":"誰かをメンション","at.open":"人のリストを開く","at.loading":"探しています…","at.none":"「{q}」に一致する人はいません。","at.empty":"まだメンションできる人がいません。","at.count":"リストの人数：{n}","at.here":"ここに書き込みあり","at.keeper":"王国の守り手","at.contact":"連絡先にあり","at.inBook":"アドレス帳にあり","at.secBook":"アドレス帳から","at.secPeople":"サイトのメンバー","collab.ph":"名前または @ニックネーム","collab.will":"章が公開されると通知が届きます：{name}","collab.nobody":"サイトにニックネーム @{nick} の人はいません。通知は届かず、名前はクレジットに残ります。","collab.mentionHint":"▾ をタップしてアドレス帳かサイトのメンバーから選ぶか、@ とニックネームを入力してください。章が公開されると相手に通知が届きます。","notif.mentionRealm":"さんが王国「{title}」のコメントであなたをメンションしました"});
+Object.assign(STR.hi, {"at.cap":"किसे मेंशन करना है? उन्हें सूचना मिलेगी।","at.capCollab":"अपनी एड्रेस बुक से या साइट के लोगों में से चुनें।","at.list":"मेंशन करने के लिए लोग","at.btn":"किसी को मेंशन करें","at.open":"लोगों की सूची खोलें","at.loading":"लोग खोज रहे हैं…","at.none":"«{q}» से कोई नहीं मिला।","at.empty":"अभी मेंशन करने के लिए कोई नहीं है।","at.count":"सूची में लोग: {n}।","at.here":"यहाँ लिखा है","at.keeper":"राज्य के संरक्षक","at.contact":"आपके संपर्कों में","at.inBook":"एड्रेस बुक में","at.secBook":"आपकी एड्रेस बुक से","at.secPeople":"साइट के लोग","collab.ph":"नाम या @निकनेम","collab.will":"चैप्टर आने पर सूचना मिलेगी: {name}","collab.nobody":"साइट पर किसी का निकनेम @{nick} नहीं है: कोई सूचना नहीं जाएगी, नाम क्रेडिट में रहेगा।","collab.mentionHint":"अपनी एड्रेस बुक या साइट के लोगों में से चुनने के लिए ▾ दबाएँ, या @ और निकनेम लिखें: चैप्टर आने पर उस व्यक्ति को सूचना मिलेगी।","notif.mentionRealm":"ने राज्य «{title}» की एक टिप्पणी में आपको मेंशन किया"});
+Object.assign(STR.bn, {"at.cap":"কাকে উল্লেখ করতে চান? তিনি একটি বিজ্ঞপ্তি পাবেন।","at.capCollab":"আপনার ঠিকানা বই থেকে বা সাইটের মানুষদের মধ্যে থেকে বেছে নিন।","at.list":"উল্লেখ করার মানুষ","at.btn":"কাউকে উল্লেখ করুন","at.open":"মানুষের তালিকা খুলুন","at.loading":"মানুষ খোঁজা হচ্ছে…","at.none":"«{q}» দিয়ে কাউকে পাওয়া যায়নি।","at.empty":"এখনও উল্লেখ করার মতো কেউ নেই।","at.count":"তালিকায় মানুষ: {n}।","at.here":"এখানে লিখেছেন","at.keeper":"রাজ্যের রক্ষক","at.contact":"আপনার পরিচিতিতে","at.inBook":"ঠিকানা বইয়ে","at.secBook":"আপনার ঠিকানা বই থেকে","at.secPeople":"সাইটের মানুষ","collab.ph":"নাম বা @নিকনেম","collab.will":"অধ্যায় প্রকাশ হলে বিজ্ঞপ্তি পাবেন: {name}","collab.nobody":"সাইটে কারও নিকনেম @{nick} নয়: কোনো বিজ্ঞপ্তি যাবে না, নামটি ক্রেডিটে থাকবে।","collab.mentionHint":"ঠিকানা বই বা সাইটের মানুষদের মধ্যে থেকে বাছতে ▾ চাপুন, অথবা @ আর নিকনেম লিখুন: অধ্যায় প্রকাশ হলে সেই মানুষটি বিজ্ঞপ্তি পাবেন।","notif.mentionRealm":"«{title}» রাজ্যের একটি মন্তব্যে আপনাকে উল্লেখ করেছেন"});
+Object.assign(STR.ar, {"at.cap":"من تريد أن تذكر؟ سيُرسَل إشعار إلى الشخص.","at.capCollab":"اختر من دفتر عناوينك أو من أشخاص الموقع.","at.list":"أشخاص يمكن ذكرهم","at.btn":"اذكر شخصًا","at.open":"افتح قائمة الأشخاص","at.loading":"جارٍ البحث عن الأشخاص…","at.none":"لا أحد يطابق «{q}».","at.empty":"لا يوجد أحد لذكره بعد.","at.count":"عدد الأشخاص في القائمة: {n}.","at.here":"في هذا النقاش","at.keeper":"من حرّاس المملكة","at.contact":"من جهات اتصالك","at.inBook":"في دفتر عناوينك","at.secBook":"من دفتر عناوينك","at.secPeople":"أشخاص من الموقع","collab.ph":"الاسم أو ‎@اسم_المستخدم","collab.will":"سيُرسَل إشعار عند صدور الفصل إلى: {name}","collab.nobody":"لا أحد في الموقع باسم المستخدم ‎@{nick}: لن يُرسَل إشعار، ويبقى الاسم في الشكر.","collab.mentionHint":"المس ▾ لتختار من دفتر عناوينك أو من أشخاص الموقع، أو اكتب ‎@ واسم المستخدم: عند صدور الفصل يُرسَل إشعار إلى الشخص.","notif.mentionRealm":"أشار إليك في تعليق في مملكة «{title}»"});
+Object.assign(STR.pnb, {"at.cap":"کِس دا ذکر کرنا اے؟ اوہناں نوں اطلاع ملے گی۔","at.capCollab":"اپنی ایڈریس بک وچوں یا سائٹ دے لوکاں وچوں چنو۔","at.list":"ذکر کرن لئی لوک","at.btn":"کِسے دا ذکر کرو","at.open":"لوکاں دی لسٹ کھولو","at.loading":"لوک لبھ رہے آں…","at.none":"«{q}» نال کوئی نہیں لبھیا۔","at.empty":"حالے ذکر کرن لئی کوئی نہیں۔","at.count":"لسٹ وچ لوک: {n}۔","at.here":"ایتھے لکھیا اے","at.keeper":"بادشاہی دے رکھوالیاں وچوں","at.contact":"تہاڈے رابطیاں وچ","at.inBook":"ایڈریس بک وچ","at.secBook":"تہاڈی ایڈریس بک توں","at.secPeople":"سائٹ دے لوک","collab.ph":"ناں یا ‎@نک_نیم","collab.will":"باب آؤن تے اطلاع ملے گی: {name}","collab.nobody":"سائٹ تے کسے دا نک نیم ‎@{nick} نہیں: کوئی اطلاع نہیں جاوے گی، ناں کریڈٹ وچ رہے گا۔","collab.mentionHint":"ایڈریس بک یا سائٹ دے لوکاں وچوں چنن لئی ▾ دباؤ، یا ‎@ تے نک نیم لکھو: باب آؤن تے اوس بندے نوں اطلاع ملے گی۔","notif.mentionRealm":"نے بادشاہی «{title}» دے اک تبصرے وچ تہاڈا ذکر کیتا"});
 // v318: i regni della Casa Reale
 Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
 Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
@@ -1884,6 +1899,7 @@ function setLang(lang){
   try { luxRealmRelang(); } catch(e){} // v318: i regni
   try { luxStoryRelang(); } catch(e){} // v324: la storia di Nox
   try { luxTripRelang(); } catch(e){} // v325: in viaggio
+  try { luxAtRelang(); } catch(e){} // v326: le menzioni
   try { luxRadioRelang(); } catch(e){} // v285: la Radio aperta, la barretta, le righe della Radio in Luxtify
 }
 var titleModalRelang = false; // v227: la scheda si rifà per la lingua, non è una nuova apertura
@@ -13589,6 +13605,7 @@ function updateAddCollabBtn(){
   var btn = document.getElementById('btnAddCollab');
   if(!btn) return;
   btn.style.display = nextHiddenCollabBlock() ? '' : 'none';
+  try { luxAtCollabStatusAll(); } catch(e){} // v326: sotto ogni campo, chi riceverà l'avviso
 }
 
 /* ============ RUBRICA COLLABORATORI SALVATI ============
@@ -13626,7 +13643,7 @@ function renderSavedCollabList(rows){
   var list = document.getElementById('savedCollabList');
   if(!list) return;
   if(rows.length === 0){
-    list.innerHTML = '<p class="form-note">Nessun collaboratore salvato ancora.</p>';
+    list.innerHTML = '<p class="form-note">La rubrica è ancora vuota.</p>';
     return;
   }
   list.innerHTML = rows.map(function(row){
@@ -13649,9 +13666,10 @@ function renderSavedCollabDatalist(rows){
     document.body.appendChild(dl);
   }
   dl.innerHTML = rows.map(function(row){ return '<option value="' + escapeHtml(row.nickname) + '">'; }).join('');
+  LAT.saved = rows.slice(); // v326: la rubrica è nel menu ▾ di «Chi collabora» (prima: suggerimenti della tastiera)
   for(var i = 1; i <= 6; i++){
     var input = document.getElementById('fCollabName' + i);
-    if(input) input.setAttribute('list', 'savedCollabDatalist');
+    if(input && input.getAttribute('data-at') !== 'collab') input.setAttribute('list', 'savedCollabDatalist');
   }
 }
 
@@ -18522,7 +18540,8 @@ function luxRealmCDraw(box, list){
   h += list.length ? '<ul class="rg-c-list">' + list.map(luxRealmCItem).join('') + '</ul>' : '<p class="rg-small rg-c-none">' + luxRealmEsc(t('rg.noComments')) + '</p>';
   if(typeof isSignedIn === 'function' && isSignedIn()){
     h += '<form class="rg-c-form" data-rgc="1" data-id="' + id + '"><label class="rg-sr" for="rgCT-' + id + '">' + luxRealmEsc(t('rg.commentPh')) + '</label>' +
-      '<textarea id="rgCT-' + id + '" maxlength="1000" rows="2" placeholder="' + luxRealmEsc(t('rg.commentPh')) + '"></textarea>' +
+      '<textarea id="rgCT-' + id + '" maxlength="1000" rows="2" data-mention="1" placeholder="' + luxRealmEsc(t('rg.commentPh')) + '"></textarea>' +
+      '<button type="button" class="rg-at" data-lat-at="1" data-lat-for="rgCT-' + id + '" aria-label="' + luxRealmEsc(t('at.btn')) + '" title="' + luxRealmEsc(t('at.btn')) + '">@</button>' + // v326
       '<button type="submit" class="rg-btn rg-btn-main">' + luxRealmEsc(t('rg.send')) + '</button></form>';
   } else h += '<button type="button" class="rg-btn" data-rg="clogin">' + luxRealmEsc(t('rg.loginToComment')) + '</button>';
   box.innerHTML = h;
@@ -18530,7 +18549,7 @@ function luxRealmCDraw(box, list){
 function luxRealmCItem(c){
   var who = c.who || {}, name = who.name || who.username || t('notif.someone');
   var nm = who.id ? '<a href="profile.html?user=' + encodeURIComponent(who.id) + '">' + luxRealmEsc(name) + '</a>' : '<b>' + luxRealmEsc(name) + '</b>';
-  return '<li class="rg-c" data-cid="' + luxRealmEsc(c.id) + '"><img class="rg-c-av" src="' + luxRealmEsc(avatarSrc(who.avatar, name, who.id || name, 64)) + '" alt="" loading="lazy" decoding="async">' +
+  return '<li class="rg-c" data-cid="' + luxRealmEsc(c.id) + '"' + (who.id ? ' data-at-uid="' + luxRealmEsc(who.id) + '" data-at-nick="' + luxRealmEsc(who.username || '') + '"' : '') + '><img class="rg-c-av" src="' + luxRealmEsc(avatarSrc(who.avatar, name, who.id || name, 64)) + '" alt="" loading="lazy" decoding="async">' +
     '<div class="rg-c-b"><p class="rg-c-meta">' + nm + ' · <span>' + luxRealmEsc(notifTimeAgo(c.at)) + '</span></p><p class="rg-c-tx">' + renderBodyHtml(String(c.body || '')).replace(/\n/g, '<br>') + '</p></div>' +
     (c.del ? '<button type="button" class="rg-mini rg-c-del" data-rg="cdel" data-id="' + luxRealmEsc(c.id) + '" aria-label="' + luxRealmEsc(t('rg.cDel')) + '">' + luxRealmIc('x') + '</button>' : '') + '</li>';
 }
@@ -20177,7 +20196,9 @@ function luxRealmLoad(quiet){
     LUX_REALM.d = d;
     try { document.title = 'LUX COMICS — ' + luxRealmName(d); } catch(e){}
     luxRealmRender();
+    try { luxAtRealmWant(); } catch(e){} // v326: dall'avviso di una menzione, il lavoro con i commenti aperti
     luxRealmHash(true);
+    try { luxAtRealmAfter(); } catch(e){}
     return d;
   }, function(e){
     if(quiet && LUX_REALM.d){ luxToast(luxRealmErr(e.code)); return null; }
@@ -33840,7 +33861,7 @@ function luxCmText(s){
 function luxCmFormHtml(){
   return '<form class="rc-form" data-rc-form novalidate>' +
     '<p class="rc-reply" hidden><span class="rc-reply-t" dir="auto"></span><button type="button" class="rc-reply-x" data-rc-noreply aria-label="' + escapeHtml(t('cm.cancelReply')) + '">✕</button></p>' +
-    '<div class="rc-row"><textarea class="rc-in" rows="1" maxlength="300" dir="auto" aria-label="' + escapeHtml(t('cm.write')) + '" placeholder="' + escapeHtml(t('cm.placeholder')) + '"></textarea>' +
+    '<div class="rc-row"><textarea class="rc-in" rows="1" maxlength="300" dir="auto" data-mention="1" aria-label="' + escapeHtml(t('cm.write')) + '" placeholder="' + escapeHtml(t('cm.placeholder')) + '"></textarea>' +
       '<button type="submit" class="rc-send" aria-label="' + escapeHtml(t('cm.send')) + '">' + LCM_ICO.send + '</button></div>' +
     '<p class="rc-hint"><span class="rc-song-now" dir="auto"></span><span class="rc-count" aria-hidden="true"></span></p>' +
     '<p class="rc-tip">' + escapeHtml(t('cm.tip')) + '</p>' +
@@ -41801,109 +41822,638 @@ function submitComment(){
   });
 }
 
-/* ============ MENTION AUTOCOMPLETE (@username suggestions while typing in
-   comments, channel messages and DMs — closes itself on pick/blur/escape) ============ */
+/* ============ v326: LE MENZIONI CON L'ELENCO DELLE PERSONE ============
+   Scrivendo @ dove si può menzionare (commenti dei titoli, dei regni, della Radio, del blog e del diario, canali e chat)
+   compare subito l'elenco delle persone del sito, prima ancora della prima lettera: in cima chi ha scritto lì (e chi
+   custodisce il regno), poi i contatti, poi chi è passato di recente. Con le lettere si filtra (nickname e nome, anche
+   senza accenti); dalla tastiera frecce, Invio, Tab ed Esc. Toccando una persona entra «@nickname » e, inviato il testo,
+   la persona riceve l'avviso (lo fa Supabase, come prima). Nei commenti dei titoli e dei regni c'è anche il pulsante @.
+   Nel modulo dei titoli, accanto a «Chi collabora»: ▾, il menu a tendina con la rubrica e le persone del sito; sotto il
+   campo, chi riceverà l'avviso quando il capitolo esce (o che quel nickname nel sito non c'è).
+   Prende il posto dei suggerimenti della v255, che comparivano solo dopo la prima lettera e cercavano solo il nickname. */
 var MENTION_FIELDS = ['fCommentBody', 'fChannelMessage', 'fDmMessage', 'fChatMessage', 'fSynopsis', 'fAnnBody'];
-var mentionBox = null;
-var mentionActiveField = null;
+var mentionBox = null;          // (il riquadro: ora è #luxAtBox)
+var mentionActiveField = null;  // (il campo che l'ha aperto)
+var LAT = { dir: null, dirAt: 0, dirP: null, big: false, fr: null, frP: null, saved: [], field: null, mode: 'text', q: '', items: [], act: -1,
+  open: false, box: null, squelch: false, keep: 0, blurT: 0, raf: 0, srvT: 0, srvQ: '', rgOnce: false, live: '' };
+var LAT_MAX = 400;               // le persone tenute in memoria (oltre, si cerca anche sul server)
+var LAT_AT_BTN = ['fCommentBody', 'fChannelMessage', 'fChatMessage']; // (accanto all'emoji: il pulsante @)
+var LAT_RE = /(^|[\s(\[{"'«“‘¡¿])@([A-Za-z0-9_.]{0,20})$/;
+var LAT_TICK = '<svg class="lat-tick" viewBox="0 0 24 24" aria-hidden="true"><path class="lat-tick-b" d="M12 2.6l2.3 1.7 2.9-.2.9 2.8 2.4 1.7-.9 2.7.9 2.7-2.4 1.7-.9 2.8-2.9-.2L12 21.4l-2.3-1.7-2.9.2-.9-2.8-2.4-1.7.9-2.7-.9-2.7 2.4-1.7.9-2.8 2.9.2z"/><path class="lat-tick-v" d="M8.4 12.3l2.4 2.4 4.8-4.9"/></svg>';
+var LAT_BOOK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1h-11a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z"/><circle cx="12" cy="10" r="2.5"/><path d="M8 16.6c.8-1.9 2.2-2.9 4-2.9s3.2 1 4 2.9"/></svg>';
+var LAT_OK = '<svg class="lat-cs-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.4l2.7 2.7L16.2 9.6"/></svg>';
+var LAT_NO = '<svg class="lat-cs-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3v.2"/></svg>';
 
-(function injectMentionStyles(){
-  var style = document.createElement('style');
-  style.textContent =
-    '.mention-suggest-box{position:absolute;z-index:9999;background:#fdfaf5;color:#2a1a1d;' +
-    'border:1px solid #6e1423;border-radius:6px;max-width:280px;' +
-    'box-shadow:0 6px 18px rgba(0,0,0,.35);overflow:hidden;font-size:14px;}' +
-    '.mention-suggest-box.hidden{display:none;}' +
-    '.mention-suggest-item{padding:6px 10px;cursor:pointer;white-space:nowrap;' +
-    'overflow:hidden;text-overflow:ellipsis;color:#2a1a1d;}' +
-    '.mention-suggest-item:hover{background:rgba(110,20,35,.12);}' +
-    '.mention-suggest-name{opacity:.65;font-size:12px;margin-left:4px;}';
-  document.head.appendChild(style);
-})();
+function luxAtEsc(s){ return escapeHtml(String(s == null ? '' : s)); }
+function luxAtFold(s){
+  s = String(s || '').toLowerCase();
+  try { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch(e){}
+  return s;
+}
+function luxAtFire(f){ try { f.dispatchEvent(new Event('input', { bubbles: true })); } catch(e){} }
+function luxAtTouch(){ try { return window.matchMedia('(hover: none) and (pointer: coarse)').matches; } catch(e){ return false; } }
 
-function ensureMentionBox(){
-  if(mentionBox) return mentionBox;
-  mentionBox = document.createElement('div');
-  mentionBox.id = 'mentionSuggestBox';
-  mentionBox.className = 'mention-suggest-box hidden';
-  document.body.appendChild(mentionBox);
-  return mentionBox;
+// ---- le persone del sito (una richiesta sola, poi in memoria per 5 minuti)
+function luxAtPerson(p){
+  if(!p || !p.id || !luxNickOk(p.username)) return null;
+  return { id: String(p.id), u: p.username, n: String(p.display_name || '').trim() || p.username, a: p.avatar_url || null, v: !!p.verified,
+    s: Date.parse(p.last_seen || '') || 0, ig: p.social_instagram || '' };
+}
+function luxAtDir(){
+  if(LAT.dir && Date.now() - LAT.dirAt < 300000) return Promise.resolve(LAT.dir);
+  if(LAT.dirP) return LAT.dirP;
+  if(typeof SUPABASE_URL === 'undefined' || !SUPABASE_URL) return Promise.resolve(LAT.dir || []);
+  LAT.dirP = fetch(SUPABASE_URL + '/rest/v1/profiles?select=id,username,display_name,avatar_url,verified,last_seen,social_instagram&username=not.is.null&order=last_seen.desc.nullslast&limit=' + LAT_MAX,
+    { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(rows){
+      if(Array.isArray(rows)){
+        LAT.dir = rows.map(luxAtPerson).filter(Boolean);
+        LAT.big = rows.length >= LAT_MAX;
+        LAT.dirAt = Date.now();
+      }
+      return LAT.dir || [];
+    }, function(){ return LAT.dir || []; })
+    .then(function(d){ LAT.dirP = null; return d; });
+  return LAT.dirP;
+}
+// i contatti (le amicizie accettate): vengono subito dopo chi ha scritto lì
+function luxAtFriends(){
+  if(LAT.fr) return Promise.resolve(LAT.fr);
+  if(LAT.frP) return LAT.frP;
+  if(!(typeof isSignedIn === 'function' && isSignedIn()) || typeof luxMxFriendIds !== 'function') return Promise.resolve([]);
+  LAT.frP = luxMxFriendIds().then(function(ids){ LAT.fr = (Array.isArray(ids) ? ids : []).map(function(x){ return String(x).toLowerCase(); }); LAT.frP = null; return LAT.fr; },
+    function(){ LAT.frP = null; return []; });
+  return LAT.frP;
+}
+// tanto, sul server: solo quando le persone sono così tante che in memoria non ci stanno tutte
+function luxAtServer(){
+  var q = String(LAT.q || '').replace(/[^A-Za-z0-9_.]/g, '');
+  if(!LAT.big || q.length < 2 || q === LAT.srvQ) return;
+  clearTimeout(LAT.srvT);
+  LAT.srvT = setTimeout(function(){
+    var f = LAT.field;
+    LAT.srvQ = q;
+    fetch(SUPABASE_URL + '/rest/v1/profiles?select=id,username,display_name,avatar_url,verified,last_seen,social_instagram&or=(username.ilike.' + q + '*,display_name.ilike.*' + q + '*)&limit=20',
+      { headers: communityHeaders() })
+      .then(function(r){ return r.ok ? r.json() : []; })
+      .then(function(rows){
+        var have = {};
+        (LAT.dir || []).forEach(function(p){ have[p.id] = 1; });
+        var add = (Array.isArray(rows) ? rows : []).map(luxAtPerson).filter(function(p){ return p && !have[p.id]; });
+        if(add.length){ LAT.dir = (LAT.dir || []).concat(add); if(LAT.open && LAT.field === f) luxAtRender(); }
+      }).catch(function(){});
+  }, 220);
 }
 
-function hideMentionBox(){
-  if(mentionBox) mentionBox.classList.add('hidden');
-  mentionActiveField = null;
+// ---- chi è «nella conversazione»: chi ha scritto vicino al campo (e, nei regni, chi custodisce il regno)
+function luxAtContext(f){
+  var out = [], seen = {};
+  function add(id, nick, tag){
+    id = id ? String(id).toLowerCase() : '';
+    var k = id ? 'i:' + id : 'u:' + String(nick || '').toLowerCase();
+    if((!id && !nick) || seen[k]) return;
+    seen[k] = 1;
+    out.push({ id: id, u: nick ? String(nick) : '', tag: tag });
+  }
+  var el = f.parentNode, found = null;
+  for(var d = 0; el && el !== document.body && el.nodeType === 1 && d < 8; d++, el = el.parentNode){
+    if(el.querySelector('[data-at-uid], a[href*="profile.html?user="]')){ found = el; break; }
+  }
+  if(found){
+    var nodes = found.querySelectorAll('[data-at-uid], a[href*="profile.html?user="]');
+    for(var i = nodes.length - 1; i >= 0 && out.length < 14; i--){ // (in fondo i più recenti: prima loro)
+      var n = nodes[i];
+      if(LAT.box && LAT.box.contains(n)) continue;
+      var uid = n.getAttribute('data-at-uid') || (/[?&]user=([0-9a-f-]{36})/i.exec(n.getAttribute('href') || '') || [])[1];
+      if(uid) add(uid, n.getAttribute('data-at-nick'), 'here');
+    }
+  }
+  if(f.closest && f.closest('#realmSection') && typeof LUX_REALM !== 'undefined' && LUX_REALM.d && Array.isArray(LUX_REALM.d.keepers)){
+    LUX_REALM.d.keepers.forEach(function(k){ if(k && k.id) add(k.id, k.username, 'keeper'); });
+  }
+  return out;
 }
 
-function positionMentionBox(field){
-  var rect = field.getBoundingClientRect();
-  var box = ensureMentionBox();
-  box.style.left = (rect.left + window.scrollX) + 'px';
-  box.style.top = (rect.bottom + window.scrollY + 4) + 'px';
+// ---- l'ordine: con le lettere, prima chi ha il nickname che comincia così, poi il nome; a parità, chi è nella conversazione,
+//      poi i contatti, poi chi è passato da poco. Senza lettere: conversazione, contatti, i più recenti. Nel menu «Chi collabora»:
+//      in ordine di nome (come un menu a tendina).
+function luxAtRank(q){
+  var me = String((typeof currentUserId === 'function' && currentUserId()) || '').toLowerCase();
+  var dir = LAT.dir || [], fq = luxAtFold(String(q || '').replace(/^@+/, '')), collab = LAT.mode === 'collab';
+  var byId = {}, byNick = {}, ctxRank = {}, tagOf = {}, fr = {};
+  dir.forEach(function(p){ byId[p.id.toLowerCase()] = p; byNick[p.u.toLowerCase()] = p; });
+  if(!collab && LAT.field){
+    luxAtContext(LAT.field).forEach(function(c, i){
+      var p = (c.id && byId[c.id]) || (c.u && byNick[c.u.toLowerCase()]);
+      if(p && !(p.id in ctxRank)){ ctxRank[p.id] = i; tagOf[p.id] = c.tag; }
+    });
+    (LAT.fr || []).forEach(function(id){ fr[id] = 1; });
+  }
+  var loc = typeof luxLocale === 'function' ? luxLocale() : undefined, list = [];
+  dir.forEach(function(p){
+    if(me && p.id.toLowerCase() === me) return;
+    var sc = 0;
+    if(fq){
+      var u = luxAtFold(p.u), n = luxAtFold(p.n);
+      if(u.indexOf(fq) === 0) sc = 0;
+      else if(n.indexOf(fq) === 0 || n.split(/[\s._-]+/).some(function(w){ return w && w.indexOf(fq) === 0; })) sc = 1;
+      else if(u.indexOf(fq) > 0) sc = 2;
+      else if(n.indexOf(fq) > 0) sc = 3;
+      else return;
+    }
+    var grp = (p.id in ctxRank) ? 0 : (fr[p.id.toLowerCase()] ? 1 : 2);
+    list.push({ p: p, sc: sc, grp: collab ? 0 : grp, ci: (p.id in ctxRank) ? ctxRank[p.id] : 0, tag: tagOf[p.id] || (grp === 1 ? 'contact' : '') });
+  });
+  list.sort(function(a, b){
+    if(a.sc !== b.sc) return a.sc - b.sc;
+    if(collab) return a.p.n.localeCompare(b.p.n, loc, { sensitivity: 'base' }) || a.p.u.localeCompare(b.p.u);
+    return a.grp - b.grp || a.ci - b.ci || b.p.s - a.p.s || a.p.u.localeCompare(b.p.u);
+  });
+  return list;
+}
+// la rubrica (solo nel modulo dei titoli): chi è già tra le persone del sito con lo stesso nickname sta lì, con «in rubrica»
+function luxAtBookRows(q, ppl){
+  var fq = luxAtFold(String(q || '').replace(/^@+/, '')), nicks = {}, out = [];
+  (LAT.dir || []).forEach(function(p){ nicks[p.u.toLowerCase()] = 1; });
+  (LAT.saved || []).forEach(function(r){
+    if(!r || !r.nickname) return;
+    var raw = String(r.nickname).trim(), nick = raw.replace(/^@+/, '');
+    if(!nick) return;
+    if(nicks[nick.toLowerCase()]){ ppl.forEach(function(it){ if(it.p.u.toLowerCase() === nick.toLowerCase()) it.tag = 'inBook'; }); return; }
+    if(fq && luxAtFold(nick).indexOf(fq) === -1) return;
+    out.push({ raw: raw, nick: nick, url: r.instagram_url || '', v: !!r.verified });
+  });
+  return out;
 }
 
-function currentMentionQuery(field){
-  var pos = field.selectionStart;
-  var before = field.value.slice(0, pos);
-  var m = before.match(/(^|\s)@([a-zA-Z0-9_.]{1,20})$/); // v255: anche col punto
+// ---- il riquadro
+function luxAtBox(){
+  if(LAT.box && document.body.contains(LAT.box)) return LAT.box;
+  var b = document.createElement('div');
+  b.id = 'luxAtBox';
+  b.className = 'lat-box';
+  b.hidden = true;
+  b.innerHTML = '<p class="lat-cap" id="latCap"></p><div class="lat-list" id="latList" role="listbox" aria-labelledby="latCap"></div>' +
+    '<p class="lat-live" id="latLive" aria-live="polite"></p>';
+  b.addEventListener('mousedown', function(e){ e.preventDefault(); }); // (il campo resta attivo, col cursore dov'era)
+  b.addEventListener('pointerdown', function(){ LAT.keep = Date.now() + 900; });
+  b.addEventListener('touchstart', function(){ LAT.keep = Date.now() + 900; }, { passive: true });
+  b.addEventListener('mousemove', function(e){
+    var o = e.target.closest ? e.target.closest('.lat-o') : null;
+    if(o){ var i = +o.getAttribute('data-i'); if(i !== LAT.act){ LAT.act = i; luxAtPaintAct(false); } }
+  });
+  b.addEventListener('click', function(e){
+    var o = e.target.closest ? e.target.closest('.lat-o') : null;
+    if(o) luxAtPick(+o.getAttribute('data-i'));
+  });
+  document.body.appendChild(b);
+  LAT.box = mentionBox = b;
+  return b;
+}
+function luxAtPersonHtml(it, i){
+  var p = it.p;
+  return '<div class="lat-o" role="option" id="latO' + i + '" aria-selected="false" data-i="' + i + '">' +
+    '<img class="lat-av" src="' + luxAtEsc(avatarSrc(p.a, p.n, p.id, 64)) + '" alt="" decoding="async">' +
+    '<span class="lat-nm"><span class="lat-n1"><b dir="auto">' + luxAtEsc(p.n) + '</b>' +
+      (p.v ? '<span class="lat-v" role="img" aria-label="' + luxAtEsc(t('verified.label')) + '">' + LAT_TICK + '</span>' : '') + '</span>' +
+      '<span class="lat-l2"><span class="lat-u" dir="ltr">@' + luxAtEsc(p.u) + '</span>' +
+      (it.tag ? '<span class="lat-tag">' + luxAtEsc(t('at.' + it.tag)) + '</span>' : '') + '</span></span></div>';
+}
+function luxAtBookHtml(it, i){
+  var r = it.book, url = String(r.url || '').replace(/^https?:\/\/(www\.)?/i, '').replace(/\/+$/, '');
+  return '<div class="lat-o lat-o-bk" role="option" id="latO' + i + '" aria-selected="false" data-i="' + i + '">' +
+    '<span class="lat-av lat-av-bk">' + LAT_BOOK + '</span>' +
+    '<span class="lat-nm"><span class="lat-n1"><b dir="ltr">@' + luxAtEsc(r.nick) + '</b>' +
+      (r.v ? '<span class="lat-v" role="img" aria-label="' + luxAtEsc(t('verified.label')) + '">' + LAT_TICK + '</span>' : '') + '</span>' +
+      (url ? '<span class="lat-l2"><span class="lat-u" dir="ltr">' + luxAtEsc(url.length > 46 ? url.slice(0, 45) + '…' : url) + '</span></span>' : '') + '</span></div>';
+}
+function luxAtKey(it){ return it ? (it.book ? 'b:' + it.book.nick.toLowerCase() : 'p:' + it.p.id) : ''; }
+function luxAtRender(){
+  var b = luxAtBox(), list = document.getElementById('latList'), cap = document.getElementById('latCap');
+  var collab = LAT.mode === 'collab', items = [], h = '', prev = luxAtKey(LAT.items[LAT.act]);
+  cap.textContent = t(collab ? 'at.capCollab' : 'at.cap');
+  list.setAttribute('aria-label', t('at.list'));
+  b.classList.toggle('lat-collab', collab);
+  b.setAttribute('dir', luxIsRtl() ? 'rtl' : 'ltr');
+  if(!LAT.dir){
+    h = '<p class="lat-empty" role="status">' + luxAtEsc(t('at.loading')) + '</p>';
+  } else {
+    var ppl = luxAtRank(LAT.q), book = collab ? luxAtBookRows(LAT.q, ppl) : [];
+    if(book.length){
+      h += '<div class="lat-grp" role="group" aria-label="' + luxAtEsc(t('at.secBook')) + '"><p class="lat-sec" aria-hidden="true">' + luxAtEsc(t('at.secBook')) + '</p>';
+      book.forEach(function(r){ items.push({ book: r }); h += luxAtBookHtml(items[items.length - 1], items.length - 1); });
+      h += '</div>';
+    }
+    ppl = ppl.slice(0, 80);
+    if(ppl.length){
+      if(collab) h += '<div class="lat-grp" role="group" aria-label="' + luxAtEsc(t('at.secPeople')) + '"><p class="lat-sec" aria-hidden="true">' + luxAtEsc(t('at.secPeople')) + '</p>';
+      ppl.forEach(function(it){ items.push(it); h += luxAtPersonHtml(it, items.length - 1); });
+      if(collab) h += '</div>';
+    }
+    if(!items.length) h = '<p class="lat-empty">' + luxAtEsc(LAT.q ? t('at.none').replace('{q}', LAT.q) : t('at.empty')) + '</p>';
+  }
+  list.innerHTML = h;
+  LAT.items = items;
+  // la riga evidenziata: la stessa di prima se c'è ancora; se no la prima (nel menu «Chi collabora» senza lettere: quella già scelta)
+  var act = -1;
+  if(prev) items.forEach(function(it, i){ if(act < 0 && luxAtKey(it) === prev) act = i; });
+  if(act < 0 && items.length){
+    if(collab && !LAT.q){
+      var cur = LAT.field ? String(LAT.field.value || '').trim().replace(/^@+/, '').toLowerCase() : '';
+      if(cur) items.forEach(function(it, i){ if(act < 0 && (it.book ? it.book.nick : it.p.u).toLowerCase() === cur) act = i; });
+    } else act = 0;
+  }
+  LAT.act = act;
+  b.hidden = false;
+  LAT.open = true;
+  luxAtAria(true);
+  luxAtPaintAct(true);
+  luxAtPlace();
+  var live = LAT.dir ? t('at.count').replace('{n}', items.length) : '';
+  if(live !== LAT.live){ LAT.live = live; var lv = document.getElementById('latLive'); if(lv) lv.textContent = live; }
+}
+function luxAtPaintAct(scroll){
+  var list = document.getElementById('latList');
+  if(!list) return;
+  Array.prototype.forEach.call(list.querySelectorAll('.lat-o'), function(o){
+    var on = +o.getAttribute('data-i') === LAT.act;
+    o.setAttribute('aria-selected', on ? 'true' : 'false');
+    o.classList.toggle('on', on);
+  });
+  if(LAT.field){
+    if(LAT.act >= 0) LAT.field.setAttribute('aria-activedescendant', 'latO' + LAT.act);
+    else LAT.field.removeAttribute('aria-activedescendant');
+  }
+  if(scroll && LAT.act >= 0){ // (si fa scorrere solo l'elenco, mai la pagina)
+    var el = document.getElementById('latO' + LAT.act);
+    if(el){
+      var top = el.offsetTop, bot = top + el.offsetHeight;
+      if(top < list.scrollTop) list.scrollTop = Math.max(0, top - 6);
+      else if(bot > list.scrollTop + list.clientHeight) list.scrollTop = bot - list.clientHeight + 6;
+    }
+  }
+}
+function luxAtOpenBtn(f){ return f && f.id ? document.querySelector('[data-lat-open="' + f.id + '"]') : null; }
+function luxAtAria(on){
+  var f = LAT.field;
+  if(!f) return;
+  var combo = f.getAttribute('data-at') === 'collab';
+  if(on){
+    f.setAttribute('aria-expanded', 'true');
+    f.setAttribute('aria-controls', 'latList');
+    f.setAttribute('aria-autocomplete', 'list');
+  } else {
+    f.removeAttribute('aria-activedescendant');
+    if(combo) f.setAttribute('aria-expanded', 'false');
+    else { f.removeAttribute('aria-expanded'); f.removeAttribute('aria-controls'); f.removeAttribute('aria-autocomplete'); }
+  }
+  var ob = luxAtOpenBtn(f);
+  if(ob) ob.setAttribute('aria-expanded', on ? 'true' : 'false');
+}
+// dove va il riquadro: sotto il campo se c'è posto fino alla tastiera (visualViewport), se no sopra
+function luxAtPlace(){
+  var f = LAT.field, b = LAT.box;
+  if(!f || !b || b.hidden) return;
+  if(!document.body.contains(f) || !(f.offsetWidth || f.offsetHeight)){ luxAtClose(); return; }
+  var anchor = (LAT.mode === 'collab' && f.closest && f.closest('.lat-in')) || f, r = anchor.getBoundingClientRect();
+  var vv = window.visualViewport, vTop = vv ? vv.offsetTop : 0, vH = vv ? vv.height : window.innerHeight;
+  var vLeft = vv ? vv.offsetLeft : 0, vW = vv ? vv.width : window.innerWidth;
+  if(r.bottom < vTop - 2 || r.top > vTop + vH + 2){ luxAtClose(); return; } // (il campo è uscito dallo schermo)
+  var cap = document.getElementById('latCap'), list = document.getElementById('latList');
+  var natural = (cap ? cap.offsetHeight : 0) + (list ? list.scrollHeight : 0) + 4;
+  var below = vTop + vH - r.bottom - 10, above = r.top - vTop - 10;
+  var want = Math.min(natural, 340);
+  var down = below >= Math.min(want, 190) || below >= above;
+  var room = Math.max(116, Math.min(340, down ? below : above));
+  b.style.maxHeight = room + 'px';
+  var h = Math.min(natural, room);
+  var w = Math.min(Math.max(r.width, 268), 380, vW - 16);
+  var left = luxIsRtl() ? r.right - w : r.left;
+  left = Math.max(vLeft + 8, Math.min(left, vLeft + vW - w - 8));
+  var top = down ? r.bottom + 6 : r.top - 6 - h;
+  b.style.width = w + 'px';
+  b.style.left = Math.round(left + window.scrollX) + 'px';
+  b.style.top = Math.round(top + window.scrollY) + 'px';
+  b.classList.toggle('lat-up', !down);
+}
+function luxAtSchedule(e){
+  if(!LAT.open || LAT.raf) return;
+  if(e && e.type === 'scroll' && LAT.box && e.target && e.target !== document && e.target.nodeType === 1 && LAT.box.contains(e.target)) return;
+  LAT.raf = requestAnimationFrame(function(){ LAT.raf = 0; luxAtPlace(); });
+}
+
+// ---- aprire, chiudere, scegliere
+function luxAtOpen(f, mode, q){
+  var same = LAT.open && LAT.field === f && LAT.mode === mode;
+  if(LAT.open && !same) luxAtClose();
+  LAT.field = mentionActiveField = f;
+  LAT.mode = mode;
+  LAT.q = q || '';
+  clearTimeout(LAT.blurT);
+  var at = LAT.dirAt;
+  luxAtRender();
+  luxAtDir().then(function(){
+    if(!LAT.open || LAT.field !== f) return;
+    if(!LAT.dir){ luxAtClose(); return; } // (senza rete: niente elenco, si scrive come prima)
+    if(LAT.dirAt !== at) luxAtRender();
+    luxAtServer();
+  });
+  if(mode === 'text' && !LAT.fr) luxAtFriends().then(function(){ if(LAT.open && LAT.field === f) luxAtRender(); });
+}
+function luxAtClose(){
+  if(LAT.box) LAT.box.hidden = true;
+  if(LAT.field) luxAtAria(false);
+  clearTimeout(LAT.blurT);
+  LAT.open = false;
+  LAT.field = mentionActiveField = null;
+  LAT.items = [];
+  LAT.act = -1;
+}
+function hideMentionBox(){ luxAtClose(); } // (com'era)
+function insertMention(field, username){ // (com'era: «@username » al posto di quello che si stava scrivendo)
+  if(!field || !luxNickOk(username)) return;
+  luxAtInsertText(field, username);
+  luxAtClose();
+}
+function luxAtQueryOf(f){
+  if(!f || typeof f.value !== 'string') return null;
+  var s, e;
+  try { s = f.selectionStart; e = f.selectionEnd; } catch(x){ return null; }
+  if(s == null || s !== e) return null;
+  var m = LAT_RE.exec(f.value.slice(0, s));
   return m ? m[2] : null;
 }
-
-function showMentionSuggestions(field, query){
-  fetch(SUPABASE_URL + '/rest/v1/profiles?username=ilike.' + encodeURIComponent(query) + '*&select=username,display_name&limit=5', {
-    headers: communityHeaders()
-  }).then(function(r){ return r.ok ? r.json() : []; }).then(function(rows){
-    if(mentionActiveField !== field) return;
-    if(!rows || !rows.length){ hideMentionBox(); return; }
-    var box = ensureMentionBox();
-    rows = rows.filter(function(u){ return u && u.username; }); // v255: niente righe vuote, e i nomi ripuliti
-    if(!rows.length){ hideMentionBox(); return; }
-    box.innerHTML = rows.map(function(u){
-      return '<div class="mention-suggest-item" data-username="' + escapeHtml(u.username) + '">@' + escapeHtml(u.username) +
-        (u.display_name ? ' <span class="mention-suggest-name">' + escapeHtml(u.display_name) + '</span>' : '') + '</div>';
-    }).join('');
-    positionMentionBox(field);
-    box.classList.remove('hidden');
-    luxMentionPlace(field); // v255: sopra il campo se sotto non c'è posto
-  }).catch(function(){ hideMentionBox(); });
+function luxAtCheck(f){
+  var q = luxAtQueryOf(f);
+  if(q === null){ if(LAT.open && LAT.field === f) luxAtClose(); return; }
+  if(LAT.open && LAT.field === f && LAT.mode === 'text' && LAT.q === q) return;
+  luxAtOpen(f, 'text', q);
 }
-
-function insertMention(field, username){
-  var pos = field.selectionStart;
-  var before = field.value.slice(0, pos);
-  var after = field.value.slice(pos);
-  var replaced = before.replace(/(^|\s)@([a-zA-Z0-9_.]{1,20})$/, function(full, lead){ // v255
-    return lead + '@' + username + ' ';
-  });
-  field.value = replaced + after;
-  var newPos = replaced.length;
-  field.focus();
-  field.setSelectionRange(newPos, newPos);
-  luxAutoGrow(field); // v225
-  hideMentionBox();
+function luxAtInsertText(f, nick){
+  var v = f.value, pos = f.selectionStart == null ? v.length : f.selectionStart;
+  var before = v.slice(0, pos), after = v.slice(pos), m = LAT_RE.exec(before), start;
+  if(m) start = m.index + m[1].length;
+  else { start = before.length; if(before && !/\s$/.test(before)){ before += ' '; start++; } }
+  after = after.slice((/^[A-Za-z0-9_.]*/.exec(after) || [''])[0].length); // (se il cursore era in mezzo a un nickname: tutto)
+  var ins = '@' + nick + (/^\s/.test(after) ? '' : ' ');
+  f.value = before.slice(0, start) + ins + after;
+  var np = start + ins.length;
+  try { f.focus({ preventScroll: true }); } catch(x){ try { f.focus(); } catch(y){} }
+  try { f.setSelectionRange(np, np); } catch(x){}
+  LAT.squelch = true;
+  luxAtFire(f); // (si allunga da solo, si salva la bozza, il contatore…)
+  LAT.squelch = false;
+  if(typeof luxAutoGrow === 'function' && f.tagName === 'TEXTAREA') try { luxAutoGrow(f); } catch(x){}
 }
-
-document.addEventListener('input', function(e){
-  if(!luxMentionField(e.target)) return; // v255: anche nel diario, nei suoi commenti e tra i collaboratori
-  var field = e.target;
-  var query = currentMentionQuery(field);
-  if(query === null){ hideMentionBox(); return; }
-  mentionActiveField = field;
-  showMentionSuggestions(field, query);
-});
-
-document.addEventListener('click', function(e){
-  var item = e.target.closest ? e.target.closest('.mention-suggest-item') : null;
-  if(item && mentionActiveField){
-    insertMention(mentionActiveField, item.getAttribute('data-username'));
-  } else if(mentionBox && !mentionBox.contains(e.target) && !luxMentionField(e.target)){ // v255
-    hideMentionBox();
+function luxAtPick(i){
+  var it = LAT.items[i], f = LAT.field;
+  if(!it || !f) return;
+  if(LAT.mode === 'collab'){
+    luxAtCollabSet(f, it);
+    luxAtClose();
+    if(!luxAtTouch()) try { f.focus({ preventScroll: true }); } catch(x){}
+    return;
   }
-});
+  luxAtInsertText(f, it.p.u);
+  luxAtClose();
+}
+function luxAtMove(d){
+  var n = LAT.items.length;
+  if(!n) return;
+  LAT.act = LAT.act < 0 ? (d > 0 ? 0 : n - 1) : (LAT.act + d + n) % n;
+  luxAtPaintAct(true);
+}
+// il pulsante @: mette la @ dove c'è il cursore (con uno spazio prima, se serve) e apre l'elenco
+function luxAtButton(btn){
+  var f = document.getElementById(btn.getAttribute('data-lat-for') || '');
+  if(!f || f.disabled) return;
+  var v = f.value || '', s = f.selectionStart, e = f.selectionEnd;
+  if(s == null || (document.activeElement !== f && !s && !e && v)) s = e = v.length;
+  var before = v.slice(0, s), after = v.slice(e), lead = before && !/\s$/.test(before) ? ' ' : '';
+  f.value = before + lead + '@' + after;
+  var np = before.length + lead.length + 1;
+  try { f.focus({ preventScroll: true }); } catch(x){ try { f.focus(); } catch(y){} }
+  try { f.setSelectionRange(np, np); } catch(x){}
+  LAT.squelch = true;
+  luxAtFire(f);
+  LAT.squelch = false;
+  luxAtOpen(f, 'text', '');
+}
 
-document.addEventListener('keydown', function(e){
-  if(e.key === 'Escape') hideMentionBox();
+// ---- «Chi collabora» nel modulo dei titoli: ▾ accanto al campo, e sotto chi riceverà l'avviso
+function luxAtCollabWire(){
+  var any = false;
+  for(var i = 1; i <= 6; i++){
+    var f = document.getElementById('fCollabName' + i);
+    if(!f || f.getAttribute('data-at') === 'collab') continue;
+    any = true;
+    f.setAttribute('data-at', 'collab');
+    f.setAttribute('role', 'combobox');
+    f.setAttribute('aria-autocomplete', 'list');
+    f.setAttribute('aria-haspopup', 'listbox');
+    f.setAttribute('aria-expanded', 'false');
+    f.setAttribute('aria-controls', 'latList');
+    f.setAttribute('autocomplete', 'off');
+    f.setAttribute('autocapitalize', 'none');
+    f.setAttribute('autocorrect', 'off');
+    f.setAttribute('spellcheck', 'false');
+    f.removeAttribute('list'); // (la rubrica non sta più tra i suggerimenti della tastiera: è nel menu)
+    f.placeholder = t('collab.ph');
+    var inn = document.createElement('div');
+    inn.className = 'lat-in';
+    f.parentNode.insertBefore(inn, f);
+    inn.appendChild(f);
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'lat-open';
+    b.tabIndex = -1; // (dalla tastiera: freccia in giù nel campo)
+    b.setAttribute('data-lat-open', f.id);
+    b.setAttribute('aria-label', t('at.open'));
+    b.title = t('at.open');
+    b.setAttribute('aria-haspopup', 'listbox');
+    b.setAttribute('aria-expanded', 'false');
+    b.setAttribute('aria-controls', 'latList');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5 12 15l5.5-5.5"/></svg>';
+    inn.appendChild(b);
+    var blk = f.closest('.collab-block') || inn.parentNode, st = document.createElement('p');
+    st.className = 'lat-cstat';
+    st.id = 'latCS' + i;
+    st.hidden = true;
+    st.setAttribute('aria-live', 'polite');
+    blk.appendChild(st);
+    var db = (f.getAttribute('aria-describedby') || '').split(/\s+/).filter(Boolean);
+    db.push(st.id);
+    f.setAttribute('aria-describedby', db.join(' '));
+  }
+  if(any) luxAtDir().then(function(){ luxAtCollabStatusAll(); });
+}
+function luxAtIgUrl(s){
+  s = String(s || '').trim();
+  if(!s) return '';
+  if(/^https:\/\/(www\.)?instagram\.com\/[A-Za-z0-9_.]{1,30}\/?$/i.test(s)) return s;
+  var m = /^@?([A-Za-z0-9_.]{1,30})$/.exec(s);
+  return m ? 'https://instagram.com/' + m[1] : '';
+}
+function luxAtCollabSet(f, it){
+  var i = (/^fCollabName(\d)$/.exec(f.id) || [])[1];
+  var url = i ? document.getElementById('fCollabUrl' + i) : null, ver = i ? document.getElementById('fCollabVerified' + i) : null;
+  f.value = it.book ? it.book.raw : '@' + it.p.u;
+  LAT.squelch = true;
+  luxAtFire(f); // (la rubrica: link e spunta si compilano da soli, come prima)
+  LAT.squelch = false;
+  if(it.book){
+    if(url && it.book.url) url.value = it.book.url;
+    if(ver) ver.checked = !!it.book.v;
+  } else if(url && !String(url.value || '').trim()){
+    var ig = luxAtIgUrl(it.p.ig); // (il suo Instagram, se l'ha messo nel profilo)
+    if(ig) url.value = ig;
+  }
+  luxAtCollabStatus(f);
+}
+function luxAtCollabStatus(f){
+  var i = (/^fCollabName(\d)$/.exec((f && f.id) || '') || [])[1], st = i ? document.getElementById('latCS' + i) : null;
+  if(!st) return;
+  var v = String(f.value || '').trim(), nick = v.replace(/^@+/, '').toLowerCase(), p = null;
+  if(nick && LAT.dir) for(var k = 0; k < LAT.dir.length; k++) if(LAT.dir[k].u.toLowerCase() === nick){ p = LAT.dir[k]; break; }
+  if(p){
+    st.className = 'lat-cstat lat-ok';
+    st.innerHTML = LAT_OK + '<span>' + luxAtEsc(t('collab.will')).replace('{name}', '<span class="lat-chip"><img class="lat-chip-av" src="' +
+      luxAtEsc(avatarSrc(p.a, p.n, p.id, 48)) + '" alt=""><b dir="auto">' + luxAtEsc(p.n) + '</b> <span dir="ltr">@' + luxAtEsc(p.u) + '</span></span>') + '</span>';
+    st.hidden = false;
+  } else if(LAT.dir && /^@/.test(v) && luxNickOk(nick) && document.activeElement !== f){ // (mentre si scrive, niente: solo a campo lasciato)
+    st.className = 'lat-cstat lat-no';
+    st.innerHTML = LAT_NO + '<span>' + luxAtEsc(t('collab.nobody').replace('{nick}', nick)) + '</span>';
+    st.hidden = false;
+  } else {
+    st.hidden = true;
+    st.textContent = '';
+  }
+}
+function luxAtCollabStatusAll(){
+  for(var i = 1; i <= 6; i++){ var f = document.getElementById('fCollabName' + i); if(f && f.getAttribute('data-at') === 'collab') luxAtCollabStatus(f); }
+}
+function luxAtCollabToggle(btn){
+  var f = document.getElementById(btn.getAttribute('data-lat-open') || '');
+  if(!f) return;
+  if(LAT.open && LAT.field === f){ luxAtClose(); return; }
+  if(!luxAtTouch()) try { f.focus({ preventScroll: true }); } catch(x){} // (sul telefono niente tastiera: si sceglie e basta)
+  luxAtOpen(f, 'collab', '');
+  LAT.keep = Date.now() + 600;
+}
+
+// ---- i regni: dall'avviso di una menzione («…&commenti=1#p-…») il lavoro si apre con i commenti
+function luxAtRealmTarget(){
+  if(LAT.rgOnce || !/[?&]commenti=1(?:&|$)/.test(window.location.search || '')) return null;
+  var m = /^#([wpc])-([0-9a-f-]{36})$/i.exec(window.location.hash || '');
+  if(!m || typeof luxRealmSoc !== 'function' || !luxRealmSoc(m[2])) return null;
+  return { kind: m[1] === 'w' ? 'opera' : (m[1] === 'p' ? 'post' : 'pers'), id: m[2] };
+}
+function luxAtRealmClean(){
+  LAT.rgOnce = true;
+  try { history.replaceState(history.state, '', window.location.pathname + window.location.search.replace(/[?&]commenti=1(?=&|$)/, '').replace(/^&/, '?') + window.location.hash); } catch(e){}
+}
+function luxAtRealmWant(){ // (prima che si apra il lavoro: così il lettore apre da solo i commenti, in fondo)
+  var w = luxAtRealmTarget();
+  if(w && w.kind === 'opera'){ LUX_REALM.openC = w.id; luxAtRealmClean(); }
+}
+function luxAtRealmAfter(){
+  var w = luxAtRealmTarget();
+  if(!w) return;
+  luxAtRealmClean();
+  setTimeout(function(){ try { luxRealmComments(w.kind, w.id, null); } catch(e){} }, 160);
+}
+
+// ---- gli ascoltatori
+document.addEventListener('input', function(e){
+  var f = e.target;
+  if(LAT.squelch || !f || !f.getAttribute) return;
+  if(f.getAttribute('data-at') === 'collab'){
+    luxAtCollabStatus(f);
+    luxAtOpen(f, 'collab', String(f.value || '').trim());
+    return;
+  }
+  if(!luxMentionField(f)) return; // (dove si può menzionare: commenti, canali, chat, diario, blog, regni, Radio)
+  luxAtCheck(f);
 });
+document.addEventListener('keydown', function(e){
+  var f = e.target;
+  if(!LAT.open || f !== LAT.field){
+    if(f && f.getAttribute && f.getAttribute('data-at') === 'collab' && e.key === 'ArrowDown' && !e.ctrlKey && !e.metaKey){ // (come un menu a tendina)
+      e.preventDefault();
+      luxAtOpen(f, 'collab', '');
+      if(LAT.items.length){ LAT.act = 0; luxAtPaintAct(true); }
+    }
+    return;
+  }
+  var n = LAT.items.length, stop = function(){ e.preventDefault(); e.stopPropagation(); if(e.stopImmediatePropagation) e.stopImmediatePropagation(); };
+  if(e.isComposing || e.keyCode === 229) return;
+  if(e.key === 'ArrowDown' && n){ stop(); luxAtMove(1); }
+  else if(e.key === 'ArrowUp' && n){ stop(); luxAtMove(-1); }
+  else if(e.key === 'Enter' && !e.shiftKey){ if(n && LAT.act >= 0){ stop(); luxAtPick(LAT.act); } else if(LAT.mode === 'collab'){ stop(); luxAtClose(); } }
+  else if(e.key === 'Tab' && !e.shiftKey && n && LAT.act >= 0){ stop(); luxAtPick(LAT.act); }
+  else if(e.key === 'Tab'){ luxAtClose(); }
+  else if(e.key === 'Escape'){ stop(); luxAtClose(); }
+}, true); // (prima degli altri: Invio non manda il messaggio, Esc non chiude la finestra del regno)
+document.addEventListener('keyup', function(e){
+  var f = e.target;
+  if(!f || LAT.squelch) return;
+  if(/^(ArrowLeft|ArrowRight|Home|End|PageUp|PageDown)$/.test(e.key || '') && luxMentionField(f) && f.getAttribute('data-at') !== 'collab') luxAtCheck(f);
+});
+document.addEventListener('click', function(e){
+  var el = e.target, at = el && el.closest ? el.closest('[data-lat-at]') : null, op = el && el.closest ? el.closest('[data-lat-open]') : null;
+  if(at){ e.preventDefault(); luxAtButton(at); return; }
+  if(op){ e.preventDefault(); luxAtCollabToggle(op); return; }
+  if(el && el.getAttribute && luxMentionField(el) && el.getAttribute('data-at') !== 'collab'){ luxAtCheck(el); return; } // (il cursore spostato col dito)
+  if(!LAT.open) return;
+  if((LAT.box && LAT.box.contains(el)) || el === LAT.field) return;
+  luxAtClose();
+}, true);
+document.addEventListener('mousedown', function(e){ // (il pulsante @ non toglie il cursore dal campo)
+  var el = e.target;
+  if(el && el.closest && el.closest('[data-lat-at], [data-lat-open]')) e.preventDefault();
+}, true);
+document.addEventListener('focusin', function(e){
+  var f = e.target;
+  if(f && f.getAttribute && f.getAttribute('data-at') === 'collab' && !String(f.value || '').trim() && !(LAT.open && LAT.field === f)) luxAtOpen(f, 'collab', '');
+});
+document.addEventListener('focusout', function(e){
+  var f = e.target;
+  if(f && f.getAttribute && f.getAttribute('data-at') === 'collab') setTimeout(function(){ luxAtCollabStatus(f); }, 0);
+  if(!LAT.open || f !== LAT.field) return;
+  clearTimeout(LAT.blurT);
+  LAT.blurT = setTimeout(function(){
+    if(!LAT.open || LAT.field !== f || Date.now() < LAT.keep) return;
+    var a = document.activeElement;
+    if(a === f || (LAT.box && LAT.box.contains(a))) return;
+    luxAtClose();
+  }, 240);
+});
+window.addEventListener('resize', luxAtSchedule);
+window.addEventListener('scroll', luxAtSchedule, true); // (anche dentro le finestre che scorrono: il lettore dei regni)
+if(window.visualViewport){
+  window.visualViewport.addEventListener('resize', luxAtSchedule);
+  window.visualViewport.addEventListener('scroll', luxAtSchedule);
+}
+
+// ---- all'avvio e cambiando lingua
+function luxAtInit(){
+  luxAtCollabWire();
+}
+function luxAtRelang(){
+  luxAtClose();
+  LAT.live = '';
+  for(var i = 1; i <= 6; i++){
+    var f = document.getElementById('fCollabName' + i);
+    if(!f || f.getAttribute('data-at') !== 'collab') continue;
+    f.placeholder = t('collab.ph');
+    var b = luxAtOpenBtn(f);
+    if(b){ b.setAttribute('aria-label', t('at.open')); b.title = t('at.open'); }
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-lat-at]'), function(b){ b.setAttribute('aria-label', t('at.btn')); b.title = t('at.btn'); });
+  luxAtCollabStatusAll();
+}
+window.__luxAt = LAT; // (per le prove)
 
 /* ============ EMOJI + GIF PICKER (comments, channel messages, DMs) ============ */
 /* GIF: Tenor ha chiuso le sue API il 30 giugno 2026, la ricerca passa a KLIPY
@@ -42074,6 +42624,7 @@ function ensureComposerToolbar(field){
   toolbar.className = 'composer-toolbar';
   toolbar.innerHTML =
     '<button type="button" class="composer-btn emoji-btn" title="Emoji">😊</button>' +
+    (LAT_AT_BTN.indexOf(field.id) !== -1 ? '<button type="button" class="composer-btn lat-at-btn" data-lat-at="1" data-lat-for="' + escapeHtml(field.id) + '" title="' + escapeHtml(t('at.btn')) + '" aria-label="' + escapeHtml(t('at.btn')) + '">@</button>' : '') + // v326
     // senza chiave KLIPY niente pulsante: meglio assente che rotto
     (KLIPY_API_KEY ? '<button type="button" class="composer-btn gif-btn" title="GIF">GIF</button>' : '');
   field.parentNode.insertBefore(toolbar, field.nextSibling);
@@ -45547,6 +46098,7 @@ function luxNotifText(n){
   var ex = function(s){ return s ? ': «' + s + '»' : ''; };
   if(n.type === 'mention'){
     if((m = /^ti ha menzionato nel diario: «([\s\S]*)»$/.exec(msg))) return t('notif.mentionDiary') + ex(m[1]);
+    if((m = /^ti ha menzionato in un commento nel regno «(.*?)»: «([\s\S]*)»$/.exec(msg))) return t('notif.mentionRealm').replace('{title}', m[1]) + ex(m[2]); // v326
     if((m = /^ti ha menzionato in un commento del diario: «([\s\S]*)»$/.exec(msg))) return t('notif.mentionDiaryComment') + ex(m[1]);
     if((m = /^ti ha menzionato nel canale (#.*?): «([\s\S]*)»$/.exec(msg))) return t('notif.mentionChannel').replace('{name}', m[1]) + ex(m[2]);
     if((m = /^ti ha menzionato nel server «(.*?)»: «([\s\S]*)»$/.exec(msg))) return t('notif.mentionServer').replace('{name}', m[1]) + ex(m[2]);
@@ -45601,14 +46153,7 @@ function luxMentionField(el){
   return !!(el.classList && el.classList.contains('diary-comment-input')) || !!(el.dataset && el.dataset.mention === '1');
 }
 // il riquadro dei suggerimenti sopra il campo, quando sotto non c'è posto (per esempio la chat, in basso)
-function luxMentionPlace(field){
-  var box = mentionBox;
-  if(!box || box.classList.contains('hidden')) return;
-  var r = field.getBoundingClientRect(), h = box.offsetHeight || 150;
-  if(r.bottom + h + 8 > window.innerHeight && r.top - h - 4 > 0){
-    box.style.top = (r.top + window.scrollY - h - 4) + 'px';
-  }
-}
+function luxMentionPlace(field){ luxAtSchedule(); } // v326: il posto lo sceglie luxAtPlace (sopra o sotto, tastiera compresa)
 function luxCollabHint(){
   var first = document.getElementById('fCollabName1');
   if(!first || document.getElementById('luxCollabHint')) return;
@@ -50571,6 +51116,7 @@ function __appInit(){
   try { luxRealmInit(); } catch(e){ console.warn('[regni]', e); } // v318: i regni della Casa Reale (regno.html)
   try { luxStoryInit(); } catch(e){ console.warn('[storia]', e); } // v324: la storia di Nox Morningstar (founder.html)
   try { luxTripInit(); } catch(e){ console.warn('[viaggio]', e); } // v325: in viaggio (le radio della città, le fumetterie vicine, «Nox si trova a …»)
+  try { luxAtInit(); } catch(e){ console.warn('[menzioni]', e); } // v326: le menzioni con l'elenco delle persone, «Chi collabora» col menu ▾
   luxSearchInit(); // v250: la lente in alto
   syncAdminErrorFlag(); // riquadro rosso degli errori: solo per l'admin (vedi loader.js)
   initSmallnoxAutoHide(); // SmallNox non copre i contenuti mentre scorri
