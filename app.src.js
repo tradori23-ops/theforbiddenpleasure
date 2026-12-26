@@ -1762,6 +1762,21 @@ Object.assign(STR.hi, {"at.cap":"किसे मेंशन करना ह�
 Object.assign(STR.bn, {"at.cap":"কাকে উল্লেখ করতে চান? তিনি একটি বিজ্ঞপ্তি পাবেন।","at.capCollab":"আপনার ঠিকানা বই থেকে বা সাইটের মানুষদের মধ্যে থেকে বেছে নিন।","at.list":"উল্লেখ করার মানুষ","at.btn":"কাউকে উল্লেখ করুন","at.open":"মানুষের তালিকা খুলুন","at.loading":"মানুষ খোঁজা হচ্ছে…","at.none":"«{q}» দিয়ে কাউকে পাওয়া যায়নি।","at.empty":"এখনও উল্লেখ করার মতো কেউ নেই।","at.count":"তালিকায় মানুষ: {n}।","at.here":"এখানে লিখেছেন","at.keeper":"রাজ্যের রক্ষক","at.contact":"আপনার পরিচিতিতে","at.inBook":"ঠিকানা বইয়ে","at.secBook":"আপনার ঠিকানা বই থেকে","at.secPeople":"সাইটের মানুষ","collab.ph":"নাম বা @নিকনেম","collab.will":"অধ্যায় প্রকাশ হলে বিজ্ঞপ্তি পাবেন: {name}","collab.nobody":"সাইটে কারও নিকনেম @{nick} নয়: কোনো বিজ্ঞপ্তি যাবে না, নামটি ক্রেডিটে থাকবে।","collab.mentionHint":"ঠিকানা বই বা সাইটের মানুষদের মধ্যে থেকে বাছতে ▾ চাপুন, অথবা @ আর নিকনেম লিখুন: অধ্যায় প্রকাশ হলে সেই মানুষটি বিজ্ঞপ্তি পাবেন।","notif.mentionRealm":"«{title}» রাজ্যের একটি মন্তব্যে আপনাকে উল্লেখ করেছেন"});
 Object.assign(STR.ar, {"at.cap":"من تريد أن تذكر؟ سيُرسَل إشعار إلى الشخص.","at.capCollab":"اختر من دفتر عناوينك أو من أشخاص الموقع.","at.list":"أشخاص يمكن ذكرهم","at.btn":"اذكر شخصًا","at.open":"افتح قائمة الأشخاص","at.loading":"جارٍ البحث عن الأشخاص…","at.none":"لا أحد يطابق «{q}».","at.empty":"لا يوجد أحد لذكره بعد.","at.count":"عدد الأشخاص في القائمة: {n}.","at.here":"في هذا النقاش","at.keeper":"من حرّاس المملكة","at.contact":"من جهات اتصالك","at.inBook":"في دفتر عناوينك","at.secBook":"من دفتر عناوينك","at.secPeople":"أشخاص من الموقع","collab.ph":"الاسم أو ‎@اسم_المستخدم","collab.will":"سيُرسَل إشعار عند صدور الفصل إلى: {name}","collab.nobody":"لا أحد في الموقع باسم المستخدم ‎@{nick}: لن يُرسَل إشعار، ويبقى الاسم في الشكر.","collab.mentionHint":"المس ▾ لتختار من دفتر عناوينك أو من أشخاص الموقع، أو اكتب ‎@ واسم المستخدم: عند صدور الفصل يُرسَل إشعار إلى الشخص.","notif.mentionRealm":"أشار إليك في تعليق في مملكة «{title}»"});
 Object.assign(STR.pnb, {"at.cap":"کِس دا ذکر کرنا اے؟ اوہناں نوں اطلاع ملے گی۔","at.capCollab":"اپنی ایڈریس بک وچوں یا سائٹ دے لوکاں وچوں چنو۔","at.list":"ذکر کرن لئی لوک","at.btn":"کِسے دا ذکر کرو","at.open":"لوکاں دی لسٹ کھولو","at.loading":"لوک لبھ رہے آں…","at.none":"«{q}» نال کوئی نہیں لبھیا۔","at.empty":"حالے ذکر کرن لئی کوئی نہیں۔","at.count":"لسٹ وچ لوک: {n}۔","at.here":"ایتھے لکھیا اے","at.keeper":"بادشاہی دے رکھوالیاں وچوں","at.contact":"تہاڈے رابطیاں وچ","at.inBook":"ایڈریس بک وچ","at.secBook":"تہاڈی ایڈریس بک توں","at.secPeople":"سائٹ دے لوک","collab.ph":"ناں یا ‎@نک_نیم","collab.will":"باب آؤن تے اطلاع ملے گی: {name}","collab.nobody":"سائٹ تے کسے دا نک نیم ‎@{nick} نہیں: کوئی اطلاع نہیں جاوے گی، ناں کریڈٹ وچ رہے گا۔","collab.mentionHint":"ایڈریس بک یا سائٹ دے لوکاں وچوں چنن لئی ▾ دباؤ، یا ‎@ تے نک نیم لکھو: باب آؤن تے اوس بندے نوں اطلاع ملے گی۔","notif.mentionRealm":"نے بادشاہی «{title}» دے اک تبصرے وچ تہاڈا ذکر کیتا"});
+// v327: il meteo più preciso (le prossime ore, il modello italiano ICON-2I)
+Object.assign(STR.it, {"meteo.hours":"Le prossime ore","meteo.hourAria":"Alle {time}: {cond}, {t}","meteo.srcIt":"per l’Italia il modello {model} di {org}, a circa 2 km"});
+Object.assign(STR.en, {"meteo.hours":"Next hours","meteo.hourAria":"At {time}: {cond}, {t}","meteo.srcIt":"for Italy the {model} model by {org}, at about 2 km"});
+Object.assign(STR.es, {"meteo.hours":"Próximas horas","meteo.hourAria":"A las {time}: {cond}, {t}","meteo.srcIt":"para Italia, el modelo {model} de {org} (unos 2 km)"});
+Object.assign(STR.fr, {"meteo.hours":"Prochaines heures","meteo.hourAria":"À {time} : {cond}, {t}","meteo.srcIt":"pour l’Italie, le modèle {model} de {org} (environ 2 km)"});
+Object.assign(STR.de, {"meteo.hours":"Nächste Stunden","meteo.hourAria":"Um {time}: {cond}, {t}","meteo.srcIt":"für Italien das Modell {model} von {org} (etwa 2 km)"});
+Object.assign(STR.pt, {"meteo.hours":"Próximas horas","meteo.hourAria":"Às {time}: {cond}, {t}","meteo.srcIt":"para a Itália, o modelo {model} de {org} (cerca de 2 km)"});
+Object.assign(STR.ro, {"meteo.hours":"Orele următoare","meteo.hourAria":"La {time}: {cond}, {t}","meteo.srcIt":"pentru Italia, modelul {model} de la {org} (circa 2 km)"});
+Object.assign(STR.ru, {"meteo.hours":"Ближайшие часы","meteo.hourAria":"В {time}: {cond}, {t}","meteo.srcIt":"для Италии — модель {model} от {org} (около 2 км)"});
+Object.assign(STR.zh, {"meteo.hours":"未来几小时","meteo.hourAria":"{time}：{cond}，{t}","meteo.srcIt":"意大利地区使用 {org} 的 {model} 模型（约 2 公里）"});
+Object.assign(STR.ja, {"meteo.hours":"この先の時間","meteo.hourAria":"{time}：{cond}、{t}","meteo.srcIt":"イタリアは {org} の {model} モデル（約2km）"});
+Object.assign(STR.hi, {"meteo.hours":"अगले कुछ घंटे","meteo.hourAria":"{time} बजे: {cond}, {t}","meteo.srcIt":"इटली के लिए {org} का {model} मॉडल (लगभग 2 किमी)"});
+Object.assign(STR.bn, {"meteo.hours":"আগামী কয়েক ঘণ্টা","meteo.hourAria":"{time}-এ: {cond}, {t}","meteo.srcIt":"ইতালির জন্য {org}-এর {model} মডেল (প্রায় ২ কিমি)"});
+Object.assign(STR.ar, {"meteo.hours":"الساعات القادمة","meteo.hourAria":"الساعة {time}: {cond}، {t}","meteo.srcIt":"لإيطاليا نموذج {model} من {org} (نحو 2 كم)"});
+Object.assign(STR.pnb, {"meteo.hours":"اگلے کجھ گھنٹے","meteo.hourAria":"{time} وجے: {cond}، {t}","meteo.srcIt":"اٹلی لئی {org} دا {model} ماڈل (لگ بھگ 2 کلومیٹر)"});
 // v318: i regni della Casa Reale
 Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
 Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
@@ -35052,7 +35067,7 @@ function luxRadioHideToggle(s){
    All'inizio la città del fuso orario del telefono (per esempio Roma). «📍 Dove sono» chiede la posizione solo quando lo
    tocchi (il telefono chiede il permesso una volta) e mostra la località in cui ti trovi. «Cambia posto»: un paese (subito
    la sua capitale) o una città di qualsiasi paese; i posti scelti restano come scorciatoie (al massimo 6).
-   Dati: Open-Meteo (gratuito, senza chiave); il nome della località della tua posizione: BigDataCloud (gratuito per i
+   Dati: Open-Meteo (gratuito, senza chiave; v327: per l'Italia il modello ICON-2I di ItaliaMeteo-ARPAE, circa 2 km); il nome della località della tua posizione: BigDataCloud (gratuito per i
    siti). La posizione resta su questo dispositivo: ai servizi arriva solo la zona (circa 1 km). */
 var LM = { st: null, wx: {}, busy: {}, timer: null, clock: null, curW: null, locating: false, err: '', tzBusy: false, dn: null, dnLang: '', inited: false, ver: 0 };
 var LM_FORECAST = 'https://api.open-meteo.com/v1/forecast';
@@ -35177,30 +35192,113 @@ function luxMeteoCacheSet(key, x){
     localStorage.setItem('lux_meteo_wx', JSON.stringify(m));
   } catch(e){}
 }
+/* ---- v327: il tempo più preciso. Per i posti in Italia (e nei dintorni) i valori arrivano dal modello italiano ICON-2I
+   di ItaliaMeteo-ARPAE (circa 2 km, fino a 3 giorni); dove manca un valore, o oltre i 3 giorni, da quello di sempre di
+   Open-Meteo (che per l'Italia ha maglie più larghe). La probabilità di pioggia viene sempre da quello di sempre (nasce
+   dai modelli «a più versioni»). In più le prossime ore: una ogni 3, per circa 16 ore. ---- */
+var LM_IT = 'italia_meteo_arpae_icon_2i';
+function luxMeteoItArea(p){ return !!p && isFinite(p.lat) && isFinite(p.lon) && p.lat >= 35 && p.lat <= 48.5 && p.lon >= 5.5 && p.lon <= 19.5; }
+function luxMeteoWxKey(p){ return p.k + '|' + luxMeteoUnits() + '|' + (luxMeteoItArea(p) ? 'i2' : 'bm'); }
+function luxMeteoNum(v){ if(v == null || v === '' || typeof v === 'boolean') return null; var n = Number(v); return isFinite(n) ? n : null; }
+// un valore da uno dei due modelli: prima l'italiano (col nome del modello in fondo), se no quello di sempre
+function luxMeteoVal(o, k, i, itOk){
+  o = o || {};
+  var get = function(name){ var x = o[name]; return i == null ? luxMeteoNum(x) : luxMeteoNum(Array.isArray(x) ? x[i] : null); };
+  var a = itOk === false ? null : get(k + '_' + LM_IT);
+  if(a != null) return { v: a, it: true };
+  var b = get(k + '_best_match');
+  if(b != null) return { v: b, it: false };
+  return { v: get(k), it: false };
+}
 function luxMeteoShape(d){
-  var c = d.current || {}, dl = d.daily || {}, num = function(v){ var n = Number(v); return isFinite(n) ? n : null; };
-  return { t: num(c.temperature_2m), feels: num(c.apparent_temperature), hum: num(c.relative_humidity_2m), day: Number(c.is_day) !== 0, code: Number(c.weather_code) || 0,
-    wind: num(c.wind_speed_10m), gust: num(c.wind_gusts_10m), off: Number(d.utc_offset_seconds) || 0, tz: String(d.timezone || '').slice(0, 64), unit: luxMeteoUnits(),
-    days: (Array.isArray(dl.time) ? dl.time : []).slice(0, 4).map(function(x, i){
-      return { date: String(x).slice(0, 10), code: Number((dl.weather_code || [])[i]) || 0, max: num((dl.temperature_2m_max || [])[i]), min: num((dl.temperature_2m_min || [])[i]), rain: num((dl.precipitation_probability_max || [])[i]) };
-    }) };
+  var c = d.current || {}, dl = d.daily || {}, hr = d.hourly || {}, used = false;
+  var take = function(x){ if(x.it) used = true; return x.v; };
+  var dayFlag = luxMeteoVal(c, 'is_day').v;
+  var out = { t: take(luxMeteoVal(c, 'temperature_2m')), feels: take(luxMeteoVal(c, 'apparent_temperature')), hum: take(luxMeteoVal(c, 'relative_humidity_2m')),
+    day: dayFlag == null ? true : dayFlag !== 0, code: Number(take(luxMeteoVal(c, 'weather_code'))) || 0,
+    wind: take(luxMeteoVal(c, 'wind_speed_10m')), gust: take(luxMeteoVal(c, 'wind_gusts_10m')),
+    off: Number(d.utc_offset_seconds) || 0, tz: String(d.timezone || '').slice(0, 64), unit: luxMeteoUnits() };
+  out.days = (Array.isArray(dl.time) ? dl.time : []).slice(0, 4).map(function(x, i){
+    var itOk = i < 3; // (il modello italiano arriva a 3 giorni: il quarto giorno da quello di sempre, mai mezzo e mezzo)
+    var mx = luxMeteoVal(dl, 'temperature_2m_max', i, itOk), mn = luxMeteoVal(dl, 'temperature_2m_min', i, itOk);
+    if(mx.it !== mn.it){ mx = luxMeteoVal(dl, 'temperature_2m_max', i, false); mn = luxMeteoVal(dl, 'temperature_2m_min', i, false); } // (massima e minima dallo stesso modello)
+    return { date: String(x).slice(0, 10), code: Number(take(luxMeteoVal(dl, 'weather_code', i, itOk))) || 0, max: take(mx), min: take(mn),
+      rain: luxMeteoVal(dl, 'precipitation_probability_max', i, false).v };
+  });
+  var ht = Array.isArray(hr.time) ? hr.time : [];
+  out.hours = [];
+  for(var i = 1; i < ht.length && out.hours.length < 6; i += 3){ // (dalla prossima ora, una ogni 3)
+    var tt = luxMeteoVal(hr, 'temperature_2m', i), cc = luxMeteoVal(hr, 'weather_code', i), dd = luxMeteoVal(hr, 'is_day', i).v;
+    if(tt.v == null || !/^\d{4}-\d{2}-\d{2}T\d{2}/.test(String(ht[i]))) continue;
+    out.hours.push({ time: String(ht[i]).slice(0, 16), t: take(tt), code: Number(take(cc)) || 0, day: dd == null ? true : dd !== 0,
+      rain: luxMeteoVal(hr, 'precipitation_probability', i, false).v });
+  }
+  out.src = used ? 'it' : 'bm';
+  return out;
 }
 function luxMeteoFetch(p, force){
-  var u = luxMeteoUnits(), key = p.k + '|' + u, c = LM.wx[key] || luxMeteoCacheGet(key);
+  var u = luxMeteoUnits(), it = luxMeteoItArea(p), key = luxMeteoWxKey(p), c = LM.wx[key] || luxMeteoCacheGet(key);
   if(c && !LM.wx[key]) LM.wx[key] = c;
   if(c && !force && Date.now() - c.at < LM_TTL) return Promise.resolve(c.d);
   if(LM.busy[key]) return LM.busy[key];
-  var url = LM_FORECAST + '?latitude=' + p.lat + '&longitude=' + p.lon +
-    '&current=temperature_2m,apparent_temperature,relative_humidity_2m,is_day,precipitation,weather_code,wind_speed_10m,wind_gusts_10m' +
-    '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=4' + (u === 'f' ? '&temperature_unit=fahrenheit&wind_speed_unit=mph' : '');
-  var job = luxMeteoJson(url, 10000).then(function(d){
-    if(!d || !d.current) throw new Error('meteo');
-    var x = { at: Date.now(), d: luxMeteoShape(d) };
+  var get = function(withIt){
+    var url = LM_FORECAST + '?latitude=' + p.lat + '&longitude=' + p.lon +
+      '&current=temperature_2m,apparent_temperature,relative_humidity_2m,is_day,precipitation,weather_code,wind_speed_10m,wind_gusts_10m' +
+      '&hourly=temperature_2m,weather_code,is_day,precipitation_probability&forecast_hours=19' +
+      '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=4' +
+      (withIt ? '&models=' + LM_IT + ',best_match' : '') + (u === 'f' ? '&temperature_unit=fahrenheit&wind_speed_unit=mph' : '');
+    return luxMeteoJson(url, 10000).then(function(d){
+      if(!d || !d.current) throw new Error('meteo');
+      var w = luxMeteoShape(d);
+      if(w.t == null) throw new Error('meteo'); // (nessun valore: si tiene quello di prima)
+      return w;
+    });
+  };
+  var job = get(it).then(null, function(e){
+    // (se la richiesta col modello italiano viene rifiutata o arriva vuota, si riprova una volta col modello di sempre;
+    //  senza rete o col servizio occupato no: si tiene il tempo di prima)
+    if(it && /^meteo( 400)?$/.test(String(e && e.message))) return get(false);
+    throw e;
+  }).then(function(w){
+    var x = { at: Date.now(), d: w };
     LM.wx[key] = x; luxMeteoCacheSet(key, x);
     return x.d;
   });
   LM.busy[key] = job;
   return job.then(function(v){ delete LM.busy[key]; return v; }, function(e){ delete LM.busy[key]; if(c) return c.d; throw e; });
+}
+// l'ora del posto, come la scrive chi legge («18:00» o «6 PM»)
+function luxMeteoHour(s, loc){
+  var d = new Date(String(s).slice(0, 13) + ':00:00Z');
+  if(isNaN(d.getTime())) return String(s).slice(11, 16);
+  try {
+    var f12 = new Intl.DateTimeFormat(loc, { hour: 'numeric', timeZone: 'UTC' });
+    if(f12.resolvedOptions().hour12) return f12.format(d);
+    return new Intl.DateTimeFormat(loc, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'UTC' }).format(d);
+  } catch(e){ return String(s).slice(11, 16); }
+}
+function luxMeteoHoursHtml(w){
+  var hs = (w && w.hours || []).filter(function(h){ return h && h.t != null; });
+  if(hs.length < 3) return '';
+  var loc = luxMeteoLocale();
+  return '<div class="mt-hours" role="group" aria-label="' + escapeHtml(t('meteo.hours')) + '"><p class="mt-hcap" aria-hidden="true">' + escapeHtml(t('meteo.hours')) + '</p><ol class="mt-hl">' +
+    hs.map(function(h){
+      var k = luxMeteoKind(h.code, h.day), tm = luxMeteoHour(h.time, loc), rain = h.rain != null && h.rain >= 20 ? Math.round(h.rain) : null;
+      var sr = t('meteo.hourAria').replace('{time}', tm).replace('{cond}', t('meteo.c.' + LM_COND[k])).replace('{t}', luxMeteoDeg(h.t)) +
+        (rain != null ? ' · ' + t('meteo.rainChance').replace('{n}', rain) : '');
+      return '<li class="mt-h"><span class="mt-hn" aria-hidden="true">' + escapeHtml(tm) + '</span>' + luxMeteoChipArt(k).replace('<svg ', '<svg class="mt-hmini" ') +
+        '<span class="mt-ht" aria-hidden="true">' + escapeHtml(luxMeteoDeg(h.t)) + '</span>' +
+        (rain != null ? '<span class="mt-hp" aria-hidden="true">' + rain + '%</span>' : '') + '<span class="mt-sr">' + escapeHtml(sr) + '</span></li>';
+    }).join('') + '</ol></div>';
+}
+// la riga delle fonti: Open-Meteo sempre; per l'Italia anche il modello di ItaliaMeteo-ARPAE, con la sua licenza (CC BY 4.0)
+function luxMeteoSrcHtml(w){
+  var h = '<p class="mt-src">' + escapeHtml(t('meteo.source')) + ' · <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>';
+  if(w && w.src === 'it'){
+    h += ' · ' + escapeHtml(t('meteo.srcIt')).replace('{model}', 'ICON-2I').replace('{org}', '<a href="https://www.agenziaitaliameteo.it/" target="_blank" rel="noopener">ItaliaMeteo-ARPAE</a>') +
+      ' (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)';
+  }
+  return h + '</p>';
 }
 function luxMeteoRefresh(force){
   var p = luxMeteoCur();
@@ -35361,7 +35459,7 @@ function luxMeteoBrand(){ return document.querySelector('header.topbar .brand');
 // il posto che si guarda e il suo tempo (anche quello ricordato)
 function luxMeteoNow(){
   var cur = luxMeteoCur(), w = null;
-  if(cur){ var key = cur.k + '|' + luxMeteoUnits(), c = LM.wx[key] || luxMeteoCacheGet(key); if(c){ LM.wx[key] = c; w = c.d; } }
+  if(cur){ var key = luxMeteoWxKey(cur), c = LM.wx[key] || luxMeteoCacheGet(key); if(c){ LM.wx[key] = c; w = c.d; } } // v327: la chiave dice anche il modello
   return { cur: cur, w: w };
 }
 // il disegno del bollino: come quelli dei prossimi giorni, ma di notte con la luna
@@ -35548,10 +35646,11 @@ function luxMeteoRender(){
       '<div class="mt-info"><p class="mt-cond">' + escapeHtml(cond) + '</p>' +
       '<p class="mt-bubble">' + escapeHtml(t('meteo.b.' + md.mood)) + '</p>' +
       '<ul class="mt-facts">' + facts.map(function(f){ return '<li>' + escapeHtml(f) + '</li>'; }).join('') + '</ul></div>' +
+      luxMeteoHoursHtml(w) + // v327: le prossime ore
       '<ol class="mt-days">' + days + '</ol>' +
       (cur.kind === 'tz' ? '<p class="mt-note">' + escapeHtml(t('meteo.tzNote')) + '</p>' : '') + '</div>';
   }
-  var html = body + luxMeteoChipsHtml(cur) + '<p class="mt-src">' + escapeHtml(t('meteo.source')) + ' · <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a></p>';
+  var html = body + luxMeteoChipsHtml(cur) + luxMeteoSrcHtml(w); // v327: anche ItaliaMeteo-ARPAE, per l'Italia
   LM.curW = w;
   if(typeof luxRadioSetHtml === 'function') luxRadioSetHtml(box, html); else if(box.innerHTML !== html) box.innerHTML = html;
   luxMeteoClock();

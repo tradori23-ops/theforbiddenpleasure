@@ -10424,3 +10424,24 @@ body.theme-light .lat-cstat.lat-ok .lat-cs-ic{color:#2f7a4c;}
   .collab-block>.mature-toggle{order:3;}
   .collab-block>.rm{order:4;}
 }
+/* ===== v327: il meteo più preciso: le prossime ore (una ogni 3) nella vignetta ===== */
+.mt-panel:not(.mt-wait){grid-template-areas:"cap cap" "chg chg" "stage info" "hours hours" "days days" "note note";}
+.mt-hours{grid-area:hours;display:flex;flex-direction:column;gap:6px;min-width:0;}
+.mt-hcap{margin:0;align-self:flex-start;padding:2px 10px 1px;background:#fff;color:#111;border:2px solid var(--mt-ink);box-shadow:2px 2px 0 var(--mt-ink);
+  font-family:var(--mt-comic);font-size:14px;letter-spacing:.07em;text-transform:uppercase;transform:rotate(-1deg);}
+[dir="rtl"] .mt-hcap{align-self:flex-end;transform:rotate(1deg);}
+.mt-hl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:0;padding:0;list-style:none;}
+.mt-h{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 2px 6px;background:rgba(255,255,255,.93);color:#111;
+  border:2px solid var(--mt-ink);border-radius:4px;box-shadow:2px 2px 0 rgba(0,0,0,.7);min-width:0;}
+.mt-hn{font-family:var(--mt-comic);font-size:13px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;}
+.mt-hmini{width:40px;height:auto;max-width:100%;}
+.mt-ht{font-family:var(--mt-hand);font-size:16px;line-height:1.05;}
+.mt-hp{font-family:var(--mt-hand);font-size:13px;line-height:1;color:#1d4ed8;}
+@media (max-width:640px){
+  .mt-panel:not(.mt-wait){grid-template-areas:"cap" "chg" "stage" "info" "hours" "days" "note";}
+  .mt-hl{gap:4px;}
+  .mt-hmini{width:32px;}
+  .mt-hn{font-size:12px;}
+  .mt-ht{font-size:15px;}
+}
+@media (max-width:359px){.mt-hl{grid-template-columns:repeat(3,minmax(0,1fr));}}
