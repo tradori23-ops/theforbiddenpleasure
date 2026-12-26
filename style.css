@@ -10218,3 +10218,135 @@ html.lux-rtl .ls-back svg{transform:scaleX(-1)}
 body.lux-story-page .founder-section{padding-bottom:8px;}
 body.theme-light .nx-soul-r{color:var(--parchment-dim);}
 body.theme-light .nx-soul{border-inline-start-color:var(--nx-c);}
+/* ============ v325: IN VIAGGIO — «Sei a Londra» (la cartolina), «Nox si trova a Londra» (la striscia), le radio della città, le fumetterie vicine ============ */
+.trp-band{max-width:1100px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));padding-block:12px 4px;display:flex;flex-direction:column;gap:12px;}
+.trp-band[hidden],#rdTrip[hidden]{display:none;}
+.trp-ico{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+
+/* la cartolina: in alto la striscia della posta aerea, a destra il francobollo con la bandiera */
+.trp-card{position:relative;isolation:isolate;padding:24px 22px 18px;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  background:linear-gradient(110deg,rgba(110,20,35,.36),rgba(21,12,13,.74) 55%,rgba(63,107,87,.22));box-shadow:var(--shadow-deep);}
+.trp-card::before{content:"";position:absolute;inset:0 0 auto;height:6px;opacity:.9;
+  background:repeating-linear-gradient(135deg,var(--wine) 0 12px,transparent 12px 20px,var(--gold) 20px 32px,transparent 32px 40px);}
+body.theme-light .trp-card{background:linear-gradient(110deg,rgba(138,26,44,.08),rgba(255,255,255,.88) 55%,rgba(47,84,67,.08));}
+.trp-stamp{position:relative;float:right;width:76px;height:90px;margin:0 0 12px 18px;padding:7px;transform:rotate(5deg);z-index:1;
+  background:radial-gradient(circle at center,transparent 3px,#efe3c4 3.4px) -5px -5px/10px 10px;filter:drop-shadow(0 5px 9px rgba(0,0,0,.45));}
+[dir="rtl"] .trp-stamp{float:left;margin:0 18px 12px 0;transform:rotate(-5deg);}
+.trp-stamp span{display:grid;place-items:center;width:100%;height:100%;background:#efe3c4;border:1.5px solid rgba(110,20,35,.55);color:#2a1d12;
+  font:700 34px/1 'Space Mono',monospace;}
+.trp-stamp::after{content:"";position:absolute;inset-inline-start:-7px;top:34%;width:56%;aspect-ratio:1;border:2px solid rgba(110,20,35,.55);border-radius:50%;
+  box-shadow:inset 0 0 0 4px transparent,inset 0 0 0 5.5px rgba(110,20,35,.3);pointer-events:none;} /* il timbro postale sopra il francobollo */
+body.theme-light .trp-stamp{filter:drop-shadow(0 4px 7px rgba(80,60,40,.25));}
+.trp-eyebrow{margin:0 0 6px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);}
+.trp-t{margin:0 0 6px;font-family:'Cinzel',serif;font-weight:600;font-size:clamp(24px,3.8vw,32px);line-height:1.15;color:var(--gold-bright);text-wrap:balance;}
+.trp-sub{margin:0 0 16px;max-width:60ch;color:var(--parchment-dim);font-size:17px;line-height:1.45;}
+.trp-btns{clear:both;display:flex;flex-wrap:wrap;gap:10px;}
+.trp-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;max-width:100%;}
+.trp-btn span{overflow-wrap:anywhere;}
+.trp-links{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:10px;}
+.trp-link{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 0;border:0;background:none;color:var(--parchment-dim);font:inherit;font-size:15px;
+  text-decoration:underline;text-decoration-color:rgba(201,162,77,.45);text-underline-offset:3px;cursor:pointer;}
+.trp-link:hover{color:var(--gold-bright);}
+.trp-link[disabled]{opacity:.6;cursor:default;}
+.trp-link .trp-ico{width:15px;height:15px;}
+@media (max-width:520px){
+  .trp-card{padding:22px 16px 14px;}
+  .trp-stamp{width:60px;height:72px;margin:0 0 8px 12px;padding:6px;}
+  [dir="rtl"] .trp-stamp{margin:0 12px 8px 0;}
+  .trp-stamp span{font-size:27px;}
+  .trp-btns .trp-btn{flex:1 1 100%;}
+}
+
+/* per chi amministra: l'avviso come una nuvoletta di fumetto, con la città da correggere */
+.trp-notify{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);}
+.trp-notify-t{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-family:'Cinzel',serif;font-size:16px;font-weight:600;color:var(--parchment);}
+.trp-notify-t .trp-ico{color:var(--gold);}
+.trp-balloon{position:relative;display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px;max-width:100%;margin:0 0 16px;padding:11px 18px;
+  border:2px solid #120a0b;border-radius:22px;background:#f6ecd2;color:#1d1112;font-family:'Bangers','Cinzel',sans-serif;font-size:21px;letter-spacing:.04em;line-height:1.2;
+  box-shadow:4px 4px 0 rgba(0,0,0,.35);}
+.trp-balloon::after{content:"";position:absolute;inset-inline-start:30px;bottom:-9px;width:16px;height:16px;background:#f6ecd2;
+  border-right:2px solid #120a0b;border-bottom:2px solid #120a0b;transform:rotate(45deg);}
+.trp-balloon.is-sent{background:#e7f1df;}
+.trp-balloon.is-sent::after{background:#e7f1df;}
+.trp-city-in{min-width:5ch;max-width:100%;padding:0 3px;border:0;border-bottom:2px dashed rgba(110,20,35,.65);border-radius:0;background:transparent;color:#6e1423;
+  font:inherit;letter-spacing:inherit;}
+.trp-city-in:focus{outline:2px solid rgba(110,20,35,.5);outline-offset:3px;}
+.trp-fine{margin:0 0 12px;max-width:62ch;color:var(--parchment-dim);font-size:14px;line-height:1.45;}
+.trp-msg{margin:10px 0 0;font-size:15px;line-height:1.4;color:var(--parchment);}
+.trp-msg.is-ok{color:#9fd3a6;}
+.trp-msg.is-warn{color:#f0a58f;}
+body.theme-light .trp-msg.is-ok{color:#2f6b3a;}
+body.theme-light .trp-msg.is-warn{color:#a3281a;}
+
+/* «Nox si trova a Londra»: la striscia per chiunque */
+.trp-nox{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:10px 14px;border:1px solid var(--line);border-inline-start:3px solid var(--gold);border-radius:12px;
+  background:linear-gradient(100deg,rgba(201,162,77,.13),rgba(21,12,13,.55) 60%);}
+body.theme-light .trp-nox{background:linear-gradient(100deg,rgba(138,106,31,.1),rgba(255,255,255,.85) 60%);}
+.trp-nox-ava{width:48px;height:48px;flex:none;border-radius:50%;background:#120a0b;box-shadow:0 0 0 2px rgba(201,162,77,.55);}
+.trp-nox-tx{flex:1 1 220px;min-width:0;}
+.trp-nox-t{margin:0;font-family:'Cinzel',serif;font-weight:600;font-size:18px;line-height:1.3;color:var(--gold-bright);text-wrap:balance;}
+.trp-nox-t .trp-ico{display:inline-block;vertical-align:-3px;margin-inline-end:6px;color:var(--ember);animation:trpPin 1.4s ease-out 1;}
+.trp-nox-d{margin:2px 0 0;font-size:14px;color:var(--parchment-dim);}
+.trp-nox-acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px;}
+.trp-nox .trp-msg{flex-basis:100%;margin:0;}
+.trp-x{width:38px;height:38px;flex:none;border:0;border-radius:19px;background:rgba(236,226,198,.08);color:var(--parchment-dim);font-size:22px;line-height:1;cursor:pointer;}
+.trp-x:hover{color:var(--gold-bright);}
+body.theme-light .trp-x{background:rgba(42,29,18,.06);}
+@keyframes trpPin{0%{transform:translateY(-6px);}35%{transform:translateY(0);}55%{transform:translateY(-3px);}75%,100%{transform:translateY(0);}}
+@keyframes trpHit{0%{box-shadow:0 0 0 0 rgba(227,194,115,.7);}100%{box-shadow:0 0 0 16px rgba(227,194,115,0);}}
+.trp-band.trp-hit > *{animation:trpHit 1.1s ease-out 2;}
+
+/* nella Radio: le radio della città, in cima */
+.trp-rd{margin:6px 0 10px;padding:2px 10px 8px;border:1px solid var(--rd-line);border-radius:16px;background:linear-gradient(180deg,rgba(201,162,77,.09),transparent 75%);}
+.trp-rd-h{display:flex;align-items:center;gap:7px;color:var(--rd-goldb);}
+.trp-rd-h .trp-ico{width:14px;height:14px;}
+.trp-rd-sub{margin:-2px 2px 8px;color:var(--rd-dim);font-size:15px;line-height:1.4;}
+
+/* le fumetterie vicine (nel foglio che sale dal basso) */
+.trp-sh{display:flex;flex-direction:column;gap:10px;}
+.trp-sh-t{display:flex;align-items:flex-start;gap:10px;margin:0 46px 0 0;font-family:'Cinzel',serif;font-weight:600;font-size:21px;line-height:1.25;color:var(--gold-bright);text-wrap:balance;}
+.trp-sh-t .trp-ico{width:24px;height:24px;margin-top:1px;color:var(--gold);}
+.trp-sh-where{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;color:var(--parchment-dim);font-size:16px;}
+.trp-sh .trp-fine{margin:-6px 0 0;}
+.trp-search{display:flex;gap:8px;}
+.trp-search input{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:rgba(236,226,198,.06);color:var(--parchment);font:inherit;font-size:16px;}
+body.theme-light .trp-search input{background:#fff;color:#2a1d12;}
+.trp-sh-count{margin:4px 0 0;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);}
+.trp-shops{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;}
+.trp-shop{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(236,226,198,.04);}
+body.theme-light .trp-shop{background:#fff;}
+.trp-shop-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;}
+.trp-shop-nm{min-width:0;margin:0;font-family:'Crimson Pro',Georgia,serif;font-weight:700;font-size:19px;line-height:1.25;color:var(--parchment);overflow-wrap:anywhere;}
+.trp-shop-alt{display:block;font-weight:400;font-size:16px;color:var(--parchment-dim);}
+.trp-shop-km{flex:none;font-family:'Space Mono',monospace;font-size:13px;color:var(--gold);}
+.trp-shop-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:6px 0 4px;}
+.trp-chip{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;background:rgba(201,162,77,.16);color:var(--gold-bright);}
+.trp-shop--manga .trp-chip{background:rgba(196,56,82,.2);color:#f1a3b2;}
+.trp-shop--anime .trp-chip{background:rgba(63,150,140,.22);color:#9ad9cf;}
+.trp-shop--games .trp-chip{background:rgba(130,110,200,.22);color:#c7bbf2;}
+body.theme-light .trp-shop--manga .trp-chip{color:#8a1a2c;}
+body.theme-light .trp-shop--anime .trp-chip{color:#1f5f57;}
+body.theme-light .trp-shop--games .trp-chip{color:#4b3d8f;}
+.trp-open{font-size:14px;}
+.trp-open.is-open{color:#8fd19a;}
+.trp-open.is-closed{color:var(--parchment-dim);}
+body.theme-light .trp-open.is-open{color:#2f6b3a;}
+.trp-shop-addr,.trp-shop-oh{margin:2px 0 0;font-size:15px;line-height:1.4;color:var(--parchment-dim);}
+.trp-shop-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.trp-act{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:6px 13px;border:1px solid var(--line);border-radius:999px;color:var(--parchment);font-size:15px;text-decoration:none;}
+.trp-act:hover{border-color:var(--gold);color:var(--gold-bright);}
+.trp-act .trp-ico{width:16px;height:16px;}
+.trp-act--go{border-color:var(--wine);background:var(--wine);color:#f6ecd2;}
+.trp-act--go:hover{color:#fff;}
+.trp-act--go .trp-ico{fill:currentColor;stroke:none;}
+.trp-sh-note{margin:6px 0;color:var(--parchment-dim);font-size:16px;line-height:1.45;}
+.trp-wider{align-self:flex-start;margin-top:8px;}
+.trp-skel{display:flex;flex-direction:column;gap:10px;margin-top:6px;}
+.trp-skel i{display:block;height:74px;border-radius:12px;background:linear-gradient(90deg,rgba(236,226,198,.05),rgba(236,226,198,.13),rgba(236,226,198,.05));background-size:200% 100%;animation:trpSk 1.2s linear infinite;}
+body.theme-light .trp-skel i{background-image:linear-gradient(90deg,rgba(42,29,18,.04),rgba(42,29,18,.1),rgba(42,29,18,.04));}
+@keyframes trpSk{to{background-position:-200% 0;}}
+.trp-sh-src{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--parchment-dim);}
+.trp-sh-src a{color:var(--gold);}
+@media (prefers-reduced-motion:reduce){
+  .trp-skel i,.trp-nox-t .trp-ico,.trp-band.trp-hit > *{animation:none;}
+}

@@ -1732,6 +1732,21 @@ Object.assign(STR.hi, {"nav.founder":"Nox की कहानी","story.eyebrow
 Object.assign(STR.bn, {"nav.founder":"Nox-এর গল্প","story.eyebrow":"LUX COMICS-এর পেছনে কে","story.title":"Nox Morningstar-এর গল্প","story.lead":"Nox Morningstar হলো LUX COMICS ও MEDUSA COMICS-এর লেখকের শিল্পী-নাম, আবার একই সঙ্গে তাঁর নিজের মহাবিশ্বের একটি চরিত্র। দিনে তিনি শ্রমিক হিসেবে কাজ করেন; বাকি সময়ে লেখেন, আঁকেন, সংগীত রচনা করেন আর এই সাইটটি গড়ে তোলেন। এখানে মাসে মাসে তাঁর গল্প পাবেন। সবচেয়ে পুরোনো নথি ২০২৬ সালের জুনের: প্রকল্পটি তখনও ছিল, কিন্তু গল্প শুরু হয় সেখান থেকে।","story.start":"যাত্রা শুরু করুন","story.fiction":"চরিত্র, অভিজাত উপাধি ও সম্মাননা সবই কাল্পনিক।","story.navLabel":"গল্পের অংশগুলো","story.nav.journey":"যাত্রা","story.nav.souls":"চার আত্মা","story.nav.people":"চরিত্ররা","story.nav.world":"জায়গাগুলো","story.nav.method":"কমিক কীভাবে তৈরি হয়","story.nav.effort":"পরিশ্রম","story.journeyH":"যাত্রা, মাসে মাসে","story.journeyHint":"একটি মাসে ট্যাপ করুন, অথবা তীর ব্যবহার করুন।","story.prev":"আগের মাস","story.next":"পরের মাস","story.pos":"{tot}-এর মধ্যে {n}","story.m.6.h":"জুন ২০২৬ · প্রথম পাতাগুলো","story.m.6.p":"তারিখসহ প্রথম কাজগুলো আসে ২৩ জুন। Lucifer আর Lucifera Morningstar ইতিমধ্যেই আছে, দুজনেরই নিজের জগৎ: LUX COMICS বলে Lucifer আর লস অ্যাঞ্জেলেসে তার ক্লাবের কথা, MEDUSA COMICS বলে Lucifera আর লন্ডনে তার ক্লাবের কথা। শুরু থেকেই দুই প্রকাশনা একই মহাবিশ্ব ভাগ করে নেয়। “The Creator Who Fell Into LUX”-এ লেখক নিজেই তাঁর গড়া জগতের ভেতরে পড়ে যান। জুনেই আছে নম্বর দেওয়া প্রচ্ছদ, বিশেষ সংস্করণ, যৌথ কাজ আর দুই প্রকাশনার একটি অভিন্ন সিলমোহর।","story.m.7.h":"জুলাই ২০২৬ · মহাবিশ্ব বড় হয়","story.m.7.p":"Lucifer তার ক্লাব ছেড়ে বেরিয়ে পড়ে: পাহাড়ে হাঁটা, পাহাড়ি কুটির, আগুন ঘিরে রাত আর ছায়াপথের নিচে ঘুম। আসে রাজপরিবার, শাসকদের দিনযাপন, অলৌকিক গল্প আর প্রথম ক্রসওভার, যেমন “Assassin’s Creed: Infernal” সিরিজ, যার পটভূমি ১৬১৮ সালের লস অ্যাঞ্জেলেস। ৭ জুলাই Lucifera নরকের সিংহাসন ছেড়ে Medusa Club-এর দায়িত্ব নেয়। মাসের শেষে মঞ্চে আসে Lilith।","story.m.8.h":"আগস্ট ২০২৬ · Nox Morningstar-এর জন্ম","story.m.8.p":"রূপ নেয় টারটারাসের দেবতা Lucio: এডিনবরার কাছে পান্নার একটি উল্কা পড়ে, জন্ম নেয় Emerald Castle আর পান্নার রানি Samantha-র সঙ্গে তার গল্প। ১৮ আগস্ট জন্ম নেয় Nox Morningstar, “The Fourfold One”: এক মহাজাগতিক সত্তা, যে Lucifer, Lucifera, Lilith আর Lucio-কে না মুছে নিজের মধ্যে ধারণ করে। তার মূলমন্ত্র “Four souls. One face. One legacy.” দুদিন পরে শুরু হয় এই সাইট গড়ার কাজ, যা ভাবা হয়েছে একটি ডিজিটাল গ্রন্থাগার হিসেবে।","story.m.9.h":"সেপ্টেম্বর ২০২৬ · মাল্টিভার্স আর সাইট","story.m.9.p":"আসে নতুন অধ্যায়, Nox-এর প্রথম স্কেচ আর নিজস্ব সংগীতসহ “The Hidden Son”। জন্ম নেয় পৃথিবী ৫৬৭, এমন এক জগৎ যা আশির দশকে থেমে আছে। সাইট বড় হয়: নির্দেশিকা, নির্মাতাদের প্রোফাইল, ডিজিটাল সংগ্রহশালা। আসে LUX Podcast-ও: ২০২৬ সালের পৃথিবী নিয়ে আটটি পর্ব, পরিবেশ, জীবনযাত্রার খরচ, তরুণ প্রজন্ম, কৃত্রিম বুদ্ধিমত্তা আর বিশ্বাস নিয়ে, Nox-এর কণ্ঠে।","story.m.10.h":"অক্টোবর ২০২৬ · Royal House Morningstar","story.m.10.p":"মহাবিশ্ব হয়ে ওঠে এক রাজবংশ: উপাধি, অভিষেক, নাইট সংঘ, কুলচিহ্ন আর নথিপত্র। Samantha হয় এডিনবরার রাজকুমারী, NaeRy সার্ডিনিয়ার রাজকুমারী, Lucio কেন্ট ও এডিনবরার আর্ল। কাজগুলো হয়ে ওঠে সত্যিকারের বই, প্রচ্ছদ, অধ্যায়, পেনসিল-স্টাডি, সারসংক্ষেপ, কৃতজ্ঞতা আর স্বীকৃতিসহ। ৩১ অক্টোবর শুরু হয় আদিম রক্তচোষার ভয়ের সিরিজ, যার পটভূমি ১৪৩১ সালের রোমানিয়া।","story.m.11.h":"নভেম্বর ২০২৬ · যৌথ কাজ আর রূপকথা","story.m.11.p":"Lucifer আর Jack জগৎ পেরিয়ে বন্ধু হয়ে যায়, NaeRy হয় ভ্যাঙ্কুভারের ডাচেস আর রাজবংশ পৌঁছে যায় কানাডায়। আসে বড় বড় রূপকথার প্রতি শ্রদ্ধাঞ্জলি, যেমন আনাস্তাসিয়া, সিন্ডারেলা আর দ্য লিটল মারমেইড, নানা ভাষার গানসহ, আর সংগীত চ্যানেলের নাম হয় Nox Morningstar। ২৮ নভেম্বর প্রযুক্তিগত সমস্যার কারণে পুরোনো Instagram প্রোফাইল বন্ধ করতে হয়: Nox নতুন একটি খোলেন আর আবার গোড়া থেকে নিজের কাজ দেখাতে শুরু করেন।","story.m.12.h":"ডিসেম্বর ২০২৬ · সংগ্রহশালা আর বড়দিন","story.m.12.p":"আসে সাইটের রেডিও, নতুন পোর্টফোলিও, সাদা মার্বেল আর সোনায় আঁকা ভাস্কর্যের একটি সংগ্রহ, আর NaeRy ও Lucifera-র নতুন অভিযান। ২১ ডিসেম্বর Lucifera পুনর্জন্ম নেয় “The Unholy Chronicles” নিয়ে, এক নতুন ডার্ক ফ্যান্টাসি পরিচয়ে। বড়দিনে বের হয় বিশেষ সংখ্যা “A Morningstar Christmas – The Little Star’s Wish”, চরিত্রদের আর সহযোগী সবার জন্য পোস্টকার্ডসহ। আর গল্প চলতে থাকে।","story.worksH":"এই মাসের কাজ","story.k.all":"সব","story.k.c":"কমিক","story.k.a":"আর্টবুক","story.k.m":"সংগীত","story.k.s":"প্রকল্প","story.k.e":"মাইলফলক","story.by":"{d}-এর মধ্যে","story.worksNone":"এই মাসে এই ধরনের কোনো কাজ নেই।","story.more":"সব দেখান ({n})","story.less":"কম দেখান","story.libH":"গ্রন্থাগারে পড়ুন","story.libNone":"এই মাসের কিছুই এখনও গ্রন্থাগারে পড়ার জন্য নেই।","story.libAll":"পুরো গ্রন্থাগার","story.datesNote":"কাজগুলোর তারিখ হলো সেগুলো তৈরির তারিখ; গ্রন্থাগারে প্রকাশের তারিখ দেখা যায়।","story.listen":"শুনুন","story.stop":"থামান","story.ev.seal":"LUX COMICS ও MEDUSA COMICS-এর অভিন্ন সিলমোহরের জন্ম","story.ev.abdic":"Lucifera সিংহাসন ছেড়ে Medusa Club চালায়","story.ev.lilith":"মঞ্চে আসে Lilith","story.ev.nox":"Nox Morningstar-এর জন্ম, “The Fourfold One”","story.ev.site":"এই সাইট গড়ার কাজ শুরু","story.ev.manuals":"সাইটের প্রথম দুটি নির্দেশিকা","story.ev.creators":"নির্মাতাদের প্রোফাইল চালু হয়","story.ev.archive":"ডিজিটাল সংগ্রহশালার পরিচয়","story.ev.titles":"Royal House-এর প্রথম অভিষেক","story.ev.youtube":"সংগীত চ্যানেল হয়ে যায় “Nox Morningstar”","story.ev.insta":"Instagram প্রোফাইল আবার গোড়া থেকে","story.ev.radio":"আসে সাইটের রেডিও","story.ev.unholy":"Lucifera-র পুনর্জন্ম: “The Unholy Chronicles”","story.soulsH":"চার আত্মা","story.soulsHint":"চিনতে একটি আত্মায় ট্যাপ করুন।","story.soul.nox.r":"চার আত্মা, এক মুখ","story.soul.nox.p":"এক মহাজাগতিক সত্তা, যে Lucifer, Lucifera, Lilith আর Lucio-কে না মুছে নিজের মধ্যে ধারণ করে: তাদের শক্তি, দায়িত্ব আর স্বভাব অটুট রাখে। তার জন্ম ১৮ আগস্ট ২০২৬। তার প্রতীক নরকের লাল চোখ, টারটারাসের পান্না-সবুজ, চাঁদ আর রাত।","story.soul.lucifer.r":"শাসক","story.soul.lucifer.p":"নরকের শাসক, অর্ধেক দেবদূত আর অর্ধেক শয়তান। লস অ্যাঞ্জেলেসের LUX-এর মালিক আর Royal House-এর রাজা। চশমা আর LX হার পরে; নারকীয় রূপে তার গাঢ় লাল শিং গজায়।","story.soul.lucifera.r":"Medusa-র কর্ত্রী","story.soul.lucifera.p":"Lucifer-এর বড় যমজ বোন, একসময় নরকের শাসক। ৭ জুলাই থেকে সে সিংহাসন ছেড়েছে আর লন্ডনের Medusa Club চালায়। তার চুল তামাটে, তাতে রক্তলাল আভা।","story.soul.lilith.r":"প্রতিশোধের দেবী","story.soul.lilith.p":"প্রতিশোধের দেবী আর Lucifer-এর প্রাক্তন সঙ্গী। তার সবচেয়ে তীব্র গল্পগুলো সে কাটায় Veyra Evernight-এর সঙ্গে। Royal House-এ সে কারিনিয়ানোর কাউন্টেস।","story.soul.lucio.r":"টারটারাসের দেবতা","story.soul.lucio.p":"টারটারাসের দেবতা, পান্নার শক্তির অধিকারী। Samantha-র সঙ্গে সে এডিনবরার Emerald Castle শাসন করে। তার দৈবশক্তি বিপুল, আর কখনো কখনো তা নিয়ন্ত্রণের বাইরে চলে যায়।","story.realmVisit":"রাজ্যটি ঘুরে দেখুন","story.pplH":"চরিত্ররা","story.pplHint":"কে, তা জানতে একটি নামে ট্যাপ করুন।","story.pplNote":"অনেক চরিত্রের জন্ম অন্য নির্মাতাদের সঙ্গে যৌথ কাজ থেকে।","story.ppl.betsy":"রানি, Lucifer-এর সঙ্গিনী।","story.ppl.naery":"এক এলফ, সার্ডিনিয়ার রাজকুমারী, পরে ভ্যাঙ্কুভারের ডাচেস। Lucifer-এর কাছে সে বোনের মতো।","story.ppl.nagi":"NaeRy-র সঙ্গী, কাভুরের কাউন্ট।","story.ppl.elrey":"NaeRy-র ভাই, কালিয়ারির ডিউক, পরে ভ্যাঙ্কুভারের।","story.ppl.samantha":"Lucio-র সঙ্গিনী: পান্নার রানি আর এডিনবরার রাজকুমারী।","story.ppl.romy":"সাসেক্সের কাউন্টেস, রূপকথাকে উৎসর্গ করা অনেক কাজের নায়িকা।","story.ppl.veyra":"যুদ্ধের দেবী, Lilith-এর অভিযানের সঙ্গী।","story.ppl.julinha":"সূর্যের প্রধান দেবদূত: Lucio-কে টারটারাস থেকে মুক্ত হতে সাহায্য করে।","story.ppl.jack":"হেলের ডিউক আর Lucifer-এর বন্ধু।","story.ppl.luan":"ব্রিটিশ অভিজাত, কেমব্রিজে পড়ে।","story.ppl.xenia":"অক্সফোর্ডের ডাচেস।","story.ppl.alessio":"Lucifer-এর বন্ধু, মজার গল্পগুলোর নায়ক।","story.ppl.syrvrl":"একগুচ্ছ ডায়েরি আর পোর্টফোলিওর মূল চরিত্র।","story.worldH":"জায়গাগুলো","story.w.lux.h":"LUX Club · লস অ্যাঞ্জেলেস","story.w.lux.p":"Lucifer-এর বাড়ি: ক্লাব, নিজস্ব অ্যাপার্টমেন্ট, ১৭ তলার ছাদবারান্দা আর ২০ তলার সুইমিং পুল।","story.w.medusa.h":"Medusa Club · লন্ডন","story.w.medusa.p":"Lucifera-র ক্লাব: বার, ক্যাসিনো, জিম, হোটেল, স্যুট আর স্পা, কয়েক তলা জুড়ে।","story.w.palace.h":"Morningstar Royal Palace · লন্ডন","story.w.palace.p":"এখানেই হয় Royal House-এর অনুষ্ঠান আর অভিষেক।","story.w.emerald.h":"Emerald Castle · এডিনবরা","story.w.emerald.p":"Lucio-র দুর্গ, শহর ঘিরে থাকা পান্নার একটি প্রাচীর যাকে রক্ষা করে।","story.w.paris.h":"Grand Hotel LUX · প্যারিস","story.w.paris.p":"রাষ্ট্রীয় সফর আর প্যারিসের গল্পের হোটেল।","story.w.more":"আর আছে কালিয়ারি, ভ্যাঙ্কুভার, বালমোরাল, রাপাল্লো, ভিয়ারেজ্জো, নিউ ইয়র্ক, সার্ডিনিয়ার বন আর পাহাড়, আর আশির দশকে থেমে থাকা পৃথিবী ৫৬৭।","story.methodH":"কমিক কীভাবে তৈরি হয়","story.methodHint":"ভাবনা থেকে PDF পর্যন্ত দশটি ধাপ। একটি সংখ্যায় ট্যাপ করুন।","story.step.1":"ভাবনা: গল্প আর যেখানে তা ঘটে।","story.step.2":"চরিত্র আর তাদের রেফারেন্স মডেল।","story.step.3":"পাতাগুলো।","story.step.4":"সংশোধন: মুখ, পোশাক, খুঁটিনাটি আর ধারাবাহিকতা।","story.step.5":"সামনের আর পেছনের প্রচ্ছদ।","story.step.6":"স্কেচ, স্টাডি আর আর্টবুক।","story.step.7":"সারসংক্ষেপ, উৎসর্গ, কৃতজ্ঞতা আর স্বাক্ষর।","story.step.8":"PDF, পাতায় পাতায়, পৃষ্ঠাসংখ্যাসহ।","story.step.9":"সাইট, Instagram আর Patreon-এর জন্য উপস্থাপনা।","story.step.10":"দরকার হলে সংগীতও।","story.methodNote":"সবচেয়ে বেশি ব্যবহৃত মাপ হলো কমিকের জন্য A4, নথির জন্য A3 আর প্রচ্ছদ ও লোগোর জন্য বর্গাকার। Nox ছবি, লেখা আর সংগীতের জন্য কৃত্রিম বুদ্ধিমত্তার সরঞ্জামও ব্যবহার করেন, কিন্তু গল্প, চরিত্র, সম্পর্ক আর শৈলী তিনি নিজেই ঠিক করেন, আর প্রতিটি পাতা ঠিক না হওয়া পর্যন্ত সংশোধন করেন।","story.effortH":"পরিশ্রম","story.effortLead":"প্রতিটি কমিকের পেছনে এমন কাজ আছে যা চোখে পড়ে না।","story.n.months":"মাসের কাজ এই গল্পে","story.n.works":"কাজ আর মাইলফলক এই পাতায়","story.n.comics":"কমিক গ্রন্থাগারে পড়ার জন্য","story.n.souls":"আত্মা, একটিই মুখে","story.n.langs":"ভাষায় সাইট","story.n.steps":"ধাপ, প্রতিটি কমিকের জন্য","story.f.work.h":"দিনে কাজ, রাতে মহাবিশ্ব","story.f.work.p":"Nox শ্রমিক হিসেবে কাজ করেন। কাজের পাশাপাশি তিনি গল্প লেখেন, ছবি আর প্রচ্ছদ বানান, PDF সাজান, সংগীত রচনা করেন আর সোশ্যাল মিডিয়া সামলান, মাসের পর মাস, প্রায়ই একই দিনে অনেক কাজ নিয়ে।","story.f.details.h":"প্রতিটি খুঁটিনাটি, ঠিক না হওয়া পর্যন্ত","story.f.details.p":"অন্যরকম মুখ, ভুল শিং, ভুল সম্মাননা, বাঁকা লেখা: যখনই কিছু মূলের প্রতি বিশ্বস্ত নয়, পাতাটি আবার করা হয়। চরিত্রদের নিজেদের মতোই থাকতে হবে, আর একটি মহাবিশ্বকে থাকতে হবে সামঞ্জস্যপূর্ণ।","story.f.restart.h":"আবার গোড়া থেকে","story.f.restart.p":"২৮ নভেম্বর প্রযুক্তিগত সমস্যায় নষ্ট হওয়া পুরোনো Instagram প্রোফাইল বন্ধ করতে হয়। Nox নতুন একটি খোলেন আর আবার একে একে নিজের কাজ দেখাতে শুরু করেন।","story.f.tools.h":"যখন সরঞ্জাম বদলে যায়","story.f.tools.p":"কখনো কখনো একটি আপডেট সরঞ্জাম বদলে দেয়, আর আগের মতো সংশোধন করা যায় না। যিনি প্রতিটি পাতা নতুন করে করেন, তাঁর কাছে এটা সত্যিকারের বাধা, কিন্তু প্রতিবারই Nox অন্য একটা পথ খুঁজে নেন।","story.f.support.h":"নিজের শক্তিতে","story.f.support.p":"বিশেষ সংস্করণ, Patreon আর অনুদান হলো সেই উপায়, যা দিয়ে প্রকল্পটি নিজের পায়ে দাঁড়ানোর চেষ্টা করে। যাঁরা পড়েন, তাঁরা একে এগিয়ে নিতে সাহায্য করতে পারেন।","story.endH":"অধ্যবসায়ের এক গল্প","story.endP":"এটা কেবল ছবি বানানো কোনো মানুষের গল্প নয়। এটা এমন এক মানুষের গল্প, যিনি নিজের কাজের পাশাপাশি গল্প, ছবি, সংগীত আর বই দিয়ে একটি মহাবিশ্ব গড়েছেন। তিনি প্রযুক্তিগত সমস্যা, বদলে যাওয়া প্ল্যাটফর্ম, হারানো প্রোফাইল আর অসংখ্য সংশোধনের মুখোমুখি হয়েছেন, আর প্রতিবার আবার শুরু করেছেন। আর গল্প চলতে থাকে।","story.cta.read":"কমিক পড়ুন","story.cta.quiz":"আপনি কোন চরিত্র?","story.cta.support":"প্রকল্পের পাশে থাকুন","ig.hl.story":"গল্প"});
 Object.assign(STR.ar, {"nav.founder":"قصة Nox","story.eyebrow":"مَن وراء LUX COMICS","story.title":"قصة Nox Morningstar","story.lead":"Nox Morningstar هو الاسم الفني لمؤلف LUX COMICS وMEDUSA COMICS، وهو في الوقت نفسه شخصية في عالمه الخاص. يعمل نهارًا عاملًا، وفي بقية وقته يكتب ويرسم ويؤلف الموسيقى ويبني هذا الموقع. هنا تجد قصته شهرًا بعد شهر. أقدم الوثائق تعود إلى يونيو 2026: كان المشروع موجودًا قبل ذلك، لكن الحكاية تبدأ من هناك.","story.start":"ابدأ الرحلة","story.fiction":"الشخصيات والألقاب النبيلة والأوسمة كلها من الخيال.","story.navLabel":"أجزاء القصة","story.nav.journey":"الرحلة","story.nav.souls":"الأرواح الأربع","story.nav.people":"الشخصيات","story.nav.world":"الأماكن","story.nav.method":"كيف تولد القصة المصورة","story.nav.effort":"الجهد","story.journeyH":"الرحلة، شهرًا بعد شهر","story.journeyHint":"المس شهرًا أو استخدم الأسهم.","story.prev":"الشهر السابق","story.next":"الشهر التالي","story.pos":"{n} من {tot}","story.m.6.h":"يونيو 2026 · الصفحات الأولى","story.m.6.p":"تصل أولى الأعمال المؤرخة في 23 يونيو. Lucifer وLucifera Morningstar موجودان بالفعل، ولكلٍّ منهما عالمه: تروي LUX COMICS قصة Lucifer وناديه في لوس أنجلوس، وتروي MEDUSA COMICS قصة Lucifera وناديها في لندن. منذ البداية تتقاسم الدارتان الكون نفسه. في «The Creator Who Fell Into LUX» يسقط المؤلف نفسه داخل العالم الذي يبتكره. ومنذ يونيو توجد أغلفة مرقّمة وطبعات خاصة وأعمال مشتركة وختم موحّد للدارين.","story.m.7.h":"يوليو 2026 · الكون يتّسع","story.m.7.p":"يخرج Lucifer من ناديه: رحلات في الجبال، وأكواخ جبلية، ونيران مخيّمات، وليالٍ تحت درب التبانة. تصل العائلة المالكة، وأيام الملوك، والقصص الخارقة، وأولى قصص التقاطع، مثل سلسلة «Assassin’s Creed: Infernal» التي تجري في لوس أنجلوس عام 1618. في 7 يوليو تتنازل Lucifera عن عرش الجحيم وتتولى إدارة Medusa Club. وفي آخر الشهر تدخل Lilith إلى المشهد.","story.m.8.h":"أغسطس 2026 · ولادة Nox Morningstar","story.m.8.p":"يتشكّل Lucio، إله تارتاروس: يسقط نيزك من الزمرد قرب إدنبرة، فيولد Emerald Castle وقصته مع Samantha، ملكة الزمرد. وفي 18 أغسطس يولد Nox Morningstar، «The Fourfold One»: كيان كوني يجمع في داخله Lucifer وLucifera وLilith وLucio دون أن يمحوهم. شعاره «Four souls. One face. One legacy.» وبعد يومين يبدأ بناء هذا الموقع، الذي صُمّم ليكون مكتبة رقمية.","story.m.9.h":"سبتمبر 2026 · الأكوان المتعددة والموقع","story.m.9.p":"تصدر فصول جديدة، وأولى رسومات Nox التمهيدية، و«The Hidden Son» مع موسيقاه الخاصة. تولد الأرض 567، عالم توقّف عند الثمانينيات. ويكبر الموقع: الأدلة، وملفات صنّاع المحتوى، والأرشيف الرقمي. ويصل أيضًا LUX Podcast: ثماني حلقات عن عالم 2026، عن البيئة وغلاء المعيشة والشباب والذكاء الاصطناعي والإيمان، بأصوات Nox.","story.m.10.h":"أكتوبر 2026 · Royal House Morningstar","story.m.10.p":"يصبح الكون سلالة حاكمة: ألقاب، ومراسم تنصيب، وأوسمة فروسية، وشعارات نبالة، وملفات. تصبح Samantha أميرة إدنبرة، وNaeRy أميرة سردينيا، وLucio إيرل كِنت وإدنبرة. وتتحول الأعمال إلى كتب حقيقية، بغلاف وفصول ودراسات بالقلم الرصاص وملخص وأسماء المشاركين وشكر. وفي 31 أكتوبر تبدأ سلسلة الرعب عن مصاص الدماء الأول، التي تجري في رومانيا عام 1431.","story.m.11.h":"نوفمبر 2026 · أعمال مشتركة وحكايات خرافية","story.m.11.p":"يصبح Lucifer وJack صديقين عبر العوالم، وتصبح NaeRy دوقة فانكوفر وتصل السلالة إلى كندا. تصل التحيات إلى الحكايات الكبرى، مثل أناستازيا وسندريلا وحورية البحر الصغيرة، مع أغانٍ بلغات عدة، وتحمل قناة الموسيقى اسم Nox Morningstar. وفي 28 نوفمبر يجب إغلاق حساب Instagram القديم بسبب مشكلات تقنية: يفتح Nox حسابًا جديدًا ويبدأ من جديد في عرض أعماله.","story.m.12.h":"ديسمبر 2026 · الأرشيف وعيد الميلاد","story.m.12.p":"يصل راديو الموقع، ومعارض أعمال جديدة، ومجموعة من المنحوتات المرسومة من الرخام الأبيض والذهب، ومغامرات جديدة لـ NaeRy وLucifera. وفي 21 ديسمبر تولد Lucifera من جديد مع «The Unholy Chronicles»، هوية جديدة من الفانتازيا المظلمة. وفي عيد الميلاد يصدر العدد الخاص «A Morningstar Christmas – The Little Star’s Wish»، مع بطاقات بريدية للشخصيات ولكل من شارك. والقصة مستمرة.","story.worksH":"أعمال الشهر","story.k.all":"الكل","story.k.c":"قصص مصورة","story.k.a":"كتب فنية","story.k.m":"موسيقى","story.k.s":"مشاريع","story.k.e":"محطات","story.by":"قبل {d}","story.worksNone":"لا توجد أعمال من هذا النوع في هذا الشهر.","story.more":"عرض الكل ({n})","story.less":"عرض أقل","story.libH":"للقراءة في المكتبة","story.libNone":"لا يوجد بعد ما يُقرأ في المكتبة من هذا الشهر.","story.libAll":"المكتبة كلها","story.datesNote":"تواريخ الأعمال هي تواريخ إنجازها؛ وفي المكتبة يظهر تاريخ النشر.","story.listen":"استمع","story.stop":"إيقاف","story.ev.seal":"ولادة الختم الموحّد لـ LUX COMICS وMEDUSA COMICS","story.ev.abdic":"Lucifera تتنازل عن العرش وتدير Medusa Club","story.ev.lilith":"Lilith تدخل المشهد","story.ev.nox":"ولادة Nox Morningstar، «The Fourfold One»","story.ev.site":"بدء بناء هذا الموقع","story.ev.manuals":"أول دليلين للموقع","story.ev.creators":"انطلاق ملفات صنّاع المحتوى","story.ev.archive":"تقديم الأرشيف الرقمي","story.ev.titles":"أولى مراسم التنصيب في Royal House","story.ev.youtube":"قناة الموسيقى تصبح «Nox Morningstar»","story.ev.insta":"حساب Instagram يبدأ من جديد","story.ev.radio":"وصول راديو الموقع","story.ev.unholy":"Lucifera تولد من جديد: «The Unholy Chronicles»","story.soulsH":"الأرواح الأربع","story.soulsHint":"المس روحًا لتتعرّف إليها.","story.soul.nox.r":"أربع أرواح، وجه واحد","story.soul.nox.p":"كيان كوني يجمع في داخله Lucifer وLucifera وLilith وLucio دون أن يمحوهم: يحفظ قواهم ومسؤولياتهم وطباعهم. وُلد في 18 أغسطس 2026. رموزه العين الحمراء للجحيم، والأخضر الزمردي لتارتاروس، والقمر والليل.","story.soul.lucifer.r":"الملك","story.soul.lucifer.p":"ملك الجحيم، نصفه ملاك ونصفه شيطان. هو مالك LUX في لوس أنجلوس وملك Royal House. يرتدي نظارة وقلادة LX، وفي هيئته الجهنمية تظهر له قرون قرمزية.","story.soul.lucifera.r":"سيدة Medusa","story.soul.lucifera.p":"الأخت التوأم الكبرى لـ Lucifer، وكانت يومًا ملكة الجحيم. منذ 7 يوليو تنازلت عن العرش وتدير Medusa Club في لندن. شعرها نحاسي تلمع فيه حمرة الدم.","story.soul.lilith.r":"إلهة الانتقام","story.soul.lilith.p":"إلهة الانتقام والشريكة السابقة لـ Lucifer. تعيش أكثر قصصها حدّة مع Veyra Evernight. وفي Royal House هي كونتيسة كارينيانو.","story.soul.lucio.r":"إله تارتاروس","story.soul.lucio.p":"إله تارتاروس، يملك قوى الزمرد. يحكم Emerald Castle في إدنبرة مع Samantha. قوته الإلهية هائلة، وأحيانًا تفلت من سيطرته.","story.realmVisit":"زُر المملكة","story.pplH":"الشخصيات","story.pplHint":"المس اسمًا لتعرف من يكون.","story.pplNote":"وُلدت شخصيات كثيرة من أعمال مشتركة مع صنّاع محتوى آخرين.","story.ppl.betsy":"الملكة، قرينة Lucifer.","story.ppl.naery":"جنّية من الإلف، أميرة سردينيا ثم دوقة فانكوفر. هي لـ Lucifer بمثابة أخت.","story.ppl.nagi":"شريك NaeRy، كونت كافور.","story.ppl.elrey":"شقيق NaeRy، دوق كالياري ثم دوق فانكوفر.","story.ppl.samantha":"شريكة Lucio: ملكة الزمرد وأميرة إدنبرة.","story.ppl.romy":"كونتيسة ساسكس، بطلة كثير من التحيات للحكايات الخرافية.","story.ppl.veyra":"إلهة الحرب، رفيقة Lilith في المغامرات.","story.ppl.julinha":"رئيسة ملائكة الشمس: تساعد Lucio على التحرر من تارتاروس.","story.ppl.jack":"دوق هِل وصديق Lucifer.","story.ppl.luan":"نبيلة بريطانية تدرس في كامبريدج.","story.ppl.xenia":"دوقة أكسفورد.","story.ppl.alessio":"صديق Lucifer، بطل القصص الكوميدية.","story.ppl.syrvrl":"بطل سلسلة من اليوميات ومعارض الأعمال.","story.worldH":"الأماكن","story.w.lux.h":"LUX Club · لوس أنجلوس","story.w.lux.p":"بيت Lucifer: النادي، والشقة الخاصة، والشرفة في الطابق السابع عشر، والمسبح في الطابق العشرين.","story.w.medusa.h":"Medusa Club · لندن","story.w.medusa.p":"نادي Lucifera: حانة وكازينو وصالة رياضية وفندق وأجنحة ومنتجع صحي على عدة طوابق.","story.w.palace.h":"Morningstar Royal Palace · لندن","story.w.palace.p":"هنا تُقام احتفالات Royal House ومراسم التنصيب.","story.w.emerald.h":"Emerald Castle · إدنبرة","story.w.emerald.p":"قلعة Lucio، يحميها حاجز من الزمرد يحيط بالمدينة.","story.w.paris.h":"Grand Hotel LUX · باريس","story.w.paris.p":"فندق الزيارات الرسمية والقصص الباريسية.","story.w.more":"وأيضًا كالياري وفانكوفر وبالمورال ورابالو وفياريدجو ونيويورك، وغابات سردينيا وجبالها، والأرض 567 التي توقّفت عند الثمانينيات.","story.methodH":"كيف تولد القصة المصورة","story.methodHint":"عشر خطوات، من الفكرة إلى ملف PDF. المس رقمًا.","story.step.1":"الفكرة: القصة والمكان الذي تجري فيه.","story.step.2":"الشخصيات ونماذجها المرجعية.","story.step.3":"الصفحات.","story.step.4":"التصحيحات: الوجوه والأزياء والتفاصيل والاتساق.","story.step.5":"الغلاف الأمامي والخلفي.","story.step.6":"رسومات تمهيدية ودراسات وكتب فنية.","story.step.7":"الملخص والإهداءات وأسماء المشاركين والتوقيع.","story.step.8":"ملف PDF، صفحة بعد صفحة، مع الترقيم.","story.step.9":"التقديم للموقع وInstagram وPatreon.","story.step.10":"وعند الحاجة، الموسيقى أيضًا.","story.methodNote":"المقاس الأكثر استخدامًا هو A4 للقصص المصورة، وA3 للملفات، والمربع للأغلفة والشعارات. يستخدم Nox أيضًا أدوات الذكاء الاصطناعي للصور والنصوص والموسيقى، لكنه هو من يقرّر القصص والشخصيات والعلاقات والأسلوب، ويصحّح كل صفحة حتى تصبح كما يجب.","story.effortH":"الجهد","story.effortLead":"وراء كل قصة مصورة عمل لا يُرى.","story.n.months":"أشهر من العمل في هذه القصة","story.n.works":"عملًا ومحطة في هذه الصفحة","story.n.comics":"قصة مصورة للقراءة في المكتبة","story.n.souls":"أرواح في وجه واحد","story.n.langs":"لغة في الموقع","story.n.steps":"خطوات لكل قصة مصورة","story.f.work.h":"العمل نهارًا، والكون ليلًا","story.f.work.p":"يعمل Nox عاملًا. وإلى جانب عمله يكتب القصص، ويصنع الصور والأغلفة، وينسّق ملفات PDF، ويؤلف الموسيقى، ويعتني بوسائل التواصل، شهرًا بعد شهر، وكثيرًا ما تتراكم عليه المهام في اليوم نفسه.","story.f.details.h":"كل تفصيل، حتى يصبح صحيحًا","story.f.details.p":"وجه مختلف، قرون خاطئة، وسام غير دقيق، كتابة مائلة: حين لا يكون شيء وفيًّا للأصل، تُعاد الصفحة. يجب أن تبقى الشخصيات كما هي، وأن يبقى الكون متّسقًا.","story.f.restart.h":"البدء من جديد","story.f.restart.p":"في 28 نوفمبر يجب إغلاق حساب Instagram القديم بعد أن أفسدته مشكلات تقنية. يفتح Nox حسابًا جديدًا ويعود إلى عرض أعماله، واحدًا تلو الآخر.","story.f.tools.h":"حين تتغيّر الأدوات","story.f.tools.p":"أحيانًا يغيّر تحديثٌ الأدوات فلا يعود التصحيح ممكنًا كما كان. ولمن يعيد كل صفحة، هذا عائق حقيقي، لكن Nox يجد في كل مرة طريقًا آخر.","story.f.support.h":"بقواه الذاتية","story.f.support.p":"الطبعات الخاصة وPatreon والتبرعات هي الطريقة التي يحاول بها المشروع أن يقف على قدميه وحده. ويستطيع من يقرأ أن يساعده على الاستمرار.","story.endH":"قصة مثابرة","story.endP":"ليست هذه مجرد قصة شخص يصنع الصور. إنها قصة إنسان بنى، إلى جانب عمله، كونًا من القصص والرسوم والموسيقى والكتب. واجه مشكلات تقنية، ومنصات تتغيّر، وحسابًا ضائعًا، ومراجعات لا تُحصى، وفي كل مرة بدأ من جديد. والقصة مستمرة.","story.cta.read":"اقرأ القصص المصورة","story.cta.quiz":"أي شخصية أنت؟","story.cta.support":"ادعم المشروع","ig.hl.story":"القصة"});
 Object.assign(STR.pnb, {"nav.founder":"Nox دی کہانی","story.eyebrow":"LUX COMICS دے پچھے کون اے","story.title":"Nox Morningstar دی کہانی","story.lead":"Nox Morningstar، LUX COMICS تے MEDUSA COMICS دے لکھاری دا فنکارانہ ناں اے، تے نال ای اوہدے اپنے جگ دا اک کردار وی۔ دن ویلے اوہ مزدور وجوں کم کردا اے؛ باقی ویلے اوہ لکھدا، تصویراں بناؤندا، موسیقی رچدا تے ایہہ سائٹ بناؤندا اے۔ ایتھے اوہدی کہانی مہینہ وار ملے گی۔ سب توں پرانے کاغذ جون 2026 دے نیں: پراجیکٹ اوس ویلے وی موجود سی، پر کہانی اوتھوں شروع ہوندی اے۔","story.start":"سفر شروع کرو","story.fiction":"کردار، شاہی لقب تے اعزاز سب خیالی نیں۔","story.navLabel":"کہانی دے حصے","story.nav.journey":"سفر","story.nav.souls":"چار روحاں","story.nav.people":"کردار","story.nav.world":"تھاواں","story.nav.method":"کامک کیویں بندا اے","story.nav.effort":"محنت","story.journeyH":"سفر، مہینہ وار","story.journeyHint":"کسے مہینے نوں دباؤ، یا تیر ورتو۔","story.prev":"پچھلا مہینہ","story.next":"اگلا مہینہ","story.pos":"{tot} وچوں {n}","story.m.6.h":"جون 2026 · پہلے صفحے","story.m.6.p":"تاریخ والیاں پہلیاں تخلیقاں 23 جون نوں آؤندیاں نیں۔ Lucifer تے Lucifera Morningstar پہلاں ای موجود نیں، دوہاں دا اپنا اپنا جگ: LUX COMICS، Lucifer تے لاس اینجلس وچ اوہدے کلب دی کہانی سناؤندا اے، MEDUSA COMICS، Lucifera تے لندن وچ اوہدے کلب دی۔ شروع توں ای دوویں ادارے اکو جگ ونڈدے نیں۔ «The Creator Who Fell Into LUX» وچ لکھاری آپ اوس جگ وچ ڈگ پیندا اے جیہڑا اوہ بنا رہیا اے۔ جون وچ ای نمبراں والے کور، خاص ایڈیشن، رل کے کیتے کم تے دوہاں اداریاں دی سانجھی مہر موجود نیں۔","story.m.7.h":"جولائی 2026 · جگ پھیلدا اے","story.m.7.p":"Lucifer اپنے کلب توں باہر نکلدا اے: پہاڑاں دی سیر، پہاڑی جھگیاں، اگ دے الاؤ تے کہکشاں ہیٹھ راتاں۔ شاہی ٹبر، بادشاہاں دے دن، انوکھیاں کہانیاں تے پہلے کراس اوور آؤندے نیں، جیویں «Assassin’s Creed: Infernal» دا سلسلہ، جیہڑا 1618 دے لاس اینجلس وچ ہوندا اے۔ 7 جولائی نوں Lucifera جہنم دا تخت چھڈ دیندی اے تے Medusa Club سنبھال لیندی اے۔ مہینے دے اخیر وچ Lilith آؤندی اے۔","story.m.8.h":"اگست 2026 · Nox Morningstar دا جنم","story.m.8.p":"تارتارس دا دیوتا Lucio روپ پھڑدا اے: ایڈنبرا کول زمرد دا اک شہابیہ ڈگدا اے، تے Emerald Castle تے زمرد دی رانی Samantha نال اوہدی کہانی جنم لیندی اے۔ 18 اگست نوں Nox Morningstar جمدا اے، «The Fourfold One»: اک کائناتی ہستی جیہڑی Lucifer، Lucifera، Lilith تے Lucio نوں مٹائے بغیر اپنے اندر رکھدی اے۔ اوہدا نعرہ اے «Four souls. One face. One legacy.» دو دن مگروں ایس سائٹ دی اساری شروع ہوندی اے، جیہنوں اک ڈیجیٹل لائبریری وانگ سوچیا گیا اے۔","story.m.9.h":"ستمبر 2026 · ملٹی ورس تے سائٹ","story.m.9.p":"نویں باب آؤندے نیں، Nox دے پہلے خاکے تے اپنی موسیقی نال «The Hidden Son»۔ دھرتی 567 جمدی اے، اک اجیہا جگ جیہڑا اسی دے دہاکے وچ رک گیا اے۔ سائٹ ودھدی اے: رہنما کتاباں، تخلیق کاراں لئی پروفائل، ڈیجیٹل آرکائیو۔ LUX Podcast وی آؤندا اے: 2026 دے جگ بارے اٹھ قسطاں، ماحول، مہنگائی، نوجواناں، مصنوعی ذہانت تے ایمان بارے، Nox دیاں آوازاں وچ۔","story.m.10.h":"اکتوبر 2026 · Royal House Morningstar","story.m.10.p":"جگ اک شاہی گھرانا بن جاندا اے: لقب، تاج پوشیاں، سورمیاں دے سلسلے، خاندانی نشان تے فائلاں۔ Samantha ایڈنبرا دی شہزادی بندی اے، NaeRy سارڈینیا دی شہزادی، تے Lucio کینٹ تے ایڈنبرا دا ارل۔ تخلیقاں سچیاں کتاباں بن جاندیاں نیں، کور، باباں، پنسل دے خاکیاں، خلاصے، ناواں تے شکریے نال۔ 31 اکتوبر نوں پہلے ویمپائر دا ڈراؤنا سلسلہ شروع ہوندا اے، جیہڑا 1431 دے رومانیہ وچ ہوندا اے۔","story.m.11.h":"نومبر 2026 · رل کے کم تے پریاں دیاں کہانیاں","story.m.11.p":"Lucifer تے Jack جگاں توں پار یار بن جاندے نیں، NaeRy وینکوور دی ڈچز بندی اے تے شاہی گھرانا کینیڈا اپڑ جاندا اے۔ وڈیاں پریاں دیاں کہانیاں نوں خراج آؤندے نیں، جیویں اناستاسیا، سنڈریلا تے دی لٹل مرمیڈ، کئی بولیاں دے گیتاں نال، تے موسیقی دے چینل دا ناں Nox Morningstar ہو جاندا اے۔ 28 نومبر نوں تکنیکی مسئلیاں پاروں پرانا Instagram پروفائل بند کرنا پیندا اے: Nox نواں کھولدا اے تے اپنا کم فیر توں وکھاؤنا شروع کردا اے۔","story.m.12.h":"دسمبر 2026 · آرکائیو تے کرسمس","story.m.12.p":"سائٹ دا ریڈیو آؤندا اے، نویں پورٹ فولیو، چٹے سنگ مرمر تے سونے دیاں بنائیاں مورتاں دا اک مجموعہ، تے NaeRy تے Lucifera دیاں نویاں مہماں۔ 21 دسمبر نوں Lucifera «The Unholy Chronicles» نال نواں جنم لیندی اے، اک نویں ڈارک فینٹسی پچھان۔ کرسمس اُتے خاص شمارہ «A Morningstar Christmas – The Little Star’s Wish» آؤندا اے، کرداراں تے رل کے کم کرن والیاں لئی پوسٹ کارڈاں نال۔ تے کہانی جاری اے۔","story.worksH":"ایس مہینے دیاں تخلیقاں","story.k.all":"سارے","story.k.c":"کامکس","story.k.a":"آرٹ بک","story.k.m":"موسیقی","story.k.s":"پراجیکٹ","story.k.e":"پڑاء","story.by":"{d} توں پہلاں","story.worksNone":"ایس مہینے ایس قسم دی کوئی تخلیق نئیں۔","story.more":"ساریاں وکھاؤ ({n})","story.less":"گھٹ وکھاؤ","story.libH":"لائبریری وچ پڑھو","story.libNone":"ایس مہینے دا لائبریری وچ ہالے پڑھن لئی کجھ نئیں۔","story.libAll":"ساری لائبریری","story.datesNote":"تخلیقاں دیاں تاریخاں اوہناں دے بنن دیاں نیں؛ لائبریری وچ چھپن دی تاریخ دسدی اے۔","story.listen":"سنو","story.stop":"روکو","story.ev.seal":"LUX COMICS تے MEDUSA COMICS دی سانجھی مہر دا جنم","story.ev.abdic":"Lucifera تخت چھڈدی اے تے Medusa Club چلاؤندی اے","story.ev.lilith":"Lilith آؤندی اے","story.ev.nox":"Nox Morningstar دا جنم، «The Fourfold One»","story.ev.site":"ایس سائٹ دی اساری شروع ہوندی اے","story.ev.manuals":"سائٹ دیاں پہلیاں دو رہنما کتاباں","story.ev.creators":"تخلیق کاراں دے پروفائل شروع ہوندے نیں","story.ev.archive":"ڈیجیٹل آرکائیو دا تعارف","story.ev.titles":"Royal House دیاں پہلیاں تاج پوشیاں","story.ev.youtube":"موسیقی دا چینل بن جاندا اے «Nox Morningstar»","story.ev.insta":"Instagram پروفائل فیر توں شروع","story.ev.radio":"سائٹ دا ریڈیو آؤندا اے","story.ev.unholy":"Lucifera دا نواں جنم: «The Unholy Chronicles»","story.soulsH":"چار روحاں","story.soulsHint":"کسے روح نوں جانن لئی اوہنوں دباؤ۔","story.soul.nox.r":"چار روحاں، اک چہرہ","story.soul.nox.p":"اک کائناتی ہستی جیہڑی Lucifer، Lucifera، Lilith تے Lucio نوں مٹائے بغیر اپنے اندر رکھدی اے: اوہناں دیاں طاقتاں، ذمہ داریاں تے سبھا سانبھ کے رکھدی اے۔ اوہ 18 اگست 2026 نوں جمیا۔ اوہدے نشان نیں جہنم دی لال اکھ، تارتارس دا زمردی ہرا رنگ، چن تے رات۔","story.soul.lucifer.r":"بادشاہ","story.soul.lucifer.p":"جہنم دا بادشاہ، ادھا فرشتہ تے ادھا شیطان۔ لاس اینجلس دے LUX دا مالک تے Royal House دا راجا۔ اوہ عینک تے LX والا ہار پاؤندا اے؛ جہنمی روپ وچ اوہدے گوڑھے لال سنگ نکل آؤندے نیں۔","story.soul.lucifera.r":"Medusa دی مالکن","story.soul.lucifera.p":"Lucifer دی وڈی جڑواں بھین، جیہڑی کدے جہنم دی حکمران سی۔ 7 جولائی توں اوہ تخت چھڈ چکی اے تے لندن دا Medusa Club چلاؤندی اے۔ اوہدے وال تانبے رنگے نیں، لہو ورگی لال چمک نال۔","story.soul.lilith.r":"بدلے دی دیوی","story.soul.lilith.p":"بدلے دی دیوی تے Lucifer دی پرانی ساتھی۔ اپنیاں سب توں تکھیاں کہانیاں اوہ Veyra Evernight نال جیوندی اے۔ Royal House وچ اوہ کارینیانو دی کاؤنٹس اے۔","story.soul.lucio.r":"تارتارس دا دیوتا","story.soul.lucio.p":"تارتارس دا دیوتا، زمرد دیاں طاقتاں والا۔ اوہ Samantha نال رل کے ایڈنبرا دے Emerald Castle اُتے راج کردا اے۔ اوہدی دیوی طاقت بے حساب اے، تے کدے کدے اوہدے وس توں باہر ہو جاندی اے۔","story.realmVisit":"بادشاہی ویکھو","story.pplH":"کردار","story.pplHint":"کسے ناں نوں دباؤ تے جانو اوہ کون اے۔","story.pplNote":"کئی کردار دوجے تخلیق کاراں نال رل کے کیتے کم توں جمے نیں۔","story.ppl.betsy":"رانی، Lucifer دی جیون ساتھی۔","story.ppl.naery":"اک ایلف، سارڈینیا دی شہزادی تے مگروں وینکوور دی ڈچز۔ Lucifer لئی اوہ بھین ورگی اے۔","story.ppl.nagi":"NaeRy دا ساتھی، کاوور دا کاؤنٹ۔","story.ppl.elrey":"NaeRy دا بھرا، کالیاری دا ڈیوک تے مگروں وینکوور دا۔","story.ppl.samantha":"Lucio دی ساتھن: زمرد دی رانی تے ایڈنبرا دی شہزادی۔","story.ppl.romy":"سسیکس دی کاؤنٹس، پریاں دیاں کہانیاں نوں خراج دین والیاں کئی تخلیقاں دی ہیروئن۔","story.ppl.veyra":"جنگ دی دیوی، Lilith دی مہماں دی ساتھن۔","story.ppl.julinha":"سورج دی وڈی فرشتہ: Lucio نوں تارتارس توں چھٹکارا پاؤن وچ مدد کردی اے۔","story.ppl.jack":"ہیل دا ڈیوک تے Lucifer دا یار۔","story.ppl.luan":"برطانوی امیرزادی، کیمبرج وچ پڑھدی اے۔","story.ppl.xenia":"آکسفورڈ دی ڈچز۔","story.ppl.alessio":"Lucifer دا یار، ہاسے والیاں کہانیاں دا ہیرو۔","story.ppl.syrvrl":"ڈائریاں تے پورٹ فولیو دے اک سلسلے دا مرکزی کردار۔","story.worldH":"تھاواں","story.w.lux.h":"LUX Club · لاس اینجلس","story.w.lux.p":"Lucifer دا گھر: کلب، نجی اپارٹمنٹ، 17ویں منزل دی چھت تے 20ویں منزل دا تلاء۔","story.w.medusa.h":"Medusa Club · لندن","story.w.medusa.p":"Lucifera دا کلب: بار، کیسینو، جم، ہوٹل، سویٹاں تے سپا، کئی منزلاں اُتے۔","story.w.palace.h":"Morningstar Royal Palace · لندن","story.w.palace.p":"ایتھے Royal House دیاں رسماں تے تاج پوشیاں ہوندیاں نیں۔","story.w.emerald.h":"Emerald Castle · ایڈنبرا","story.w.emerald.p":"Lucio دا قلعہ، جیہدی راکھی شہر دوالے زمرد دی اک کندھ کردی اے۔","story.w.paris.h":"Grand Hotel LUX · پیرس","story.w.paris.p":"سرکاری دوریاں تے پیرس دیاں کہانیاں دا ہوٹل۔","story.w.more":"تے فیر کالیاری، وینکوور، بالمورل، راپالو، ویاریجو، نیویارک، سارڈینیا دے جنگل تے پہاڑ، تے دھرتی 567، جیہڑی اسی دے دہاکے وچ رک گئی اے۔","story.methodH":"کامک کیویں بندا اے","story.methodHint":"خیال توں PDF تیکر، دس قدم۔ کسے نمبر نوں دباؤ۔","story.step.1":"خیال: کہانی تے اوہ تھاں جتھے اوہ ہوندی اے۔","story.step.2":"کردار تے اوہناں دے حوالے دے نمونے۔","story.step.3":"صفحے۔","story.step.4":"درستیاں: چہرے، کپڑے، نکیاں گلاں تے لڑی۔","story.step.5":"اگلا تے پچھلا کور۔","story.step.6":"خاکے، مشقاں تے آرٹ بک۔","story.step.7":"خلاصہ، انتساب، ناں تے دستخط۔","story.step.8":"PDF، صفحہ صفحہ، نمبراں نال۔","story.step.9":"سائٹ، Instagram تے Patreon لئی تعارف۔","story.step.10":"لوڑ ہووے تے موسیقی وی۔","story.methodNote":"سب توں ودھ ورتیا جان والا ناپ کامکس لئی A4، فائلاں لئی A3 تے کور تے لوگو لئی چورس اے۔ Nox تصویراں، لکھتاں تے موسیقی لئی مصنوعی ذہانت دے اوزار وی ورتدا اے، پر کہانیاں، کردار، رشتے تے انداز اوہ آپ طے کردا اے، تے ہر صفحے نوں اودوں تیکر ٹھیک کردا اے جدوں تیکر اوہ صحیح نہ ہو جاوے۔","story.effortH":"محنت","story.effortLead":"ہر کامک دے پچھے اجیہا کم اے جیہڑا نظر نئیں آؤندا۔","story.n.months":"مہینیاں دا کم ایس کہانی وچ","story.n.works":"تخلیقاں تے پڑاء ایس صفحے اُتے","story.n.comics":"کامکس لائبریری وچ پڑھن لئی","story.n.souls":"روحاں، اکو چہرے وچ","story.n.langs":"بولیاں وچ سائٹ","story.n.steps":"قدم، ہر کامک لئی","story.f.work.h":"دن نوں کم، رات نوں جگ","story.f.work.p":"Nox مزدور وجوں کم کردا اے۔ کم دے نال نال اوہ کہانیاں لکھدا، تصویراں تے کور بناؤندا، PDF سجاؤندا، موسیقی رچدا تے سوشل میڈیا سنبھالدا اے، مہینے مگروں مہینہ، اکثر اکو دن وچ بہت سارے کماں نال۔","story.f.details.h":"ہر نکی گل، جدوں تیکر ٹھیک نہ ہووے","story.f.details.p":"وکھرا چہرہ، غلط سنگ، غلط اعزاز، ٹیڈھی لکھت: جدوں کوئی شے اصل ورگی نہ ہووے، صفحہ فیر بندا اے۔ کرداراں نوں اپنے ورگا ای رہنا اے، تے جگ نوں جڑیا رہنا اے۔","story.f.restart.h":"فیر توں شروعات","story.f.restart.p":"28 نومبر نوں تکنیکی مسئلیاں نال خراب ہویا پرانا Instagram پروفائل بند کرنا پیندا اے۔ Nox نواں کھولدا اے تے اپنا کم فیر توں، اک اک کر کے وکھاؤنا شروع کردا اے۔","story.f.tools.h":"جدوں اوزار بدل جاندے نیں","story.f.tools.p":"کدے کدے اک اپڈیٹ اوزار بدل دیندی اے تے پہلاں وانگ درستی نئیں ہو سکدی۔ جیہڑا ہر صفحہ فیر بناؤندا اے، اوہدے لئی ایہہ سچی رکاوٹ اے، پر ہر وار Nox کوئی ہور راہ لبھ لیندا اے۔","story.f.support.h":"اپنے زور اُتے","story.f.support.p":"خاص ایڈیشن، Patreon تے دان اوہ طریقہ نیں جیہدے نال ایہہ پراجیکٹ اپنے پیراں اُتے کھلون دی کوشش کردا اے۔ پڑھن والے ایہنوں اگے ٹورن وچ مدد کر سکدے نیں۔","story.endH":"ہمت دی اک کہانی","story.endP":"ایہہ صرف تصویراں بناؤن والے کسے بندے دی کہانی نئیں۔ ایہہ اک اجیہے انسان دی کہانی اے جیہنے اپنے کم دے نال نال کہانیاں، تصویراں، موسیقی تے کتاباں نال اک جگ اساریا اے۔ اوہنے تکنیکی مسئلیاں، بدلدے پلیٹ فارماں، گواچے پروفائل تے انگنت درستیاں دا ساہمنا کیتا، تے ہر وار فیر توں شروع کیتا۔ تے کہانی جاری اے۔","story.cta.read":"کامکس پڑھو","story.cta.quiz":"تسیں کیہڑا کردار او؟","story.cta.support":"پراجیکٹ دا ساتھ دیو","ig.hl.story":"کہانی"});
+// v325: in viaggio (le radio della città, le fumetterie vicine, «Nox si trova a …»)
+Object.assign(STR.it, {"trip.eyebrow":"In viaggio","trip.title":"Sei a {city}","trip.titleAbroad":"Sei all’estero","trip.sub":"Ti propongo le radio di qui e i negozi di fumetti, manga e anime della zona.","trip.radioBtn":"Radio di {city}","trip.radioBtnNoCity":"Radio di qui","trip.shopsBtn":"Fumetterie vicine","trip.exactBtn":"Posizione esatta","trip.exactWhy":"La posizione resta su questo dispositivo: ai servizi delle mappe arriva solo la zona (circa 1 km).","trip.locating":"Cerco dove sei…","trip.locDenied":"Posizione non permessa: uso la città del fuso orario.","trip.locFail":"Non trovo la posizione: uso la città del fuso orario.","trip.notTraveling":"Non sono in viaggio","trip.notTravelingDone":"Va bene: da ora questo è il tuo paese di casa.","trip.hide":"Nascondi","trip.radioHead":"Radio di {city}","trip.radioSub":"In primo piano perché sei qui: le più ascoltate della zona.","trip.radioSubVisit":"Le più ascoltate della zona.","trip.radioLoading":"Cerco le radio di {city}…","trip.radioNone":"Non ho trovato radio di {city}: qui sotto ci sono quelle di tutto il paese.","trip.radioErr":"Non riesco a caricare le radio di {city}.","trip.radioAll":"Mostra tutte ({n})","trip.radioLess":"Mostra meno","trip.shopsTitle":"Fumetti, manga e anime vicino a {city}","trip.shopsTitleHere":"Fumetti, manga e anime vicino a te","trip.shopsAround":"Intorno a: {place}","trip.shopsAroundHere":"Intorno alla tua posizione","trip.shopsLoading":"Cerco i negozi sulla mappa…","trip.shopsCount":"Negozi trovati: {n}","trip.shopsNone":"Qui vicino non ho trovato negozi di fumetti, manga o anime segnati sulla mappa.","trip.shopsWider":"Cerca più lontano ({km} km)","trip.shopsErr":"Non riesco a collegarmi alla mappa dei negozi.","trip.shopsNoPlace":"Dimmi dove cercare: usa la posizione esatta o scrivi una città.","trip.retry":"Riprova","trip.searchPh":"Cerca in un’altra città","trip.searchBtn":"Cerca","trip.searchNone":"Non trovo «{q}».","trip.kind.comics":"Fumetti","trip.kind.manga":"Manga","trip.kind.anime":"Anime","trip.kind.games":"Giochi e collezionismo","trip.openNow":"Aperto ora","trip.openUntil":"Aperto ora · chiude alle {t}","trip.closedNow":"Chiuso ora","trip.opensAt":"Chiuso ora · apre alle {t}","trip.closedWord":"chiuso","trip.holidays":"festivi","trip.directions":"Indicazioni","trip.website":"Sito","trip.call":"Chiama","trip.osm":"I negozi vengono da OpenStreetMap, la mappa libera che chiunque può migliorare: se ne manca uno, si può aggiungere lì.","trip.menu":"Fumetterie vicine","trip.notifyHead":"Avvisa chi segue il sito","trip.notifyCity":"Città","trip.notifyNote":"Parte solo la città, mai la posizione precisa: arriva nella campanella, sul telefono di chi ha attivato le notifiche e in Home.","trip.notifyBtn":"Avvisa","trip.notifySending":"Mando l’avviso…","trip.notifySent":"Avviso mandato. Persone avvisate: {n}.","trip.notifyAlready":"L’avviso per {city} è già partito.","trip.notifySoon":"Hai mandato un avviso da poco: riprova tra un paio d’ore.","trip.notifyNoSql":"Per mandare l’avviso serve il file SQL della v325 su Supabase.","trip.notifyErr":"Avviso non mandato. Riprova.","trip.notifyEnd":"Togli l’avviso","trip.notifyEnded":"Avviso tolto dalla Home.","trip.bannerTitle":"Nox si trova a {city}","trip.bannerSince":"dal {date}","trip.bannerRadio":"Ascolta le radio di {city}","trip.notif":"si trova a {city}"});
+Object.assign(STR.en, {"trip.eyebrow":"Travelling","trip.title":"You’re in {city}","trip.titleAbroad":"You’re abroad","trip.sub":"Here are the local radio stations and the comic, manga and anime shops nearby.","trip.radioBtn":"{city} radio","trip.radioBtnNoCity":"Local radio","trip.shopsBtn":"Comic shops nearby","trip.exactBtn":"Exact location","trip.exactWhy":"Your location stays on this device: map services only get the area (about 1 km).","trip.locating":"Finding where you are…","trip.locDenied":"Location not allowed: using the city of your time zone.","trip.locFail":"Can’t find your location: using the city of your time zone.","trip.notTraveling":"I’m not travelling","trip.notTravelingDone":"Got it: from now on this is your home country.","trip.hide":"Hide","trip.radioHead":"{city} radio","trip.radioSub":"Up front because you’re here: the most listened-to stations in the area.","trip.radioSubVisit":"The most listened-to stations in the area.","trip.radioLoading":"Looking for {city} radio stations…","trip.radioNone":"No stations found for {city}: below are the ones from the whole country.","trip.radioErr":"Can’t load the {city} radio stations.","trip.radioAll":"Show all ({n})","trip.radioLess":"Show less","trip.shopsTitle":"Comics, manga and anime near {city}","trip.shopsTitleHere":"Comics, manga and anime near you","trip.shopsAround":"Around: {place}","trip.shopsAroundHere":"Around your location","trip.shopsLoading":"Looking for shops on the map…","trip.shopsCount":"Shops found: {n}","trip.shopsNone":"No comic, manga or anime shops are marked on the map near here.","trip.shopsWider":"Search further ({km} km)","trip.shopsErr":"Can’t reach the shop map.","trip.shopsNoPlace":"Tell me where to look: use your exact location or type a city.","trip.retry":"Try again","trip.searchPh":"Search in another city","trip.searchBtn":"Search","trip.searchNone":"Can’t find “{q}”.","trip.kind.comics":"Comics","trip.kind.manga":"Manga","trip.kind.anime":"Anime","trip.kind.games":"Games & collectibles","trip.openNow":"Open now","trip.openUntil":"Open now · closes at {t}","trip.closedNow":"Closed now","trip.opensAt":"Closed now · opens at {t}","trip.closedWord":"closed","trip.holidays":"holidays","trip.directions":"Directions","trip.website":"Website","trip.call":"Call","trip.osm":"Shops come from OpenStreetMap, the free map anyone can improve: if one is missing, it can be added there.","trip.menu":"Comic shops nearby","trip.notifyHead":"Tell the people who follow the site","trip.notifyCity":"City","trip.notifyNote":"Only the city is sent, never the exact location: it shows in the bell, on the phones of people with notifications on, and on the Home page.","trip.notifyBtn":"Send notice","trip.notifySending":"Sending the notice…","trip.notifySent":"Notice sent. People notified: {n}.","trip.notifyAlready":"The notice for {city} has already gone out.","trip.notifySoon":"You sent a notice a short while ago: try again in a couple of hours.","trip.notifyNoSql":"To send the notice, the v325 SQL file must be installed on Supabase.","trip.notifyErr":"Notice not sent. Try again.","trip.notifyEnd":"Remove the notice","trip.notifyEnded":"Notice removed from the Home page.","trip.bannerTitle":"Nox is in {city}","trip.bannerSince":"since {date}","trip.bannerRadio":"Listen to {city} radio","trip.notif":"is in {city}"});
+Object.assign(STR.es, {"trip.eyebrow":"De viaje","trip.title":"Estás en {city}","trip.titleAbroad":"Estás en el extranjero","trip.sub":"Te propongo las radios de aquí y las tiendas de cómics, manga y anime de la zona.","trip.radioBtn":"Radios de {city}","trip.radioBtnNoCity":"Radios de aquí","trip.shopsBtn":"Tiendas de cómics cerca","trip.exactBtn":"Ubicación exacta","trip.exactWhy":"Tu ubicación se queda en este dispositivo: a los servicios de mapas solo llega la zona (aprox. 1 km).","trip.locating":"Buscando dónde estás…","trip.locDenied":"Ubicación no permitida: uso la ciudad de tu zona horaria.","trip.locFail":"No encuentro tu ubicación: uso la ciudad de tu zona horaria.","trip.notTraveling":"No estoy de viaje","trip.notTravelingDone":"De acuerdo: desde ahora este es tu país.","trip.hide":"Ocultar","trip.radioHead":"Radios de {city}","trip.radioSub":"Destacadas porque estás aquí: las más escuchadas de la zona.","trip.radioSubVisit":"Las más escuchadas de la zona.","trip.radioLoading":"Buscando las radios de {city}…","trip.radioNone":"No encontré radios de {city}: abajo están las de todo el país.","trip.radioErr":"No puedo cargar las radios de {city}.","trip.radioAll":"Ver todas ({n})","trip.radioLess":"Ver menos","trip.shopsTitle":"Cómics, manga y anime cerca de {city}","trip.shopsTitleHere":"Cómics, manga y anime cerca de ti","trip.shopsAround":"Alrededor de: {place}","trip.shopsAroundHere":"Alrededor de tu ubicación","trip.shopsLoading":"Buscando tiendas en el mapa…","trip.shopsCount":"Tiendas encontradas: {n}","trip.shopsNone":"Cerca de aquí no hay tiendas de cómics, manga o anime marcadas en el mapa.","trip.shopsWider":"Buscar más lejos ({km} km)","trip.shopsErr":"No puedo conectarme al mapa de tiendas.","trip.shopsNoPlace":"Dime dónde buscar: usa tu ubicación exacta o escribe una ciudad.","trip.retry":"Reintentar","trip.searchPh":"Buscar en otra ciudad","trip.searchBtn":"Buscar","trip.searchNone":"No encuentro «{q}».","trip.kind.comics":"Cómics","trip.kind.manga":"Manga","trip.kind.anime":"Anime","trip.kind.games":"Juegos y coleccionismo","trip.openNow":"Abierto ahora","trip.openUntil":"Abierto ahora · cierra a las {t}","trip.closedNow":"Cerrado ahora","trip.opensAt":"Cerrado ahora · abre a las {t}","trip.closedWord":"cerrado","trip.holidays":"festivos","trip.directions":"Cómo llegar","trip.website":"Web","trip.call":"Llamar","trip.osm":"Las tiendas vienen de OpenStreetMap, el mapa libre que cualquiera puede mejorar: si falta alguna, se puede añadir allí.","trip.menu":"Tiendas de cómics cerca","trip.notifyHead":"Avisa a quienes siguen el sitio","trip.notifyCity":"Ciudad","trip.notifyNote":"Solo se envía la ciudad, nunca la ubicación exacta: aparece en la campanita, en el móvil de quien tiene las notificaciones activadas y en la portada.","trip.notifyBtn":"Avisar","trip.notifySending":"Enviando el aviso…","trip.notifySent":"Aviso enviado. Personas avisadas: {n}.","trip.notifyAlready":"El aviso de {city} ya se envió.","trip.notifySoon":"Enviaste un aviso hace poco: inténtalo de nuevo en un par de horas.","trip.notifyNoSql":"Para enviar el aviso hace falta el archivo SQL de la v325 en Supabase.","trip.notifyErr":"Aviso no enviado. Inténtalo de nuevo.","trip.notifyEnd":"Quitar el aviso","trip.notifyEnded":"Aviso quitado de la portada.","trip.bannerTitle":"Nox está en {city}","trip.bannerSince":"desde el {date}","trip.bannerRadio":"Escucha las radios de {city}","trip.notif":"está en {city}"});
+Object.assign(STR.fr, {"trip.eyebrow":"En voyage","trip.title":"Vous êtes à {city}","trip.titleAbroad":"Vous êtes à l’étranger","trip.sub":"Voici les radios d’ici et les boutiques de BD, manga et anime du coin.","trip.radioBtn":"Radios de {city}","trip.radioBtnNoCity":"Radios d’ici","trip.shopsBtn":"Boutiques de BD à proximité","trip.exactBtn":"Position exacte","trip.exactWhy":"Votre position reste sur cet appareil : les services de cartes ne reçoivent que la zone (environ 1 km).","trip.locating":"Je cherche où vous êtes…","trip.locDenied":"Position non autorisée : j’utilise la ville de votre fuseau horaire.","trip.locFail":"Position introuvable : j’utilise la ville de votre fuseau horaire.","trip.notTraveling":"Je ne suis pas en voyage","trip.notTravelingDone":"D’accord : désormais, c’est votre pays.","trip.hide":"Masquer","trip.radioHead":"Radios de {city}","trip.radioSub":"En tête parce que vous êtes ici : les plus écoutées du coin.","trip.radioSubVisit":"Les plus écoutées du coin.","trip.radioLoading":"Je cherche les radios de {city}…","trip.radioNone":"Aucune radio trouvée pour {city} : ci-dessous, celles de tout le pays.","trip.radioErr":"Impossible de charger les radios de {city}.","trip.radioAll":"Tout afficher ({n})","trip.radioLess":"Afficher moins","trip.shopsTitle":"BD, manga et anime près de {city}","trip.shopsTitleHere":"BD, manga et anime près de vous","trip.shopsAround":"Autour de : {place}","trip.shopsAroundHere":"Autour de votre position","trip.shopsLoading":"Je cherche les boutiques sur la carte…","trip.shopsCount":"Boutiques trouvées : {n}","trip.shopsNone":"Aucune boutique de BD, manga ou anime n’est indiquée sur la carte près d’ici.","trip.shopsWider":"Chercher plus loin ({km} km)","trip.shopsErr":"Impossible de joindre la carte des boutiques.","trip.shopsNoPlace":"Dites-moi où chercher : utilisez votre position exacte ou tapez une ville.","trip.retry":"Réessayer","trip.searchPh":"Chercher dans une autre ville","trip.searchBtn":"Chercher","trip.searchNone":"Introuvable : « {q} ».","trip.kind.comics":"BD et comics","trip.kind.manga":"Manga","trip.kind.anime":"Anime","trip.kind.games":"Jeux et objets de collection","trip.openNow":"Ouvert","trip.openUntil":"Ouvert · ferme à {t}","trip.closedNow":"Fermé","trip.opensAt":"Fermé · ouvre à {t}","trip.closedWord":"fermé","trip.holidays":"jours fériés","trip.directions":"Itinéraire","trip.website":"Site","trip.call":"Appeler","trip.osm":"Les boutiques viennent d’OpenStreetMap, la carte libre que chacun peut améliorer : s’il en manque une, on peut l’y ajouter.","trip.menu":"Boutiques de BD à proximité","trip.notifyHead":"Prévenir les personnes qui suivent le site","trip.notifyCity":"Ville","trip.notifyNote":"Seule la ville est envoyée, jamais la position exacte : elle apparaît dans la cloche, sur le téléphone des personnes qui ont activé les notifications et sur l’accueil.","trip.notifyBtn":"Prévenir","trip.notifySending":"Envoi de l’avis…","trip.notifySent":"Avis envoyé. Personnes prévenues : {n}.","trip.notifyAlready":"L’avis pour {city} est déjà parti.","trip.notifySoon":"Vous avez envoyé un avis il y a peu : réessayez dans deux heures environ.","trip.notifyNoSql":"Pour envoyer l’avis, le fichier SQL de la v325 doit être installé sur Supabase.","trip.notifyErr":"Avis non envoyé. Réessayez.","trip.notifyEnd":"Retirer l’avis","trip.notifyEnded":"Avis retiré de l’accueil.","trip.bannerTitle":"Nox est à {city}","trip.bannerSince":"depuis le {date}","trip.bannerRadio":"Écouter les radios de {city}","trip.notif":"est à {city}"});
+Object.assign(STR.de, {"trip.eyebrow":"Unterwegs","trip.title":"Du bist in {city}","trip.titleAbroad":"Du bist im Ausland","trip.sub":"Hier sind die Sender von hier und die Comic-, Manga- und Anime-Läden in der Nähe.","trip.radioBtn":"Radio aus {city}","trip.radioBtnNoCity":"Radio von hier","trip.shopsBtn":"Comicläden in der Nähe","trip.exactBtn":"Genauer Standort","trip.exactWhy":"Dein Standort bleibt auf diesem Gerät: Kartendienste bekommen nur die Gegend (etwa 1 km).","trip.locating":"Ich suche, wo du bist…","trip.locDenied":"Standort nicht erlaubt: Ich nehme die Stadt deiner Zeitzone.","trip.locFail":"Standort nicht gefunden: Ich nehme die Stadt deiner Zeitzone.","trip.notTraveling":"Ich bin nicht unterwegs","trip.notTravelingDone":"Alles klar: Ab jetzt ist das dein Heimatland.","trip.hide":"Ausblenden","trip.radioHead":"Radio aus {city}","trip.radioSub":"Ganz oben, weil du hier bist: die meistgehörten Sender der Gegend.","trip.radioSubVisit":"Die meistgehörten Sender der Gegend.","trip.radioLoading":"Ich suche Sender aus {city}…","trip.radioNone":"Keine Sender aus {city} gefunden: Unten sind die aus dem ganzen Land.","trip.radioErr":"Die Sender aus {city} lassen sich nicht laden.","trip.radioAll":"Alle zeigen ({n})","trip.radioLess":"Weniger zeigen","trip.shopsTitle":"Comics, Manga und Anime in der Nähe von {city}","trip.shopsTitleHere":"Comics, Manga und Anime in deiner Nähe","trip.shopsAround":"Rund um: {place}","trip.shopsAroundHere":"Rund um deinen Standort","trip.shopsLoading":"Ich suche Läden auf der Karte…","trip.shopsCount":"Gefundene Läden: {n}","trip.shopsNone":"In der Nähe sind keine Comic-, Manga- oder Anime-Läden auf der Karte eingetragen.","trip.shopsWider":"Weiter weg suchen ({km} km)","trip.shopsErr":"Die Ladenkarte ist nicht erreichbar.","trip.shopsNoPlace":"Sag mir, wo ich suchen soll: Nutze deinen genauen Standort oder gib eine Stadt ein.","trip.retry":"Erneut versuchen","trip.searchPh":"In einer anderen Stadt suchen","trip.searchBtn":"Suchen","trip.searchNone":"„{q}“ nicht gefunden.","trip.kind.comics":"Comics","trip.kind.manga":"Manga","trip.kind.anime":"Anime","trip.kind.games":"Spiele & Sammlerstücke","trip.openNow":"Jetzt geöffnet","trip.openUntil":"Jetzt geöffnet · schließt um {t}","trip.closedNow":"Jetzt geschlossen","trip.opensAt":"Jetzt geschlossen · öffnet um {t}","trip.closedWord":"geschlossen","trip.holidays":"Feiertage","trip.directions":"Route","trip.website":"Website","trip.call":"Anrufen","trip.osm":"Die Läden stammen aus OpenStreetMap, der freien Karte, die alle verbessern können: Fehlt einer, kann man ihn dort eintragen.","trip.menu":"Comicläden in der Nähe","trip.notifyHead":"Allen Bescheid geben, die der Seite folgen","trip.notifyCity":"Stadt","trip.notifyNote":"Gesendet wird nur die Stadt, nie der genaue Standort: Sie erscheint in der Glocke, auf dem Handy aller mit aktivierten Benachrichtigungen und auf der Startseite.","trip.notifyBtn":"Benachrichtigen","trip.notifySending":"Benachrichtigung wird gesendet…","trip.notifySent":"Benachrichtigung gesendet. Benachrichtigte Personen: {n}.","trip.notifyAlready":"Die Benachrichtigung für {city} ist schon raus.","trip.notifySoon":"Du hast gerade erst eine Benachrichtigung gesendet: Versuch es in ein paar Stunden wieder.","trip.notifyNoSql":"Für die Benachrichtigung muss die SQL-Datei der v325 in Supabase installiert sein.","trip.notifyErr":"Benachrichtigung nicht gesendet. Erneut versuchen.","trip.notifyEnd":"Benachrichtigung entfernen","trip.notifyEnded":"Von der Startseite entfernt.","trip.bannerTitle":"Nox ist in {city}","trip.bannerSince":"seit {date}","trip.bannerRadio":"Radio aus {city} hören","trip.notif":"ist in {city}"});
+Object.assign(STR.pt, {"trip.eyebrow":"Em viagem","trip.title":"Você está em {city}","trip.titleAbroad":"Você está no exterior","trip.sub":"Aqui estão as rádios daqui e as lojas de quadrinhos, mangá e anime da região.","trip.radioBtn":"Rádios de {city}","trip.radioBtnNoCity":"Rádios daqui","trip.shopsBtn":"Lojas de quadrinhos perto","trip.exactBtn":"Localização exata","trip.exactWhy":"Sua localização fica neste aparelho: os serviços de mapa recebem só a região (cerca de 1 km).","trip.locating":"Procurando onde você está…","trip.locDenied":"Localização não permitida: uso a cidade do seu fuso horário.","trip.locFail":"Não encontro sua localização: uso a cidade do seu fuso horário.","trip.notTraveling":"Não estou viajando","trip.notTravelingDone":"Certo: a partir de agora este é o seu país.","trip.hide":"Ocultar","trip.radioHead":"Rádios de {city}","trip.radioSub":"Em destaque porque você está aqui: as mais ouvidas da região.","trip.radioSubVisit":"As mais ouvidas da região.","trip.radioLoading":"Procurando as rádios de {city}…","trip.radioNone":"Não encontrei rádios de {city}: abaixo estão as do país todo.","trip.radioErr":"Não consigo carregar as rádios de {city}.","trip.radioAll":"Mostrar todas ({n})","trip.radioLess":"Mostrar menos","trip.shopsTitle":"Quadrinhos, mangá e anime perto de {city}","trip.shopsTitleHere":"Quadrinhos, mangá e anime perto de você","trip.shopsAround":"Ao redor de: {place}","trip.shopsAroundHere":"Ao redor da sua localização","trip.shopsLoading":"Procurando lojas no mapa…","trip.shopsCount":"Lojas encontradas: {n}","trip.shopsNone":"Aqui perto não há lojas de quadrinhos, mangá ou anime marcadas no mapa.","trip.shopsWider":"Procurar mais longe ({km} km)","trip.shopsErr":"Não consigo me conectar ao mapa de lojas.","trip.shopsNoPlace":"Diga onde procurar: use sua localização exata ou digite uma cidade.","trip.retry":"Tentar de novo","trip.searchPh":"Procurar em outra cidade","trip.searchBtn":"Procurar","trip.searchNone":"Não encontro “{q}”.","trip.kind.comics":"Quadrinhos","trip.kind.manga":"Mangá","trip.kind.anime":"Anime","trip.kind.games":"Jogos e colecionáveis","trip.openNow":"Aberto agora","trip.openUntil":"Aberto agora · fecha às {t}","trip.closedNow":"Fechado agora","trip.opensAt":"Fechado agora · abre às {t}","trip.closedWord":"fechado","trip.holidays":"feriados","trip.directions":"Como chegar","trip.website":"Site","trip.call":"Ligar","trip.osm":"As lojas vêm do OpenStreetMap, o mapa livre que qualquer pessoa pode melhorar: se faltar alguma, dá para adicioná-la lá.","trip.menu":"Lojas de quadrinhos perto","trip.notifyHead":"Avisar quem segue o site","trip.notifyCity":"Cidade","trip.notifyNote":"Só a cidade é enviada, nunca a localização exata: aparece no sino, no celular de quem ativou as notificações e na página inicial.","trip.notifyBtn":"Avisar","trip.notifySending":"Enviando o aviso…","trip.notifySent":"Aviso enviado. Pessoas avisadas: {n}.","trip.notifyAlready":"O aviso de {city} já foi enviado.","trip.notifySoon":"Você enviou um aviso há pouco: tente de novo daqui a umas duas horas.","trip.notifyNoSql":"Para enviar o aviso, o arquivo SQL da v325 precisa estar no Supabase.","trip.notifyErr":"Aviso não enviado. Tente de novo.","trip.notifyEnd":"Tirar o aviso","trip.notifyEnded":"Aviso retirado da página inicial.","trip.bannerTitle":"Nox está em {city}","trip.bannerSince":"desde {date}","trip.bannerRadio":"Ouça as rádios de {city}","trip.notif":"está em {city}"});
+Object.assign(STR.ro, {"trip.eyebrow":"În călătorie","trip.title":"Ești în {city}","trip.titleAbroad":"Ești în străinătate","trip.sub":"Îți propun radiourile de aici și magazinele de benzi desenate, manga și anime din zonă.","trip.radioBtn":"Radiouri din {city}","trip.radioBtnNoCity":"Radiouri de aici","trip.shopsBtn":"Magazine de benzi desenate în apropiere","trip.exactBtn":"Locația exactă","trip.exactWhy":"Locația rămâne pe acest dispozitiv: serviciile de hărți primesc doar zona (cam 1 km).","trip.locating":"Caut unde ești…","trip.locDenied":"Locația nu e permisă: folosesc orașul fusului tău orar.","trip.locFail":"Nu găsesc locația: folosesc orașul fusului tău orar.","trip.notTraveling":"Nu sunt în călătorie","trip.notTravelingDone":"Bine: de acum aceasta e țara ta.","trip.hide":"Ascunde","trip.radioHead":"Radiouri din {city}","trip.radioSub":"În față pentru că ești aici: cele mai ascultate din zonă.","trip.radioSubVisit":"Cele mai ascultate din zonă.","trip.radioLoading":"Caut radiourile din {city}…","trip.radioNone":"N-am găsit radiouri din {city}: mai jos sunt cele din toată țara.","trip.radioErr":"Nu pot încărca radiourile din {city}.","trip.radioAll":"Arată toate ({n})","trip.radioLess":"Arată mai puține","trip.shopsTitle":"Benzi desenate, manga și anime lângă {city}","trip.shopsTitleHere":"Benzi desenate, manga și anime lângă tine","trip.shopsAround":"Zona: {place}","trip.shopsAroundHere":"În jurul locației tale","trip.shopsLoading":"Caut magazinele pe hartă…","trip.shopsCount":"Magazine găsite: {n}","trip.shopsNone":"Aproape de aici nu sunt magazine de benzi desenate, manga sau anime marcate pe hartă.","trip.shopsWider":"Caută mai departe ({km} km)","trip.shopsErr":"Nu mă pot conecta la harta magazinelor.","trip.shopsNoPlace":"Spune-mi unde să caut: folosește locația exactă sau scrie un oraș.","trip.retry":"Încearcă din nou","trip.searchPh":"Caută în alt oraș","trip.searchBtn":"Caută","trip.searchNone":"Nu găsesc „{q}”.","trip.kind.comics":"Benzi desenate","trip.kind.manga":"Manga","trip.kind.anime":"Anime","trip.kind.games":"Jocuri și colecții","trip.openNow":"Deschis acum","trip.openUntil":"Deschis acum · se închide la {t}","trip.closedNow":"Închis acum","trip.opensAt":"Închis acum · se deschide la {t}","trip.closedWord":"închis","trip.holidays":"sărbători","trip.directions":"Indicații","trip.website":"Site","trip.call":"Sună","trip.osm":"Magazinele vin din OpenStreetMap, harta liberă pe care o poate îmbunătăți oricine: dacă lipsește unul, poate fi adăugat acolo.","trip.menu":"Magazine de benzi desenate în apropiere","trip.notifyHead":"Anunță persoanele care urmăresc site-ul","trip.notifyCity":"Oraș","trip.notifyNote":"Se trimite doar orașul, niciodată locația exactă: apare în clopoțel, pe telefonul celor care au notificările active și pe pagina principală.","trip.notifyBtn":"Anunță","trip.notifySending":"Trimit anunțul…","trip.notifySent":"Anunț trimis. Persoane anunțate: {n}.","trip.notifyAlready":"Anunțul pentru {city} a plecat deja.","trip.notifySoon":"Ai trimis un anunț de curând: încearcă din nou peste vreo două ore.","trip.notifyNoSql":"Pentru anunț trebuie instalat pe Supabase fișierul SQL al v325.","trip.notifyErr":"Anunțul nu a fost trimis. Încearcă din nou.","trip.notifyEnd":"Scoate anunțul","trip.notifyEnded":"Anunț scos de pe pagina principală.","trip.bannerTitle":"Nox se află în {city}","trip.bannerSince":"din {date}","trip.bannerRadio":"Ascultă radiourile din {city}","trip.notif":"se află în {city}"});
+Object.assign(STR.ru, {"trip.eyebrow":"В поездке","trip.title":"Вы сейчас в городе {city}","trip.titleAbroad":"Вы за границей","trip.sub":"Вот местные радиостанции и магазины комиксов, манги и аниме поблизости.","trip.radioBtn":"Радио: {city}","trip.radioBtnNoCity":"Местное радио","trip.shopsBtn":"Магазины комиксов рядом","trip.exactBtn":"Точное местоположение","trip.exactWhy":"Местоположение остаётся на этом устройстве: картографические сервисы получают только район (около 1 км).","trip.locating":"Ищу, где вы…","trip.locDenied":"Доступ к местоположению не разрешён: беру город вашего часового пояса.","trip.locFail":"Не удаётся определить местоположение: беру город вашего часового пояса.","trip.notTraveling":"Я не в поездке","trip.notTravelingDone":"Хорошо: теперь это ваша страна.","trip.hide":"Скрыть","trip.radioHead":"Радио: {city}","trip.radioSub":"Наверху, потому что вы здесь: самые популярные станции района.","trip.radioSubVisit":"Самые популярные станции района.","trip.radioLoading":"Ищу радиостанции: {city}…","trip.radioNone":"Станций для «{city}» не нашлось: ниже — станции всей страны.","trip.radioErr":"Не удаётся загрузить станции: {city}.","trip.radioAll":"Показать все ({n})","trip.radioLess":"Показать меньше","trip.shopsTitle":"Комиксы, манга и аниме рядом: {city}","trip.shopsTitleHere":"Комиксы, манга и аниме рядом с вами","trip.shopsAround":"Район: {place}","trip.shopsAroundHere":"Вокруг вашего местоположения","trip.shopsLoading":"Ищу магазины на карте…","trip.shopsCount":"Найдено магазинов: {n}","trip.shopsNone":"Поблизости на карте нет магазинов комиксов, манги или аниме.","trip.shopsWider":"Искать дальше ({km} км)","trip.shopsErr":"Не удаётся подключиться к карте магазинов.","trip.shopsNoPlace":"Скажите, где искать: используйте точное местоположение или введите город.","trip.retry":"Повторить","trip.searchPh":"Искать в другом городе","trip.searchBtn":"Найти","trip.searchNone":"Ничего не найдено: «{q}».","trip.kind.comics":"Комиксы","trip.kind.manga":"Манга","trip.kind.anime":"Аниме","trip.kind.games":"Игры и коллекционное","trip.openNow":"Сейчас открыто","trip.openUntil":"Сейчас открыто · закрывается в {t}","trip.closedNow":"Сейчас закрыто","trip.opensAt":"Сейчас закрыто · откроется в {t}","trip.closedWord":"закрыто","trip.holidays":"праздники","trip.directions":"Маршрут","trip.website":"Сайт","trip.call":"Позвонить","trip.osm":"Магазины взяты из OpenStreetMap — свободной карты, которую может улучшить каждый: если какого-то нет, его можно добавить туда.","trip.menu":"Магазины комиксов рядом","trip.notifyHead":"Сообщить тем, кто следит за сайтом","trip.notifyCity":"Город","trip.notifyNote":"Отправляется только город, никогда не точное местоположение: сообщение появится в колокольчике, на телефонах тех, у кого включены уведомления, и на главной.","trip.notifyBtn":"Сообщить","trip.notifySending":"Отправляю уведомление…","trip.notifySent":"Уведомление отправлено. Получателей: {n}.","trip.notifyAlready":"Уведомление о городе {city} уже отправлено.","trip.notifySoon":"Вы недавно отправили уведомление: попробуйте через пару часов.","trip.notifyNoSql":"Чтобы отправить уведомление, нужен SQL-файл v325 в Supabase.","trip.notifyErr":"Уведомление не отправлено. Попробуйте ещё раз.","trip.notifyEnd":"Убрать уведомление","trip.notifyEnded":"Уведомление убрано с главной.","trip.bannerTitle":"Nox сейчас в городе {city}","trip.bannerSince":"с {date}","trip.bannerRadio":"Слушать радио: {city}","trip.notif":"сейчас в городе {city}"});
+Object.assign(STR.zh, {"trip.eyebrow":"旅途中","trip.title":"你现在在{city}","trip.titleAbroad":"你现在在国外","trip.sub":"为你推荐这里的电台，以及附近的漫画、日漫和动漫商店。","trip.radioBtn":"{city}电台","trip.radioBtnNoCity":"本地电台","trip.shopsBtn":"附近的漫画店","trip.exactBtn":"精确位置","trip.exactWhy":"你的位置只保存在这台设备上：地图服务只会收到大致区域（约 1 公里）。","trip.locating":"正在查找你的位置…","trip.locDenied":"未允许获取位置：改用你所在时区的城市。","trip.locFail":"找不到你的位置：改用你所在时区的城市。","trip.notTraveling":"我没有在旅行","trip.notTravelingDone":"好的：从现在起，这里就是你的国家。","trip.hide":"隐藏","trip.radioHead":"{city}电台","trip.radioSub":"因为你在这里，所以放在最前面：本地收听最多的电台。","trip.radioSubVisit":"本地收听最多的电台。","trip.radioLoading":"正在查找{city}的电台…","trip.radioNone":"没有找到{city}的电台：下面是全国的电台。","trip.radioErr":"无法加载{city}的电台。","trip.radioAll":"显示全部（{n}）","trip.radioLess":"收起","trip.shopsTitle":"{city}附近的漫画、日漫和动漫店","trip.shopsTitleHere":"你附近的漫画、日漫和动漫店","trip.shopsAround":"周边：{place}","trip.shopsAroundHere":"你的位置周边","trip.shopsLoading":"正在地图上查找商店…","trip.shopsCount":"找到的商店：{n}","trip.shopsNone":"附近的地图上没有标出漫画、日漫或动漫商店。","trip.shopsWider":"搜索更远处（{km} 公里）","trip.shopsErr":"无法连接到商店地图。","trip.shopsNoPlace":"告诉我去哪里找：使用精确位置，或输入一个城市。","trip.retry":"重试","trip.searchPh":"在其他城市搜索","trip.searchBtn":"搜索","trip.searchNone":"找不到“{q}”。","trip.kind.comics":"漫画","trip.kind.manga":"日漫","trip.kind.anime":"动漫","trip.kind.games":"游戏和收藏品","trip.openNow":"营业中","trip.openUntil":"营业中 · {t} 打烊","trip.closedNow":"已打烊","trip.opensAt":"已打烊 · {t} 开门","trip.closedWord":"休息","trip.holidays":"节假日","trip.directions":"路线","trip.website":"网站","trip.call":"打电话","trip.osm":"商店信息来自 OpenStreetMap，一个人人都能完善的免费地图：如果少了哪家店，可以在那里添加。","trip.menu":"附近的漫画店","trip.notifyHead":"通知关注本站的人","trip.notifyCity":"城市","trip.notifyNote":"只发送城市，绝不发送精确位置：消息会出现在铃铛里、开启了通知的人的手机上，以及首页。","trip.notifyBtn":"发送通知","trip.notifySending":"正在发送通知…","trip.notifySent":"通知已发送。收到通知的人数：{n}。","trip.notifyAlready":"关于{city}的通知已经发出。","trip.notifySoon":"你刚刚发过通知：请过两个小时左右再试。","trip.notifyNoSql":"要发送通知，需要先在 Supabase 安装 v325 的 SQL 文件。","trip.notifyErr":"通知未发送。请重试。","trip.notifyEnd":"撤下通知","trip.notifyEnded":"通知已从首页撤下。","trip.bannerTitle":"Nox 现在在{city}","trip.bannerSince":"自{date}起","trip.bannerRadio":"收听{city}的电台","trip.notif":"现在在{city}"});
+Object.assign(STR.ja, {"trip.eyebrow":"旅行中","trip.title":"いま{city}にいます","trip.titleAbroad":"いま海外にいます","trip.sub":"この街のラジオと、近くのコミック・マンガ・アニメのお店をご紹介します。","trip.radioBtn":"{city}のラジオ","trip.radioBtnNoCity":"この街のラジオ","trip.shopsBtn":"近くのコミック店","trip.exactBtn":"正確な位置","trip.exactWhy":"位置情報はこの端末に残ります。地図サービスに届くのはおおよその地域（約1km）だけです。","trip.locating":"現在地を探しています…","trip.locDenied":"位置情報が許可されていません。タイムゾーンの都市を使います。","trip.locFail":"現在地が見つかりません。タイムゾーンの都市を使います。","trip.notTraveling":"旅行中ではありません","trip.notTravelingDone":"わかりました。これからはここがあなたの国です。","trip.hide":"隠す","trip.radioHead":"{city}のラジオ","trip.radioSub":"いまここにいるので一番上に：この地域でよく聴かれている局です。","trip.radioSubVisit":"この地域でよく聴かれている局です。","trip.radioLoading":"{city}のラジオを探しています…","trip.radioNone":"{city}のラジオは見つかりませんでした。下は国全体の局です。","trip.radioErr":"{city}のラジオを読み込めません。","trip.radioAll":"すべて表示（{n}）","trip.radioLess":"少なく表示","trip.shopsTitle":"{city}の近くのコミック・マンガ・アニメ","trip.shopsTitleHere":"近くのコミック・マンガ・アニメ","trip.shopsAround":"周辺：{place}","trip.shopsAroundHere":"現在地の周辺","trip.shopsLoading":"地図でお店を探しています…","trip.shopsCount":"見つかったお店：{n}","trip.shopsNone":"この近くにはコミック・マンガ・アニメのお店が地図に登録されていません。","trip.shopsWider":"もっと遠くまで探す（{km} km）","trip.shopsErr":"お店の地図に接続できません。","trip.shopsNoPlace":"どこを探すか教えてください：正確な位置を使うか、都市名を入力してください。","trip.retry":"再試行","trip.searchPh":"ほかの都市で探す","trip.searchBtn":"検索","trip.searchNone":"「{q}」が見つかりません。","trip.kind.comics":"コミック","trip.kind.manga":"マンガ","trip.kind.anime":"アニメ","trip.kind.games":"ゲーム・コレクション","trip.openNow":"営業中","trip.openUntil":"営業中 · {t}まで","trip.closedNow":"営業時間外","trip.opensAt":"営業時間外 · {t}から","trip.closedWord":"休み","trip.holidays":"祝日","trip.directions":"経路","trip.website":"サイト","trip.call":"電話","trip.osm":"お店の情報は、誰でも改善できる無料の地図 OpenStreetMap から来ています。載っていないお店はそこで追加できます。","trip.menu":"近くのコミック店","trip.notifyHead":"サイトをフォローしている人に知らせる","trip.notifyCity":"都市","trip.notifyNote":"送られるのは都市名だけで、正確な位置は送られません。ベル、通知をオンにしている人のスマホ、ホームに表示されます。","trip.notifyBtn":"知らせる","trip.notifySending":"お知らせを送信中…","trip.notifySent":"お知らせを送りました。受け取った人数：{n}。","trip.notifyAlready":"{city}のお知らせはすでに送られています。","trip.notifySoon":"少し前にお知らせを送ったばかりです。2時間ほどしてからもう一度試してください。","trip.notifyNoSql":"お知らせを送るには、Supabase に v325 の SQL ファイルが必要です。","trip.notifyErr":"お知らせを送れませんでした。もう一度試してください。","trip.notifyEnd":"お知らせを取り下げる","trip.notifyEnded":"ホームからお知らせを取り下げました。","trip.bannerTitle":"Nox はいま{city}にいます","trip.bannerSince":"{date}から","trip.bannerRadio":"{city}のラジオを聴く","trip.notif":"はいま{city}にいます"});
+Object.assign(STR.hi, {"trip.eyebrow":"यात्रा पर","trip.title":"आप अभी {city} में हैं","trip.titleAbroad":"आप अभी विदेश में हैं","trip.sub":"यहाँ के रेडियो स्टेशन और आसपास की कॉमिक्स, मंगा और एनीमे की दुकानें देखिए।","trip.radioBtn":"{city} के रेडियो","trip.radioBtnNoCity":"यहाँ के रेडियो","trip.shopsBtn":"पास की कॉमिक्स दुकानें","trip.exactBtn":"सटीक जगह","trip.exactWhy":"आपकी जगह इसी डिवाइस पर रहती है: मैप सेवाओं को सिर्फ़ इलाका (लगभग 1 किमी) मिलता है।","trip.locating":"आपकी जगह ढूँढ रहे हैं…","trip.locDenied":"जगह की अनुमति नहीं मिली: आपके टाइम ज़ोन का शहर इस्तेमाल हो रहा है।","trip.locFail":"जगह नहीं मिली: आपके टाइम ज़ोन का शहर इस्तेमाल हो रहा है।","trip.notTraveling":"मैं यात्रा पर नहीं हूँ","trip.notTravelingDone":"ठीक है: अब से यही आपका देश है।","trip.hide":"छिपाएँ","trip.radioHead":"{city} के रेडियो","trip.radioSub":"सबसे ऊपर, क्योंकि आप यहाँ हैं: इलाके के सबसे ज़्यादा सुने जाने वाले स्टेशन।","trip.radioSubVisit":"इलाके के सबसे ज़्यादा सुने जाने वाले स्टेशन।","trip.radioLoading":"{city} के रेडियो ढूँढ रहे हैं…","trip.radioNone":"{city} के रेडियो नहीं मिले: नीचे पूरे देश के स्टेशन हैं।","trip.radioErr":"{city} के रेडियो लोड नहीं हो पा रहे।","trip.radioAll":"सभी दिखाएँ ({n})","trip.radioLess":"कम दिखाएँ","trip.shopsTitle":"{city} के पास कॉमिक्स, मंगा और एनीमे","trip.shopsTitleHere":"आपके पास कॉमिक्स, मंगा और एनीमे","trip.shopsAround":"आसपास: {place}","trip.shopsAroundHere":"आपकी जगह के आसपास","trip.shopsLoading":"मैप पर दुकानें ढूँढ रहे हैं…","trip.shopsCount":"मिली दुकानें: {n}","trip.shopsNone":"यहाँ आसपास मैप पर कॉमिक्स, मंगा या एनीमे की कोई दुकान दर्ज नहीं है।","trip.shopsWider":"और दूर तक खोजें ({km} किमी)","trip.shopsErr":"दुकानों के मैप से जुड़ नहीं पा रहे।","trip.shopsNoPlace":"बताइए कहाँ खोजें: सटीक जगह इस्तेमाल करें या कोई शहर लिखें।","trip.retry":"फिर कोशिश करें","trip.searchPh":"किसी और शहर में खोजें","trip.searchBtn":"खोजें","trip.searchNone":"“{q}” नहीं मिला।","trip.kind.comics":"कॉमिक्स","trip.kind.manga":"मंगा","trip.kind.anime":"एनीमे","trip.kind.games":"गेम्स और कलेक्टिबल्स","trip.openNow":"अभी खुला है","trip.openUntil":"अभी खुला है · {t} बजे बंद होगा","trip.closedNow":"अभी बंद है","trip.opensAt":"अभी बंद है · {t} बजे खुलेगा","trip.closedWord":"बंद","trip.holidays":"छुट्टियाँ","trip.directions":"रास्ता","trip.website":"वेबसाइट","trip.call":"कॉल करें","trip.osm":"दुकानें OpenStreetMap से आती हैं, एक मुफ़्त मैप जिसे कोई भी बेहतर बना सकता है: अगर कोई दुकान छूट गई हो, तो उसे वहाँ जोड़ा जा सकता है।","trip.menu":"पास की कॉमिक्स दुकानें","trip.notifyHead":"साइट को फ़ॉलो करने वालों को बताएँ","trip.notifyCity":"शहर","trip.notifyNote":"सिर्फ़ शहर भेजा जाता है, सटीक जगह कभी नहीं: यह घंटी में, नोटिफ़िकेशन चालू रखने वालों के फ़ोन पर और होम पर दिखता है।","trip.notifyBtn":"बताएँ","trip.notifySending":"सूचना भेज रहे हैं…","trip.notifySent":"सूचना भेज दी गई। सूचित लोग: {n}।","trip.notifyAlready":"{city} की सूचना पहले ही भेजी जा चुकी है।","trip.notifySoon":"आपने अभी-अभी सूचना भेजी है: लगभग दो घंटे बाद फिर कोशिश करें।","trip.notifyNoSql":"सूचना भेजने के लिए Supabase पर v325 की SQL फ़ाइल चाहिए।","trip.notifyErr":"सूचना नहीं भेजी गई। फिर कोशिश करें।","trip.notifyEnd":"सूचना हटाएँ","trip.notifyEnded":"सूचना होम से हटा दी गई।","trip.bannerTitle":"Nox अभी {city} में हैं","trip.bannerSince":"{date} से","trip.bannerRadio":"{city} के रेडियो सुनें","trip.notif":"अभी {city} में हैं"});
+Object.assign(STR.bn, {"trip.eyebrow":"ভ্রমণে","trip.title":"আপনি এখন {city} শহরে","trip.titleAbroad":"আপনি এখন বিদেশে","trip.sub":"এখানকার রেডিও আর আশপাশের কমিকস, মাঙ্গা ও অ্যানিমের দোকানগুলো দেখুন।","trip.radioBtn":"{city}-এর রেডিও","trip.radioBtnNoCity":"এখানকার রেডিও","trip.shopsBtn":"কাছাকাছি কমিকসের দোকান","trip.exactBtn":"সঠিক অবস্থান","trip.exactWhy":"আপনার অবস্থান এই ডিভাইসেই থাকে: ম্যাপ পরিষেবাগুলো শুধু এলাকাটা (প্রায় ১ কিমি) পায়।","trip.locating":"আপনি কোথায় আছেন খুঁজছি…","trip.locDenied":"অবস্থানের অনুমতি নেই: আপনার টাইম জোনের শহরটি ব্যবহার করছি।","trip.locFail":"অবস্থান পাওয়া যাচ্ছে না: আপনার টাইম জোনের শহরটি ব্যবহার করছি।","trip.notTraveling":"আমি ভ্রমণে নেই","trip.notTravelingDone":"ঠিক আছে: এখন থেকে এটিই আপনার দেশ।","trip.hide":"লুকান","trip.radioHead":"{city}-এর রেডিও","trip.radioSub":"সবার ওপরে, কারণ আপনি এখানে আছেন: এলাকার সবচেয়ে বেশি শোনা স্টেশন।","trip.radioSubVisit":"এলাকার সবচেয়ে বেশি শোনা স্টেশন।","trip.radioLoading":"{city}-এর রেডিও খুঁজছি…","trip.radioNone":"{city}-এর কোনো রেডিও পাওয়া যায়নি: নিচে পুরো দেশের স্টেশন আছে।","trip.radioErr":"{city}-এর রেডিও লোড করা যাচ্ছে না।","trip.radioAll":"সব দেখান ({n})","trip.radioLess":"কম দেখান","trip.shopsTitle":"{city}-এর কাছে কমিকস, মাঙ্গা ও অ্যানিমে","trip.shopsTitleHere":"আপনার কাছে কমিকস, মাঙ্গা ও অ্যানিমে","trip.shopsAround":"আশপাশে: {place}","trip.shopsAroundHere":"আপনার অবস্থানের আশপাশে","trip.shopsLoading":"ম্যাপে দোকান খুঁজছি…","trip.shopsCount":"পাওয়া দোকান: {n}","trip.shopsNone":"এখানে কাছাকাছি ম্যাপে কমিকস, মাঙ্গা বা অ্যানিমের কোনো দোকান চিহ্নিত নেই।","trip.shopsWider":"আরও দূরে খুঁজুন ({km} কিমি)","trip.shopsErr":"দোকানের ম্যাপের সঙ্গে সংযোগ করা যাচ্ছে না।","trip.shopsNoPlace":"কোথায় খুঁজব বলুন: সঠিক অবস্থান ব্যবহার করুন বা একটি শহরের নাম লিখুন।","trip.retry":"আবার চেষ্টা করুন","trip.searchPh":"অন্য শহরে খুঁজুন","trip.searchBtn":"খুঁজুন","trip.searchNone":"“{q}” পাওয়া যায়নি।","trip.kind.comics":"কমিকস","trip.kind.manga":"মাঙ্গা","trip.kind.anime":"অ্যানিমে","trip.kind.games":"গেম ও সংগ্রহযোগ্য","trip.openNow":"এখন খোলা","trip.openUntil":"এখন খোলা · {t}-এ বন্ধ হবে","trip.closedNow":"এখন বন্ধ","trip.opensAt":"এখন বন্ধ · {t}-এ খুলবে","trip.closedWord":"বন্ধ","trip.holidays":"ছুটির দিন","trip.directions":"পথনির্দেশ","trip.website":"ওয়েবসাইট","trip.call":"কল করুন","trip.osm":"দোকানগুলো এসেছে OpenStreetMap থেকে, একটি মুক্ত ম্যাপ যা যে-কেউ উন্নত করতে পারেন: কোনো দোকান বাদ পড়লে সেখানে যোগ করা যায়।","trip.menu":"কাছাকাছি কমিকসের দোকান","trip.notifyHead":"সাইট যাঁরা অনুসরণ করেন তাঁদের জানান","trip.notifyCity":"শহর","trip.notifyNote":"শুধু শহরের নাম যায়, সঠিক অবস্থান কখনো নয়: এটি দেখা যায় ঘণ্টায়, যাঁদের নোটিফিকেশন চালু তাঁদের ফোনে এবং হোমে।","trip.notifyBtn":"জানান","trip.notifySending":"বার্তা পাঠাচ্ছি…","trip.notifySent":"বার্তা পাঠানো হয়েছে। জানানো হয়েছে: {n} জনকে।","trip.notifyAlready":"{city}-এর বার্তা আগেই পাঠানো হয়েছে।","trip.notifySoon":"আপনি একটু আগেই বার্তা পাঠিয়েছেন: ঘণ্টা দুয়েক পরে আবার চেষ্টা করুন।","trip.notifyNoSql":"বার্তা পাঠাতে Supabase-এ v325-এর SQL ফাইল দরকার।","trip.notifyErr":"বার্তা পাঠানো যায়নি। আবার চেষ্টা করুন।","trip.notifyEnd":"বার্তা সরান","trip.notifyEnded":"হোম থেকে বার্তা সরানো হয়েছে।","trip.bannerTitle":"Nox এখন {city} শহরে আছেন","trip.bannerSince":"{date} থেকে","trip.bannerRadio":"{city}-এর রেডিও শুনুন","trip.notif":"এখন {city} শহরে আছেন"});
+Object.assign(STR.ar, {"trip.eyebrow":"في رحلة","trip.title":"أنت الآن في {city}","trip.titleAbroad":"أنت الآن خارج بلدك","trip.sub":"إليك محطات المكان ومتاجر القصص المصوّرة والمانغا والأنمي القريبة.","trip.radioBtn":"محطات {city}","trip.radioBtnNoCity":"محطات المكان","trip.shopsBtn":"متاجر قصص مصوّرة قريبة","trip.exactBtn":"الموقع الدقيق","trip.exactWhy":"يبقى موقعك على هذا الجهاز: لا تصل إلى خدمات الخرائط إلا المنطقة (نحو 1 كم).","trip.locating":"أبحث عن مكانك…","trip.locDenied":"الموقع غير مسموح: أستخدم مدينة منطقتك الزمنية.","trip.locFail":"تعذّر العثور على موقعك: أستخدم مدينة منطقتك الزمنية.","trip.notTraveling":"لست في رحلة","trip.notTravelingDone":"حسنًا: من الآن هذا هو بلدك.","trip.hide":"إخفاء","trip.radioHead":"محطات {city}","trip.radioSub":"في المقدّمة لأنك هنا: الأكثر استماعًا في المنطقة.","trip.radioSubVisit":"الأكثر استماعًا في المنطقة.","trip.radioLoading":"أبحث عن محطات {city}…","trip.radioNone":"لم أجد محطات في {city}: في الأسفل محطات البلد كلّه.","trip.radioErr":"تعذّر تحميل محطات {city}.","trip.radioAll":"عرض الكل ({n})","trip.radioLess":"عرض أقل","trip.shopsTitle":"قصص مصوّرة ومانغا وأنمي قرب {city}","trip.shopsTitleHere":"قصص مصوّرة ومانغا وأنمي بالقرب منك","trip.shopsAround":"حول: {place}","trip.shopsAroundHere":"حول موقعك","trip.shopsLoading":"أبحث عن المتاجر على الخريطة…","trip.shopsCount":"المتاجر التي وُجدت: {n}","trip.shopsNone":"لا توجد على الخريطة متاجر قصص مصوّرة أو مانغا أو أنمي قريبة من هنا.","trip.shopsWider":"ابحث أبعد ({km} كم)","trip.shopsErr":"تعذّر الاتصال بخريطة المتاجر.","trip.shopsNoPlace":"أخبرني أين أبحث: استخدم موقعك الدقيق أو اكتب اسم مدينة.","trip.retry":"إعادة المحاولة","trip.searchPh":"ابحث في مدينة أخرى","trip.searchBtn":"بحث","trip.searchNone":"لم أجد «{q}».","trip.kind.comics":"قصص مصوّرة","trip.kind.manga":"مانغا","trip.kind.anime":"أنمي","trip.kind.games":"ألعاب ومقتنيات","trip.openNow":"مفتوح الآن","trip.openUntil":"مفتوح الآن · يغلق عند {t}","trip.closedNow":"مغلق الآن","trip.opensAt":"مغلق الآن · يفتح عند {t}","trip.closedWord":"مغلق","trip.holidays":"العطل الرسمية","trip.directions":"الاتجاهات","trip.website":"الموقع","trip.call":"اتصال","trip.osm":"تأتي المتاجر من OpenStreetMap، الخريطة الحرة التي يمكن لأي شخص تحسينها: إن نقص متجر يمكن إضافته هناك.","trip.menu":"متاجر قصص مصوّرة قريبة","trip.notifyHead":"أبلغ من يتابعون الموقع","trip.notifyCity":"المدينة","trip.notifyNote":"تُرسل المدينة فقط، ولا يُرسل الموقع الدقيق أبدًا: يظهر الإشعار في الجرس، وعلى هواتف من فعّلوا الإشعارات، وفي الصفحة الرئيسية.","trip.notifyBtn":"أبلغ","trip.notifySending":"أرسل الإشعار…","trip.notifySent":"أُرسل الإشعار. عدد من أُبلغوا: {n}.","trip.notifyAlready":"أُرسل إشعار {city} من قبل.","trip.notifySoon":"أرسلت إشعارًا قبل قليل: حاول مجددًا بعد ساعتين تقريبًا.","trip.notifyNoSql":"لإرسال الإشعار يلزم ملف SQL الخاص بالإصدار v325 على Supabase.","trip.notifyErr":"لم يُرسل الإشعار. أعد المحاولة.","trip.notifyEnd":"إزالة الإشعار","trip.notifyEnded":"أُزيل الإشعار من الصفحة الرئيسية.","trip.bannerTitle":"Nox موجود الآن في {city}","trip.bannerSince":"منذ {date}","trip.bannerRadio":"استمع إلى محطات {city}","trip.notif":"موجود الآن في {city}"});
+Object.assign(STR.pnb, {"trip.eyebrow":"سفر وچ","trip.title":"تسیں ایس ویلے {city} وچ او","trip.titleAbroad":"تسیں ایس ویلے پردیس وچ او","trip.sub":"ایتھے دے ریڈیو سٹیشن تے نیڑے دیاں کامکس، مانگا تے اینیمے دیاں دکاناں ویکھو۔","trip.radioBtn":"{city} دے ریڈیو","trip.radioBtnNoCity":"ایتھے دے ریڈیو","trip.shopsBtn":"نیڑے دیاں کامکس دکاناں","trip.exactBtn":"ٹھیک تھاں","trip.exactWhy":"تہاڈی تھاں ایسے ڈیوائس تے رہندی اے: نقشے والیاں سروساں نوں صرف علاقہ (لگ بھگ 1 کلومیٹر) جاندا اے۔","trip.locating":"تہاڈی تھاں لبھ رہے آں…","trip.locDenied":"تھاں دی اجازت نئیں ملی: تہاڈے ٹائم زون والا شہر ورت رہے آں۔","trip.locFail":"تھاں نئیں لبھی: تہاڈے ٹائم زون والا شہر ورت رہے آں۔","trip.notTraveling":"میں سفر وچ نئیں آں","trip.notTravelingDone":"ٹھیک اے: ہݨ توں ایہہ تہاڈا دیس اے۔","trip.hide":"لکاؤ","trip.radioHead":"{city} دے ریڈیو","trip.radioSub":"سب توں اتے، کیوں جے تسیں ایتھے او: علاقے دے سب توں ودھ سُنے جان والے سٹیشن۔","trip.radioSubVisit":"علاقے دے سب توں ودھ سُنے جان والے سٹیشن۔","trip.radioLoading":"{city} دے ریڈیو لبھ رہے آں…","trip.radioNone":"{city} دا کوئی ریڈیو نئیں لبھیا: تھلے سارے دیس دے سٹیشن نیں۔","trip.radioErr":"{city} دے ریڈیو لوڈ نئیں ہو رہے۔","trip.radioAll":"سارے ویکھو ({n})","trip.radioLess":"گھٹ ویکھو","trip.shopsTitle":"{city} دے نیڑے کامکس، مانگا تے اینیمے","trip.shopsTitleHere":"تہاڈے نیڑے کامکس، مانگا تے اینیمے","trip.shopsAround":"آلے دوالے: {place}","trip.shopsAroundHere":"تہاڈی تھاں دے آلے دوالے","trip.shopsLoading":"نقشے تے دکاناں لبھ رہے آں…","trip.shopsCount":"لبھیاں دکاناں: {n}","trip.shopsNone":"ایتھے نیڑے نقشے تے کامکس، مانگا یا اینیمے دی کوئی دکان درج نئیں۔","trip.shopsWider":"ہور دور لبھو ({km} کلومیٹر)","trip.shopsErr":"دکاناں والے نقشے نال جُڑ نئیں سکدے۔","trip.shopsNoPlace":"دسو کتھے لبھیئے: ٹھیک تھاں ورتو یا کسے شہر دا ناں لکھو۔","trip.retry":"فیر کوشش کرو","trip.searchPh":"کسے ہور شہر وچ لبھو","trip.searchBtn":"لبھو","trip.searchNone":"«{q}» نئیں لبھیا۔","trip.kind.comics":"کامکس","trip.kind.manga":"مانگا","trip.kind.anime":"اینیمے","trip.kind.games":"گیماں تے کلیکٹیبلز","trip.openNow":"ہݨ کھلی اے","trip.openUntil":"ہݨ کھلی اے · {t} وجے بند ہووے گی","trip.closedNow":"ہݨ بند اے","trip.opensAt":"ہݨ بند اے · {t} وجے کھلے گی","trip.closedWord":"بند","trip.holidays":"چھٹیاں","trip.directions":"رستہ","trip.website":"ویب سائٹ","trip.call":"فون کرو","trip.osm":"دکاناں OpenStreetMap توں آندیاں نیں، اک مفت نقشہ جیہنوں کوئی وی بہتر بنا سکدا اے: جے کوئی دکان رہ گئی ہووے تے اوتھے پائی جا سکدی اے۔","trip.menu":"نیڑے دیاں کامکس دکاناں","trip.notifyHead":"سائٹ نوں فالو کرن والیاں نوں دسو","trip.notifyCity":"شہر","trip.notifyNote":"صرف شہر جاندا اے، ٹھیک تھاں کدی نئیں: ایہہ گھنٹی وچ، نوٹیفکیشن چالو رکھن والیاں دے فون تے تے ہوم تے دسدا اے۔","trip.notifyBtn":"دسو","trip.notifySending":"اطلاع گھل رہے آں…","trip.notifySent":"اطلاع گھل دتی۔ دسے گئے لوک: {n}۔","trip.notifyAlready":"{city} دی اطلاع پہلاں ای جا چکی اے۔","trip.notifySoon":"تسیں ہݨے ای اطلاع گھلی اے: دو کو گھنٹیاں بعد فیر کوشش کرو۔","trip.notifyNoSql":"اطلاع گھلن لئی Supabase تے v325 دی SQL فائل چاہیدی اے۔","trip.notifyErr":"اطلاع نئیں گئی۔ فیر کوشش کرو۔","trip.notifyEnd":"اطلاع ہٹاؤ","trip.notifyEnded":"اطلاع ہوم توں ہٹا دتی۔","trip.bannerTitle":"Nox ایس ویلے {city} وچ نیں","trip.bannerSince":"{date} توں","trip.bannerRadio":"{city} دے ریڈیو سنو","trip.notif":"ایس ویلے {city} وچ نیں"});
 // v318: i regni della Casa Reale
 Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
 Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
@@ -1868,6 +1883,7 @@ function setLang(lang){
   try { luxRpRelang(); } catch(e){} // v314: le Maschere
   try { luxRealmRelang(); } catch(e){} // v318: i regni
   try { luxStoryRelang(); } catch(e){} // v324: la storia di Nox
+  try { luxTripRelang(); } catch(e){} // v325: in viaggio
   try { luxRadioRelang(); } catch(e){} // v285: la Radio aperta, la barretta, le righe della Radio in Luxtify
 }
 var titleModalRelang = false; // v227: la scheda si rifà per la lingua, non è una nuova apertura
@@ -19270,6 +19286,802 @@ function luxStoryTouch(ev){
   luxStoryGoMonth(S.m + dir, false);
 }
 
+// ================= v325: IN VIAGGIO (all'estero: le radio della città, le fumetterie vicine, «Nox si trova a …») =================
+// Quando il telefono è in un altro paese (lo dice il fuso orario: «Europe/London» → Regno Unito) il sito lo capisce da solo.
+// Nella Home compare «Sei a Londra»: le radio della città in primo piano (nella Radio, sopra tutto il resto) e i negozi di
+// fumetti, manga e anime della zona, con distanza, orari e indicazioni (da OpenStreetMap). Il paese di casa: quello scelto
+// toccando «Non sono in viaggio», se no quello dei giorni passati sul sito, se no la regione del telefono (it-IT → Italia).
+// Chi amministra può avvisare chi segue il sito: «Nox si trova a Londra» (solo la città, mai la posizione precisa) nella
+// campanella, sul telefono di chi ha le notifiche e in una striscia della Home per chiunque. Tornando a casa con lo stesso
+// dispositivo, l'avviso si toglie da solo (senza avvisare nessuno). Il database: viaggi_v325.sql (tabella nox_viaggi).
+var LTRIP = { st: null, cityBusy: false, en: {}, radio: {}, radioAll: false, radioCity: null, rows: null, rowsAt: 0, rowsBusy: null, bellAsked: false,
+  noTable: false, sending: false, msg: '', msgKind: '', cityVal: null, sp: null, spR: 6000, spMsg: '', shops: {}, locating: false, lastH: '', inited: false, hashDone: false };
+var LTRIP_LANGS = ['it', 'en', 'es', 'fr', 'de', 'pt', 'ro', 'ru', 'zh', 'ja', 'hi', 'bn', 'ar', 'pnb'];
+var LTRIP_OVERPASS = 'https://overpass.private.coffee/api/interpreter'; // (Overpass di Private.coffee: libero anche per i siti, senza limiti; quello principale di FOSSGIS non va usato dai siti)
+var LTRIP_SHOPS_TTL = 7 * 864e5; // i negozi di una zona si ricordano 7 giorni su questo dispositivo (meno richieste al servizio)
+var LTRIP_RD_KM = 40; // le radio «della città»: entro 40 km dal centro (o dalla posizione esatta)
+var LTRIP_DAYS = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
+var LTRIP_ICO = {
+  radio: '<svg class="trp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16v11H4z"/><path d="M7.5 9 17 4.5"/><circle cx="9" cy="14.5" r="2.6"/><path d="M14.5 13h3M14.5 16h3"/></svg>',
+  shop: '<svg class="trp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5 5.6 4.5h12.8L20 9.5"/><path d="M4 9.5c0 1.5 1.2 2.6 2.7 2.6S9.3 11 9.3 9.5c0 1.5 1.2 2.6 2.7 2.6s2.7-1.1 2.7-2.6c0 1.5 1.2 2.6 2.6 2.6S20 11 20 9.5"/><path d="M5.5 12v8h13v-8M10 20v-4.5h4V20"/></svg>',
+  go: '<svg class="trp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 21l-8-4-8 4z"/></svg>',
+  web: '<svg class="trp-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.6 5.3 3.6 8.5s-1 6.1-3.6 8.5c-2.6-2.4-3.6-5.3-3.6-8.5s1-6.1 3.6-8.5z"/></svg>',
+  tel: '<svg class="trp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4.2-2 1.3a12 12 0 0 0 5.9 5.9l1.3-2 4.2 1.5v3a2.1 2.1 0 0 1-2.2 2.1A16.6 16.6 0 0 1 4.5 5.7a2.1 2.1 0 0 1 2.1-2.2z"/></svg>',
+  pin: '<svg class="trp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>',
+  mega: '<svg class="trp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10v4h3l7 4.5v-13l-7 4.5zM17 9.5a3.5 3.5 0 0 1 0 5M19.5 7a7 7 0 0 1 0 10"/></svg>'
+};
+
+/* ---- dove sei: il paese di adesso (fuso orario) e quello di casa ---- */
+function luxTripLoad(){
+  if(LTRIP.st) return LTRIP.st;
+  var d = null, s = { d: {}, home: '', off: '', seen: '', sent: null };
+  try { d = JSON.parse(localStorage.getItem('lux_trip') || 'null'); } catch(e){}
+  if(d && typeof d === 'object'){
+    if(d.d && typeof d.d === 'object') Object.keys(d.d).forEach(function(cc){
+      var x = d.d[cc];
+      if(/^[A-Z]{2}$/.test(cc) && x && isFinite(x.n)) s.d[cc] = { n: Math.max(0, Math.min(99999, Math.floor(x.n))), last: String(x.last || '').slice(0, 10) };
+    });
+    if(/^[A-Z]{2}$/.test(d.home || '')) s.home = d.home;
+    if(typeof d.off === 'string') s.off = d.off.slice(0, 20);
+    if(typeof d.seen === 'string') s.seen = d.seen.slice(0, 40);
+    if(d.sent && typeof d.sent.id === 'string') s.sent = { id: d.sent.id.slice(0, 40), city: String(d.sent.city || '').slice(0, 80), at: Number(d.sent.at) || 0 };
+  }
+  return (LTRIP.st = s);
+}
+function luxTripSave(){
+  var s = LTRIP.st;
+  if(!s) return;
+  try { localStorage.setItem('lux_trip', JSON.stringify({ v: 1, d: s.d, home: s.home, off: s.off, seen: s.seen, sent: s.sent })); } catch(e){}
+}
+function luxTripToday(){ var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+function luxTripTzCc(){ var tz = luxMeteoTzId(); return (tz && luxRadioTzMap()[tz]) || ''; }
+function luxTripRegion(){ // la regione del telefono (it-IT → IT)
+  var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+  for(var i = 0; i < langs.length; i++){ var m = /[-_]([A-Za-z]{2})(?=$|[-_])/.exec(String(langs[i] || '')); if(m) return m[1].toUpperCase(); }
+  return '';
+}
+// un giorno in più nel paese di adesso (una volta al giorno): così il sito impara qual è casa
+function luxTripCount(){
+  var s = luxTripLoad(), cc = luxTripTzCc(), today = luxTripToday();
+  if(!cc) return;
+  var x = s.d[cc] || (s.d[cc] = { n: 0, last: '' });
+  if(x.last === today) return;
+  x.n++; x.last = today;
+  var ks = Object.keys(s.d);
+  if(ks.length > 12){ ks.sort(function(a, b){ return s.d[a].n - s.d[b].n; }); ks.slice(0, ks.length - 12).forEach(function(k){ if(k !== cc) delete s.d[k]; }); }
+  luxTripSave();
+}
+function luxTripHome(){
+  var s = luxTripLoad();
+  if(s.home) return s.home; // scelto toccando «Non sono in viaggio»
+  var best = '', bn = 0, tot = 0;
+  Object.keys(s.d).forEach(function(cc){ var n = s.d[cc].n; tot += n; if(n > bn){ bn = n; best = cc; } });
+  if(bn >= 4 && bn >= tot * 0.6) return best; // il paese dei giorni passati sul sito (almeno 4 e quasi tutti)
+  return luxTripRegion() || best;
+}
+function luxTripAbroad(){ var cc = luxTripTzCc(), h = luxTripHome(); return !!(cc && h && cc !== h); }
+// la città di adesso: la posizione esatta (se data, nello stesso paese, nelle ultime 12 ore), se no quella del fuso orario
+function luxTripCity(){
+  var cc = luxTripTzCc();
+  if(!cc) return null;
+  var s = luxMeteoLoad();
+  if(s.here && s.here.cc === cc && s.here.name && Date.now() - (s.here.at || 0) < 12 * 3600e3) return { name: luxTripLocalName(s.here, true), cc: cc, lat: s.here.lat, lon: s.here.lon, exact: true, tz: luxMeteoTzId() };
+  if(s.tz && s.tz.name && (!s.tz.cc || s.tz.cc === cc)) return { name: luxTripLocalName(s.tz, false), cc: cc, lat: s.tz.lat, lon: s.tz.lon, exact: false, tz: luxMeteoTzId() };
+  return null;
+}
+// il nome della città nella lingua di chi guarda (il meteo lo ricorda nella lingua di quando l'ha cercato): cercato una volta, poi ricordato
+function luxTripLocalName(p, exact){
+  var tz = luxMeteoTzId(), key = (exact ? 'xy|' + luxMeteoKey(p.lat, p.lon) : 'tz|' + tz) + '|' + currentLang;
+  var m = LTRIP.cn;
+  if(!m){ try { m = JSON.parse(localStorage.getItem('lux_trip_cn') || '{}') || {}; } catch(e){ m = {}; } LTRIP.cn = m; }
+  if(m[key]) return m[key];
+  LTRIP.cnTried = LTRIP.cnTried || {};
+  if(!LTRIP.cnTried[key]){
+    LTRIP.cnTried[key] = true;
+    var city = /^(Etc|UTC|GMT|Universal|Zulu)/i.test(tz) ? '' : (tz.split('/').pop() || '').replace(/_/g, ' ');
+    (exact ? luxMeteoReverse(p.lat, p.lon).then(function(r){ return r && r.name; })
+      : luxMeteoGeocode(city || p.name, p.cc || '').then(function(list){ return list && list[0] && list[0].name; })).then(function(nm){
+      nm = String(nm || '').trim().slice(0, 60);
+      if(!nm) return;
+      m[key] = nm;
+      var ks = Object.keys(m);
+      if(ks.length > 8) ks.slice(0, ks.length - 8).forEach(function(k){ delete m[k]; });
+      try { localStorage.setItem('lux_trip_cn', JSON.stringify(m)); } catch(e){}
+      if(nm === p.name) return;
+      LTRIP.cityVal = null;
+      luxTripPaint();
+      if(document.getElementById('rdTrip')) luxTripRadioPaint();
+    }, function(){});
+  }
+  return p.name;
+}
+// la città del fuso orario («Europe/London» → Londra), cercata una volta e ricordata dal meteo
+function luxTripFindCity(){
+  if(LTRIP.cityBusy) return;
+  var s = luxMeteoLoad();
+  if(s.tz) return;
+  var tz = s.tzId, cc = luxTripTzCc();
+  if(!cc) return;
+  var city = /^(Etc|UTC|GMT|Universal|Zulu)/i.test(tz) ? '' : (tz.split('/').pop() || '').replace(/_/g, ' ');
+  var cap = luxMeteoCapitals()[cc] || '';
+  if(!city && !cap) return;
+  LTRIP.cityBusy = true;
+  (city ? luxMeteoGeocode(city, cc) : Promise.resolve([])).then(function(list){
+    return list[0] || (cap ? luxMeteoGeocode(cap, cc).then(function(l2){ return l2[0] || null; }) : null);
+  }).then(function(p){
+    LTRIP.cityBusy = false;
+    if(!p) return;
+    var s2 = luxMeteoLoad();
+    if(!s2.tz){ s2.tz = p; luxMeteoSave(); }
+    luxTripPaint();
+    if(document.getElementById('rdTrip')) luxTripRadioPaint();
+    if(document.getElementById('trpSh') && !LTRIP.sp && luxTripAbroad()){ LTRIP.sp = luxTripCity(); if(LTRIP.sp) luxTripShopsLoad(); else luxTripShopsPaint(); }
+  }, function(){ LTRIP.cityBusy = false; luxTripShopsPaint(); });
+}
+// il nome inglese della città (per cercare le radio per nome e regione)
+function luxTripEn(c){
+  if(!c) return Promise.resolve('');
+  if(c.en) return Promise.resolve(c.en);
+  if(!c.exact){
+    var tz = c.tz || luxMeteoTzId(), n = /^(Etc|UTC|GMT|Universal|Zulu)/i.test(tz) ? '' : (tz.split('/').pop() || '').replace(/_/g, ' ');
+    return Promise.resolve(n || luxMeteoCapitals()[c.cc] || c.name || '');
+  }
+  var k = luxMeteoKey(c.lat, c.lon);
+  if(LTRIP.en[k] !== undefined) return Promise.resolve(LTRIP.en[k]);
+  return luxMeteoJson(LM_REVERSE + '?latitude=' + c.lat + '&longitude=' + c.lon + '&localityLanguage=en', 8000).then(function(d){
+    var n = String((d && (d.city || d.locality)) || '').trim().slice(0, 60);
+    LTRIP.en[k] = n;
+    return n;
+  }, function(){ return ''; });
+}
+function luxTripKm(lat1, lon1, lat2, lon2){
+  var r = Math.PI / 180, dLat = (lat2 - lat1) * r, dLon = (lon2 - lon1) * r;
+  var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+  return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(a)));
+}
+function luxTripFold(x){
+  var s = String(x || '');
+  try { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch(e){}
+  return s.toLowerCase().replace(/[\s\-_.,·|:;()\[\]'"!¡?¿+*\/\\]+/g, ' ').trim();
+}
+
+/* ---- la Radio: le radio della città, in cima ---- */
+function luxTripRadioKey(c){
+  if(!c || !c.cc) return '';
+  return c.cc + '|' + (isFinite(c.lat) && isFinite(c.lon) ? luxMeteoKey(c.lat, c.lon) : luxTripFold(c.en || c.name));
+}
+function luxTripRadioLoad(c){
+  var key = luxTripRadioKey(c);
+  if(!key) return Promise.resolve(null);
+  var x = LTRIP.radio[key];
+  if(x) return x.job || Promise.resolve(x);
+  x = LTRIP.radio[key] = { list: null, job: null, err: false };
+  try { // (ricordate mezz'ora in questa visita)
+    var mem = JSON.parse(sessionStorage.getItem('lux_trip_rd') || 'null');
+    if(mem && mem.k === key && Date.now() - mem.at < 30 * 60e3 && Array.isArray(mem.list)){ x.list = mem.list; luxRadioIndex(x.list); return Promise.resolve(x); }
+  } catch(e){}
+  var geo = isFinite(c.lat) && isFinite(c.lon);
+  x.job = luxTripEn(c).then(function(en){
+    var base = '/json/stations/search?hidebroken=true&order=clickcount&reverse=true&countrycode=' + encodeURIComponent(c.cc);
+    var qs = [];
+    if(geo) qs.push(base + '&has_geo_info=true&geo_lat=' + c.lat + '&geo_long=' + c.lon + '&geo_distance=' + (LTRIP_RD_KM * 1000) + '&limit=150'); // (vicine al centro)
+    if(en){ qs.push(base + '&state=' + encodeURIComponent(en) + '&limit=80'); qs.push(base + '&name=' + encodeURIComponent(en) + '&limit=40'); } // (la regione o il nome)
+    var enF = luxTripFold(en);
+    return Promise.all(qs.map(function(q){ return luxRadioApi(q).then(function(r){ return Array.isArray(r) ? r : []; }, function(){ return null; }); })).then(function(res){
+      if(!res.length || res.every(function(r){ return r === null; })) throw new Error('radio');
+      var rows = [], seen = {};
+      res.forEach(function(r){
+        (r || []).forEach(function(row){
+          if(!row || !row.stationuuid || seen[row.stationuuid]) return;
+          if(String(row.countrycode || '').toUpperCase() !== c.cc) return;
+          var near = false, la = parseFloat(row.geo_lat), lo = parseFloat(row.geo_long);
+          if(geo && isFinite(la) && isFinite(lo) && (la || lo)) near = luxTripKm(c.lat, c.lon, la, lo) <= LTRIP_RD_KM;
+          if(!near && enF.length >= 3) near = (' ' + luxTripFold(row.state) + ' ').indexOf(' ' + enF + ' ') !== -1 || (' ' + luxTripFold(row.name) + ' ').indexOf(' ' + enF + ' ') !== -1;
+          if(!near) return;
+          seen[row.stationuuid] = 1;
+          rows.push(row);
+        });
+      });
+      rows.sort(function(a, b){ return (Number(b.clickcount) || 0) - (Number(a.clickcount) || 0); });
+      var list = luxRadioMerge([], rows).slice(0, 60);
+      list.sort(function(a, b){ return (b.clicks || 0) - (a.clicks || 0); });
+      luxRadioIndex(list);
+      x.list = list; x.job = null;
+      try { sessionStorage.setItem('lux_trip_rd', JSON.stringify({ k: key, at: Date.now(), list: list })); } catch(e){}
+      return x;
+    });
+  }).catch(function(){ x.job = null; x.err = true; return x; });
+  return x.job;
+}
+function luxTripRadioCity(){ return LTRIP.radioCity || (luxTripAbroad() ? luxTripCity() : null); }
+function luxTripRadioPaint(){
+  var box = document.getElementById('rdTrip');
+  if(!box) return;
+  var c = luxTripRadioCity();
+  if(!c || LRV.q || LRV.tag){ if(box.innerHTML) box.innerHTML = ''; box.hidden = true; return; }
+  box.hidden = false;
+  var key = luxTripRadioKey(c), x = LTRIP.radio[key];
+  if(!x){
+    luxTripRadioLoad(c).then(function(){ luxTripRadioPaint(); try { luxRadioPaint(); luxRadioRcWatch(); } catch(e){} });
+    x = LTRIP.radio[key] || {};
+  }
+  var name = c.name || '', head = t('trip.radioHead').replace('{city}', name), body;
+  if(x.err) body = '<p class="rd-note">' + escapeHtml(t('trip.radioErr').replace('{city}', name)) + '</p><div class="rd-morebox"><button type="button" class="rd-pillbtn" data-trip-rdretry>' + escapeHtml(t('trip.retry')) + '</button></div>';
+  else if(!x.list) body = '<p class="rd-note trp-rd-wait">' + escapeHtml(t('trip.radioLoading').replace('{city}', name)) + '</p>';
+  else if(!x.list.length) body = '<p class="rd-note">' + escapeHtml(t('trip.radioNone').replace('{city}', name)) + '</p>';
+  else {
+    var show = LTRIP.radioAll ? x.list : x.list.slice(0, 8);
+    body = '<p class="trp-rd-sub">' + escapeHtml(t(LTRIP.radioCity ? 'trip.radioSubVisit' : 'trip.radioSub')) + '</p><div class="rd-rows">' + show.map(luxRadioRowHtml).join('') + '</div>' +
+      (x.list.length > 8 ? '<div class="rd-morebox"><button type="button" class="rd-pillbtn" data-trip-rdall aria-expanded="' + (LTRIP.radioAll ? 'true' : 'false') + '">' +
+        escapeHtml(LTRIP.radioAll ? t('trip.radioLess') : t('trip.radioAll').replace('{n}', luxRadioNum(x.list.length))) + '</button></div>' : '');
+  }
+  box.innerHTML = '<section class="trp-rd" aria-label="' + escapeHtml(head) + '"><h3 class="rd-label trp-rd-h">' + LTRIP_ICO.pin + '<span>' + escapeHtml(head) + '</span>' +
+    '<span class="rd-flag" aria-hidden="true">' + luxRadioFlag(c.cc) + '</span></h3>' + body + '</section>';
+}
+// dalla Home: la Radio con le radio della città in cima (row: il viaggio di Nox, per chi non è lì)
+function luxTripRadioOpen(row){
+  if(row){
+    var nm = row.names && typeof row.names === 'object' ? row.names : {};
+    LTRIP.radioCity = { name: luxTripRowCity(row), cc: String(row.cc || '').toUpperCase(), lat: row.lat == null ? NaN : Number(row.lat), lon: row.lon == null ? NaN : Number(row.lon), en: String(nm.en || row.city || ''), exact: false, tz: '' };
+    if(!/^[A-Z]{2}$/.test(LTRIP.radioCity.cc)){ LTRIP.radioCity = null; return; }
+  } else LTRIP.radioCity = null;
+  LTRIP.radioAll = false;
+  if(LRV.q || LRV.tag){ LRV.q = ''; LRV.tag = ''; LRV.list = []; LRV.err = false; } // (la vista normale: in cima la città)
+  try { luxRadioCloseMenus(); } catch(e){}
+  openLuxRadio();
+  setTimeout(function(){ var b = document.getElementById('rdBody'); if(b) b.scrollTop = 0; luxTripRadioPaint(); }, 30);
+}
+function luxTripRadioClosed(){ LTRIP.radioCity = null; LTRIP.radioAll = false; }
+
+/* ---- le fumetterie vicine (OpenStreetMap) ---- */
+function luxTripShopsPlace(){
+  var c = luxTripCity();
+  if(luxTripAbroad()) return c; // la città del viaggio (o la posizione esatta)
+  if(c && c.exact) return c;
+  var cur = typeof luxMeteoCur === 'function' ? luxMeteoCur() : null;
+  if(cur && (cur.kind === 'here' || cur.kind === 'place') && isFinite(cur.lat)) return { name: cur.name, cc: cur.cc, lat: cur.lat, lon: cur.lon, exact: cur.kind === 'here', tz: cur.kind === 'here' ? luxMeteoTzId() : null };
+  return null; // a casa, senza un posto scelto: dove cercare lo dice chi guarda (posizione esatta o una città)
+}
+function luxTripShopsOpen(place){
+  LTRIP.sp = place || luxTripShopsPlace();
+  LTRIP.spR = 6000; LTRIP.spMsg = '';
+  luxSheet('<div class="trp-sh" id="trpSh"></div>', function(){ luxTripShopsPaint(); });
+  if(LTRIP.sp) luxTripShopsLoad();
+  else if(luxTripAbroad()) luxTripFindCity();
+}
+function luxTripShopsQuery(lat, lon, r){
+  var A = '(around:' + r + ',' + lat + ',' + lon + ')';
+  var nm = 'comic|fumett|manga|anime|bande dessin|c[oó]mic|comix|quadrinh|gibi|historiet|graphic novel|コミック|漫画|まんが|アニメ|комикс|манга|만화';
+  return '[out:json][timeout:25];(' +
+    'nwr' + A + '["shop"~"^(comics|comic|anime|manga)$"];' +
+    'nwr' + A + '["shop"="books"]["books"~"comic|manga",i];' +
+    'nwr' + A + '["anime:manga"="yes"];' +
+    'nwr' + A + '["shop"~"^(books|games|collector|toys|hobby|gift|video_games|model|variety_store)$"]["name"~"' + nm + '",i];' +
+    ');out center tags 120;';
+}
+// una richiesta sola (nessun nuovo tentativo automatico: «Riprova» lo decide chi guarda); il sito si presenta con l'origine (Referer)
+function luxTripOverpass(q){
+  var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  var tm = setTimeout(function(){ if(ctrl) ctrl.abort(); }, 30000);
+  var opt = { credentials: 'omit' };
+  if(ctrl) opt.signal = ctrl.signal;
+  return fetch(LTRIP_OVERPASS + '?data=' + encodeURIComponent(q), opt).then(function(r){
+    clearTimeout(tm);
+    if(!r.ok) throw new Error('overpass ' + r.status);
+    return r.json();
+  }, function(e){ clearTimeout(tm); throw e; }).then(function(d){
+    if(!d || !Array.isArray(d.elements)) throw new Error('overpass');
+    return d;
+  });
+}
+function luxTripShopsCache(key, list){
+  var m = {};
+  try { m = JSON.parse(localStorage.getItem('lux_trip_shops') || '{}') || {}; } catch(e){ m = {}; }
+  if(list === undefined){ var x = m[key]; return x && Array.isArray(x.list) && Date.now() - (x.at || 0) < LTRIP_SHOPS_TTL ? x.list : null; }
+  m[key] = { at: Date.now(), list: list };
+  var ks = Object.keys(m).sort(function(a, b){ return (m[b].at || 0) - (m[a].at || 0); });
+  ks.slice(6).forEach(function(k){ delete m[k]; }); // (al massimo 6 zone)
+  try { localStorage.setItem('lux_trip_shops', JSON.stringify(m)); } catch(e){}
+  return list;
+}
+function luxTripShopKind(tg){
+  var shop = String(tg.shop || ''), nm = String(tg.name || '').toLowerCase(), books = String(tg.books || '').toLowerCase();
+  if(shop === 'anime' || /anime|アニメ|аниме/.test(nm)) return 'anime';
+  if(shop === 'manga' || tg['anime:manga'] === 'yes' || /manga/.test(books) || /manga|漫画|まんが|манга|만화/.test(nm)) return 'manga';
+  if(/^(games|video_games|toys|hobby|model|collector)$/.test(shop) && !/comic|fumett|c[oó]mic|comix|quadrinh|bande dessin|コミック|комикс/.test(nm)) return 'games';
+  return 'comics';
+}
+function luxTripAddr(tg, cc){
+  var full = String(tg['addr:full'] || '').replace(/\s+/g, ' ').trim();
+  if(full) return full.slice(0, 120);
+  var st = String(tg['addr:street'] || tg['addr:place'] || '').replace(/\s+/g, ' ').trim(), n = String(tg['addr:housenumber'] || '').trim();
+  if(!st) return '';
+  var first = /^(GB|US|CA|AU|NZ|IE|FR|LU|IN|PH|SG|ZA|MY|HK|TH|IL)$/.test(cc || ''); // (il numero prima della via)
+  return (n ? (first ? n + ' ' + st : st + ' ' + n) : st).slice(0, 120);
+}
+function luxTripShopClean(el, p){
+  var tg = el && el.tags;
+  if(!tg) return null;
+  var lat = el.lat != null ? Number(el.lat) : el.center ? Number(el.center.lat) : NaN, lon = el.lon != null ? Number(el.lon) : el.center ? Number(el.center.lon) : NaN;
+  if(!isFinite(lat) || !isFinite(lon)) return null;
+  var name = String(tg.name || tg['name:' + currentLang] || tg['name:en'] || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+  if(!name || tg.disused === 'yes' || tg['disused:shop'] || tg.shop === 'vacant') return null;
+  var alt = String(tg['name:' + currentLang] || tg['name:en'] || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+  if(alt && (luxTripFold(alt) === luxTripFold(name) || /^[\x00-\x7F\u00C0-\u024F]+$/.test(name))) alt = ''; // (il nome in alfabeto latino basta)
+  var web = String(tg.website || tg['contact:website'] || tg.url || '').trim().split(/\s*;\s*/)[0];
+  if(web && !/^https?:\/\//i.test(web) && /^[a-z0-9.-]+\.[a-z]{2,}(\/\S*)?$/i.test(web)) web = 'https://' + web;
+  if(!/^https?:\/\/[^\s"'<>]+$/i.test(web)) web = '';
+  var tel = String(tg.phone || tg['contact:phone'] || '').split(/\s*;\s*/)[0].replace(/[^\d+]/g, '');
+  if(tel.length < 6 || tel.length > 16) tel = '';
+  return { id: el.type + '/' + el.id, name: name, alt: alt, lat: lat, lon: lon, km: luxTripKm(p.lat, p.lon, lat, lon), kind: luxTripShopKind(tg),
+    addr: luxTripAddr(tg, p.cc), oh: String(tg.opening_hours || '').replace(/\s+/g, ' ').trim().slice(0, 200), web: web.slice(0, 300), tel: tel };
+}
+function luxTripShopsKey(p, r){ return luxMeteoKey(p.lat, p.lon) + '|' + r; }
+function luxTripShopsLoad(force){
+  var p = LTRIP.sp;
+  if(!p || !isFinite(p.lat) || !isFinite(p.lon)){ luxTripShopsPaint(); return; }
+  var r = LTRIP.spR, key = luxTripShopsKey(p, r), x = LTRIP.shops[key];
+  if(x && !force && (x.busy || x.list)){ luxTripShopsPaint(); return; }
+  var mem = force ? null : luxTripShopsCache(key);
+  if(mem){ LTRIP.shops[key] = { busy: false, list: mem, err: false }; luxTripShopsPaint(); return; } // (già cercati negli ultimi 7 giorni)
+  x = LTRIP.shops[key] = { busy: true, list: null, err: false };
+  luxTripShopsPaint();
+  var lat = Math.round(p.lat * 100) / 100, lon = Math.round(p.lon * 100) / 100; // (la zona, circa 1 km)
+  luxTripOverpass(luxTripShopsQuery(lat, lon, r)).then(function(d){
+    var seen = {}, list = [];
+    d.elements.forEach(function(el){
+      var s = luxTripShopClean(el, p);
+      if(!s) return;
+      var k = luxTripFold(s.name) + '|' + Math.round(s.lat * 400) + ',' + Math.round(s.lon * 400); // (lo stesso negozio come punto e come edificio)
+      if(seen[k]) return;
+      seen[k] = 1;
+      list.push(s);
+    });
+    list.sort(function(a, b){ return a.km - b.km; });
+    x.busy = false; x.list = luxTripShopsCache(key, list.slice(0, 40));
+    if(LTRIP.sp === p) luxTripShopsPaint();
+  }, function(){ x.busy = false; x.err = true; if(LTRIP.sp === p) luxTripShopsPaint(); });
+}
+// gli orari scritti come in OpenStreetMap («Mo-Sa 10:00-19:00; Su 12:00-17:00»): aperto adesso? (null = non so leggerli)
+function luxTripOhDays(spec){
+  var on = [false, false, false, false, false, false, false];
+  var ok = String(spec).split(',').every(function(part){
+    var m = /^(Mo|Tu|We|Th|Fr|Sa|Su)(?:-(Mo|Tu|We|Th|Fr|Sa|Su))?$/.exec(part.trim());
+    if(!m) return false;
+    var a = LTRIP_DAYS.indexOf(m[1]), b = m[2] ? LTRIP_DAYS.indexOf(m[2]) : a;
+    for(var i = a, k = 0; k < 7; i = (i + 1) % 7, k++){ on[i] = true; if(i === b) break; }
+    return true;
+  });
+  return ok ? on : null;
+}
+function luxTripHm(m){ m = ((m % 1440) + 1440) % 1440; return ('0' + Math.floor(m / 60)).slice(-2) + ':' + ('0' + m % 60).slice(-2); }
+function luxTripOh(oh, now){
+  oh = String(oh || '').trim();
+  if(!oh || !now) return null;
+  if(/^24\/7$/.test(oh)) return { open: true, until: '', next: '' };
+  var spans = null, ok = true, DR = '(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:\\s*-\\s*(?:Mo|Tu|We|Th|Fr|Sa|Su))?';
+  oh.replace(/(\d)\s*,\s*(?=(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)\b)/g, '$1;').split(/\s*;\s*/).forEach(function(rule){
+    if(!ok || !rule) return;
+    if(/^(PH|SH)\b/.test(rule)) return; // (i festivi: non si sa se oggi lo è)
+    var dm = new RegExp('^(' + DR + '(?:\\s*,\\s*' + DR + ')*)(?:\\s*,\\s*PH)?\\s*').exec(rule), days = null, rest = rule;
+    if(dm && dm[1]){ days = luxTripOhDays(dm[1].replace(/\s+/g, '')); rest = rule.slice(dm[0].length).trim(); if(!days){ ok = false; return; } }
+    if(days && !days[now.d]) return;
+    if(/^(off|closed)$/i.test(rest)){ spans = []; return; }
+    if(/^24\/7$/.test(rest) || /^00:00-24:00$/.test(rest)){ spans = [[0, 1440]]; return; }
+    var sp = [];
+    var good = rest !== '' && rest.split(/\s*,\s*/).every(function(x){
+      var m = /^(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})\+?$/.exec(x);
+      if(!m) return false;
+      var a = +m[1] * 60 + +m[2], b = +m[3] * 60 + +m[4];
+      if(b <= a) b += 1440; // (dopo mezzanotte)
+      sp.push([a, b]);
+      return true;
+    });
+    if(!good){ ok = false; return; }
+    spans = sp; // (una regola dopo l'altra: vale l'ultima che parla di oggi)
+  });
+  if(!ok) return null;
+  spans = spans || [];
+  for(var i = 0; i < spans.length; i++) if(now.m >= spans[i][0] && now.m < spans[i][1]) return { open: true, until: luxTripHm(spans[i][1]), next: '' };
+  var next = spans.filter(function(x){ return x[0] > now.m; }).sort(function(a, b){ return a[0] - b[0]; })[0];
+  return { open: false, until: '', next: next ? luxTripHm(next[0]) : '' };
+}
+function luxTripNowIn(tz){ // {d: 0..6 (lunedì = 0), m: minuti dalla mezzanotte}, nel fuso del negozio
+  var d = new Date();
+  if(tz){
+    try {
+      var p = {};
+      new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(d).forEach(function(x){ p[x.type] = x.value; });
+      var wd = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(p.weekday);
+      if(wd >= 0) return { d: wd, m: (+p.hour % 24) * 60 + (+p.minute) };
+    } catch(e){}
+  }
+  return { d: (d.getDay() + 6) % 7, m: d.getHours() * 60 + d.getMinutes() };
+}
+function luxTripDayNames(){
+  if(LTRIP.dn && LTRIP.dnLang === currentLang) return LTRIP.dn;
+  var m = {};
+  LTRIP_DAYS.forEach(function(k, i){
+    try { m[k] = new Intl.DateTimeFormat(luxRadioLocale(), { weekday: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2024, 0, 1 + i, 12))); } catch(e){ m[k] = k; }
+  });
+  LTRIP.dnLang = currentLang;
+  return (LTRIP.dn = m);
+}
+function luxTripOhText(oh){
+  var dn = luxTripDayNames();
+  return String(oh || '').replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su)\b/g, function(x){ return dn[x] || x; })
+    .replace(/\b(off|closed)\b/gi, t('trip.closedWord')).replace(/\bPH\b/g, t('trip.holidays')).replace(/\s*;\s*/g, ' · ').slice(0, 110);
+}
+function luxTripDist(km){
+  var loc = luxRadioLocale(), mi = /-(US|GB|LR|MM)\b/i.test(String(navigator.language || ''));
+  var f = function(v, dg){ try { return new Intl.NumberFormat(loc, { maximumFractionDigits: dg }).format(v); } catch(e){ return String(Math.round(v * 10) / 10); } };
+  if(mi){ var m = km / 1.609344; return f(m, m < 10 ? 1 : 0) + ' mi'; }
+  return km < 1 ? f(Math.max(10, Math.round(km * 100) * 10), 0) + ' m' : f(km, km < 10 ? 1 : 0) + ' km';
+}
+function luxTripDirUrl(s){
+  var ios = /iPad|iPhone|iPod/.test(navigator.userAgent || '') || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  return ios ? 'https://maps.apple.com/?daddr=' + s.lat + ',' + s.lon + '&q=' + encodeURIComponent(s.name)
+    : 'https://www.google.com/maps/dir/?api=1&destination=' + s.lat + ',' + s.lon;
+}
+function luxTripShopHtml(s, now){
+  var st = now ? luxTripOh(s.oh, now) : null, stTx = '';
+  if(st && st.open) stTx = st.until && st.until !== '00:00' ? t('trip.openUntil').replace('{t}', st.until) : t('trip.openNow');
+  else if(st) stTx = st.next ? t('trip.opensAt').replace('{t}', st.next) : t('trip.closedNow');
+  var acts = '<a class="trp-act trp-act--go" href="' + escapeHtml(luxTripDirUrl(s)) + '" target="_blank" rel="noopener">' + LTRIP_ICO.go + '<span>' + escapeHtml(t('trip.directions')) + '</span></a>' +
+    (s.web ? '<a class="trp-act" href="' + escapeHtml(s.web) + '" target="_blank" rel="noopener nofollow">' + LTRIP_ICO.web + '<span>' + escapeHtml(t('trip.website')) + '</span></a>' : '') +
+    (s.tel ? '<a class="trp-act" href="tel:' + escapeHtml(s.tel) + '">' + LTRIP_ICO.tel + '<span>' + escapeHtml(t('trip.call')) + '</span></a>' : '');
+  return '<li class="trp-shop trp-shop--' + s.kind + '">' +
+    '<div class="trp-shop-top"><h3 class="trp-shop-nm" dir="auto">' + escapeHtml(s.name) + (s.alt ? '<span class="trp-shop-alt" dir="auto">' + escapeHtml(s.alt) + '</span>' : '') + '</h3>' +
+      '<span class="trp-shop-km">' + escapeHtml(luxTripDist(s.km)) + '</span></div>' +
+    '<p class="trp-shop-meta"><span class="trp-chip">' + escapeHtml(t('trip.kind.' + s.kind)) + '</span>' +
+      (stTx ? '<span class="trp-open' + (st.open ? ' is-open' : ' is-closed') + '">' + escapeHtml(stTx) + '</span>' : '') + '</p>' +
+    (s.addr ? '<p class="trp-shop-addr" dir="auto">' + escapeHtml(s.addr) + '</p>' : '') +
+    (s.oh ? '<p class="trp-shop-oh" dir="auto">' + escapeHtml(luxTripOhText(s.oh)) + '</p>' : '') +
+    '<div class="trp-shop-acts">' + acts + '</div></li>';
+}
+function luxTripShopsListHtml(p, x){
+  if(!p) return '<p class="trp-sh-note">' + escapeHtml(LTRIP.cityBusy || LTRIP.locating ? t('trip.locating') : t('trip.shopsNoPlace')) + '</p>';
+  if(!x || x.busy) return '<div class="trp-skel" aria-hidden="true"><i></i><i></i><i></i></div><p class="trp-sh-note">' + escapeHtml(t('trip.shopsLoading')) + '</p>';
+  if(x.err) return '<p class="trp-sh-note">' + escapeHtml(t('trip.shopsErr')) + '</p><button type="button" class="btn btn-ghost btn-sm" data-trip-retry>' + escapeHtml(t('trip.retry')) + '</button>';
+  var wider = LTRIP.spR < 30000 ? '<button type="button" class="btn btn-ghost btn-sm trp-wider" data-trip-wider>' + escapeHtml(t('trip.shopsWider').replace('{km}', luxRadioNum(30))) + '</button>' : '';
+  if(!x.list.length) return '<p class="trp-sh-note">' + escapeHtml(t('trip.shopsNone')) + '</p>' + wider;
+  var now = p.tz === null ? null : luxTripNowIn(p.tz); // (un posto scelto nel meteo: il fuso non si sa, gli orari solo scritti)
+  return '<p class="trp-sh-count">' + escapeHtml(t('trip.shopsCount').replace('{n}', luxRadioNum(x.list.length))) + '</p><ul class="trp-shops">' +
+    x.list.map(function(s){ return luxTripShopHtml(s, now); }).join('') + '</ul>' + (x.list.length < 4 ? wider : '');
+}
+function luxTripShopsPaint(){
+  var el = document.getElementById('trpSh');
+  if(!el) return;
+  var p = LTRIP.sp, x = p && isFinite(p.lat) ? LTRIP.shops[luxTripShopsKey(p, LTRIP.spR)] : null;
+  var title = p && !p.exact ? t('trip.shopsTitle').replace('{city}', p.name || '') : t('trip.shopsTitleHere');
+  var where = p ? (p.exact ? t('trip.shopsAroundHere') : t('trip.shopsAround').replace('{place}', p.name || '')) : '';
+  var h = '<h2 class="trp-sh-t" id="trpShT">' + LTRIP_ICO.shop + '<span dir="auto">' + escapeHtml(title) + '</span></h2>' +
+    '<div class="trp-sh-where">' + (where ? '<span dir="auto">' + (p.cc ? '<span aria-hidden="true">' + luxRadioFlag(p.cc) + '</span> ' : '') + escapeHtml(where) + '</span>' : '') +
+      (p && p.exact ? '' : '<button type="button" class="trp-link" data-trip-exact' + (LTRIP.locating ? ' disabled' : '') + '>' + LTRIP_ICO.pin + '<span>' + escapeHtml(LTRIP.locating ? t('trip.locating') : t('trip.exactBtn')) + '</span></button>') + '</div>' +
+    (p && p.exact ? '' : '<p class="trp-fine">' + escapeHtml(t('trip.exactWhy')) + '</p>') +
+    '<form class="trp-search" data-trip-search role="search"><input type="search" name="q" maxlength="80" placeholder="' + escapeHtml(t('trip.searchPh')) + '" aria-label="' + escapeHtml(t('trip.searchPh')) + '" autocomplete="off" enterkeyhint="search">' +
+      '<button type="submit" class="btn btn-ghost btn-sm">' + escapeHtml(t('trip.searchBtn')) + '</button></form>' +
+    (LTRIP.spMsg ? '<p class="trp-msg" role="status">' + escapeHtml(LTRIP.spMsg) + '</p>' : '') +
+    '<div class="trp-sh-list" aria-live="polite">' + luxTripShopsListHtml(p, x) + '</div>' +
+    '<p class="trp-sh-src">' + escapeHtml(t('trip.osm')) + ' <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></p>';
+  var inp = el.querySelector('input[name=q]'), val = inp ? inp.value : '', foc = !!(inp && document.activeElement === inp);
+  if(luxIsRtl()) el.setAttribute('dir', 'rtl'); else el.removeAttribute('dir');
+  el.innerHTML = h;
+  if(val){ var i2 = el.querySelector('input[name=q]'); if(i2){ i2.value = val; if(foc) i2.focus(); } }
+}
+function luxTripSearch(q){
+  q = String(q || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+  if(q.length < 2) return;
+  LTRIP.spMsg = '';
+  LTRIP.sp = null; LTRIP.cityBusy = true; luxTripShopsPaint();
+  luxMeteoJson(LM_GEOCODE + '?name=' + encodeURIComponent(q) + '&count=1&format=json&language=' + encodeURIComponent(luxMeteoLangCode()), 8000).then(function(d){
+    LTRIP.cityBusy = false;
+    var r = d && Array.isArray(d.results) ? d.results[0] : null;
+    if(!r || !isFinite(r.latitude) || !isFinite(r.longitude)){ LTRIP.spMsg = t('trip.searchNone').replace('{q}', q); luxTripShopsPaint(); return; }
+    LTRIP.sp = { name: String(r.name || q).slice(0, 60), cc: String(r.country_code || '').toUpperCase().slice(0, 2), lat: Math.round(r.latitude * 100) / 100, lon: Math.round(r.longitude * 100) / 100,
+      exact: false, tz: /^[A-Za-z_]+\/[A-Za-z_\/+-]+$/.test(String(r.timezone || '')) ? r.timezone : null };
+    LTRIP.spR = 6000;
+    luxTripShopsLoad();
+  }, function(){ LTRIP.cityBusy = false; LTRIP.spMsg = t('trip.shopsErr'); luxTripShopsPaint(); });
+}
+// «Posizione esatta»: la città giusta (anche se il fuso dice un'altra città) e i negozi più vicini; la zona arrotondata a circa 1 km
+function luxTripLocate(){
+  if(LTRIP.locating) return;
+  if(!('geolocation' in navigator)){ luxToast(t('trip.locFail')); return; }
+  LTRIP.locating = true;
+  luxTripPaint(); luxTripShopsPaint();
+  navigator.geolocation.getCurrentPosition(function(pos){
+    var lat = Math.round(pos.coords.latitude * 100) / 100, lon = Math.round(pos.coords.longitude * 100) / 100;
+    luxMeteoReverse(lat, lon).then(function(r){
+      LTRIP.locating = false;
+      var s = luxMeteoLoad(), p = luxMeteoPlace({ name: r.name || t('meteo.hereName'), admin: r.admin, cc: r.cc, lat: lat, lon: lon });
+      if(p){ p.at = Date.now(); s.here = p; luxMeteoSave(); try { luxMeteoRender(); } catch(e){} }
+      if(p && document.getElementById('trpSh')){ LTRIP.sp = { name: p.name, cc: p.cc, lat: p.lat, lon: p.lon, exact: true, tz: luxMeteoTzId() }; LTRIP.spR = 6000; luxTripShopsLoad(); }
+      LTRIP.cityVal = null;
+      luxTripPaint();
+      if(document.getElementById('rdTrip')) luxTripRadioPaint();
+    });
+  }, function(err){
+    LTRIP.locating = false;
+    luxTripPaint(); luxTripShopsPaint();
+    luxToast(t(err && err.code === 1 ? 'trip.locDenied' : 'trip.locFail'));
+  }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 10 * 60e3 });
+}
+
+/* ---- il viaggio di Nox (tabella nox_viaggi: la città, mai la posizione) ---- */
+function luxTripRowsLoad(force){
+  if(!SUPABASE_URL) return Promise.resolve([]);
+  if(LTRIP.rowsBusy) return LTRIP.rowsBusy;
+  if(!force && LTRIP.rows && Date.now() - LTRIP.rowsAt < 10 * 60e3) return Promise.resolve(LTRIP.rows);
+  if(!force && !LTRIP.rows){
+    try {
+      var mem = JSON.parse(sessionStorage.getItem('lux_trip_rows') || 'null');
+      if(mem && Date.now() - mem.at < 10 * 60e3 && Array.isArray(mem.rows)){ LTRIP.rows = mem.rows; LTRIP.rowsAt = mem.at; return Promise.resolve(mem.rows); }
+    } catch(e){}
+  }
+  LTRIP.rowsBusy = fetch(SUPABASE_URL + '/rest/v1/nox_viaggi?select=id,city,cc,names,lat,lon,created_at,ended_at&order=created_at.desc&limit=6', { headers: { 'apikey': SUPABASE_ANON_KEY } }).then(function(r){
+    if(r.status === 404){ LTRIP.noTable = true; return []; } // (il file SQL della v325 non c'è ancora)
+    return r.ok ? r.json() : null;
+  }).catch(function(){ return null; }).then(function(rows){
+    LTRIP.rowsBusy = null;
+    if(rows === null) return LTRIP.rows || [];
+    rows = (Array.isArray(rows) ? rows : []).filter(function(x){ return x && /^[0-9a-f-]{36}$/i.test(String(x.id || '')) && x.city; }).map(function(x){
+      return { id: String(x.id).toLowerCase(), city: String(x.city).slice(0, 80), cc: String(x.cc || '').toUpperCase().slice(0, 2), names: x.names && typeof x.names === 'object' ? x.names : {},
+        lat: x.lat == null ? null : Number(x.lat), lon: x.lon == null ? null : Number(x.lon), created_at: x.created_at, ended_at: x.ended_at || null };
+    });
+    LTRIP.rows = rows; LTRIP.rowsAt = Date.now();
+    try { sessionStorage.setItem('lux_trip_rows', JSON.stringify({ at: LTRIP.rowsAt, rows: rows })); } catch(e){}
+    return rows;
+  });
+  return LTRIP.rowsBusy;
+}
+function luxTripActive(){ var r = (LTRIP.rows || [])[0]; return r && !r.ended_at ? r : null; }
+function luxTripRowById(id){ return (LTRIP.rows || []).filter(function(x){ return x.id === id; })[0] || null; }
+function luxTripRowCity(row){ var n = row && row.names && typeof row.names === 'object' ? row.names : {}; return String(n[currentLang] || n.en || (row && row.city) || '').slice(0, 80); }
+function luxTripRpc(name, body){
+  var session = getSession();
+  if(!SUPABASE_URL || !session || !session.access_token) return Promise.reject(new Error('auth'));
+  return fetch(SUPABASE_URL + '/rest/v1/rpc/' + name, {
+    method: 'POST', headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + session.access_token, 'Content-Type': 'application/json' }, body: JSON.stringify(body || {})
+  }).then(function(r){
+    return r.text().then(function(tx){
+      var j = null;
+      try { j = tx ? JSON.parse(tx) : null; } catch(e){}
+      if(!r.ok){ var er = new Error('rpc ' + r.status); er.status = r.status; er.code = j && j.code; throw er; }
+      return j;
+    });
+  });
+}
+// il nome della città nelle 14 lingue e il suo centro (mai la posizione di chi viaggia)
+function luxTripNames(city, c){
+  var cc = c && c.cc ? '&countryCode=' + encodeURIComponent(c.cc) : '';
+  return Promise.all(LTRIP_LANGS.map(function(lang){
+    return luxMeteoJson(LM_GEOCODE + '?name=' + encodeURIComponent(city) + '&count=1&format=json&language=' + (lang === 'pnb' ? 'pa' : lang) + cc, 8000)
+      .then(function(d){ return d && Array.isArray(d.results) && d.results[0] || null; }, function(){ return null; });
+  })).then(function(res){
+    var names = {}, first = null;
+    res.forEach(function(r, i){ if(r && r.name){ names[LTRIP_LANGS[i]] = String(r.name).slice(0, 80); if(!first) first = r; } });
+    names[currentLang] = city; // (nella lingua di chi scrive, la città come l'ha scritta)
+    return { names: names, lat: first && isFinite(first.latitude) ? Math.round(first.latitude * 100) / 100 : null, lon: first && isFinite(first.longitude) ? Math.round(first.longitude * 100) / 100 : null };
+  });
+}
+function luxTripNotify(){
+  if(LTRIP.sending || !isAdmin()) return;
+  var inp = document.getElementById('trpCityIn');
+  var city = String(inp ? inp.value : '').replace(/\s+/g, ' ').trim().slice(0, 60), c = luxTripCity() || {};
+  if(!city){ if(inp) inp.focus(); return; }
+  LTRIP.cityVal = city;
+  LTRIP.sending = true; LTRIP.msg = ''; luxTripPaint();
+  luxTripNames(city, c).then(function(nm){
+    return luxTripRpc('lux_nox_viaggio', { p_city: city, p_cc: c.cc || null, p_names: nm.names, p_lat: nm.lat, p_lon: nm.lon });
+  }).then(function(r){
+    LTRIP.sending = false;
+    if(r && r.ok === false && r.motivo === 'presto'){ LTRIP.msg = t('trip.notifySoon'); LTRIP.msgKind = 'warn'; }
+    else if(r && r.ok && r.id){
+      var s = luxTripLoad();
+      s.sent = { id: String(r.id).toLowerCase(), city: city, at: Date.now() }; luxTripSave();
+      LTRIP.msg = r.gia ? t('trip.notifyAlready').replace('{city}', city) : t('trip.notifySent').replace('{n}', luxRadioNum(Number(r.avvisati) || 0));
+      LTRIP.msgKind = 'ok';
+      luxTripRowsLoad(true).then(luxTripPaint);
+    } else { LTRIP.msg = t('trip.notifyErr'); LTRIP.msgKind = 'warn'; }
+    luxTripPaint();
+  }, function(e){
+    LTRIP.sending = false;
+    LTRIP.msg = e && (e.status === 404 || e.code === 'PGRST202') ? t('trip.notifyNoSql') : t('trip.notifyErr');
+    LTRIP.msgKind = 'warn';
+    luxTripPaint();
+  });
+}
+function luxTripEnd(){
+  if(!isAdmin() || LTRIP.sending) return;
+  LTRIP.sending = true; luxTripPaint();
+  luxTripRpc('lux_nox_rientro', {}).then(function(){
+    var s = luxTripLoad(); s.sent = null; luxTripSave();
+    LTRIP.sending = false; LTRIP.msg = t('trip.notifyEnded'); LTRIP.msgKind = 'ok';
+    return luxTripRowsLoad(true);
+  }).then(luxTripPaint, function(e){
+    LTRIP.sending = false;
+    LTRIP.msg = e && (e.status === 404 || e.code === 'PGRST202') ? t('trip.notifyNoSql') : t('trip.notifyErr'); LTRIP.msgKind = 'warn';
+    luxTripPaint();
+  });
+}
+// tornando a casa con il dispositivo da cui è partito l'avviso, l'avviso si toglie da solo (nessuno riceve niente)
+function luxTripAutoReturn(){
+  var s = luxTripLoad();
+  if(!s.sent || !isAdmin() || !luxTripTzCc() || luxTripAbroad()) return;
+  if(Date.now() - s.sent.at > 30 * 864e5){ s.sent = null; luxTripSave(); return; }
+  luxTripRpc('lux_nox_rientro', {}).then(function(){ s.sent = null; luxTripSave(); luxTripRowsLoad(true).then(luxTripPaint); }, function(){});
+}
+
+/* ---- la Home: «Sei a Londra» e «Nox si trova a Londra» ---- */
+function luxTripBand(){
+  var hero = luxRadioHomeHero();
+  if(!hero) return null;
+  var b = document.getElementById('nox-viaggio');
+  if(!b){
+    b = document.createElement('section');
+    b.id = 'nox-viaggio';
+    b.className = 'trp-band';
+    b.hidden = true;
+    hero.parentNode.insertBefore(b, hero);
+  }
+  var pf = document.getElementById('luxPfBand'); // all'estero in cima alla Home; la sola striscia di Nox sotto il profilo di LUX COMICS
+  if(pf && pf.parentNode === b.parentNode){
+    if(LTRIP.top){ if(b.nextSibling !== pf) pf.parentNode.insertBefore(b, pf); }
+    else if(pf.nextSibling !== b) pf.parentNode.insertBefore(b, pf.nextSibling);
+  }
+  return b;
+}
+function luxTripNotifyHtml(c, cc){
+  var s = luxTripLoad(), row = luxTripActive(), sentHere = !!(row && s.sent && s.sent.id === row.id);
+  var h = '<div class="trp-notify" role="group" aria-labelledby="trpNtT"><h3 class="trp-notify-t" id="trpNtT">' + LTRIP_ICO.mega + '<span>' + escapeHtml(t('trip.notifyHead')) + '</span></h3>';
+  if(sentHere){
+    h += '<p class="trp-balloon is-sent" dir="auto">✓ ' + escapeHtml(t('trip.bannerTitle').replace('{city}', luxTripRowCity(row))) + ' <span aria-hidden="true">' + luxRadioFlag(row.cc) + '</span></p>' +
+      '<button type="button" class="btn btn-ghost btn-sm" data-trip-end' + (LTRIP.sending ? ' disabled' : '') + '>' + escapeHtml(t('trip.notifyEnd')) + '</button>';
+  } else {
+    var val = LTRIP.cityVal != null ? LTRIP.cityVal : (c && c.name) || '', parts = t('trip.bannerTitle').split('{city}');
+    h += '<p class="trp-balloon" dir="auto">' + escapeHtml(parts[0]) +
+      '<input type="text" id="trpCityIn" class="trp-city-in" maxlength="60" value="' + escapeHtml(val) + '" aria-label="' + escapeHtml(t('trip.notifyCity')) + '" autocomplete="off" dir="auto" size="' + Math.max(6, Math.min(18, val.length + 1)) + '">' +
+      escapeHtml(parts[1] || '') + ' <span aria-hidden="true">' + luxRadioFlag(cc) + '</span></p>' +
+      '<p class="trp-fine">' + escapeHtml(t('trip.notifyNote')) + '</p>' +
+      '<button type="button" class="btn btn-primary btn-sm" data-trip-notify' + (LTRIP.sending ? ' disabled' : '') + '>' + escapeHtml(LTRIP.sending ? t('trip.notifySending') : t('trip.notifyBtn')) + '</button>';
+  }
+  if(LTRIP.msg) h += '<p class="trp-msg' + (LTRIP.msgKind ? ' is-' + LTRIP.msgKind : '') + '" role="status">' + escapeHtml(LTRIP.msg) + '</p>';
+  return h + '</div>';
+}
+function luxTripCardHtml(c, cc, adm){
+  var name = c && c.name, country = luxMeteoCountry(cc) || cc;
+  var title = name ? t('trip.title').replace('{city}', name) : t('trip.titleAbroad');
+  return '<div class="trp-card" role="group" aria-labelledby="trpCardT">' +
+    '<div class="trp-stamp" aria-hidden="true"><span>' + luxRadioFlag(cc) + '</span></div>' +
+    '<p class="trp-eyebrow">' + escapeHtml(t('trip.eyebrow')) + ' · ' + escapeHtml(country) + '</p>' +
+    '<h2 class="trp-t" id="trpCardT" dir="auto">' + escapeHtml(title) + '</h2>' +
+    '<p class="trp-sub">' + escapeHtml(t('trip.sub')) + '</p>' +
+    '<div class="trp-btns">' +
+      '<button type="button" class="btn btn-primary trp-btn" data-trip-radio>' + LTRIP_ICO.radio + '<span>' + escapeHtml(name ? t('trip.radioBtn').replace('{city}', name) : t('trip.radioBtnNoCity')) + '</span></button>' +
+      '<button type="button" class="btn btn-ghost trp-btn" data-trip-shops>' + LTRIP_ICO.shop + '<span>' + escapeHtml(t('trip.shopsBtn')) + '</span></button>' +
+    '</div>' +
+    '<div class="trp-links">' +
+      (c && c.exact ? '' : '<button type="button" class="trp-link" data-trip-exact title="' + escapeHtml(t('trip.exactWhy')) + '"' + (LTRIP.locating ? ' disabled' : '') + '>' + LTRIP_ICO.pin + '<span>' + escapeHtml(LTRIP.locating ? t('trip.locating') : t('trip.exactBtn')) + '</span></button>') +
+      '<button type="button" class="trp-link" data-trip-home>' + escapeHtml(t('trip.notTraveling')) + '</button>' +
+      '<button type="button" class="trp-link" data-trip-hide>' + escapeHtml(t('trip.hide')) + '</button>' +
+    '</div>' +
+    (adm ? luxTripNotifyHtml(c, cc) : '') +
+  '</div>';
+}
+function luxTripRibbonHtml(row, adm){
+  var city = luxTripRowCity(row), since = '';
+  try { since = new Intl.DateTimeFormat(luxRadioLocale(), { day: 'numeric', month: 'short' }).format(new Date(row.created_at)); } catch(e){}
+  return '<div class="trp-nox">' +
+    '<img class="trp-nox-ava" src="founder-seal.webp" alt="" width="48" height="48" decoding="async" loading="lazy">' +
+    '<div class="trp-nox-tx"><p class="trp-nox-t" dir="auto">' + LTRIP_ICO.pin + escapeHtml(t('trip.bannerTitle').replace('{city}', city)) + '&nbsp;<span aria-hidden="true">' + luxRadioFlag(row.cc) + '</span></p>' +
+      (since ? '<p class="trp-nox-d">' + escapeHtml(t('trip.bannerSince').replace('{date}', since)) + '</p>' : '') + '</div>' +
+    '<div class="trp-nox-acts"><button type="button" class="btn btn-ghost btn-sm trp-btn" data-trip-noxradio>' + LTRIP_ICO.radio + '<span>' + escapeHtml(t('trip.bannerRadio').replace('{city}', city)) + '</span></button>' +
+      (adm ? '<button type="button" class="trp-link" data-trip-end' + (LTRIP.sending ? ' disabled' : '') + '>' + escapeHtml(t('trip.notifyEnd')) + '</button>'
+        : '<button type="button" class="trp-x" data-trip-seen aria-label="' + escapeHtml(t('trip.hide')) + '">×</button>') + '</div>' +
+    (adm && LTRIP.msg && !luxTripAbroad() ? '<p class="trp-msg' + (LTRIP.msgKind ? ' is-' + LTRIP.msgKind : '') + '" role="status">' + escapeHtml(LTRIP.msg) + '</p>' : '') +
+  '</div>';
+}
+function luxTripPaint(){
+  if(!luxRadioHomeHero()) return;
+  var s = luxTripLoad(), cc = luxTripTzCc(), abroad = luxTripAbroad(), c = abroad ? luxTripCity() : null, adm = isAdmin();
+  var showCard = abroad && s.off !== cc + '|' + luxTripToday();
+  LTRIP.top = showCard;
+  var b = luxTripBand();
+  if(!b) return;
+  var row = luxTripActive();
+  var showRibbon = !!row && !(adm && showCard) && (adm || s.seen !== row.id);
+  var h = (showRibbon ? luxTripRibbonHtml(row, adm) : '') + (showCard ? luxTripCardHtml(c, cc, adm) : '');
+  if(!h){ if(!b.hidden){ b.hidden = true; b.innerHTML = ''; LTRIP.lastH = ''; } return; }
+  b.setAttribute('aria-label', showCard ? t('trip.eyebrow') : t('trip.bannerTitle').replace('{city}', luxTripRowCity(row)));
+  if(luxIsRtl()) b.setAttribute('dir', 'rtl'); else b.removeAttribute('dir'); // (arabo e panjabi: da destra a sinistra)
+  if(LTRIP.lastH !== h){
+    var foc = document.activeElement && document.activeElement.id === 'trpCityIn';
+    b.innerHTML = h; LTRIP.lastH = h;
+    if(foc){ var i2 = document.getElementById('trpCityIn'); if(i2){ i2.focus(); try { i2.setSelectionRange(i2.value.length, i2.value.length); } catch(e){} } }
+  }
+  b.hidden = false;
+  if(abroad && !c) luxTripFindCity();
+}
+
+/* ---- la campanella: «Nox Morningstar si trova a Londra», nella lingua di chi legge ---- */
+function luxTripNotifText(n){
+  var msg = String(n.message || ''), m = /^si trova a (.+?)(\s*\uD83C[\uDDE6-\uDDFF]\uD83C[\uDDE6-\uDDFF])?$/.exec(msg);
+  if(!m) return msg;
+  var id = ((/[?&]viaggio=([0-9a-f-]{36})/i.exec(String(n.link || '')) || [])[1] || '').toLowerCase(), row = id ? luxTripRowById(id) : null;
+  if(id && !row && !LTRIP.bellAsked){
+    LTRIP.bellAsked = true;
+    luxTripRowsLoad(true).then(function(){ if(luxTripRowById(id)) try { renderNotifPanel(); } catch(e){} });
+  }
+  return t('trip.notif').replace('{city}', row ? luxTripRowCity(row) : m[1]) + (m[2] || '');
+}
+
+/* ---- i tocchi ---- */
+function luxTripClick(e){
+  var b = e.target && e.target.closest ? e.target.closest('[data-trip-radio], [data-trip-shops], [data-trip-exact], [data-trip-home], [data-trip-hide], [data-trip-notify], [data-trip-end], [data-trip-noxradio], [data-trip-seen], [data-trip-rdall], [data-trip-rdretry], [data-trip-retry], [data-trip-wider]') : null;
+  if(!b || b.disabled) return;
+  if(b.hasAttribute('data-trip-shops')){ e.preventDefault(); try { luxRadioCloseMenus(); } catch(e2){} luxTripShopsOpen(); return; } // (anche dal menu)
+  if(b.hasAttribute('data-trip-radio')){ luxTripRadioOpen(null); return; }
+  if(b.hasAttribute('data-trip-noxradio')){ var r0 = luxTripActive(); if(r0) luxTripRadioOpen(r0); return; }
+  if(b.hasAttribute('data-trip-exact')){ luxTripLocate(); return; }
+  if(b.hasAttribute('data-trip-home')){
+    var s = luxTripLoad(), cc = luxTripTzCc();
+    if(cc){ s.home = cc; s.off = ''; luxTripSave(); luxToast(t('trip.notTravelingDone')); luxTripPaint(); }
+    return;
+  }
+  if(b.hasAttribute('data-trip-hide')){ var s2 = luxTripLoad(); s2.off = luxTripTzCc() + '|' + luxTripToday(); luxTripSave(); luxTripPaint(); return; }
+  if(b.hasAttribute('data-trip-seen')){ var s3 = luxTripLoad(), r3 = luxTripActive(); if(r3){ s3.seen = r3.id; luxTripSave(); } luxTripPaint(); return; }
+  if(b.hasAttribute('data-trip-notify')){ luxTripNotify(); return; }
+  if(b.hasAttribute('data-trip-end')){ luxTripEnd(); return; }
+  if(b.hasAttribute('data-trip-rdall')){ LTRIP.radioAll = !LTRIP.radioAll; luxTripRadioPaint(); try { luxRadioPaint(); luxRadioRcWatch(); } catch(e3){} return; }
+  if(b.hasAttribute('data-trip-rdretry')){ var c = luxTripRadioCity(); if(c) delete LTRIP.radio[luxTripRadioKey(c)]; luxTripRadioPaint(); return; }
+  if(b.hasAttribute('data-trip-retry')){ luxTripShopsLoad(true); return; }
+  if(b.hasAttribute('data-trip-wider')){ LTRIP.spR = 30000; luxTripShopsLoad(); return; }
+}
+function luxTripSubmit(e){
+  var f = e.target && e.target.closest ? e.target.closest('form[data-trip-search]') : null;
+  if(!f) return;
+  e.preventDefault();
+  var q = f.querySelector('input[name=q]');
+  luxTripSearch(q ? q.value : '');
+}
+function luxTripHash(){
+  var h = String(window.location.hash || ''), q = String(window.location.search || '');
+  if(/^#negozi$/.test(h) || /[?&]negozi=1(?:&|$)/.test(q)){ if(!LTRIP.hashDone){ LTRIP.hashDone = true; setTimeout(function(){ luxTripShopsOpen(); }, 250); } return; }
+  if(h === '#nox-viaggio'){
+    var b = document.getElementById('nox-viaggio');
+    if(!b || b.hidden) return;
+    try { b.scrollIntoView({ block: 'center', behavior: luxCoverReduced() ? 'auto' : 'smooth' }); } catch(e){ b.scrollIntoView(); }
+    b.classList.remove('trp-hit'); void b.offsetWidth; b.classList.add('trp-hit');
+  }
+}
+function luxTripInit(){
+  if(LTRIP.inited) return;
+  LTRIP.inited = true;
+  luxTripCount();
+  document.addEventListener('click', luxTripClick);
+  document.addEventListener('submit', luxTripSubmit);
+  document.addEventListener('input', function(e){
+    if(!e.target || e.target.id !== 'trpCityIn') return;
+    LTRIP.cityVal = e.target.value;
+    e.target.size = Math.max(6, Math.min(18, e.target.value.length + 1));
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Enter' && e.target && e.target.id === 'trpCityIn'){ e.preventDefault(); luxTripNotify(); } });
+  window.addEventListener('hashchange', luxTripHash);
+  if(luxRadioHomeHero()){
+    luxTripPaint();
+    if(SUPABASE_URL) luxTripRowsLoad().then(function(){ luxTripPaint(); luxTripHash(); });
+  }
+  luxTripHash();
+  luxTripAutoReturn(); // (fa qualcosa solo per chi amministra, tornato a casa con il dispositivo da cui è partito l'avviso)
+}
+function luxTripRelang(){
+  LTRIP.lastH = ''; LTRIP.dn = null;
+  luxTripPaint();
+  if(document.getElementById('trpSh')) luxTripShopsPaint();
+  if(document.getElementById('rdTrip')) luxTripRadioPaint();
+}
+
 // ================= v318: I REGNI DELLA CASA REALE (regno.html) =================
 // Ogni regno è una sezione gestita da chi lo custodisce (le persone «custodi»): la Biblioteca dei fumetti, lo Schedario
 // (gli stessi fumetti in ordine), la Bacheca delle novità e la Galleria dei personaggi. Si parte vuoti, pronti da riempire.
@@ -22519,7 +23331,7 @@ function renderNotifPanel(){
 function openNotification(n){
   deleteNotification(n.id);
   document.getElementById('notifPanel').classList.add('hidden');
-  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like|pdf_permesso|rp_join|realm_pub|realm_pausa|realm_custode)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // v255: il gruppo, il post, il canale
+  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like|pdf_permesso|rp_join|realm_pub|realm_pausa|realm_custode|nox_viaggio)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // (v325: il viaggio di Nox, in Home) // v255: il gruppo, il post, il canale
   if(n.type === 'dm_message' && n.source_id){
     if(document.getElementById('chatSection')){
       openChatWithUser(n.source_id, true);
@@ -29956,6 +30768,7 @@ function luxRadioSkeleton(){
 function luxRadioRenderList(){
   var box = document.getElementById('rdList');
   if(!box) return;
+  try { luxTripRadioPaint(); } catch(e){} // v325: all'estero, le radio della città in cima
   luxRadioGenresPaint();
   luxRadioWhere();
   luxRadioUrl(); // v285: (la sezione Anime e manga ha il suo indirizzo)
@@ -30188,7 +31001,7 @@ function openLuxRadio(){
     '<div class="rd-remote" id="rdRemote" role="status" hidden></div>' + // v275: la radio suona su un altro dispositivo
     '<p class="rd-admin" id="rdAdmin" hidden></p>' + // v273: per chi amministra, perché le canzoni non compaiono
     '<p class="rd-admin rd-bridge-use" id="rdBridgeUse" hidden></p>' + // v282: per chi amministra, il traffico del ponte
-    '<div class="rd-body" id="rdBody"><div id="rdFriends" class="fr-sec"></div><div id="rdRecent"></div><div id="rdList"></div></div>' + // (v281: gli amici in ascolto)
+    '<div class="rd-body" id="rdBody"><div id="rdTrip" hidden></div><div id="rdFriends" class="fr-sec"></div><div id="rdRecent"></div><div id="rdList"></div></div>' + // (v281: gli amici in ascolto)
     '<div class="rd-bar" id="rdBar" hidden></div>';
   document.body.appendChild(ov);
   document.documentElement.classList.add('rd-open');
@@ -30268,6 +31081,7 @@ function openLuxRadio(){
   if(x) x.focus();
 }
 function closeLuxRadio(){
+  try { luxTripRadioClosed(); } catch(e){} // v325
   var ov = document.getElementById('luxRadio');
   if(ov) ov.remove();
   document.documentElement.classList.remove('rd-open');
@@ -44728,6 +45542,7 @@ function luxChannelFromUrl(id){
 
 /* ---- gli avvisi nuovi (menzioni, gruppi) nella campanella, nella lingua del sito ---- */
 function luxNotifText(n){
+  if(n.type === 'nox_viaggio') return luxTripNotifText(n); // v325: «si trova a Londra»
   var msg = String(n.message || ''), m;
   var ex = function(s){ return s ? ': «' + s + '»' : ''; };
   if(n.type === 'mention'){
@@ -49755,6 +50570,7 @@ function __appInit(){
   try { luxRpInit(); } catch(e){ console.warn('[maschere]', e); } // v314: le stanze RolePlay (roleplay.html)
   try { luxRealmInit(); } catch(e){ console.warn('[regni]', e); } // v318: i regni della Casa Reale (regno.html)
   try { luxStoryInit(); } catch(e){ console.warn('[storia]', e); } // v324: la storia di Nox Morningstar (founder.html)
+  try { luxTripInit(); } catch(e){ console.warn('[viaggio]', e); } // v325: in viaggio (le radio della città, le fumetterie vicine, «Nox si trova a …»)
   luxSearchInit(); // v250: la lente in alto
   syncAdminErrorFlag(); // riquadro rosso degli errori: solo per l'admin (vedi loader.js)
   initSmallnoxAutoHide(); // SmallNox non copre i contenuti mentre scorri
