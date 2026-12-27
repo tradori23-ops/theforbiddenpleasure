@@ -10644,3 +10644,239 @@ body.theme-light .tn-n-ic{stroke:var(--rg-c);}
 .lm-tn-counts{display:flex;flex-wrap:wrap;gap:12px;font:600 13px/1 Cinzel,Georgia,serif;}
 .lm-tn-counts .tn-n-ic{stroke:#7a1a2b;}
 .lm-tn-wait{font-style:italic;color:#5b4a36;}
+
+/* =====================================================================
+   v332 · LA MAPPA GRANDE
+   Il mondo è largo 2400 (prima 1700): le terre di prima stanno 350 più a destra; a ovest l'Isola di Fuoco e l'Arcipelago dei Venti,
+   a est le Terre del Gelo e la Baia delle Balene. Le nuvole, gli stormi e il drago attraversano tutto il mondo nuovo.
+   ===================================================================== */
+.lm-world{width:2400px;height:1200px;}
+@keyframes lmDrift{from{transform:translate3d(-560px,0,0)}to{transform:translate3d(2480px,0,0)}}
+@keyframes lmFly1{0%{transform:translate3d(-100px,640px,0)}22%{transform:translate3d(670px,560px,0)}44%{transform:translate3d(1070px,500px,0) scale(1.08)}
+  66%{transform:translate3d(1470px,440px,0)}88%{transform:translate3d(1910px,380px,0)}92%,100%{transform:translate3d(2520px,360px,0)}}
+@keyframes lmFly2{0%{transform:translate3d(2520px,880px,0)}30%{transform:translate3d(1650px,820px,0)}60%{transform:translate3d(1110px,760px,0) scale(.92)}
+  86%{transform:translate3d(-120px,660px,0)}100%{transform:translate3d(-120px,660px,0)}}
+@keyframes lmFly3{0%{transform:translate3d(1310px,1280px,0)}25%{transform:translate3d(1370px,980px,0)}50%{transform:translate3d(1530px,640px,0) scale(1.1)}
+  75%{transform:translate3d(1650px,300px,0)}88%,100%{transform:translate3d(1690px,-90px,0)}}
+/* il drago parte dalla sua isola di fuoco, attraversa il mondo fino alle Terre del Gelo e torna */
+.lm-dragon-path{animation-duration:140s;}
+@keyframes lmDragon{
+  0%{transform:translate3d(-170px,330px,0) scaleX(1)}5%{transform:translate3d(190px,290px,0) scaleX(1)}11%{transform:translate3d(560px,250px,0) scaleX(1)}
+  18%{transform:translate3d(900px,232px,0) scaleX(1)}25%{transform:translate3d(1250px,262px,0) scaleX(1)}31%{transform:translate3d(1560px,238px,0) scaleX(1)}
+  37%{transform:translate3d(1850px,236px,0) scaleX(1)}43%{transform:translate3d(2210px,190px,0) scaleX(1)}48%{transform:translate3d(2580px,200px,0) scaleX(1)}
+  50%{transform:translate3d(2580px,470px,0) scaleX(-1)}57%{transform:translate3d(2120px,560px,0) scaleX(-1)}64%{transform:translate3d(1700px,500px,0) scaleX(-1)}
+  72%{transform:translate3d(1250px,420px,0) scaleX(-1)}80%{transform:translate3d(800px,372px,0) scaleX(-1)}88%{transform:translate3d(420px,392px,0) scaleX(-1)}
+  94%{transform:translate3d(-170px,360px,0) scaleX(-1)}100%{transform:translate3d(-170px,330px,0) scaleX(1)}}
+.lm-ic .ibeam{transform-origin:1218px 1046px}  /* (il faro: +350) */
+
+/* ---- i cartigli delle terre nuove: il sigillo col suo colore, i disegni chiari ---- */
+.lm-emblem .em-wind{fill:none;stroke:#e8f3f1;stroke-width:1.5;stroke-linecap:round}
+.lm-emblem .em-ice{fill:none;stroke:#e6f0f8;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.lm-banner-nl .lm-ban{fill:#e4d6b0}
+
+/* ---- le navi ---- */
+.lm-nship{position:absolute;left:0;top:0;width:48px;height:36px;margin:-26px 0 0 -24px;will-change:transform;pointer-events:none}
+.lm-nship-b{width:100%;height:100%;animation:lmShipBob 3.6s ease-in-out infinite alternate}
+.lm-nship svg{display:block;width:100%;height:100%;overflow:visible}
+.lm-nship .sh-hull{fill:#5a3a22;stroke:#2e1f12;stroke-width:1.1;stroke-linejoin:round}
+.lm-nship .sh-line{fill:none;stroke:#c9a46a;stroke-width:.8}
+.lm-nship .sh-mast{fill:none;stroke:#2e1f12;stroke-width:1.3;stroke-linecap:round}
+.lm-nship .sh-sail{fill:#f3e8cc;stroke:#2e1f12;stroke-width:.9;stroke-linejoin:round}
+.lm-nship .sh-flag{fill:#8e2235;stroke:#2e1f12;stroke-width:.5}
+.lm-nship .sh-wake{fill:none;stroke:#2e1f12;stroke-width:.9;stroke-linecap:round;opacity:.42}
+.lm-night .lm-nship .sh-sail{fill:#cfc4a8}
+.lm-night .lm-nship .sh-wake{stroke:#e3d4ac;opacity:.5}
+@keyframes lmShipBob{from{transform:translateY(-.8px) rotate(-1.8deg)}to{transform:translateY(.8px) rotate(1.8deg)}}
+
+/* ---- le balene ---- */
+.lm-whale{position:absolute;width:0;height:0;pointer-events:none}
+.lm-wh-clip{position:absolute;overflow:hidden}
+.lm-wh-art{position:absolute;will-change:transform}
+.lm-wh-art svg{display:block;width:100%;height:100%;overflow:visible}
+.lm-whale .wh-body{fill:#3a3430;stroke:#1f1610;stroke-width:1;stroke-linejoin:round}
+.lm-whale .wh-fin{fill:#3a3430;stroke:#1f1610;stroke-width:.9;stroke-linejoin:round}
+.lm-whale .wh-belly{fill:none;stroke:#efe4c8;stroke-width:1;opacity:.7}
+.lm-whale .wh-eye{fill:#efe4c8}
+.lm-night .lm-whale .wh-body,.lm-night .lm-whale .wh-fin{fill:#14161a;stroke:#d9ccab}
+/* (salta fuori: un arco, dalla sinistra alla destra) */
+.lm-whale-b .lm-wh-clip{left:-58px;top:-64px;width:116px;height:64px}
+.lm-whale-b .lm-wh-art{left:24px;bottom:-30px;width:68px;height:30px;transform:translate3d(-26px,4px,0) rotate(-50deg);animation:lmBreach 27s linear infinite}
+@keyframes lmBreach{0%,69%{transform:translate3d(-28px,6px,0) rotate(-52deg)}72%{transform:translate3d(-16px,-28px,0) rotate(-32deg)}
+  75%{transform:translate3d(0,-42px,0) rotate(0deg)}78%{transform:translate3d(16px,-28px,0) rotate(34deg)}81%,100%{transform:translate3d(28px,6px,0) rotate(54deg)}}
+.lm-splash{position:absolute;left:-46px;top:-6px;width:40px;height:12px;border-radius:50%;border:1.6px solid #f3ead2;opacity:0;animation:lmSplashA 27s linear infinite}
+.lm-splash-2{left:6px;animation-name:lmSplashB}
+@keyframes lmSplashA{0%,70%{transform:scale(.2);opacity:0}71%{opacity:.95}76%,100%{transform:scale(1.6);opacity:0}}
+@keyframes lmSplashB{0%,79.5%{transform:scale(.2);opacity:0}80.5%{opacity:.95}86%,100%{transform:scale(1.7);opacity:0}}
+.lm-whale-now .lm-wh-art{animation:lmBreachNow 3.4s linear 1}
+.lm-whale-now .lm-splash{animation:lmSplashNowA 3.4s linear 1}
+.lm-whale-now .lm-splash-2{animation:lmSplashNowB 3.4s linear 1}
+@keyframes lmBreachNow{0%,8%{transform:translate3d(-28px,6px,0) rotate(-52deg)}28%{transform:translate3d(-16px,-28px,0) rotate(-32deg)}
+  48%{transform:translate3d(0,-42px,0) rotate(0deg)}68%{transform:translate3d(16px,-28px,0) rotate(34deg)}88%,100%{transform:translate3d(28px,6px,0) rotate(54deg)}}
+@keyframes lmSplashNowA{0%,12%{transform:scale(.2);opacity:0}16%{opacity:.95}46%,100%{transform:scale(1.6);opacity:0}}
+@keyframes lmSplashNowB{0%,84%{transform:scale(.2);opacity:0}88%{opacity:.95}100%{transform:scale(1.7);opacity:0}}
+/* (la coda) */
+.lm-whale-t .lm-wh-clip{left:-24px;top:-30px;width:48px;height:30px}
+.lm-whale-t .lm-wh-art{left:4px;bottom:-27px;width:40px;height:26px;animation:lmFluke 19s ease-in-out infinite}
+@keyframes lmFluke{0%,58%{transform:translate3d(0,0,0) rotate(0deg)}66%{transform:translate3d(0,-27px,0) rotate(-7deg)}72%{transform:translate3d(0,-25px,0) rotate(5deg)}80%,100%{transform:translate3d(0,0,0) rotate(0deg)}}
+.lm-ripple{position:absolute;left:-22px;top:-5px;width:44px;height:10px;border-radius:50%;border:1.4px solid #f3ead2;opacity:0;animation:lmRipple 19s linear infinite}
+@keyframes lmRipple{0%,60%{transform:scale(.3);opacity:0}63%{opacity:.85}74%{transform:scale(1.3);opacity:.2}80%{transform:scale(.6);opacity:.8}90%,100%{transform:scale(1.5);opacity:0}}
+/* (il dorso che soffia) */
+.lm-whale-s .lm-wh-clip{left:-26px;top:-16px;width:52px;height:16px}
+.lm-whale-s .lm-wh-art{left:2px;bottom:-18px;width:48px;height:18px;animation:lmBack 15s ease-in-out infinite}
+@keyframes lmBack{0%,55%{transform:translate3d(0,0,0)}62%,78%{transform:translate3d(0,-15px,0)}86%,100%{transform:translate3d(0,0,0)}}
+.lm-spout{position:absolute;left:-10px;top:-38px;width:20px;height:30px}
+.lm-spout b{position:absolute;left:4px;bottom:0;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle,#fbf6e8 0,#eef2f2 45%,rgba(238,242,242,0) 70%);opacity:0;animation:lmSpout 15s ease-out infinite;animation-delay:inherit}
+.lm-spout b:nth-child(2){left:-2px;animation-name:lmSpout2}
+.lm-spout b:nth-child(3){left:10px;animation-name:lmSpout3}
+@keyframes lmSpout{0%,63%{transform:translate3d(0,0,0) scale(.3);opacity:0}65%{opacity:1}74%,100%{transform:translate3d(0,-22px,0) scale(1.4);opacity:0}}
+@keyframes lmSpout2{0%,64%{transform:translate3d(0,0,0) scale(.3);opacity:0}66%{opacity:.9}75%,100%{transform:translate3d(-8px,-16px,0) scale(1.2);opacity:0}}
+@keyframes lmSpout3{0%,64%{transform:translate3d(0,0,0) scale(.3);opacity:0}66%{opacity:.9}75%,100%{transform:translate3d(8px,-16px,0) scale(1.2);opacity:0}}
+
+/* ---- le luci della notte ---- */
+.lm-nl-l{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;display:none;pointer-events:none;opacity:.9;
+  background:radial-gradient(circle,#fff3c4 0,#ffc861 18%,rgba(255,150,50,.45) 42%,rgba(255,140,40,0) 70%);animation:lmNlFlicker 2.6s ease-in-out infinite}
+.lm-nl-li{width:14px;height:14px;margin:-7px 0 0 -7px;background:radial-gradient(circle,#ffffff 0,#d6ecff 26%,rgba(150,200,255,.4) 50%,rgba(150,200,255,0) 72%);animation-duration:4.2s}
+.lm-nl-lc{width:34px;height:34px;margin:-17px 0 0 -17px;animation-duration:1.9s}
+.lm-night .lm-nl-l{display:block;mix-blend-mode:screen}
+@keyframes lmNlFlicker{0%,100%{opacity:.85;transform:scale(1)}30%{opacity:1;transform:scale(1.08)}55%{opacity:.68;transform:scale(.94)}75%{opacity:.95;transform:scale(1.03)}}
+
+/* ---- il vulcano: il bagliore, il fumo, le scintille, l'eruzione, il drago che esce ---- */
+.lm-nl-vglow{position:absolute;width:150px;height:112px;margin:-56px 0 0 -75px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(ellipse,rgba(255,170,70,.6) 0,rgba(240,90,30,.3) 38%,rgba(200,50,20,0) 70%);animation:lmNlLava 5.5s ease-in-out infinite}
+.lm-night .lm-nl-vglow{mix-blend-mode:screen;animation-name:lmNlLavaN}
+@keyframes lmNlLava{0%,100%{opacity:.28;transform:scale(1)}50%{opacity:.46;transform:scale(1.1)}}
+@keyframes lmNlLavaN{0%,100%{opacity:.78;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}
+.lm-nl-volcano{position:absolute;width:0;height:0;pointer-events:none}
+.lm-nl-smoke{position:absolute;left:-40px;top:-58px;width:80px;height:80px;border-radius:50%;opacity:0;
+  background:radial-gradient(circle at 50% 55%,rgba(168,158,150,.82) 0,rgba(120,110,104,.55) 34%,rgba(90,82,76,.22) 56%,rgba(90,82,76,0) 72%);animation:lmNlSmoke 13s linear infinite;will-change:transform,opacity}
+.lm-night .lm-nl-smoke{background:radial-gradient(circle at 50% 70%,rgba(190,92,44,.55) 0,rgba(70,60,56,.6) 40%,rgba(40,34,32,.3) 58%,rgba(30,26,24,0) 72%)}
+@keyframes lmNlSmoke{0%{transform:translate3d(0,0,0) scale(.3);opacity:0}10%{opacity:.95}55%{opacity:.6}100%{transform:translate3d(80px,-200px,0) scale(2.6);opacity:0}}
+.lm-nl-ember{position:absolute;left:-2px;top:-8px;width:4px;height:4px;border-radius:50%;background:#ffd27a;box-shadow:0 0 6px 2px rgba(255,140,40,.8);opacity:0;display:none;animation:lmNlEmber 4.2s ease-out infinite}
+.lm-night .lm-nl-ember,.lm-nl-erupt .lm-nl-ember{display:block}
+@keyframes lmNlEmber{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:1}100%{transform:translate3d(var(--ex),-110px,0);opacity:0}}
+.lm-nl-erupt .lm-nl-vglow{animation:lmNlBoom 9s ease-out 1}
+@keyframes lmNlBoom{0%{opacity:.5;transform:scale(1)}8%{opacity:1;transform:scale(1.8)}40%{opacity:.95;transform:scale(1.35)}100%{opacity:.5;transform:scale(1)}}
+.lm-nl-erupt .lm-nl-smoke{animation-duration:6s}
+.lm-nl-erupt .lm-nl-ember{animation-duration:2.2s}
+.lm-nl-dragout{position:absolute;left:0;top:0;width:0;height:0;opacity:0;animation:lmNlDragOut 10s ease-in 1 forwards;will-change:transform,opacity}
+@keyframes lmNlDragOut{0%{transform:translate3d(196px,298px,0) scale(.2);opacity:0}8%{opacity:1}18%{transform:translate3d(214px,236px,0) scale(.55);opacity:1}
+  40%{transform:translate3d(370px,150px,0) scale(.85);opacity:1}70%{transform:translate3d(780px,110px,0) scale(1);opacity:1}100%{transform:translate3d(1240px,70px,0) scale(1);opacity:0}}
+
+/* ---- l'aurora e la neve sulle Terre del Gelo ---- */
+.lm-nl-aurora{position:absolute;pointer-events:none;opacity:0;transition:opacity 2.5s ease;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%,#000 78%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 22%,#000 78%,transparent 100%)}
+.lm-nl-aurora > i{position:absolute;left:0;top:0;width:100%;height:100%;display:block;will-change:transform;transform-origin:50% 100%;animation:lmNlAur1 17s ease-in-out infinite alternate}
+.lm-nl-aurora > i:nth-child(2){animation-name:lmNlAur2;animation-duration:21s;opacity:.8}
+.lm-nl-aurora > i:nth-child(3){animation-name:lmNlAur3;animation-duration:14s;opacity:.65}
+.lm-nl-aurora svg{display:block;width:100%;height:100%;overflow:visible}
+@keyframes lmNlAur1{from{transform:translate3d(-16px,0,0) skewX(-10deg) scaleY(.92)}to{transform:translate3d(18px,4px,0) skewX(8deg) scaleY(1.06)}}
+@keyframes lmNlAur2{from{transform:translate3d(14px,6px,0) skewX(9deg) scaleY(1.04)}to{transform:translate3d(-20px,-4px,0) skewX(-9deg) scaleY(.9)}}
+@keyframes lmNlAur3{from{transform:translate3d(-10px,-4px,0) skewX(-6deg) scaleY(.95)}to{transform:translate3d(14px,4px,0) skewX(12deg) scaleY(1.08)}}
+.lm-night .lm-nl-aurora{opacity:.85;mix-blend-mode:screen}
+.lm-nl-aurora-on .lm-nl-aurora{opacity:.7}
+.lm-night.lm-nl-aurora-on .lm-nl-aurora{opacity:1}
+.lm-nl-snow{position:absolute;overflow:hidden;pointer-events:none;opacity:.9;
+  -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 52%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 52%,transparent 100%)}
+.lm-nl-snow i{position:absolute;left:0;right:0;top:-80px;bottom:0;display:block;will-change:transform;
+  background-image:radial-gradient(circle,#fff 0 2px,rgba(255,255,255,0) 2.8px),radial-gradient(circle,#fff 0 1.5px,rgba(255,255,255,0) 2.3px),radial-gradient(circle,#f4f8fb 0 2.3px,rgba(255,255,255,0) 3px);
+  background-size:80px 80px;background-position:6px 10px,44px 38px,26px 62px;animation:lmNlSnow 8s linear infinite}
+.lm-nl-snow i+i{top:-130px;background-size:130px 130px;background-position:20px 30px,90px 70px,60px 110px;animation-duration:13s;opacity:.75}
+@keyframes lmNlSnow{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,80px,0)}}
+.lm-nl-snow i+i{animation-name:lmNlSnow2}
+@keyframes lmNlSnow2{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,130px,0)}}
+.lm-nl-gale .lm-wind{opacity:0;animation:lmGust 7s ease-in-out 1 both}
+
+/* ---- la mappa piccola nell'angolo ---- */
+.lm-mini{position:absolute;z-index:3;left:max(12px, env(safe-area-inset-left, 0px));bottom:calc(14px + env(safe-area-inset-bottom, 0px));width:216px;height:108px;
+  border-radius:10px;border:1.5px solid #3a2716;box-shadow:0 2px 0 #3a2716,0 8px 20px rgba(20,12,4,.28);overflow:hidden;background:#d9c9a0}
+.lm-mini-map{position:absolute;inset:0;background-size:100% 100%;background-repeat:no-repeat;cursor:pointer;touch-action:none}
+.lm-mini-view{position:absolute;left:0;top:0;width:100%;height:100%;border:1.6px solid #8e2235;border-radius:2px;pointer-events:none;
+  box-shadow:0 0 0 999px rgba(30,20,10,.2),inset 0 0 0 1px rgba(255,244,214,.55)}
+.lm-night .lm-mini{border-color:#d6a943;box-shadow:0 2px 0 #1a120a,0 8px 20px rgba(0,0,0,.45);background:#1d1710}
+.lm-night .lm-mini-view{border-color:#f3d27a;box-shadow:0 0 0 999px rgba(0,0,0,.28),inset 0 0 0 1px rgba(255,236,190,.35)}
+.lm-mini-tg{position:absolute;z-index:4;left:calc(max(12px, env(safe-area-inset-left, 0px)) + 216px - 30px);bottom:calc(14px + env(safe-area-inset-bottom, 0px) + 108px - 30px);
+  width:28px;height:28px;margin:0;padding:0;border-radius:0 8px 0 8px;border:1.5px solid #3a2716;border-width:0 0 1.5px 1.5px;background:rgba(239,226,194,.92);color:#2a1c10;
+  display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.lm-mini-tg svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lm-mini-tg .lm-mt-on{display:none}
+#mapSection.lm-mini-off .lm-mini{display:none}
+#mapSection.lm-mini-off .lm-mini-tg{left:max(12px, env(safe-area-inset-left, 0px));bottom:calc(14px + env(safe-area-inset-bottom, 0px));width:44px;height:44px;border-radius:12px;border-width:1.5px;
+  background:#efe2c2;box-shadow:0 2px 0 #3a2716}
+#mapSection.lm-mini-off .lm-mini-tg .lm-mt-on{display:block}
+#mapSection.lm-mini-off .lm-mini-tg .lm-mt-off{display:none}
+.lm-mini-tg:focus-visible{outline:2px solid #8e2235;outline-offset:2px}
+.lm-night .lm-mini-tg{background:rgba(42,30,18,.94);color:#f1e4c2;border-color:#d6a943}
+.lm-asleep .lm-mini,.lm-waking .lm-mini,.lm-sleeping .lm-mini,.lm-asleep .lm-mini-tg,.lm-waking .lm-mini-tg,.lm-sleeping .lm-mini-tg{visibility:hidden;opacity:0}
+.lm-awake .lm-mini,.lm-awake .lm-mini-tg{animation:lmFadeIn .5s ease both}
+#mapSection:not(.lm-mini-off) .lm-hint{left:calc(max(14px, env(safe-area-inset-left, 0px)) + 230px)}
+html.lux-rtl .lm-mini{left:auto;right:max(12px, env(safe-area-inset-right, 0px))}
+html.lux-rtl .lm-mini-tg{left:auto;right:calc(max(12px, env(safe-area-inset-right, 0px)) + 216px - 30px);border-radius:8px 0 8px 0;border-width:0 1.5px 1.5px 0}
+html.lux-rtl #mapSection.lm-mini-off .lm-mini-tg{left:auto;right:max(12px, env(safe-area-inset-right, 0px))}
+html.lux-rtl #mapSection:not(.lm-mini-off) .lm-hint{left:auto;right:calc(max(14px, env(safe-area-inset-right, 0px)) + 230px)}
+@media (max-width:640px){
+  .lm-mini{left:auto;right:max(10px, env(safe-area-inset-right, 0px));bottom:auto;top:calc(12px + env(safe-area-inset-top, 0px));width:132px;height:66px;border-radius:8px}
+  .lm-mini-tg{left:auto;right:max(10px, env(safe-area-inset-right, 0px));bottom:auto;top:calc(12px + env(safe-area-inset-top, 0px) + 66px - 26px);width:26px;height:26px;border-radius:8px 0 8px 0;border-width:1.5px 0 0 1.5px}
+  #mapSection.lm-mini-off .lm-mini-tg{left:auto;right:max(10px, env(safe-area-inset-right, 0px));bottom:auto;top:calc(12px + env(safe-area-inset-top, 0px))}
+  #mapSection:not(.lm-mini-off) .lm-hint{left:max(10px, env(safe-area-inset-left, 0px))}
+  html.lux-rtl .lm-mini{right:auto;left:max(10px, env(safe-area-inset-left, 0px))}
+  html.lux-rtl .lm-mini-tg{right:auto;left:max(10px, env(safe-area-inset-left, 0px))}
+  html.lux-rtl #mapSection.lm-mini-off .lm-mini-tg{right:auto;left:max(10px, env(safe-area-inset-left, 0px))}
+  html.lux-rtl #mapSection:not(.lm-mini-off) .lm-hint{right:max(10px, env(safe-area-inset-right, 0px))}
+}
+
+/* ---- il tempo vero ---- */
+.lm-btn-wx{padding:0 12px 0 8px;gap:6px;font:600 13px Cinzel,Georgia,serif}
+.lm-btn-wx[hidden]{display:none}
+.lm-btn-wx .lm-wx-ic{display:inline-flex;width:26px;height:26px}
+.lm-btn-wx .lm-wx-ic svg{width:26px;height:26px}
+.lm-btn-wx .lm-wx-t{font-weight:700}
+.lm-btn-wx .lm-wx-p{max-width:12em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.lm-btn-wx[aria-pressed="false"]{opacity:.72}
+.lm-btn-wx[aria-pressed="false"] .lm-wx-ic{filter:grayscale(1)}
+@media (max-width:640px){ .lm-btn-wx{padding:0 6px;min-width:44px;flex-direction:column;gap:0;height:auto;min-height:44px;font-size:11px} .lm-btn-wx .lm-wx-p{display:none} .lm-btn-wx .lm-wx-ic,.lm-btn-wx .lm-wx-ic svg{width:22px;height:22px} }
+.lm-wx{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;display:none}
+.lm-wx-on .lm-wx{display:block}
+.lm-wx > i{position:absolute;inset:0;display:block;opacity:0;transition:opacity 1.6s ease}
+.lm-wxv{background:rgba(40,48,60,.16)}
+.lm-wx-cloudy .lm-wxv{opacity:.75}
+.lm-wx-drizzle .lm-wxv{opacity:.8}
+.lm-wx-rain .lm-wxv{opacity:1}
+.lm-wx-pour .lm-wxv,.lm-wx-storm .lm-wxv{opacity:1;background:rgba(26,32,44,.28)}
+.lm-wx-fog .lm-wxv{opacity:1;background:rgba(228,226,216,.24)}
+.lm-night.lm-wx-fog .lm-wxv{background:rgba(18,20,24,.24)}
+.lm-wx-snow .lm-wxv{opacity:1;background:rgba(236,242,248,.14)}
+.lm-wxf > i{position:absolute;top:0;bottom:0;left:-900px;right:0;display:block;background-size:900px auto;background-repeat:repeat;animation:lmWxFog 80s linear infinite;will-change:transform}
+@keyframes lmWxFog{from{transform:translate3d(0,0,0)}to{transform:translate3d(900px,0,0)}}
+.lm-wx-fog .lm-wxf{opacity:.62}
+.lm-wxr > i{position:absolute;left:-15%;right:-15%;top:-96px;bottom:0;display:block;background-size:96px 96px;animation:lmRain .62s linear infinite;will-change:transform}
+.lm-wxr > i + i{top:-150px;background-size:150px 150px;animation:lmWxRain2 .95s linear infinite;opacity:.6}
+@keyframes lmWxRain2{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,150px,0)}}
+.lm-wx-drizzle .lm-wxr{opacity:.28}
+.lm-wx-rain .lm-wxr{opacity:.46}
+.lm-wx-pour .lm-wxr,.lm-wx-storm .lm-wxr{opacity:.6}
+.lm-wx-windy .lm-wxr{transform:rotate(13deg) scale(1.35)}
+.lm-wxs > i{position:absolute;left:0;right:0;top:-130px;bottom:0;display:block;will-change:transform;
+  background-image:radial-gradient(circle,#fff 0 1.7px,rgba(255,255,255,0) 2.5px),radial-gradient(circle,#fff 0 1.2px,rgba(255,255,255,0) 2px),radial-gradient(circle,#f2f6fa 0 2.1px,rgba(255,255,255,0) 2.9px),
+    radial-gradient(circle,#fff 0 1.4px,rgba(255,255,255,0) 2.2px),radial-gradient(circle,#f6f9fb 0 1px,rgba(255,255,255,0) 1.8px);
+  background-size:130px 130px;background-position:9px 14px,71px 38px,33px 77px,104px 96px,52px 118px;animation:lmWxSnow 9s linear infinite}
+.lm-wxs > i + i{top:-210px;background-size:210px 210px;background-position:24px 31px,151px 62px,88px 140px,190px 171px,47px 196px;animation:lmWxSnow2 14s linear infinite;opacity:.85}
+@keyframes lmWxSnow{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,130px,0)}}
+@keyframes lmWxSnow2{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,210px,0)}}
+.lm-wx-snow .lm-wxs{opacity:.9}
+.lm-wxl{background:#eef2ff}
+.lm-wxl.lm-wxl-on{animation:lmWxFlash .8s ease-out 1}
+@keyframes lmWxFlash{0%{opacity:0}8%{opacity:.22}16%{opacity:.06}26%{opacity:.18}100%{opacity:0}}
+.lm-wx-on.lm-wx-clear .lm-cloud,.lm-wx-on.lm-wx-clear .lm-cloud-sh{opacity:.26}
+.lm-wx-on.lm-wx-cloudy .lm-cloud{opacity:.8}
+.lm-wx-on.lm-wx-rain .lm-cloud,.lm-wx-on.lm-wx-pour .lm-cloud,.lm-wx-on.lm-wx-storm .lm-cloud,.lm-wx-on.lm-wx-drizzle .lm-cloud{opacity:.86}
+.lm-asleep .lm-wx,.lm-waking .lm-wx{display:none}
+
+/* ---- con «riduci il movimento», sui telefoni che fanno fatica, mentre si trascina ---- */
+@media (prefers-reduced-motion:reduce){
+  .lm-nship-b,.lm-wh-art,.lm-splash,.lm-ripple,.lm-spout b,.lm-nl-l,.lm-nl-vglow,.lm-nl-aurora > i,.lm-nl-snow > i,.lm-wx > .lm-wxf > i,.lm-wx > .lm-wxr > i,.lm-wx > .lm-wxs > i{animation:none}
+  .lm-nl-smoke,.lm-nl-ember,.lm-nl-dragout,.lm-whale,.lm-nl-snow,.lm-wx > .lm-wxl{display:none}
+}
+.lm-calm .lm-nship-b,.lm-calm .lm-nl-aurora i{animation:none!important}
+.lm-calm .lm-nl-snow,.lm-calm .lm-nl-smoke,.lm-calm .lm-wxs > i + i,.lm-calm .lm-wxr > i + i{display:none!important}
+.lm-busy .lm-wx *{animation-play-state:paused !important}
+.lm-still .lm-wx *{animation-play-state:paused !important}
