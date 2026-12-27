@@ -1792,6 +1792,21 @@ Object.assign(STR.hi, {"rg.def.nottingham":"Jack का राज्य"});
 Object.assign(STR.bn, {"rg.def.nottingham":"Jack-এর রাজ্য"});
 Object.assign(STR.ar, {"rg.def.nottingham":"مملكة Jack"});
 Object.assign(STR.pnb, {"rg.def.nottingham":"Jack دی بادشاہی"});
+// v329: avvisi e accesso (il codice via email, le notifiche nei browser e su iPhone, «Scegli i tuoi avvisi»)
+Object.assign(STR.it, {"auth.codeLink":"Entra con un codice via email","auth.codeTitle":"Entra con un codice","auth.codeNote":"Ti mandiamo un codice all’email del tuo account: niente password da ricordare.","auth.codeSend":"Mandami il codice","auth.codeSent":"Ti abbiamo scritto a {email}. Scrivi qui il codice, oppure tocca il link nell’email (guarda anche nello spam).","auth.codeLabel":"Codice dall’email","auth.codeGo":"Entra","auth.codeAgain":"Mandami un altro codice","auth.codeWait":"Un altro codice tra {s} s","auth.codeBad":"Il codice è sbagliato o è scaduto: controllalo o chiedine un altro.","auth.codeNoAccount":"Con questa email non c’è un account: registrati.","auth.codeBackText":"Preferisci la password?","auth.codeBack":"Entra con la password","auth.codeIn":"Sei dentro: buona lettura!","push.askSub2":"Messaggi, menzioni, regni, capitoli nuovi e radio: anche quando il sito è chiuso.","lxapp.cardPitchPush":"Su iPhone gli avvisi arrivano solo con l’app installata: messaggi, menzioni, regni e radio. Bastano pochi tocchi.","nf.rowAsk":"Ricevi gli avvisi anche quando il sito è chiuso","nf.rowAskGo":"Attiva","nf.rowIos":"Su iPhone gli avvisi arrivano solo con l’app installata","nf.rowIosGo":"Come si fa","nf.rowDenied":"Le notifiche sono bloccate in questo browser: puoi sbloccarle dalle impostazioni del sito.","nf.title":"Avvisi","nf.open":"Scegli i tuoi avvisi","nf.device":"Su questo dispositivo","nf.deviceOn":"Notifiche attive","nf.deviceOff":"Notifiche spente","nf.radio":"La radio sul telefono","nf.radioSub":"Quando qualcuno ascolta la radio: al massimo un avviso ogni 2 ore.","nf.email":"Email di riepilogo","nf.emailSub":"Solo se su nessun dispositivo hai le notifiche attive: al massimo un’email al giorno con gli avvisi che non hai ancora visto.","nf.login":"Accedi per scegliere i tuoi avvisi.","nf.saved":"Salvato","nf.err":"Non è stato possibile salvare: riprova.","notif.radioListen":"sta ascoltando la radio"});
+Object.assign(STR.en, {"auth.codeLink":"Sign in with a code by email","auth.codeTitle":"Sign in with a code","auth.codeNote":"We’ll send a code to your account’s email: no password to remember.","auth.codeSend":"Send me the code","auth.codeSent":"We’ve written to {email}. Enter the code here, or tap the link in the email (check your spam too).","auth.codeLabel":"Code from the email","auth.codeGo":"Sign in","auth.codeAgain":"Send me another code","auth.codeWait":"Another code in {s} s","auth.codeBad":"The code is wrong or has expired: check it or ask for another one.","auth.codeNoAccount":"There’s no account with this email: sign up.","auth.codeBackText":"Prefer your password?","auth.codeBack":"Sign in with password","auth.codeIn":"You’re in: happy reading!","push.askSub2":"Messages, mentions, realms, new chapters and radio: even when the site is closed.","lxapp.cardPitchPush":"On iPhone, alerts only arrive with the app installed: messages, mentions, realms and radio. It only takes a few taps.","nf.rowAsk":"Get alerts even when the site is closed","nf.rowAskGo":"Turn on","nf.rowIos":"On iPhone, alerts only arrive with the app installed","nf.rowIosGo":"How to","nf.rowDenied":"Notifications are blocked in this browser: you can unblock them in the site settings.","nf.title":"Alerts","nf.open":"Choose your alerts","nf.device":"On this device","nf.deviceOn":"Notifications on","nf.deviceOff":"Notifications off","nf.radio":"Radio on your phone","nf.radioSub":"When someone listens to the radio: at most one alert every 2 hours.","nf.email":"Summary email","nf.emailSub":"Only if notifications are off on all your devices: at most one email a day with the alerts you haven’t seen yet.","nf.login":"Sign in to choose your alerts.","nf.saved":"Saved","nf.err":"Couldn’t save: try again.","notif.radioListen":"is listening to the radio"});
+Object.assign(STR.es, {"auth.codeLink":"Entra con un código por correo","auth.codeTitle":"Entra con un código","auth.codeNote":"Te enviamos un código al correo de tu cuenta: ninguna contraseña que recordar.","auth.codeSend":"Envíame el código","auth.codeSent":"Te hemos escrito a {email}. Escribe aquí el código o toca el enlace del correo (mira también en spam).","auth.codeLabel":"Código del correo","auth.codeGo":"Entrar","auth.codeAgain":"Envíame otro código","auth.codeWait":"Otro código en {s} s","auth.codeBad":"El código es incorrecto o ha caducado: revísalo o pide otro.","auth.codeNoAccount":"No hay ninguna cuenta con este correo: regístrate.","auth.codeBackText":"¿Prefieres la contraseña?","auth.codeBack":"Entra con la contraseña","auth.codeIn":"Ya estás dentro: ¡buena lectura!","push.askSub2":"Mensajes, menciones, reinos, capítulos nuevos y radio: también con el sitio cerrado.","lxapp.cardPitchPush":"En iPhone los avisos solo llegan con la app instalada: mensajes, menciones, reinos y radio. Bastan unos toques.","nf.rowAsk":"Recibe los avisos también con el sitio cerrado","nf.rowAskGo":"Activar","nf.rowIos":"En iPhone los avisos solo llegan con la app instalada","nf.rowIosGo":"Cómo se hace","nf.rowDenied":"Las notificaciones están bloqueadas en este navegador: puedes desbloquearlas en los ajustes del sitio.","nf.title":"Avisos","nf.open":"Elige tus avisos","nf.device":"En este dispositivo","nf.deviceOn":"Notificaciones activadas","nf.deviceOff":"Notificaciones desactivadas","nf.radio":"La radio en el móvil","nf.radioSub":"Cuando alguien escucha la radio: como máximo un aviso cada 2 horas.","nf.email":"Correo de resumen","nf.emailSub":"Solo si no tienes las notificaciones activadas en ningún dispositivo: como máximo un correo al día con los avisos que aún no has visto.","nf.login":"Inicia sesión para elegir tus avisos.","nf.saved":"Guardado","nf.err":"No se pudo guardar: inténtalo de nuevo.","notif.radioListen":"está escuchando la radio"});
+Object.assign(STR.fr, {"auth.codeLink":"Se connecter avec un code par e-mail","auth.codeTitle":"Se connecter avec un code","auth.codeNote":"Nous envoyons un code à l’e-mail de votre compte : aucun mot de passe à retenir.","auth.codeSend":"Envoyez-moi le code","auth.codeSent":"Nous avons écrit à {email}. Saisissez le code ici, ou touchez le lien dans l’e-mail (regardez aussi dans les spams).","auth.codeLabel":"Code reçu par e-mail","auth.codeGo":"Se connecter","auth.codeAgain":"Envoyez-moi un autre code","auth.codeWait":"Un autre code dans {s} s","auth.codeBad":"Le code est erroné ou a expiré : vérifiez-le ou demandez-en un autre.","auth.codeNoAccount":"Aucun compte n’utilise cet e-mail : inscrivez-vous.","auth.codeBackText":"Vous préférez le mot de passe ?","auth.codeBack":"Se connecter avec le mot de passe","auth.codeIn":"C’est fait : bonne lecture !","push.askSub2":"Messages, mentions, royaumes, nouveaux chapitres et radio : même quand le site est fermé.","lxapp.cardPitchPush":"Sur iPhone, les alertes n’arrivent qu’avec l’app installée : messages, mentions, royaumes et radio. Quelques touches suffisent.","nf.rowAsk":"Recevez les alertes même quand le site est fermé","nf.rowAskGo":"Activer","nf.rowIos":"Sur iPhone, les alertes n’arrivent qu’avec l’app installée","nf.rowIosGo":"Comment faire","nf.rowDenied":"Les notifications sont bloquées dans ce navigateur : vous pouvez les débloquer dans les paramètres du site.","nf.title":"Alertes","nf.open":"Choisir vos alertes","nf.device":"Sur cet appareil","nf.deviceOn":"Notifications activées","nf.deviceOff":"Notifications désactivées","nf.radio":"La radio sur le téléphone","nf.radioSub":"Quand quelqu’un écoute la radio : au maximum une alerte toutes les 2 heures.","nf.email":"E-mail récapitulatif","nf.emailSub":"Seulement si les notifications ne sont activées sur aucun de vos appareils : au maximum un e-mail par jour avec les alertes pas encore vues.","nf.login":"Connectez-vous pour choisir vos alertes.","nf.saved":"Enregistré","nf.err":"Impossible d’enregistrer : réessayez.","notif.radioListen":"écoute la radio"});
+Object.assign(STR.de, {"auth.codeLink":"Mit einem Code per E-Mail anmelden","auth.codeTitle":"Mit einem Code anmelden","auth.codeNote":"Wir schicken dir einen Code an die E-Mail deines Kontos: kein Passwort zum Merken.","auth.codeSend":"Code schicken","auth.codeSent":"Wir haben an {email} geschrieben. Gib hier den Code ein oder tippe auf den Link in der E-Mail (schau auch im Spam nach).","auth.codeLabel":"Code aus der E-Mail","auth.codeGo":"Anmelden","auth.codeAgain":"Neuen Code schicken","auth.codeWait":"Neuer Code in {s} s","auth.codeBad":"Der Code ist falsch oder abgelaufen: Prüfe ihn oder fordere einen neuen an.","auth.codeNoAccount":"Mit dieser E-Mail gibt es kein Konto: Registriere dich.","auth.codeBackText":"Lieber mit Passwort?","auth.codeBack":"Mit Passwort anmelden","auth.codeIn":"Du bist drin: viel Spaß beim Lesen!","push.askSub2":"Nachrichten, Erwähnungen, Reiche, neue Kapitel und Radio: auch wenn die Seite geschlossen ist.","lxapp.cardPitchPush":"Auf dem iPhone kommen Hinweise nur mit installierter App: Nachrichten, Erwähnungen, Reiche und Radio. Ein paar Tipps genügen.","nf.rowAsk":"Hinweise auch bei geschlossener Seite erhalten","nf.rowAskGo":"Aktivieren","nf.rowIos":"Auf dem iPhone kommen Hinweise nur mit installierter App","nf.rowIosGo":"So geht’s","nf.rowDenied":"Benachrichtigungen sind in diesem Browser blockiert: Du kannst sie in den Website-Einstellungen freigeben.","nf.title":"Hinweise","nf.open":"Deine Hinweise wählen","nf.device":"Auf diesem Gerät","nf.deviceOn":"Benachrichtigungen an","nf.deviceOff":"Benachrichtigungen aus","nf.radio":"Radio aufs Handy","nf.radioSub":"Wenn jemand Radio hört: höchstens ein Hinweis alle 2 Stunden.","nf.email":"Zusammenfassung per E-Mail","nf.emailSub":"Nur wenn auf keinem deiner Geräte Benachrichtigungen an sind: höchstens eine E-Mail pro Tag mit den Hinweisen, die du noch nicht gesehen hast.","nf.login":"Melde dich an, um deine Hinweise zu wählen.","nf.saved":"Gespeichert","nf.err":"Speichern hat nicht geklappt: Versuche es noch einmal.","notif.radioListen":"hört gerade Radio"});
+Object.assign(STR.pt, {"auth.codeLink":"Entrar com um código por e-mail","auth.codeTitle":"Entrar com um código","auth.codeNote":"Enviamos um código para o e-mail da sua conta: nenhuma senha para lembrar.","auth.codeSend":"Enviar o código","auth.codeSent":"Escrevemos para {email}. Digite o código aqui ou toque no link do e-mail (veja também no spam).","auth.codeLabel":"Código do e-mail","auth.codeGo":"Entrar","auth.codeAgain":"Enviar outro código","auth.codeWait":"Outro código em {s} s","auth.codeBad":"O código está errado ou expirou: confira ou peça outro.","auth.codeNoAccount":"Não há conta com este e-mail: cadastre-se.","auth.codeBackText":"Prefere a senha?","auth.codeBack":"Entrar com a senha","auth.codeIn":"Pronto, você entrou: boa leitura!","push.askSub2":"Mensagens, menções, reinos, capítulos novos e rádio: mesmo com o site fechado.","lxapp.cardPitchPush":"No iPhone os avisos só chegam com o app instalado: mensagens, menções, reinos e rádio. Bastam alguns toques.","nf.rowAsk":"Receba os avisos mesmo com o site fechado","nf.rowAskGo":"Ativar","nf.rowIos":"No iPhone os avisos só chegam com o app instalado","nf.rowIosGo":"Como fazer","nf.rowDenied":"As notificações estão bloqueadas neste navegador: você pode liberá-las nas configurações do site.","nf.title":"Avisos","nf.open":"Escolha seus avisos","nf.device":"Neste dispositivo","nf.deviceOn":"Notificações ativadas","nf.deviceOff":"Notificações desativadas","nf.radio":"O rádio no celular","nf.radioSub":"Quando alguém ouve o rádio: no máximo um aviso a cada 2 horas.","nf.email":"E-mail de resumo","nf.emailSub":"Só se você não tiver notificações ativadas em nenhum dispositivo: no máximo um e-mail por dia com os avisos que ainda não viu.","nf.login":"Entre para escolher seus avisos.","nf.saved":"Salvo","nf.err":"Não foi possível salvar: tente de novo.","notif.radioListen":"está ouvindo o rádio"});
+Object.assign(STR.ro, {"auth.codeLink":"Intră cu un cod primit pe e-mail","auth.codeTitle":"Intră cu un cod","auth.codeNote":"Îți trimitem un cod pe e-mailul contului: nicio parolă de ținut minte.","auth.codeSend":"Trimite-mi codul","auth.codeSent":"Ți-am scris la {email}. Scrie codul aici sau atinge linkul din e-mail (verifică și folderul spam).","auth.codeLabel":"Codul din e-mail","auth.codeGo":"Intră","auth.codeAgain":"Trimite-mi alt cod","auth.codeWait":"Alt cod peste {s} s","auth.codeBad":"Codul este greșit sau a expirat: verifică-l sau cere altul.","auth.codeNoAccount":"Nu există niciun cont cu acest e-mail: înregistrează-te.","auth.codeBackText":"Preferi parola?","auth.codeBack":"Intră cu parola","auth.codeIn":"Ai intrat: lectură plăcută!","push.askSub2":"Mesaje, mențiuni, regate, capitole noi și radio: chiar și când site-ul e închis.","lxapp.cardPitchPush":"Pe iPhone, notificările vin doar cu aplicația instalată: mesaje, mențiuni, regate și radio. Ajung câteva atingeri.","nf.rowAsk":"Primește notificările chiar și când site-ul e închis","nf.rowAskGo":"Activează","nf.rowIos":"Pe iPhone notificările vin doar cu aplicația instalată","nf.rowIosGo":"Cum se face","nf.rowDenied":"Notificările sunt blocate în acest browser: le poți debloca din setările site-ului.","nf.title":"Notificări","nf.open":"Alege-ți notificările","nf.device":"Pe acest dispozitiv","nf.deviceOn":"Notificări activate","nf.deviceOff":"Notificări oprite","nf.radio":"Radioul pe telefon","nf.radioSub":"Când cineva ascultă radioul: cel mult o notificare la 2 ore.","nf.email":"E-mail cu rezumat","nf.emailSub":"Doar dacă nu ai notificările activate pe niciun dispozitiv: cel mult un e-mail pe zi cu notificările pe care nu le-ai văzut încă.","nf.login":"Autentifică-te ca să-ți alegi notificările.","nf.saved":"Salvat","nf.err":"Nu s-a putut salva: încearcă din nou.","notif.radioListen":"ascultă radioul"});
+Object.assign(STR.ru, {"auth.codeLink":"Войти с кодом из письма","auth.codeTitle":"Вход по коду","auth.codeNote":"Мы отправим код на почту вашего аккаунта: пароль помнить не нужно.","auth.codeSend":"Прислать код","auth.codeSent":"Мы написали на {email}. Введите код здесь или нажмите ссылку в письме (проверьте и спам).","auth.codeLabel":"Код из письма","auth.codeGo":"Войти","auth.codeAgain":"Прислать новый код","auth.codeWait":"Новый код через {s} с","auth.codeBad":"Код неверный или устарел: проверьте его или запросите новый.","auth.codeNoAccount":"Аккаунта с этой почтой нет: зарегистрируйтесь.","auth.codeBackText":"Удобнее с паролем?","auth.codeBack":"Войти с паролем","auth.codeIn":"Готово, вы вошли. Приятного чтения!","push.askSub2":"Сообщения, упоминания, королевства, новые главы и радио — даже когда сайт закрыт.","lxapp.cardPitchPush":"На iPhone уведомления приходят только с установленным приложением: сообщения, упоминания, королевства и радио. Хватит пары касаний.","nf.rowAsk":"Получайте уведомления, даже когда сайт закрыт","nf.rowAskGo":"Включить","nf.rowIos":"На iPhone уведомления приходят только с установленным приложением","nf.rowIosGo":"Как это сделать","nf.rowDenied":"Уведомления в этом браузере заблокированы: их можно разрешить в настройках сайта.","nf.title":"Уведомления","nf.open":"Выбрать уведомления","nf.device":"На этом устройстве","nf.deviceOn":"Уведомления включены","nf.deviceOff":"Уведомления выключены","nf.radio":"Радио на телефоне","nf.radioSub":"Когда кто-то слушает радио: не чаще одного уведомления в 2 часа.","nf.email":"Сводка по почте","nf.emailSub":"Только если уведомления не включены ни на одном устройстве: не больше одного письма в день с уведомлениями, которые вы ещё не видели.","nf.login":"Войдите, чтобы выбрать уведомления.","nf.saved":"Сохранено","nf.err":"Не удалось сохранить: попробуйте ещё раз.","notif.radioListen":"слушает радио"});
+Object.assign(STR.zh, {"auth.codeLink":"用邮件验证码登录","auth.codeTitle":"用验证码登录","auth.codeNote":"我们会把验证码发到你账户的邮箱：不用记密码。","auth.codeSend":"发送验证码","auth.codeSent":"我们已发邮件到 {email}。在这里输入验证码，或点邮件里的链接（也看看垃圾邮件）。","auth.codeLabel":"邮件里的验证码","auth.codeGo":"登录","auth.codeAgain":"再发一个验证码","auth.codeWait":"{s} 秒后可再发","auth.codeBad":"验证码错误或已过期：请检查，或再要一个。","auth.codeNoAccount":"没有用这个邮箱注册的账户：请先注册。","auth.codeBackText":"想用密码？","auth.codeBack":"用密码登录","auth.codeIn":"已登录：祝你阅读愉快！","push.askSub2":"消息、提及、王国、新章节和电台：即使网站关着也能收到。","lxapp.cardPitchPush":"在 iPhone 上，只有安装了应用才能收到提醒：消息、提及、王国和电台。点几下就好。","nf.rowAsk":"网站关着也能收到提醒","nf.rowAskGo":"开启","nf.rowIos":"在 iPhone 上，只有安装了应用才能收到提醒","nf.rowIosGo":"怎么做","nf.rowDenied":"这个浏览器屏蔽了通知：可以在网站设置里打开。","nf.title":"提醒","nf.open":"选择你的提醒","nf.device":"在这台设备上","nf.deviceOn":"通知已开启","nf.deviceOff":"通知已关闭","nf.radio":"手机上的电台提醒","nf.radioSub":"有人在听电台时：最多每 2 小时提醒一次。","nf.email":"摘要邮件","nf.emailSub":"仅当你所有设备都没开通知时：每天最多一封邮件，汇总你还没看的提醒。","nf.login":"登录后可以选择你的提醒。","nf.saved":"已保存","nf.err":"没能保存：请再试一次。","notif.radioListen":"正在听电台"});
+Object.assign(STR.ja, {"auth.codeLink":"メールのコードでログイン","auth.codeTitle":"コードでログイン","auth.codeNote":"アカウントのメールにコードを送ります。パスワードを覚える必要はありません。","auth.codeSend":"コードを送る","auth.codeSent":"{email} にメールを送りました。ここにコードを入力するか、メールのリンクをタップしてください（迷惑メールも確認してください）。","auth.codeLabel":"メールのコード","auth.codeGo":"ログイン","auth.codeAgain":"別のコードを送る","auth.codeWait":"{s} 秒後にもう一度送れます","auth.codeBad":"コードが違うか、期限が切れています。確認するか、新しいコードを頼んでください。","auth.codeNoAccount":"このメールのアカウントはありません。登録してください。","auth.codeBackText":"パスワードを使いますか？","auth.codeBack":"パスワードでログイン","auth.codeIn":"ログインしました。どうぞお楽しみください！","push.askSub2":"メッセージ、メンション、王国、新しい章、ラジオ。サイトを閉じていても届きます。","lxapp.cardPitchPush":"iPhone では、アプリをインストールしたときだけお知らせが届きます：メッセージ、メンション、王国、ラジオ。数回タップするだけです。","nf.rowAsk":"サイトを閉じていてもお知らせを受け取る","nf.rowAskGo":"オンにする","nf.rowIos":"iPhone ではアプリをインストールしたときだけお知らせが届きます","nf.rowIosGo":"やり方","nf.rowDenied":"このブラウザでは通知がブロックされています。サイトの設定で許可できます。","nf.title":"お知らせ","nf.open":"お知らせを選ぶ","nf.device":"このデバイスでは","nf.deviceOn":"通知オン","nf.deviceOff":"通知オフ","nf.radio":"スマホにラジオのお知らせ","nf.radioSub":"誰かがラジオを聴いているとき：多くても 2 時間に 1 回。","nf.email":"まとめメール","nf.emailSub":"どのデバイスでも通知がオフのときだけ：まだ見ていないお知らせを、多くても 1 日 1 通のメールで。","nf.login":"ログインするとお知らせを選べます。","nf.saved":"保存しました","nf.err":"保存できませんでした。もう一度お試しください。","notif.radioListen":"がラジオを聴いています"});
+Object.assign(STR.hi, {"auth.codeLink":"ईमेल पर कोड से लॉग इन करें","auth.codeTitle":"कोड से लॉग इन","auth.codeNote":"हम आपके खाते के ईमेल पर एक कोड भेजेंगे: कोई पासवर्ड याद नहीं रखना।","auth.codeSend":"मुझे कोड भेजें","auth.codeSent":"हमने {email} पर लिखा है। कोड यहाँ लिखें, या ईमेल में दिए लिंक पर टैप करें (स्पैम भी देखें)।","auth.codeLabel":"ईमेल वाला कोड","auth.codeGo":"लॉग इन करें","auth.codeAgain":"मुझे दूसरा कोड भेजें","auth.codeWait":"{s} सेकंड बाद दूसरा कोड","auth.codeBad":"कोड गलत है या उसकी अवधि खत्म हो गई है: उसे जाँचें या दूसरा माँगें।","auth.codeNoAccount":"इस ईमेल से कोई खाता नहीं है: रजिस्टर करें।","auth.codeBackText":"पासवर्ड से आना चाहते हैं?","auth.codeBack":"पासवर्ड से लॉग इन करें","auth.codeIn":"आप अंदर हैं: पढ़ने का आनंद लें!","push.askSub2":"संदेश, उल्लेख, राज्य, नए अध्याय और रेडियो: साइट बंद हो तब भी।","lxapp.cardPitchPush":"iPhone पर सूचनाएँ सिर्फ़ ऐप इंस्टॉल होने पर आती हैं: संदेश, उल्लेख, राज्य और रेडियो। बस कुछ टैप।","nf.rowAsk":"साइट बंद हो तब भी सूचनाएँ पाएँ","nf.rowAskGo":"चालू करें","nf.rowIos":"iPhone पर सूचनाएँ सिर्फ़ ऐप इंस्टॉल होने पर आती हैं","nf.rowIosGo":"कैसे करें","nf.rowDenied":"इस ब्राउज़र में सूचनाएँ बंद हैं: साइट की सेटिंग में इन्हें खोल सकते हैं।","nf.title":"सूचनाएँ","nf.open":"अपनी सूचनाएँ चुनें","nf.device":"इस डिवाइस पर","nf.deviceOn":"सूचनाएँ चालू","nf.deviceOff":"सूचनाएँ बंद","nf.radio":"फ़ोन पर रेडियो","nf.radioSub":"जब कोई रेडियो सुनता है: हर 2 घंटे में ज़्यादा से ज़्यादा एक सूचना।","nf.email":"सारांश ईमेल","nf.emailSub":"सिर्फ़ तब जब किसी भी डिवाइस पर सूचनाएँ चालू न हों: दिन में ज़्यादा से ज़्यादा एक ईमेल, उन सूचनाओं के साथ जो आपने अभी तक नहीं देखीं।","nf.login":"अपनी सूचनाएँ चुनने के लिए लॉग इन करें।","nf.saved":"सहेजा गया","nf.err":"सहेजा नहीं जा सका: फिर कोशिश करें।","notif.radioListen":"रेडियो सुन रहे हैं"});
+Object.assign(STR.bn, {"auth.codeLink":"ইমেলে পাওয়া কোড দিয়ে ঢুকুন","auth.codeTitle":"কোড দিয়ে ঢুকুন","auth.codeNote":"আপনার অ্যাকাউন্টের ইমেলে আমরা একটি কোড পাঠাব: কোনো পাসওয়ার্ড মনে রাখতে হবে না।","auth.codeSend":"আমাকে কোড পাঠান","auth.codeSent":"আমরা {email}-এ লিখেছি। কোডটি এখানে লিখুন, অথবা ইমেলের লিংকে ট্যাপ করুন (স্প্যামেও দেখুন)।","auth.codeLabel":"ইমেলের কোড","auth.codeGo":"ঢুকুন","auth.codeAgain":"আরেকটি কোড পাঠান","auth.codeWait":"{s} সেকেন্ড পরে আরেকটি কোড","auth.codeBad":"কোডটি ভুল বা মেয়াদ শেষ: আবার দেখুন বা আরেকটি চান।","auth.codeNoAccount":"এই ইমেলে কোনো অ্যাকাউন্ট নেই: নিবন্ধন করুন।","auth.codeBackText":"পাসওয়ার্ড দিয়ে ঢুকতে চান?","auth.codeBack":"পাসওয়ার্ড দিয়ে ঢুকুন","auth.codeIn":"আপনি ঢুকে গেছেন: ভালো পড়া হোক!","push.askSub2":"বার্তা, উল্লেখ, রাজ্য, নতুন অধ্যায় আর রেডিও: সাইট বন্ধ থাকলেও।","lxapp.cardPitchPush":"iPhone-এ অ্যাপ ইনস্টল থাকলে তবেই সতর্কবার্তা আসে: বার্তা, উল্লেখ, রাজ্য আর রেডিও। কয়েকটি ট্যাপই যথেষ্ট।","nf.rowAsk":"সাইট বন্ধ থাকলেও সতর্কবার্তা পান","nf.rowAskGo":"চালু করুন","nf.rowIos":"iPhone-এ অ্যাপ ইনস্টল থাকলে তবেই সতর্কবার্তা আসে","nf.rowIosGo":"কীভাবে করবেন","nf.rowDenied":"এই ব্রাউজারে নোটিফিকেশন বন্ধ: সাইটের সেটিংস থেকে চালু করতে পারেন।","nf.title":"সতর্কবার্তা","nf.open":"আপনার সতর্কবার্তা বেছে নিন","nf.device":"এই ডিভাইসে","nf.deviceOn":"নোটিফিকেশন চালু","nf.deviceOff":"নোটিফিকেশন বন্ধ","nf.radio":"ফোনে রেডিও","nf.radioSub":"কেউ রেডিও শুনলে: প্রতি ২ ঘণ্টায় বড়জোর একটি সতর্কবার্তা।","nf.email":"সারসংক্ষেপ ইমেল","nf.emailSub":"শুধু তখনই, যখন কোনো ডিভাইসেই নোটিফিকেশন চালু নেই: দিনে বড়জোর একটি ইমেল, যেসব সতর্কবার্তা এখনো দেখেননি সেগুলো নিয়ে।","nf.login":"আপনার সতর্কবার্তা বেছে নিতে লগ ইন করুন।","nf.saved":"সংরক্ষিত","nf.err":"সংরক্ষণ করা গেল না: আবার চেষ্টা করুন।","notif.radioListen":"রেডিও শুনছেন"});
+Object.assign(STR.ar, {"auth.codeLink":"ادخل برمز يصلك بالبريد الإلكتروني","auth.codeTitle":"الدخول برمز","auth.codeNote":"نرسل رمزًا إلى بريد حسابك: لا حاجة لتذكّر كلمة مرور.","auth.codeSend":"أرسل لي الرمز","auth.codeSent":"كتبنا إلى {email}. اكتب الرمز هنا، أو المس الرابط في الرسالة (وابحث في البريد المزعج أيضًا).","auth.codeLabel":"الرمز من البريد","auth.codeGo":"ادخل","auth.codeAgain":"أرسل لي رمزًا آخر","auth.codeWait":"رمز آخر بعد {s} ث","auth.codeBad":"الرمز خاطئ أو انتهت صلاحيته: تحقّق منه أو اطلب رمزًا آخر.","auth.codeNoAccount":"لا يوجد حساب بهذا البريد: أنشئ حسابًا.","auth.codeBackText":"تفضّل كلمة المرور؟","auth.codeBack":"ادخل بكلمة المرور","auth.codeIn":"تمّ الدخول: قراءة ممتعة!","push.askSub2":"الرسائل والإشارات والممالك والفصول الجديدة والراديو: حتى والموقع مغلق.","lxapp.cardPitchPush":"على iPhone لا تصل التنبيهات إلا مع تثبيت التطبيق: الرسائل والإشارات والممالك والراديو. تكفي بضع لمسات.","nf.rowAsk":"استقبل التنبيهات حتى والموقع مغلق","nf.rowAskGo":"تفعيل","nf.rowIos":"على iPhone لا تصل التنبيهات إلا مع تثبيت التطبيق","nf.rowIosGo":"كيف أفعل ذلك","nf.rowDenied":"الإشعارات محظورة في هذا المتصفح: يمكنك السماح بها من إعدادات الموقع.","nf.title":"التنبيهات","nf.open":"اختر تنبيهاتك","nf.device":"على هذا الجهاز","nf.deviceOn":"الإشعارات مفعّلة","nf.deviceOff":"الإشعارات متوقفة","nf.radio":"الراديو على الهاتف","nf.radioSub":"حين يستمع أحدهم إلى الراديو: تنبيه واحد كل ساعتين على الأكثر.","nf.email":"رسالة ملخّص","nf.emailSub":"فقط إن لم تكن الإشعارات مفعّلة على أي من أجهزتك: رسالة واحدة يوميًا على الأكثر بالتنبيهات التي لم ترها بعد.","nf.login":"سجّل الدخول لتختار تنبيهاتك.","nf.saved":"تم الحفظ","nf.err":"تعذّر الحفظ: حاول مرة أخرى.","notif.radioListen":"يستمع إلى الراديو"});
+Object.assign(STR.pnb, {"auth.codeLink":"ای میل والے کوڈ نال اندر آؤ","auth.codeTitle":"کوڈ نال اندر آؤ","auth.codeNote":"اسیں تہاڈے کھاتے دی ای میل تے اک کوڈ بھیجاں گے: کوئی پاس ورڈ یاد نہیں رکھنا۔","auth.codeSend":"مینوں کوڈ بھیجو","auth.codeSent":"اسیں {email} تے لکھیا اے۔ کوڈ ایتھے لکھو، یا ای میل وچ لنک تے ٹچ کرو (سپیم وچ وی ویکھو)۔","auth.codeLabel":"ای میل والا کوڈ","auth.codeGo":"اندر آؤ","auth.codeAgain":"مینوں ہور کوڈ بھیجو","auth.codeWait":"{s} سیکنڈ بعد ہور کوڈ","auth.codeBad":"کوڈ غلط اے یا اوہدا ویلا مک گیا اے: ویکھو یا ہور منگو۔","auth.codeNoAccount":"ایس ای میل نال کوئی کھاتہ نہیں: رجسٹر کرو۔","auth.codeBackText":"پاس ورڈ نال آؤنا اے؟","auth.codeBack":"پاس ورڈ نال اندر آؤ","auth.codeIn":"تسیں اندر آ گئے او: پڑھن دا مزہ لوو!","push.askSub2":"سنیہے، ذکر، بادشاہیاں، نویں باب تے ریڈیو: سائٹ بند ہووے تاں وی۔","lxapp.cardPitchPush":"iPhone تے سنیہے صرف ایپ انسٹال ہون نال آندے نیں: سنیہے، ذکر، بادشاہیاں تے ریڈیو۔ بس کجھ ٹچ۔","nf.rowAsk":"سائٹ بند ہووے تاں وی سنیہے لوو","nf.rowAskGo":"چالو کرو","nf.rowIos":"iPhone تے سنیہے صرف ایپ انسٹال ہون نال آندے نیں","nf.rowIosGo":"کیویں کرنا اے","nf.rowDenied":"ایس براؤزر وچ نوٹیفکیشن بند نیں: سائٹ دیاں سیٹنگاں توں کھول سکدے او۔","nf.title":"سنیہے","nf.open":"اپنے سنیہے چُنو","nf.device":"ایس ڈیوائس تے","nf.deviceOn":"نوٹیفکیشن چالو","nf.deviceOff":"نوٹیفکیشن بند","nf.radio":"فون تے ریڈیو","nf.radioSub":"جدوں کوئی ریڈیو سندا اے: ہر 2 گھنٹیاں وچ ودھ توں ودھ اک سنیہا۔","nf.email":"خلاصہ ای میل","nf.emailSub":"صرف جدوں کسے وی ڈیوائس تے نوٹیفکیشن چالو نہ ہوون: دن وچ ودھ توں ودھ اک ای میل، اوہناں سنیہیاں نال جیہڑے تسیں ہلے نہیں ویکھے۔","nf.login":"اپنے سنیہے چُنن لئی اندر آؤ۔","nf.saved":"محفوظ ہو گیا","nf.err":"محفوظ نہیں ہو سکیا: فیر کوشش کرو۔","notif.radioListen":"ریڈیو سن رہے نیں"});
 // v318: i regni della Casa Reale
 Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
 Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
@@ -6363,6 +6378,7 @@ function luxAuthFromHash(){
     else luxAuthLoadUser(session);
     return;
   }
+  if(q.access_token && /^(magiclink|email)$/.test(q.type || '')){ luxAuthCleanUrl(); luxCodeLanded(q); return; } // v329: il link di «Entra con un codice»
   if(q.access_token) return; // (altri link di Supabase: restano come prima)
   if(!q.error_code && !(q.error && q.error_description)) return;
   luxAuthCleanUrl();
@@ -7037,6 +7053,7 @@ function luxAuthRelang(){
   var modal = document.getElementById('authModal');
   if(!modal || modal.classList.contains('hidden')) return;
   luxAuthLangRow();
+  try { luxCodeRelang(); } catch(e){} // v329
   if(authMode === 'register') try { luxRegFields(true); } catch(e){} // v255: nella lingua nuova (i valori restano)
   if(authMode === 'register' && !quizPassed) renderQuizGate(true);
   if(luxAuthErrLast) luxAuthShowErr(luxAuthErrLast);
@@ -7049,6 +7066,7 @@ function openAuth(mode){
   luxAuthShowErr(null);
   // v242: svuota i campi e prepara «Password dimenticata?» (tornando all'accesso resta l'email scritta)
   try { luxForgotReset(); } catch(e){ document.getElementById('authUser').value = ''; document.getElementById('authPass').value = ''; }
+  try { luxCodeReset(); luxCodeEnsure(); luxAuthAutocomplete(); } catch(e){ console.warn('[accesso]', e); } // v329: il codice via email; la password che il telefono ricorda
   // v236: le chiavi restano sugli elementi, così cambiando lingua il testo resta quello giusto
   luxSetI18nKey('authTitle', authMode === 'login' ? 'auth.loginTitle' : 'auth.registerTitle');
   luxSetI18nKey('authSubmit', authMode === 'login' ? 'auth.loginBtn' : 'auth.registerBtn');
@@ -7072,6 +7090,7 @@ function closeAuth(){ document.getElementById('authModal').classList.add('hidden
 
 function handleAuthSubmit(){
   if(authMode === 'forgot'){ luxForgotSubmit(); return; } // v242: «Mandami il link»
+  if(authMode === 'code'){ luxCodeSubmit(); return; } // v329: «Entra con un codice via email»
   if(authMode === 'register' && !quizPassed) return; // difesa in più, i campi restano comunque nascosti finché non superi il quiz
   var email = document.getElementById('authUser').value.trim();
   var pass = document.getElementById('authPass').value;
@@ -7092,6 +7111,7 @@ function handleAuthSubmit(){
       var sess = data && (data.session || (data.access_token ? data : null));
       if(sess){
         setSession(sess);
+        luxCredStore(email, pass); // v329
         closeAuth();
         afterAuthChange();
       } else {
@@ -7108,6 +7128,7 @@ function handleAuthSubmit(){
   } else {
     authSignIn(email, pass).then(function(data){
       setSession(data);
+      luxCredStore(email, pass); // v329: il browser la ricorda (dove si può)
       closeAuth();
       afterAuthChange();
     }).catch(function(e){
@@ -7137,6 +7158,7 @@ function afterAuthChange(){
   try { luxPromoAdminDevice(); luxEndAfterAuth(); luxEndRender(); } catch(e){} // v251: entrato dall'invito in fondo al capitolo: il personaggio si segue da solo
   try { luxRegSaveNow(); luxPeopleAfterSession(); } catch(e){ console.warn('[persone]', e); } // v255: i dati della registrazione nel profilo; «Completa il tuo profilo»
   try { luxLockAfterAuth(); } catch(e){ console.warn('[bloccati]', e); } // v257: i titoli «Solo per chi dona» che posso leggere
+  try { LNF.prefs = null; luxPushAfterLogin(); } catch(e){ console.warn('[avvisi]', e); } // v329: le notifiche (browser) o l'app (iPhone)
 }
 
 function acctChipAvatarHtml(avatarUrl, name){
@@ -22764,23 +22786,384 @@ function openInstallGuide0(){ // (v254: sostituita)
   closeBottomCard('a2hsBanner');
   a2hsSnooze('lux_a2hs_until', 7); // l'ha visto: lo si ripropone solo tra una settimana
 }
-// dentro l'app installata: una volta, l'invito ad attivare le notifiche
+// l'invito ad attivare le notifiche (v329: anche nei browser del computer e di Android, non solo nell'app installata)
 function maybeAskPushInApp(force){
   if(!isSignedIn() || pushUnavailableReason() !== null) return;
   if(typeof Notification === 'undefined' || Notification.permission !== 'default') return;
-  if(!force && (!isStandaloneApp() || a2hsSnoozed('lux_pushask_until'))) return;
+  if(!force && a2hsSnoozed('lux_pushask_until')) return; // v329: (prima: solo nell'app installata)
   if(a2hsBlockedNow() || document.getElementById('pushAskCard')) return;
   luxBottomCard('pushAskCard', '<span class="lbc-icon lbc-bell">' + A2HS_BELL_SVG + '</span>',
-    t('push.askTitle'), t('push.askSub'), t('push.askGo'),
+    t('push.askTitle'), t('push.askSub2'), t('push.askGo'), // v329
     function(){ closeBottomCard('pushAskCard'); enablePushNotifications(); },
     function(){ a2hsSnooze('lux_pushask_until', 30); });
 }
 function initInstallPrompts(){
   a2hsCountVisit();
   setTimeout(function(){
-    if(isStandaloneApp()) maybeAskPushInApp(false);
-    else maybeShowInstallBanner();
+    if(isStandaloneApp() || luxPushState() === 'ask') maybeAskPushInApp(false); // v329: anche nei browser
+    if(!isStandaloneApp() && !document.getElementById('pushAskCard')) maybeShowInstallBanner();
   }, 3500);
+}
+
+/* ============ v329: AVVISI E ACCESSO ============
+   1) L'accesso è un modulo vero (<form> con «username», «current-password» e, per registrarsi, «new-password»): iPhone,
+      Android e i browser capiscono che c'è una password, propongono di salvarla (Portachiavi iCloud, Gestore password di
+      Google) e poi la scrivono da soli. Dopo l'accesso, dove si può (Chrome, Edge, Android), il sito la affida al browser.
+   2) «Entra con un codice via email»: niente password da ricordare. Supabase manda un codice (di 6 o più cifre: dipende da come è impostato il progetto) e un link: si
+      scrive il codice qui (anche dall'app installata) oppure si tocca il link. Solo per chi ha già un account.
+   3) Le notifiche anche senza l'app installata: al computer e su Android il sito propone di attivarle (prima solo nell'app
+      installata); su iPhone, dove servono l'app, un invito chiaro con i passaggi. Nella campanella una riga per attivarle
+      e «Scegli i tuoi avvisi»: la radio sul telefono (al massimo 1 avviso ogni 2 ore) e l'email di riepilogo (al massimo
+      una al giorno, solo a chi non ha notifiche su nessun dispositivo). Le scelte stanno su Supabase (lux_notif_prefs). */
+
+// ---- 1 · il modulo di accesso ----
+function luxAuthFormWire(){
+  var f = document.getElementById('authFieldsWrap'), b = document.getElementById('authSubmit');
+  if(f && f.tagName === 'FORM'){
+    if(f._luxForm) return;
+    f._luxForm = true;
+    f.addEventListener('submit', function(e){ e.preventDefault(); handleAuthSubmit(); });
+  } else if(b && !b._luxClick){ b._luxClick = true; b.addEventListener('click', handleAuthSubmit); } // (finestra vecchia ancora in memoria)
+}
+// la password: «current-password» per entrare, «new-password» per registrarsi (così il telefono ne propone una robusta)
+function luxAuthAutocomplete(){
+  var p = document.getElementById('authPass'), u = document.getElementById('authUser');
+  if(u){ u.setAttribute('autocomplete', 'username'); u.setAttribute('autocapitalize', 'none'); u.setAttribute('spellcheck', 'false'); if(!u.name) u.name = 'email'; }
+  if(p){ p.setAttribute('autocomplete', authMode === 'register' ? 'new-password' : 'current-password'); if(!p.name) p.name = 'password'; }
+}
+// dopo un accesso riuscito: dove esiste (Chrome, Edge, Android) si chiede al browser di ricordare la password
+function luxCredStore(email, pass){
+  try {
+    if(!email || !pass || !window.PasswordCredential || !navigator.credentials || !navigator.credentials.store) return;
+    navigator.credentials.store(new window.PasswordCredential({ id: email, password: pass, name: email })).catch(function(){});
+  } catch(e){}
+}
+
+// ---- 2 · «Entra con un codice via email» ----
+var LXC = { email: '', sentAt: 0, timer: null, busy: false };
+function luxCodeEnsure(){
+  var modal = document.getElementById('authModal'), wrap = document.getElementById('authFieldsWrap');
+  if(!modal || !wrap || !luxForgotEnsure()) return null;
+  var row = modal.querySelector('.auth-forgot-row'), pf = modal.querySelector('.auth-pass-field');
+  if(!row || !pf) return null;
+  if(!document.getElementById('authCodeLink')){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.id = 'authCodeLink';
+    b.setAttribute('data-i18n', 'auth.codeLink');
+    b.textContent = t('auth.codeLink');
+    b.addEventListener('click', luxCodeOpen);
+    row.appendChild(b);
+  }
+  if(!document.getElementById('authCodeField')){
+    var f = document.createElement('div');
+    f.className = 'field auth-code-field';
+    f.id = 'authCodeField';
+    f.innerHTML = '<label for="authCode" data-i18n="auth.codeLabel"></label>' +
+      '<input type="text" id="authCode" name="code" autocomplete="one-time-code" inputmode="numeric" pattern="[0-9]*" maxlength="12" dir="ltr" spellcheck="false">';
+    f.querySelector('label').textContent = t('auth.codeLabel');
+    pf.parentNode.insertBefore(f, pf.nextSibling);
+    var inp = f.querySelector('input');
+    inp.addEventListener('input', function(e){
+      var d = inp.value.replace(/\D+/g, '');
+      if(d !== inp.value) inp.value = d;
+      // Si entra da soli solo quando il codice arriva tutto insieme (incollato o suggerito dal telefono):
+      // chi lo scrive a mano tocca «Entra». Così va bene sia un codice di 6 cifre sia uno di 8.
+      var it = (e && e.inputType) || '';
+      var typed = /^insert(Text|CompositionText)$/.test(it) && String((e && e.data) || '').length <= 1;
+      if(authMode === 'code' && LXC.email && d.length >= 6 && !typed && !/^delete/.test(it) && !LXC.busy) luxCodeVerify();
+    });
+    inp.addEventListener('keydown', function(e){ if(e.key === 'Enter' && !e.isComposing){ e.preventDefault(); handleAuthSubmit(); } });
+    var again = document.createElement('div');
+    again.className = 'auth-code-again';
+    again.innerHTML = '<button type="button" id="authCodeAgain"></button>';
+    f.parentNode.insertBefore(again, f.nextSibling);
+    again.querySelector('button').addEventListener('click', function(){ if(!this.disabled) luxCodeSend(true); });
+    var note = document.createElement('p');
+    note.id = 'authCodeNote';
+    note.className = 'form-note auth-code-note';
+    note.setAttribute('role', 'status');
+    note.setAttribute('dir', 'auto'); // (in arabo e panjabi da destra a sinistra, come gli altri testi della finestra)
+    wrap.insertBefore(note, wrap.firstChild);
+  }
+  return modal;
+}
+function luxCodeReset(){
+  clearInterval(LXC.timer); LXC.timer = null;
+  LXC.email = ''; LXC.sentAt = 0; LXC.busy = false;
+  var modal = document.getElementById('authModal');
+  if(modal) modal.classList.remove('auth-code', 'auth-code-sent');
+  var c = document.getElementById('authCode'); if(c) c.value = '';
+  var link = document.getElementById('authCodeLink'); if(link) link.textContent = t('auth.codeLink');
+}
+function luxCodeOpen(){
+  var u = document.getElementById('authUser');
+  var email = u ? u.value.trim() : '';
+  openAuth('login');
+  if(!luxCodeEnsure()) return;
+  authMode = 'code';
+  var modal = document.getElementById('authModal');
+  modal.classList.add('auth-code');
+  luxSetI18nKey('authTitle', 'auth.codeTitle');
+  luxSetI18nKey('authSubmit', 'auth.codeSend');
+  luxSetI18nKey('authSwitchText', 'auth.codeBackText');
+  luxSetI18nKey('authSwitch', 'auth.codeBack');
+  luxCodeNote();
+  if(u){ u.value = email; setTimeout(function(){ luxFocusSoon('authUser', 'authModal'); }, 40); }
+}
+function luxCodeNote(){
+  var n = document.getElementById('authCodeNote');
+  if(!n) return;
+  if(LXC.email) n.innerHTML = escapeHtml(t('auth.codeSent')).replace('{email}', '<bdi>' + escapeHtml(LXC.email) + '</bdi>');
+  else n.textContent = t('auth.codeNote');
+}
+function luxCodeSubmit(){
+  var u = document.getElementById('authUser');
+  var email = u ? u.value.trim() : '';
+  if(LXC.email && email.toLowerCase() === LXC.email.toLowerCase()) luxCodeVerify();
+  else luxCodeSend(false);
+}
+function luxCodeSend(again){
+  var u = document.getElementById('authUser'), btn = document.getElementById('authSubmit');
+  var email = again ? LXC.email : (u ? u.value.trim() : '');
+  luxAuthShowErr(null);
+  if(!email){ luxAuthShowErr({ key: 'err.required' }); return; }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ luxAuthShowErr({ key: 'auth.errEmail' }); return; }
+  if(!SUPABASE_URL){ luxAuthShowErr({ key: 'sync.notConfigured' }); return; }
+  if(LXC.busy) return;
+  LXC.busy = true;
+  if(btn) btn.disabled = true;
+  luxAuthRequest('/auth/v1/otp?redirect_to=' + encodeURIComponent(luxAuthBackUrl()), { email: email, create_user: false })
+    .then(function(){
+      if(authMode !== 'code') return;
+      LXC.email = email; LXC.sentAt = Date.now();
+      var modal = document.getElementById('authModal');
+      modal.classList.add('auth-code-sent');
+      luxSetI18nKey('authSubmit', 'auth.codeGo');
+      var c = document.getElementById('authCode'); if(c) c.value = '';
+      luxCodeNote();
+      luxCodeTick();
+      setTimeout(function(){ luxFocusSoon('authCode', 'authModal'); }, 60);
+    })
+    .catch(function(e){ if(authMode === 'code') luxAuthShowErr(luxCodeErr(e, 'send')); })
+    .then(function(){ LXC.busy = false; if(btn) btn.disabled = false; });
+}
+function luxCodeVerify(){
+  var c = document.getElementById('authCode'), btn = document.getElementById('authSubmit');
+  var code = c ? c.value.replace(/\D+/g, '') : '';
+  luxAuthShowErr(null);
+  if(code.length < 6 || code.length > 10){ luxAuthShowErr({ key: 'auth.codeBad' }); return; }
+  if(LXC.busy) return;
+  LXC.busy = true;
+  if(btn) btn.disabled = true;
+  luxAuthRequest('/auth/v1/verify', { type: 'email', email: LXC.email, token: code })
+    .then(function(data){
+      if(!data || !data.access_token) throw Object.assign(new Error('verify'), { status: 400 });
+      setSession(data);
+      closeAuth();
+      afterAuthChange();
+      luxToast(t('auth.codeIn'));
+    })
+    .catch(function(e){ if(authMode === 'code') luxAuthShowErr(luxCodeErr(e, 'verify')); })
+    .then(function(){ LXC.busy = false; if(btn) btn.disabled = false; });
+}
+function luxCodeErr(e, step){
+  var code = String((e && e.code) || ''), msg = String((e && e.message) || ''), st = (e && e.status) || 0;
+  if(e && e.network) return { key: 'auth.errNetwork' };
+  if(/over_(email_send|request)_rate_limit/.test(code) || st === 429 || /rate limit|too many|only request this after/i.test(msg)) return { key: 'auth.errRate' };
+  if(step === 'send'){
+    if(/otp_disabled|signup_disabled|user_not_found/.test(code) || /signups? not allowed|user not found/i.test(msg) || st === 422 || st === 404) return { key: 'auth.codeNoAccount' };
+    if(st >= 500 || /smtp|sending|email_address_not_authorized/i.test(code + ' ' + msg)) return { key: 'auth.errMail' };
+    return { key: 'auth.errGeneric' };
+  }
+  if(/otp_expired|invalid|expired|not found/i.test(code + ' ' + msg) || st === 400 || st === 401 || st === 403) return { key: 'auth.codeBad' };
+  return { key: st >= 500 ? 'auth.errGeneric' : 'auth.codeBad' };
+}
+// «Mandami un altro codice»: dopo un minuto (prima Supabase non ne manda un altro)
+function luxCodeTick(){
+  clearInterval(LXC.timer);
+  var b = document.getElementById('authCodeAgain');
+  var paint = function(){
+    if(!b) return;
+    var left = Math.ceil((LXC.sentAt + 60000 - Date.now()) / 1000);
+    if(left > 0){ b.disabled = true; b.textContent = t('auth.codeWait').replace('{s}', left); }
+    else { b.disabled = false; b.textContent = t('auth.codeAgain'); clearInterval(LXC.timer); LXC.timer = null; }
+  };
+  paint();
+  LXC.timer = setInterval(paint, 1000);
+}
+// il link nell'email (se si tocca quello invece di scrivere il codice): si entra come con la password
+function luxCodeLanded(q){
+  var pl = luxJwtPayload(q.access_token);
+  if(!pl || !pl.sub) return;
+  setSession({ access_token: q.access_token, refresh_token: q.refresh_token || '', token_type: q.token_type || 'bearer',
+    expires_in: +q.expires_in || 3600, user: { id: pl.sub, email: pl.email || '' } });
+  try {
+    sessionStorage.setItem('lux_entry_mode', 'online');
+    sessionStorage.removeItem('lux_cover_lock');
+    sessionStorage.setItem('lux_cover_ok', '1');
+  } catch(e){}
+  var eg = document.getElementById('entryModeGate'); if(eg && eg.parentNode) eg.parentNode.removeChild(eg);
+  setTimeout(function(){ try { luxToast(t('auth.codeIn')); } catch(e){} }, 1800);
+}
+function luxCodeRelang(){
+  var link = document.getElementById('authCodeLink'); if(link) link.textContent = t('auth.codeLink');
+  var lab = document.querySelector('#authCodeField label'); if(lab) lab.textContent = t('auth.codeLabel');
+  if(authMode === 'code'){ luxCodeNote(); if(LXC.sentAt) luxCodeTick(); }
+}
+
+// ---- 3 · le notifiche: nei browser, su iPhone, nella campanella ----
+function luxPushState(){
+  if(!isSignedIn()) return 'guest';
+  var r = pushUnavailableReason();
+  if(r === 'ios-not-installed') return 'ios';
+  if(r) return 'none';
+  var pb = document.getElementById('btnEnablePush');
+  if(pb && pb.classList.contains('push-btn-active')) return 'on';
+  try { if(Notification.permission === 'denied') return 'denied'; } catch(e){}
+  return 'ask';
+}
+// appena dentro (e a ogni visita, se serve): al computer e su Android la proposta di attivarle; su iPhone l'invito a installare
+function luxPushAfterLogin(){
+  setTimeout(function(){
+    var st = luxPushState();
+    if(st === 'ask') maybeAskPushInApp(false);
+    else if(st === 'ios' && !a2hsSnoozed('lux_iosinv_until') && !a2hsBlockedNow()){
+      a2hsSnooze('lux_iosinv_until', 14);
+      try { luxInstallCard(); } catch(e){}
+    }
+  }, 2600);
+}
+// la riga in cima alla campanella e «Scegli i tuoi avvisi» in fondo
+function luxNfDecorate(){
+  var list = document.getElementById('notifList');
+  if(!list) return;
+  var old = list.querySelectorAll('.nf-row, .nf-open');
+  Array.prototype.forEach.call(old, function(x){ if(x.parentNode) x.parentNode.removeChild(x); });
+  if(!isSignedIn()) return;
+  var st = luxPushState();
+  if(st === 'ask' || st === 'ios' || st === 'denied'){
+    var row = document.createElement('div');
+    row.className = 'nf-row nf-row-' + st;
+    var txt = st === 'ask' ? t('nf.rowAsk') : st === 'ios' ? t('nf.rowIos') : t('nf.rowDenied');
+    row.innerHTML = '<span class="nf-row-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg></span>' +
+      '<span class="nf-row-txt">' + escapeHtml(txt) + '</span>' +
+      (st === 'denied' ? '' : '<button type="button" class="nf-row-go">' + escapeHtml(st === 'ask' ? t('nf.rowAskGo') : t('nf.rowIosGo')) + '</button>');
+    var go = row.querySelector('.nf-row-go');
+    if(go) go.addEventListener('click', function(){
+      if(st === 'ios'){ var p = document.getElementById('notifPanel'); if(p) p.classList.add('hidden'); openInstallGuide(); return; }
+      enablePushNotifications();
+      setTimeout(luxNfDecorate, 2500);
+    });
+    list.insertBefore(row, list.firstChild);
+  }
+  var open = document.createElement('button');
+  open.type = 'button';
+  open.className = 'nf-open';
+  open.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>' +
+    '<span>' + escapeHtml(t('nf.open')) + '</span>';
+  open.addEventListener('click', function(){ var p = document.getElementById('notifPanel'); if(p) p.classList.add('hidden'); luxNfSheet(); });
+  list.appendChild(open);
+}
+
+// ---- «Scegli i tuoi avvisi» ----
+var LNF = { prefs: null, busy: false };
+function luxNfSwitch(id, on, label, sub){
+  return '<div class="nf-pref"><div class="nf-pref-txt"><span class="nf-pref-label" id="' + id + 'L">' + escapeHtml(label) + '</span>' +
+    '<span class="nf-pref-sub">' + escapeHtml(sub) + '</span></div>' +
+    '<button type="button" role="switch" class="nf-switch" id="' + id + '" aria-checked="' + (on ? 'true' : 'false') + '" aria-labelledby="' + id + 'L"><span class="nf-switch-knob"></span></button></div>';
+}
+function luxNfSheet(){
+  var st = luxPushState();
+  var dev = '';
+  if(st !== 'guest'){
+    var devTxt = st === 'on' ? t('nf.deviceOn') : st === 'ios' ? t('nf.rowIos') : st === 'denied' ? t('nf.rowDenied') : st === 'none' ? t('push.unsupported') : t('nf.deviceOff');
+    var devBtn = st === 'on' ? t('push.test') : st === 'ask' ? t('nf.rowAskGo') : st === 'ios' ? t('nf.rowIosGo') : '';
+    dev = '<div class="nf-dev nf-dev-' + st + '"><span class="nf-dev-label">' + escapeHtml(t('nf.device')) + '</span><span class="nf-dev-txt">' + escapeHtml(devTxt) + '</span>' +
+      (devBtn ? '<button type="button" class="nf-dev-go">' + escapeHtml(devBtn) + '</button>' : '') + '</div>';
+  }
+  var p = LNF.prefs || { radio_push: true, email_digest: true };
+  var body = st === 'guest'
+    ? '<p class="nf-login">' + escapeHtml(t('nf.login')) + '</p><button type="button" class="las-primary nf-login-go">' + escapeHtml(t('auth.loginBtn')) + '</button>'
+    : dev + '<div class="nf-prefs" aria-busy="' + (LNF.prefs ? 'false' : 'true') + '">' +
+        luxNfSwitch('nfRadio', p.radio_push !== false, t('nf.radio'), t('nf.radioSub')) +
+        luxNfSwitch('nfEmail', p.email_digest !== false, t('nf.email'), t('nf.emailSub')) + '</div>';
+  luxSheet('<div class="nf-sheet"><h2 class="las-title">' + escapeHtml(t('nf.title')) + '</h2>' + body + '</div>');
+  var sh = document.querySelector('#luxAdminSheet .nf-sheet');
+  if(!sh) return;
+  var lg = sh.querySelector('.nf-login-go');
+  if(lg) lg.addEventListener('click', function(){ closeLuxSheet(); openAuth('login'); });
+  var dg = sh.querySelector('.nf-dev-go');
+  if(dg) dg.addEventListener('click', function(){
+    if(st === 'ios'){ closeLuxSheet(); openInstallGuide(); return; }
+    if(st === 'on'){ testPushNotification(); return; }
+    enablePushNotifications();
+    setTimeout(function(){ if(document.querySelector('#luxAdminSheet .nf-sheet')) luxNfSheet(); }, 2500);
+  });
+  [['nfRadio', 'radio_push'], ['nfEmail', 'email_digest']].forEach(function(x){
+    var b = document.getElementById(x[0]);
+    if(b) b.addEventListener('click', function(){ luxNfToggle(b, x[1]); });
+  });
+  if(st !== 'guest' && !LNF.prefs) luxNfLoad().then(function(){ if(document.querySelector('#luxAdminSheet .nf-sheet')) luxNfSheet(); });
+}
+function luxNfLoad(){
+  if(!isSignedIn() || !SUPABASE_URL) return Promise.resolve(null);
+  return luxRpc('lux_notif_prefs_get', {}).then(function(d){
+    if(d && typeof d === 'object') LNF.prefs = { radio_push: d.radio_push !== false, email_digest: d.email_digest !== false };
+    return LNF.prefs;
+  }).catch(function(){ LNF.prefs = LNF.prefs || { radio_push: true, email_digest: true }; return LNF.prefs; });
+}
+function luxNfToggle(btn, key){
+  if(LNF.busy) return;
+  var on = btn.getAttribute('aria-checked') !== 'true';
+  btn.setAttribute('aria-checked', on ? 'true' : 'false');
+  LNF.busy = true;
+  var args = { p_radio_push: null, p_email_digest: null };
+  args[key === 'radio_push' ? 'p_radio_push' : 'p_email_digest'] = on;
+  luxRpc('lux_notif_prefs_set', args).then(function(d){
+    if(d && typeof d === 'object') LNF.prefs = { radio_push: d.radio_push !== false, email_digest: d.email_digest !== false };
+    luxToast(t('nf.saved'));
+  }).catch(function(){
+    btn.setAttribute('aria-checked', on ? 'false' : 'true');
+    luxToast(t('nf.err'));
+  }).then(function(){ LNF.busy = false; });
+}
+// nel «Tu» del telefono: la voce «Scegli i tuoi avvisi», sotto le notifiche
+function luxNfTuRow(){
+  var push = document.getElementById('appTuPush');
+  if(!push || document.getElementById('appTuAlerts')) return;
+  var b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'app-row';
+  b.id = 'appTuAlerts';
+  b.innerHTML = '<span class="app-row-ic"><svg class="app-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="17" cy="6" r="2"/><circle cx="14" cy="18" r="2"/></svg></span>' +
+    '<span class="app-row-label" data-i18n="nf.open">' + escapeHtml(t('nf.open')) + '</span>';
+  push.parentNode.insertBefore(b, push.nextSibling);
+  b.addEventListener('click', function(){
+    var close = document.getElementById('appTuClose');
+    if(close) close.click();
+    setTimeout(luxNfSheet, 250);
+  });
+}
+// dall'email di riepilogo: «?avvisi=campanella» apre la campanella, «?avvisi=scegli» le scelte
+function luxNfFromUrl(){
+  var v = null;
+  try { v = new URLSearchParams(window.location.search || '').get('avvisi'); } catch(e){}
+  if(!v) return;
+  try {
+    var u = new URL(window.location.href);
+    u.searchParams.delete('avvisi');
+    history.replaceState(history.state, '', u.pathname + (u.search || '') + u.hash);
+  } catch(e){}
+  setTimeout(function(){
+    if(!isSignedIn()){ openAuth('login'); return; }
+    if(v === 'scegli') luxNfSheet();
+    else { var b = document.getElementById('btnNotifications'); if(b) b.click(); }
+  }, 1600);
+}
+function luxNfInit(){
+  luxNfTuRow();
+  luxNfFromUrl();
 }
 
 /* ============ SEGUI UN PERSONAGGIO ============
@@ -23316,7 +23699,7 @@ function loadNotifications(){
     return Promise.resolve();
   }
   if(bellBtn) bellBtn.classList.remove('hidden');
-  return fetch(SUPABASE_URL + '/rest/v1/notifications?user_id=eq.' + encodeURIComponent(currentUserId()) + '&select=*&order=created_at.desc&limit=30', {
+  return fetch(SUPABASE_URL + '/rest/v1/notifications?user_id=eq.' + encodeURIComponent(currentUserId()) + '&or=(type.is.null,type.neq.radio_listen)&select=*&order=created_at.desc&limit=30', { // v329: (gli avvisi della radio per il telefono no: ci sono già «Dalla Radio»)
     headers:{ 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token }
   })
     .then(function(r){ if(!r.ok) throw new Error('notifications read failed'); return r.json(); })
@@ -23357,7 +23740,8 @@ function smallNoxState(n){
   return null;
 }
 
-function renderNotifPanel(){
+function renderNotifPanel(){ luxRenderNotifPanel328(); try { luxNfDecorate(); } catch(e){ console.warn('[avvisi]', e); } } // v329: la riga delle notifiche e «Scegli i tuoi avvisi»
+function luxRenderNotifPanel328(){
   var list = document.getElementById('notifList');
   if(!list) return;
   list.innerHTML = '';
@@ -45626,7 +46010,7 @@ function luxInstallCard(){
   el.innerHTML = '<img class="lxi-icon" src="app-icon-192.png" alt="" width="56" height="56">' +
     '<div class="lxi-txt"><div class="lxi-name" id="a2hsBannerTitle">LUX COMICS</div>' +
       '<div class="lxi-meta">' + escapeHtml(t('lxapp.cardSub')) + '</div>' +
-      '<div class="lxi-pitch">' + escapeHtml(kind === 'inapp' ? t('a2hs.subInApp') : t('lxapp.cardPitch')) + '</div></div>' +
+      '<div class="lxi-pitch">' + escapeHtml(kind === 'inapp' ? t('a2hs.subInApp') : (luxPushState() === 'ios' ? t('lxapp.cardPitchPush') : t('lxapp.cardPitch'))) + '</div></div>' + // v329
     '<div class="lxi-acts"><button type="button" class="lxi-x" aria-label="' + escapeHtml(t('a2hs.later')) + '">' + LUX_APP_X + '</button>' +
       '<button type="button" class="lxi-go">' + escapeHtml(kind === 'prompt' ? t('a2hs.install') : t('a2hs.how')) + '</button></div>';
   document.body.appendChild(el);
@@ -51305,7 +51689,8 @@ function __appInit(){
   });
   document.getElementById('authClose') && document.getElementById('authClose').addEventListener('click', closeAuth);
   document.getElementById('authCancel') && document.getElementById('authCancel').addEventListener('click', closeAuth);
-  document.getElementById('authSubmit') && document.getElementById('authSubmit').addEventListener('click', handleAuthSubmit);
+  luxAuthFormWire(); // v329: un modulo vero (il telefono ricorda la password)
+  try { luxNfInit(); } catch(e){ console.warn('[avvisi]', e); } // v329: «Scegli i tuoi avvisi» nel «Tu», i link dell'email
   document.getElementById('authSwitch') && document.getElementById('authSwitch').addEventListener('click', function(){
     openAuth(authMode === 'login' ? 'register' : 'login');
   });
