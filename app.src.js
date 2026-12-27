@@ -1807,6 +1807,21 @@ Object.assign(STR.hi, {"auth.codeLink":"ईमेल पर कोड से ल
 Object.assign(STR.bn, {"auth.codeLink":"ইমেলে পাওয়া কোড দিয়ে ঢুকুন","auth.codeTitle":"কোড দিয়ে ঢুকুন","auth.codeNote":"আপনার অ্যাকাউন্টের ইমেলে আমরা একটি কোড পাঠাব: কোনো পাসওয়ার্ড মনে রাখতে হবে না।","auth.codeSend":"আমাকে কোড পাঠান","auth.codeSent":"আমরা {email}-এ লিখেছি। কোডটি এখানে লিখুন, অথবা ইমেলের লিংকে ট্যাপ করুন (স্প্যামেও দেখুন)।","auth.codeLabel":"ইমেলের কোড","auth.codeGo":"ঢুকুন","auth.codeAgain":"আরেকটি কোড পাঠান","auth.codeWait":"{s} সেকেন্ড পরে আরেকটি কোড","auth.codeBad":"কোডটি ভুল বা মেয়াদ শেষ: আবার দেখুন বা আরেকটি চান।","auth.codeNoAccount":"এই ইমেলে কোনো অ্যাকাউন্ট নেই: নিবন্ধন করুন।","auth.codeBackText":"পাসওয়ার্ড দিয়ে ঢুকতে চান?","auth.codeBack":"পাসওয়ার্ড দিয়ে ঢুকুন","auth.codeIn":"আপনি ঢুকে গেছেন: ভালো পড়া হোক!","push.askSub2":"বার্তা, উল্লেখ, রাজ্য, নতুন অধ্যায় আর রেডিও: সাইট বন্ধ থাকলেও।","lxapp.cardPitchPush":"iPhone-এ অ্যাপ ইনস্টল থাকলে তবেই সতর্কবার্তা আসে: বার্তা, উল্লেখ, রাজ্য আর রেডিও। কয়েকটি ট্যাপই যথেষ্ট।","nf.rowAsk":"সাইট বন্ধ থাকলেও সতর্কবার্তা পান","nf.rowAskGo":"চালু করুন","nf.rowIos":"iPhone-এ অ্যাপ ইনস্টল থাকলে তবেই সতর্কবার্তা আসে","nf.rowIosGo":"কীভাবে করবেন","nf.rowDenied":"এই ব্রাউজারে নোটিফিকেশন বন্ধ: সাইটের সেটিংস থেকে চালু করতে পারেন।","nf.title":"সতর্কবার্তা","nf.open":"আপনার সতর্কবার্তা বেছে নিন","nf.device":"এই ডিভাইসে","nf.deviceOn":"নোটিফিকেশন চালু","nf.deviceOff":"নোটিফিকেশন বন্ধ","nf.radio":"ফোনে রেডিও","nf.radioSub":"কেউ রেডিও শুনলে: প্রতি ২ ঘণ্টায় বড়জোর একটি সতর্কবার্তা।","nf.email":"সারসংক্ষেপ ইমেল","nf.emailSub":"শুধু তখনই, যখন কোনো ডিভাইসেই নোটিফিকেশন চালু নেই: দিনে বড়জোর একটি ইমেল, যেসব সতর্কবার্তা এখনো দেখেননি সেগুলো নিয়ে।","nf.login":"আপনার সতর্কবার্তা বেছে নিতে লগ ইন করুন।","nf.saved":"সংরক্ষিত","nf.err":"সংরক্ষণ করা গেল না: আবার চেষ্টা করুন।","notif.radioListen":"রেডিও শুনছেন"});
 Object.assign(STR.ar, {"auth.codeLink":"ادخل برمز يصلك بالبريد الإلكتروني","auth.codeTitle":"الدخول برمز","auth.codeNote":"نرسل رمزًا إلى بريد حسابك: لا حاجة لتذكّر كلمة مرور.","auth.codeSend":"أرسل لي الرمز","auth.codeSent":"كتبنا إلى {email}. اكتب الرمز هنا، أو المس الرابط في الرسالة (وابحث في البريد المزعج أيضًا).","auth.codeLabel":"الرمز من البريد","auth.codeGo":"ادخل","auth.codeAgain":"أرسل لي رمزًا آخر","auth.codeWait":"رمز آخر بعد {s} ث","auth.codeBad":"الرمز خاطئ أو انتهت صلاحيته: تحقّق منه أو اطلب رمزًا آخر.","auth.codeNoAccount":"لا يوجد حساب بهذا البريد: أنشئ حسابًا.","auth.codeBackText":"تفضّل كلمة المرور؟","auth.codeBack":"ادخل بكلمة المرور","auth.codeIn":"تمّ الدخول: قراءة ممتعة!","push.askSub2":"الرسائل والإشارات والممالك والفصول الجديدة والراديو: حتى والموقع مغلق.","lxapp.cardPitchPush":"على iPhone لا تصل التنبيهات إلا مع تثبيت التطبيق: الرسائل والإشارات والممالك والراديو. تكفي بضع لمسات.","nf.rowAsk":"استقبل التنبيهات حتى والموقع مغلق","nf.rowAskGo":"تفعيل","nf.rowIos":"على iPhone لا تصل التنبيهات إلا مع تثبيت التطبيق","nf.rowIosGo":"كيف أفعل ذلك","nf.rowDenied":"الإشعارات محظورة في هذا المتصفح: يمكنك السماح بها من إعدادات الموقع.","nf.title":"التنبيهات","nf.open":"اختر تنبيهاتك","nf.device":"على هذا الجهاز","nf.deviceOn":"الإشعارات مفعّلة","nf.deviceOff":"الإشعارات متوقفة","nf.radio":"الراديو على الهاتف","nf.radioSub":"حين يستمع أحدهم إلى الراديو: تنبيه واحد كل ساعتين على الأكثر.","nf.email":"رسالة ملخّص","nf.emailSub":"فقط إن لم تكن الإشعارات مفعّلة على أي من أجهزتك: رسالة واحدة يوميًا على الأكثر بالتنبيهات التي لم ترها بعد.","nf.login":"سجّل الدخول لتختار تنبيهاتك.","nf.saved":"تم الحفظ","nf.err":"تعذّر الحفظ: حاول مرة أخرى.","notif.radioListen":"يستمع إلى الراديو"});
 Object.assign(STR.pnb, {"auth.codeLink":"ای میل والے کوڈ نال اندر آؤ","auth.codeTitle":"کوڈ نال اندر آؤ","auth.codeNote":"اسیں تہاڈے کھاتے دی ای میل تے اک کوڈ بھیجاں گے: کوئی پاس ورڈ یاد نہیں رکھنا۔","auth.codeSend":"مینوں کوڈ بھیجو","auth.codeSent":"اسیں {email} تے لکھیا اے۔ کوڈ ایتھے لکھو، یا ای میل وچ لنک تے ٹچ کرو (سپیم وچ وی ویکھو)۔","auth.codeLabel":"ای میل والا کوڈ","auth.codeGo":"اندر آؤ","auth.codeAgain":"مینوں ہور کوڈ بھیجو","auth.codeWait":"{s} سیکنڈ بعد ہور کوڈ","auth.codeBad":"کوڈ غلط اے یا اوہدا ویلا مک گیا اے: ویکھو یا ہور منگو۔","auth.codeNoAccount":"ایس ای میل نال کوئی کھاتہ نہیں: رجسٹر کرو۔","auth.codeBackText":"پاس ورڈ نال آؤنا اے؟","auth.codeBack":"پاس ورڈ نال اندر آؤ","auth.codeIn":"تسیں اندر آ گئے او: پڑھن دا مزہ لوو!","push.askSub2":"سنیہے، ذکر، بادشاہیاں، نویں باب تے ریڈیو: سائٹ بند ہووے تاں وی۔","lxapp.cardPitchPush":"iPhone تے سنیہے صرف ایپ انسٹال ہون نال آندے نیں: سنیہے، ذکر، بادشاہیاں تے ریڈیو۔ بس کجھ ٹچ۔","nf.rowAsk":"سائٹ بند ہووے تاں وی سنیہے لوو","nf.rowAskGo":"چالو کرو","nf.rowIos":"iPhone تے سنیہے صرف ایپ انسٹال ہون نال آندے نیں","nf.rowIosGo":"کیویں کرنا اے","nf.rowDenied":"ایس براؤزر وچ نوٹیفکیشن بند نیں: سائٹ دیاں سیٹنگاں توں کھول سکدے او۔","nf.title":"سنیہے","nf.open":"اپنے سنیہے چُنو","nf.device":"ایس ڈیوائس تے","nf.deviceOn":"نوٹیفکیشن چالو","nf.deviceOff":"نوٹیفکیشن بند","nf.radio":"فون تے ریڈیو","nf.radioSub":"جدوں کوئی ریڈیو سندا اے: ہر 2 گھنٹیاں وچ ودھ توں ودھ اک سنیہا۔","nf.email":"خلاصہ ای میل","nf.emailSub":"صرف جدوں کسے وی ڈیوائس تے نوٹیفکیشن چالو نہ ہوون: دن وچ ودھ توں ودھ اک ای میل، اوہناں سنیہیاں نال جیہڑے تسیں ہلے نہیں ویکھے۔","nf.login":"اپنے سنیہے چُنن لئی اندر آؤ۔","nf.saved":"محفوظ ہو گیا","nf.err":"محفوظ نہیں ہو سکیا: فیر کوشش کرو۔","notif.radioListen":"ریڈیو سن رہے نیں"});
+// v330: le terre nobili (la pagina, la mappa, la pagina di una terra, gli avvisi, il profilo; in italiano anche quelli di chi possiede il sito)
+Object.assign(STR.it, {"tn.nav":"Terre nobili","tn.title":"Le Terre Nobili","tn.eyebrow":"Sull’isola a est della mappa","tn.intro":"Le terre che chi possiede il sito affida alle persone della community. Ognuna ha la sua biblioteca, la sua bacheca e la sua galleria; le opere che nascono qui arrivano anche nella Bacheca della community.","tn.seeMap":"Vedi sulla mappa","tn.onMap":"Sulla mappa","tn.enter":"Entra nella terra","tn.keptBy":"Custodita da {names}","tn.defName":"La terra di {name}","tn.aLand":"Una terra nobile","tn.house":"Terra nobile","tn.back":"Torna alle terre nobili","tn.mine":"La tua terra","tn.paused":"In pausa","tn.empty":"Ancora nessuna terra nobile.","tn.loading":"Le terre arrivano…","tn.loadErr":"Le terre non si sono caricate.","tn.notready":"Le terre nobili stanno per aprire: torna fra poco.","tn.n.works":"Fumetti: {n}","tn.n.posts":"Avvisi: {n}","tn.n.chars":"Personaggi: {n}","tn.f.crest":"Logo o foto della terra","tn.f.crestHelp":"Un’immagine quadrata: il tuo logo, uno stemma o una tua foto. Si vede sulla mappa e in ogni tuo lavoro nella Bacheca della community.","tn.f.tint":"Colore","tn.tint.oro":"Oro","tn.tint.rubino":"Rubino","tn.tint.smeraldo":"Smeraldo","tn.tint.zaffiro":"Zaffiro","tn.tint.ametista":"Ametista","tn.tint.argento":"Argento","tn.tint.rame":"Rame","tn.tint.notte":"Notte","map.tn.title":"Le Terre Nobili","map.tn.count0":"Ancora nessuna terra","map.tn.count1":"Una terra","map.tn.countN":"{n} terre","map.tn.note":"Le terre che chi possiede il sito affida alle persone della community: ognuna con la sua biblioteca, la bacheca e la galleria.","map.tn.all":"Tutte le terre nobili","map.tn.tip":"Le terre della community","diary.land.opera":"ha pubblicato un fumetto nella terra «{realm}»","diary.land.post":"ha scritto nella bacheca della terra «{realm}»","diary.land.pers":"ha aggiunto un personaggio nella terra «{realm}»","diary.openLand":"Apri nella terra","diary.kindRealm":"👑 Regni e terre","profile.landOf":"Custode della terra nobile «{name}»","notif.landPub":"ha pubblicato nella terra: «{title}»","notif.landPost":"ha scritto nella bacheca della terra: «{title}»","notif.landChar":"ha aggiunto un personaggio nella terra: «{title}»","notif.landComment":"ha commentato nella terra: «{title}»","notif.landKeeper":"ti ha affidato una terra nobile","notif.landPause":"ha messo in pausa la terra","notif.landOpen":"ha riaperto la terra","rg.e.terra":"Questa non è una terra nobile.","rg.e.colore":"Questo colore non c’è: scegline uno dell’elenco.","tnr.e.admin_custode":"Chi possiede il sito non può custodire una terra: così i lavori restano solo di chi la custodisce.","tnr.e.notready":"Le terre nobili non sono ancora pronte.","tnr.e.pausa":"La terra è in pausa: per ora non si commenta.","tnr.e.regno":"Questa terra non c’è.","tnr.e.solo_custodi":"Solo chi custodisce la terra può farlo.","tnr.edit":"Modifica la terra","tnr.r.edit":"Modifica la terra","tnr.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi della terra.","tnr.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti della terra.","tnr.emptyK.bacheca":"La bacheca aspetta il primo avviso della terra.","tnr.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto della terra.","tnr.f.realmName":"Nome della terra","tnr.loadErr":"La terra non si è aperta.","tnr.loading":"Si aprono le porte della terra…","tnr.log.custodeAdd":"ha affidato la terra a","tnr.log.custodeRem":"ha tolto dalla terra","tnr.log.pausa":"ha messo in pausa la terra","tnr.log.regno":"ha cambiato la terra","tnr.log.riapre":"ha riaperto la terra","tnr.logK":"Il registro della terra","tnr.notready":"Le terre nobili stanno per aprire: torna fra poco.","tnr.offline":"Sei senza rete: la terra si aprirà appena torna.","tnr.pausedH":"La terra è chiusa, per ora","tnr.pausedK":"La terra è in pausa: chi visita non la vede. L’ha fermata chi possiede il sito.","tnr.savedRealm":"La terra è aggiornata","tnr.shareText":"«{title}» nella terra «{realm}», su LUX COMICS","tnr.keepers":"Custodita da {names}","tnr.noKeepers":"Aspetta chi la custodirà","tnr.ctl.added":"{name} adesso custodisce la terra","tnr.ctl.openDone":"La terra è di nuovo aperta","tnr.ctl.pause":"Metti in pausa la terra","tnr.ctl.pauseH":"Mettere in pausa la terra?","tnr.ctl.pausedDone":"La terra è in pausa","tnr.ctl.removed":"{name} non custodisce più la terra","tnr.ctl.unpause":"Riapri la terra","tnr.ctl.keepers":"Chi la custodisce","tnr.ctl.open":"Aperta a chi visita","tnr.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i suoi lavori: la terra è di chi la custodisce. Puoi scegliere chi la custodisce e metterla in pausa.","tnr.ctl.pauseP":"Chi visita non vedrà più niente della terra finché non la riapri. Chi la custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","tn.ctl.delH":"Togliere la terra","tn.ctl.del":"Togli la terra","tn.ctl.delSure":"Tocca di nuovo per togliere","tn.deleted":"La terra è stata tolta","tn.ctl.delP":"Si può togliere solo finché è vuota (nessun lavoro, nemmeno in bozza). Il suo posto sull’isola della mappa torna libero.","tn.ctl.delNo":"Dentro ci sono dei lavori, anche solo in bozza: non si può togliere. Se serve, mettila in pausa: i lavori restano di chi li ha fatti.","tn.assignH":"Assegna una terra nobile","tn.assignP":"Solo tu puoi farlo: scrivi il nome utente della persona. La terra nasce vuota e prende il primo posto libero sull’isola della mappa; la persona riceve un avviso, la personalizza e ci pubblica le sue opere.","tn.f.user":"Nome utente della persona","tn.f.name":"Nome della terra (se vuoi: chi la custodisce può cambiarlo)","tn.assignGo":"Assegna la terra","tn.assigned":"Terra assegnata a {name}","tn.emptyAdmin":"Assegna la prima qui sopra.","map.tn.assign":"Assegna una terra","map.tn.free":"Terra libera","map.tn.freeP":"Questo posto dell’isola aspetta una terra: la assegni tu, dalla pagina delle Terre Nobili.","rg.e.non_vuota":"Dentro ci sono dei lavori: la terra non si può togliere. Puoi metterla in pausa.","rg.e.troppe_terre":"Ci sono già 100 terre nobili: non se ne possono aggiungere altre.","rg.adm.h":"I regni della Casa Reale e le terre nobili"});
+Object.assign(STR.en, {"tn.nav":"Noble lands","tn.title":"The Noble Lands","tn.eyebrow":"On the island east of the map","tn.intro":"The lands the site owner entrusts to people in the community. Each one has its own library, notice board and gallery; the works created here also reach the community board.","tn.seeMap":"See on the map","tn.onMap":"On the map","tn.enter":"Enter the land","tn.keptBy":"Kept by {names}","tn.defName":"{name}’s land","tn.aLand":"A noble land","tn.house":"Noble land","tn.back":"Back to the noble lands","tn.mine":"Your land","tn.paused":"Paused","tn.empty":"No noble lands yet.","tn.loading":"The lands are coming…","tn.loadErr":"The lands didn’t load.","tn.notready":"The noble lands are about to open: come back soon.","tn.n.works":"Comics: {n}","tn.n.posts":"Notices: {n}","tn.n.chars":"Characters: {n}","tn.f.crest":"The land’s logo or photo","tn.f.crestHelp":"A square image: your logo, a coat of arms or a photo of you. It appears on the map and on each of your works on the community board.","tn.f.tint":"Color","tn.tint.oro":"Gold","tn.tint.rubino":"Ruby","tn.tint.smeraldo":"Emerald","tn.tint.zaffiro":"Sapphire","tn.tint.ametista":"Amethyst","tn.tint.argento":"Silver","tn.tint.rame":"Copper","tn.tint.notte":"Night","map.tn.title":"The Noble Lands","map.tn.count0":"No lands yet","map.tn.count1":"One land","map.tn.countN":"{n} lands","map.tn.note":"The lands the site owner entrusts to people in the community, each with its own library, notice board and gallery.","map.tn.all":"All the noble lands","map.tn.tip":"The community’s lands","diary.land.opera":"published a comic in the land “{realm}”","diary.land.post":"posted on the notice board of the land “{realm}”","diary.land.pers":"added a character to the land “{realm}”","diary.openLand":"Open in the land","diary.kindRealm":"👑 Realms and lands","profile.landOf":"Keeper of the noble land “{name}”","notif.landPub":"published in the land: “{title}”","notif.landPost":"wrote on the land’s notice board: “{title}”","notif.landChar":"added a character to the land: “{title}”","notif.landComment":"commented in the land: “{title}”","notif.landKeeper":"gave you a noble land","notif.landPause":"paused the land","notif.landOpen":"reopened the land","rg.e.terra":"This isn’t a noble land.","rg.e.colore":"This color isn’t available: choose one from the list.","tnr.e.admin_custode":"The site owner can’t keep a land: this way the works belong only to its keepers.","tnr.e.notready":"The noble lands aren’t ready yet.","tnr.e.pausa":"The land is paused: no comments for now.","tnr.e.regno":"This land doesn’t exist.","tnr.e.solo_custodi":"Only the keepers of the land can do this.","tnr.edit":"Edit the land","tnr.r.edit":"Edit the land","tnr.empty.bacheca":"The notice board is empty: the land’s news will appear here.","tnr.empty.biblioteca":"The library is still empty: the land’s comics will arrive soon.","tnr.emptyK.bacheca":"The notice board is waiting for the land’s first notice.","tnr.emptyK.biblioteca":"The shelves are waiting for the land’s first comic.","tnr.f.realmName":"Name of the land","tnr.loadErr":"The land didn’t open.","tnr.loading":"The gates of the land are opening…","tnr.log.custodeAdd":"gave the land to","tnr.log.custodeRem":"removed from the land","tnr.log.pausa":"paused the land","tnr.log.regno":"changed the land","tnr.log.riapre":"reopened the land","tnr.logK":"The land’s log","tnr.notready":"The noble lands are about to open: come back soon.","tnr.offline":"You’re offline: the land will open as soon as you’re back.","tnr.pausedH":"The land is closed, for now","tnr.pausedK":"The land is paused: visitors can’t see it. The site owner has stopped it.","tnr.savedRealm":"The land is updated","tnr.shareText":"“{title}” in the land “{realm}”, on LUX COMICS","tnr.keepers":"Kept by {names}","tnr.noKeepers":"Waiting for its keepers"});
+Object.assign(STR.es, {"tn.nav":"Tierras nobles","tn.title":"Las Tierras Nobles","tn.eyebrow":"En la isla al este del mapa","tn.intro":"Las tierras que quien posee el sitio confía a personas de la comunidad. Cada una tiene su biblioteca, su tablón y su galería; las obras que nacen aquí llegan también al tablón de la comunidad.","tn.seeMap":"Ver en el mapa","tn.onMap":"En el mapa","tn.enter":"Entrar en la tierra","tn.keptBy":"Custodiada por {names}","tn.defName":"La tierra de {name}","tn.aLand":"Una tierra noble","tn.house":"Tierra noble","tn.back":"Volver a las tierras nobles","tn.mine":"Tu tierra","tn.paused":"En pausa","tn.empty":"Todavía no hay tierras nobles.","tn.loading":"Llegan las tierras…","tn.loadErr":"Las tierras no se cargaron.","tn.notready":"Las tierras nobles están por abrir: vuelve pronto.","tn.n.works":"Cómics: {n}","tn.n.posts":"Avisos: {n}","tn.n.chars":"Personajes: {n}","tn.f.crest":"Logo o foto de la tierra","tn.f.crestHelp":"Una imagen cuadrada: tu logo, un escudo o una foto tuya. Se ve en el mapa y en cada obra tuya en el tablón de la comunidad.","tn.f.tint":"Color","tn.tint.oro":"Oro","tn.tint.rubino":"Rubí","tn.tint.smeraldo":"Esmeralda","tn.tint.zaffiro":"Zafiro","tn.tint.ametista":"Amatista","tn.tint.argento":"Plata","tn.tint.rame":"Cobre","tn.tint.notte":"Noche","map.tn.title":"Las Tierras Nobles","map.tn.count0":"Aún ninguna tierra","map.tn.count1":"Una tierra","map.tn.countN":"{n} tierras","map.tn.note":"Las tierras que quien posee el sitio confía a personas de la comunidad, cada una con su biblioteca, su tablón y su galería.","map.tn.all":"Todas las tierras nobles","map.tn.tip":"Las tierras de la comunidad","diary.land.opera":"publicó un cómic en la tierra «{realm}»","diary.land.post":"escribió en el tablón de la tierra «{realm}»","diary.land.pers":"añadió un personaje a la tierra «{realm}»","diary.openLand":"Abrir en la tierra","diary.kindRealm":"👑 Reinos y tierras","profile.landOf":"Custodia la tierra noble «{name}»","notif.landPub":"publicó en la tierra: «{title}»","notif.landPost":"escribió en el tablón de la tierra: «{title}»","notif.landChar":"añadió un personaje a la tierra: «{title}»","notif.landComment":"comentó en la tierra: «{title}»","notif.landKeeper":"te confió una tierra noble","notif.landPause":"puso en pausa la tierra","notif.landOpen":"reabrió la tierra","rg.e.terra":"Esta no es una tierra noble.","rg.e.colore":"Este color no existe: elige uno de la lista.","tnr.e.admin_custode":"Quien posee el sitio no puede custodiar una tierra: así los trabajos son solo de quien la custodia.","tnr.e.notready":"Las tierras nobles aún no están listas.","tnr.e.pausa":"La tierra está en pausa: por ahora no se puede comentar.","tnr.e.regno":"Esta tierra no existe.","tnr.e.solo_custodi":"Solo quien custodia la tierra puede hacerlo.","tnr.edit":"Editar la tierra","tnr.r.edit":"Editar la tierra","tnr.empty.bacheca":"El tablón está vacío: aquí aparecerán los avisos de la tierra.","tnr.empty.biblioteca":"La biblioteca aún está vacía: pronto llegarán los cómics de la tierra.","tnr.emptyK.bacheca":"El tablón espera el primer aviso de la tierra.","tnr.emptyK.biblioteca":"Los estantes esperan el primer cómic de la tierra.","tnr.f.realmName":"Nombre de la tierra","tnr.loadErr":"La tierra no se abrió.","tnr.loading":"Se abren las puertas de la tierra…","tnr.log.custodeAdd":"confió la tierra a","tnr.log.custodeRem":"quitó de la tierra","tnr.log.pausa":"puso en pausa la tierra","tnr.log.regno":"cambió la tierra","tnr.log.riapre":"reabrió la tierra","tnr.logK":"El registro de la tierra","tnr.notready":"Las tierras nobles están por abrir: vuelve pronto.","tnr.offline":"Estás sin conexión: la tierra se abrirá en cuanto vuelva.","tnr.pausedH":"La tierra está cerrada, por ahora","tnr.pausedK":"La tierra está en pausa: quien visita no la ve. La detuvo quien posee el sitio.","tnr.savedRealm":"La tierra está actualizada","tnr.shareText":"«{title}» en la tierra «{realm}», en LUX COMICS","tnr.keepers":"Custodiada por {names}","tnr.noKeepers":"Espera a quien la custodie"});
+Object.assign(STR.fr, {"tn.nav":"Terres nobles","tn.title":"Les Terres Nobles","tn.eyebrow":"Sur l’île à l’est de la carte","tn.intro":"Les terres que la personne propriétaire du site confie à des membres de la communauté. Chacune a sa bibliothèque, son tableau et sa galerie ; les œuvres qui y naissent arrivent aussi sur le tableau de la communauté.","tn.seeMap":"Voir sur la carte","tn.onMap":"Sur la carte","tn.enter":"Entrer dans la terre","tn.keptBy":"Gardée par {names}","tn.defName":"La terre de {name}","tn.aLand":"Une terre noble","tn.house":"Terre noble","tn.back":"Retour aux terres nobles","tn.mine":"Ta terre","tn.paused":"En pause","tn.empty":"Pas encore de terres nobles.","tn.loading":"Les terres arrivent…","tn.loadErr":"Les terres ne se sont pas chargées.","tn.notready":"Les terres nobles vont bientôt ouvrir : reviens un peu plus tard.","tn.n.works":"BD : {n}","tn.n.posts":"Annonces : {n}","tn.n.chars":"Personnages : {n}","tn.f.crest":"Logo ou photo de la terre","tn.f.crestHelp":"Une image carrée : ton logo, un blason ou une photo de toi. Elle apparaît sur la carte et sur chacune de tes œuvres dans le tableau de la communauté.","tn.f.tint":"Couleur","tn.tint.oro":"Or","tn.tint.rubino":"Rubis","tn.tint.smeraldo":"Émeraude","tn.tint.zaffiro":"Saphir","tn.tint.ametista":"Améthyste","tn.tint.argento":"Argent","tn.tint.rame":"Cuivre","tn.tint.notte":"Nuit","map.tn.title":"Les Terres Nobles","map.tn.count0":"Pas encore de terre","map.tn.count1":"Une terre","map.tn.countN":"{n} terres","map.tn.note":"Les terres que la personne propriétaire du site confie à des membres de la communauté, chacune avec sa bibliothèque, son tableau et sa galerie.","map.tn.all":"Toutes les terres nobles","map.tn.tip":"Les terres de la communauté","diary.land.opera":"a publié une BD dans la terre « {realm} »","diary.land.post":"a écrit sur le tableau de la terre « {realm} »","diary.land.pers":"a ajouté un personnage à la terre « {realm} »","diary.openLand":"Ouvrir dans la terre","diary.kindRealm":"👑 Royaumes et terres","profile.landOf":"Garde la terre noble « {name} »","notif.landPub":"a publié dans la terre : « {title} »","notif.landPost":"a écrit sur le tableau de la terre : « {title} »","notif.landChar":"a ajouté un personnage à la terre : « {title} »","notif.landComment":"a commenté dans la terre : « {title} »","notif.landKeeper":"t’a confié une terre noble","notif.landPause":"a mis la terre en pause","notif.landOpen":"a rouvert la terre","rg.e.terra":"Ce n’est pas une terre noble.","rg.e.colore":"Cette couleur n’existe pas : choisis-en une dans la liste.","tnr.e.admin_custode":"La personne propriétaire du site ne peut pas garder une terre : ainsi les œuvres restent à ses gardiens.","tnr.e.notready":"Les terres nobles ne sont pas encore prêtes.","tnr.e.pausa":"La terre est en pause : pas de commentaires pour le moment.","tnr.e.regno":"Cette terre n’existe pas.","tnr.e.solo_custodi":"Seuls les gardiens de la terre peuvent le faire.","tnr.edit":"Modifier la terre","tnr.r.edit":"Modifier la terre","tnr.empty.bacheca":"Le tableau est vide : les annonces de la terre apparaîtront ici.","tnr.empty.biblioteca":"La bibliothèque est encore vide : les BD de la terre arriveront bientôt.","tnr.emptyK.bacheca":"Le tableau attend la première annonce de la terre.","tnr.emptyK.biblioteca":"Les étagères attendent la première BD de la terre.","tnr.f.realmName":"Nom de la terre","tnr.loadErr":"La terre ne s’est pas ouverte.","tnr.loading":"Les portes de la terre s’ouvrent…","tnr.log.custodeAdd":"a confié la terre à","tnr.log.custodeRem":"a retiré de la terre","tnr.log.pausa":"a mis la terre en pause","tnr.log.regno":"a modifié la terre","tnr.log.riapre":"a rouvert la terre","tnr.logK":"Le registre de la terre","tnr.notready":"Les terres nobles vont bientôt ouvrir : reviens un peu plus tard.","tnr.offline":"Tu es hors ligne : la terre s’ouvrira dès que le réseau reviendra.","tnr.pausedH":"La terre est fermée, pour l’instant","tnr.pausedK":"La terre est en pause : les visites ne la voient pas. La personne propriétaire du site l’a arrêtée.","tnr.savedRealm":"La terre est à jour","tnr.shareText":"« {title} » dans la terre « {realm} », sur LUX COMICS","tnr.keepers":"Gardée par {names}","tnr.noKeepers":"Attend ses gardiens"});
+Object.assign(STR.de, {"tn.nav":"Adelsländer","tn.title":"Die Adelsländer","tn.eyebrow":"Auf der Insel im Osten der Karte","tn.intro":"Die Länder, die die Person, der die Seite gehört, Menschen aus der Community anvertraut. Jedes hat seine Bibliothek, sein Anschlagbrett und seine Galerie; die Werke, die hier entstehen, erscheinen auch auf dem Brett der Community.","tn.seeMap":"Auf der Karte ansehen","tn.onMap":"Auf der Karte","tn.enter":"Das Land betreten","tn.keptBy":"Gehütet von {names}","tn.defName":"Das Land von {name}","tn.aLand":"Ein Adelsland","tn.house":"Adelsland","tn.back":"Zurück zu den Adelsländern","tn.mine":"Dein Land","tn.paused":"Pausiert","tn.empty":"Noch keine Adelsländer.","tn.loading":"Die Länder kommen…","tn.loadErr":"Die Länder wurden nicht geladen.","tn.notready":"Die Adelsländer öffnen bald: schau später wieder vorbei.","tn.n.works":"Comics: {n}","tn.n.posts":"Nachrichten: {n}","tn.n.chars":"Figuren: {n}","tn.f.crest":"Logo oder Foto des Landes","tn.f.crestHelp":"Ein quadratisches Bild: dein Logo, ein Wappen oder ein Foto von dir. Es erscheint auf der Karte und bei jedem deiner Werke auf dem Brett der Community.","tn.f.tint":"Farbe","tn.tint.oro":"Gold","tn.tint.rubino":"Rubin","tn.tint.smeraldo":"Smaragd","tn.tint.zaffiro":"Saphir","tn.tint.ametista":"Amethyst","tn.tint.argento":"Silber","tn.tint.rame":"Kupfer","tn.tint.notte":"Nacht","map.tn.title":"Die Adelsländer","map.tn.count0":"Noch kein Land","map.tn.count1":"Ein Land","map.tn.countN":"{n} Länder","map.tn.note":"Die Länder, die die Person, der die Seite gehört, Menschen aus der Community anvertraut, jedes mit Bibliothek, Anschlagbrett und Galerie.","map.tn.all":"Alle Adelsländer","map.tn.tip":"Die Länder der Community","diary.land.opera":"hat im Land „{realm}“ einen Comic veröffentlicht","diary.land.post":"hat am Brett des Landes „{realm}“ geschrieben","diary.land.pers":"hat dem Land „{realm}“ eine Figur hinzugefügt","diary.openLand":"Im Land öffnen","diary.kindRealm":"👑 Reiche und Länder","profile.landOf":"Hütet das Adelsland „{name}“","notif.landPub":"hat im Land veröffentlicht: „{title}“","notif.landPost":"hat ans Brett des Landes geschrieben: „{title}“","notif.landChar":"hat dem Land eine Figur hinzugefügt: „{title}“","notif.landComment":"hat im Land kommentiert: „{title}“","notif.landKeeper":"hat dir ein Adelsland anvertraut","notif.landPause":"hat das Land pausiert","notif.landOpen":"hat das Land wieder geöffnet","rg.e.terra":"Das ist kein Adelsland.","rg.e.colore":"Diese Farbe gibt es nicht: wähle eine aus der Liste.","tnr.e.admin_custode":"Die Person, der die Seite gehört, kann kein Land hüten: so gehören die Werke nur seinen Hütern.","tnr.e.notready":"Die Adelsländer sind noch nicht bereit.","tnr.e.pausa":"Das Land ist pausiert: Kommentare sind gerade nicht möglich.","tnr.e.regno":"Dieses Land gibt es nicht.","tnr.e.solo_custodi":"Nur die Hüter des Landes können das tun.","tnr.edit":"Land bearbeiten","tnr.r.edit":"Land bearbeiten","tnr.empty.bacheca":"Das Anschlagbrett ist leer: hier erscheinen die Neuigkeiten des Landes.","tnr.empty.biblioteca":"Die Bibliothek ist noch leer: bald kommen die Comics des Landes.","tnr.emptyK.bacheca":"Das Anschlagbrett wartet auf die erste Nachricht des Landes.","tnr.emptyK.biblioteca":"Die Regale warten auf den ersten Comic des Landes.","tnr.f.realmName":"Name des Landes","tnr.loadErr":"Das Land hat sich nicht geöffnet.","tnr.loading":"Die Tore des Landes öffnen sich…","tnr.log.custodeAdd":"hat das Land anvertraut:","tnr.log.custodeRem":"hat aus dem Land entfernt:","tnr.log.pausa":"hat das Land pausiert","tnr.log.regno":"hat das Land geändert","tnr.log.riapre":"hat das Land wieder geöffnet","tnr.logK":"Das Protokoll des Landes","tnr.notready":"Die Adelsländer öffnen bald: schau später wieder vorbei.","tnr.offline":"Du bist offline: das Land öffnet sich, sobald das Netz zurück ist.","tnr.pausedH":"Das Land ist vorerst geschlossen","tnr.pausedK":"Das Land ist pausiert: Besuch sieht es nicht. Die Person, der die Seite gehört, hat es angehalten.","tnr.savedRealm":"Das Land ist aktualisiert","tnr.shareText":"„{title}“ im Land „{realm}“, auf LUX COMICS","tnr.keepers":"Gehütet von {names}","tnr.noKeepers":"Wartet auf seine Hüter"});
+Object.assign(STR.pt, {"tn.nav":"Terras nobres","tn.title":"As Terras Nobres","tn.eyebrow":"Na ilha a leste do mapa","tn.intro":"As terras que quem é dono do site confia a pessoas da comunidade. Cada uma tem sua biblioteca, seu mural e sua galeria; as obras que nascem aqui chegam também ao mural da comunidade.","tn.seeMap":"Ver no mapa","tn.onMap":"No mapa","tn.enter":"Entrar na terra","tn.keptBy":"Guardada por {names}","tn.defName":"A terra de {name}","tn.aLand":"Uma terra nobre","tn.house":"Terra nobre","tn.back":"Voltar às terras nobres","tn.mine":"Sua terra","tn.paused":"Em pausa","tn.empty":"Ainda não há terras nobres.","tn.loading":"As terras estão chegando…","tn.loadErr":"As terras não carregaram.","tn.notready":"As terras nobres vão abrir em breve: volte daqui a pouco.","tn.n.works":"Quadrinhos: {n}","tn.n.posts":"Avisos: {n}","tn.n.chars":"Personagens: {n}","tn.f.crest":"Logo ou foto da terra","tn.f.crestHelp":"Uma imagem quadrada: seu logo, um brasão ou uma foto sua. Aparece no mapa e em cada obra sua no mural da comunidade.","tn.f.tint":"Cor","tn.tint.oro":"Ouro","tn.tint.rubino":"Rubi","tn.tint.smeraldo":"Esmeralda","tn.tint.zaffiro":"Safira","tn.tint.ametista":"Ametista","tn.tint.argento":"Prata","tn.tint.rame":"Cobre","tn.tint.notte":"Noite","map.tn.title":"As Terras Nobres","map.tn.count0":"Ainda nenhuma terra","map.tn.count1":"Uma terra","map.tn.countN":"{n} terras","map.tn.note":"As terras que quem é dono do site confia a pessoas da comunidade, cada uma com sua biblioteca, seu mural e sua galeria.","map.tn.all":"Todas as terras nobres","map.tn.tip":"As terras da comunidade","diary.land.opera":"publicou um quadrinho na terra «{realm}»","diary.land.post":"escreveu no mural da terra «{realm}»","diary.land.pers":"adicionou um personagem à terra «{realm}»","diary.openLand":"Abrir na terra","diary.kindRealm":"👑 Reinos e terras","profile.landOf":"Guarda a terra nobre «{name}»","notif.landPub":"publicou na terra: «{title}»","notif.landPost":"escreveu no mural da terra: «{title}»","notif.landChar":"adicionou um personagem à terra: «{title}»","notif.landComment":"comentou na terra: «{title}»","notif.landKeeper":"confiou a você uma terra nobre","notif.landPause":"pôs a terra em pausa","notif.landOpen":"reabriu a terra","rg.e.terra":"Esta não é uma terra nobre.","rg.e.colore":"Esta cor não existe: escolha uma da lista.","tnr.e.admin_custode":"Quem é dono do site não pode guardar uma terra: assim os trabalhos são só de quem a guarda.","tnr.e.notready":"As terras nobres ainda não estão prontas.","tnr.e.pausa":"A terra está em pausa: por agora não se comenta.","tnr.e.regno":"Esta terra não existe.","tnr.e.solo_custodi":"Só quem guarda a terra pode fazer isso.","tnr.edit":"Editar a terra","tnr.r.edit":"Editar a terra","tnr.empty.bacheca":"O mural está vazio: aqui vão aparecer os avisos da terra.","tnr.empty.biblioteca":"A biblioteca ainda está vazia: logo chegarão os quadrinhos da terra.","tnr.emptyK.bacheca":"O mural espera o primeiro aviso da terra.","tnr.emptyK.biblioteca":"As estantes esperam o primeiro quadrinho da terra.","tnr.f.realmName":"Nome da terra","tnr.loadErr":"A terra não abriu.","tnr.loading":"As portas da terra se abrem…","tnr.log.custodeAdd":"confiou a terra a","tnr.log.custodeRem":"tirou da terra","tnr.log.pausa":"pôs a terra em pausa","tnr.log.regno":"mudou a terra","tnr.log.riapre":"reabriu a terra","tnr.logK":"O registro da terra","tnr.notready":"As terras nobres vão abrir em breve: volte daqui a pouco.","tnr.offline":"Você está sem internet: a terra abre assim que ela voltar.","tnr.pausedH":"A terra está fechada, por enquanto","tnr.pausedK":"A terra está em pausa: quem visita não a vê. Quem é dono do site a parou.","tnr.savedRealm":"A terra foi atualizada","tnr.shareText":"«{title}» na terra «{realm}», na LUX COMICS","tnr.keepers":"Guardada por {names}","tnr.noKeepers":"Espera por quem vai guardá-la"});
+Object.assign(STR.ro, {"tn.nav":"Ținuturi nobile","tn.title":"Ținuturile Nobile","tn.eyebrow":"Pe insula din estul hărții","tn.intro":"Ținuturile pe care persoana care deține site-ul le încredințează unor oameni din comunitate. Fiecare are biblioteca, avizierul și galeria sa; operele născute aici ajung și pe avizierul comunității.","tn.seeMap":"Vezi pe hartă","tn.onMap":"Pe hartă","tn.enter":"Intră în ținut","tn.keptBy":"Păzit de {names}","tn.defName":"Ținutul lui {name}","tn.aLand":"Un ținut nobil","tn.house":"Ținut nobil","tn.back":"Înapoi la ținuturile nobile","tn.mine":"Ținutul tău","tn.paused":"În pauză","tn.empty":"Încă niciun ținut nobil.","tn.loading":"Sosesc ținuturile…","tn.loadErr":"Ținuturile nu s-au încărcat.","tn.notready":"Ținuturile nobile se deschid curând: revino puțin mai târziu.","tn.n.works":"Benzi desenate: {n}","tn.n.posts":"Anunțuri: {n}","tn.n.chars":"Personaje: {n}","tn.f.crest":"Logoul sau fotografia ținutului","tn.f.crestHelp":"O imagine pătrată: logoul tău, un blazon sau o fotografie cu tine. Apare pe hartă și la fiecare lucrare a ta pe avizierul comunității.","tn.f.tint":"Culoare","tn.tint.oro":"Aur","tn.tint.rubino":"Rubin","tn.tint.smeraldo":"Smarald","tn.tint.zaffiro":"Safir","tn.tint.ametista":"Ametist","tn.tint.argento":"Argint","tn.tint.rame":"Cupru","tn.tint.notte":"Noapte","map.tn.title":"Ținuturile Nobile","map.tn.count0":"Încă niciun ținut","map.tn.count1":"Un ținut","map.tn.countN":"{n} ținuturi","map.tn.note":"Ținuturile încredințate de persoana care deține site-ul unor oameni din comunitate, fiecare cu biblioteca, avizierul și galeria sa.","map.tn.all":"Toate ținuturile nobile","map.tn.tip":"Ținuturile comunității","diary.land.opera":"a publicat o bandă desenată în ținutul „{realm}”","diary.land.post":"a scris la avizierul ținutului „{realm}”","diary.land.pers":"a adăugat un personaj în ținutul „{realm}”","diary.openLand":"Deschide în ținut","diary.kindRealm":"👑 Regate și ținuturi","profile.landOf":"Păzește ținutul nobil „{name}”","notif.landPub":"a publicat în ținut: „{title}”","notif.landPost":"a scris pe avizierul ținutului: „{title}”","notif.landChar":"a adăugat un personaj în ținut: „{title}”","notif.landComment":"a comentat în ținut: „{title}”","notif.landKeeper":"ți-a încredințat un ținut nobil","notif.landPause":"a pus ținutul în pauză","notif.landOpen":"a redeschis ținutul","rg.e.terra":"Acesta nu este un ținut nobil.","rg.e.colore":"Această culoare nu există: alege una din listă.","tnr.e.admin_custode":"Persoana care deține site-ul nu poate păzi un ținut: așa lucrările rămân doar ale păzitorilor.","tnr.e.notready":"Ținuturile nobile nu sunt încă gata.","tnr.e.pausa":"Ținutul e în pauză: deocamdată nu se comentează.","tnr.e.regno":"Acest ținut nu există.","tnr.e.solo_custodi":"Doar păzitorii ținutului pot face asta.","tnr.edit":"Modifică ținutul","tnr.r.edit":"Modifică ținutul","tnr.empty.bacheca":"Avizierul e gol: aici vor apărea anunțurile ținutului.","tnr.empty.biblioteca":"Biblioteca e încă goală: în curând vor sosi benzile desenate ale ținutului.","tnr.emptyK.bacheca":"Avizierul așteaptă primul anunț al ținutului.","tnr.emptyK.biblioteca":"Rafturile așteaptă prima bandă desenată a ținutului.","tnr.f.realmName":"Numele ținutului","tnr.loadErr":"Ținutul nu s-a deschis.","tnr.loading":"Se deschid porțile ținutului…","tnr.log.custodeAdd":"a încredințat ținutul lui","tnr.log.custodeRem":"a scos din ținut","tnr.log.pausa":"a pus ținutul în pauză","tnr.log.regno":"a schimbat ținutul","tnr.log.riapre":"a redeschis ținutul","tnr.logK":"Registrul ținutului","tnr.notready":"Ținuturile nobile se deschid curând: revino puțin mai târziu.","tnr.offline":"Ești fără rețea: ținutul se deschide imediat ce revine.","tnr.pausedH":"Ținutul e închis, deocamdată","tnr.pausedK":"Ținutul e în pauză: vizitatorii nu-l văd. L-a oprit persoana care deține site-ul.","tnr.savedRealm":"Ținutul e actualizat","tnr.shareText":"„{title}” în ținutul „{realm}”, pe LUX COMICS","tnr.keepers":"Păzit de {names}","tnr.noKeepers":"Își așteaptă păzitorii"});
+Object.assign(STR.ru, {"tn.nav":"Благородные земли","tn.title":"Благородные земли","tn.eyebrow":"На острове на востоке карты","tn.intro":"Земли, которые владелец сайта доверяет людям из сообщества. У каждой своя библиотека, доска объявлений и галерея; работы, созданные здесь, попадают и на доску сообщества.","tn.seeMap":"Посмотреть на карте","tn.onMap":"На карте","tn.enter":"Войти в земли","tn.keptBy":"Хранители: {names}","tn.defName":"Земля {name}","tn.aLand":"Благородная земля","tn.house":"Благородная земля","tn.back":"Назад к благородным землям","tn.mine":"Ваша земля","tn.paused":"На паузе","tn.empty":"Пока нет ни одной благородной земли.","tn.loading":"Земли загружаются…","tn.loadErr":"Земли не загрузились.","tn.notready":"Благородные земли скоро откроются: загляните чуть позже.","tn.n.works":"Комиксы: {n}","tn.n.posts":"Объявления: {n}","tn.n.chars":"Персонажи: {n}","tn.f.crest":"Логотип или фото земли","tn.f.crestHelp":"Квадратная картинка: ваш логотип, герб или ваше фото. Она видна на карте и у каждой вашей работы на доске сообщества.","tn.f.tint":"Цвет","tn.tint.oro":"Золото","tn.tint.rubino":"Рубин","tn.tint.smeraldo":"Изумруд","tn.tint.zaffiro":"Сапфир","tn.tint.ametista":"Аметист","tn.tint.argento":"Серебро","tn.tint.rame":"Медь","tn.tint.notte":"Ночь","map.tn.title":"Благородные земли","map.tn.count0":"Пока ни одной земли","map.tn.count1":"Одна земля","map.tn.countN":"Земель: {n}","map.tn.note":"Земли, которые владелец сайта доверяет людям из сообщества: у каждой своя библиотека, доска и галерея.","map.tn.all":"Все благородные земли","map.tn.tip":"Земли сообщества","diary.land.opera":"опубликовал(а) комикс в земле «{realm}»","diary.land.post":"написал(а) на доске земли «{realm}»","diary.land.pers":"добавил(а) персонажа в землю «{realm}»","diary.openLand":"Открыть в земле","diary.kindRealm":"👑 Королевства и земли","profile.landOf":"Хранит благородную землю «{name}»","notif.landPub":"опубликовал(а) в земле: «{title}»","notif.landPost":"написал(а) на доске земли: «{title}»","notif.landChar":"добавил(а) персонажа в землю: «{title}»","notif.landComment":"прокомментировал(а) в земле: «{title}»","notif.landKeeper":"доверил(а) вам благородную землю","notif.landPause":"поставил(а) землю на паузу","notif.landOpen":"снова открыл(а) землю","rg.e.terra":"Это не благородная земля.","rg.e.colore":"Такого цвета нет: выберите из списка.","tnr.e.admin_custode":"Владелец сайта не может быть хранителем земли: так работы принадлежат только хранителям.","tnr.e.notready":"Благородные земли ещё не готовы.","tnr.e.pausa":"Земля на паузе: пока комментировать нельзя.","tnr.e.regno":"Такой земли нет.","tnr.e.solo_custodi":"Это могут сделать только хранители земли.","tnr.edit":"Изменить землю","tnr.r.edit":"Изменить землю","tnr.empty.bacheca":"Доска пуста: здесь появятся объявления земли.","tnr.empty.biblioteca":"Библиотека пока пуста: скоро здесь появятся комиксы земли.","tnr.emptyK.bacheca":"Доска ждёт первое объявление земли.","tnr.emptyK.biblioteca":"Полки ждут первый комикс земли.","tnr.f.realmName":"Название земли","tnr.loadErr":"Земля не открылась.","tnr.loading":"Ворота земли открываются…","tnr.log.custodeAdd":"доверил(а) землю:","tnr.log.custodeRem":"убрал(а) из земли:","tnr.log.pausa":"поставил(а) землю на паузу","tnr.log.regno":"изменил(а) землю","tnr.log.riapre":"снова открыл(а) землю","tnr.logK":"Журнал земли","tnr.notready":"Благородные земли скоро откроются: загляните чуть позже.","tnr.offline":"Нет сети: земля откроется, как только она вернётся.","tnr.pausedH":"Земля пока закрыта","tnr.pausedK":"Земля на паузе: посетители её не видят. Её остановил владелец сайта.","tnr.savedRealm":"Земля обновлена","tnr.shareText":"«{title}» в земле «{realm}» на LUX COMICS","tnr.keepers":"Хранители: {names}","tnr.noKeepers":"Ждёт своих хранителей"});
+Object.assign(STR.zh, {"tn.nav":"贵族领地","tn.title":"贵族领地","tn.eyebrow":"地图东边的岛上","tn.intro":"网站所有者托付给社区成员的领地。每块领地都有自己的图书馆、公告栏和画廊；在这里诞生的作品也会出现在社区公告栏上。","tn.seeMap":"在地图上查看","tn.onMap":"在地图上","tn.enter":"进入领地","tn.keptBy":"守护者：{names}","tn.defName":"{name} 的领地","tn.aLand":"一块贵族领地","tn.house":"贵族领地","tn.back":"返回贵族领地","tn.mine":"你的领地","tn.paused":"已暂停","tn.empty":"还没有贵族领地。","tn.loading":"领地正在加载…","tn.loadErr":"领地没有加载出来。","tn.notready":"贵族领地即将开放：请稍后再来。","tn.n.works":"漫画：{n}","tn.n.posts":"公告：{n}","tn.n.chars":"角色：{n}","tn.f.crest":"领地的标志或照片","tn.f.crestHelp":"一张正方形图片：你的标志、纹章或你的照片。它会出现在地图上，以及你在社区公告栏上的每件作品旁。","tn.f.tint":"颜色","tn.tint.oro":"金","tn.tint.rubino":"红宝石","tn.tint.smeraldo":"祖母绿","tn.tint.zaffiro":"蓝宝石","tn.tint.ametista":"紫水晶","tn.tint.argento":"银","tn.tint.rame":"铜","tn.tint.notte":"夜","map.tn.title":"贵族领地","map.tn.count0":"还没有领地","map.tn.count1":"1 块领地","map.tn.countN":"{n} 块领地","map.tn.note":"网站所有者托付给社区成员的领地，每块都有自己的图书馆、公告栏和画廊。","map.tn.all":"全部贵族领地","map.tn.tip":"社区的领地","diary.land.opera":"在领地「{realm}」发布了一部漫画","diary.land.post":"在领地「{realm}」的公告栏上发了帖","diary.land.pers":"在领地「{realm}」添加了一个角色","diary.openLand":"在领地中打开","diary.kindRealm":"👑 王国与领地","profile.landOf":"贵族领地「{name}」的守护者","notif.landPub":"在领地发布了：「{title}」","notif.landPost":"在领地公告栏写道：「{title}」","notif.landChar":"在领地添加了角色：「{title}」","notif.landComment":"在领地中评论了：「{title}」","notif.landKeeper":"把一块贵族领地托付给了你","notif.landPause":"暂停了领地","notif.landOpen":"重新开放了领地","rg.e.terra":"这不是贵族领地。","rg.e.colore":"没有这个颜色：请从列表中选择。","tnr.e.admin_custode":"网站所有者不能守护领地：这样作品只属于它的守护者。","tnr.e.notready":"贵族领地还没有准备好。","tnr.e.pausa":"领地已暂停：暂时无法评论。","tnr.e.regno":"这块领地不存在。","tnr.e.solo_custodi":"只有领地的守护者可以这样做。","tnr.edit":"编辑领地","tnr.r.edit":"编辑领地","tnr.empty.bacheca":"公告栏是空的：领地的公告会出现在这里。","tnr.empty.biblioteca":"图书馆还是空的：领地的漫画很快就会到来。","tnr.emptyK.bacheca":"公告栏在等待领地的第一条公告。","tnr.emptyK.biblioteca":"书架在等待领地的第一部漫画。","tnr.f.realmName":"领地名称","tnr.loadErr":"领地没有打开。","tnr.loading":"领地之门正在打开…","tnr.log.custodeAdd":"把领地托付给","tnr.log.custodeRem":"从领地移除了","tnr.log.pausa":"暂停了领地","tnr.log.regno":"修改了领地","tnr.log.riapre":"重新开放了领地","tnr.logK":"领地日志","tnr.notready":"贵族领地即将开放：请稍后再来。","tnr.offline":"你已离线：网络恢复后领地就会打开。","tnr.pausedH":"领地暂时关闭","tnr.pausedK":"领地已暂停：访客看不到它。网站所有者暂停了它。","tnr.savedRealm":"领地已更新","tnr.shareText":"LUX COMICS 领地「{realm}」中的「{title}」","tnr.keepers":"守护者：{names}","tnr.noKeepers":"等待守护者"});
+Object.assign(STR.ja, {"tn.nav":"貴族の領地","tn.title":"貴族の領地","tn.eyebrow":"地図の東の島に","tn.intro":"サイトの所有者がコミュニティの人に託す領地です。それぞれに図書館、掲示板、ギャラリーがあり、ここで生まれた作品はコミュニティの掲示板にも届きます。","tn.seeMap":"地図で見る","tn.onMap":"地図で","tn.enter":"領地に入る","tn.keptBy":"守り手：{names}","tn.defName":"{name} の領地","tn.aLand":"貴族の領地","tn.house":"貴族の領地","tn.back":"貴族の領地に戻る","tn.mine":"あなたの領地","tn.paused":"一時停止中","tn.empty":"まだ貴族の領地はありません。","tn.loading":"領地を読み込んでいます…","tn.loadErr":"領地を読み込めませんでした。","tn.notready":"貴族の領地はまもなく開きます：少ししてからまた来てください。","tn.n.works":"コミック：{n}","tn.n.posts":"お知らせ：{n}","tn.n.chars":"キャラクター：{n}","tn.f.crest":"領地のロゴか写真","tn.f.crestHelp":"正方形の画像：あなたのロゴ、紋章、またはあなたの写真。地図と、コミュニティ掲示板のあなたの作品に表示されます。","tn.f.tint":"色","tn.tint.oro":"金","tn.tint.rubino":"ルビー","tn.tint.smeraldo":"エメラルド","tn.tint.zaffiro":"サファイア","tn.tint.ametista":"アメジスト","tn.tint.argento":"銀","tn.tint.rame":"銅","tn.tint.notte":"夜","map.tn.title":"貴族の領地","map.tn.count0":"まだ領地はありません","map.tn.count1":"領地 1 つ","map.tn.countN":"領地 {n} つ","map.tn.note":"サイトの所有者がコミュニティの人に託す領地。それぞれに図書館、掲示板、ギャラリーがあります。","map.tn.all":"すべての貴族の領地","map.tn.tip":"コミュニティの領地","diary.land.opera":"が領地「{realm}」でコミックを公開しました","diary.land.post":"が領地「{realm}」の掲示板に書き込みました","diary.land.pers":"が領地「{realm}」にキャラクターを追加しました","diary.openLand":"領地で開く","diary.kindRealm":"👑 王国と領地","profile.landOf":"貴族の領地「{name}」の守り手","notif.landPub":"が領地で公開しました：「{title}」","notif.landPost":"が領地の掲示板に書きました：「{title}」","notif.landChar":"が領地にキャラクターを追加しました：「{title}」","notif.landComment":"が領地でコメントしました：「{title}」","notif.landKeeper":"があなたに貴族の領地を託しました","notif.landPause":"が領地を一時停止しました","notif.landOpen":"が領地を再開しました","rg.e.terra":"これは貴族の領地ではありません。","rg.e.colore":"その色はありません：一覧から選んでください。","tnr.e.admin_custode":"サイトの所有者は領地の守り手になれません：作品は守り手だけのものです。","tnr.e.notready":"貴族の領地はまだ準備中です。","tnr.e.pausa":"領地は一時停止中です。いまはコメントできません。","tnr.e.regno":"この領地はありません。","tnr.e.solo_custodi":"領地の守り手だけができます。","tnr.edit":"領地を編集","tnr.r.edit":"領地を編集","tnr.empty.bacheca":"掲示板は空っぽです：領地のお知らせがここに出ます。","tnr.empty.biblioteca":"図書館はまだ空っぽです：もうすぐ領地のコミックが届きます。","tnr.emptyK.bacheca":"掲示板が領地の最初のお知らせを待っています。","tnr.emptyK.biblioteca":"本棚が領地の最初のコミックを待っています。","tnr.f.realmName":"領地の名前","tnr.loadErr":"領地が開きませんでした。","tnr.loading":"領地の門が開いています…","tnr.log.custodeAdd":"が領地を託しました：","tnr.log.custodeRem":"が領地から外しました：","tnr.log.pausa":"が領地を一時停止しました","tnr.log.regno":"が領地を変更しました","tnr.log.riapre":"が領地を再開しました","tnr.logK":"領地の記録","tnr.notready":"貴族の領地はまもなく開きます：少ししてからまた来てください。","tnr.offline":"オフラインです：つながったらすぐに領地が開きます。","tnr.pausedH":"領地はいま閉まっています","tnr.pausedK":"領地は一時停止中です：訪れた人には見えません。サイトの所有者が止めました。","tnr.savedRealm":"領地を更新しました","tnr.shareText":"LUX COMICS の領地「{realm}」より「{title}」","tnr.keepers":"守り手：{names}","tnr.noKeepers":"守り手を待っています"});
+Object.assign(STR.hi, {"tn.nav":"कुलीन जागीरें","tn.title":"कुलीन जागीरें","tn.eyebrow":"नक्शे के पूर्वी द्वीप पर","tn.intro":"वे जागीरें जिन्हें साइट का मालिक कम्युनिटी के लोगों को सौंपता है। हर जागीर का अपना पुस्तकालय, सूचना-पट और गैलरी है; यहाँ बनी रचनाएँ कम्युनिटी के सूचना-पट पर भी पहुँचती हैं।","tn.seeMap":"नक्शे पर देखें","tn.onMap":"नक्शे पर","tn.enter":"जागीर में जाएँ","tn.keptBy":"संरक्षक: {names}","tn.defName":"{name} की जागीर","tn.aLand":"एक कुलीन जागीर","tn.house":"कुलीन जागीर","tn.back":"कुलीन जागीरों पर लौटें","tn.mine":"आपकी जागीर","tn.paused":"रुकी हुई","tn.empty":"अभी कोई कुलीन जागीर नहीं है।","tn.loading":"जागीरें आ रही हैं…","tn.loadErr":"जागीरें लोड नहीं हुईं।","tn.notready":"कुलीन जागीरें जल्द खुलेंगी: थोड़ी देर बाद आइए।","tn.n.works":"कॉमिक्स: {n}","tn.n.posts":"सूचनाएँ: {n}","tn.n.chars":"किरदार: {n}","tn.f.crest":"जागीर का लोगो या फ़ोटो","tn.f.crestHelp":"एक चौकोर तस्वीर: आपका लोगो, एक कुल-चिह्न या आपकी फ़ोटो। यह नक्शे पर और कम्युनिटी सूचना-पट पर आपकी हर रचना के साथ दिखती है।","tn.f.tint":"रंग","tn.tint.oro":"सोना","tn.tint.rubino":"माणिक","tn.tint.smeraldo":"पन्ना","tn.tint.zaffiro":"नीलम","tn.tint.ametista":"बैंगनी","tn.tint.argento":"चाँदी","tn.tint.rame":"ताँबा","tn.tint.notte":"रात","map.tn.title":"कुलीन जागीरें","map.tn.count0":"अभी कोई जागीर नहीं","map.tn.count1":"एक जागीर","map.tn.countN":"{n} जागीरें","map.tn.note":"वे जागीरें जिन्हें साइट का मालिक कम्युनिटी के लोगों को सौंपता है, हर एक का अपना पुस्तकालय, सूचना-पट और गैलरी।","map.tn.all":"सभी कुलीन जागीरें","map.tn.tip":"कम्युनिटी की जागीरें","diary.land.opera":"ने जागीर «{realm}» में एक कॉमिक प्रकाशित की","diary.land.post":"ने जागीर «{realm}» के सूचना-पट पर लिखा","diary.land.pers":"ने जागीर «{realm}» में एक पात्र जोड़ा","diary.openLand":"जागीर में खोलें","diary.kindRealm":"👑 राज्य और जागीरें","profile.landOf":"कुलीन जागीर «{name}» के संरक्षक","notif.landPub":"ने जागीर में प्रकाशित किया: «{title}»","notif.landPost":"ने जागीर के सूचना-पट पर लिखा: «{title}»","notif.landChar":"ने जागीर में एक पात्र जोड़ा: «{title}»","notif.landComment":"ने जागीर में टिप्पणी की: «{title}»","notif.landKeeper":"ने आपको एक कुलीन जागीर सौंपी","notif.landPause":"ने जागीर रोकी","notif.landOpen":"ने जागीर फिर खोली","rg.e.terra":"यह कुलीन जागीर नहीं है।","rg.e.colore":"यह रंग नहीं है: सूची में से चुनें।","tnr.e.admin_custode":"साइट का मालिक जागीर का संरक्षक नहीं बन सकता: इस तरह रचनाएँ केवल संरक्षकों की रहती हैं।","tnr.e.notready":"कुलीन जागीरें अभी तैयार नहीं हैं।","tnr.e.pausa":"जागीर रुकी हुई है: अभी टिप्पणी नहीं हो सकती।","tnr.e.regno":"यह जागीर मौजूद नहीं है।","tnr.e.solo_custodi":"यह केवल जागीर के संरक्षक कर सकते हैं।","tnr.edit":"जागीर बदलें","tnr.r.edit":"जागीर बदलें","tnr.empty.bacheca":"सूचना-पट खाली है: यहाँ जागीर की सूचनाएँ दिखेंगी।","tnr.empty.biblioteca":"पुस्तकालय अभी खाली है: जल्द ही जागीर की कॉमिक्स आएँगी।","tnr.emptyK.bacheca":"सूचना-पट जागीर की पहली सूचना की राह देख रहा है।","tnr.emptyK.biblioteca":"अलमारियाँ जागीर की पहली कॉमिक की राह देख रही हैं।","tnr.f.realmName":"जागीर का नाम","tnr.loadErr":"जागीर नहीं खुली।","tnr.loading":"जागीर के द्वार खुल रहे हैं…","tnr.log.custodeAdd":"ने जागीर सौंपी:","tnr.log.custodeRem":"ने जागीर से हटाया:","tnr.log.pausa":"ने जागीर रोकी","tnr.log.regno":"ने जागीर बदली","tnr.log.riapre":"ने जागीर फिर खोली","tnr.logK":"जागीर का रजिस्टर","tnr.notready":"कुलीन जागीरें जल्द खुलेंगी: थोड़ी देर बाद आइए।","tnr.offline":"आप ऑफ़लाइन हैं: नेटवर्क लौटते ही जागीर खुल जाएगी।","tnr.pausedH":"जागीर अभी बंद है","tnr.pausedK":"जागीर रुकी हुई है: आने वाले इसे नहीं देखते। साइट के मालिक ने इसे रोका है।","tnr.savedRealm":"जागीर अपडेट हो गई","tnr.shareText":"LUX COMICS पर जागीर «{realm}» में «{title}»","tnr.keepers":"संरक्षक: {names}","tnr.noKeepers":"अपने संरक्षकों की राह देख रही है"});
+Object.assign(STR.bn, {"tn.nav":"অভিজাত ভূমি","tn.title":"অভিজাত ভূমি","tn.eyebrow":"মানচিত্রের পূর্বের দ্বীপে","tn.intro":"সাইটের মালিক কমিউনিটির মানুষদের যে ভূমিগুলোর ভার দেন। প্রতিটির নিজস্ব গ্রন্থাগার, নোটিশ বোর্ড আর গ্যালারি আছে; এখানে জন্মানো কাজ কমিউনিটির বোর্ডেও পৌঁছায়।","tn.seeMap":"মানচিত্রে দেখুন","tn.onMap":"মানচিত্রে","tn.enter":"ভূমিতে প্রবেশ করুন","tn.keptBy":"রক্ষক: {names}","tn.defName":"{name}-এর ভূমি","tn.aLand":"একটি অভিজাত ভূমি","tn.house":"অভিজাত ভূমি","tn.back":"অভিজাত ভূমিতে ফিরুন","tn.mine":"আপনার ভূমি","tn.paused":"বিরতিতে","tn.empty":"এখনও কোনো অভিজাত ভূমি নেই।","tn.loading":"ভূমিগুলো আসছে…","tn.loadErr":"ভূমিগুলো লোড হয়নি।","tn.notready":"অভিজাত ভূমি শিগগির খুলবে: একটু পরে আসুন।","tn.n.works":"কমিক: {n}","tn.n.posts":"ঘোষণা: {n}","tn.n.chars":"চরিত্র: {n}","tn.f.crest":"ভূমির লোগো বা ছবি","tn.f.crestHelp":"একটি বর্গাকার ছবি: আপনার লোগো, একটি কুলচিহ্ন বা আপনার ছবি। এটি মানচিত্রে আর কমিউনিটি বোর্ডে আপনার প্রতিটি কাজের পাশে দেখা যায়।","tn.f.tint":"রং","tn.tint.oro":"সোনালি","tn.tint.rubino":"রুবি","tn.tint.smeraldo":"পান্না","tn.tint.zaffiro":"নীলা","tn.tint.ametista":"বেগুনি","tn.tint.argento":"রুপালি","tn.tint.rame":"তামা","tn.tint.notte":"রাত","map.tn.title":"অভিজাত ভূমি","map.tn.count0":"এখনও কোনো ভূমি নেই","map.tn.count1":"একটি ভূমি","map.tn.countN":"{n}টি ভূমি","map.tn.note":"সাইটের মালিক কমিউনিটির মানুষদের যে ভূমিগুলো দেন, প্রতিটির নিজের গ্রন্থাগার, নোটিশ বোর্ড আর গ্যালারি।","map.tn.all":"সব অভিজাত ভূমি","map.tn.tip":"কমিউনিটির ভূমি","diary.land.opera":"«{realm}» ভূমিতে একটি কমিক প্রকাশ করেছেন","diary.land.post":"«{realm}» ভূমির নোটিশ বোর্ডে লিখেছেন","diary.land.pers":"«{realm}» ভূমিতে একটি চরিত্র যোগ করেছেন","diary.openLand":"ভূমিতে খুলুন","diary.kindRealm":"👑 রাজ্য ও ভূমি","profile.landOf":"«{name}» অভিজাত ভূমির রক্ষক","notif.landPub":"ভূমিতে প্রকাশ করেছেন: «{title}»","notif.landPost":"ভূমির নোটিশ বোর্ডে লিখেছেন: «{title}»","notif.landChar":"ভূমিতে একটি চরিত্র যোগ করেছেন: «{title}»","notif.landComment":"ভূমিতে মন্তব্য করেছেন: «{title}»","notif.landKeeper":"আপনাকে একটি অভিজাত ভূমির ভার দিয়েছেন","notif.landPause":"ভূমি বিরতিতে রেখেছেন","notif.landOpen":"ভূমি আবার খুলেছেন","rg.e.terra":"এটি অভিজাত ভূমি নয়।","rg.e.colore":"এই রং নেই: তালিকা থেকে বেছে নিন।","tnr.e.admin_custode":"সাইটের মালিক ভূমির রক্ষক হতে পারেন না: এভাবে কাজগুলো শুধু রক্ষকদেরই থাকে।","tnr.e.notready":"অভিজাত ভূমি এখনও তৈরি হয়নি।","tnr.e.pausa":"ভূমিটি বিরতিতে আছে: এখন মন্তব্য করা যাবে না।","tnr.e.regno":"এই ভূমিটি নেই।","tnr.e.solo_custodi":"শুধু ভূমির রক্ষকেরা এটা করতে পারেন।","tnr.edit":"ভূমি বদলান","tnr.r.edit":"ভূমি বদলান","tnr.empty.bacheca":"নোটিশ বোর্ড খালি: এখানে ভূমির ঘোষণা দেখা যাবে।","tnr.empty.biblioteca":"গ্রন্থাগার এখনও খালি: শিগগির ভূমির কমিক আসবে।","tnr.emptyK.bacheca":"নোটিশ বোর্ড ভূমির প্রথম ঘোষণার অপেক্ষায়।","tnr.emptyK.biblioteca":"তাকগুলো ভূমির প্রথম কমিকের অপেক্ষায়।","tnr.f.realmName":"ভূমির নাম","tnr.loadErr":"ভূমি খোলেনি।","tnr.loading":"ভূমির দরজা খুলছে…","tnr.log.custodeAdd":"ভূমির ভার দিয়েছেন:","tnr.log.custodeRem":"ভূমি থেকে সরিয়েছেন:","tnr.log.pausa":"ভূমি বিরতিতে রেখেছেন","tnr.log.regno":"ভূমি বদলেছেন","tnr.log.riapre":"ভূমি আবার খুলেছেন","tnr.logK":"ভূমির খাতা","tnr.notready":"অভিজাত ভূমি শিগগির খুলবে: একটু পরে আসুন।","tnr.offline":"আপনি অফলাইন: নেটওয়ার্ক ফিরলেই ভূমি খুলবে।","tnr.pausedH":"ভূমি আপাতত বন্ধ","tnr.pausedK":"ভূমি বিরতিতে আছে: দর্শকেরা দেখতে পায় না। সাইটের মালিক থামিয়েছেন।","tnr.savedRealm":"ভূমি হালনাগাদ হয়েছে","tnr.shareText":"LUX COMICS-এ «{realm}» ভূমিতে «{title}»","tnr.keepers":"রক্ষক: {names}","tnr.noKeepers":"রক্ষকের অপেক্ষায়"});
+Object.assign(STR.ar, {"tn.nav":"الأراضي النبيلة","tn.title":"الأراضي النبيلة","tn.eyebrow":"على الجزيرة شرقي الخريطة","tn.intro":"الأراضي التي يعهد بها صاحب الموقع إلى أشخاص من المجتمع. لكل أرض مكتبتها ولوحة إعلاناتها ومعرضها، والأعمال التي تولد هنا تصل أيضًا إلى لوحة المجتمع.","tn.seeMap":"شاهد على الخريطة","tn.onMap":"على الخريطة","tn.enter":"ادخل الأرض","tn.keptBy":"يحرسها {names}","tn.defName":"أرض {name}","tn.aLand":"أرض نبيلة","tn.house":"أرض نبيلة","tn.back":"العودة إلى الأراضي النبيلة","tn.mine":"أرضك","tn.paused":"متوقفة مؤقتًا","tn.empty":"لا توجد أراضٍ نبيلة بعد.","tn.loading":"الأراضي في الطريق…","tn.loadErr":"لم تُحمَّل الأراضي.","tn.notready":"ستُفتح الأراضي النبيلة قريبًا: عد بعد قليل.","tn.n.works":"قصص مصورة: {n}","tn.n.posts":"إعلانات: {n}","tn.n.chars":"شخصيات: {n}","tn.f.crest":"شعار الأرض أو صورتها","tn.f.crestHelp":"صورة مربعة: شعارك أو شارة نبالة أو صورة لك. تظهر على الخريطة وبجانب كل عمل لك في لوحة المجتمع.","tn.f.tint":"اللون","tn.tint.oro":"ذهبي","tn.tint.rubino":"ياقوتي","tn.tint.smeraldo":"زمردي","tn.tint.zaffiro":"ياقوت أزرق","tn.tint.ametista":"أرجواني","tn.tint.argento":"فضي","tn.tint.rame":"نحاسي","tn.tint.notte":"ليلي","map.tn.title":"الأراضي النبيلة","map.tn.count0":"لا أراضٍ بعد","map.tn.count1":"أرض واحدة","map.tn.countN":"الأراضي: {n}","map.tn.note":"الأراضي التي يعهد بها صاحب الموقع إلى أشخاص من المجتمع، لكلٍّ منها مكتبتها ولوحتها ومعرضها.","map.tn.all":"كل الأراضي النبيلة","map.tn.tip":"أراضي المجتمع","diary.land.opera":"نشر قصة مصوّرة في أرض «{realm}»","diary.land.post":"كتب في لوحة أرض «{realm}»","diary.land.pers":"أضاف شخصية إلى أرض «{realm}»","diary.openLand":"افتح في الأرض النبيلة","diary.kindRealm":"👑 الممالك والأراضي","profile.landOf":"حارس الأرض النبيلة «{name}»","notif.landPub":"نشر في الأرض: «{title}»","notif.landPost":"كتب في لوحة إعلانات الأرض: «{title}»","notif.landChar":"أضاف شخصية إلى الأرض: «{title}»","notif.landComment":"علّق في الأرض: «{title}»","notif.landKeeper":"عهد إليك بأرض نبيلة","notif.landPause":"أوقف الأرض مؤقتًا","notif.landOpen":"أعاد فتح الأرض","rg.e.terra":"هذه ليست أرضًا نبيلة.","rg.e.colore":"هذا اللون غير متاح: اختر لونًا من القائمة.","tnr.e.admin_custode":"لا يمكن لصاحب الموقع أن يحرس أرضًا: هكذا تبقى الأعمال لحرّاسها وحدهم.","tnr.e.notready":"الأراضي النبيلة ليست جاهزة بعد.","tnr.e.pausa":"الأرض متوقفة مؤقتًا: لا تعليقات الآن.","tnr.e.regno":"هذه الأرض غير موجودة.","tnr.e.solo_custodi":"وحدهم حرّاس الأرض يمكنهم فعل ذلك.","tnr.edit":"تعديل الأرض","tnr.r.edit":"تعديل الأرض","tnr.empty.bacheca":"لوحة الإعلانات فارغة: هنا ستظهر إعلانات الأرض.","tnr.empty.biblioteca":"المكتبة ما زالت فارغة: ستصل قصص الأرض المصورة قريبًا.","tnr.emptyK.bacheca":"لوحة الإعلانات تنتظر أول إعلان في الأرض.","tnr.emptyK.biblioteca":"الرفوف تنتظر أول قصة مصورة في الأرض.","tnr.f.realmName":"اسم الأرض","tnr.loadErr":"لم تُفتح الأرض.","tnr.loading":"تُفتح أبواب الأرض…","tnr.log.custodeAdd":"عهد بالأرض إلى","tnr.log.custodeRem":"أزال من الأرض","tnr.log.pausa":"أوقف الأرض مؤقتًا","tnr.log.regno":"عدّل الأرض","tnr.log.riapre":"أعاد فتح الأرض","tnr.logK":"سجل الأرض","tnr.notready":"ستُفتح الأراضي النبيلة قريبًا: عد بعد قليل.","tnr.offline":"أنت بلا اتصال: ستُفتح الأرض فور عودة الشبكة.","tnr.pausedH":"الأرض مغلقة حاليًا","tnr.pausedK":"الأرض متوقفة مؤقتًا: الزوار لا يرونها. أوقفها صاحب الموقع.","tnr.savedRealm":"حُدّثت الأرض","tnr.shareText":"«{title}» في أرض «{realm}» على LUX COMICS","tnr.keepers":"يحرسها {names}","tnr.noKeepers":"تنتظر من يحرسها"});
+Object.assign(STR.pnb, {"tn.nav":"نوابی جاگیراں","tn.title":"نوابی جاگیراں","tn.eyebrow":"نقشے دے چڑھدے پاسے والے جزیرے تے","tn.intro":"اوہ جاگیراں جیہڑیاں سائٹ دا مالک کمیونٹی دے لوکاں نوں سونپدا اے۔ ہر جاگیر دا اپنا کتب خانہ، اعلان بورڈ تے گیلری اے؛ ایتھے بنن والے کم کمیونٹی دے بورڈ تے وی اپڑدے نیں۔","tn.seeMap":"نقشے تے ویکھو","tn.onMap":"نقشے تے","tn.enter":"جاگیر وچ وڑو","tn.keptBy":"رکھوالے: {names}","tn.defName":"{name} دی جاگیر","tn.aLand":"اک نوابی جاگیر","tn.house":"نوابی جاگیر","tn.back":"نوابی جاگیراں ول واپس","tn.mine":"تہاڈی جاگیر","tn.paused":"رکی ہوئی","tn.empty":"حالے کوئی نوابی جاگیر نئیں۔","tn.loading":"جاگیراں آ رہیاں نیں…","tn.loadErr":"جاگیراں لوڈ نئیں ہوئیاں۔","tn.notready":"نوابی جاگیراں چھیتی کھلن گیاں: تھوڑی دیر بعد آؤ۔","tn.n.works":"کامکس: {n}","tn.n.posts":"اعلان: {n}","tn.n.chars":"کردار: {n}","tn.f.crest":"جاگیر دا لوگو یا فوٹو","tn.f.crestHelp":"اک چورس تصویر: تہاڈا لوگو، اک نشان یا تہاڈی فوٹو۔ ایہ نقشے تے تے کمیونٹی بورڈ تے تہاڈے ہر کم نال دسدی اے۔","tn.f.tint":"رنگ","tn.tint.oro":"سونا","tn.tint.rubino":"یاقوت","tn.tint.smeraldo":"زمرد","tn.tint.zaffiro":"نیلم","tn.tint.ametista":"جامنی","tn.tint.argento":"چاندی","tn.tint.rame":"تانبا","tn.tint.notte":"رات","map.tn.title":"نوابی جاگیراں","map.tn.count0":"حالے کوئی جاگیر نئیں","map.tn.count1":"اک جاگیر","map.tn.countN":"{n} جاگیراں","map.tn.note":"اوہ جاگیراں جیہڑیاں سائٹ دا مالک کمیونٹی دے لوکاں نوں سونپدا اے، ہر اک دا اپنا کتب خانہ، بورڈ تے گیلری۔","map.tn.all":"ساریاں نوابی جاگیراں","map.tn.tip":"کمیونٹی دیاں جاگیراں","diary.land.opera":"نے جاگیر «{realm}» وچ اک کامک چھاپی","diary.land.post":"نے جاگیر «{realm}» دے بورڈ تے لکھیا","diary.land.pers":"نے جاگیر «{realm}» وچ اک کردار جوڑیا","diary.openLand":"جاگیر وچ کھولو","diary.kindRealm":"👑 بادشاہیاں تے جاگیراں","profile.landOf":"نوابی جاگیر «{name}» دے رکھوالے","notif.landPub":"نے جاگیر وچ چھاپیا: «{title}»","notif.landPost":"نے جاگیر دے اعلان بورڈ تے لکھیا: «{title}»","notif.landChar":"نے جاگیر وچ اک کردار جوڑیا: «{title}»","notif.landComment":"نے جاگیر وچ تبصرہ کیتا: «{title}»","notif.landKeeper":"نے تہانوں اک نوابی جاگیر سونپی","notif.landPause":"نے جاگیر روکی","notif.landOpen":"نے جاگیر فیر کھولی","rg.e.terra":"ایہ نوابی جاگیر نئیں۔","rg.e.colore":"ایہ رنگ نئیں: لسٹ وچوں چُنو۔","tnr.e.admin_custode":"سائٹ دا مالک جاگیر دا رکھوالا نئیں بن سکدا: انج کم صرف رکھوالیاں دے رہندے نیں۔","tnr.e.notready":"نوابی جاگیراں حالے تیار نئیں۔","tnr.e.pausa":"جاگیر رکی ہوئی اے: ہالے تبصرہ نہیں ہو سکدا۔","tnr.e.regno":"ایہ جاگیر نئیں ہے۔","tnr.e.solo_custodi":"ایہ صرف جاگیر دے رکھوالے کر سکدے نیں۔","tnr.edit":"جاگیر بدلو","tnr.r.edit":"جاگیر بدلو","tnr.empty.bacheca":"اعلان بورڈ خالی اے: ایتھے جاگیر دے اعلان آن گے۔","tnr.empty.biblioteca":"کتب خانہ حالے خالی اے: چھیتی جاگیر دے کامکس آن گے۔","tnr.emptyK.bacheca":"اعلان بورڈ جاگیر دے پہلے اعلان دی اڈیک وچ اے۔","tnr.emptyK.biblioteca":"شیلفاں جاگیر دے پہلے کامک دی اڈیک وچ نیں۔","tnr.f.realmName":"جاگیر دا ناں","tnr.loadErr":"جاگیر نئیں کھلی۔","tnr.loading":"جاگیر دے بوہے کھل رہے نیں…","tnr.log.custodeAdd":"نے جاگیر سونپی:","tnr.log.custodeRem":"نے جاگیر توں ہٹایا:","tnr.log.pausa":"نے جاگیر روکی","tnr.log.regno":"نے جاگیر بدلی","tnr.log.riapre":"نے جاگیر فیر کھولی","tnr.logK":"جاگیر دا رجسٹر","tnr.notready":"نوابی جاگیراں چھیتی کھلن گیاں: تھوڑی دیر بعد آؤ۔","tnr.offline":"تسیں آف لائن او: نیٹ ورک پرتدیاں ای جاگیر کھل جاوے گی۔","tnr.pausedH":"جاگیر حالے بند اے","tnr.pausedK":"جاگیر رکی ہوئی اے: آن والے اینوں نئیں ویکھدے۔ سائٹ دے مالک نے روکی اے۔","tnr.savedRealm":"جاگیر تازہ ہو گئی","tnr.shareText":"LUX COMICS تے جاگیر «{realm}» وچ «{title}»","tnr.keepers":"رکھوالے: {names}","tnr.noKeepers":"اپنے رکھوالیاں دی اڈیک وچ"});
 // v318: i regni della Casa Reale
 Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
 Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
@@ -1881,6 +1896,7 @@ function luxIsRtl(lang){ return ["ar", "pnb"].indexOf(lang || currentLang) !== -
 
 function t(key){
   var lang = STR[currentLang] ? currentLang : 'it';
+  if(LUX_TN_ON && key.charCodeAt(0) === 114 && key.indexOf('rg.') === 0){ var k2 = 'tnr.' + key.slice(3), v2 = (STR[lang] && STR[lang][k2]) || STR.it[k2]; if(v2) return v2; } // v330: la pagina di una terra nobile
   return (STR[lang] && STR[lang][key]) || (STR.it[key]) || key;
 }
 function applyI18n(){
@@ -1942,6 +1958,7 @@ function setLang(lang){
   try { luxMapRelang(); } catch(e){} // v312: la mappa
   try { luxRpRelang(); } catch(e){} // v314: le Maschere
   try { luxRealmRelang(); } catch(e){} // v318: i regni
+  try { luxTerreRelang(); } catch(e){} // v330: le terre nobili
   try { luxStoryRelang(); } catch(e){} // v324: la storia di Nox
   try { luxTripRelang(); } catch(e){} // v325: in viaggio
   try { luxAtRelang(); } catch(e){} // v326: le menzioni
@@ -16500,7 +16517,7 @@ var LUX_MAP_ICON = '<svg class="lxc-map-ic" viewBox="0 0 24 24" aria-hidden="tru
    mappa-notte.webp): qui ci sono solo le posizioni, le scritte e i movimenti. */
 var LUX_MAP_REGIONS = { morningstar: 'The Morningstar Royal House', darkfantasy: 'Dark Fantasy', horror: 'Horror', thriller: 'Thriller',
   crossover: 'Crossover', marvel: 'Marvel', dc: 'DC', funny: 'Funny Comics', pixai: 'PixAI', acinfernale: "Assassin's Creed Infernale" };
-var LUX_MAP_PLOTS = ['plotA', 'plotD', 'plotB']; // le terre inesplorate, in quest'ordine, per le categorie nuove
+var LUX_MAP_PLOTS = ['plotD', 'plotB']; // le terre inesplorate, in quest'ordine, per le categorie nuove (v330: la prima, «plotA», è l'isola delle Terre Nobili)
 var LUX_MAP_PLACES = {
   castello: { href: 'index.html?entrata=1' }, biblioteca: { href: 'index.html', studio: 1 }, schedario: { href: 'schedario.html#library' }, dossier: { href: 'dossier.html#characters' },
   stamperia: { href: 'blog.html' }, novita: { href: 'novita.html' }, societa: { href: 'community.html#communitySection' },
@@ -16606,6 +16623,7 @@ function luxMapInit(){
     '<div class="lm-list" id="lmList" hidden role="dialog" aria-modal="true" aria-labelledby="lmListH"></div>';
   LUXMAP.stage = document.getElementById('lmStage'); LUXMAP.world = document.getElementById('lmWorld');
   LUXMAP.stage.setAttribute('inert', ''); // (v314: mentre dorme, la mappa non si tocca e non si raggiunge con la tastiera)
+  try { luxMapNobleInit(); } catch(e){ console.warn('[terre nobili]', e); } // v330: l'elenco delle terre per l'isola
   luxMapLoad();
   luxMapBindStage();
   try { luxMapSndBind(sec); } catch(e){} // v317: i suoni della natura
@@ -16796,7 +16814,7 @@ function luxMapBuildTop(svgText){
   // le nebbie: sull'isola e sulle terre inesplorate
   var fogs = LUXMAP.world.querySelector('.lm-fogs'), fh = '';
   [['isola', 1508, 380, 300, 1], ['isola', 1460, 470, 260, 2], ['isola', 1540, 300, 240, 3], ['isola', 1480, 330, 220, 4],
-   ['plotA', 1538, 724, 180, 1], ['plotD', 1080, 96, 150, 2], ['plotB', 102, 280, 140, 3]].forEach(function(f){
+   ['plotD', 1080, 96, 150, 2], ['plotB', 102, 280, 140, 3]].forEach(function(f){ // v330: sull'isola delle Terre Nobili niente nebbia
     fh += '<span class="lm-fog lm-fog-' + f[0] + ' lm-fog-v' + f[4] + '" style="left:' + ((f[1] - f[3] / 2) / 17) + '%;top:' + ((f[2] - f[3] * .32) / 12) + '%;width:' + (f[3] / 17) + '%"></span>';
   });
   fogs.innerHTML = fh;
@@ -16821,6 +16839,7 @@ function luxMapRefresh(){
   var bwrap = top2.querySelector('.lm-banners');
   bwrap.innerHTML = '';
   Object.keys(D.banners).forEach(function(rk){
+    if(rk === LUX_MAP_NOBLE.isle) return; // v330: lì c'è il cartiglio delle Terre Nobili (luxMapNobleDraw)
     var b = D.banners[rk], isPlot = /^plot/.test(rk), isle = rk === 'isola';
     var cat = as[rk] || null, name, sub, em;
     if(isle){ name = t('map.isola'); sub = mature ? t('map.isleOpen') : '18+'; em = D.emblems.isola; }
@@ -16843,6 +16862,7 @@ function luxMapRefresh(){
     if(cat) a.setAttribute('data-cat', cat.id);
   });
   luxMapDomBanners(bwrap); // v316
+  try { luxMapNobleDraw(bwrap); } catch(e){ console.warn('[terre nobili]', e); } // v330: gli stemmi delle terre e il cartiglio
   // i nomi dei luoghi seguono la lingua (se cambia mentre la mappa è aperta)
   top.querySelectorAll('.lm-place').forEach(function(a){
     var k = a.getAttribute('data-place'), lab = a.querySelector('.lm-pname');
@@ -17054,6 +17074,9 @@ function luxMapActivate(a){
 function luxMapGo(href, from){ luxMapLeave(href, luxMapPt(from)); }
 function luxMapRegion(rk, from){
   if(rk && rk.indexOf('dom:') === 0){ luxMapDomain(rk.slice(4), from); return; } // v316
+  if(rk === LUX_MAP_NOBLE.isle){ luxMapNoble(from); return; } // v330: le Terre Nobili
+  if(rk && rk.indexOf('tn:') === 0){ luxMapTerra(rk.slice(3), from); return; }
+  if(rk && rk.indexOf('tnfree:') === 0){ luxMapTerraFree(from); return; }
   if(rk === 'isola'){ luxMapIsle(from); return; }
   if(rk === 'borgo') return;
   var cat = LUXMAP.assign[rk];
@@ -17145,6 +17168,7 @@ function luxMapHover(e){
   var k = a.getAttribute('data-place'), rk = a.getAttribute('data-region'), h = '';
   luxMapModelHot(a); // v316
   if(k) h = '<b>' + luxMapEsc(t('map.p.' + k)) + '</b><span>' + luxMapEsc(t('map.d.' + k)) + '</span>';
+  else if(rk && (rk === LUX_MAP_NOBLE.isle || /^tn(free)?:/.test(rk))) h = luxMapNobleTip(rk); // v330
   else if(rk && rk.indexOf('dom:') === 0) h = '<b>' + luxMapEsc(t('map.dom.' + rk.slice(4))) + '</b><span>' + luxMapEsc(t('map.domrul.' + rk.slice(4))) + '</span>';
   else if(rk){
     if(rk === 'isola') h = '<b>' + luxMapEsc(t('map.isola')) + '</b><span>' + luxMapEsc(t('map.d.isola')) + '</span>';
@@ -17208,7 +17232,7 @@ function luxMapListFill(){
   });
   h += '</ul><h3>' + luxMapEsc(t('map.domsH')) + '</h3><ul>'; // v316
   LUX_MAP_DOMS.forEach(function(k){ h += '<li><a href="mappa.html#dom-' + k + '" data-dom="' + k + '"><b>' + luxMapEsc(t('map.dom.' + k)) + '</b><span>' + luxMapEsc(t('map.domrul.' + k)) + '</span></a></li>'; });
-  h += '</ul><h3>' + luxMapEsc(t('map.isola')) + '</h3><ul><li><a href="mappa.html#isola" data-isle="1"><b>' + luxMapEsc(t('map.isola')) + '</b><span>' + luxMapEsc(t('map.d.isola')) + '</span></a></li></ul></div>';
+  h += '</ul>' + luxMapNobleListHtml() + '<h3>' + luxMapEsc(t('map.isola')) + '</h3><ul><li><a href="mappa.html#isola" data-isle="1"><b>' + luxMapEsc(t('map.isola')) + '</b><span>' + luxMapEsc(t('map.d.isola')) + '</span></a></li></ul></div>';
   L.innerHTML = h;
   L.querySelector('.lm-list-x').addEventListener('click', luxMapListClose);
   L.addEventListener('click', function(e){ if(e.target === L) luxMapListClose(); });
@@ -17237,9 +17261,9 @@ function luxMapListFill(){
 function luxMapHashFocus(){
   var k = (window.location.hash || '').slice(1);
   if(!k) return;
-  var p = LUX_MAP_DATA.places[k] || LUX_MAP_DATA.caps[k] || (k === 'isola' ? [1508, 400] : null) || (k === 'studio' ? LUX_MAP_DATA.places.biblioteca : null) || (/^dom-/.test(k) && LUX_MAP_DATA.doms && LUX_MAP_DATA.doms[k.slice(4)] ? LUX_MAP_DATA.doms[k.slice(4)].s : null);
+  var p = LUX_MAP_DATA.places[k] || LUX_MAP_DATA.caps[k] || (k === 'isola' ? [1508, 400] : null) || (k === 'studio' ? LUX_MAP_DATA.places.biblioteca : null) || (/^dom-/.test(k) && LUX_MAP_DATA.doms && LUX_MAP_DATA.doms[k.slice(4)] ? LUX_MAP_DATA.doms[k.slice(4)].s : null) || luxMapNoblePoint(k); // v330: #terre-nobili, #tn-…
   if(!p) return;
-  var z = luxMapSize(), s = Math.max(LUXMAP.s, Math.min(1.3, LUXMAP.maxS));
+  var z = luxMapSize(), s = Math.max(LUXMAP.s, Math.min(/^(terre-nobili|tn-)/.test(k) ? Math.min(2.4, z.w * .86 / 210, z.h * .8 / 200) : 1.3, LUXMAP.maxS)); // v330: l'isola delle Terre Nobili da vicino (col suo cartiglio, anche sul telefono)
   LUXMAP.s = s; LUXMAP.tx = z.w / 2 - p[0] * s; LUXMAP.ty = z.h / 2 - p[1] * s; luxMapClamp(); luxMapApply(false);
 }
 
@@ -18507,12 +18531,13 @@ function luxRealmShareItem(kind, x){
 }
 function luxRealmItemHash(kind, id){ return (kind === 'opera' ? 'w-' : kind === 'post' ? 'p-' : 'c-') + id; }
 function luxRealmItemUrl(it){ return LUX_SITE + '/regno.html?r=' + encodeURIComponent(it.key) + '#' + luxRealmItemHash(it.kind, it.id); }
-function luxRealmNameOf(key, name){ return name || t('rg.def.' + key); }
-function luxRealmCrestFor(key, cls){
+function luxRealmNameOf(key, name, info){ if(luxIsTerra(key)) return name || luxTerraName(info || LUX_TERRE.by[key]); return name || t('rg.def.' + key); } // v330
+function luxRealmCrestFor(key, cls, info){
+  if(luxIsTerra(key)) return luxTerraCrestHtml(key, info || LUX_TERRE.by[key] || null, cls); // v330: il logo di una terra
   var look = LUX_REALM_LOOK[key] || LUX_REALM_LOOK.naery;
   return '<svg class="' + (cls || 'rg-crest') + '" viewBox="0 0 120 120" aria-hidden="true">' + LUX_REALM_CREST[look.crest] + '</svg>';
 }
-function luxRealmLookStyle(key){ var l = LUX_REALM_LOOK[key] || LUX_REALM_LOOK.naery; return '--rg-a:' + l.a + ';--rg-b:' + l.b + ';--rg-c:' + l.c; }
+function luxRealmLookStyle(key, info){ var l = luxRealmLookOf(key, info); return '--rg-a:' + l.a + ';--rg-b:' + l.b + ';--rg-c:' + l.c; } // v330: anche le terre
 function luxRealmItemOf(kind, id){
   var d = LUX_REALM.d; if(!d) return null;
   return luxRealmFind(kind === 'opera' ? d.works : kind === 'post' ? d.posts : d.chars, id);
@@ -18665,7 +18690,7 @@ document.addEventListener('load', function(e){ var im = e.target; if(im && im.ta
 function luxRealmMatureOk(){ try { return typeof matureOnThisVisit === 'function' && matureOnThisVisit(); } catch(e){ return false; } }
 function luxRealmShareOpen(it){
   var nm = luxRealmNameOf(it.key, it.name), hide = it.mature, img = it.img ? luxRealmFile(it.img) : '';
-  openSharePanel({ title: it.title, sub: nm, text: t('rg.shareText').replace('{title}', it.title).replace('{realm}', nm), url: luxRealmItemUrl(it),
+  openSharePanel({ title: it.title, sub: nm, text: t(luxIsTerra(it.key) ? 'tnr.shareText' : 'rg.shareText').replace('{title}', it.title).replace('{realm}', nm), url: luxRealmItemUrl(it),
     image: hide ? '' : img, cover: hide ? '' : img, extra: function(box){ luxRealmShareExtra(box, it); } });
 }
 var LUX_RG_FMT = { post: [1080, 1350], square: [1080, 1080], story: [1080, 1920] };
@@ -18703,7 +18728,7 @@ function luxRealmShareExtra(box, it){
         if(!blob){ msg(t('rg.simgFail')); return; }
         if(a.getAttribute('data-rgs') === 'share'){
           var file = new File([blob], name, { type: 'image/png' });
-          if(navigator.canShare && navigator.canShare({ files: [file] })) navigator.share({ files: [file], title: it.title, text: t('rg.shareText').replace('{title}', it.title).replace('{realm}', luxRealmNameOf(it.key, it.name)) + ' ' + luxRealmItemUrl(it) }).catch(function(){});
+          if(navigator.canShare && navigator.canShare({ files: [file] })) navigator.share({ files: [file], title: it.title, text: t(luxIsTerra(it.key) ? 'tnr.shareText' : 'rg.shareText').replace('{title}', it.title).replace('{realm}', luxRealmNameOf(it.key, it.name)) + ' ' + luxRealmItemUrl(it) }).catch(function(){});
           else msg(t('rg.simgFail'));
           return;
         }
@@ -18718,7 +18743,7 @@ function luxRealmShareExtra(box, it){
 // l'immagine per i social: la foto intera in una cornice d'oro sul suo sfondo sfocato; in alto il regno, in basso il titolo
 // e il QR che porta al lavoro. Un fumetto 18+ resta sfocato, con il bollino. La storia lascia libero l'alto e il basso.
 function luxRealmSocialDraw(cv, it, fmt){
-  var W = LUX_RG_FMT[fmt][0], H = LUX_RG_FMT[fmt][1], look = LUX_REALM_LOOK[it.key] || LUX_REALM_LOOK.naery, x = cv.getContext('2d');
+  var W = LUX_RG_FMT[fmt][0], H = LUX_RG_FMT[fmt][1], look = luxRealmLookOf(it.key), x = cv.getContext('2d'); // v330
   cv.width = W; cv.height = H;
   var story = fmt === 'story', top = story ? 250 : (fmt === 'post' ? 70 : 56), bottom = story ? 330 : (fmt === 'post' ? 64 : 50);
   var fonts = document.fonts && document.fonts.load ? Promise.all(['700 52px Cinzel', '400 40px "Crimson Pro"', '600 40px "Crimson Pro"'].map(function(f){ return document.fonts.load(f).catch(function(){}); })) : Promise.resolve();
@@ -18746,7 +18771,7 @@ function luxRealmSocialDraw(cv, it, fmt){
     if(cr) x.drawImage(cr, 64, y - 6, 96, 96);
     x.textBaseline = 'alphabetic'; x.textAlign = 'left';
     x.fillStyle = look.a; x.font = '400 28px "Crimson Pro", Georgia, serif';
-    x.fillText(luxRgClip(x, String(t('rg.house')), W - 178 - 64), 178, y + 30);
+    x.fillText(luxRgClip(x, String(luxIsTerra(it.key) ? t('tn.house') : t('rg.house')), W - 178 - 64), 178, y + 30); // v330
     x.fillStyle = '#f4e8d0'; x.font = '700 42px Cinzel, Georgia, serif';
     luxRgFitLine(x, luxRealmNameOf(it.key, it.name), W - 178 - 64, 42, 26, 'Cinzel, Georgia, serif', '700');
     x.fillText(luxRgClip(x, luxRealmNameOf(it.key, it.name), W - 178 - 64), 178, y + 80);
@@ -18798,24 +18823,27 @@ function luxRgWrap(x, s, maxW, maxLines){
 // ---- il Diario della community: un lavoro pubblicato in un regno
 function luxDiaryRealmCard(p, feed){
   var r = p.realm || {}, key = r.key, id = r.id;
-  if(!key || !id || LUX_REALM_KEYS.indexOf(key) < 0) return null;
+  if(!key || !id || (LUX_REALM_KEYS.indexOf(key) < 0 && !luxIsTerra(key))) return null; // v330: anche le terre nobili
+  var land = luxIsTerra(key);
   var authorId = p.author_id || p.user_id, nm = luxRealmNameOf(key, r.name), href = 'regno.html?r=' + encodeURIComponent(key) + '#' + luxRealmItemHash(r.kind, id);
   var veil = r.mature && !luxRealmMatureOk(), img = r.img ? luxRealmFile(r.img) : '';
-  var act = { opera: 'diary.realm.opera', post: 'diary.realm.post', pers: 'diary.realm.pers' }[r.kind] || 'diary.realm.post';
+  var act = (land ? { opera: 'diary.land.opera', post: 'diary.land.post', pers: 'diary.land.pers' } : { opera: 'diary.realm.opera', post: 'diary.realm.post', pers: 'diary.realm.pers' })[r.kind] ||
+    (land ? 'diary.land.post' : 'diary.realm.post'); // v330
   var text = String(r.text || ''), short = text.length > 280 ? text.slice(0, 270).replace(/\s+\S*$/, '') + '…' : text;
   var card = document.createElement('div');
   card.className = 'diary-post diary-realm';
   card.setAttribute('style', luxRealmLookStyle(key));
+  if(land) card.setAttribute('data-tn-key', key); // v330: logo, colore e nome della terra quando arriva l'elenco
   card.dataset.postId = p.id; card.dataset.postOwner = p.user_id || ''; card.dataset.postAuthor = authorId || '';
   card.innerHTML =
     '<div class="diary-post-head"><button type="button" class="diary-post-author" data-author="' + escapeHtml(authorId || '') + '">' + escapeHtml(t('notif.someone')) + '</button>' +
       '<span class="diary-post-kind" aria-hidden="true">👑</span><span class="diary-post-when">' + escapeHtml(notifTimeAgo(p.created_at)) + '</span>' +
       (isSignedIn() && isAdmin() ? '<button type="button" class="lux-del-btn diary-post-del" data-del-post="' + escapeHtml(p.id) + '">' + escapeHtml(t('common.delete')) + '</button>' : '') + '</div>' +
-    '<a class="diary-realm-line" href="regno.html?r=' + encodeURIComponent(key) + '">' + luxRealmCrestFor(key, 'diary-realm-crest') + '<span>' + escapeHtml(t(act).replace('{realm}', nm)) + '</span></a>' +
+    '<a class="diary-realm-line" href="regno.html?r=' + encodeURIComponent(key) + '">' + luxRealmCrestFor(key, 'diary-realm-crest') + '<span' + (land && !r.name ? ' data-tn-name="' + act + '"' : '') + '>' + escapeHtml(t(act).replace('{realm}', nm)) + '</span></a>' +
     (img ? '<a class="diary-realm-media' + (veil ? ' diary-veil' : '') + '" href="' + href + '" aria-label="' + escapeHtml(r.title || nm) + '"><img class="lux-fit" src="' + escapeHtml(img) + '" alt="" loading="lazy" decoding="async">' +
       (r.mature ? '<span class="mature">18+</span>' : '') + '</a>' : '') +
     '<div class="diary-realm-tx"><h3><a href="' + href + '">' + escapeHtml(r.title || '') + '</a></h3>' + (short ? '<p>' + escapeHtml(short).replace(/\n/g, '<br>') + '</p>' : '') +
-      '<a class="diary-realm-open" href="' + href + '">' + escapeHtml(t('diary.openRealm')) + ' ›</a></div>' +
+      '<a class="diary-realm-open" href="' + href + '">' + escapeHtml(t(land ? 'diary.openLand' : 'diary.openRealm')) + ' ›</a></div>' +
     '<div class="diary-post-actions">' +
       '<button type="button" class="diary-like-btn" data-like="' + escapeHtml(p.id) + '">♡ <span class="cnt">' + (p.like_count || 0) + '</span></button>' +
       '<button type="button" class="diary-comment-toggle" data-comments="' + escapeHtml(p.id) + '">💬 <span class="cnt">' + (p.comment_count || 0) + '</span></button>' +
@@ -18825,6 +18853,7 @@ function luxDiaryRealmCard(p, feed){
   card.querySelector('[data-like]').addEventListener('click', function(){ toggleDiaryLike(p.id, this); });
   card.querySelector('[data-comments]').addEventListener('click', function(){ toggleDiaryComments(p.id); });
   card.querySelector('[data-rshare]').addEventListener('click', function(){ luxRealmShareOpen(r); });
+  if(land && !LUX_TERRE.by[key]) luxTerreLoad().then(function(){ luxTerreRepaint(card.parentNode || card); }, function(){}); // v330
   var del = card.querySelector('[data-del-post]');
   if(del) del.addEventListener('click', function(){
     if(!window.confirm(t('del.confirmPost'))) return;
@@ -18843,10 +18872,12 @@ function luxProfileRealms(uid){
   box.innerHTML = '';
   luxRpc('realm_kept_by', { p_user: uid }).then(function(list){
     if(!Array.isArray(list)) return;
-    box.innerHTML = list.filter(function(r){ return r && LUX_REALM_KEYS.indexOf(r.key) >= 0; }).map(function(r){
-      return '<a class="pub-realm" href="regno.html?r=' + encodeURIComponent(r.key) + '" style="' + luxRealmLookStyle(r.key) + '">' + luxRealmCrestFor(r.key, 'pub-realm-crest') +
-        '<span>' + escapeHtml(t('profile.keeperOf').replace('{name}', luxRealmNameOf(r.key, r.name))) + '</span></a>';
+    box.innerHTML = list.filter(function(r){ return r && (LUX_REALM_KEYS.indexOf(r.key) >= 0 || luxIsTerra(r.key)); }).map(function(r){ // v330: anche le terre nobili
+      var land = luxIsTerra(r.key), tpl = land ? 'profile.landOf' : 'profile.keeperOf';
+      return '<a class="pub-realm" href="regno.html?r=' + encodeURIComponent(r.key) + '" style="' + luxRealmLookStyle(r.key, r) + '"' + (land ? ' data-tn-key="' + r.key + '"' : '') + '>' + luxRealmCrestFor(r.key, 'pub-realm-crest', r) +
+        '<span' + (land && !r.name ? ' data-tn-name="' + tpl + '"' : '') + '>' + escapeHtml(t(tpl).replace('{name}', luxRealmNameOf(r.key, r.name))) + '</span></a>';
     }).join('');
+    if(list.some(function(r){ return r && luxIsTerra(r.key) && !r.name && !LUX_TERRE.by[r.key]; })) luxTerreLoad().then(function(){ luxTerreRepaint(box); }, function(){});
   }).catch(function(){});
 }
 
@@ -20195,7 +20226,7 @@ function luxRealmFile(path){
   if(!path) return '';
   return SUPABASE_URL + '/storage/v1/object/public/' + LUX_REALM_BUCKET + '/' + String(path).split('/').map(encodeURIComponent).join('/');
 }
-function luxRealmName(d){ return (d && d.name) || t('rg.def.' + (d ? d.key : LUX_REALM.key)); }
+function luxRealmName(d){ if(luxIsTerra(d ? d.key : LUX_REALM.key)) return luxTerraName(d); return (d && d.name) || t('rg.def.' + (d ? d.key : LUX_REALM.key)); } // v330
 function luxRealmList(names){
   try { return new Intl.ListFormat(currentLang || 'it', { style: 'long', type: 'conjunction' }).format(names); } catch(e){ return names.join(', '); }
 }
@@ -20226,8 +20257,10 @@ function luxRealmInit(){
   LUX_REALM.root = sec;
   document.body.classList.add('lux-realm-page');
   var k = (/[?&]r=([a-z0-9-]{2,32})/.exec(window.location.search) || [])[1] || '';
-  LUX_REALM.key = LUX_REALM_KEYS.indexOf(k) >= 0 ? k : '';
-  var look = LUX_REALM_LOOK[LUX_REALM.key] || LUX_REALM_LOOK.naery;
+  LUX_REALM.key = (LUX_REALM_KEYS.indexOf(k) >= 0 || luxIsTerra(k)) ? k : ''; // v330: anche le terre nobili (t-…)
+  LUX_TN_ON = luxIsTerra(LUX_REALM.key);
+  var look = luxRealmLookOf(LUX_REALM.key);
+  if(LUX_TN_ON) sec.setAttribute('data-kind', 'terra');
   sec.setAttribute('data-realm', LUX_REALM.key || 'nessuno');
   sec.style.setProperty('--rg-a', look.a); sec.style.setProperty('--rg-b', look.b); sec.style.setProperty('--rg-c', look.c);
   sec.innerHTML = '<div class="rg-wrap" id="rgWrap"></div>' +
@@ -20253,6 +20286,7 @@ function luxRealmLoad(quiet){
   return Promise.all([luxRealmCall('realm_get', { p_key: LUX_REALM.key }), luxRealmSocLoad()]).then(function(rr){ // v323: anche «Mi piace» e commenti
     var d = rr[0];
     LUX_REALM.d = d;
+    try { luxRealmApplyLook(d); } catch(e){} // v330: il colore e il logo di una terra
     try { document.title = 'LUX COMICS — ' + luxRealmName(d); } catch(e){}
     luxRealmRender();
     try { luxAtRealmWant(); } catch(e){} // v326: dall'avviso di una menzione, il lavoro con i commenti aperti
@@ -20264,11 +20298,12 @@ function luxRealmLoad(quiet){
     var msg = e.code === 'notready' ? t('rg.notready') : (e.code === 'offline' ? t('rg.offline') : t('rg.loadErr'));
     luxRealmWrap().innerHTML = '<div class="rg-state" role="alert">' + luxRealmCrest() + '<p>' + luxRealmEsc(msg) + '</p>' +
       '<div class="rg-row"><button type="button" class="rg-btn rg-btn-main" data-rg="reload">' + luxRealmEsc(t('rg.retry')) + '</button>' +
-      '<a class="rg-btn" href="mappa.html#dom-' + luxRealmEsc(LUX_REALM.key) + '">' + luxRealmIc('back') + luxRealmEsc(t('rg.back')) + '</a></div></div>';
+      luxRealmBackLink() + '</div></div>'; // v330: una terra torna alle terre nobili
     return null;
   });
 }
 function luxRealmCrest(cls){
+  if(luxRealmIsTerra()) return luxTerraCrestHtml(LUX_REALM.key, LUX_REALM.d || {}, cls); // v330: il logo della terra (o lo stemma nobile)
   var look = LUX_REALM_LOOK[LUX_REALM.key] || LUX_REALM_LOOK.naery;
   return '<svg class="' + (cls || 'rg-crest') + '" viewBox="0 0 120 120" aria-hidden="true">' + LUX_REALM_CREST[look.crest] + '</svg>';
 }
@@ -20284,7 +20319,7 @@ function luxRealmRender(){
     (d.pause_note ? '<p>' + luxRealmEsc(t('rg.pausedWhy').replace('{note}', d.pause_note)) + '</p>' : '') + '<p>' + luxRealmEsc(t('rg.pausedWork')) + '</p></div></div>';
   html += luxRealmTabsHtml(d) + '<div class="rg-panel" id="rgPanel" role="tabpanel" aria-labelledby="rgTab-' + LUX_REALM.tab + '">' + luxRealmPanel(LUX_REALM.tab) + '</div>';
   if(role === 'custode') html += luxRealmLogHtml(d, t('rg.logK'));
-  html += '<p class="rg-foot"><a class="rg-link" href="mappa.html#dom-' + luxRealmEsc(d.key) + '">' + luxRealmIc('back') + luxRealmEsc(t('rg.back')) + '</a></p>';
+  html += '<p class="rg-foot">' + luxRealmBackLink('rg-link') + luxRealmFootExtra(d) + '</p>'; // v330: una terra: «Torna alle terre nobili» e «Sulla mappa»
   w.innerHTML = html;
   luxFitAll(w); // v323
 }
@@ -20296,7 +20331,7 @@ function luxRealmHero(d){
   var keepTxt = ks.length ? luxRealmEsc(t('rg.keepers')).replace('{names}', who) : luxRealmEsc(t('rg.noKeepers'));
   var cover = d.cover ? ' style="--rg-cover:url(\'' + luxRealmFile(d.cover).replace(/'/g, '%27') + '\')"' : '';
   return '<header class="rg-hero' + (d.cover ? ' rg-hero-img' : '') + '"' + cover + '><div class="rg-hero-in">' + luxRealmCrest() +
-    '<p class="rg-house">' + luxRealmEsc(t('rg.house')) + '</p>' +
+    '<p class="rg-house">' + luxRealmEsc(luxRealmIsTerra() ? t('tn.house') : t('rg.house')) + '</p>' + // v330
     '<h1 class="rg-h1">' + luxRealmEsc(luxRealmName(d)) + '</h1>' +
     (d.motto ? '<p class="rg-motto">' + luxRealmEsc(d.motto) + '</p>' : '') +
     (d.about ? '<p class="rg-about">' + luxRealmBody(d.about) + '</p>' : '') +
@@ -20398,7 +20433,7 @@ function luxRealmCharCard(c){
 function luxRealmPausedView(){
   luxRealmWrap().innerHTML = '<div class="rg-state rg-closed">' + luxRealmCrest() + '<h1 class="rg-h1">' + luxRealmEsc(luxRealmName(LUX_REALM.d)) + '</h1>' +
     '<p class="rg-big">' + luxRealmIc('lock') + luxRealmEsc(t('rg.pausedH')) + '</p><p>' + luxRealmEsc(t('rg.pausedP')) + '</p>' +
-    '<a class="rg-btn" href="mappa.html#dom-' + luxRealmEsc(LUX_REALM.key) + '">' + luxRealmIc('back') + luxRealmEsc(t('rg.back')) + '</a></div>';
+    luxRealmBackLink() + '</div>'; // v330
 }
 
 // ---------------------------------------------------------------- il registro e il controllo di chi possiede il sito
@@ -20436,7 +20471,7 @@ function luxRealmCtlHtml(d){
     '<form class="rg-inline" data-rgf="addkeeper"><label class="rg-sr" for="rgKeeperIn">' + luxRealmEsc(t('rg.ctl.username')) + '</label>' +
     '<input id="rgKeeperIn" name="u" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40" placeholder="' + luxRealmEsc(t('rg.ctl.username')) + '">' +
     '<button type="submit" class="rg-btn">' + luxRealmIc('plus') + luxRealmEsc(t('rg.ctl.addKeeper')) + '</button></form><p class="rg-err" id="rgKeeperErr" hidden></p></div></div>' +
-    luxRealmLogHtml(d, t('rg.ctl.log')) + '</section>';
+    luxRealmTerraCtl(d) + luxRealmLogHtml(d, t('rg.ctl.log')) + '</section>'; // v330: «Togli la terra» (solo se è vuota)
 }
 
 // ---------------------------------------------------------------- i passi fra le sezioni e il lettore (con l'indirizzo, così «indietro» funziona)
@@ -20623,12 +20658,12 @@ function luxRealmEditChar(id){
 }
 function luxRealmEditRealm(){
   var d = LUX_REALM.d;
-  LUX_REALM.edit = { kind: 'realm', img: {}, urls: [], old: d.cover ? [d.cover] : [] };
+  LUX_REALM.edit = { kind: 'realm', img: {}, urls: [], old: [d.cover, d.crest].filter(Boolean) }; // v330: anche il logo di una terra
   luxRealmDialog(t('rg.r.edit'), '<form class="rg-form" data-rgf="realm" novalidate>' +
-    luxRealmField('rgFRName', t('rg.f.realmName'), '<input id="rgFRName" name="name" maxlength="80" value="' + luxRealmEsc(d.name || '') + '" placeholder="' + luxRealmEsc(t('rg.def.' + d.key)) + '">') +
+    luxRealmField('rgFRName', t('rg.f.realmName'), '<input id="rgFRName" name="name" maxlength="80" value="' + luxRealmEsc(d.name || '') + '" placeholder="' + luxRealmEsc(luxRealmIsTerra() ? luxTerraName({ keepers: d.keepers }) : t('rg.def.' + d.key)) + '">') +
     luxRealmField('rgFMotto', t('rg.f.motto'), '<input id="rgFMotto" name="motto" maxlength="160" value="' + luxRealmEsc(d.motto || '') + '">') +
     luxRealmField('rgFRAbout', t('rg.f.aboutRealm'), '<textarea id="rgFRAbout" name="about" rows="4" maxlength="2000">' + luxRealmEsc(d.about || '') + '</textarea>') +
-    luxRealmImgPick('cover', t('rg.f.banner'), d.cover) + luxRealmActs('realm', null, false) + '</form>');
+    luxRealmImgPick('cover', t('rg.f.banner'), d.cover) + (luxRealmIsTerra() ? luxRealmTerraFields(d) : '') + luxRealmActs('realm', null, false) + '</form>'); // v330: logo e colore
 }
 function luxRealmShowChar(id){
   var c = luxRealmFind(LUX_REALM.d.chars, id);
@@ -20750,6 +20785,8 @@ function luxRealmSave(form, mode){
     if(kind === 'post') return luxRealmCall('realm_post_save', { p_key: K, p_id: E.id, p_title: title, p_body: f.body.value, p_image: I('image'), p_pinned: f.pinned.checked, p_publish: publish });
     if(kind === 'char') return luxRealmCall('realm_char_save', { p_key: K, p_id: E.id, p_name: title, p_epithet: f.epithet.value, p_about: f.about.value, p_image: I('image'),
       p_sort: parseInt(f.sort.value, 10) || 0, p_publish: publish });
+    if(luxRealmIsTerra()) return luxRealmCall('terra_save', { p_key: K, p_name: f.name.value, p_motto: f.motto.value, p_about: f.about.value, p_cover: I('cover'), p_crest: I('crest'),
+      p_tint: (form.querySelector('input[name=tint]:checked') || {}).value || 'oro' }); // v330: una terra, con il logo e il colore
     return luxRealmCall('realm_save', { p_key: K, p_name: f.name.value, p_motto: f.motto.value, p_about: f.about.value, p_cover: I('cover') });
   }).then(function(r){
     var keep = {};
@@ -20808,6 +20845,7 @@ function luxRealmClick(ev){
   else if(a === 'editchar') luxRealmEditChar(id);
   else if(a === 'showchar') luxRealmShowChar(id);
   else if(a === 'editrealm') luxRealmEditRealm();
+  else if(a === 'tndel') luxRealmTerraDelete(b); // v330: togliere una terra vuota
   else if(a === 'dlgclose') luxRealmDialogClose();
   else if(a === 'closereader') luxRealmCloseReader(false);
   else if(a === 'delitem') luxRealmDelete(b.getAttribute('data-kind'));
@@ -20904,8 +20942,8 @@ function luxRealmAdminRender(){
   luxRealmCall('realm_overview', {}).then(function(list){
     box.innerHTML = '<h3 class="rg-adm-h">' + luxRealmEsc(t('rg.adm.h')) + '</h3><p class="form-note">' + luxRealmEsc(t('rg.ctl.note')) + '</p>' +
       '<div class="rg-adm-grid">' + (list || []).map(function(r){
-        var look = LUX_REALM_LOOK[r.key] || LUX_REALM_LOOK.naery, ks = (r.keepers || []).filter(Boolean);
-        return '<article class="rg-adm-card" style="--rg-a:' + look.a + ';--rg-b:' + look.b + '"><h4>' + luxRealmEsc(r.name || t('rg.def.' + r.key)) + '</h4>' +
+        var look = luxRealmLookOf(r.key, r), ks = (r.keepers || []).filter(Boolean); // v330: anche le terre
+        return '<article class="rg-adm-card" style="--rg-a:' + look.a + ';--rg-b:' + look.b + '"><h4>' + luxRealmEsc(luxRealmNameOf(r.key, r.name, r)) + (luxIsTerra(r.key) ? ' <span class="rg-chip">' + luxRealmEsc(t('tn.house')) + '</span>' : '') + '</h4>' +
           '<p class="' + (r.paused ? 'rg-state-off' : 'rg-state-on') + '">' + luxRealmEsc(r.paused ? t('rg.ctl.paused').replace('{date}', luxRealmWhen(r.paused_at)) : t('rg.ctl.open')) + '</p>' +
           '<p>' + luxRealmEsc(t('rg.ctl.keepers')) + ': ' + (ks.length ? luxRealmEsc(luxRealmList(ks.map(luxRealmWho))) : '<i>' + luxRealmEsc(t('rg.ctl.noKeepers')) + '</i>') + '</p>' +
           '<p class="rg-small">' + [t('rg.adm.works').replace('{n}', r.works), t('rg.adm.drafts').replace('{n}', r.drafts), t('rg.adm.posts').replace('{n}', r.posts),
@@ -23164,6 +23202,380 @@ function luxNfFromUrl(){
 function luxNfInit(){
   luxNfTuRow();
   luxNfFromUrl();
+}
+
+/* ============ v330 · LE TERRE NOBILI ============
+   Le terre nobili sono regni piccoli, uno per persona, che chi possiede il sito assegna dal nome utente (terre.html, «Assegna una
+   terra»). Stanno sull'isola delle Terre Nobili della mappa (quella che era la «terra inesplorata» a est: 12 posti, uno per terra,
+   con lo stemma o il logo di chi la custodisce) e nella pagina «Terre nobili», sotto Schedario nel menu.
+   Ogni terra si apre con la pagina dei regni (regno.html?r=t-…): la stessa biblioteca, bacheca, schedario e galleria, gli stessi
+   permessi (realm_*), la stessa Bacheca della community; in più chi la custodisce sceglie il logo (o una sua foto) e il colore.
+   Nella pagina di una terra i testi dei regni dicono «terra» (tnr.* al posto di rg.*: vedi t()).
+   Database: terre_v330.sql (terra_list, terra_create, terra_save, terra_delete). */
+var LUX_TN_ON = false; // (true nella pagina di una terra: t() usa i testi tnr.*)
+var LUX_TERRA_TINT_KEYS = ['oro', 'rubino', 'smeraldo', 'zaffiro', 'ametista', 'argento', 'rame', 'notte'];
+var LUX_TERRA_TINTS = {
+  oro: { a: '#e3c273', b: '#231a0b', c: '#8a6a2a' }, rubino: { a: '#ec8d95', b: '#2a0b11', c: '#8e1f2e' },
+  smeraldo: { a: '#82d4a9', b: '#0b2418', c: '#1f6e4a' }, zaffiro: { a: '#93b8f2', b: '#0b1630', c: '#2b5199' },
+  ametista: { a: '#cba3ee', b: '#1e1030', c: '#6a3b9b' }, argento: { a: '#d8dde4', b: '#16191e', c: '#6b7480' },
+  rame: { a: '#eaa97c', b: '#26140a', c: '#9a5228' }, notte: { a: '#a3b3da', b: '#0a0d18', c: '#3b4772' }
+};
+// lo stemma di una terra senza logo: lo scudo con una corona di nobiltà e una stella (un disegno nostro, a linee come gli altri)
+LUX_REALM_CREST.nobile = '<path d="M60 112c-28-10-44-30-44-58V22l44-12 44 12v32c0 28-16 48-44 58z"/>' +
+  '<path d="M38 60l3-20 10 9 9-15 9 15 10-9 3 20z"/><path d="M38 66h44"/><circle cx="41" cy="37" r="2.6"/><circle cx="60" cy="31" r="2.6"/><circle cx="79" cy="37" r="2.6"/>' +
+  '<path d="M60 76l3.2 6.6 7.3 1-5.3 5.1 1.3 7.2L60 92.5l-6.5 3.4 1.3-7.2-5.3-5.1 7.3-1z"/>';
+var LUX_TN_ICON = '<path d="M5 20.5V11h3v2h2.5v-2h3v2H16v-2h3v9.5z"/><path d="M12 11V3.5l5 2-5 2"/><path d="M10.5 20.5v-3a1.5 1.5 0 0 1 3 0v3"/>';
+var LUX_TERRE = { list: null, by: {}, at: 0, p: null, err: '' };
+
+function luxIsTerra(k){ return /^t-[a-z0-9]{2,30}$/.test(String(k || '')); }
+// l'elenco delle terre (chiunque lo può leggere): una volta al minuto al massimo
+function luxTerreLoad(force){
+  if(!force && LUX_TERRE.p) return LUX_TERRE.p;
+  if(!force && LUX_TERRE.list && Date.now() - LUX_TERRE.at < 60000) return Promise.resolve(LUX_TERRE.list);
+  var pre = (typeof isSignedIn === 'function' && isSignedIn() && typeof refreshSessionIfNeeded === 'function') ? refreshSessionIfNeeded() : Promise.resolve();
+  LUX_TERRE.p = pre.then(function(){ return luxRpc('terra_list', {}); }).then(function(list){
+    LUX_TERRE.p = null; LUX_TERRE.err = '';
+    LUX_TERRE.list = Array.isArray(list) ? list.filter(function(x){ return x && luxIsTerra(x.key); }) : [];
+    LUX_TERRE.by = {}; LUX_TERRE.at = Date.now();
+    LUX_TERRE.list.forEach(function(x){ LUX_TERRE.by[x.key] = x; });
+    return LUX_TERRE.list;
+  }, function(e){
+    LUX_TERRE.p = null;
+    LUX_TERRE.err = (e && (e.status === 404 || (e.body && e.body.code === 'PGRST202'))) ? 'notready' : (!e || !e.status ? 'offline' : 'generic');
+    if(!LUX_TERRE.list) LUX_TERRE.list = null;
+    throw e;
+  });
+  return LUX_TERRE.p;
+}
+function luxTerraInfo(key){ return LUX_TERRE.by[key] || null; }
+function luxTerraKeepers(info){ return ((info && info.keepers) || []).filter(Boolean); }
+function luxTerraHolder(info){ var k = luxTerraKeepers(info)[0]; return k ? (k.name || k.username || '') : ''; }
+function luxTerraName(info){
+  if(info && info.name) return info.name;
+  var h = luxTerraHolder(info);
+  return h ? t('tn.defName').replace('{name}', h) : t('tn.aLand');
+}
+// i colori e lo stemma di un regno o di una terra
+function luxRealmLookOf(key, info){
+  if(LUX_REALM_LOOK[key]) return LUX_REALM_LOOK[key];
+  if(!luxIsTerra(key)) return LUX_REALM_LOOK.naery;
+  var tint = (info && info.tint) || (LUX_TERRE.by[key] && LUX_TERRE.by[key].tint) || 'oro', c = LUX_TERRA_TINTS[tint] || LUX_TERRA_TINTS.oro;
+  return { a: c.a, b: c.b, c: c.c, crest: 'nobile' };
+}
+function luxTerraCrestHtml(key, info, cls){
+  var crest = info ? info.crest : (LUX_TERRE.by[key] && LUX_TERRE.by[key].crest);
+  if(crest) return '<span class="' + (cls || 'rg-crest') + ' rg-crest-img" aria-hidden="true"><img src="' + escapeHtml(luxRealmFile(crest)) + '" alt="" loading="lazy" decoding="async"></span>';
+  return '<svg class="' + (cls || 'rg-crest') + '" viewBox="0 0 120 120" aria-hidden="true">' + LUX_REALM_CREST.nobile + '</svg>';
+}
+function luxTerraLookCss(key, info){ var l = luxRealmLookOf(key, info); return '--rg-a:' + l.a + ';--rg-b:' + l.b + ';--rg-c:' + l.c; }
+// i numeri di una terra (fumetti, avvisi, personaggi) con le icone dei regni
+function luxTerraCounts(info){
+  return [['works', 'biblioteca', 'tn.n.works'], ['posts', 'bacheca', 'tn.n.posts'], ['chars', 'galleria', 'tn.n.chars']].map(function(x){
+    var n = +(info && info[x[0]]) || 0, lab = t(x[2]).replace('{n}', n);
+    return '<span class="tn-n" title="' + escapeHtml(lab) + '"><span class="rg-sr">' + escapeHtml(lab) + '</span><span aria-hidden="true">' + luxRealmIc(x[1], 'tn-n-ic') + n + '</span></span>';
+  }).join('');
+}
+// arrivato l'elenco: le schede del Diario e i distintivi del profilo prendono logo, colore e nome giusti
+function luxTerreRepaint(root){
+  (root || document).querySelectorAll('[data-tn-key]').forEach(function(el){
+    var key = el.getAttribute('data-tn-key'), info = LUX_TERRE.by[key];
+    if(!info) return;
+    el.setAttribute('style', luxTerraLookCss(key, info));
+    var cr = el.querySelector('[data-tn-crest], .diary-realm-crest, .pub-realm-crest');
+    if(cr){
+      var cls = cr.getAttribute('data-tn-crest') || (cr.classList.contains('diary-realm-crest') ? 'diary-realm-crest' : 'pub-realm-crest'), tmp = document.createElement('span');
+      tmp.innerHTML = luxTerraCrestHtml(key, info, cls); var n = tmp.firstChild; n.setAttribute('data-tn-crest', cls); cr.parentNode.replaceChild(n, cr);
+    }
+    var nm = el.querySelector('[data-tn-name]');
+    if(nm){ var tpl = nm.getAttribute('data-tn-name'); nm.textContent = tpl ? t(tpl).replace('{realm}', luxTerraName(info)).replace('{name}', luxTerraName(info)) : luxTerraName(info); }
+  });
+}
+
+// ---------------------------------------------------------------- la pagina di una terra (regno.html?r=t-…)
+function luxRealmIsTerra(){ return luxIsTerra(LUX_REALM.key); }
+function luxRealmApplyLook(d){
+  var sec = LUX_REALM.root; if(!sec) return;
+  var look = luxRealmLookOf(LUX_REALM.key, d);
+  sec.style.setProperty('--rg-a', look.a); sec.style.setProperty('--rg-b', look.b); sec.style.setProperty('--rg-c', look.c);
+  sec.setAttribute('data-kind', luxRealmIsTerra() ? 'terra' : 'regno');
+  if(luxRealmIsTerra() && d){ var old = LUX_TERRE.by[d.key] || {}; LUX_TERRE.by[d.key] = Object.assign({}, old, { key: d.key, name: d.name, motto: d.motto, crest: d.crest, cover: d.cover, tint: d.tint, keepers: d.keepers }); }
+}
+function luxRealmBackHref(key){ return luxIsTerra(key || LUX_REALM.key) ? 'terre.html' : 'mappa.html#dom-' + (key || LUX_REALM.key); }
+function luxRealmBackText(){ return luxRealmIsTerra() ? t('tn.back') : t('rg.back'); }
+function luxRealmBackLink(cls){
+  return '<a class="' + (cls || 'rg-btn') + '" href="' + luxRealmEsc(luxRealmBackHref()) + '">' + luxRealmIc('back') + luxRealmEsc(luxRealmBackText()) + '</a>';
+}
+// nel piede della pagina di una terra: anche «Sulla mappa»
+function luxRealmFootExtra(d){
+  if(!luxRealmIsTerra()) return '';
+  return ' <a class="rg-link" href="mappa.html#tn-' + luxRealmEsc(d.key) + '"><svg class="rg-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.6l5.5-2.1 6 2.1 5.5-2.1v12.8l-5.5 2.1-6-2.1-5.5 2.1zM9 4.5v12.8M15 6.6v12.8"/></svg>' +
+    luxRealmEsc(t('tn.onMap')) + '</a>';
+}
+// la finestra «Modifica la terra»: in più il logo (o una foto) e il colore
+function luxRealmTerraFields(d){
+  var cur = LUX_TERRA_TINT_KEYS.indexOf(d.tint) >= 0 ? d.tint : 'oro';
+  return luxRealmImgPick('crest', t('tn.f.crest'), d.crest) + '<p class="rg-small tn-help">' + luxRealmEsc(t('tn.f.crestHelp')) + '</p>' +
+    '<fieldset class="rg-field tn-tints"><legend>' + luxRealmEsc(t('tn.f.tint')) + '</legend><div class="tn-tint-row">' +
+    LUX_TERRA_TINT_KEYS.map(function(k){
+      var c = LUX_TERRA_TINTS[k];
+      return '<label class="tn-tint" style="--tn-a:' + c.a + ';--tn-b:' + c.b + '"><input type="radio" name="tint" value="' + k + '"' + (k === cur ? ' checked' : '') + '>' +
+        '<span class="tn-tint-dot" aria-hidden="true"></span><span class="tn-tint-name">' + luxRealmEsc(t('tn.tint.' + k)) + '</span></label>';
+    }).join('') + '</div></fieldset>';
+}
+// il controllo di chi possiede il sito, per una terra: «Togli la terra» (solo se è vuota, anche di bozze)
+function luxRealmTerraCtl(d){
+  if(!luxRealmIsTerra()) return '';
+  var empty = !(d.works || []).length && !(d.posts || []).length && !(d.chars || []).length;
+  return '<div class="tn-ctl-del"><h3>' + luxRealmEsc(t('tn.ctl.delH')) + '</h3><p class="rg-small">' + luxRealmEsc(t(empty ? 'tn.ctl.delP' : 'tn.ctl.delNo')) + '</p>' +
+    (empty ? '<button type="button" class="rg-btn rg-btn-s rg-btn-del" data-rg="tndel">' + luxRealmEsc(t('tn.ctl.del')) + '</button>' : '') + '</div>';
+}
+function luxRealmTerraDelete(btn){
+  if(LUX_REALM.busy) return;
+  if(!LUX_REALM.delArm || Date.now() - LUX_REALM.delArm > 5000){ // (un tocco per armare, come per i lavori)
+    LUX_REALM.delArm = Date.now();
+    if(btn){ btn.textContent = t('tn.ctl.delSure'); btn.classList.add('rg-armed'); }
+    setTimeout(function(){ if(btn && document.body.contains(btn) && Date.now() - LUX_REALM.delArm >= 5000){ btn.textContent = t('tn.ctl.del'); btn.classList.remove('rg-armed'); } }, 5200);
+    return;
+  }
+  LUX_REALM.delArm = 0; LUX_REALM.busy = true;
+  if(btn) btn.disabled = true;
+  luxRealmCall('terra_delete', { p_key: LUX_REALM.key }).then(function(){
+    LUX_REALM.busy = false; LUX_TERRE.at = 0;
+    luxToast(t('tn.deleted'));
+    setTimeout(function(){ window.location.href = 'terre.html'; }, 700);
+  }, function(e){ LUX_REALM.busy = false; if(btn) btn.disabled = false; luxToast(luxRealmErr(e.code)); });
+}
+
+// ---------------------------------------------------------------- la mappa: l'isola delle Terre Nobili (era la terra inesplorata «plotA»)
+// gli stemmi delle terre (al massimo 12, in ordine di arrivo) in cerchio intorno alla corona, sempre distribuiti in modo regolare
+// (2 terre: una a destra e una a sinistra; 3: un triangolo; 4: un quadrato…); il cartiglio sotto l'isola
+var LUX_MAP_NOBLE = { isle: 'plotA', center: [1536, 714], rx: 46, ry: 47, banner: [1540, 804] };
+var LUX_MAP_NOBLE_EM = '<path class="em-gold" d="M-7 4l1.4-8 4 3.4 1.6-5.4 1.6 5.4 4-3.4 1.4 8z"/><circle class="em-gold" cx="-5.4" cy="-5.6" r="1.1"/><circle class="em-gold" cx="0" cy="-7.4" r="1.1"/><circle class="em-gold" cx="5.4" cy="-5.6" r="1.1"/><path class="em-line" d="M-7 6.5h14"/>';
+var LUX_MAP_SHIELD = 'M-8 -10h16v8c0 6.4-4 10.4-8 12.6c-4-2.2-8-6.2-8-12.6z';
+function luxMapNobleIsAdmin(){ try { return typeof isAdmin === 'function' && isAdmin(); } catch(e){ return false; } }
+function luxMapNobleList(){ return (LUX_TERRE.list || []).slice(); }
+// dove sta ogni stemma: le terre con un posto (1-12), in ordine; per chi possiede il sito anche un posto libero («+»)
+function luxMapNobleLayout(admin){
+  var items = luxMapNobleList().filter(function(x){ return x.slot >= 1 && x.slot <= 12; }).sort(function(a, b){ return a.slot - b.slot; }).slice(0, 12);
+  if(admin && items.length < 12) items.push(null);
+  var n = items.length, N = LUX_MAP_NOBLE, a0 = -Math.PI / 2 - (n % 2 ? 0 : Math.PI / n); // (in senso orario dall'alto, o da in alto a sinistra: la prima terra si legge per prima)
+  return items.map(function(x, i){
+    var a = a0 + i * 2 * Math.PI / n;
+    return { x: x, p: [+(N.center[0] + N.rx * Math.cos(a)).toFixed(1), +(N.center[1] + N.ry * Math.sin(a)).toFixed(1)] };
+  });
+}
+function luxMapNobleDraw(bwrap){
+  var top2 = document.getElementById('lmTop2');
+  if(!top2 || !bwrap) return;
+  var defs = top2.querySelector('defs');
+  if(defs && !document.getElementById('lmTnClip')){
+    var cp = luxMapEl('clipPath', { id: 'lmTnClip', clipPathUnits: 'userSpaceOnUse' }, defs);
+    luxMapEl('path', { d: 'M-6.6 -8.6h13.2v6.6c0 5.4-3.3 8.6-6.6 10.5c-3.3-1.9-6.6-5.1-6.6-10.5z' }, cp);
+  }
+  var list = luxMapNobleList(), admin = luxMapNobleIsAdmin();
+  var layer = luxMapEl('g', { 'class': 'lm-tn-layer' }, bwrap);
+  // al centro: la corona delle Terre Nobili su una piccola piazza (si apre la scheda dell'isola)
+  var ca = luxMapEl('a', { 'class': 'lm-tn-crown', 'data-region': 'plotA', role: 'button', tabindex: '0', 'aria-label': t('map.tn.title') }, layer);
+  var cg0 = luxMapEl('g', { transform: 'translate(' + LUX_MAP_NOBLE.center[0] + ' ' + LUX_MAP_NOBLE.center[1] + ')' }, ca);
+  var cg = luxMapEl('g', { 'class': 'lm-bscale', 'data-k': '.9', transform: 'scale(' + ((LUXMAP.ls || 1) * .9).toFixed(3) + ')' }, cg0);
+  luxMapEl('ellipse', { 'class': 'lm-tn-plaza', cx: 0, cy: 7, rx: 15, ry: 5.2 }, cg);
+  luxMapEl('ellipse', { 'class': 'lm-tn-plaza2', cx: 0, cy: 7, rx: 10.5, ry: 3.4 }, cg);
+  var cr = luxMapEl('g', { 'class': 'lm-tn-crown-em', transform: 'translate(0 -1) scale(1.25)' }, cg);
+  cr.innerHTML = '<path d="M-7 4l1.4-8 4 3.4 1.6-5.4 1.6 5.4 4-3.4 1.4 8z"/><circle cx="-5.4" cy="-5.6" r="1.1"/><circle cx="0" cy="-7.4" r="1.1"/><circle cx="5.4" cy="-5.6" r="1.1"/><path d="M-7 6.2h14"/>';
+  // gli stemmi in cerchio (prima del cartiglio, così il cartiglio resta sopra)
+  luxMapNobleLayout(admin).forEach(function(it){
+    var x = it.x, p = it.p;
+    var a = luxMapEl('a', { 'class': 'lm-tn' + (x ? '' : ' lm-tn-free') + (x && x.paused ? ' lm-tn-paused' : ''), 'data-region': x ? 'tn:' + x.key : 'tnfree:0', role: 'button', tabindex: '0' }, layer);
+    var g0 = luxMapEl('g', { transform: 'translate(' + p[0] + ' ' + p[1] + ')' }, a);
+    var g = luxMapEl('g', { 'class': 'lm-bscale', 'data-k': '.95', transform: 'scale(' + ((LUXMAP.ls || 1) * .95).toFixed(3) + ')' }, g0);
+    luxMapEl('ellipse', { 'class': 'lm-tn-base', cx: 0, cy: 15, rx: 5.5, ry: 1.6 }, g);
+    luxMapEl('path', { 'class': 'lm-tn-pole', d: 'M0 9v6' }, g);
+    if(x){
+      var look = luxRealmLookOf(x.key, x);
+      var sh = luxMapEl('path', { 'class': 'lm-tn-sh', d: LUX_MAP_SHIELD }, g);
+      sh.style.fill = look.b; sh.style.stroke = look.a;
+      if(x.crest){
+        luxMapEl('image', { href: luxRealmFile(x.crest), x: -6.6, y: -8.6, width: 13.2, height: 17.2, preserveAspectRatio: 'xMidYMid slice', 'clip-path': 'url(#lmTnClip)' }, g);
+        var rim = luxMapEl('path', { 'class': 'lm-tn-rim', d: LUX_MAP_SHIELD }, g); rim.style.stroke = look.a;
+      } else {
+        var em = luxMapEl('g', { 'class': 'lm-tn-em', transform: 'translate(0 -.5) scale(.62)' }, g);
+        em.innerHTML = '<path d="M-7 4l1.4-8 4 3.4 1.6-5.4 1.6 5.4 4-3.4 1.4 8z"/><path d="M-7 6.5h14"/>';
+        em.style.stroke = look.a; em.style.fill = 'none';
+      }
+      var who = luxTerraHolder(x);
+      a.setAttribute('aria-label', luxTerraName(x) + (who ? ' — ' + t('tn.keptBy').replace('{names}', who) : ''));
+    } else {
+      luxMapEl('path', { 'class': 'lm-tn-sh lm-tn-sh-free', d: LUX_MAP_SHIELD }, g);
+      luxMapEl('path', { 'class': 'lm-tn-plus', d: 'M0 -5.5v9M-4.5 -1h9' }, g);
+      a.setAttribute('aria-label', t('map.tn.assign'));
+    }
+  });
+  // il cartiglio delle Terre Nobili
+  var n = list.length, b = LUX_MAP_NOBLE.banner, name = t('map.tn.title');
+  var sub = n === 0 ? t('map.tn.count0') : (n === 1 ? t('map.tn.count1') : t('map.tn.countN').replace('{n}', n));
+  var ba = luxMapEl('a', { 'class': 'lm-banner lm-banner-tn', 'data-region': 'plotA', role: 'button', tabindex: '0' }, bwrap);
+  var bg0 = luxMapEl('g', { transform: 'translate(' + b[0] + ' ' + b[1] + ')' }, ba);
+  var bg = luxMapEl('g', { 'class': 'lm-bscale', transform: 'scale(' + (LUXMAP.ls || 1).toFixed(3) + ')' }, bg0);
+  var tx = luxMapEl('text', { 'class': 'lm-bname', x: 7, y: 5, 'text-anchor': 'middle' }, bg); tx.textContent = name;
+  var w = luxMapTextW(tx, name, 14.5), half = Math.max(46, w / 2 + 16);
+  bg.insertBefore(luxMapEl('path', { 'class': 'lm-ban-tail', d: luxMapRibbonTails(half) }), tx);
+  bg.insertBefore(luxMapEl('path', { 'class': 'lm-ban', d: luxMapRibbon(half) }), tx);
+  var seal = luxMapEl('g', { 'class': 'lm-seal', transform: 'translate(' + (-half + 4) + ' 0)' }, bg);
+  luxMapEl('circle', { r: 11, 'class': 'lm-seal-c' }, seal);
+  var eg = luxMapEl('g', { 'class': 'lm-emblem', transform: 'scale(.95)' }, seal); eg.innerHTML = LUX_MAP_NOBLE_EM;
+  var st = luxMapEl('text', { 'class': 'lm-bsub', x: 7, y: 25, 'text-anchor': 'middle' }, bg); st.textContent = sub;
+  ba.setAttribute('aria-label', name + ' — ' + sub);
+}
+function luxMapNobleCrest(x){
+  var look = luxRealmLookOf(x.key, x);
+  return '<span class="lm-tn-mini" style="--rg-a:' + look.a + ';--rg-b:' + look.b + '">' + luxTerraCrestHtml(x.key, x, 'lm-tn-mini-c') + '</span>';
+}
+function luxMapNoble(from){
+  var list = luxMapNobleList(), admin = luxMapNobleIsAdmin();
+  var items = list.slice(0, 6).map(function(x){
+    return '<li><button type="button" class="lm-tn-item" data-act="go" data-href="regno.html?r=' + luxMapEsc(x.key) + '">' + luxMapNobleCrest(x) +
+      '<span><b>' + luxMapEsc(luxTerraName(x)) + '</b><small>' + luxMapEsc(luxTerraHolder(x) ? t('tn.keptBy').replace('{names}', luxTerraHolder(x)) : '') + '</small></span></button></li>';
+  }).join('');
+  luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(t('map.tn.title')) + '</h3><p>' + luxMapEsc(t('map.tn.note')) + '</p>' +
+    (LUX_TERRE.list === null && !LUX_TERRE.err ? '<p class="lm-tn-wait">' + luxMapEsc(t('tn.loading')) + '</p>' : '') +
+    (items ? '<ul class="lm-tn-list">' + items + '</ul>' : (LUX_TERRE.list ? '<p class="lm-tn-wait">' + luxMapEsc(t('tn.empty')) + '</p>' : '')) +
+    '<div class="lm-card-acts"><button type="button" class="lm-card-btn lm-card-main" data-act="go" data-href="terre.html">' + luxMapEsc(t('map.tn.all')) + '</button>' +
+    (admin ? '<button type="button" class="lm-card-btn" data-act="go" data-href="terre.html#assegna">' + luxMapEsc(t('map.tn.assign')) + '</button>' : '') + '</div>');
+}
+function luxMapTerra(key, from){
+  var x = luxTerraInfo(key);
+  if(!x){ luxMapNoble(from); return; }
+  var who = luxTerraHolder(x);
+  luxMapCard(from, '<div class="lm-tn-head">' + luxMapNobleCrest(x) + '<div><h3 id="lmCardH">' + luxMapEsc(luxTerraName(x)) + '</h3>' +
+    (who ? '<p class="lm-card-who">' + luxMapEsc(t('tn.keptBy').replace('{names}', who)) + '</p>' : '') + '</div></div>' +
+    (x.motto ? '<p class="lm-tn-motto">' + luxMapEsc(x.motto) + '</p>' : '') +
+    (x.paused ? '<p class="lm-tn-wait">' + luxMapEsc(t('tn.paused')) + '</p>' : '') +
+    '<p class="lm-tn-counts">' + luxTerraCounts(x) + '</p>' +
+    '<div class="lm-card-acts"><button type="button" class="lm-card-btn" data-act="go" data-href="terre.html">' + luxMapEsc(t('map.tn.all')) + '</button>' +
+    '<button type="button" class="lm-card-btn lm-card-main" data-act="go" data-href="regno.html?r=' + luxMapEsc(key) + '">' + luxMapEsc(t('tn.enter')) + '</button></div>');
+}
+function luxMapTerraFree(from){
+  luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(t('map.tn.free')) + '</h3><p>' + luxMapEsc(t('map.tn.freeP')) + '</p>' +
+    '<div class="lm-card-acts"><button type="button" class="lm-card-btn lm-card-main" data-act="go" data-href="terre.html#assegna">' + luxMapEsc(t('map.tn.assign')) + '</button></div>');
+}
+// il suggerimento sotto il mouse, per gli stemmi e il cartiglio
+function luxMapNobleTip(rk){
+  if(rk === 'plotA') return '<b>' + luxMapEsc(t('map.tn.title')) + '</b><span>' + luxMapEsc(t('map.tn.tip')) + '</span>';
+  if(rk.indexOf('tnfree:') === 0) return '<b>' + luxMapEsc(t('map.tn.assign')) + '</b><span>' + luxMapEsc(t('map.tn.freeP')) + '</span>';
+  var x = luxTerraInfo(rk.slice(3)); if(!x) return '';
+  var who = luxTerraHolder(x);
+  return '<b>' + luxMapEsc(luxTerraName(x)) + '</b><span>' + luxMapEsc(who ? t('tn.keptBy').replace('{names}', who) : t('map.tn.title')) + '</span>';
+}
+// nell'elenco dei luoghi: le terre nobili
+function luxMapNobleListHtml(){
+  var list = luxMapNobleList();
+  return '<h3>' + luxMapEsc(t('map.tn.title')) + '</h3><ul>' +
+    list.map(function(x){ return '<li><a href="regno.html?r=' + luxMapEsc(x.key) + '"><b>' + luxMapEsc(luxTerraName(x)) + '</b><span>' + luxMapEsc(luxTerraHolder(x) ? t('tn.keptBy').replace('{names}', luxTerraHolder(x)) : t('tn.aLand')) + '</span></a></li>'; }).join('') +
+    '<li><a href="terre.html"><b>' + luxMapEsc(t('map.tn.all')) + '</b><span>' + luxMapEsc(t('map.tn.tip')) + '</span></a></li></ul>';
+}
+function luxMapNoblePoint(k){
+  if(k === 'terre-nobili') return [LUX_MAP_NOBLE.center[0] + 2, LUX_MAP_NOBLE.center[1] + 30]; // (l'isola e il suo cartiglio)
+  var m = /^tn-(t-[a-z0-9]{2,30})$/.exec(k);
+  if(!m) return null;
+  var hit = luxMapNobleLayout(luxMapNobleIsAdmin()).filter(function(it){ return it.x && it.x.key === m[1]; })[0];
+  return hit ? hit.p : LUX_MAP_NOBLE.center;
+}
+function luxMapNobleInit(){
+  try { if(LUX_MAP_DATA.models && LUX_MAP_DATA.models.m) delete LUX_MAP_DATA.models.m['c:plotA']; } catch(e){} // (via l'accampamento della terra inesplorata)
+  luxTerreLoad().then(function(){ if(LUXMAP.ready) luxMapRefresh(); if(/^#tn-/.test(window.location.hash || '') && LUXMAP.ready) luxMapHashFocus(); }, function(){ if(LUXMAP.ready) luxMapRefresh(); });
+}
+
+// ---------------------------------------------------------------- la pagina «Terre nobili» (terre.html)
+var LUX_TN = { root: null, busy: false };
+function luxTerreInit(){
+  var sec = document.getElementById('terreSection');
+  if(!sec || LUX_TN.root) return;
+  LUX_TN.root = sec;
+  document.body.classList.add('lux-terre-page');
+  sec.addEventListener('submit', luxTerreSubmit);
+  sec.addEventListener('click', function(e){ var b = e.target.closest ? e.target.closest('[data-tn]') : null; if(b && b.getAttribute('data-tn') === 'reload') luxTerreShow(true); });
+  luxTerreShow(false);
+}
+function luxTerreAdmin(){ try { return typeof isAdmin === 'function' && isAdmin(); } catch(e){ return false; } }
+function luxTerreHero(){
+  return '<header class="tn-hero"><svg class="tn-hero-crest" viewBox="0 0 120 120" aria-hidden="true">' + LUX_REALM_CREST.nobile + '</svg>' +
+    '<p class="tn-eyebrow">' + escapeHtml(t('tn.eyebrow')) + '</p><h1 class="tn-h1">' + escapeHtml(t('tn.title')) + '</h1>' +
+    '<p class="tn-intro">' + escapeHtml(t('tn.intro')) + '</p>' +
+    '<div class="tn-row"><a class="tn-btn tn-btn-main" href="mappa.html#terre-nobili"><svg class="tn-btn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.6l5.5-2.1 6 2.1 5.5-2.1v12.8l-5.5 2.1-6-2.1-5.5 2.1zM9 4.5v12.8M15 6.6v12.8"/></svg>' +
+    escapeHtml(t('tn.seeMap')) + '</a></div></header>';
+}
+function luxTerreAssignHtml(){
+  if(!luxTerreAdmin()) return '';
+  return '<section class="tn-assign" id="assegna" aria-labelledby="tnAssignH"><h2 id="tnAssignH">' + escapeHtml(t('tn.assignH')) + '</h2>' +
+    '<p class="tn-small">' + escapeHtml(t('tn.assignP')) + '</p>' +
+    '<form class="tn-form" data-tnf="assign" novalidate><div class="tn-fields">' +
+    '<div class="tn-field"><label for="tnUser">' + escapeHtml(t('tn.f.user')) + '</label><input id="tnUser" name="u" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="40" placeholder="@"></div>' +
+    '<div class="tn-field"><label for="tnName">' + escapeHtml(t('tn.f.name')) + '</label><input id="tnName" name="n" maxlength="80"></div></div>' +
+    '<div class="tn-row"><button type="submit" class="tn-btn tn-btn-main">' + escapeHtml(t('tn.assignGo')) + '</button></div>' +
+    '<p class="tn-err" id="tnAssignErr" role="alert" hidden></p><p class="tn-ok" id="tnAssignOk" role="status" hidden></p></form></section>';
+}
+function luxTerreCard(x){
+  var who = luxTerraKeepers(x).map(function(k){ return k.name || k.username || ''; }).filter(Boolean);
+  var cover = x.cover ? ' style="background-image:url(\'' + luxRealmFile(x.cover).replace(/'/g, '%27') + '\')"' : '';
+  return '<article class="tn-card' + (x.paused ? ' tn-card-paused' : '') + '" style="' + luxTerraLookCss(x.key, x) + '">' +
+    '<a class="tn-card-link" href="regno.html?r=' + encodeURIComponent(x.key) + '">' +
+    '<span class="tn-card-cover' + (x.cover ? ' tn-has-cover' : '') + '"' + cover + '></span>' + luxTerraCrestHtml(x.key, x, 'tn-card-crest') +
+    '<span class="tn-card-tx"><span class="tn-card-name">' + escapeHtml(luxTerraName(x)) + '</span>' +
+    (who.length ? '<span class="tn-card-who">' + escapeHtml(t('tn.keptBy').replace('{names}', luxRealmList(who))) + '</span>' : '') +
+    (x.motto ? '<span class="tn-card-motto">' + escapeHtml(x.motto) + '</span>' : '') +
+    '<span class="tn-card-n">' + luxTerraCounts(x) + '</span></span></a>' +
+    '<div class="tn-card-foot">' + (x.role === 'custode' ? '<span class="tn-badge">' + escapeHtml(t('tn.mine')) + '</span>' : '') +
+    (x.paused ? '<span class="tn-badge tn-badge-off">' + escapeHtml(t('tn.paused')) + '</span>' : '') +
+    '<a class="tn-card-map" href="mappa.html#tn-' + encodeURIComponent(x.key) + '">' + escapeHtml(t('tn.onMap')) + '</a></div></article>';
+}
+function luxTerreShow(force){
+  var sec = LUX_TN.root;
+  var keep = sec.querySelector('#tnUser'), u = keep ? keep.value : '', n = sec.querySelector('#tnName'), nv = n ? n.value : '';
+  if(!sec.querySelector('.tn-wrap')) sec.innerHTML = '<div class="tn-wrap">' + luxTerreHero() + luxTerreAssignHtml() + '<section class="tn-list" aria-labelledby="tnListH"><h2 id="tnListH" class="rg-sr">' + escapeHtml(t('tn.title')) + '</h2><div id="tnBody"><p class="tn-wait" role="status">' + escapeHtml(t('tn.loading')) + '</p></div></section></div>';
+  try { document.title = 'LUX COMICS — ' + t('tn.title'); } catch(e){}
+  var body = sec.querySelector('#tnBody');
+  return luxTerreLoad(force).then(function(list){
+    body.innerHTML = list.length ? '<div class="tn-grid">' + list.map(luxTerreCard).join('') + '</div>' :
+      '<div class="tn-empty"><svg class="tn-empty-crest" viewBox="0 0 120 120" aria-hidden="true">' + LUX_REALM_CREST.nobile + '</svg><p>' + escapeHtml(t('tn.empty')) + '</p>' +
+      (luxTerreAdmin() ? '<p class="tn-small">' + escapeHtml(t('tn.emptyAdmin')) + '</p>' : '') + '</div>';
+    var ui = sec.querySelector('#tnUser'); if(ui && u) ui.value = u;
+    var ni = sec.querySelector('#tnName'); if(ni && nv) ni.value = nv;
+    if(/^#assegna$/.test(window.location.hash || '') && !LUX_TN.jumped){ LUX_TN.jumped = true; var as = sec.querySelector('#assegna'); if(as) try { as.scrollIntoView({ block: 'start' }); sec.querySelector('#tnUser').focus({ preventScroll: true }); } catch(e){} }
+    return list;
+  }, function(){
+    var code = LUX_TERRE.err;
+    body.innerHTML = '<div class="tn-empty" role="alert"><p>' + escapeHtml(t(code === 'notready' ? 'tn.notready' : (code === 'offline' ? 'rg.offline' : 'tn.loadErr'))) + '</p>' +
+      '<div class="tn-row"><button type="button" class="tn-btn" data-tn="reload">' + escapeHtml(t('rg.retry')) + '</button></div></div>';
+  });
+}
+function luxTerreRelang(){
+  if(!LUX_TN.root) return;
+  var w = LUX_TN.root.querySelector('.tn-wrap'); if(w) w.parentNode.removeChild(w);
+  luxTerreShow(false);
+}
+function luxTerreSubmit(ev){
+  var f = ev.target;
+  if(!f || f.getAttribute('data-tnf') !== 'assign') return;
+  ev.preventDefault();
+  if(LUX_TN.busy) return;
+  var err = document.getElementById('tnAssignErr'), okp = document.getElementById('tnAssignOk'), btn = f.querySelector('button[type=submit]');
+  err.hidden = true; okp.hidden = true;
+  var u = String(f.elements.u.value || '').trim().replace(/^@/, ''), nm = String(f.elements.n.value || '').trim();
+  if(!u){ err.textContent = t('rg.e.utente'); err.hidden = false; f.elements.u.focus(); return; }
+  LUX_TN.busy = true; btn.disabled = true;
+  luxRealmCall('terra_create', { p_username: u, p_name: nm }).then(function(r){
+    LUX_TN.busy = false; btn.disabled = false;
+    var who = r && r.who ? (r.who.name || r.who.username || u) : u;
+    f.elements.u.value = ''; f.elements.n.value = '';
+    luxToast(t('tn.assigned').replace('{name}', who));
+    return luxTerreShow(true).then(function(){
+      var ok2 = document.getElementById('tnAssignOk');
+      if(ok2 && r && r.key){ ok2.innerHTML = escapeHtml(t('tn.assigned').replace('{name}', who)) + ' · <a href="regno.html?r=' + encodeURIComponent(r.key) + '">' + escapeHtml(t('tn.enter')) + '</a>'; ok2.hidden = false; }
+    });
+  }, function(e){
+    LUX_TN.busy = false; btn.disabled = false;
+    err.textContent = luxRealmErr(e.code); err.hidden = false;
+  });
 }
 
 /* ============ SEGUI UN PERSONAGGIO ============
@@ -46623,12 +47035,13 @@ function luxNotifText(n){
     var rpRoom = (/[?&]stanza=([a-z0-9-]+)/.exec(String(n.link || '')) || [])[1];
     return t('notif.rpJoin').replace('{room}', rpRoom ? luxRpRoomName({ id: rpRoom, name: m[1] }) : m[1]) + (m[2] ? ' (' + (m[2] === 'senza account' ? t('notif.rpGuest') : m[2]) + ')' : '');
   }
-  if(n.type === 'realm_pub' && (m = /^ha pubblicato nel regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmPub').replace('{title}', m[1]); // v318: i regni
-  if(n.type === 'realm_pub' && (m = /^ha scritto nella bacheca del regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmPost').replace('{title}', m[1]);
-  if(n.type === 'realm_pub' && (m = /^ha aggiunto un personaggio nel regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmChar').replace('{title}', m[1]); // v322
-  if(n.type === 'realm_comment' && (m = /^ha commentato nel regno: «([\s\S]*)»$/.exec(msg))) return t('notif.realmComment').replace('{title}', m[1]); // v323
-  if(n.type === 'realm_pausa') return t(msg === 'ha riaperto il regno' ? 'notif.realmOpen' : 'notif.realmPause');
-  if(n.type === 'realm_custode') return t('notif.realmKeeper');
+  var land330 = /[?&]r=t-/.test(String(n.link || '')); // v330: le terre nobili
+  if(n.type === 'realm_pub' && (m = /^ha pubblicato nel(?:la)? (?:regno|terra): «([\s\S]*)»$/.exec(msg))) return t(land330 ? 'notif.landPub' : 'notif.realmPub').replace('{title}', m[1]); // v318: i regni
+  if(n.type === 'realm_pub' && (m = /^ha scritto nella bacheca (?:del regno|della terra): «([\s\S]*)»$/.exec(msg))) return t(land330 ? 'notif.landPost' : 'notif.realmPost').replace('{title}', m[1]);
+  if(n.type === 'realm_pub' && (m = /^ha aggiunto un personaggio nel(?:la)? (?:regno|terra): «([\s\S]*)»$/.exec(msg))) return t(land330 ? 'notif.landChar' : 'notif.realmChar').replace('{title}', m[1]); // v322
+  if(n.type === 'realm_comment' && (m = /^ha commentato nel(?:la)? (?:regno|terra): «([\s\S]*)»$/.exec(msg))) return t(land330 ? 'notif.landComment' : 'notif.realmComment').replace('{title}', m[1]); // v323
+  if(n.type === 'realm_pausa') return t(/^ha riaperto (?:il regno|la terra)$/.test(msg) ? (land330 ? 'notif.landOpen' : 'notif.realmOpen') : (land330 ? 'notif.landPause' : 'notif.realmPause'));
+  if(n.type === 'realm_custode') return t(land330 ? 'notif.landKeeper' : 'notif.realmKeeper');
   if(n.type === 'group_message') return '— ' + msg.replace(/: 📷 Foto$/, ': 📷 ' + t('chat.photo')).replace(/: 📎 File$/, ': 📎 ' + t('chat.file'));
   return msg;
 }
@@ -51619,6 +52032,7 @@ function __appInit(){
   try { luxMapInit(); } catch(e){ console.warn('[mappa]', e); } // v312: la mappa (mappa.html)
   try { luxRpInit(); } catch(e){ console.warn('[maschere]', e); } // v314: le stanze RolePlay (roleplay.html)
   try { luxRealmInit(); } catch(e){ console.warn('[regni]', e); } // v318: i regni della Casa Reale (regno.html)
+  try { luxTerreInit(); } catch(e){ console.warn('[terre nobili]', e); } // v330: la pagina «Terre nobili» (terre.html)
   try { luxStoryInit(); } catch(e){ console.warn('[storia]', e); } // v324: la storia di Nox Morningstar (founder.html)
   try { luxTripInit(); } catch(e){ console.warn('[viaggio]', e); } // v325: in viaggio (le radio della città, le fumetterie vicine, «Nox si trova a …»)
   try { luxAtInit(); } catch(e){ console.warn('[menzioni]', e); } // v326: le menzioni con l'elenco delle persone, «Chi collabora» col menu ▾

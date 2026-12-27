@@ -10502,3 +10502,145 @@ html.lux-cover-on #authModal .auth-code-again button:not(:disabled){color:#e3c27
 .nf-login{margin:14px 0;font-size:16px;line-height:1.5;color:var(--parchment);}
 .nf-login-go{min-height:44px;padding:0 22px;border-radius:22px;font:600 15px/1 'Crimson Pro',Georgia,serif;cursor:pointer;}
 @media (prefers-reduced-motion: reduce){ .nf-switch,.nf-switch-knob{transition:none;} }
+/* v330: le terre nobili (terre.html, la pagina di una terra, l'isola sulla mappa, il menu) */
+/* il logo (o la foto) di una terra al posto dello stemma disegnato: rotondo, col bordo nel colore della terra */
+.rg-crest-img{display:inline-grid;place-items:center;flex:none;border-radius:50%;overflow:hidden;border:2px solid var(--rg-a,#e3c273);background:var(--rg-b,#231a0b);
+  box-shadow:0 0 0 3px color-mix(in srgb, var(--rg-a,#e3c273) 22%, transparent), 0 6px 18px rgba(0,0,0,.35);stroke:none;filter:none;}
+.rg-crest-img img{width:100%;height:100%;object-fit:cover;display:block;}
+.rg-hero .rg-crest.rg-crest-img{width:104px;height:104px;border-width:3px;}
+.diary-realm-crest.rg-crest-img,.pub-realm-crest.rg-crest-img{width:28px;height:28px;border-width:1.5px;box-shadow:none;}
+#realmSection[data-kind="terra"] .rg-house{letter-spacing:.08em;text-transform:none;}
+
+/* «Modifica la terra»: i colori */
+.tn-help{margin-top:-6px;}
+.tn-tints{border:0;padding:0;margin:0 0 14px;min-width:0;}
+.tn-tints legend{padding:0;margin-bottom:8px;font:600 14px/1.3 Cinzel,Georgia,serif;color:var(--rg-ink);}
+.tn-tint-row{display:flex;flex-wrap:wrap;gap:8px;}
+.tn-tint{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 12px 4px 6px;border-radius:999px;border:1px solid var(--rg-line);
+  background:var(--rg-card);cursor:pointer;font:400 15px/1 'Crimson Pro',Georgia,serif;color:var(--rg-ink);}
+.tn-tint input{position:absolute;opacity:0;width:1px;height:1px;}
+.tn-tint-dot{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%, var(--tn-a) 0 38%, var(--tn-b) 70%);border:2px solid var(--tn-a);flex:none;}
+.tn-tint:has(input:checked){border-color:var(--tn-a);background:color-mix(in srgb, var(--tn-a) 16%, transparent);box-shadow:0 0 0 2px color-mix(in srgb, var(--tn-a) 45%, transparent);}
+.tn-tint:has(input:focus-visible){outline:2px solid var(--tn-a);outline-offset:2px;}
+.tn-ctl-del{margin-top:16px;padding-top:12px;border-top:1px dashed var(--rg-line);}
+.tn-ctl-del h3{margin:0 0 4px;font:600 15px/1.3 Cinzel,Georgia,serif;color:var(--rg-ink);}
+
+/* ---------------- la pagina «Terre nobili» ---------------- */
+#terreSection{--rg-a:#e3c273;--rg-b:#231a0b;--rg-c:#8a6a2a;--tn-ink:var(--parchment,#ece2c6);--tn-dim:var(--parchment-dim,#b8ac8e);--tn-card:rgba(255,248,230,.04);
+  --tn-line:rgba(227,194,115,.28);--tn-gold:var(--gold-bright,#e3c273);position:relative;min-height:calc(100vh - 64px);color:var(--tn-ink);
+  background:radial-gradient(120% 60% at 50% -10%, rgba(138,106,42,.32), transparent 60%), var(--void,#0b0607);}
+body.theme-light #terreSection{--tn-ink:#2b1d14;--tn-dim:#6b5a48;--tn-card:rgba(80,50,20,.05);--tn-line:rgba(122,85,18,.28);--tn-gold:#7a5512;
+  background:radial-gradient(120% 60% at 50% -10%, rgba(227,194,115,.35), transparent 60%), var(--void,#f4efe2);}
+.tn-wrap{max-width:1120px;margin:0 auto;padding-block:18px 36px;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));}
+.tn-hero{display:grid;justify-items:center;text-align:center;gap:6px;padding:26px 16px 22px;border-radius:22px;border:1px solid var(--tn-line);margin-bottom:18px;
+  background:radial-gradient(70% 90% at 50% 0%, rgba(138,106,42,.55), transparent 70%), repeating-radial-gradient(circle at 100% 0, transparent 0 22px, rgba(227,194,115,.05) 23px 24px), #1a1209;}
+body.theme-light .tn-hero{background:radial-gradient(70% 90% at 50% 0%, rgba(227,194,115,.5), transparent 70%), repeating-radial-gradient(circle at 100% 0, transparent 0 22px, rgba(122,85,18,.06) 23px 24px), #fbf6ea;}
+.tn-hero-crest{width:84px;height:84px;fill:none;stroke:#e3c273;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 14px rgba(227,194,115,.35));}
+body.theme-light .tn-hero-crest{stroke:#8a6a2a;filter:none;}
+.tn-eyebrow{margin:0;font:italic 400 16px/1.3 'Crimson Pro',Georgia,serif;color:#e9d39a;}
+body.theme-light .tn-eyebrow{color:#7a5512;}
+.tn-h1{margin:0;font:700 clamp(28px, 5.4vw, 46px)/1.08 'Cinzel Decorative',Cinzel,Georgia,serif;color:#f1d58e;letter-spacing:.02em;text-wrap:balance;}
+body.theme-light .tn-h1{color:#5b3a0b;}
+.tn-intro{margin:4px 0 6px;max-width:62ch;font:400 18px/1.5 'Crimson Pro',Georgia,serif;color:#e6dcc3;text-wrap:pretty;}
+body.theme-light .tn-intro{color:#3b2a1c;}
+.tn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;}
+.tn-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--tn-line);
+  background:var(--tn-card);color:var(--tn-ink);font:600 14px/1 Cinzel,Georgia,serif;letter-spacing:.03em;cursor:pointer;text-decoration:none;}
+.tn-btn:hover{border-color:#e3c273;}
+.tn-btn:focus-visible,.tn-card-link:focus-visible,.tn-card-map:focus-visible{outline:2px solid #e3c273;outline-offset:2px;}
+.tn-btn-main{background:linear-gradient(180deg,#e9cd84,#c9a24d);color:#2a1708;border-color:#e3c273;}
+.tn-btn-main:hover{background:linear-gradient(180deg,#f2da98,#d4ad57);}
+.tn-btn[disabled]{opacity:.5;cursor:default;}
+.tn-btn-ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.tn-small{margin:.3em 0;font:400 15px/1.45 'Crimson Pro',Georgia,serif;color:var(--tn-dim);}
+/* assegnare una terra (solo chi possiede il sito) */
+.tn-assign{margin:0 0 20px;padding:16px 18px;border-radius:18px;border:1px solid var(--tn-line);background:var(--tn-card);scroll-margin-top:80px;}
+.tn-assign h2{margin:0 0 4px;font:700 19px/1.25 Cinzel,Georgia,serif;color:var(--tn-gold);}
+.tn-form{display:grid;gap:10px;margin-top:10px;}
+.tn-fields{display:grid;grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr));gap:10px 14px;}
+.tn-field{display:grid;gap:5px;min-width:0;}
+.tn-field label{font:600 13px/1.2 Cinzel,Georgia,serif;color:var(--tn-ink);letter-spacing:.03em;}
+.tn-field input{min-height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--tn-line);background:rgba(0,0,0,.18);color:var(--tn-ink);font:400 17px 'Crimson Pro',Georgia,serif;min-width:0;}
+body.theme-light .tn-field input{background:#fffaf0;}
+.tn-field input:focus{outline:2px solid #e3c273;outline-offset:1px;}
+.tn-form .tn-row{justify-content:flex-start;}
+.tn-err{margin:0;color:#f2a7a7;font:400 15px/1.4 'Crimson Pro',Georgia,serif;}
+body.theme-light .tn-err{color:#8a1f31;}
+.tn-ok{margin:0;color:#a9dcb6;font:400 15px/1.4 'Crimson Pro',Georgia,serif;}
+.tn-ok a{color:inherit;font-weight:600;}
+body.theme-light .tn-ok{color:#1f6e4a;}
+/* le terre */
+.tn-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(min(100%, 250px), 1fr));gap:16px;}
+.tn-card{position:relative;display:flex;flex-direction:column;border-radius:18px;overflow:hidden;border:1px solid color-mix(in srgb, var(--rg-a) 35%, transparent);
+  background:linear-gradient(180deg, color-mix(in srgb, var(--rg-b) 92%, transparent), color-mix(in srgb, var(--rg-b) 70%, #000));min-width:0;}
+body.theme-light .tn-card{background:linear-gradient(180deg, #fffaf0, color-mix(in srgb, var(--rg-a) 14%, #fffaf0));border-color:color-mix(in srgb, var(--rg-c) 40%, transparent);}
+.tn-card-paused{opacity:.78;}
+.tn-card-link{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:inherit;padding-bottom:12px;flex:1;}
+.tn-card-cover{display:block;width:100%;height:96px;background:radial-gradient(80% 120% at 50% 0%, color-mix(in srgb, var(--rg-c) 75%, transparent), transparent 70%),
+  repeating-radial-gradient(circle at 0 100%, transparent 0 16px, color-mix(in srgb, var(--rg-a) 9%, transparent) 17px 18px), var(--rg-b);}
+.tn-card-cover.tn-has-cover{background-size:cover;background-position:center;}
+.tn-card-crest{width:78px;height:78px;margin-top:-40px;fill:var(--rg-b);stroke:var(--rg-a);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;position:relative;}
+svg.tn-card-crest{filter:drop-shadow(0 4px 10px rgba(0,0,0,.45));}
+.tn-card-crest.rg-crest-img{width:80px;height:80px;border-width:3px;}
+.tn-card-tx{display:grid;gap:4px;padding:8px 14px 0;min-width:0;}
+.tn-card-name{font:700 19px/1.2 Cinzel,Georgia,serif;color:#f1d58e;text-wrap:balance;overflow-wrap:anywhere;}
+body.theme-light .tn-card-name{color:#5b3a0b;}
+.tn-card-who{font:400 15px/1.35 'Crimson Pro',Georgia,serif;color:var(--tn-dim);}
+.tn-card-motto{font:italic 400 16px/1.35 'Crimson Pro',Georgia,serif;color:color-mix(in srgb, var(--rg-a) 80%, #fff);overflow-wrap:anywhere;}
+body.theme-light .tn-card-motto{color:var(--rg-c);}
+.tn-card-n{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:4px;font:600 14px/1 Cinzel,Georgia,serif;color:var(--tn-ink);}
+.tn-n{display:inline-flex;align-items:center;}
+.tn-n > span[aria-hidden]{display:inline-flex;align-items:center;gap:4px;}
+.tn-n-ic{width:17px;height:17px;fill:none;stroke:var(--rg-a);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+body.theme-light .tn-n-ic{stroke:var(--rg-c);}
+.tn-card-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 14px 12px;border-top:1px solid color-mix(in srgb, var(--rg-a) 20%, transparent);}
+.tn-badge{display:inline-flex;align-items:center;min-height:24px;padding:0 10px;border-radius:999px;font:600 12px/1 Cinzel,Georgia,serif;letter-spacing:.04em;
+  background:color-mix(in srgb, var(--rg-a) 24%, transparent);color:var(--tn-ink);}
+.tn-badge-off{background:rgba(180,50,63,.25);}
+.tn-card-map{margin-left:auto;color:var(--tn-gold);font:600 13px/1.2 Cinzel,Georgia,serif;text-decoration:none;}
+[dir="rtl"] .tn-card-map{margin-left:0;margin-right:auto;}
+.tn-card-map:hover{text-decoration:underline;}
+.tn-empty{display:grid;justify-items:center;text-align:center;gap:6px;padding:28px 16px;border-radius:18px;border:1px dashed var(--tn-line);}
+.tn-empty p{margin:0;font:400 18px/1.45 'Crimson Pro',Georgia,serif;}
+.tn-empty-crest{width:64px;height:64px;fill:none;stroke:var(--tn-gold);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;opacity:.7;}
+.tn-wait{text-align:center;font:italic 400 17px/1.4 'Crimson Pro',Georgia,serif;color:var(--tn-dim);}
+@media (prefers-reduced-motion: no-preference){ .tn-card{transition:transform .2s ease, box-shadow .2s ease;} .tn-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.3);} }
+
+/* ---------------- la mappa: l'isola delle Terre Nobili ---------------- */
+#lm-ic-plotA{display:none;}
+.lm-tn{cursor:pointer;outline:none;}
+.lm-tn-sh{stroke-width:1.5;filter:drop-shadow(0 1.5px 1.2px rgba(20,10,4,.55));}
+.lm-tn-rim{fill:none;stroke-width:1.6;}
+.lm-tn-pole{stroke:#3a2716;stroke-width:1.2;stroke-linecap:round;}
+.lm-tn-base{fill:rgba(30,18,8,.35);}
+.lm-tn-em{stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;}
+.lm-tn-sh-free{fill:rgba(243,231,201,.35);stroke:#3a2716;stroke-dasharray:2.4 1.8;filter:none;}
+.lm-tn-free{opacity:.8;}
+.lm-tn-plus{fill:none;stroke:#3a2716;stroke-width:1.6;stroke-linecap:round;}
+.lm-tn-crown{cursor:pointer;outline:none;}
+.lm-tn-plaza{fill:rgba(58,39,22,.16);stroke:rgba(58,39,22,.55);stroke-width:.8;}
+.lm-tn-plaza2{fill:none;stroke:rgba(58,39,22,.4);stroke-width:.6;stroke-dasharray:1.6 1.4;}
+.lm-tn-crown-em path,.lm-tn-crown-em circle{fill:#e0b24a;stroke:#2a1c10;stroke-width:.55;stroke-linejoin:round;}
+.lm-tn-crown-em path:last-child{fill:none;stroke:#2a1c10;stroke-width:.9;}
+.lm-tn-crown-em{filter:drop-shadow(0 1.2px 1px rgba(20,10,4,.5));}
+.lm-tn-crown:hover .lm-tn-crown-em,.lm-tn-crown:focus-visible .lm-tn-crown-em{filter:drop-shadow(0 0 4px rgba(255,214,120,.95));}
+.lm-night .lm-tn-plaza{fill:rgba(255,220,150,.08);stroke:rgba(255,220,150,.35);}
+.lm-night .lm-tn-plaza2{stroke:rgba(255,220,150,.3);}
+.lm-tn-paused{opacity:.55;}
+.lm-tn:hover .lm-tn-sh,.lm-tn:focus-visible .lm-tn-sh{stroke-width:2.6;filter:drop-shadow(0 0 4px rgba(255,214,120,.95));}
+.lm-tn:focus-visible .lm-tn-pole{stroke:#7a1a2b;}
+.lm-tn-list{list-style:none;margin:8px 0 4px;padding:0;display:grid;gap:6px;max-height:240px;overflow:auto;}
+.lm-tn-item{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:4px 8px;border-radius:12px;border:1px solid rgba(58,39,22,.3);background:rgba(255,250,236,.55);
+  color:#2a1c10;text-align:start;cursor:pointer;font:inherit;}
+.lm-tn-item:hover,.lm-tn-item:focus-visible{border-color:#7a1a2b;outline:none;background:rgba(255,250,236,.9);}
+.lm-tn-item b{display:block;font:700 14px/1.2 Cinzel,Georgia,serif;}
+.lm-tn-item small{display:block;font:400 13px/1.3 'Crimson Pro',Georgia,serif;color:#5b4a36;}
+.lm-tn-mini{display:inline-grid;place-items:center;width:34px;height:34px;flex:none;}
+.lm-tn-mini-c{width:34px;height:34px;fill:var(--rg-b);stroke:var(--rg-a);stroke-width:5;stroke-linejoin:round;stroke-linecap:round;}
+.lm-tn-mini-c.rg-crest-img{border-width:1.5px;box-shadow:none;}
+.lm-tn-head{display:flex;align-items:center;gap:10px;}
+.lm-tn-head .lm-tn-mini,.lm-tn-head .lm-tn-mini-c{width:48px;height:48px;}
+.lm-tn-motto{font-style:italic;}
+.lm-tn-counts{display:flex;flex-wrap:wrap;gap:12px;font:600 13px/1 Cinzel,Georgia,serif;}
+.lm-tn-counts .tn-n-ic{stroke:#7a1a2b;}
+.lm-tn-wait{font-style:italic;color:#5b4a36;}

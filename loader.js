@@ -148,7 +148,7 @@
   // hai visto live sul sito prima di caricare — questo file parte da una
   // copia salvata in sessione e potrebbe non riflettere bump fatti nel
   // frattempo direttamente su GitHub.
-  var V = "329";
+  var V = "330";
 
   // style.css iniettato qui (non più con un <link> scritto a mano in ogni
   // pagina) così la sua versione segue sempre la stessa V di app.js,
@@ -341,8 +341,9 @@
     // resta com'è. Su telefono e tablet non cambia niente (vedi style.css).
     if (page !== "admin.html") document.body.classList.add("lux-wide", "lux-chat3");
     var map = { "index.html": "home", "schedario.html": "schedario", "dossier.html": "schedario",
-                "community.html": "community", "contatti.html": "messaggi", "chat.html": "messaggi" };
+                "community.html": "community", "contatti.html": "messaggi", "chat.html": "messaggi", "terre.html": "terre" };
     var key = map[page] || "tu";
+    if (page === "regno.html" && /[?&]r=t-/.test(location.search)) key = "terre"; // v330: la pagina di una terra nobile
     var cur = bar.querySelector('[data-tab="' + key + '"]');
     if (!cur) return;
     if (cur.tagName === "A") cur.setAttribute("aria-current", "page");
