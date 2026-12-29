@@ -2018,7 +2018,7 @@ function showEntryModeGate(opts){
   // verticale sui telefoni e sugli schermi più alti che larghi, l'orizzontale sugli altri: se è la stessa
   // della copertina (anche in alta definizione) si usa quella, già scaricata
   var under = !!opts.under && !!luxCoverEl;
-  var art = under ? 'url(gotico-sala.webp)' : 'radial-gradient(ellipse 70% 60% at 50% 50%,#2a1c14,#0b0607)'; // v294: sotto il portone la sala di lettura (già scaricata); da sola, la notte (niente da scaricare senza rete)
+  var art = under ? 'url(ingresso-vera-sala.webp)' : 'radial-gradient(ellipse 70% 60% at 50% 50%,#2a1c14,#0b0607)'; // v294: sotto il portone la sala di lettura (già scaricata); da sola, la notte (niente da scaricare senza rete)
   var overlay = document.createElement('div');
   overlay.id = 'entryModeGate';
   overlay.setAttribute('role', 'dialog');
@@ -2138,8 +2138,8 @@ function showEntryModeGate(opts){
 // pendono gli anelli (ring) e dove sta «Bussa al portone» (label), il centro del vano (cy), la pietra (da stoneL a
 // stoneR); in colonna deve vedersi fin sotto «Bussa al portone» (need: unità del disegno + punti dello schermo) o
 // almeno fin sotto gli anelli (needMin)
-var LUX_DOOR = { w: 1000, h: 1700, dx: 300, dy: 850, dw: 400, dh: 770, ring: 1262, label: 1310, cy: 1235, stoneL: 40, stoneR: 960,
-  need: [1310, 30], needMin: [1300, 14] };
+var LUX_DOOR = { w: 1000, h: 1700, dx: 277.6, dy: 916.8, dw: 444.8, dh: 703.2, ring: 1290, label: 1338, cy: 1268, stoneL: 40, stoneR: 960, // (v333: il portone dei modelli veri)
+  need: [1338, 30], needMin: [1330, 14] };
 var LUX_DOOR_OPEN = 76;       // gradi: le ante aperte del tutto
 var luxCoverEl = null;        // la copertina (il portone), finché è sullo schermo
 var luxCoverInertList = [];   // le parti del sito rese «inerti» sotto la copertina
@@ -2197,7 +2197,8 @@ function luxDoorPortalSrc(k){
 }
 function luxDoorFiles(mode, k){
   // v303: il castello diroccato (il muro di pietra, la cima rotta, il muretto davanti, l'edera, l'erba; le finestre medievali)
-  return ['gotico-anta.webp', 'gotico-anello.webp', 'gotico-sala.webp', 'ingresso-stemma.webp']; // (v306: il castello ora è disegnato dal vivo)
+  var f = LUX_REAL_FILES[mode === 'wide' ? 'wide' : 'tall']; // v333: le ante, la sala e la facciata vera (quella dell'ora)
+  return ['ingresso-vera-anta-s.webp', 'ingresso-vera-anta-d.webp', 'ingresso-vera-sala.webp', luxRealDay() ? f.giorno : f.notte];
 }
 // telefoni con poca memoria, rete lenta o risparmio dati: la copertina resta più tranquilla
 function luxCoverLite(){
@@ -2612,7 +2613,7 @@ function luxBatsLater(el){
 function luxBatsFly(el){
   var box = el.querySelector('.lxd-bats');
   if(!box || !box.animate) return;
-  var g = luxCastleGeo(el), W = window.innerWidth, skyB = Math.max(80, Math.min(window.innerHeight * .4, g.py + g.k * 330)); // (sopra i merli: davanti al muro scuro non si vedrebbero)
+  var g = luxCastleGeo(el), W = window.innerWidth, skyB = Math.max(80, Math.min(window.innerHeight * .4, g.py + g.k * 20)); // (v333: sopra la facciata vera) // (sopra i merli: davanti al muro scuro non si vedrebbero)
   var ltr = Math.random() < .5, n = 2 + Math.floor(Math.random() * 3), y0 = 18 + Math.random() * Math.max(16, skyB - 95);
   for(var i = 0; i < n; i++){
     var b = document.createElement('i');
@@ -2681,7 +2682,7 @@ function luxXmasOn(){
   return d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() === 1); // v320: fino a Capodanno compreso; dal 2 gennaio il sito normale
 }
 var LUX_DECO_KINDS = ['rossa', 'oro', 'blu', 'stella', 'fiocco', 'campana', 'bastone', 'pupazzo'];
-var LUX_DECO_NO = [[285, 835, 715, 1635], [130, 550, 870, 700], [300, 140, 700, 545]]; // il portone, il cartello, il rosone (x0, y0, x1, y1) (v306: il rosone al posto dello stemma)
+var LUX_DECO_NO = [[270, 900, 730, 1640], [60, 470, 950, 770], [255, 95, 750, 625]]; // il portone, la scritta, il rosone (x0, y0, x1, y1) (v333: la facciata vera, telefono e computer)
 var LUX_DECO_SEL = 'id,kind,x,y,user_id,created_at,profiles(display_name)';
 var LXDECO = { items: [], key: '', at: 0, off: false, busy: null, kind: 'rossa', timer: 0, pending: false, fromSite: false, bubT: 0 };
 function luxDecoForbidden(x, y){
@@ -2758,11 +2759,17 @@ function luxGarlandSvg(){
 // le palline sull'edera (sono mie, non si toccano): dove pende l'edera, schermi larghi e telefono
 var LUX_IVY_BALLS = { wide: [[-262, 500, 'rossa'], [-176, 640, 'oro'], [-96, 520, 'rossa'], [1110, 520, 'oro'], [1196, 660, 'rossa'], [1268, 488, 'blu']],
   tall: [[-52, 540, 'rossa'], [58, 470, 'oro'], [938, 470, 'oro'], [1030, 600, 'rossa']] };
+// v333: dove si vede una decorazione appesa prima della facciata nuova (fuori dalla scritta, dal rosone e dal portone)
+function luxDecoSpot(d){
+  var x = +d.x, y = +d.y;
+  LUX_DECO_NO.forEach(function(r){ if(x >= r[0] && x <= r[2] && y >= r[1] && y <= r[3]) x = x - r[0] < r[2] - x ? r[0] - 14 : r[2] + 14; });
+  return [x, y];
+}
 function luxDecoItemHtml(d, fixed){
-  var sw = (2.4 + (Math.abs(d.x * 7 + d.y * 3) % 17) / 10).toFixed(1);
+  var sw = (2.4 + (Math.abs(d.x * 7 + d.y * 3) % 17) / 10).toFixed(1), sp = fixed ? [d.x, d.y] : luxDecoSpot(d); // v333
   var who = fixed ? '' : luxDecoWho(d); // v315: il nome di chi l'ha appesa, sul cartellino
   return '<i class="lxd-dc k-' + d.kind + (d.fresh ? ' fresh' : '') + (fixed ? ' fixed' : '') + '"' + (fixed ? '' : ' data-id="' + escapeHtml(String(d.id)) + '"') +
-    ' style="--dx:' + d.x + ';--dy:' + d.y + ';--sw:' + sw + 's"><svg viewBox="0 0 40 52"><use href="#lxdk-' + d.kind + '"/></svg>' +
+    ' style="--dx:' + sp[0] + ';--dy:' + sp[1] + ';--sw:' + sw + 's"><svg viewBox="0 0 40 52"><use href="#lxdk-' + d.kind + '"/></svg>' +
     (who ? '<b class="lxd-dc-tag">' + escapeHtml(who) + '</b>' : '') + '</i>';
 }
 // v315: il nome sul cartellino (quello del profilo; se è molto lungo si accorcia)
@@ -3181,709 +3188,125 @@ function luxXmasSite(){
   };
 })(window);
 
-/* La facciata: rosone, portale con le statue, galleria con la targa, torri con le celle campanarie, vetrate come
-   quelle di Notre-Dame, doccioni, pinnacoli. Disegnata in unità del disegno (ctx già scalato), luce applicata dopo. */
+/* v333 · La facciata vera: i modelli realistici di chi possiede il sito (la biblioteca gotica col rosone e lo stemma della
+   Casa Morningstar, la scritta LUX COMICS · THE LITERARY SOCIETY, il portale). Sul telefono l'immagine alta (la facciata
+   centrale), sul computer quella larga (con le ali e le vetrate). Il cielo dell'immagine è trasparente: dietro c'è il cielo
+   vero del motore (giorno, notte, nuvole, pioggia, neve). Di giorno un'altra versione (stessa facciata, luce del giorno); all'alba
+   e al tramonto le due insieme. Di notte i vetri tremolano (un secondo strato); toccando il rosone si accendono.
+   Misure in unità del disegno (1000 x 1700, il pavimento del portone a 1620): le immagini sono messe in modo che il loro portone
+   coincida con quello del sito (le ante e la sala sopra). Le immagini le carica il sito (A.real), questo le disegna. */
 (function (G) {
   'use strict';
   var LX = G.LuxIngresso, U = LX.util;
-  var TEX = null;
-  function tex() {
-    if (!TEX) TEX = { grain: U.noise(256, 10, 4, 11, 168, 255), mottle: U.noise(256, 3, 4, 23, 150, 255) };
-    return TEX;
-  }
-
-  // ---------------------------------------------------------------- la pietra
-  var STONE = U.hex('#cbbb9b');
-  function tone(R, f) { var v = 1 + (R() - 0.5) * f; return U.rgb(U.mul(STONE, v)); }
-  // un muro di conci: file di blocchi, ogni blocco appena diverso, i giunti di malta, il filo di luce in alto
-  function blocks(x, X, Y, W, H, R, rh) {
-    rh = rh || 34;
-    x.save(); x.beginPath(); x.rect(X, Y, W, H); x.clip();
-    x.fillStyle = U.rgb(STONE); x.fillRect(X, Y, W, H);
-    var row = 0;
-    for (var y = Y - (Y % rh); y < Y + H; y += rh, row++) {
-      var xx = X - R() * 80;
-      while (xx < X + W) {
-        var bw = 46 + R() * 70;
-        x.fillStyle = tone(R, 0.2); x.fillRect(xx, y, bw, rh);
-        x.fillStyle = 'rgba(255,248,230,0.22)'; x.fillRect(xx, y + 1, bw, 1.6);        // il filo di luce
-        x.fillStyle = 'rgba(40,30,20,0.42)'; x.fillRect(xx, y + rh - 1.8, bw, 1.8);     // il giunto sotto
-        x.fillRect(xx + bw - 1.4, y, 1.4, rh);                                         // il giunto accanto
-        if (R() < 0.12) { x.fillStyle = 'rgba(60,48,32,0.16)'; x.fillRect(xx + R() * bw * 0.6, y + R() * rh * 0.5, 4 + R() * 16, 2 + R() * 7); } // una scheggia
-        xx += bw;
-      }
-    }
-    x.restore();
-  }
-  // la grana su tutto (moltiplica), le macchie di umido e le colature sotto i cornicioni
-  function grain(x, V) {
-    var T = tex();
-    x.save(); x.globalCompositeOperation = 'multiply';
-    var p = x.createPattern(T.grain, 'repeat'); x.fillStyle = p; x.globalAlpha = 0.55; x.fillRect(V.x0 - 10, V.y0 - 10, V.x1 - V.x0 + 20, V.y1 - V.y0 + 20);
-    var q = x.createPattern(T.mottle, 'repeat'); if (q.setTransform) q.setTransform(new DOMMatrix().scale(5));
-    x.fillStyle = q; x.globalAlpha = 0.42; x.fillRect(V.x0 - 10, V.y0 - 10, V.x1 - V.x0 + 20, V.y1 - V.y0 + 20);
-    x.restore();
-  }
-  function streaks(x, X, Y, W, len, R, n) {
-    for (var i = 0; i < n; i++) {
-      var sx = X + R() * W, l = len * (0.3 + R()), g = x.createLinearGradient(0, Y, 0, Y + l);
-      g.addColorStop(0, 'rgba(52,42,30,' + (0.10 + R() * 0.16) + ')'); g.addColorStop(1, 'rgba(52,42,30,0)');
-      x.fillStyle = g; x.fillRect(sx, Y, 1.5 + R() * 4, l);
-    }
-  }
-  // il cornicione: il piano in alto (luce), la faccia, il sottosquadro scuro, l'ombra portata sotto
-  function cornice(x, X1, X2, Y, h, out, R) {
-    var g = x.createLinearGradient(0, Y, 0, Y + h);
-    g.addColorStop(0, '#efe4c9'); g.addColorStop(0.28, '#d6c7a7'); g.addColorStop(0.62, '#b4a483'); g.addColorStop(1, '#5d5141');
-    x.fillStyle = g; x.fillRect(X1, Y, X2 - X1, h);
-    var s = x.createLinearGradient(0, Y + h, 0, Y + h + h * 1.4);
-    s.addColorStop(0, 'rgba(25,18,10,0.45)'); s.addColorStop(1, 'rgba(25,18,10,0)');
-    x.fillStyle = s; x.fillRect(X1, Y + h, X2 - X1, h * 1.4);
-    if (R) streaks(x, X1, Y + h, X2 - X1, 120, R, Math.round((X2 - X1) / 18));
-    if (out) (out.ledges || out).push({ x1: X1, x2: X2, y: Y, d: 1 });
-  }
-  // un pilastro/contrafforte: luce a sinistra, ombra a destra
-  var PIERS = [];
-  function pier(x, X, Y, W, H, R) {
-    PIERS.push([X, Y, W, H]);
-    blocks(x, X, Y, W, H, R, 30);
-    var g = x.createLinearGradient(X, 0, X + W, 0);
-    g.addColorStop(0, 'rgba(255,250,235,0.28)'); g.addColorStop(0.18, 'rgba(255,250,235,0)'); g.addColorStop(0.72, 'rgba(30,22,12,0)'); g.addColorStop(1, 'rgba(30,22,12,0.42)');
-    x.fillStyle = g; x.fillRect(X, Y, W, H);
-  }
-  // la colonnina (fusto tondo)
-  function colonnette(x, X, Y, W, H) {
-    var g = x.createLinearGradient(X, 0, X + W, 0);
-    g.addColorStop(0, '#7d6f58'); g.addColorStop(0.35, '#f3e9d0'); g.addColorStop(0.6, '#cbbb9b'); g.addColorStop(1, '#4e4434');
-    x.fillStyle = g; x.fillRect(X, Y, W, H);
-    x.fillStyle = '#e8dcc0'; x.fillRect(X - W * 0.35, Y - 7, W * 1.7, 7); x.fillRect(X - W * 0.35, Y + H, W * 1.7, 7); // capitello e base
-    x.fillStyle = 'rgba(30,22,12,0.35)'; x.fillRect(X - W * 0.35, Y, W * 1.7, 3);
-  }
-  // il pinnacolo: la guglietta con i gattoni (le foglie a uncino) e il fiore in cima
-  function pinnacle(x, cx, yb, w, h, out, R) {
-    var top = yb - h;
-    x.beginPath(); x.moveTo(cx - w / 2, yb); x.lineTo(cx, top); x.lineTo(cx + w / 2, yb); x.closePath();
-    var g = x.createLinearGradient(cx - w / 2, 0, cx + w / 2, 0);
-    g.addColorStop(0, '#efe3c6'); g.addColorStop(0.5, '#c6b694'); g.addColorStop(1, '#5e5241');
-    x.fillStyle = g; x.fill();
-    x.fillStyle = '#d8c9a8';
-    for (var i = 1; i < 7; i++) { // i gattoni
-      var t = i / 7, yy = yb - h * t, hw = w / 2 * (1 - t);
-      x.beginPath(); x.arc(cx - hw - 3, yy, 4.2, 0, Math.PI * 2); x.fill();
-      x.beginPath(); x.arc(cx + hw + 3, yy, 4.2, 0, Math.PI * 2); x.fill();
-      if (out) (out.ledges || out).push({ x1: cx - hw - 6, x2: cx - hw + 1, y: yy - 3, d: 0.25 }, { x1: cx + hw - 1, x2: cx + hw + 6, y: yy - 3, d: 0.25 });
-    }
-    x.beginPath(); x.arc(cx, top - 6, 7, 0, Math.PI * 2); x.fill(); // il fiore
-    x.beginPath(); x.moveTo(cx - 9, top - 4); x.quadraticCurveTo(cx, top - 26, cx + 9, top - 4); x.fill();
-  }
-  // la balaustra traforata (quadrilobi): i fori lasciano vedere il cielo
-  function balustrade(x, X1, X2, Y, h, out) {
-    var g = x.createLinearGradient(0, Y, 0, Y + h);
-    g.addColorStop(0, '#e9dcbe'); g.addColorStop(1, '#a9997a');
-    x.fillStyle = g; x.fillRect(X1, Y, X2 - X1, h);
-    x.save(); x.globalCompositeOperation = 'destination-out';
-    var step = h * 1.05, r = h * 0.2;
-    for (var cx = X1 + step / 2; cx < X2 - step / 3; cx += step) {
-      var cy = Y + h * 0.55;
-      x.beginPath();
-      x.arc(cx - r * 0.7, cy, r, 0, Math.PI * 2); x.arc(cx + r * 0.7, cy, r, 0, Math.PI * 2);
-      x.moveTo(cx + r, cy - r * 0.7); x.arc(cx, cy - r * 0.7, r, 0, Math.PI * 2); x.moveTo(cx + r, cy + r * 0.7); x.arc(cx, cy + r * 0.7, r, 0, Math.PI * 2);
-      x.fill();
-    }
-    x.restore();
-    x.fillStyle = '#f1e7cd'; x.fillRect(X1, Y - 5, X2 - X1, 6); x.fillStyle = 'rgba(30,22,12,0.4)'; x.fillRect(X1, Y + h - 2, X2 - X1, 3);
-    if (out) (out.ledges || out).push({ x1: X1, x2: X2, y: Y - 5, d: 0.8 });
-  }
-
-  // ---------------------------------------------------------------- le statue
-  var ROBE = ['#cdbd9c', '#c4b392', '#d4c5a6'];
-  function statue(x, cx, yb, h, R, kind, out) {
-    var w = h * 0.28, head = h * 0.085, top = yb - h;
-    x.save();
-    // il piedistallo
-    x.fillStyle = '#b8a888'; x.fillRect(cx - w * 0.62, yb - h * 0.05, w * 1.24, h * 0.05);
-    x.fillStyle = 'rgba(20,14,8,0.4)'; x.fillRect(cx - w * 0.62, yb - 2, w * 1.24, 2);
-    var by = yb - h * 0.05;
-    // la veste: si allarga verso il basso, pieghe verticali
-    x.beginPath();
-    x.moveTo(cx - w * 0.32, top + head * 2.2);
-    x.quadraticCurveTo(cx - w * 0.55, top + h * 0.5, cx - w * 0.52, by);
-    x.lineTo(cx + w * 0.52, by);
-    x.quadraticCurveTo(cx + w * 0.55, top + h * 0.5, cx + w * 0.32, top + head * 2.2);
-    x.closePath();
-    var g = x.createLinearGradient(cx - w * 0.55, 0, cx + w * 0.55, 0);
-    g.addColorStop(0, '#f2e7cb'); g.addColorStop(0.45, ROBE[Math.floor(R() * 3)]); g.addColorStop(1, '#5a4e3d');
-    x.fillStyle = g; x.fill();
-    x.strokeStyle = 'rgba(50,38,24,0.38)'; x.lineWidth = 1.3;
-    for (var i = 0; i < 6; i++) { // le pieghe
-      var fx = cx - w * 0.36 + w * 0.72 * (i + 0.5) / 6 + (R() - 0.5) * 3;
-      x.beginPath(); x.moveTo(fx, top + h * (0.34 + R() * 0.1)); x.quadraticCurveTo(fx + (R() - 0.5) * 6, top + h * 0.7, fx + (R() - 0.5) * 5, by - 1); x.stroke();
-    }
-    // le braccia e il libro (o lo scettro) davanti al petto
-    x.fillStyle = '#bdac8b';
-    x.beginPath(); x.ellipse(cx, top + h * 0.38, w * 0.3, h * 0.05, 0, 0, Math.PI * 2); x.fill();
-    if (kind === 'king') { x.fillStyle = '#8d7d60'; x.fillRect(cx + w * 0.12, top + h * 0.22, 2.4, h * 0.42); }
-    else { x.fillStyle = '#a3936f'; x.fillRect(cx - w * 0.16, top + h * 0.33, w * 0.32, h * 0.08); x.fillStyle = 'rgba(30,22,12,0.35)'; x.fillRect(cx - w * 0.16, top + h * 0.40, w * 0.32, 1.4); }
-    // le spalle e la testa
-    x.fillStyle = '#d2c3a3';
-    x.beginPath(); x.ellipse(cx, top + head * 2.5, w * 0.34, head * 0.8, 0, 0, Math.PI * 2); x.fill();
-    var hg = x.createRadialGradient(cx - head * 0.35, top + head * 1.05, 1, cx, top + head * 1.3, head * 1.2);
-    hg.addColorStop(0, '#f4ead0'); hg.addColorStop(1, '#8e7f63');
-    x.fillStyle = hg; x.beginPath(); x.ellipse(cx, top + head * 1.3, head * 0.78, head, 0, 0, Math.PI * 2); x.fill();
-    if (kind === 'king') { // la corona
-      x.fillStyle = '#d9cba9'; x.beginPath(); x.moveTo(cx - head * 0.8, top + head * 0.55);
-      for (var c = 0; c <= 4; c++) x.lineTo(cx - head * 0.8 + head * 0.4 * c, top + (c % 2 ? -head * 0.15 : head * 0.2));
-      x.lineTo(cx + head * 0.8, top + head * 0.55); x.closePath(); x.fill();
-    } else if (kind === 'saint') { // l'aureola
-      x.strokeStyle = 'rgba(240,230,205,0.85)'; x.lineWidth = 2.2; x.beginPath(); x.arc(cx, top + head * 1.15, head * 1.25, Math.PI * 1.05, Math.PI * 1.95); x.stroke();
-    }
-    x.restore();
-    if (out) (out.ledges || out).push({ x1: cx - head * 0.8, x2: cx + head * 0.8, y: top + head * 0.25, d: 0.35 }, { x1: cx - w * 0.6, x2: cx + w * 0.6, y: yb - h * 0.05, d: 0.5 });
-  }
-  // la nicchia con l'archetto trilobato
-  function niche(x, cx, yb, w, h) {
-    x.save();
-    x.beginPath(); x.moveTo(cx - w / 2, yb); x.lineTo(cx - w / 2, yb - h + w * 0.55); U.arch(x, cx, yb - h + w * 0.55, w / 2, w * 0.62); x.lineTo(cx + w / 2, yb); x.closePath();
-    var g = x.createLinearGradient(0, yb - h, 0, yb);
-    g.addColorStop(0, '#2a241c'); g.addColorStop(0.5, '#4b4234'); g.addColorStop(1, '#2f281f');
-    x.fillStyle = g; x.fill();
-    x.strokeStyle = '#e6d9bb'; x.lineWidth = 3; x.stroke();
-    x.restore();
-  }
-
-  // ---------------------------------------------------------------- le vetrate (come quelle di Notre-Dame)
-  var GLASS = { blue: '#17378f', blue2: '#0f2a73', blue3: '#2a55b8', red: '#9c1424', red2: '#c0242f', gold: '#e2a52b', green: '#2f7a3c', white: '#e9e2c6', purple: '#5b2a7a', flesh: '#d9a77c' };
-  function lead(x, w) { x.strokeStyle = '#100c08'; x.lineWidth = w || 1.6; x.lineJoin = 'round'; x.stroke(); }
-  // una scenetta dentro il medaglione: due o tre figure fatte di pezzi di vetro
-  function scene(x, cx, cy, r, R) {
-    var n = 1 + Math.floor(R() * 3), cols = [GLASS.green, GLASS.gold, GLASS.white, GLASS.purple, GLASS.blue3];
-    for (var i = 0; i < n; i++) {
-      var fx = cx + (i - (n - 1) / 2) * r * 0.62, fh = r * (1.05 + R() * 0.25), fw = r * 0.34;
-      x.beginPath(); x.moveTo(fx - fw / 2, cy + r * 0.7); x.lineTo(fx - fw * 0.3, cy - fh * 0.2); x.lineTo(fx + fw * 0.3, cy - fh * 0.2); x.lineTo(fx + fw / 2, cy + r * 0.7); x.closePath();
-      x.fillStyle = cols[Math.floor(R() * cols.length)]; x.fill(); lead(x, 1.1);
-      x.beginPath(); x.arc(fx, cy - fh * 0.36, r * 0.13, 0, Math.PI * 2); x.fillStyle = GLASS.flesh; x.fill(); lead(x, 1);
-      if (R() < 0.6) { x.beginPath(); x.arc(fx, cy - fh * 0.36, r * 0.21, Math.PI, 0); x.strokeStyle = GLASS.gold; x.lineWidth = 2.2; x.stroke(); }
-    }
-    x.beginPath(); x.rect(cx - r, cy + r * 0.62, r * 2, r * 0.5); x.fillStyle = GLASS.green; x.fill(); lead(x, 1);
-  }
-  // il fondo blu a losanghe, ogni pezzo appena diverso
-  function lozenges(x, X, Y, W, H, s, R) {
-    for (var yy = Y - s; yy < Y + H + s; yy += s) for (var xx = X - s; xx < X + W + s; xx += s) {
-      var o = ((Math.round((yy - Y) / s)) % 2) * s / 2;
-      x.beginPath(); x.moveTo(xx + o, yy - s / 2); x.lineTo(xx + o + s / 2, yy); x.lineTo(xx + o, yy + s / 2); x.lineTo(xx + o - s / 2, yy); x.closePath();
-      var v = R(); x.fillStyle = v < 0.08 ? GLASS.red : v < 0.5 ? GLASS.blue : v < 0.85 ? GLASS.blue2 : GLASS.blue3; x.fill(); lead(x, 1);
-      if (v > 0.93) { x.beginPath(); x.arc(xx + o, yy, s * 0.12, 0, Math.PI * 2); x.fillStyle = GLASS.gold; x.fill(); }
-    }
-  }
-  // una lancetta di vetro (dentro la sua forma): bordo, medaglioni con le scene, armatura di ferro
-  function lancetGlass(x, X, Y, W, H, r, R) {
-    var cx = X + W / 2, ys = Y + U.archH(W / 2, r);
-    x.save();
-    x.beginPath(); U.arch(x, cx, ys, W / 2, r); x.lineTo(X + W, Y + H); x.lineTo(X, Y + H); x.closePath(); x.clip();
-    lozenges(x, X, Y, W, H, W * 0.16, R);
-    var b = W * 0.1; // il bordo a scacchi rossi e blu con le perline
-    for (var yy = Y; yy < Y + H; yy += b * 1.2) {
-      x.fillStyle = (Math.round((yy - Y) / b / 1.2) % 2) ? GLASS.red : GLASS.blue3;
-      x.fillRect(X, yy, b, b * 1.2); x.fillRect(X + W - b, yy, b, b * 1.2);
-      x.fillStyle = GLASS.white; x.beginPath(); x.arc(X + b / 2, yy + b * 0.6, b * 0.16, 0, Math.PI * 2); x.arc(X + W - b / 2, yy + b * 0.6, b * 0.16, 0, Math.PI * 2); x.fill();
-    }
-    x.beginPath(); x.rect(X, Y, b, H); x.rect(X + W - b, Y, b, H); lead(x, 1.2);
-    var mr = (W - 2 * b) * 0.42, step = mr * 2.55;
-    for (var my = ys + mr * 0.8; my + mr < Y + H - b; my += step) { // i medaglioni
-      x.beginPath(); x.arc(cx, my, mr + 3.4, 0, Math.PI * 2); x.fillStyle = GLASS.white; x.fill(); lead(x, 1.2);
-      x.beginPath(); x.arc(cx, my, mr, 0, Math.PI * 2); x.fillStyle = R() < 0.5 ? GLASS.red : GLASS.red2; x.fill(); lead(x, 1.4);
-      x.save(); x.beginPath(); x.arc(cx, my, mr - 1, 0, Math.PI * 2); x.clip(); scene(x, cx, my, mr * 0.9, R); x.restore();
-      var q = my + step / 2; // tra un medaglione e l'altro, un quadrilobo d'oro
-      if (q + mr * 0.4 < Y + H - b) { x.beginPath(); for (var a = 0; a < 4; a++) { var ang = a * Math.PI / 2; x.moveTo(cx + Math.cos(ang) * mr * 0.32 + mr * 0.17, q + Math.sin(ang) * mr * 0.32); x.arc(cx + Math.cos(ang) * mr * 0.32, q + Math.sin(ang) * mr * 0.32, mr * 0.17, 0, Math.PI * 2); } x.fillStyle = GLASS.gold; x.fill(); lead(x, 1); }
-      x.fillStyle = '#16110c'; x.fillRect(X, my - 2, W, 4); // l'armatura di ferro
-    }
-    x.beginPath(); x.arc(cx, Y + U.archH(W / 2, r) * 0.55, W * 0.16, 0, Math.PI * 2); x.fillStyle = GLASS.gold; x.fill(); lead(x, 1.2); // la rosetta in punta
-    x.restore();
-  }
-  function oculus(x, ocx, ocy, ocr) {
-    x.save(); x.beginPath(); x.arc(ocx, ocy, ocr, 0, Math.PI * 2); x.clip(); x.fillStyle = GLASS.blue; x.fillRect(ocx - ocr, ocy - ocr, ocr * 2, ocr * 2);
-    for (var p = 0; p < 6; p++) { var pa = p / 6 * Math.PI * 2; x.beginPath(); x.arc(ocx + Math.cos(pa) * ocr * 0.55, ocy + Math.sin(pa) * ocr * 0.55, ocr * 0.33, 0, Math.PI * 2); x.fillStyle = p % 2 ? GLASS.red : GLASS.gold; x.fill(); lead(x, 1.2); }
-    x.beginPath(); x.arc(ocx, ocy, ocr * 0.25, 0, Math.PI * 2); x.fillStyle = GLASS.white; x.fill(); lead(x, 1.2);
-    x.restore();
-  }
-  // la cornice di pietra di una finestra: strombatura a gradini, il davanzale (dove si posa la neve)
-  function lancetFrame(x, X, Y, W, H, r, out) {
-    var cx = X + W / 2;
-    for (var i = 3; i >= 1; i--) {
-      var e = i * 7, rr = r + e, ys = Y + U.archH(W / 2, r) - 0;
-      x.beginPath(); U.arch(x, cx, ys, W / 2 + e, rr); x.lineTo(X + W + e, Y + H + 2); x.lineTo(X - e, Y + H + 2); x.closePath();
-      x.fillStyle = i === 3 ? '#e4d7b8' : i === 2 ? '#a39373' : '#ccbc9c'; x.fill();
-    }
-    x.fillStyle = 'rgba(25,18,10,0.55)'; x.fillRect(X - 2, Y + H - 1, W + 4, 4);
-    cornice(x, X - 26, X + W + 26, Y + H + 2, 14, out);
-  }
-
-  // il rosone: lo stemma al centro, 12 petali, 24 medaglioni, la corona di trilobi, il telaio di pietra
-  function rose(x, cx, cy, Rr, R, stemma, mode) {
-    var r0 = Rr * 0.25, r1 = Rr * 0.58, r2 = Rr * 0.85, i, a;
-    if (mode !== 'stone') {
-    x.save();
-    x.beginPath(); x.arc(cx, cy, Rr, 0, Math.PI * 2); x.clip();
-    x.fillStyle = GLASS.blue2; x.fillRect(cx - Rr, cy - Rr, Rr * 2, Rr * 2);
-    // anello esterno: 24 trilobi rossi su blu
-    for (i = 0; i < 24; i++) {
-      a = (i + 0.5) / 24 * Math.PI * 2; var px = cx + Math.cos(a) * (r2 + Rr) / 2, py = cy + Math.sin(a) * (r2 + Rr) / 2, rs = (Rr - r2) * 0.36;
-      x.beginPath(); for (var t = 0; t < 3; t++) { var b = a + t * Math.PI * 2 / 3; x.moveTo(px + Math.cos(b) * rs * 0.55 + rs * 0.55, py + Math.sin(b) * rs * 0.55); x.arc(px + Math.cos(b) * rs * 0.55, py + Math.sin(b) * rs * 0.55, rs * 0.55, 0, Math.PI * 2); }
-      x.fillStyle = i % 2 ? GLASS.red : GLASS.gold; x.fill(); lead(x, 1.1);
-    }
-    // anello dei 24 medaglioni
-    for (i = 0; i < 24; i++) {
-      a = i / 24 * Math.PI * 2; var mx = cx + Math.cos(a) * (r1 + r2) / 2, my = cy + Math.sin(a) * (r1 + r2) / 2, mr = (r2 - r1) * 0.42;
-      x.beginPath(); x.arc(mx, my, mr + 2.6, 0, Math.PI * 2); x.fillStyle = GLASS.white; x.fill(); lead(x, 1);
-      x.beginPath(); x.arc(mx, my, mr, 0, Math.PI * 2); x.fillStyle = i % 3 === 0 ? GLASS.green : i % 3 === 1 ? GLASS.red : GLASS.purple; x.fill(); lead(x, 1.2);
-      x.save(); x.beginPath(); x.arc(mx, my, mr - 1, 0, Math.PI * 2); x.clip(); scene(x, mx, my, mr * 0.85, R); x.restore();
-    }
-    // i 12 petali: lancette che partono dal centro
-    for (i = 0; i < 12; i++) {
-      a = (i + 0.5) / 12 * Math.PI * 2;
-      x.save(); x.translate(cx, cy); x.rotate(a + Math.PI / 2);
-      var pw = (r1 - r0) * 0.26, pl = r1 - r0 - 8;
-      x.beginPath(); x.moveTo(-pw, -r0 - 4); x.lineTo(-pw, -r0 - pl * 0.6); U.arch(x, 0, -r0 - pl * 0.6, pw, pw * 1.6); x.lineTo(pw, -r0 - 4); x.closePath();
-      x.fillStyle = i % 2 ? GLASS.red2 : GLASS.blue3; x.fill(); lead(x, 1.2);
-      x.beginPath(); x.arc(0, -r0 - pl * 0.42, pw * 0.62, 0, Math.PI * 2); x.fillStyle = i % 2 ? GLASS.gold : GLASS.red; x.fill(); lead(x, 1);
-      x.beginPath(); x.arc(0, -r0 - pl * 0.42, pw * 0.3, 0, Math.PI * 2); x.fillStyle = GLASS.white; x.fill(); lead(x, 1);
-      for (var s = 1; s < 4; s++) { x.beginPath(); x.moveTo(-pw, -r0 - pl * s * 0.2); x.lineTo(pw, -r0 - pl * s * 0.2); lead(x, 1); }
-      x.restore();
-    }
-    // il centro: lo stemma della casata (o un fiore di vetro, se l'immagine non c'è)
-    x.beginPath(); x.arc(cx, cy, r0, 0, Math.PI * 2); x.fillStyle = '#221b16'; x.fill();
-    if (stemma && stemma.complete && stemma.naturalWidth) x.drawImage(stemma, cx - r0, cy - r0, r0 * 2, r0 * 2);
-    x.restore();
-    }
-    if (mode === 'glass') return;
-    // il traforo di pietra sopra il vetro
-    x.save();
-    function ring(r, w) { x.beginPath(); x.arc(cx, cy, r, 0, Math.PI * 2); x.strokeStyle = '#dccfb0'; x.lineWidth = w; x.stroke(); x.beginPath(); x.arc(cx, cy, r + w * 0.25, 0.15 * Math.PI, 0.85 * Math.PI); x.strokeStyle = 'rgba(30,22,12,0.5)'; x.lineWidth = w * 0.35; x.stroke(); }
-    ring(r0, 7); ring(r1, 9); ring(r2, 8);
-    x.strokeStyle = '#d9cbac'; x.lineWidth = 6;
-    for (i = 0; i < 12; i++) { a = i / 12 * Math.PI * 2; x.beginPath(); x.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0); x.lineTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1); x.stroke(); }
-    x.lineWidth = 5;
-    for (i = 0; i < 24; i++) { a = (i + 0.5) / 24 * Math.PI * 2; x.beginPath(); x.moveTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1); x.lineTo(cx + Math.cos(a) * r2, cy + Math.sin(a) * r2); x.stroke(); x.beginPath(); x.moveTo(cx + Math.cos(a) * r2, cy + Math.sin(a) * r2); x.lineTo(cx + Math.cos(a) * Rr, cy + Math.sin(a) * Rr); x.stroke(); }
-    // il telaio: tre anelli di modanatura, il più esterno con le perline
-    var fr = [[Rr + 6, 12, '#e8dcbf'], [Rr + 17, 10, '#9f8f70'], [Rr + 28, 13, '#d4c5a5']];
-    fr.forEach(function (f) { x.beginPath(); x.arc(cx, cy, f[0], 0, Math.PI * 2); x.strokeStyle = f[2]; x.lineWidth = f[1]; x.stroke(); });
-    x.fillStyle = '#f0e5ca';
-    for (i = 0; i < 48; i++) { a = i / 48 * Math.PI * 2; x.beginPath(); x.arc(cx + Math.cos(a) * (Rr + 28), cy + Math.sin(a) * (Rr + 28), 3.4, 0, Math.PI * 2); x.fill(); }
-    var sh = x.createRadialGradient(cx, cy, Rr - 4, cx, cy, Rr + 40); sh.addColorStop(0, 'rgba(20,14,8,0)'); sh.addColorStop(0.5, 'rgba(20,14,8,0)'); sh.addColorStop(1, 'rgba(20,14,8,0.25)');
-    x.fillStyle = sh; x.beginPath(); x.arc(cx, cy, Rr + 40, 0, Math.PI * 2); x.fill();
-    x.restore();
-  }
-
-  // ---------------------------------------------------------------- il doccione (la bestia di pietra che sputa l'acqua)
-  function gargoyle(x, X, Y, dir, s, out) {
-    x.save(); x.translate(X, Y); x.scale(dir * s, s);
-    x.beginPath();
-    x.moveTo(0, -14); x.lineTo(34, -20); x.quadraticCurveTo(52, -30, 66, -22); // il collo e la testa
-    x.lineTo(78, -24); x.lineTo(84, -16); x.lineTo(72, -12); x.lineTo(80, -6); x.lineTo(66, -4); // le fauci aperte
-    x.quadraticCurveTo(48, 4, 30, 6); x.lineTo(0, 10); x.closePath();
-    var g = x.createLinearGradient(0, -30, 0, 10); g.addColorStop(0, '#e6d9bb'); g.addColorStop(1, '#5c503e');
-    x.fillStyle = g; x.fill();
-    x.fillStyle = '#3a3026'; x.beginPath(); x.arc(58, -20, 2.4, 0, Math.PI * 2); x.fill(); // l'occhio
-    x.beginPath(); x.moveTo(44, -22); x.lineTo(50, -36); x.lineTo(54, -22); x.fillStyle = '#d2c4a4'; x.fill(); // il corno
-    x.restore();
-    out.spouts.push({ x: X + dir * 80 * s, y: Y - 9 * s, dir: dir });
-    out.gargs.push({ x: X + dir * 45 * s, y: Y - 10 * s, r: 48 * s });
-  }
-  // la chimera seduta sulla balaustra (come la «Stryge»): ali chiuse, il mento sulle mani
-  function chimera(x, X, Y, dir, s) {
-    x.save(); x.translate(X, Y); x.scale(dir * s, s);
-    x.beginPath();
-    x.moveTo(-16, 0); x.lineTo(-14, -26); x.quadraticCurveTo(-18, -48, -6, -58); // la schiena e l'ala
-    x.lineTo(-10, -74); x.lineTo(2, -62); x.quadraticCurveTo(10, -66, 16, -60); // le corna e la testa
-    x.lineTo(24, -54); x.lineTo(18, -46); x.quadraticCurveTo(12, -40, 14, -30); x.lineTo(18, 0); x.closePath();
-    var g = x.createLinearGradient(-18, 0, 24, 0); g.addColorStop(0, '#5d5140'); g.addColorStop(0.6, '#c8b896'); g.addColorStop(1, '#e8dcbf');
-    x.fillStyle = g; x.fill();
-    x.restore();
-  }
-
-  // ---------------------------------------------------------------- le parti grandi
-  function tower(x, X, W, V, R, out, A, side) {
-    var top = 230, G0 = 1625;
-    pier(x, X, top + 40, W, G0 - top - 40, R);
-    // i contrafforti agli angoli, con le riseghe
-    [X - 6, X + W - 44].forEach(function (bx) { pier(x, bx, top + 40, 50, G0 - top - 40, R); [560, 1000, 1400].forEach(function (yy) { cornice(x, bx - 4, bx + 54, yy, 12, out); }); });
-    // la cima: balaustra traforata, pinnacoli agli angoli, chimere
-    cornice(x, X - 14, X + W + 14, top + 40, 18, out, R);
-    balustrade(x, X - 10, X + W + 10, top, 40, out);
-    pinnacle(x, X + 20, top, 34, 120, out); pinnacle(x, X + W - 20, top, 34, 120, out);
-    chimera(x, X + 70, top - 4, 1, 0.9); chimera(x, X + W - 70, top - 4, -1, 0.9);
-    // la cella campanaria: due lancette altissime con le persiane (abat-son)
-    var bw = (W - 150) / 2, by = 330, bh = 220;
-    [X + 62, X + 62 + bw + 26].forEach(function (lx, j) {
-      lancetFrame(x, lx, by, bw, bh, bw * 0.9, out);
-      x.save();
-      x.beginPath(); U.arch(x, lx + bw / 2, by + U.archH(bw / 2, bw * 0.9), bw / 2, bw * 0.9); x.lineTo(lx + bw, by + bh); x.lineTo(lx, by + bh); x.closePath();
-      x.fillStyle = '#140f0c'; x.fill(); x.clip();
-      // la campana dietro le persiane
-      var bcx = lx + bw / 2, bcy = by + 52;
-      var bg = x.createLinearGradient(bcx - 26, 0, bcx + 26, 0); bg.addColorStop(0, '#3b2a16'); bg.addColorStop(0.4, '#8a6a3a'); bg.addColorStop(1, '#2a1d10');
-      x.fillStyle = bg; x.beginPath(); x.moveTo(bcx - 12, bcy - 26); x.quadraticCurveTo(bcx - 16, bcy + 6, bcx - 28, bcy + 30); x.lineTo(bcx + 28, bcy + 30); x.quadraticCurveTo(bcx + 16, bcy + 6, bcx + 12, bcy - 26); x.closePath(); x.fill();
-      for (var ly = by + 70; ly < by + bh; ly += 15) { // le persiane di legno inclinate
-        var lg = x.createLinearGradient(0, ly, 0, ly + 11); lg.addColorStop(0, '#6b5a45'); lg.addColorStop(1, '#2c231a');
-        x.fillStyle = lg; x.fillRect(lx, ly, bw, 11);
-      }
-      x.restore();
-      out.bells.push({ x: bcx, y: bcy, r: 60, side: side, j: j });
-    });
-    // la galleria delle statue (alla stessa altezza della targa)
-    cornice(x, X - 14, X + W + 14, 568, 14, out, R);
-    var nW = W / 4;
-    for (var n = 0; n < 4; n++) { var ncx = X + nW * (n + 0.5); niche(x, ncx, 694, nW - 16, 112); statue(x, ncx, 692, 96, R, 'king', out); }
-    cornice(x, X - 14, X + W + 14, 698, 16, out, R);
-    // le vetrate grandi: due lancette e un oculo sotto un arco (come le finestre gemelle di Notre-Dame)
-    var gw = (W - 170) / 2, gy = 820, gh = 560, ghood = W - 90;
-    x.save();
-    x.beginPath(); U.arch(x, X + W / 2, gy + 10, ghood / 2, ghood * 0.62); x.lineTo(X + W / 2 + ghood / 2, gy + 10); x.closePath();
-    x.fillStyle = '#b3a383'; x.fill(); x.strokeStyle = '#e8dcbf'; x.lineWidth = 8; x.stroke(); x.restore();
-    var ocx = X + W / 2, ocy = gy - 60, ocr = 46;
-    x.beginPath(); x.arc(ocx, ocy, ocr + 10, 0, Math.PI * 2); x.fillStyle = '#e3d6b7'; x.fill();
-    oculus(x, ocx, ocy, ocr);
-    out.glass.push({ kind: 'oculus', x: ocx, y: ocy, r: ocr });
-    [X + 70, X + 70 + gw + 30].forEach(function (lx) {
-      lancetFrame(x, lx, gy, gw, gh, gw * 0.95, out);
-      lancetGlass(x, lx, gy, gw, gh, gw * 0.95, U.rng(5000 + out.glass.length));
-      out.glass.push({ kind: 'lancet', x: lx, y: gy, w: gw, h: gh, r: gw * 0.95 });
-    });
-    colonnette(x, X + 70 + gw + 9, gy + 120, 12, gh - 120);
-    // il doccione sul contrafforte esterno
-    gargoyle(x, side < 0 ? X - 6 : X + W + 6, 556, side, 0.95, out);
-    // lo zoccolo
-    cornice(x, X - 14, X + W + 14, 1440, 16, out, R);
-    blocks(x, X - 10, 1456, W + 20, G0 - 1456, R, 42);
-    // i piccioni sul cornicione della galleria
-    out.perches.push({ x1: X + 20, x2: X + W - 20, y: 568 }, { x1: X + 20, x2: X + W - 20, y: 698 });
-  }
-
-  function sideWall(x, X1, X2, V, R, out, side) {
-    var top = 640, G0 = 1625;
-    if (X2 - X1 < 10) return;
-    blocks(x, X1, top, X2 - X1, G0 - top, R);
-    balustrade(x, X1, X2, top - 34, 34, out);
-    // le campate: contrafforte, finestra alta, contrafforte
-    var bay = 330, start = side < 0 ? X2 : X1;
-    for (var i = 0; i < 8; i++) {
-      var bx = side < 0 ? start - (i + 1) * bay : start + i * bay;
-      if (bx > X2 || bx + bay < X1) continue;
-      var px = side < 0 ? bx : bx + bay - 56;
-      pier(x, px, top - 40, 56, G0 - top + 40, R);
-      pinnacle(x, px + 28, top - 40, 40, 140, out);
-      gargoyle(x, px + (side < 0 ? 0 : 56), top + 30, side, 0.85, out);
-      var wx = side < 0 ? bx + 90 : bx + 50, ww = 150;
-      lancetFrame(x, wx, 820, ww, 560, ww * 0.9, out);
-      lancetGlass(x, wx, 820, ww, 560, ww * 0.9, U.rng(5000 + out.glass.length));
-      out.glass.push({ kind: 'lancet', x: wx, y: 820, w: ww, h: 560, r: ww * 0.9 });
-    }
-    cornice(x, X1, X2, top - 2, 16, out, R);
-    cornice(x, X1, X2, 1440, 16, out, R);
-  }
-
-  function portal(x, R, out, A) {
-    var G0 = 1625;
-    // il muro della facciata centrale
-    blocks(x, 0, 40, 1000, G0 - 40, R);
-    // in cima: la grande galleria (archetti traforati) e la balaustra
-    balustrade(x, 20, 980, 30, 40, out);
-    x.save();
-    for (var i = 0; i < 12; i++) { // gli archetti altissimi
-      var ax = 60 + i * 73.3, aw = 54;
-      x.beginPath(); x.moveTo(ax, 132); x.lineTo(ax, 104); U.arch(x, ax + aw / 2, 104, aw / 2, aw * 0.75); x.lineTo(ax + aw, 132); x.closePath();
-      x.fillStyle = '#1c1612'; x.fill(); x.strokeStyle = '#e2d5b6'; x.lineWidth = 3.5; x.stroke();
-    }
-    x.restore();
-    cornice(x, 10, 990, 70, 12, out, R);
-    cornice(x, 10, 990, 132, 14, out, R);
-    // il rosone nel suo riquadro, con i trafori ciechi negli angoli
-    var cx = 500, cy = 342, Rr = 188;
-    x.fillStyle = '#b9a989'; x.fillRect(cx - Rr - 46, cy - Rr - 38, (Rr + 46) * 2, (Rr + 38) * 2 - 4);
-    x.strokeStyle = '#e8dcbf'; x.lineWidth = 6; x.strokeRect(cx - Rr - 46, cy - Rr - 38, (Rr + 46) * 2, (Rr + 38) * 2 - 4);
-    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(function (s) { // i trilobi negli angoli
-      var tx = cx + s[0] * (Rr + 18), ty = cy + s[1] * (Rr + 8);
-      x.beginPath(); x.arc(tx, ty, 17, 0, Math.PI * 2); x.fillStyle = '#3a3128'; x.fill(); x.strokeStyle = '#e3d6b8'; x.lineWidth = 3; x.stroke();
-    });
-    rose(x, cx, cy, Rr, U.rng(5000 + out.glass.length), A.stemma, 'both');
-    out.rose = { x: cx, y: cy, r: Rr };
-    out.glass.push({ kind: 'rose', x: cx, y: cy, r: Rr });
-    // le lancette cieche ai lati del rosone e i contrafforti con i pinnacoli
-    [[58, 150], [818, 150]].forEach(function (b) {
-      for (var j = 0; j < 2; j++) { var lx = b[0] + 4 + j * 64; x.save(); x.beginPath(); U.arch(x, lx + 24, 210, 24, 38); x.lineTo(lx + 48, 520); x.lineTo(lx, 520); x.closePath(); x.fillStyle = '#4a4034'; x.fill(); x.strokeStyle = '#e6d9bb'; x.lineWidth = 3; x.stroke(); x.restore(); }
-    });
-    pier(x, 0, 0, 52, 1625, R); pier(x, 948, 0, 52, 1625, R);
-    pinnacle(x, 26, 40, 46, 150, out); pinnacle(x, 974, 40, 46, 150, out);
-    // la galleria della Vergine (balaustra) sotto il rosone
-    cornice(x, -6, 1006, 540, 14, out, R);
-    balustrade(x, 20, 980, 554, 22, null);
-    // il fregio con la targa e le statue ai lati
-    x.fillStyle = '#9f8f6f'; x.fillRect(52, 576, 896, 124);
-    [[94], [906]].forEach(function (s) { niche(x, s[0], 694, 78, 112); statue(x, s[0], 692, 98, R, 'king', out); });
-    cornice(x, -6, 1006, 700, 16, out, R);
-    out.perches.push({ x1: 70, x2: 930, y: 540 }, { x1: 30, x2: 970, y: 700 });
-    // il portale: gli archivolti (toro, statuine, gola, foglie, cappello con i gattoni) e gli stipiti strombati
-    var ys = 1135, hw = 200, r = 303;
-    var rings = [
-      [168, '#d9cbab', 'hood'], [140, '#5b4f3f', 'gola'], [112, '#cdbd9d', 'figs'], [84, '#3f362b', 'gola'], [56, '#d3c4a4', 'figs'], [28, '#4a4033', 'toro'], [0, '#c4b494', 'toro']
-    ];
-    rings.forEach(function (rg) {
-      var o = rg[0];
-      x.beginPath(); U.arch(x, 500, ys, hw + o + 28, r + o + 28); x.lineTo(500 + hw + o + 28, 1580); x.lineTo(500 - hw - o - 28, 1580); x.closePath();
-      x.fillStyle = rg[1]; x.fill();
-      x.save(); x.beginPath(); U.arch(x, 500, ys, hw + o + 27, r + o + 27); x.lineTo(500 + hw + o + 27, 1580); x.moveTo(500 - hw - o - 27, 1580); x.lineTo(500 - hw - o - 27, ys);
-      x.strokeStyle = 'rgba(14,9,5,0.55)'; x.lineWidth = 4; x.stroke(); x.restore();
-      if (rg[2] === 'figs') { // le statuine lungo l'arco
-        var rr = r + o + 14, hh = hw + o + 14, d = Math.acos((rr - hh) / rr), n = 9;
-        for (var s = 0; s < 2; s++) for (var k = 0; k < n; k++) {
-          var t = (k + 0.5) / n, ang = s === 0 ? Math.PI + d * t : -d * (1 - t), ccx = s === 0 ? 500 - hh + rr : 500 + hh - rr;
-          var fx = ccx + Math.cos(ang) * rr, fy = ys + Math.sin(ang) * rr;
-          x.save(); x.translate(fx, fy); x.rotate(ang + Math.PI / 2 + (s === 0 ? 0 : 0));
-          x.fillStyle = '#efe3c6'; x.beginPath(); x.ellipse(0, 0, 7, 11, 0, 0, Math.PI * 2); x.fill();
-          x.fillStyle = 'rgba(40,30,20,0.5)'; x.beginPath(); x.ellipse(2, 3, 5, 8, 0, 0, Math.PI * 2); x.fill();
-          x.fillStyle = '#e2d5b7'; x.beginPath(); x.arc(0, -11, 4.5, 0, Math.PI * 2); x.fill();
-          x.restore();
-        }
-        for (var yy = ys + 30; yy < 1560; yy += 46) { // e sugli stipiti
-          [500 - hw - o - 14, 500 + hw + o + 14].forEach(function (sx) { x.fillStyle = '#efe3c6'; x.beginPath(); x.ellipse(sx, yy, 7, 12, 0, 0, Math.PI * 2); x.fill(); x.fillStyle = 'rgba(40,30,20,0.45)'; x.beginPath(); x.ellipse(sx + 2, yy + 3, 5, 9, 0, 0, Math.PI * 2); x.fill(); });
-        }
-      } else if (rg[2] === 'toro') {
-        x.save(); x.beginPath(); U.arch(x, 500, ys, hw + o + 14, r + o + 14); x.lineTo(500 + hw + o + 14, 1580); x.moveTo(500 - hw - o - 14, 1580); x.lineTo(500 - hw - o - 14, ys);
-        x.strokeStyle = 'rgba(255,248,228,0.55)'; x.lineWidth = 5; x.stroke(); x.restore();
-      } else if (rg[2] === 'hood') { // il cappello con i gattoni e il fiore in cima
-        x.save(); x.beginPath(); U.arch(x, 500, ys, hw + o + 28, r + o + 28); x.strokeStyle = '#efe4c8'; x.lineWidth = 6; x.stroke(); x.restore();
-        var rh = r + o + 30, hh2 = hw + o + 30, dd = Math.acos((rh - hh2) / rh);
-        for (var s2 = 0; s2 < 2; s2++) for (var q = 1; q < 10; q++) {
-          var tt = q / 10, an = s2 === 0 ? Math.PI + dd * tt : -dd * (1 - tt), c2 = s2 === 0 ? 500 - hh2 + rh : 500 + hh2 - rh;
-          x.fillStyle = '#e4d7b8'; x.beginPath(); x.arc(c2 + Math.cos(an) * (rh + 6), ys + Math.sin(an) * (rh + 6), 6.5, 0, Math.PI * 2); x.fill();
-        }
-        var apex = ys - U.archH(hw + o + 28, r + o + 28);
-        x.fillStyle = '#ecdfc2'; x.beginPath(); x.arc(500, apex - 12, 11, 0, Math.PI * 2); x.fill();
-        x.beginPath(); x.moveTo(486, apex - 8); x.quadraticCurveTo(500, apex - 44, 514, apex - 8); x.fill();
-      }
-    });
-    // l'ombra dentro la strombatura (più scuro verso la porta)
-    var sg = x.createRadialGradient(500, 1240, 160, 500, 1200, 420); sg.addColorStop(0, 'rgba(15,10,6,0.5)'); sg.addColorStop(1, 'rgba(15,10,6,0)');
-    x.fillStyle = sg; x.beginPath(); U.arch(x, 500, ys, hw + 196, r + 196); x.lineTo(500 + hw + 196, 1580); x.lineTo(500 - hw - 196, 1580); x.closePath(); x.fill();
-    // le grandi statue sugli stipiti
-    [[228, 'saint'], [772, 'saint']].forEach(function (s) {
-      var bg = x.createLinearGradient(s[0] - 62, 0, s[0] + 62, 0); bg.addColorStop(0, 'rgba(12,8,5,0)'); bg.addColorStop(0.5, 'rgba(12,8,5,0.62)'); bg.addColorStop(1, 'rgba(12,8,5,0)');
-      x.fillStyle = bg; x.beginPath(); x.moveTo(s[0] - 62, 1452); x.lineTo(s[0] - 62, 1150); U.arch(x, s[0], 1150, 62, 80); x.lineTo(s[0] + 62, 1452); x.closePath(); x.fill();
-      x.fillStyle = '#d6c7a6'; x.beginPath(); x.moveTo(s[0] - 56, 1118); U.arch(x, s[0], 1118, 56, 74); x.lineTo(s[0] + 56, 1118); x.closePath(); x.fill(); // il baldacchino
-      statue(x, s[0], 1430, 330, R, s[1], out); x.fillStyle = '#d8c9a9'; x.fillRect(s[0] - 40, 1430, 80, 22); x.fillStyle = 'rgba(20,14,8,0.45)'; x.fillRect(s[0] - 40, 1450, 80, 3); });
-    [[150], [850]].forEach(function (s) { colonnette(x, s[0] - 7, 1150, 14, 420); });
-    // il vano della porta (le ante le mette il sito sopra) e la soglia
-    x.beginPath(); U.arch(x, 500, ys, hw, r); x.lineTo(700, 1620); x.lineTo(300, 1620); x.closePath();
-    x.fillStyle = '#0d0907'; x.fill();
-    cornice(x, -6, 1006, 1566, 14, out, R);
-    blocks(x, 0, 1580, 1000, 45, R, 45);
-    // le lanterne ai lati del portale
-    [[118, 1150], [882, 1150]].forEach(function (l) {
-      x.fillStyle = '#1b1612'; x.fillRect(l[0] - 3, l[1] - 40, 6, 40); x.fillRect(l[0] - 22, l[1] - 4, 44, 6);
-      x.beginPath(); x.moveTo(l[0] - 18, l[1]); x.lineTo(l[0] + 18, l[1]); x.lineTo(l[0] + 14, l[1] + 58); x.lineTo(l[0] - 14, l[1] + 58); x.closePath();
-      x.fillStyle = '#ffcf7a'; x.fill(); x.strokeStyle = '#1b1612'; x.lineWidth = 4; x.stroke();
-      x.beginPath(); x.moveTo(l[0] - 20, l[1]); x.lineTo(l[0], l[1] - 22); x.lineTo(l[0] + 20, l[1]); x.closePath(); x.fillStyle = '#1b1612'; x.fill();
-      x.fillRect(l[0] - 16, l[1] + 56, 32, 7);
-      out.lamps.push({ x: l[0], y: l[1] + 30, r: 360 });
-    });
-  }
-
-  function sign(x, P) {
-    var X = 150, Y = 590, W = 700, H = 96;
-    x.save();
-    x.fillStyle = 'rgba(10,8,6,0.45)'; x.fillRect(X + 6, Y + 8, W, H);
-    var g = x.createLinearGradient(0, Y, 0, Y + H); g.addColorStop(0, '#24232c'); g.addColorStop(1, '#14131a');
-    x.fillStyle = g; x.fillRect(X, Y, W, H);
-    x.strokeStyle = '#b8954d'; x.lineWidth = 4; x.strokeRect(X + 7, Y + 7, W - 14, H - 14);
-    x.strokeStyle = 'rgba(184,149,77,0.55)'; x.lineWidth = 1.5; x.strokeRect(X + 14, Y + 14, W - 28, H - 28);
-    var gold = x.createLinearGradient(0, Y + 18, 0, Y + 70); gold.addColorStop(0, '#f6dc8e'); gold.addColorStop(0.55, '#d2a54e'); gold.addColorStop(1, '#a87b31');
-    x.fillStyle = gold; x.textAlign = 'center'; x.textBaseline = 'alphabetic';
-    x.font = '700 52px LuxCinzel, Cinzel, Georgia, serif';
-    if (x.letterSpacing !== undefined) x.letterSpacing = '4px';
-    x.fillText('LUX COMICS', 500, Y + 60);
-    x.font = '400 17px LuxCinzel, Cinzel, Georgia, serif';
-    if (x.letterSpacing !== undefined) x.letterSpacing = '7px';
-    x.fillText('THE LITERARY SOCIETY', 500, Y + 83);
-    if (x.letterSpacing !== undefined) x.letterSpacing = '0px';
-    [X + 44, X + W - 44].forEach(function (sx) { x.save(); x.translate(sx, Y + 50); x.beginPath(); for (var i = 0; i < 8; i++) { var a = i * Math.PI / 4, r = i % 2 ? 4 : 13; x.lineTo(Math.cos(a) * r, Math.sin(a) * r); } x.closePath(); x.fill(); x.restore(); });
-    x.restore();
-  }
-  // il sagrato: le lastre di pietra, il gradino davanti alla porta
-  function ground(x, V, R, P) {
-    var G0 = 1625, Y1 = V.y1 + 4;
-    var g = x.createLinearGradient(0, G0, 0, Y1); g.addColorStop(0, '#8d8068'); g.addColorStop(1, '#5f5546');
-    x.fillStyle = g; x.fillRect(V.x0 - 10, G0, V.x1 - V.x0 + 20, Y1 - G0);
-    x.strokeStyle = 'rgba(30,22,14,0.45)'; x.lineWidth = 1.6;
-    for (var yy = G0 + 14, n = 0; yy < Y1; yy += 14 + n * 6, n++) { x.beginPath(); x.moveTo(V.x0 - 10, yy); x.lineTo(V.x1 + 10, yy); x.stroke(); }
-    for (var xx = Math.floor(V.x0 / 90) * 90; xx < V.x1; xx += 90) { x.beginPath(); x.moveTo(xx, G0); x.lineTo(500 + (xx - 500) * 1.35, Y1); x.stroke(); }
-    x.fillStyle = '#b3a385'; x.fillRect(270, 1618, 460, 10); x.fillStyle = 'rgba(20,14,8,0.45)'; x.fillRect(270, 1627, 460, 3);
-  }
-
-  // ---------------------------------------------------------------- la luce: notte, alba, giorno, tramonto; il cielo coperto
-  var LIGHT = {
-    notte: { amb: '#28325a', key: [170, 190, 240], keyA: 0.10, warm: 0.6, moon: 1, flood: 1 },
-    alba: { amb: '#c9b6b0', key: [255, 196, 160], keyA: 0.2, warm: 0.3, sunX: 1 },
-    giorno: { amb: '#f2ece0', key: [255, 246, 222], keyA: 0.22, warm: 0.0, sunX: 1 },
-    tramonto: { amb: '#bd9a88', key: [255, 160, 96], keyA: 0.26, warm: 0.45, sunX: -1, flood: 0 }
+  var REAL = {
+    tall: { s: 1.17371, ox: 0, oy: -283.75587, w: 852, h: 1846, glass: [256, 399],
+      rose: [498.27, 381.88, 192.34],
+      // dove si posa la neve (x1, x2, y, spessore 0..1) e dove stanno i piccioni (x1, x2, y)
+      ledges: [[82, 919, 30.8, 1], [9, 82, -13.8, 0.8], [919, 992, -13.8, 0.8], [0, 1000, 132.9, 0.7], [88, 205, 561.3, 0.6], [798, 915, 561.3, 0.6],
+        [0, 257, 596.5, 0.7], [739, 1000, 596.5, 0.7], [100, 901, 629.4, 0.9], [0, 1000, 772.6, 0.6], [164, 252, 1157.5, 0.5], [745, 836, 1157.5, 0.5], [0, 82, 1400.5, 0.5], [919, 1000, 1400.5, 0.5]],
+      perches: [[100, 900, 30.8], [12, 80, -13.8], [921, 989, -13.8]],
+      lamps: [[41, 1490, 320], [957, 1490, 320]],
+      th: { arch: [500, 388.5, 772.6, 1206.9], swags: [[90, 250, 150], [750, 910, 150]], bows: [[124, 1195], [876, 1195]], year: [500, -48],
+        sills: [[146, 561.3], [856, 561.3]], webs: [[118, 784, 0], [882, 784, 1]], hearts: [[46, 520, 20], [954, 520, 20], [300, 925, 13], [700, 925, 13]],
+        streamers: [[110, 150, 250, 400, 600, 750, 850, 890], 150], stockings: [[105, 165, 225, 775, 835, 895], 150], masks: [[150, 1130], [850, 1130]] } },
+    wide: { s: 1.71091, ox: -810.55435, oy: -39.57927, w: 1536, h: 1024, glass: [0, 70],
+      rose: [503.75, 340.58, 194.29],
+      ledges: [[-37, 1046, 3.2, 1], [-516, -37, 199.9, 0.9], [1046, 1525, 199.9, 0.9], [-811, -516, 613.9, 0.9], [1525, 1818, 613.9, 0.9], [70, 936, 590, 0.9],
+        [-760, -540, 1431.7, 0.6], [-450, -100, 1431.7, 0.6], [1100, 1450, 1431.7, 0.6], [1540, 1760, 1431.7, 0.6], [-37, 1046, 760, 0.6]],
+      perches: [[-20, 1030, 3.2], [-500, -60, 199.9], [1060, 1510, 199.9], [-800, -530, 613.9], [1540, 1800, 613.9]],
+      lamps: [[-742, 1555, 260], [-503, 1555, 260], [-38, 1555, 300], [124, 1555, 300], [876, 1555, 300], [1038, 1555, 300], [1503, 1555, 260], [1742, 1555, 260]],
+      th: { arch: [502.5, 423.4, 738.8, 1158], swags: [[-30, 330, 60], [680, 1040, 60], [-505, -50, 205], [1055, 1510, 205]], bows: [[88, 1150], [917, 1150]], year: [1660, 420],
+        sills: [[-600, 1431.7], [1600, 1431.7]], webs: [[90, 750, 0], [915, 750, 1]], hearts: [[-37, 520, 22], [1046, 520, 22], [300, 905, 13], [700, 905, 13]],
+        streamers: [[-20, 40, 100, 160, 220, 820, 880, 940, 1000], 60], stockings: [[-10, 60, 130, 870, 940, 1010], 60], masks: [[130, 1120], [875, 1120]] } }
   };
-  LX.LIGHT = LIGHT;
-  function light(x, V, P, out) {
-    var L = LIGHT[P.tod] || LIGHT.notte, W = V.x1 - V.x0 + 40, H = V.y1 - V.y0 + 40;
-    x.save();
-    x.globalCompositeOperation = 'source-atop';
-    // il cielo coperto spegne i contrasti
-    if (P.overcast > 0) { x.globalCompositeOperation = 'source-atop'; x.fillStyle = 'rgba(120,124,130,' + (0.22 * P.overcast) + ')'; x.fillRect(V.x0 - 20, V.y0 - 20, W, H); }
-    if (L.flood) { // di notte: pietra × luce (il cielo, i fari dal sagrato, le lanterne): la facciata dorata contro il cielo blu
-      var lm = U.canvas(x.canvas.width, x.canvas.height), m = lm.getContext('2d'); m.setTransform(x.getTransform());
-      m.fillStyle = L.amb; m.fillRect(V.x0 - 20, V.y0 - 20, W, H);
-      m.globalCompositeOperation = 'lighter';
-      var fl = (P.overcast > 0.9 ? 0.5 : 1);
-      var fg = m.createLinearGradient(0, 1700, 0, -60);
-      fg.addColorStop(0, 'rgba(255,170,90,' + 0.62 * fl + ')'); fg.addColorStop(0.4, 'rgba(240,160,90,' + 0.42 * fl + ')'); fg.addColorStop(1, 'rgba(220,150,95,' + 0.16 * fl + ')');
-      m.fillStyle = fg; m.fillRect(V.x0 - 20, V.y0 - 20, W, H);
-      (out.piers || []).forEach(function (pr) {
-        var cx = pr[0] + pr[2] / 2, cg = m.createLinearGradient(0, 1625, 0, 120);
-        cg.addColorStop(0, 'rgba(255,200,130,' + 0.4 * fl + ')'); cg.addColorStop(1, 'rgba(255,200,130,0)');
-        m.fillStyle = cg; m.beginPath(); m.moveTo(cx - 40, 1625); m.lineTo(cx - 110, 120); m.lineTo(cx + 110, 120); m.lineTo(cx + 40, 1625); m.closePath(); m.fill();
-      });
-      if (L.moon && P.overcast < 0.6) { var mg = m.createLinearGradient(V.x1, V.y0, V.x0, V.y1); mg.addColorStop(0, 'rgba(120,140,200,0.35)'); mg.addColorStop(1, 'rgba(0,0,0,0)'); m.fillStyle = mg; m.fillRect(V.x0 - 20, V.y0 - 20, W, H); }
-      out.lamps.forEach(function (l) { var g = m.createRadialGradient(l.x, l.y, 8, l.x, l.y, l.r); g.addColorStop(0, 'rgba(255,200,120,0.9)'); g.addColorStop(0.4, 'rgba(255,170,90,0.25)'); g.addColorStop(1, 'rgba(255,160,80,0)'); m.fillStyle = g; m.fillRect(l.x - l.r, l.y - l.r, l.r * 2, l.r * 2); });
-      x.save(); x.setTransform(1, 0, 0, 1, 0, 0); x.globalCompositeOperation = 'multiply'; x.drawImage(lm, 0, 0); x.restore();
-    } else { x.globalCompositeOperation = 'multiply'; x.fillStyle = L.amb; x.fillRect(V.x0 - 20, V.y0 - 20, W, H); }
-    // la luce principale: dall'alto a sinistra di giorno, bassa e calda all'alba e al tramonto
-    x.globalCompositeOperation = 'soft-light';
-    var kg = P.tod === 'tramonto' ? x.createLinearGradient(V.x1, 0, V.x0, 0) : x.createLinearGradient(V.x0, V.y0, V.x1, V.y1);
-    var ka = L.keyA * (1 - 0.7 * P.overcast);
-    kg.addColorStop(0, U.rgb(L.key, ka * 2.2)); kg.addColorStop(0.6, U.rgb(L.key, ka * 0.6)); kg.addColorStop(1, 'rgba(0,0,0,' + ka + ')');
-    x.fillStyle = kg; x.fillRect(V.x0 - 20, V.y0 - 20, W, H);
-    // bagnato: la pietra più scura
-    if (P.wet > 0) { x.globalCompositeOperation = 'multiply'; x.fillStyle = 'rgba(150,145,140,' + (0.55 * P.wet) + ')'; x.fillRect(V.x0 - 20, V.y0 - 20, W, H); }
-    // di notte la luna (da destra, fredda) e il riverbero colorato delle vetrate sulla pietra intorno
-    if (P.tod === 'notte' || P.tod === 'tramonto') {
-      x.globalCompositeOperation = 'screen';
-      out.glass.forEach(function (gl) {
-        var cx = gl.kind === 'lancet' ? gl.x + gl.w / 2 : gl.x, cy = gl.kind === 'lancet' ? gl.y + gl.h * 0.55 : gl.y, rr = gl.kind === 'lancet' ? gl.h * 0.75 : gl.r * 2.2;
-        var g = x.createRadialGradient(cx, cy, rr * 0.2, cx, cy, rr);
-        g.addColorStop(0, 'rgba(90,70,170,0.22)'); g.addColorStop(0.5, 'rgba(150,40,70,0.08)'); g.addColorStop(1, 'rgba(0,0,0,0)');
-        x.fillStyle = g; x.fillRect(cx - rr, cy - rr, rr * 2, rr * 2);
-      });
+  LX.REAL = REAL;
+  var G0 = 1625;
+  function ok(im) { return im && im.complete && im.naturalWidth > 0 ? im : null; }
+  function modeOf(A) { return A && A.mode === 'wide' ? 'wide' : 'tall'; }
+  // l'immagine al suo posto; oltre i bordi la sua immagine allo specchio (che si spegne verso il buio), e il pavimento che continua sotto
+  function place(x, V, img, M, alpha) {
+    var W = M.w * M.s, H = M.h * M.s;
+    x.save(); x.globalAlpha = alpha;
+    x.drawImage(img, M.ox, M.oy, W, H);
+    if (V.x0 < M.ox) { x.save(); x.translate(M.ox, 0); x.scale(-1, 1); x.drawImage(img, 0, M.oy, W, H); x.restore(); }
+    if (V.x1 > M.ox + W) { x.save(); x.translate(M.ox + 2 * W, 0); x.scale(-1, 1); x.drawImage(img, 0, M.oy, W, H); x.restore(); }
+    if (V.y1 > M.oy + H - 2) { // (il pavimento più giù: l'ultima striscia dell'immagine, allungata)
+      var sh = Math.min(40, M.h * 0.04);
+      x.drawImage(img, 0, M.h - sh, M.w, sh, M.ox, M.oy + H - 2, W, V.y1 - (M.oy + H) + 12);
+      if (V.x0 < M.ox) { x.save(); x.translate(M.ox, 0); x.scale(-1, 1); x.drawImage(img, 0, M.h - sh, M.w, sh, 0, M.oy + H - 2, W, V.y1 - (M.oy + H) + 12); x.restore(); }
+      if (V.x1 > M.ox + W) { x.save(); x.translate(M.ox + 2 * W, 0); x.scale(-1, 1); x.drawImage(img, 0, M.h - sh, M.w, sh, 0, M.oy + H - 2, W, V.y1 - (M.oy + H) + 12); x.restore(); }
     }
-    if (L.sunX && P.overcast < 0.7) { // le ombre portate dei contrafforti (il sole di lato)
-      x.globalCompositeOperation = 'multiply';
-      (out.piers || []).forEach(function (pr) {
-        var sx = L.sunX > 0 ? pr[0] + pr[2] : pr[0], sw = 46 * (1 - P.overcast), g = x.createLinearGradient(sx, 0, sx + L.sunX * sw, 0);
-        g.addColorStop(0, 'rgba(70,60,80,0.55)'); g.addColorStop(1, 'rgba(70,60,80,0)');
-        x.fillStyle = g; x.fillRect(Math.min(sx, sx + L.sunX * sw), pr[1], sw, pr[3]);
-      });
-    }
-    x.globalCompositeOperation = 'screen';
-    // le lanterne (calde) e il chiarore del portale
-    if (L.warm > 0) out.lamps.forEach(function (l) {
-      var g = x.createRadialGradient(l.x, l.y, 10, l.x, l.y, l.r);
-      g.addColorStop(0, 'rgba(255,190,110,' + (0.42 * L.warm) + ')'); g.addColorStop(0.35, 'rgba(255,160,80,' + (0.16 * L.warm) + ')'); g.addColorStop(1, 'rgba(255,150,70,0)');
-      x.fillStyle = g; x.fillRect(l.x - l.r, l.y - l.r, l.r * 2, l.r * 2);
-    });
     x.restore();
   }
-
-  function dayGlass(x, P, out) {
-    if (P.tod === 'notte') return;
-    var dark = P.tod === 'tramonto' ? 0.45 : 0.55;
-    out.glass.forEach(function (g) {
-      x.save(); x.beginPath();
-      if (g.kind === 'lancet') { U.arch(x, g.x + g.w / 2, g.y + U.archH(g.w / 2, g.r), g.w / 2, g.r); x.lineTo(g.x + g.w, g.y + g.h); x.lineTo(g.x, g.y + g.h); x.closePath(); }
-      else x.arc(g.x, g.y, g.r, 0, Math.PI * 2);
-      x.clip();
-      x.globalCompositeOperation = 'multiply'; x.fillStyle = 'rgba(40,46,70,' + dark + ')'; x.fill();
-      x.globalCompositeOperation = 'screen';
-      var top = g.kind === 'lancet' ? g.y : g.y - g.r, bot = g.kind === 'lancet' ? g.y + g.h : g.y + g.r;
-      var rg = x.createLinearGradient(0, top, 0, bot); rg.addColorStop(0, 'rgba(190,210,235,0.32)'); rg.addColorStop(0.45, 'rgba(190,210,235,0.06)'); rg.addColorStop(1, 'rgba(190,210,235,0.14)');
-      x.fillStyle = rg; x.fill();
-      x.restore();
-    });
+  // oltre i bordi (lo specchio) la facciata si spegne nel buio, come fuori dalla luce dei fari
+  function edgeFade(x, V, M, night) {
+    var W = M.w * M.s, a0 = M.ox, a1 = M.ox + W, dark = night ? 'rgba(8,8,16,' : 'rgba(40,40,46,';
+    x.save(); x.globalCompositeOperation = 'source-atop';
+    if (V.x0 < a0) { var g = x.createLinearGradient(a0, 0, a0 - 700, 0); g.addColorStop(0, dark + '0)'); g.addColorStop(1, dark + (night ? '0.85)' : '0.55)')); x.fillStyle = g; x.fillRect(V.x0 - 20, V.y0 - 20, a0 - V.x0 + 20, V.y1 - V.y0 + 40); }
+    if (V.x1 > a1) { var h = x.createLinearGradient(a1, 0, a1 + 700, 0); h.addColorStop(0, dark + '0)'); h.addColorStop(1, dark + (night ? '0.85)' : '0.55)')); x.fillStyle = h; x.fillRect(a1, V.y0 - 20, V.x1 - a1 + 20, V.y1 - V.y0 + 40); }
+    x.restore();
   }
-  // ---------------------------------------------------------------- la neve posata (sui cornicioni, le statue, i davanzali)
-  function snow(x, V, P, out) {
+  // la neve posata sui cornicioni, sulle balaustre, sui davanzali, sulla scritta; e per terra
+  function snow(x, V, P, D) {
     if (!(P.snow > 0)) return;
-    var R = U.rng(77), L = P.tod === 'giorno' ? '#f7f9fc' : P.tod === 'notte' ? '#9eabcf' : '#e3d3d6';
+    var R = U.rng(77), L = P.tod === 'giorno' ? '#f6f8fc' : P.tod === 'notte' ? '#aab6d6' : '#e6d8db';
     x.save();
-    out.ledges.forEach(function (l) {
-      var w = l.x2 - l.x1; if (w <= 0) return;
-      var t = (5 + 9 * l.d) * P.snow, n = Math.max(2, Math.round(w / 14));
-      x.beginPath(); x.moveTo(l.x1 - 1, l.y + 1);
-      for (var i = 0; i <= n; i++) { var px = l.x1 + w * i / n, bump = Math.sin(i / n * Math.PI); x.lineTo(px, l.y - t * (0.55 + 0.45 * bump) - R() * t * 0.25); }
-      x.lineTo(l.x2 + 1, l.y + 1);
-      // qua e là la neve sborda un po'
-      x.closePath();
-      var g = x.createLinearGradient(0, l.y - t, 0, l.y + 2); g.addColorStop(0, L); g.addColorStop(1, 'rgba(150,170,210,0.9)');
+    D.ledges.forEach(function (l) {
+      var w = l[1] - l[0]; if (w <= 0) return;
+      var t = (4 + 8 * l[3]) * P.snow, n = Math.max(2, Math.round(w / 14));
+      x.beginPath(); x.moveTo(l[0] - 1, l[2] + 1);
+      for (var i = 0; i <= n; i++) { var px = l[0] + w * i / n; x.lineTo(px, l[2] - t * (0.55 + 0.45 * Math.sin(i / n * Math.PI)) - R() * t * 0.25); }
+      x.lineTo(l[1] + 1, l[2] + 1); x.closePath();
+      var g = x.createLinearGradient(0, l[2] - t, 0, l[2] + 2); g.addColorStop(0, L); g.addColorStop(1, 'rgba(160,178,214,0.92)');
       x.fillStyle = g; x.fill();
-      if (l.d >= 0.8 && R() < 0.5 * P.snow) { // un ghiacciolo
-        for (var k = 0; k < 3; k++) { var ix = l.x1 + R() * w, il = 6 + R() * 22; x.beginPath(); x.moveTo(ix - 2, l.y + 1); x.lineTo(ix, l.y + il); x.lineTo(ix + 2, l.y + 1); x.fillStyle = 'rgba(220,232,250,0.8)'; x.fill(); }
-      }
     });
-    // per terra
-    var gy = 1625, Y1 = V.y1 + 4;
-    var gg = x.createLinearGradient(0, gy - 6, 0, Y1); gg.addColorStop(0, L); gg.addColorStop(1, P.tod === 'notte' ? 'rgba(92,104,140,1)' : 'rgba(160,178,215,1)');
-    x.fillStyle = gg; x.beginPath(); x.moveTo(V.x0 - 10, Y1);
-    for (var xx = V.x0 - 10; xx <= V.x1 + 10; xx += 30) x.lineTo(xx, gy - 4 - 6 * P.snow - Math.sin(xx * 0.013) * 5 * P.snow - R() * 3);
-    x.lineTo(V.x1 + 10, Y1); x.closePath(); x.globalAlpha = Math.min(1, 0.4 + P.snow); x.fill();
+    var Y1 = V.y1 + 4, gg = x.createLinearGradient(0, G0 - 6, 0, Y1);
+    gg.addColorStop(0, L); gg.addColorStop(1, P.tod === 'notte' ? 'rgba(96,108,146,1)' : 'rgba(164,182,218,1)');
+    x.fillStyle = gg; x.globalAlpha = Math.min(1, 0.35 + P.snow * 0.9);
+    x.beginPath(); x.moveTo(V.x0 - 10, Y1);
+    for (var xx = V.x0 - 10; xx <= V.x1 + 10; xx += 30) x.lineTo(xx, G0 - 2 - 5 * P.snow - Math.sin(xx * 0.013) * 4 * P.snow - R() * 3);
+    x.lineTo(V.x1 + 10, Y1); x.closePath(); x.fill();
     x.restore();
   }
-
-  // l'acqua: i riflessi delle luci sul selciato bagnato
-  function wetGround(x, V, P, out) {
-    if (!(P.wet > 0)) return;
-    x.save(); x.globalCompositeOperation = 'lighter';
-    var warm = (LIGHT[P.tod] || LIGHT.notte).warm;
-    out.lamps.forEach(function (l) {
-      var g = x.createLinearGradient(0, 1625, 0, V.y1); g.addColorStop(0, 'rgba(255,190,110,' + (0.35 * P.wet * Math.max(warm, 0.2)) + ')'); g.addColorStop(1, 'rgba(255,190,110,0)');
-      x.fillStyle = g; x.fillRect(l.x - 14, 1625, 28, V.y1 - 1625);
-    });
-    var sky = x.createLinearGradient(0, 1625, 0, V.y1); sky.addColorStop(0, 'rgba(170,190,220,' + (0.16 * P.wet) + ')'); sky.addColorStop(1, 'rgba(170,190,220,0)');
-    x.fillStyle = sky; x.fillRect(V.x0, 1625, V.x1 - V.x0, V.y1 - 1625);
-    x.restore();
-  }
-
-  // ---------------------------------------------------------------- tutto insieme
+  LX.LIGHT = LX.LIGHT || {};
   LX.drawFacade = function (cv, V, P, A) {
-    var x = cv.getContext('2d'), dpr = V.dpr;
+    var x = cv.getContext('2d'), dpr = V.dpr, mode = modeOf(A), D = REAL[mode], M = D, im = (A && A.real && A.real[mode]) || {};
     x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
     x.setTransform(dpr * V.k, 0, 0, dpr * V.k, dpr * V.ox, dpr * V.oy);
-    PIERS = [];
-    var R = U.rng(1163), out = { ledges: [], spouts: [], gargs: [], perches: [], glass: [], lamps: [], bells: [], rose: null, towers: [] };
-    var TW = 420, gap = 12;
-    // dietro: i muri laterali; poi le torri; poi la facciata centrale; davanti il sagrato
-    sideWall(x, V.x0 - 20, -gap - TW, V, R, out, -1);
-    sideWall(x, 1000 + gap + TW, V.x1 + 20, V, R, out, 1);
-    if (V.x0 < -gap) { tower(x, -gap - TW, TW, V, R, out, A, -1); out.towers.push([-gap - TW, -gap]); }
-    if (V.x1 > 1000 + gap) { tower(x, 1000 + gap, TW, V, R, out, A, 1); out.towers.push([1000 + gap, 1000 + gap + TW]); }
-    portal(x, R, out, A);
-    ground(x, V, R, P);
-    var mask = U.canvas(cv.width, cv.height); mask.getContext('2d').drawImage(cv, 0, 0);
-    grain(x, V);
-    light(x, V, P, out);
-    dayGlass(x, P, out);
-    sign(x, P);
-    x.save(); x.setTransform(1, 0, 0, 1, 0, 0); x.globalCompositeOperation = 'destination-in'; x.drawImage(mask, 0, 0); x.restore();
-    x.setTransform(dpr * V.k, 0, 0, dpr * V.k, dpr * V.ox, dpr * V.oy);
-    snow(x, V, P, out);
-    wetGround(x, V, P, out);
-    out.piers = PIERS;
+    var nightI = ok(im.notte), dayI = ok(im.giorno), tod = P.tod, night = tod === 'notte';
+    var out = { ledges: [], spouts: [], gargs: [], perches: [], glass: [], lamps: [], bells: [], rose: null, towers: [], th: {}, real: mode, piers: [] };
+    // quale luce: di notte l'immagine di notte, di giorno quella di giorno; all'alba e al tramonto un po' e un po'
+    var base = night ? (nightI || dayI) : (tod === 'giorno' ? (dayI || nightI) : (dayI || nightI));
+    if (base) {
+      place(x, V, base, M, 1);
+      if ((tod === 'alba' || tod === 'tramonto') && dayI && nightI) place(x, V, nightI, M, tod === 'tramonto' ? 0.55 : 0.35);
+      x.save(); x.globalCompositeOperation = 'source-atop';
+      if (tod === 'tramonto') { x.globalCompositeOperation = 'soft-light'; x.fillStyle = 'rgba(255,140,70,0.35)'; x.fillRect(V.x0 - 20, V.y0 - 20, V.x1 - V.x0 + 40, V.y1 - V.y0 + 40); }
+      if (tod === 'alba') { x.globalCompositeOperation = 'soft-light'; x.fillStyle = 'rgba(255,170,150,0.3)'; x.fillRect(V.x0 - 20, V.y0 - 20, V.x1 - V.x0 + 40, V.y1 - V.y0 + 40); }
+      x.globalCompositeOperation = 'source-atop';
+      if (P.overcast > 0) { x.fillStyle = 'rgba(70,74,84,' + (0.22 * P.overcast * (night ? 0.6 : 1)) + ')'; x.fillRect(V.x0 - 20, V.y0 - 20, V.x1 - V.x0 + 40, V.y1 - V.y0 + 40); }
+      if (P.wet > 0 && !night) { x.globalCompositeOperation = 'multiply'; x.fillStyle = 'rgba(170,166,160,' + (0.45 * P.wet) + ')'; x.fillRect(V.x0 - 20, V.y0 - 20, V.x1 - V.x0 + 40, V.y1 - V.y0 + 40); }
+      x.restore();
+      edgeFade(x, V, M, night);
+      snow(x, V, P, D);
+    }
+    D.ledges.forEach(function (l) { out.ledges.push({ x1: l[0], x2: l[1], y: l[2], d: l[3] }); });
+    D.perches.forEach(function (p) { out.perches.push({ x1: p[0], x2: p[1], y: p[2] }); });
+    D.lamps.forEach(function (l) { out.lamps.push({ x: l[0], y: l[1], r: l[2] }); });
+    out.rose = { x: D.rose[0], y: D.rose[1], r: D.rose[2] * 1.1 };
+    out.glass.push({ kind: 'real' });
+    var t = D.th; out.th = { arch: t.arch, swags: t.swags, bows: t.bows, year: t.year, sills: t.sills, webs: t.webs, hearts: t.hearts, streamers: t.streamers, stockings: t.stockings, masks: t.masks, real: true };
     return out;
   };
-
-  // le vetrate da sole (accese da dentro): un secondo strato per la luce colorata della notte e per i tocchi
+  // i vetri accesi: lo strato dei vetri colorati (il rosone; sul computer anche le vetrate delle ali), con la luce che tremola
   LX.drawGlassGlow = function (cv, V, out, A) {
-    var x = cv.getContext('2d'), dpr = V.dpr;
+    var x = cv.getContext('2d'), dpr = V.dpr, mode = modeOf(A), D = REAL[mode], im = (A && A.real && A.real[mode]) || {}, g = ok(im.vetri);
     x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
+    if (!g) return;
     x.setTransform(dpr * V.k, 0, 0, dpr * V.k, dpr * V.ox, dpr * V.oy);
-    out.glass.forEach(function (g, i) {
-      var RR = U.rng(5000 + i);
-      if (g.kind === 'rose') { rose(x, g.x, g.y, g.r, RR, A.stemma, 'glass'); x.save(); x.globalCompositeOperation = 'destination-out'; rose(x, g.x, g.y, g.r, RR, null, 'stone'); x.restore(); }
-      else if (g.kind === 'lancet') lancetGlass(x, g.x, g.y, g.w, g.h, g.r, RR);
-      else oculus(x, g.x, g.y, g.r);
-    });
+    x.drawImage(g, D.ox + D.glass[0] * D.s, D.oy + D.glass[1] * D.s, g.naturalWidth * D.s, g.naturalHeight * D.s);
   };
+  LX.drawHands = null;
 })(window);
 
 /* Il cielo e il meteo che si muovono (stelle, luna con la fase vera, sole, nuvole, pioggia con gli schizzi e i
@@ -4352,50 +3775,79 @@ function luxXmasSite(){
     x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
     x.setTransform(dpr * V.k, 0, 0, dpr * V.k, dpr * V.ox, dpr * V.oy);
     var night = S.tod === 'notte' || S.tod === 'tramonto';
-    // le stagioni: l'edera che scende dalle torri e dai muri, le fioriere ai piedi delle torri
-    (out.towers || []).forEach(function (tw, i) { ivy(x, tw[0] + 30 + i * 300, 720, 26, 1, S, U.rng(40 + i)); ivy(x, tw[1] - 50 - i * 260, 1440, 14, -1, S, U.rng(60 + i)); planter(x, tw[0] + 40, 1625, tw[1] - tw[0] - 80, S, U.rng(80 + i)); });
-    ivy(x, 40, 1180, 16, 1, S, U.rng(91)); ivy(x, 960, 1200, 15, -1, S, U.rng(92));
+    // le stagioni e le feste sulla facciata vera (v333: i modelli realistici). Niente edera e fioriere disegnate (sulla foto
+    // sembrerebbero adesivi): restano le foglie e i petali per terra; le feste seguono i punti della facciata (out.th)
+    var th = out.th || {};
     groundScatter(x, V, S, U.rng(93));
+    function bow(bx, by, s) { // il fiocco rosso
+      x.save(); x.translate(bx, by); x.scale(s, s); x.fillStyle = '#c0182b';
+      x.beginPath(); x.ellipse(-11, -3, 12, 7, -0.4, 0, Math.PI * 2); x.fill(); x.beginPath(); x.ellipse(11, -3, 12, 7, 0.4, 0, Math.PI * 2); x.fill();
+      x.beginPath(); x.moveTo(-3, 2); x.lineTo(-12, 26); x.lineTo(-4, 22); x.lineTo(0, 28); x.lineTo(3, 2); x.fill();
+      x.beginPath(); x.moveTo(1, 2); x.lineTo(12, 25); x.lineTo(5, 22); x.lineTo(1, 28); x.fill();
+      x.fillStyle = '#8f0f1e'; x.beginPath(); x.arc(0, 0, 5, 0, Math.PI * 2); x.fill(); x.restore();
+    }
+    // l'arco del portale (la cornice esterna): i punti per la ghirlanda (arco acuto: due archi di cerchio)
+    function archPts(a, n) {
+      var cx = a[0], hw = a[1], apex = a[2], ys = a[3], rise = ys - apex, c = (rise * rise - hw * hw) / (2 * hw), r = hw + c, pts = [], i, ang0, ang1;
+      ang0 = Math.PI; ang1 = Math.atan2(apex - ys, cx - (cx + c)); if (ang1 < 0) ang1 += Math.PI * 2; // (l'arco di sinistra, dal piede alla punta)
+      for (i = 0; i <= n; i++) { var t = ang0 + (ang1 - ang0) * i / n; pts.push([cx + c + Math.cos(t) * r, ys + Math.sin(t) * r]); }
+      var right = pts.slice(0, -1).map(function (p) { return [2 * cx - p[0], p[1]]; }).reverse();
+      return pts.concat(right);
+    }
+    function greenery(pts, w) { // la ghirlanda: rami scuri, aghi chiari (più vera di una riga verde)
+      x.save(); x.lineCap = 'round'; x.lineJoin = 'round';
+      x.strokeStyle = '#173d22'; x.lineWidth = w; x.beginPath(); pts.forEach(function (p, i) { if (i) x.lineTo(p[0], p[1]); else x.moveTo(p[0], p[1]); }); x.stroke();
+      var RR = U.rng(321); x.lineWidth = 2.2;
+      for (var i = 1; i < pts.length; i++) {
+        var a = pts[i - 1], b = pts[i], d = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.round(d / 3);
+        for (var k = 0; k < n; k++) {
+          var t = k / n, px = a[0] + (b[0] - a[0]) * t, py = a[1] + (b[1] - a[1]) * t, ang = RR() * 6.28, len = w * (0.35 + RR() * 0.4);
+          x.strokeStyle = RR() < 0.5 ? '#2f6e3d' : '#24572f'; x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.cos(ang) * len, py + Math.sin(ang) * len); x.stroke();
+        }
+      }
+      x.restore();
+    }
+    var swags = function (depth) { return (th.swags || []).map(function (s) { return sag(s[0], s[1], s[2], depth, Math.max(8, Math.round((s[1] - s[0]) / 26))); }); };
     var T = S.tema;
     if (T === 'natale') {
-      var arch = []; for (var i = 0; i <= 24; i++) { var t = i / 24, a = Math.PI + t * Math.PI; arch.push([500 + Math.cos(a) * 395, 1150 + Math.sin(a) * 430]); }
-      garland(x, arch); live.lights = live.lights.concat(bulbsAlong(arch, 34));
-      var fr = sag(40, 960, 704, 40, 20); garland(x, fr); live.lights = live.lights.concat(bulbsAlong(fr, 40));
-      (out.towers || []).forEach(function (tw) { var g = sag(tw[0], tw[1], 704, 34, 14); garland(x, g); live.lights = live.lights.concat(bulbsAlong(g, 40)); });
-      [[118, 1238], [882, 1238]].forEach(function (p) { x.fillStyle = '#c0182b'; x.beginPath(); x.moveTo(p[0], p[1]); x.lineTo(p[0] - 14, p[1] + 26); x.lineTo(p[0], p[1] + 18); x.lineTo(p[0] + 14, p[1] + 26); x.fill(); });
+      if (th.arch) { var ar = archPts(th.arch, 22); greenery(ar, 18); live.lights = live.lights.concat(bulbsAlong(ar, 34)); }
+      swags(24).forEach(function (g) { greenery(g, 14); live.lights = live.lights.concat(bulbsAlong(g, 38)); });
+      (th.bows || []).forEach(function (p) { bow(p[0], p[1], 1.1); });
       var tx = V.x0 + 200 < -560 ? -760 : null; // l'albero di Natale sul sagrato (dove c'è posto)
-      if (tx !== null) { xtree(x, tx, 1640, 760, R); for (i = 0; i < 46; i++) { var ty = 900 + R() * 700, half = 260 * (ty - 880) / 760; live.lights.push([tx + (R() - 0.5) * 2 * half, ty]); } live.items.push({ kind: 'tree', x: tx, y: 1300, r: 260 }); }
+      if (tx !== null) { xtree(x, tx, 1640, 760, R); for (var i = 0; i < 46; i++) { var ty = 900 + R() * 700, half = 260 * (ty - 880) / 760; live.lights.push([tx + (R() - 0.5) * 2 * half, ty]); } live.items.push({ kind: 'tree', x: tx, y: 1300, r: 260 }); }
     } else if (T === 'befana') {
-      var bl = sag(40, 960, 704, 30, 20); live.lights = live.lights.concat(bulbsAlong(bl, 46)); live.lightCol = [255, 214, 140];
-      [[120, 0], [260, 1], [400, 2], [600, 3], [740, 0], [880, 1]].forEach(function (c) {
-        var cols = ['#c0182b', '#1d5a32', '#e0b04a', '#2f4a6d'], yy = 704 + Math.sin(c[0] / 920 * Math.PI) * 30 + 4;
-        x.strokeStyle = '#3a2a1a'; x.lineWidth = 2; x.beginPath(); x.moveTo(c[0], yy); x.lineTo(c[0], yy + 16); x.stroke();
-        x.fillStyle = cols[c[1]]; x.beginPath(); x.moveTo(c[0] - 14, yy + 16); x.lineTo(c[0] + 14, yy + 16); x.lineTo(c[0] + 14, yy + 66); x.quadraticCurveTo(c[0] + 14, yy + 84, c[0] + 34, yy + 84); x.lineTo(c[0] + 34, yy + 96); x.lineTo(c[0] - 2, yy + 96); x.quadraticCurveTo(c[0] - 14, yy + 92, c[0] - 14, yy + 70); x.closePath(); x.fill();
-        x.fillStyle = '#f4f1ea'; x.fillRect(c[0] - 16, yy + 14, 32, 12);
+      swags(28).forEach(function (g) { live.lights = live.lights.concat(bulbsAlong(g, 44)); }); live.lightCol = [255, 214, 140];
+      var st = th.stockings || [[], 0];
+      st[0].forEach(function (cx0, i) {
+        var cols = ['#c0182b', '#1d5a32', '#e0b04a', '#2f4a6d'], yy = st[1] + 6;
+        x.strokeStyle = '#3a2a1a'; x.lineWidth = 2; x.beginPath(); x.moveTo(cx0, yy); x.lineTo(cx0, yy + 14); x.stroke();
+        x.fillStyle = cols[i % 4]; x.beginPath(); x.moveTo(cx0 - 13, yy + 14); x.lineTo(cx0 + 13, yy + 14); x.lineTo(cx0 + 13, yy + 58); x.quadraticCurveTo(cx0 + 13, yy + 74, cx0 + 31, yy + 74); x.lineTo(cx0 + 31, yy + 85); x.lineTo(cx0 - 2, yy + 85); x.quadraticCurveTo(cx0 - 13, yy + 81, cx0 - 13, yy + 62); x.closePath(); x.fill();
+        x.fillStyle = '#f4f1ea'; x.fillRect(cx0 - 15, yy + 12, 30, 11);
       });
       x.fillStyle = '#1c1a1e'; [[330, 1612], [352, 1616], [668, 1614]].forEach(function (p) { x.beginPath(); x.arc(p[0], p[1], 9, 0, Math.PI * 2); x.fill(); });
     } else if (T === 'halloween') {
-      [[330, 1600, 40], [672, 1604, 34], [760, 1606, 28], [-150, 1590, 46], [1160, 1590, 42], [94, 588, 22], [906, 588, 22]].forEach(function (p, i) { pumpkin(x, p[0], p[1], p[2]); live.items.push({ kind: 'pumpkin', x: p[0], y: p[1], r: p[2] * 1.4, i: i }); });
-      web(x, 105, 1145, 120, -Math.PI / 2, 0); web(x, 895, 1145, 120, Math.PI, Math.PI * 1.5);
-      web(x, 300, 850, 90, Math.PI, Math.PI * 1.6);
+      var pk = [[330, 1600, 40], [672, 1604, 34], [760, 1606, 28], [-150, 1590, 46], [1160, 1590, 42]];
+      (th.sills || []).forEach(function (s) { pk.push([s[0], s[1] - 16, 22]); });
+      pk.forEach(function (p, i) { pumpkin(x, p[0], p[1], p[2]); live.items.push({ kind: 'pumpkin', x: p[0], y: p[1], r: p[2] * 1.4, i: i }); });
+      (th.webs || []).forEach(function (w) { if (w[2]) web(x, w[0], w[1], 92, Math.PI / 2, Math.PI); else web(x, w[0], w[1], 92, 0, Math.PI / 2); });
       live.bats = 1; live.glowTint = 'rgba(255,120,20,0.35)';
     } else if (T === 'pasqua') {
       [[340, 1606, 26, '#f7d6e0', '#7fb3d5'], [376, 1610, 22, '#fdebd0', '#e59866'], [640, 1606, 26, '#d5f5e3', '#f1948a'], [676, 1612, 21, '#e8daef', '#f7dc6f']].forEach(function (e) { egg(x, e[0], e[1], e[2], e[3], e[4]); live.items.push({ kind: 'egg', x: e[0], y: e[1], r: 30 }); });
-      [0, 1].forEach(function (s) { var bx = s ? 900 : 100; x.strokeStyle = '#6b7f3a'; x.lineWidth = 4; x.beginPath(); x.moveTo(bx, 720); x.quadraticCurveTo(bx + (s ? -40 : 40), 820, bx + (s ? -20 : 20), 920); x.stroke(); for (var l = 0; l < 12; l++) { x.fillStyle = '#8ea65a'; x.beginPath(); x.ellipse(bx + (s ? -1 : 1) * (8 + l * 2.6) + (l % 2 ? 12 : -12), 730 + l * 16, 5, 13, (l % 2 ? 0.6 : -0.6), 0, Math.PI * 2); x.fill(); } });
       live.doves = 1;
     } else if (T === 'sanvalentino') {
-      x.fillStyle = '#d81b47'; [[94, 560], [906, 560], [500, 1080]].forEach(function (p) { heart(x, p[0], p[1], 20); });
-      var h1 = sag(40, 960, 704, 40, 20); live.lights = live.lights.concat(bulbsAlong(h1, 40)); live.lightCol = [255, 90, 140];
+      x.fillStyle = '#d81b47'; (th.hearts || []).forEach(function (p) { heart(x, p[0], p[1], p[2]); });
+      swags(26).forEach(function (g) { live.lights = live.lights.concat(bulbsAlong(g, 38)); }); live.lightCol = [255, 90, 140];
       live.hearts = 1; live.glowTint = 'rgba(255,60,120,0.35)';
     } else if (T === 'carnevale') {
-      var cols = ['#e74c3c', '#f1c40f', '#2ecc71', '#3498db', '#9b59b6', '#ff6fb5'];
-      for (i = 0; i < 14; i++) { x.strokeStyle = cols[i % cols.length]; x.lineWidth = 4; x.beginPath(); var sx = 60 + i * 64; x.moveTo(sx, 712); for (var k = 1; k < 9; k++) x.lineTo(sx + Math.sin(k * 1.3 + i) * 14, 712 + k * 26); x.stroke(); }
-      [[228, 1124], [772, 1124]].forEach(function (p, j) { x.fillStyle = j ? '#9b59b6' : '#e74c3c'; x.beginPath(); x.ellipse(p[0], p[1], 20, 9, 0, 0, Math.PI * 2); x.fill(); x.fillStyle = '#f7dc6f'; x.fillRect(p[0] - 22, p[1] - 2, 44, 3); });
+      var cols = ['#e74c3c', '#f1c40f', '#2ecc71', '#3498db', '#9b59b6', '#ff6fb5'], sm = th.streamers || [[], 0];
+      sm[0].forEach(function (sx, i) { x.strokeStyle = cols[i % cols.length]; x.lineWidth = 4; x.beginPath(); x.moveTo(sx, sm[1]); for (var k = 1; k < 8; k++) x.lineTo(sx + Math.sin(k * 1.3 + i) * 12, sm[1] + k * 24); x.stroke(); });
+      (th.masks || []).forEach(function (p, j) { x.fillStyle = j ? '#9b59b6' : '#e74c3c'; x.beginPath(); x.ellipse(p[0], p[1], 20, 9, 0, 0, Math.PI * 2); x.fill(); x.fillStyle = '#f7dc6f'; x.fillRect(p[0] - 22, p[1] - 2, 44, 3); });
       live.confetti = cols;
     } else if (T === 'capodanno') {
+      var yr = th.year || [500, -48];
       x.save(); x.font = '700 64px LuxCinzel, Cinzel, Georgia, serif'; x.textAlign = 'center'; x.fillStyle = '#ffd774'; x.shadowColor = 'rgba(255,200,90,0.9)'; x.shadowBlur = 18;
-      x.fillText(String((S.now.getMonth() === 11 ? S.now.getFullYear() + 1 : S.now.getFullYear())), 500, 528); x.restore();
-      var c1 = sag(40, 960, 704, 30, 20); live.lights = live.lights.concat(bulbsAlong(c1, 36)); live.lightCol = [255, 215, 130];
+      x.fillText(String((S.now.getMonth() === 11 ? S.now.getFullYear() + 1 : S.now.getFullYear())), yr[0], yr[1]); x.restore();
+      swags(26).forEach(function (g) { live.lights = live.lights.concat(bulbsAlong(g, 34)); }); live.lightCol = [255, 215, 130];
       live.fireworks = 1;
     }
     // ------------------------------------------------ le cose che si muovono
@@ -4749,7 +4201,7 @@ function luxXmasSite(){
     if (T === 'halloween') flyers.push({ kind: 'witch', every: 20, len: 320 });
     if (T === 'sanvalentino') add({ kind: 'cupid', x: V.w * 0.3, y: V.h * 0.25, t: 0, ph: R() * 6 });
     if (T === 'capodanno' && scene.opts.owl !== false) add({ kind: 'owl', x: V.ox + 812 * k, y: V.oy + 592 * k, t: 0 }); // (nel sito il gufo c'è già: col cappellino della festa)
-    if (T === 'halloween') { add({ kind: 'cat', x: V.ox + 250 * k, y: gy(-0.4), t: 0, arch: 0 }); add({ kind: 'ghost', x: V.ox + 880 * k, y: V.oy + 1000 * k, t: 0, a: 0, home: [V.ox + 880 * k, V.oy + 1000 * k] }); }
+    if (T === 'halloween') { add({ kind: 'cat', x: V.ox + 250 * k, y: gy(-0.4), t: 0, arch: 0 }); add({ kind: 'ghost', x: V.ox + 880 * k, y: V.oy + 1180 * k, t: 0, a: 0, home: [V.ox + 880 * k, V.oy + 1180 * k] }); } // (v333: più in basso)
     if (T === 'carnevale') add({ kind: 'harle', x: -40, y: gy(0.3), dir: 1, t: 0, rot: 0, spin: 0 });
     if (T === 'pasqua') add({ kind: 'bunny', x: -40, y: gy(0.2), dir: 1, t: 0, hop: 0, stop: 0, eggs: [] });
     var season = S.stagione, day = !night;
@@ -4821,7 +4273,7 @@ function luxXmasSite(){
           if (R() < dt * 12) cast.parts.push({ kind: 'spark', x: a.x + 40 * k, y: a.y - 70 * k, vx: (R() - 0.5) * 60, vy: (R() - 0.8) * 60, t: 0.4, c: '255,230,150' });
         } else if (a.kind === 'ghost') {
           a.a = a.poof ? Math.max(0, a.a - dt * 2) : Math.min(0.85, a.a + dt * 0.3);
-          a.x = a.home[0] + Math.sin(a.t * 0.5) * 220 * k; a.y = a.home[1] - 200 * k + Math.sin(a.t * 1.3) * 40 * k;
+          a.x = a.home[0] + Math.sin(a.t * 0.5) * 120 * k; a.y = a.home[1] - 200 * k + Math.sin(a.t * 1.3) * 40 * k; // (v333: sul pilastro, non sulla scritta)
           if (a.poof && a.a === 0) { a.poof = 0; a.t = 0; }
           b.save(); b.translate(a.x, a.y); b.scale(k * 1.3, k * 1.3); ghost(b, a.t, a.a); b.restore();
         } else if (a.kind === 'swift') {
@@ -4959,16 +4411,38 @@ function luxIngSoundSync(){
   else if(sc && sc.S) LX.sound.ambience(sc.S.meteo === 'pioggia' || sc.S.meteo === 'temporale' ? 'pioggia' : sc.S.meteo === 'vento' ? 'vento' : null, sc.S.meteo === 'temporale' ? 1.4 : 1);
 }
 // la scena del portone: parte quando il portale ha il suo posto (luxCoverPlaceSeal), poi si ridisegna a ogni nuovo posto
+// v333: la facciata vera (i modelli realistici di chi possiede il sito): l'immagine alta per il telefono, quella larga per il
+// computer; di notte e di giorno; i vetri colorati (per la luce che tremola e il rosone che si accende). Si scarica quella
+// che serve adesso; con la rete lenta o il risparmio dati niente vetri e, all'alba e al tramonto, solo quella di giorno.
+// (di giorno o di notte, più o meno, in Europa: per scaricare prima l'immagine giusta; la scena poi decide col sole vero)
+function luxRealDay(){ var d = new Date(), h = d.getHours() + d.getMinutes() / 60, m = d.getMonth(); return h >= [8, 7.5, 7, 6.5, 6, 5.5, 5.5, 6, 6.5, 7, 7.5, 8][m] && h < [16.8, 17.5, 18.2, 19.8, 20.4, 21, 21, 20.5, 19.6, 18.6, 17, 16.6][m]; }
+var LUX_REAL_FILES = {
+  tall: { notte: 'ingresso-vera-alta.webp', giorno: 'ingresso-vera-alta-giorno.webp', vetri: 'ingresso-vera-alta-vetri.webp' },
+  wide: { notte: 'ingresso-vera-larga.webp', giorno: 'ingresso-vera-larga-giorno.webp', vetri: 'ingresso-vera-larga-vetri.webp' }
+};
+function luxIngRealNeed(el, scene, tod){
+  var A = scene && scene.A; if(!A || !A.real) return;
+  var mode = el._mode === 'wide' ? 'wide' : 'tall', set = A.real[mode] || (A.real[mode] = {});
+  A.mode = mode;
+  var save = window.LUX_NET === 'slow'; try { save = save || !!(navigator.connection && navigator.connection.saveData); } catch(e){}
+  var want = tod === 'notte' ? ['notte'] : tod === 'giorno' ? ['giorno'] : (save ? ['giorno'] : ['giorno', 'notte']);
+  if(!save) want.push('vetri');
+  want.forEach(function(kind){
+    if(set[kind]) return;
+    var im = new Image(); im.decoding = 'async'; set[kind] = im;
+    im.onload = function(){ if(el._ing === scene) scene.rebuild(); };
+    im.src = LUX_REAL_FILES[mode][kind];
+  });
+}
 function luxIngAfterPlace(el){
   if(!el || el !== luxCoverEl) return;
-  if(el._ing){ el._ing.rebuild(); return; }
+  if(el._ing){ luxIngRealNeed(el, el._ing, el._ing.S && el._ing.S.tod); el._ing.rebuild(); return; }
   var LX = window.LuxIngresso, sc = el.querySelector('.lxd-scene');
   if(!LX || !sc || !sc.querySelector('[data-li="back"]')) return;
   if(LUX_ING.scene){ try { LUX_ING.scene.destroy(); } catch(e){} }
   LX.sound.on = luxDoorSoundOn();
-  var stemma = new Image(); stemma.decoding = 'async';
   var scene = new LX.Scene(sc, {
-    assets: { stemma: stemma }, lite: luxCoverLite(), candles: false, owl: false, // (le candele e il gufo del sito: si toccano, si trascinano, volano)
+    assets: { real: {}, mode: el._mode === 'wide' ? 'wide' : 'tall' }, // (v333: le immagini della facciata vera: luxIngRealNeed) lite: luxCoverLite(), candles: false, owl: false, // (le candele e il gufo del sito: si toccano, si trascinano, volano)
     layout: function(w, h){ var k = el._k || .4, ox = el._px || 0, oy = el._py || 0; return { k: k, ox: ox, oy: oy, wide: el._mode === 'wide' }; },
     ignore: '.lxd-cd, .lxd-cd-hit, .lxd-owl, .lxd-deco, .lxd-decos, .lxd-deco-bub',
     blocked: function(){ return !!(el._opening || el._deco || el.classList.contains('lxc-anim')); },
@@ -4982,6 +4456,7 @@ function luxIngAfterPlace(el){
       el.className = el.className.replace(/\s*lxd-t-[a-z]+/g, '') + ' lxd-t-' + S.tema;
       el.classList.toggle('lxd-xoff', !/^(natale|capodanno|befana)$/.test(S.tema));
       if(LX.sound.on) luxIngSoundSync(); luxIngPanelSync(el);
+      if(el._ing === scene) luxIngRealNeed(el, scene, S.tod); // v333: l'immagine di quest'ora
     }
   });
   el._ing = LUX_ING.scene = scene;
@@ -4989,9 +4464,7 @@ function luxIngAfterPlace(el){
   if(st) scene.st = { tema: st.tema, meteo: st.meteo, stagione: st.stagione, tod: st.ora };
   if(u) Object.keys(u).forEach(function(k){ scene.st[k === 'ora' ? 'tod' : k] = u[k]; });
   scene.build();
-  stemma.onload = function(){ if(el._ing === scene) scene.rebuild(); };
-  var save = window.LUX_NET === 'slow'; try { save = save || !!(navigator.connection && navigator.connection.saveData); } catch(e){}
-  if(!save) stemma.src = 'ingresso-stemma.webp'; // (con la rete lenta o il risparmio dati lo stemma non si scarica: il rosone resta, disegnato)
+  luxIngRealNeed(el, scene, scene.S && scene.S.tod); // v333: la facciata vera (si ridisegna quando arriva)
   luxIngLoad().then(function(x){ if(x && el._ing === scene && !el._ingEdit && !u) luxIngApply(scene, x); });
   try { if(document.fonts && document.fonts.load) document.fonts.load('700 40px Cinzel').then(function(){ if(el._ing === scene) scene.rebuild(); }).catch(function(){}); } catch(e){}
 }
@@ -5112,14 +4585,14 @@ function luxCoverBuild(){
       's;--bt:' + (1.8 + Math.random() * 2.4).toFixed(1) + 's"></i>';
   }
   var leaf = function(side){
-    return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="gotico-anta.webp" alt="" decoding="async"><img class="lxd-ring" src="gotico-anello.webp" alt="" decoding="async">' + (xm ? luxWreathSvg() : '') + '</div><i class="lxd-dim"></i></div>'; // (v304: a Natale, la corona)
+    return '<div class="lxd-leaf ' + side + '"><div class="lxd-face"><img class="lxd-wood" src="' + (side === 'l' ? 'ingresso-vera-anta-s.webp' : 'ingresso-vera-anta-d.webp') + '" alt="" decoding="async">' + (xm ? luxWreathSvg() : '') + '</div><i class="lxd-dim"></i></div>'; // (v304: a Natale, la corona)
   };
   el.innerHTML =
     '<i class="lxd-probe" aria-hidden="true"></i>' +
     '<div class="lxd-scene" aria-hidden="true">' +
       '<canvas class="lxd-cv b" data-li="back"></canvas>' + // v306: il castello in stile Notre-Dame, il cielo, il meteo, le feste (disegnati dal vivo)
       '<div class="lxd-portal">' +
-        '<img class="lxd-room" src="gotico-sala.webp" alt="" decoding="async">' +
+        '<img class="lxd-room" src="ingresso-vera-sala.webp" alt="" decoding="async">' + // (v333: la sala dei modelli, il corridoio coi libri)
         '<div class="lxd-doors">' + leaf('l') + leaf('r') + '</div>' +
         '<i class="lxd-seam"></i><i class="lxd-sill"></i><i class="lxd-ajarlight"></i>' + // (v306: il filo di luce quando entra qualcuno)
       '</div>' +

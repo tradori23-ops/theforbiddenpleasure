@@ -148,7 +148,7 @@
   // hai visto live sul sito prima di caricare — questo file parte da una
   // copia salvata in sessione e potrebbe non riflettere bump fatti nel
   // frattempo direttamente su GitHub.
-  var V = "332";
+  var V = "333";
 
   // style.css iniettato qui (non più con un <link> scritto a mano in ogni
   // pagina) così la sua versione segue sempre la stessa V di app.js,
@@ -290,7 +290,11 @@
       var k = wide ? Math.min((h - 8) / 1700, w * .44 / 1000) : Math.min((w - 6) / 1000, (h - 300) / 1140, .7);
       var hd = false;
       try { hd = 1000 * k * (window.devicePixelRatio || 1) > 1250 && !(navigator.connection && navigator.connection.saveData) && !(navigator.deviceMemory && navigator.deviceMemory <= 2); } catch (e) {}
-      [hd ? "gotico-portale2-hd.webp" : "gotico-portale2.webp", "gotico-anta.webp", "gotico-muro.webp", "gotico-anello.webp"].forEach(function (f) { new Image().src = f; });
+      // v333: l'ingresso vero (i modelli realistici): la facciata di quest'ora (alta sul telefono, larga sul computer) e le ante; prima i disegni
+      // del portone disegnato, che dalla v306 non si usavano più
+      var dd = new Date(), hh = dd.getHours() + dd.getMinutes() / 60, mo = dd.getMonth(), day = hh >= [8, 7.5, 7, 6.5, 6, 5.5, 5.5, 6, 6.5, 7, 7.5, 8][mo] && hh < [16.8, 17.5, 18.2, 19.8, 20.4, 21, 21, 20.5, 19.6, 18.6, 17, 16.6][mo];
+      var fo = /[?&]ora=(giorno|notte|alba|tramonto)/.exec(location.search || ""); if (fo) day = fo[1] !== "notte"; // (l'ora scelta nell'indirizzo, per le prove)
+      [wide ? (day ? "ingresso-vera-larga-giorno.webp" : "ingresso-vera-larga.webp") : (day ? "ingresso-vera-alta-giorno.webp" : "ingresso-vera-alta.webp"), "ingresso-vera-anta-s.webp", "ingresso-vera-anta-d.webp"].forEach(function (f) { new Image().src = f; }); void hd;
     }
   }
 
