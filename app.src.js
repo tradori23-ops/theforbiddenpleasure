@@ -34422,7 +34422,7 @@ function luxPfSetup(){
    Su Supabase: le tabelle del file radio_commenti_v299.sql. Finché non ci sono, il riquadro non si vede. */
 var LCM = { sid: '', items: [], reps: {}, liked: {}, more: false, busy: null, at: 0, off: false, timer: null, reply: null, sending: false,
   focus: '', counts: {}, cAt: {}, cT: null, cBusy: false, pref: null, prefUid: '', prefBusy: false };
-var LCM_SEL = 'id,station_id,station_name,body,song,parent_id,likes,created_at,user_id,profiles(display_name,avatar_url,username,verified)';
+var LCM_SEL = 'id,station_id,station_name,body,song,parent_id,likes,created_at,user_id,profiles!radio_comments_user_id_fkey(display_name,avatar_url,username,verified)'; // v335: il legame diretto (chi ha scritto). Senza il nome del legame il server vede due strade (anche quella dei ♥) e risponde 300: niente commenti
 var LCM_ICO = {
   heart: function(on){ return '<svg viewBox="0 0 24 24" aria-hidden="true"' + (on ? ' class="f"' : '') + '><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>'; },
   send: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/><path d="M11.5 13.5L20 4"/></svg>',
@@ -34460,6 +34460,7 @@ function luxCmLoad(sid, older){
     '&order=created_at.desc&limit=' + (n + 1) + (before ? '&created_at=lt.' + encodeURIComponent(before) : '');
   LCM.busy = fetch(url, { headers: luxCmHeaders() }).then(function(r){
     if(luxCmMissing(r)) return null;
+    if(!r.ok && !LCM.warned){ LCM.warned = true; try { console.warn('[Lux] commenti della radio non caricati:', r.status); } catch(x){} } // v335 (una volta)
     return r.ok ? r.json() : null;
   }).then(function(rows){
     if(!Array.isArray(rows) || LCM.sid !== sid) return;
@@ -34687,7 +34688,9 @@ function luxCmSend(form){
     if(luxCmMissing(r)) throw { k: 'off' };
     if(!r.ok) return r.json().catch(function(){ return {}; }).then(function(e){
       var m = String((e && (e.message || e.msg)) || '');
-      throw { k: /lux_radio_parole/.test(m) ? 'words' : /lux_radio_troppi/.test(m) ? 'fast' : r.status === 401 ? 'auth' : 'net' };
+      var k = /lux_radio_parole/.test(m) ? 'words' : /lux_radio_troppi/.test(m) ? 'fast' : r.status === 401 ? 'auth' : 'net';
+      if(k === 'net') try { console.warn('[Lux] commento della radio non salvato:', r.status, String((e && e.code) || ''), m.slice(0, 160)); } catch(x){} // v335
+      throw { k: k };
     });
     return r.json();
   }).then(function(rows){
