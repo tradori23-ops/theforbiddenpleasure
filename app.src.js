@@ -6262,10 +6262,37 @@ function matureOk(item){ return (matureVisible || !item.mature) && characterVisi
 function openMatureModal(){ var m = document.getElementById('matureModal'); m.style.zIndex = '1000'; m.classList.remove('hidden'); }
 function closeMatureModal(){ document.getElementById('matureModal').classList.add('hidden'); }
 
+/* v339: la prova della maggiore età rilasciata da un certificatore terzo.
+   Sta sull'account, non nel browser, e contiene solo l'esito: niente data di
+   nascita, niente identità (il «doppio anonimato» che chiede AGCOM). Finché non
+   c'è un certificatore collegato resta vuota e vale la dichiarazione di sempre. */
+var LUX_AGE = { adult: false, until: null, at: 0, p: null };
+function luxAgeProofOk(){ return !!LUX_AGE.adult; }
+function luxAgeProofLoad(force){
+  if(LUX_AGE.p) return LUX_AGE.p;
+  if(!force && LUX_AGE.at && Date.now() - LUX_AGE.at < 600000) return Promise.resolve(LUX_AGE);
+  var signed = false;
+  try { signed = typeof isSignedIn === 'function' && isSignedIn(); } catch(e){}
+  if(!signed){ LUX_AGE.adult = false; LUX_AGE.until = null; return Promise.resolve(LUX_AGE); }
+  LUX_AGE.p = luxRpc('age_proof_me', {}).then(function(r){
+    LUX_AGE.p = null; LUX_AGE.at = Date.now();
+    LUX_AGE.adult = !!(r && r.adult);
+    LUX_AGE.until = (r && r.until) || null;
+    if(LUX_AGE.adult){ try { localStorage.setItem('lux_age_ok', '1'); } catch(e){} } // il cancello è già superato
+    return LUX_AGE;
+  }, function(e){ LUX_AGE.p = null; LUX_AGE.at = Date.now(); throw e; });
+  return LUX_AGE.p;
+}
+
 // v222: il 18+ vale per tutta la visita (finché il browser o l'app restano aperti),
 // non più per la sola pagina: a ogni nuova visita riparte spento, come prima
+// v339: il cancello si supera con la dichiarazione di sempre OPPURE con la prova del certificatore
 function matureOnThisVisit(){
-  try { return sessionStorage.getItem('lux_mature_on') === '1' && localStorage.getItem('lux_age_ok') === '1'; } catch(e){ return false; }
+  var on = false;
+  try { on = sessionStorage.getItem('lux_mature_on') === '1'; } catch(e){ return false; }
+  if(!on) return false;
+  try { if(localStorage.getItem('lux_age_ok') === '1') return true; } catch(e){}
+  return luxAgeProofOk();
 }
 function rememberMatureForVisit(on){
   try { if(on) sessionStorage.setItem('lux_mature_on', '1'); else sessionStorage.removeItem('lux_mature_on'); } catch(e){}
@@ -52121,6 +52148,7 @@ function __appInit(){
   document.querySelectorAll('.seal-img[data-size="lg"]').forEach(function(img){ img.src = LOGO_LG; });
   makeHeaderLogoClickable();
   initMatureToggle();
+  try { luxAgeProofLoad().catch(function(){}); } catch(e){} // v339
   initTheme();
   applyI18n();
   ensureSectionHeadingStyle();
