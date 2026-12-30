@@ -11282,3 +11282,20 @@ body.theme-light .rg-st-tile small{color:#1f6e4a;}
   .pf-feat-i img,.rg-ph-pic img,.rg-side-ph img,.fb-pick-i img{transition:none;}
   .pf-feat-i:hover img,.rg-ph-pic:hover img,.rg-side-ph:hover img{transform:none;}
 }
+
+/* ===== v337: chi custodisce il regno, nel medaglione sulla mappa ===== */
+.lm-dom-halo{opacity:.26;pointer-events:none}
+.lm-calm .lm-dom-halo,.lm-lite .lm-dom-halo{display:none}
+.lm-ban-in{fill:none;stroke-width:.5;opacity:.55}
+.lm-dom-fleur{fill:#e0b24a;stroke:#e0b24a;stroke-width:.7;opacity:.85;stroke-linecap:round}
+.lm-banner-dom .lm-ban{fill:url(#lmDomBan)}
+.lm-banner-dom:hover .lm-ban,.lm-banner-dom:focus-visible .lm-ban{fill:#8e2235}
+.lm-keep-bk{fill:#1a1109;stroke:#8c6a22;stroke-width:.7}
+.lm-keep-ring{fill:none;stroke:url(#lmKeepGold);stroke-width:2}
+.lm-keep-in{fill:none;stroke:#2a1c10;stroke-width:.9}
+.lm-keep-arc{fill:none;stroke:#f3d27a;stroke-width:.6;opacity:.5}
+.lm-keep-crown{fill:url(#lmKeepGold);stroke:#5a3d12;stroke-width:.4}
+.lm-banner:hover .lm-keep-ring,.lm-banner:focus-visible .lm-keep-ring{stroke:#f3d27a}
+.lm-banner:hover .lm-keep-bk,.lm-banner:focus-visible .lm-keep-bk{stroke:#d6a943}
+.lm-tn-keep-c{fill:#1a1109;stroke-width:1.1}
+.lm-tn-paused .lm-tn-keep,.lm-banner-off .lm-seal-keep{opacity:.45}

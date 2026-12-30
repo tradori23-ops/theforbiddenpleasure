@@ -16155,6 +16155,7 @@ function luxMapInit(){
     '<div class="lm-list" id="lmList" hidden role="dialog" aria-modal="true" aria-labelledby="lmListH"></div>';
   LUXMAP.stage = document.getElementById('lmStage'); LUXMAP.world = document.getElementById('lmWorld');
   LUXMAP.stage.setAttribute('inert', ''); // (v314: mentre dorme, la mappa non si tocca e non si raggiunge con la tastiera)
+  try { luxDomiInit(); } catch(e){ console.warn('[custodi]', e); } // v337
   try { luxMapNobleInit(); } catch(e){ console.warn('[terre nobili]', e); } // v330: l'elenco delle terre per l'isola
   luxMapLoad();
   luxMapBindStage();
@@ -17250,24 +17251,110 @@ function luxMapHd(){
   setTimeout(function(){ pre.src = src; }, 900);
 }
 
+/* ---------- v337: chi custodisce il regno, dentro il medaglione ----------
+   La foto arriva dal profilo di chi custodisce (realms -> realm_keepers -> profiles.avatar_url):
+   se la cambia nel suo profilo, cambia anche qui. Senza foto resta lo stemma di prima. */
+var LUX_MAP_KEEP_DEFS =
+  '<clipPath id="lmAvClip" clipPathUnits="userSpaceOnUse"><circle cx="0" cy="0" r="14"/></clipPath>' +
+  '<clipPath id="lmAvClipS" clipPathUnits="userSpaceOnUse"><circle cx="0" cy="0" r="5.2"/></clipPath>' +
+  '<linearGradient id="lmKeepGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d27a"/><stop offset="1" stop-color="#b98b2e"/></linearGradient>' +
+  '<linearGradient id="lmDomBan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8e2235"/><stop offset="1" stop-color="#5a1220"/></linearGradient>' +
+  '<filter id="lmHaloB" x="-60%" y="-120%" width="220%" height="340%"><feGaussianBlur stdDeviation="7"/></filter>';
+var LUX_MAP_CROWN = '<path d="M-7.5 -3.2l2.4 2.4 2.5-3.2 2.6 3.2 2.5-3.2 2.5 3.2 2.4-2.4-.9 3.6h-13.1z"/>';
+// i ritagli e le sfumature del medaglione, dentro lo stesso disegno dove finiscono i cartigli
+function luxMapKeepDefs(host){
+  try {
+    if(document.getElementById('lmAvClip')) return;
+    var svg = host && (host.ownerSVGElement || (host.tagName === 'svg' ? host : null));
+    if(!svg) return;
+    var defs = svg.querySelector('defs');
+    if(!defs){ defs = luxMapEl('defs', {}); svg.insertBefore(defs, svg.firstChild); }
+    defs.insertAdjacentHTML('beforeend', LUX_MAP_KEEP_DEFS);
+  } catch(e){}
+}
+
+var LUX_DOMI = { by: {}, at: 0, p: null };
+// l'elenco delle quattro terre della Casa Reale con chi le custodisce: al massimo una volta ogni 5 minuti
+function luxDomiLoad(force){
+  if(LUX_DOMI.p) return LUX_DOMI.p;
+  if(!force && LUX_DOMI.at && Date.now() - LUX_DOMI.at < 300000) return Promise.resolve(LUX_DOMI.by);
+  var pre = (typeof isSignedIn === 'function' && isSignedIn() && typeof refreshSessionIfNeeded === 'function') ? refreshSessionIfNeeded() : Promise.resolve();
+  LUX_DOMI.p = pre.then(function(){ return luxRpc('realm_doms', {}); }).then(function(list){
+    LUX_DOMI.p = null; LUX_DOMI.at = Date.now(); LUX_DOMI.by = {};
+    (Array.isArray(list) ? list : []).forEach(function(x){ if(x && x.key) LUX_DOMI.by[x.key] = x; });
+    return LUX_DOMI.by;
+  }, function(e){ LUX_DOMI.p = null; LUX_DOMI.at = Date.now(); throw e; });
+  return LUX_DOMI.p;
+}
+function luxDomiInit(){
+  luxDomiLoad().then(function(){ if(LUXMAP.ready) luxMapRefresh(); }, function(){});
+}
+// chi custodisce, se c'e': il primo della lista
+function luxKeeperOf(info){
+  var l = info && info.keepers;
+  if(!Array.isArray(l)) return null;
+  for(var i = 0; i < l.length; i++) if(l[i] && (l[i].avatar || l[i].name || l[i].username)) return l[i];
+  return null;
+}
+function luxKeeperName(k){ return k ? (k.name || k.username || '') : ''; }
+function luxKeeperAvatar(k){
+  var u = k && k.avatar ? String(k.avatar) : '';
+  if(!u) return '';
+  return /^https?:/i.test(u) ? u : luxRealmFile(u);
+}
+/* il medaglione: la foto tonda con la doppia cornice d'oro e la corona.
+   Senza foto torna il sigillo di prima, con lo stemma dentro. */
+function luxMapKeeperSeal(g, x, url, emblem, crown){
+  var seal = luxMapEl('g', { 'class': 'lm-seal', transform: 'translate(' + x + ' 0)' }, g);
+  if(!url){
+    luxMapEl('circle', { r: 11, 'class': 'lm-seal-c' }, seal);
+    var eg = luxMapEl('g', { 'class': 'lm-emblem', transform: 'scale(.95)' }, seal); eg.innerHTML = emblem;
+    return seal;
+  }
+  seal.setAttribute('class', 'lm-seal lm-seal-keep');
+  luxMapEl('circle', { r: 17.6, 'class': 'lm-keep-bk' }, seal);
+  luxMapEl('circle', { r: 16.2, 'class': 'lm-keep-ring' }, seal);
+  luxMapEl('image', { href: url, x: -14, y: -14, width: 28, height: 28,
+    preserveAspectRatio: 'xMidYMid slice', 'clip-path': 'url(#lmAvClip)', 'class': 'lm-keep-img' }, seal);
+  luxMapEl('circle', { r: 14, 'class': 'lm-keep-in' }, seal);
+  luxMapEl('path', { 'class': 'lm-keep-arc', d: 'M-16.8 7.5a17 17 0 0 0 33.6 0' }, seal);
+  if(crown){
+    var cg = luxMapEl('g', { 'class': 'lm-keep-crown', transform: 'translate(0 -18.6) scale(1.15)' }, seal);
+    cg.innerHTML = LUX_MAP_CROWN;
+  }
+  return seal;
+}
+
 // ---------- le terre della Casa Reale ----------
 function luxMapDomBanners(bwrap){
+  luxMapKeepDefs(bwrap); // v337
   var D = LUX_MAP_DATA.doms || {};
   LUX_MAP_DOMS.forEach(function(k){
     var d = D[k]; if(!d) return;
+    var info = LUX_DOMI.by[k] || null, keep = luxKeeperOf(info), who = luxKeeperName(keep), url = luxKeeperAvatar(keep); // v337
+    var look = luxRealmLookOf(k, info);
     var b = d.b, name = t('map.dom.' + k), sub = t('map.domsub.' + k);
+    if(who) sub = sub + ' · ' + t('rp.keeper') + ' ' + who; // v337: e chi lo custodisce
     var a = luxMapEl('a', { 'class': 'lm-banner lm-banner-dom', 'data-region': 'dom:' + k, role: 'button', tabindex: '0' }, bwrap);
     var g0 = luxMapEl('g', { transform: 'translate(' + b[0] + ' ' + b[1] + ')' }, a);
     var g = luxMapEl('g', { 'class': 'lm-bscale', transform: 'scale(' + ((LUXMAP.ls || 1) * .9).toFixed(3) + ')', 'data-k': '.9' }, g0);
+    // l'alone nel colore del regno, dietro a tutto
+    var halo = luxMapEl('ellipse', { 'class': 'lm-dom-halo', cx: 0, cy: 2, rx: 60, ry: 22, filter: 'url(#lmHaloB)' }, g);
+    halo.style.fill = look.a;
     var tx = luxMapEl('text', { 'class': 'lm-bname', x: 7, y: 5, 'text-anchor': 'middle' }, g); tx.textContent = name;
     var w = luxMapTextW(tx, name, 14.5), half = Math.max(46, w / 2 + 16);
+    halo.setAttribute('rx', (half + 38).toFixed(1));
     g.insertBefore(luxMapEl('path', { 'class': 'lm-ban-tail', d: luxMapRibbonTails(half) }), tx);
     g.insertBefore(luxMapEl('path', { 'class': 'lm-ban', d: luxMapRibbon(half) }), tx);
-    var seal = luxMapEl('g', { 'class': 'lm-seal', transform: 'translate(' + (-half + 4) + ' 0)' }, g);
-    luxMapEl('circle', { r: 11, 'class': 'lm-seal-c' }, seal);
-    var eg = luxMapEl('g', { 'class': 'lm-emblem', transform: 'scale(.95)' }, seal); eg.innerHTML = LUX_MAP_DATA.emblems.morningstar;
+    var fil = luxMapEl('path', { 'class': 'lm-ban-in', d: luxMapRibbon(half - 3.4) });  // il filo interno, nel colore del regno
+    fil.style.stroke = look.a; g.insertBefore(fil, tx);
+    tx.setAttribute('y', '2.5');
+    // il fregio sotto il nome
+    luxMapEl('path', { 'class': 'lm-dom-fleur', d: 'M' + (7 - Math.min(30, half - 14)) + ' 8h' + (Math.min(30, half - 14) - 8).toFixed(1) +
+      'M' + (7 + 8) + ' 8h' + (Math.min(30, half - 14) - 8).toFixed(1) + 'M7 5.2l2.2 2.8-2.2 2.8-2.2-2.8z' }, g);
     var st = luxMapEl('text', { 'class': 'lm-bsub', x: 7, y: 25, 'text-anchor': 'middle' }, g); st.textContent = sub;
-    a.setAttribute('aria-label', name + ' — ' + t('map.domrul.' + k));
+    luxMapKeeperSeal(g, -half + (url ? 2 : 4), url, LUX_MAP_DATA.emblems.morningstar, true); // v337
+    a.setAttribute('aria-label', name + ' — ' + t('map.domrul.' + k) + (who ? ' — ' + t('rp.keeper') + ' ' + who : ''));
   });
 }
 function luxMapDomain(k, from){
@@ -23251,6 +23338,7 @@ function luxMapNobleDraw(bwrap){
     var cp = luxMapEl('clipPath', { id: 'lmTnClip', clipPathUnits: 'userSpaceOnUse' }, defs);
     luxMapEl('path', { d: 'M-6.6 -8.6h13.2v6.6c0 5.4-3.3 8.6-6.6 10.5c-3.3-1.9-6.6-5.1-6.6-10.5z' }, cp);
   }
+  luxMapKeepDefs(bwrap); // v337
   var list = luxMapNobleList(), admin = luxMapNobleIsAdmin();
   var layer = luxMapEl('g', { 'class': 'lm-tn-layer' }, bwrap);
   // al centro: la corona delle Terre Nobili su una piccola piazza (si apre la scheda dell'isola)
@@ -23280,6 +23368,13 @@ function luxMapNobleDraw(bwrap){
         var em = luxMapEl('g', { 'class': 'lm-tn-em', transform: 'translate(0 -.5) scale(.62)' }, g);
         em.innerHTML = '<path d="M-7 4l1.4-8 4 3.4 1.6-5.4 1.6 5.4 4-3.4 1.4 8z"/><path d="M-7 6.5h14"/>';
         em.style.stroke = look.a; em.style.fill = 'none';
+      }
+      var kurl = luxKeeperAvatar(luxKeeperOf(x)); // v337: il ritratto di chi custodisce, appuntato sullo stemma
+      if(kurl){
+        var md = luxMapEl('g', { 'class': 'lm-tn-keep', transform: 'translate(5.6 7.4)' }, g);
+        var mc = luxMapEl('circle', { r: 6.4, 'class': 'lm-tn-keep-c' }, md); mc.style.stroke = look.a;
+        luxMapEl('image', { href: kurl, x: -5.2, y: -5.2, width: 10.4, height: 10.4,
+          preserveAspectRatio: 'xMidYMid slice', 'clip-path': 'url(#lmAvClipS)' }, md);
       }
       var who = luxTerraHolder(x);
       a.setAttribute('aria-label', luxTerraName(x) + (who ? ' — ' + t('tn.keptBy').replace('{names}', who) : ''));
