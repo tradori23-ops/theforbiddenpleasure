@@ -44,22 +44,39 @@
         <img id="pubProfileBanner" class="profile-fb-banner" alt="" src="">
         <div class="profile-banner-dots"></div>
         <div class="profile-banner-ink"></div>
+        <button type="button" class="fb-cam" id="pfCoverCam" hidden><svg class="fb-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8.5h3.2l1.8-2.7h6l1.8 2.7H20v10.2H4z"/><circle cx="12" cy="13.3" r="3.4"/></svg><span data-i18n="fb.cover.edit">Modifica copertina</span></button>
       </div>
 
       <div class="profile-fb-headrow">
-        <div class="profile-avatar-ring"><img id="pubProfileAvatar" class="profile-fb-avatar" alt="" src=""></div>
+        <div class="profile-avatar-ring"><img id="pubProfileAvatar" class="profile-fb-avatar" alt="" src=""><button type="button" class="fb-cam fb-cam-round" id="pfAvaCam" hidden aria-label="Cambia la foto del profilo" data-i18n-aria="fb.ava.edit"><svg class="fb-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8.5h3.2l1.8-2.7h6l1.8 2.7H20v10.2H4z"/><circle cx="12" cy="13.3" r="3.4"/></svg></button></div>
         <div class="profile-fb-headrow-info">
           <h2 id="pubProfileName">—</h2>
           <div id="pubProfileMeta" class="pub-profile-meta"></div>
         </div>
         <button type="button" class="btn btn-ghost btn-sm hidden" id="btnToggleProfileEdit" data-i18n="profile.edit">Modifica profilo</button>
+        <button type="button" class="btn btn-ghost btn-sm pf-color-btn hidden" id="pfColorBtn"><svg class="fb-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.3 0 2-.8 2-1.8 0-1.2-1-1.6-1-2.7 0-1 .8-1.6 1.9-1.6H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7.3" r="1.2"/><circle cx="14.5" cy="7.3" r="1.2"/></svg><span data-i18n="fb.color">Colore</span></button>
         <button type="button" class="btn btn-ghost btn-sm hidden" id="btnFollowToggle" data-i18n="pubProfile.follow">Segui</button>
         <span id="pubProfileFriendSlot"></span>
       </div>
 
-      <p id="pubProfileBio" class="pub-profile-bio"></p>
-      <div id="pubProfileSocials" class="pub-profile-socials"></div>
-      <div id="pubProfileFavs" class="pub-profile-favs"></div>
+      <!-- v336: due colonne (al computer): a sinistra «Informazioni» e «In evidenza», a destra numeri, schede e Modifica profilo -->
+      <div class="pf-cols">
+        <aside class="pf-side">
+          <section class="pf-card pf-info" id="pfInfo" aria-labelledby="pfInfoH">
+            <h3 class="pf-card-h" id="pfInfoH" data-i18n="fb.info">Informazioni</h3>
+            <p id="pubProfileBio" class="pub-profile-bio"></p>
+            <ul class="pf-facts" id="pfFacts" hidden></ul>
+            <div id="pubProfileSocials" class="pub-profile-socials"></div>
+            <div id="pubProfileFavs" class="pub-profile-favs"></div>
+            <p class="pf-hint" id="pfInfoHint" hidden></p>
+            <button type="button" class="pf-card-btn hidden" id="pfInfoEdit" data-i18n="fb.info.edit">Modifica i dettagli</button>
+          </section>
+          <section class="pf-card pf-feat hidden" id="pfFeat" aria-labelledby="pfFeatH">
+            <div class="pf-card-top"><h3 class="pf-card-h" id="pfFeatH" data-i18n="fb.feat">In evidenza</h3><button type="button" class="pf-card-link hidden" id="pfFeatEdit" data-i18n="fb.feat.edit">Modifica</button></div>
+            <div class="pf-feat-grid" id="pfFeatGrid"></div>
+          </section>
+        </aside>
+        <div class="pf-main">
 
       <div class="profile-fb-stats" id="profileFbStats">
         <div class="profile-stat-stamp"><b id="profileStatTitles">0</b><span data-i18n="pubProfile.statTitles">Titoli</span></div>
@@ -150,19 +167,20 @@
       <div id="profileEditPanel" class="parchment-card hidden">
         <h3 data-i18n="profile.title">Il mio profilo</h3>
         <div class="sub" data-i18n="profile.sub">Visibile agli altri quando commenti</div>
+        <p class="pf-edit-note" data-i18n="fb.editNote">La copertina e la foto del profilo si cambiano in alto, sulla pagina: tocca 📷.</p>
 
-        <div class="field">
+        <div class="field hidden">
           <label for="fProfileBanner" data-i18n="profile.banner">Banner del profilo (opzionale)</label>
           <div class="banner-preview-wrap"><img id="profileBannerImg" src="" alt=""></div>
           <input type="file" id="fProfileBanner" accept="image/*">
         </div>
-        <div class="field" style="text-align:center;">
+        <div class="field hidden" style="text-align:center;">
           <div class="profile-avatar-wrap">
             <img id="profileAvatarImg" class="profile-avatar" src="" alt="">
           </div>
           <input type="file" id="fProfileAvatar" accept="image/*" aria-label="Foto profilo" data-i18n-aria="photo.label">
         </div>
-        <div class="field">
+        <div class="field hidden">
           <label for="fProfileAvatarHd" data-i18n="profile.avatarHd">Foto profilo HD (opzionale)</label>
           <input type="file" id="fProfileAvatarHd" accept="image/*">
           <p class="form-note" style="margin-top:6px;" data-i18n="profile.avatarHdHint">Mostrata a piena risoluzione a chi tocca il tuo avatar. Se non la carichi, si vede la foto normale.</p>
@@ -174,6 +192,11 @@
         <div class="field">
           <label for="fBio" data-i18n="profile.bio">Bio (opzionale)</label>
           <textarea id="fBio" maxlength="200" rows="2"></textarea>
+        </div>
+        <div class="field">
+          <label for="fCity" data-i18n="profile.city">Dove vivi (facoltativo)</label>
+          <input type="text" id="fCity" maxlength="60" autocomplete="address-level2" placeholder="La tua città" data-i18n-placeholder="profile.cityPh">
+          <p class="form-note" style="margin-top:6px;" data-i18n="profile.cityHint">La vede chiunque apra il tuo profilo.</p>
         </div>
         <div class="field">
           <label for="fBirthDate" data-i18n="profile.birthDate">Data di nascita (opzionale)</label>
@@ -247,6 +270,8 @@
           <div class="sub mono" data-i18n="delAcc.title">Elimina il mio account</div>
           <p class="form-note" data-i18n="delAcc.hint">Cancella per sempre il profilo e quello che hai scritto e pubblicato. Prima, se vuoi, scarica i tuoi dati.</p>
           <button class="btn btn-ghost btn-sm lux-da-btn" id="btnDeleteAccount" type="button" data-i18n="delAcc.button">Elimina il mio account</button>
+        </div>
+      </div>
         </div>
       </div>
     </div>
