@@ -1852,6 +1852,21 @@ Object.assign(STR.hi, {"map.nl.fuoco":"अग्नि द्वीप","map.nl.
 Object.assign(STR.bn, {"map.nl.fuoco":"আগুনের দ্বীপ","map.nl.arcipelago":"বাতাসের দ্বীপপুঞ্জ","map.nl.gelo":"তুষারের দেশ","map.nl.balene":"তিমির উপসাগর","map.nlsub.fuoco":"যেখানে ড্রাগন ঘুমায়","map.nlsub.arcipelago":"বাতাসে ছয়টি দ্বীপ","map.nlsub.gelo":"বরফ আর মেরুজ্যোতি","map.nlsub.balene":"যেখানে তিমিরা খেলে","map.nld.fuoco":"মানচিত্রের ওপর দিয়ে যে ড্রাগন ওড়ে, সে এখানেই ঘুমায়। আগ্নেয়গিরি এখনো গর্জায়: রাতে দূর থেকে লাভা দেখা যায়।","map.nld.arcipelago":"ছয়টি দ্বীপ, যেখানে বাতাস কখনো থামে না। বাতাসের বন্দর থেকে জাহাজ Lux-এর সব দেশে পাড়ি দেয়।","map.nld.gelo":"বরফের পাহাড় আর পাইনের বন। পরিষ্কার রাতে দুর্গের ওপরের আকাশ মেরুজ্যোতিতে জ্বলে ওঠে।","map.nld.balene":"তিমিরা এখানে খেলতে আসে। সাগরের দিকে ভালো করে তাকাও: মাঝে মাঝে একটা জল থেকে লাফিয়ে ওঠে।","map.nla.fuoco":"আগ্নেয়গিরি জাগাও","map.nla.arcipelago":"বাতাস ডাকো","map.nla.gelo":"মেরুজ্যোতি জ্বালাও","map.nla.balene":"তিমিদের ডাকো","map.nldone.fuoco":"আগ্নেয়গিরি জেগে উঠেছে!","map.nldone.arcipelago":"দ্বীপগুলোর ওপর বাতাস বইছে!","map.nldone.gelo":"মেরুজ্যোতি জ্বলে উঠল!","map.nldone.balene":"একটা তিমি তোমাকে হ্যালো বলছে!","map.nlH":"বুনো দেশগুলো","map.s.braci":"অঙ্গারের সাগর","map.s.balene":"তিমির উপসাগর","map.l.fucina":"ড্রাগনের কামারশালা","map.l.cittadella":"বরফের দুর্গ","map.l.porto":"বাতাসের বন্দর","map.miniBtn":"ছোট মানচিত্র","map.miniShow":"ছোট মানচিত্র দেখাও","map.miniHide":"ছোট মানচিত্র লুকাও","map.wx.btn":"মানচিত্রে আসল আবহাওয়া","map.wx.on":"চালু","map.wx.off":"বন্ধ","map.wx.now":"এখন {place}-এ: {cond}, {t}"});
 Object.assign(STR.ar, {"map.nl.fuoco":"جزيرة النار","map.nl.arcipelago":"أرخبيل الرياح","map.nl.gelo":"أراضي الصقيع","map.nl.balene":"خليج الحيتان","map.nlsub.fuoco":"حيث ينام التنين","map.nlsub.arcipelago":"ست جزر في مهب الريح","map.nlsub.gelo":"جليد وشفق قطبي","map.nlsub.balene":"حيث تلعب الحيتان","map.nld.fuoco":"هنا ينام التنين الذي يطير فوق الخريطة. ما زال البركان يهدر: في الليل تُرى الحمم من بعيد.","map.nld.arcipelago":"ست جزر لا تتوقف فيها الريح عن الهبوب أبدًا. من ميناء الرياح تبحر السفن إلى كل أراضي Lux.","map.nld.gelo":"جبال من الجليد وغابات صنوبر. في الليالي الصافية تضيء السماء فوق القلعة بالشفق القطبي.","map.nld.balene":"تأتي الحيتان إلى هنا لتلعب. راقب البحر جيدًا: بين حين وآخر يقفز أحدها من الماء.","map.nla.fuoco":"أيقظ البركان","map.nla.arcipelago":"استدعِ الريح","map.nla.gelo":"أشعل الشفق","map.nla.balene":"نادِ الحيتان","map.nldone.fuoco":"استيقظ البركان!","map.nldone.arcipelago":"الريح تهب فوق الجزر!","map.nldone.gelo":"أضاء الشفق!","map.nldone.balene":"حوت يُلقي عليك التحية!","map.nlH":"الأراضي البرية","map.s.braci":"بحر الجمر","map.s.balene":"خليج الحيتان","map.l.fucina":"مصهر التنين","map.l.cittadella":"قلعة الجليد","map.l.porto":"ميناء الرياح","map.miniBtn":"الخريطة الصغيرة","map.miniShow":"أظهر الخريطة الصغيرة","map.miniHide":"أخفِ الخريطة الصغيرة","map.wx.btn":"الطقس الحقيقي على الخريطة","map.wx.on":"مُفعّل","map.wx.off":"متوقف","map.wx.now":"الآن في {place}: {cond}، {t}"});
 Object.assign(STR.pnb, {"map.nl.fuoco":"اگ دا جزیرہ","map.nl.arcipelago":"ہواواں دے جزیرے","map.nl.gelo":"پالے دی دھرتی","map.nl.balene":"وہیلاں دی کھاڑی","map.nlsub.fuoco":"جتھے اژدہا سوندا اے","map.nlsub.arcipelago":"ہوا وچ چھ جزیرے","map.nlsub.gelo":"برف تے قطبی لو","map.nlsub.balene":"جتھے وہیلاں کھیڈدیاں نیں","map.nld.fuoco":"نقشے اُتے اُڈن والا اژدہا ایتھے سوندا اے۔ آتش فشاں اجے وی گجدا اے: رات نوں لاوا دوروں دسدا اے۔","map.nld.arcipelago":"چھ جزیرے جتھے ہوا کدی نئیں رکدی۔ ہواواں دی بندرگاہ توں جہاز Lux دیاں ساریاں دھرتیاں ول ٹردے نیں۔","map.nld.gelo":"برف دے پہاڑ تے چیل دے جنگل۔ صاف راتاں نوں قلعے اُتے اسمان قطبی لو نال جگمگا اٹھدا اے۔","map.nld.balene":"وہیلاں ایتھے کھیڈن آندیاں نیں۔ سمندر نوں دھیان نال ویکھو: کدی کدی کوئی پانی وچوں چھال ماردی اے۔","map.nla.fuoco":"آتش فشاں جگاؤ","map.nla.arcipelago":"ہوا نوں سدّو","map.nla.gelo":"قطبی لو بالو","map.nla.balene":"وہیلاں نوں سدّو","map.nldone.fuoco":"آتش فشاں جاگ پیا!","map.nldone.arcipelago":"جزیریاں اُتے ہوا چل پئی!","map.nldone.gelo":"قطبی لو جگ پئی!","map.nldone.balene":"اک وہیل تہانوں سلام کردی اے!","map.nlH":"جنگلی دھرتیاں","map.s.braci":"انگاریاں دا سمندر","map.s.balene":"وہیلاں دی کھاڑی","map.l.fucina":"اژدہے دی بھٹی","map.l.cittadella":"برف دا قلعہ","map.l.porto":"ہواواں دی بندرگاہ","map.miniBtn":"نکا نقشہ","map.miniShow":"نکا نقشہ وکھاؤ","map.miniHide":"نکا نقشہ لکاؤ","map.wx.btn":"نقشے تے اصلی موسم","map.wx.on":"چالو","map.wx.off":"بند","map.wx.now":"ہُݨ {place} وچ: {cond}، {t}"});
+// v336: le copertine in stile Facebook (profilo, regni e terre: copertina e stemma sulla pagina, Informazioni, In evidenza, Segui, Statistiche, benvenuto, album)
+Object.assign(STR.it, {"fb.cancel":"Annulla","fb.close":"Chiudi","fb.save":"Salva","fb.saving":"Salvo…","fb.uploading":"Carico la foto…","fb.err":"Non si è salvato. Riprova.","fb.notImage":"Questo file non è un’immagine.","fb.cover":"Copertina","fb.cover.edit":"Modifica copertina","fb.cover.add":"Aggiungi copertina","fb.cover.upload":"Carica una foto","fb.cover.move":"Sposta la copertina","fb.cover.view":"Vedi la copertina","fb.cover.remove":"Togli la copertina","fb.cover.saved":"Copertina salvata","fb.cover.moved":"Posizione salvata","fb.cover.removed":"Copertina tolta","fb.drag":"Trascina per spostare la foto","fb.dragRole":"area da trascinare","fb.dragAria":"trascina o usa le frecce per spostarla; Invio per salvare, Esc per annullare","fb.onPhone":"Sul telefono","fb.onComputer":"Sul computer","fb.ava":"Foto del profilo","fb.ava.edit":"Cambia la foto del profilo","fb.ava.upload":"Carica una foto","fb.ava.view":"Vedi la foto del profilo","fb.ava.remove":"Togli la foto del profilo","fb.ava.saved":"Foto del profilo salvata","fb.ava.removed":"Foto del profilo tolta","fb.crop.title":"Sistema la foto","fb.crop.hint":"Trascina per spostarla, usa il cursore per ingrandirla","fb.crop.zoom":"Ingrandimento","fb.crop.zoomIn":"Ingrandisci","fb.crop.zoomOut":"Rimpicciolisci","fb.crest":"Stemma","fb.crest.edit":"Cambia lo stemma","fb.crest.upload":"Carica un’immagine","fb.crest.view":"Vedi lo stemma","fb.crest.remove":"Togli lo stemma","fb.crest.title":"Sistema lo stemma","fb.crest.saved":"Stemma salvato","fb.crest.removed":"Stemma tolto","fb.color":"Colore","fb.color.title":"Il colore della tua pagina","fb.color.default":"Come il sito","fb.color.saved":"Colore salvato","fb.info":"Informazioni","fb.info.lives":"Vive a {city}","fb.info.joined":"Nella community da {date}","fb.info.follower1":"1 persona segue questo profilo","fb.info.followersN":"{n} persone seguono questo profilo","fb.info.edit":"Modifica i dettagli","fb.info.empty":"Racconta qualcosa di te: una bio, la tua città, i tuoi link.","fb.feat":"In evidenza","fb.feat.edit":"Modifica","fb.feat.add":"Aggiungi foto in evidenza","fb.feat.title":"Foto in evidenza","fb.feat.hint":"Scegli fino a 9 foto del tuo album: si vedono in alto nel profilo, nell’ordine in cui le tocchi.","fb.feat.count":"{n} di 9","fb.feat.max":"Al massimo 9 foto","fb.feat.upload":"Aggiungi una foto all’album","fb.feat.none":"Nel tuo album non ci sono ancora foto: aggiungine una qui sotto.","fb.feat.saved":"Foto in evidenza salvate","fb.feat.n":"Foto in evidenza {i}","fb.feat.photo":"Foto","fb.view.title":"Foto","fb.view.close":"Chiudi","fb.view.prev":"Foto precedente","fb.view.next":"Foto successiva","fb.view.count":"{i} di {n}","fb.editNote":"La copertina e la foto del profilo si cambiano in alto, sulla pagina: tocca 📷.","profile.city":"Dove vivi (facoltativo)","profile.cityPh":"La tua città","profile.cityHint":"La vede chiunque apra il tuo profilo.","rg.follow":"Segui","rg.following":"Segui già","rg.followers1":"1 persona segue","rg.followersN":"{n} persone seguono","rg.followed":"Ora segui «{name}»: ti avvisiamo quando esce qualcosa di nuovo.","rg.unfollowed":"Non segui più «{name}».","rg.info":"Informazioni","rg.info.more":"Leggi tutto","rg.info.less":"Meno","rg.info.emptyK":"Racconta il tuo regno con «Modifica»: una presentazione, il motto.","tnr.info.emptyK":"Racconta la tua terra con «Modifica»: una presentazione, il motto.","rg.info.photos":"Foto: {n}","rg.info.since":"Sulla mappa dal {date}","rg.f.lookNote":"La copertina e lo stemma si cambiano sulla pagina: tocca 📷.","rg.welcome.h":"Il benvenuto","rg.welcome.add":"Scrivi un benvenuto","rg.welcome.edit":"Modifica il benvenuto","rg.welcome.remove":"Togli il benvenuto","rg.welcome.ph":"Due righe per chi arriva: cosa trova qui, quando pubblichi…","rg.welcome.hint":"Resta fissato in alto, sotto la copertina. Fino a 600 caratteri.","rg.welcome.saved":"Benvenuto salvato","rg.welcome.removed":"Benvenuto tolto","rg.chars":"{n} su {max}","rg.tab.foto":"Foto","rg.addPhotos":"Aggiungi foto","rg.photo.room":"{n} di 300 foto","rg.photo.seeAll":"Vedi tutte","rg.photo.caption":"Didascalia","rg.photo.captionPh":"Scrivi una didascalia (facoltativa)","rg.photo.first":"Sposta prima","rg.photo.later":"Sposta dopo","rg.photo.del":"Togli la foto","rg.photo.delSure":"Tocca di nuovo per togliere la foto","rg.photo.removed":"Foto tolta","rg.photo.uploading":"Carico la foto {i} di {n}…","rg.photo.added1":"Foto aggiunta all’album","rg.photo.addedN":"{n} foto aggiunte all’album","rg.empty.foto":"L’album del regno è ancora vuoto.","tnr.empty.foto":"L’album della terra è ancora vuoto.","rg.emptyK.foto":"Aggiungi le prime foto: luoghi, disegni, momenti del tuo regno.","tnr.emptyK.foto":"Aggiungi le prime foto: luoghi, disegni, momenti della tua terra.","rg.stats":"Statistiche","rg.stats.title":"Statistiche · {name}","rg.stats.today":"Visite oggi","rg.stats.d7":"Ultimi 7 giorni","rg.stats.d30":"Ultimi 30 giorni","rg.stats.followers":"Persone che seguono","rg.stats.new7":"+{n} questa settimana","rg.stats.chart":"Visite degli ultimi 30 giorni","rg.stats.max":"giorno migliore: {n}","rg.stats.none":"Ancora nessuna visita contata: si contano da oggi.","rg.stats.todayShort":"oggi","rg.stats.visit1":"1 visita","rg.stats.visitN":"{n} visite","rg.stats.reads0":"Letture dei fumetti","rg.stats.likes":"Mi piace","rg.stats.comments":"Commenti","rg.stats.total":"Visite in tutto","rg.stats.top":"I fumetti più letti","rg.stats.read1":"1 lettura","rg.stats.reads":"{n} letture","rg.stats.recent":"Chi ha iniziato a seguire","rg.stats.note":"Le visite sono solo numeri: nessuno vede chi è passato. Chi custodisce e chi possiede il sito non vengono contati.","rg.stats.since":"Conteggio dal {date}.","rg.log.aspetto":"ha cambiato copertina o stemma","rg.log.benvenuto":"ha cambiato il benvenuto","rg.log.foto+":"ha aggiunto una foto","rg.log.foto-":"ha tolto una foto","rg.log.foto":"ha cambiato una didascalia","rg.kindL.foto":"foto","rg.e.posizione":"La posizione della copertina non va bene: riprova a spostarla.","rg.e.troppe_foto":"L’album è pieno: al massimo 300 foto.","notif.followRealmPub":"ha pubblicato un fumetto nel regno «{realm}»: «{title}»","notif.followLandPub":"ha pubblicato un fumetto nella terra «{realm}»: «{title}»","notif.followRealmPost":"ha scritto un avviso nel regno «{realm}»: «{title}»","notif.followLandPost":"ha scritto un avviso nella terra «{realm}»: «{title}»","notif.followRealmChar":"ha aggiunto un personaggio nel regno «{realm}»: «{title}»","notif.followLandChar":"ha aggiunto un personaggio nella terra «{realm}»: «{title}»","notif.realmFollowed":"ha iniziato a seguire il tuo regno «{realm}»","notif.landFollowed":"ha iniziato a seguire la tua terra «{realm}»"});
+Object.assign(STR.en, {"fb.cancel":"Cancel","fb.close":"Close","fb.save":"Save","fb.saving":"Saving…","fb.uploading":"Uploading the photo…","fb.err":"It wasn’t saved. Please try again.","fb.notImage":"This file isn’t an image.","fb.cover":"Cover photo","fb.cover.edit":"Edit cover photo","fb.cover.add":"Add cover photo","fb.cover.upload":"Upload a photo","fb.cover.move":"Reposition","fb.cover.view":"View cover photo","fb.cover.remove":"Remove cover photo","fb.cover.saved":"Cover photo saved","fb.cover.moved":"Position saved","fb.cover.removed":"Cover photo removed","fb.drag":"Drag to reposition the photo","fb.dragRole":"draggable area","fb.dragAria":"drag or use the arrow keys to move it; Enter to save, Esc to cancel","fb.onPhone":"On a phone","fb.onComputer":"On a computer","fb.ava":"Profile picture","fb.ava.edit":"Change profile picture","fb.ava.upload":"Upload a photo","fb.ava.view":"View profile picture","fb.ava.remove":"Remove profile picture","fb.ava.saved":"Profile picture saved","fb.ava.removed":"Profile picture removed","fb.crop.title":"Adjust the photo","fb.crop.hint":"Drag to move it, use the slider to zoom","fb.crop.zoom":"Zoom","fb.crop.zoomIn":"Zoom in","fb.crop.zoomOut":"Zoom out","fb.crest":"Crest","fb.crest.edit":"Change the crest","fb.crest.upload":"Upload an image","fb.crest.view":"View the crest","fb.crest.remove":"Remove the crest","fb.crest.title":"Adjust the crest","fb.crest.saved":"Crest saved","fb.crest.removed":"Crest removed","fb.color":"Colour","fb.color.title":"Your page’s colour","fb.color.default":"Like the site","fb.color.saved":"Colour saved","fb.info":"About","fb.info.lives":"Lives in {city}","fb.info.joined":"In the community since {date}","fb.info.follower1":"1 person follows this profile","fb.info.followersN":"{n} people follow this profile","fb.info.edit":"Edit details","fb.info.empty":"Tell people about yourself: a bio, your city, your links.","fb.feat":"Featured","fb.feat.edit":"Edit","fb.feat.add":"Add featured photos","fb.feat.title":"Featured photos","fb.feat.hint":"Choose up to 9 photos from your album: they appear at the top of your profile, in the order you tap them.","fb.feat.count":"{n} of 9","fb.feat.max":"Up to 9 photos","fb.feat.upload":"Add a photo to the album","fb.feat.none":"There are no photos in your album yet: add one below.","fb.feat.saved":"Featured photos saved","fb.feat.n":"Featured photo {i}","fb.feat.photo":"Photo","fb.view.title":"Photo","fb.view.close":"Close","fb.view.prev":"Previous photo","fb.view.next":"Next photo","fb.view.count":"{i} of {n}","fb.editNote":"You change your cover photo and profile picture at the top of the page: tap 📷.","profile.city":"Where you live (optional)","profile.cityPh":"Your city","profile.cityHint":"Anyone who opens your profile can see it.","rg.follow":"Follow","rg.following":"Following","rg.followers1":"1 follower","rg.followersN":"{n} followers","rg.followed":"You’re now following “{name}”: we’ll let you know when something new comes out.","rg.unfollowed":"You’re no longer following “{name}”.","rg.info":"About","rg.info.more":"Read more","rg.info.less":"Show less","rg.info.emptyK":"Describe your realm with “Edit”: an introduction, the motto.","tnr.info.emptyK":"Describe your land with “Edit”: an introduction, the motto.","rg.info.photos":"Photos: {n}","rg.info.since":"On the map since {date}","rg.f.lookNote":"You change the cover photo and the crest on the page itself: tap 📷.","rg.welcome.h":"Welcome","rg.welcome.add":"Write a welcome message","rg.welcome.edit":"Edit the welcome message","rg.welcome.remove":"Remove the welcome message","rg.welcome.ph":"A couple of lines for newcomers: what they’ll find here, when you publish…","rg.welcome.hint":"It stays pinned at the top, under the cover photo. Up to 600 characters.","rg.welcome.saved":"Welcome message saved","rg.welcome.removed":"Welcome message removed","rg.chars":"{n} of {max}","rg.tab.foto":"Photos","rg.addPhotos":"Add photos","rg.photo.room":"{n} of 300 photos","rg.photo.seeAll":"See all","rg.photo.caption":"Caption","rg.photo.captionPh":"Write a caption (optional)","rg.photo.first":"Move earlier","rg.photo.later":"Move later","rg.photo.del":"Remove the photo","rg.photo.delSure":"Tap again to remove the photo","rg.photo.removed":"Photo removed","rg.photo.uploading":"Uploading photo {i} of {n}…","rg.photo.added1":"Photo added to the album","rg.photo.addedN":"{n} photos added to the album","rg.empty.foto":"The realm’s album is still empty.","tnr.empty.foto":"The land’s album is still empty.","rg.emptyK.foto":"Add the first photos: places, drawings, moments of your realm.","tnr.emptyK.foto":"Add the first photos: places, drawings, moments of your land.","rg.stats":"Insights","rg.stats.title":"Insights · {name}","rg.stats.today":"Visits today","rg.stats.d7":"Last 7 days","rg.stats.d30":"Last 30 days","rg.stats.followers":"Followers","rg.stats.new7":"+{n} this week","rg.stats.chart":"Visits over the last 30 days","rg.stats.max":"best day: {n}","rg.stats.none":"No visits counted yet: counting starts today.","rg.stats.todayShort":"today","rg.stats.visit1":"1 visit","rg.stats.visitN":"{n} visits","rg.stats.reads0":"Comic reads","rg.stats.likes":"Likes","rg.stats.comments":"Comments","rg.stats.total":"Total visits","rg.stats.top":"Most-read comics","rg.stats.read1":"1 read","rg.stats.reads":"{n} reads","rg.stats.recent":"New followers","rg.stats.note":"Visits are just numbers: nobody sees who stopped by. Keepers and the site owner aren’t counted.","rg.stats.since":"Counting since {date}.","rg.log.aspetto":"changed the cover photo or crest","rg.log.benvenuto":"changed the welcome message","rg.log.foto+":"added a photo","rg.log.foto-":"removed a photo","rg.log.foto":"changed a caption","rg.kindL.foto":"photo","rg.e.posizione":"The cover position isn’t valid: try moving it again.","rg.e.troppe_foto":"The album is full: 300 photos at most.","notif.followRealmPub":"published a comic in the realm “{realm}”: “{title}”","notif.followLandPub":"published a comic in the land “{realm}”: “{title}”","notif.followRealmPost":"posted a notice in the realm “{realm}”: “{title}”","notif.followLandPost":"posted a notice in the land “{realm}”: “{title}”","notif.followRealmChar":"added a character in the realm “{realm}”: “{title}”","notif.followLandChar":"added a character in the land “{realm}”: “{title}”","notif.realmFollowed":"started following your realm “{realm}”","notif.landFollowed":"started following your land “{realm}”"});
+Object.assign(STR.es, {"fb.cancel":"Cancelar","fb.close":"Cerrar","fb.save":"Guardar","fb.saving":"Guardando…","fb.uploading":"Subiendo la foto…","fb.err":"No se ha guardado. Inténtalo de nuevo.","fb.notImage":"Este archivo no es una imagen.","fb.cover":"Foto de portada","fb.cover.edit":"Editar portada","fb.cover.add":"Añadir portada","fb.cover.upload":"Subir una foto","fb.cover.move":"Recolocar la portada","fb.cover.view":"Ver la portada","fb.cover.remove":"Quitar la portada","fb.cover.saved":"Portada guardada","fb.cover.moved":"Posición guardada","fb.cover.removed":"Portada quitada","fb.drag":"Arrastra para recolocar la foto","fb.dragRole":"zona para arrastrar","fb.dragAria":"arrastra o usa las flechas para moverla; Intro para guardar, Esc para cancelar","fb.onPhone":"En el móvil","fb.onComputer":"En el ordenador","fb.ava":"Foto de perfil","fb.ava.edit":"Cambiar la foto de perfil","fb.ava.upload":"Subir una foto","fb.ava.view":"Ver la foto de perfil","fb.ava.remove":"Quitar la foto de perfil","fb.ava.saved":"Foto de perfil guardada","fb.ava.removed":"Foto de perfil quitada","fb.crop.title":"Ajusta la foto","fb.crop.hint":"Arrastra para moverla, usa el control para ampliarla","fb.crop.zoom":"Zoom","fb.crop.zoomIn":"Ampliar","fb.crop.zoomOut":"Reducir","fb.crest":"Escudo","fb.crest.edit":"Cambiar el escudo","fb.crest.upload":"Subir una imagen","fb.crest.view":"Ver el escudo","fb.crest.remove":"Quitar el escudo","fb.crest.title":"Ajusta el escudo","fb.crest.saved":"Escudo guardado","fb.crest.removed":"Escudo quitado","fb.color":"Color","fb.color.title":"El color de tu página","fb.color.default":"Como el sitio","fb.color.saved":"Color guardado","fb.info":"Información","fb.info.lives":"Vive en {city}","fb.info.joined":"En la comunidad desde {date}","fb.info.follower1":"1 persona sigue este perfil","fb.info.followersN":"{n} personas siguen este perfil","fb.info.edit":"Editar detalles","fb.info.empty":"Cuenta algo de ti: una bio, tu ciudad, tus enlaces.","fb.feat":"Destacados","fb.feat.edit":"Editar","fb.feat.add":"Añadir fotos destacadas","fb.feat.title":"Fotos destacadas","fb.feat.hint":"Elige hasta 9 fotos de tu álbum: se ven arriba en el perfil, en el orden en que las tocas.","fb.feat.count":"{n} de 9","fb.feat.max":"Como máximo 9 fotos","fb.feat.upload":"Añadir una foto al álbum","fb.feat.none":"Todavía no hay fotos en tu álbum: añade una aquí abajo.","fb.feat.saved":"Fotos destacadas guardadas","fb.feat.n":"Foto destacada {i}","fb.feat.photo":"Foto","fb.view.title":"Foto","fb.view.close":"Cerrar","fb.view.prev":"Foto anterior","fb.view.next":"Foto siguiente","fb.view.count":"{i} de {n}","fb.editNote":"La portada y la foto de perfil se cambian arriba, en la página: toca 📷.","profile.city":"Dónde vives (opcional)","profile.cityPh":"Tu ciudad","profile.cityHint":"La ve cualquier persona que abra tu perfil.","rg.follow":"Seguir","rg.following":"Siguiendo","rg.followers1":"1 persona sigue","rg.followersN":"{n} personas siguen","rg.followed":"Ahora sigues «{name}»: te avisamos cuando salga algo nuevo.","rg.unfollowed":"Ya no sigues «{name}».","rg.info":"Información","rg.info.more":"Leer todo","rg.info.less":"Menos","rg.info.emptyK":"Cuenta tu reino con «Editar»: una presentación, el lema.","tnr.info.emptyK":"Cuenta tu tierra con «Editar»: una presentación, el lema.","rg.info.photos":"Fotos: {n}","rg.info.since":"En el mapa desde {date}","rg.f.lookNote":"La portada y el escudo se cambian en la propia página: toca 📷.","rg.welcome.h":"La bienvenida","rg.welcome.add":"Escribe una bienvenida","rg.welcome.edit":"Editar la bienvenida","rg.welcome.remove":"Quitar la bienvenida","rg.welcome.ph":"Unas líneas para quien llega: qué encuentra aquí, cuándo publicas…","rg.welcome.hint":"Se queda fijada arriba, bajo la portada. Hasta 600 caracteres.","rg.welcome.saved":"Bienvenida guardada","rg.welcome.removed":"Bienvenida quitada","rg.chars":"{n} de {max}","rg.tab.foto":"Fotos","rg.addPhotos":"Añadir fotos","rg.photo.room":"{n} de 300 fotos","rg.photo.seeAll":"Ver todas","rg.photo.caption":"Pie de foto","rg.photo.captionPh":"Escribe un pie de foto (opcional)","rg.photo.first":"Mover antes","rg.photo.later":"Mover después","rg.photo.del":"Quitar la foto","rg.photo.delSure":"Toca otra vez para quitar la foto","rg.photo.removed":"Foto quitada","rg.photo.uploading":"Subiendo la foto {i} de {n}…","rg.photo.added1":"Foto añadida al álbum","rg.photo.addedN":"{n} fotos añadidas al álbum","rg.empty.foto":"El álbum del reino todavía está vacío.","tnr.empty.foto":"El álbum de la tierra todavía está vacío.","rg.emptyK.foto":"Añade las primeras fotos: lugares, dibujos, momentos de tu reino.","tnr.emptyK.foto":"Añade las primeras fotos: lugares, dibujos, momentos de tu tierra.","rg.stats":"Estadísticas","rg.stats.title":"Estadísticas · {name}","rg.stats.today":"Visitas hoy","rg.stats.d7":"Últimos 7 días","rg.stats.d30":"Últimos 30 días","rg.stats.followers":"Personas que siguen","rg.stats.new7":"+{n} esta semana","rg.stats.chart":"Visitas de los últimos 30 días","rg.stats.max":"mejor día: {n}","rg.stats.none":"Todavía no se ha contado ninguna visita: se cuentan desde hoy.","rg.stats.todayShort":"hoy","rg.stats.visit1":"1 visita","rg.stats.visitN":"{n} visitas","rg.stats.reads0":"Lecturas de los cómics","rg.stats.likes":"Me gusta","rg.stats.comments":"Comentarios","rg.stats.total":"Visitas en total","rg.stats.top":"Los cómics más leídos","rg.stats.read1":"1 lectura","rg.stats.reads":"{n} lecturas","rg.stats.recent":"Quién empezó a seguir","rg.stats.note":"Las visitas son solo números: nadie ve quién ha pasado. Quien custodia y quien posee el sitio no se cuentan.","rg.stats.since":"Contando desde el {date}.","rg.log.aspetto":"cambió la portada o el escudo","rg.log.benvenuto":"cambió la bienvenida","rg.log.foto+":"añadió una foto","rg.log.foto-":"quitó una foto","rg.log.foto":"cambió un pie de foto","rg.kindL.foto":"foto","rg.e.posizione":"La posición de la portada no es válida: vuelve a moverla.","rg.e.troppe_foto":"El álbum está lleno: como máximo 300 fotos.","notif.followRealmPub":"publicó un cómic en el reino «{realm}»: «{title}»","notif.followLandPub":"publicó un cómic en la tierra «{realm}»: «{title}»","notif.followRealmPost":"escribió un aviso en el reino «{realm}»: «{title}»","notif.followLandPost":"escribió un aviso en la tierra «{realm}»: «{title}»","notif.followRealmChar":"añadió un personaje en el reino «{realm}»: «{title}»","notif.followLandChar":"añadió un personaje en la tierra «{realm}»: «{title}»","notif.realmFollowed":"empezó a seguir tu reino «{realm}»","notif.landFollowed":"empezó a seguir tu tierra «{realm}»"});
+Object.assign(STR.fr, {"fb.cancel":"Annuler","fb.close":"Fermer","fb.save":"Enregistrer","fb.saving":"Enregistrement…","fb.uploading":"Envoi de la photo…","fb.err":"Ce n’a pas été enregistré. Réessaie.","fb.notImage":"Ce fichier n’est pas une image.","fb.cover":"Photo de couverture","fb.cover.edit":"Modifier la couverture","fb.cover.add":"Ajouter une couverture","fb.cover.upload":"Importer une photo","fb.cover.move":"Repositionner","fb.cover.view":"Voir la couverture","fb.cover.remove":"Retirer la couverture","fb.cover.saved":"Couverture enregistrée","fb.cover.moved":"Position enregistrée","fb.cover.removed":"Couverture retirée","fb.drag":"Fais glisser pour repositionner la photo","fb.dragRole":"zone à faire glisser","fb.dragAria":"fais glisser ou utilise les flèches pour la déplacer ; Entrée pour enregistrer, Échap pour annuler","fb.onPhone":"Sur un téléphone","fb.onComputer":"Sur un ordinateur","fb.ava":"Photo de profil","fb.ava.edit":"Changer la photo de profil","fb.ava.upload":"Importer une photo","fb.ava.view":"Voir la photo de profil","fb.ava.remove":"Retirer la photo de profil","fb.ava.saved":"Photo de profil enregistrée","fb.ava.removed":"Photo de profil retirée","fb.crop.title":"Ajuste la photo","fb.crop.hint":"Fais glisser pour la déplacer, utilise le curseur pour zoomer","fb.crop.zoom":"Zoom","fb.crop.zoomIn":"Zoomer","fb.crop.zoomOut":"Dézoomer","fb.crest":"Blason","fb.crest.edit":"Changer le blason","fb.crest.upload":"Importer une image","fb.crest.view":"Voir le blason","fb.crest.remove":"Retirer le blason","fb.crest.title":"Ajuste le blason","fb.crest.saved":"Blason enregistré","fb.crest.removed":"Blason retiré","fb.color":"Couleur","fb.color.title":"La couleur de ta page","fb.color.default":"Comme le site","fb.color.saved":"Couleur enregistrée","fb.info":"À propos","fb.info.lives":"Habite à {city}","fb.info.joined":"Dans la communauté depuis {date}","fb.info.follower1":"1 personne suit ce profil","fb.info.followersN":"{n} personnes suivent ce profil","fb.info.edit":"Modifier les détails","fb.info.empty":"Raconte quelque chose sur toi : une bio, ta ville, tes liens.","fb.feat":"À la une","fb.feat.edit":"Modifier","fb.feat.add":"Ajouter des photos à la une","fb.feat.title":"Photos à la une","fb.feat.hint":"Choisis jusqu’à 9 photos de ton album : elles s’affichent en haut du profil, dans l’ordre où tu les touches.","fb.feat.count":"{n} sur 9","fb.feat.max":"9 photos au maximum","fb.feat.upload":"Ajouter une photo à l’album","fb.feat.none":"Il n’y a pas encore de photos dans ton album : ajoutes-en une ci-dessous.","fb.feat.saved":"Photos à la une enregistrées","fb.feat.n":"Photo à la une {i}","fb.feat.photo":"Photo","fb.view.title":"Photo","fb.view.close":"Fermer","fb.view.prev":"Photo précédente","fb.view.next":"Photo suivante","fb.view.count":"{i} sur {n}","fb.editNote":"La couverture et la photo de profil se changent en haut de la page : touche 📷.","profile.city":"Où tu habites (facultatif)","profile.cityPh":"Ta ville","profile.cityHint":"Toute personne qui ouvre ton profil peut la voir.","rg.follow":"Suivre","rg.following":"Abonné·e","rg.followers1":"1 personne suit","rg.followersN":"{n} personnes suivent","rg.followed":"Tu suis maintenant « {name} » : on te prévient quand il y a du nouveau.","rg.unfollowed":"Tu ne suis plus « {name} ».","rg.info":"À propos","rg.info.more":"Lire la suite","rg.info.less":"Moins","rg.info.emptyK":"Présente ton royaume avec « Modifier » : une présentation, la devise.","tnr.info.emptyK":"Présente ta terre avec « Modifier » : une présentation, la devise.","rg.info.photos":"Photos : {n}","rg.info.since":"Sur la carte depuis {date}","rg.f.lookNote":"La couverture et le blason se changent sur la page : touche 📷.","rg.welcome.h":"Le mot d’accueil","rg.welcome.add":"Écrire un mot d’accueil","rg.welcome.edit":"Modifier le mot d’accueil","rg.welcome.remove":"Retirer le mot d’accueil","rg.welcome.ph":"Quelques lignes pour qui arrive : ce qu’on trouve ici, quand tu publies…","rg.welcome.hint":"Il reste épinglé en haut, sous la couverture. Jusqu’à 600 caractères.","rg.welcome.saved":"Mot d’accueil enregistré","rg.welcome.removed":"Mot d’accueil retiré","rg.chars":"{n} sur {max}","rg.tab.foto":"Photos","rg.addPhotos":"Ajouter des photos","rg.photo.room":"{n} photos sur 300","rg.photo.seeAll":"Tout voir","rg.photo.caption":"Légende","rg.photo.captionPh":"Écris une légende (facultatif)","rg.photo.first":"Déplacer avant","rg.photo.later":"Déplacer après","rg.photo.del":"Retirer la photo","rg.photo.delSure":"Touche encore pour retirer la photo","rg.photo.removed":"Photo retirée","rg.photo.uploading":"Envoi de la photo {i} sur {n}…","rg.photo.added1":"Photo ajoutée à l’album","rg.photo.addedN":"{n} photos ajoutées à l’album","rg.empty.foto":"L’album du royaume est encore vide.","tnr.empty.foto":"L’album de la terre est encore vide.","rg.emptyK.foto":"Ajoute les premières photos : lieux, dessins, moments de ton royaume.","tnr.emptyK.foto":"Ajoute les premières photos : lieux, dessins, moments de ta terre.","rg.stats":"Statistiques","rg.stats.title":"Statistiques · {name}","rg.stats.today":"Visites aujourd’hui","rg.stats.d7":"7 derniers jours","rg.stats.d30":"30 derniers jours","rg.stats.followers":"Personnes qui suivent","rg.stats.new7":"+{n} cette semaine","rg.stats.chart":"Visites des 30 derniers jours","rg.stats.max":"meilleur jour : {n}","rg.stats.none":"Aucune visite comptée pour l’instant : le décompte commence aujourd’hui.","rg.stats.todayShort":"aujourd’hui","rg.stats.visit1":"1 visite","rg.stats.visitN":"{n} visites","rg.stats.reads0":"Lectures des BD","rg.stats.likes":"J’aime","rg.stats.comments":"Commentaires","rg.stats.total":"Visites au total","rg.stats.top":"Les BD les plus lues","rg.stats.read1":"1 lecture","rg.stats.reads":"{n} lectures","rg.stats.recent":"Qui a commencé à suivre","rg.stats.note":"Les visites ne sont que des chiffres : personne ne voit qui est passé. Les gardiens et la personne propriétaire du site ne sont pas comptés.","rg.stats.since":"Décompte depuis le {date}.","rg.log.aspetto":"a changé la couverture ou le blason","rg.log.benvenuto":"a changé le mot d’accueil","rg.log.foto+":"a ajouté une photo","rg.log.foto-":"a retiré une photo","rg.log.foto":"a changé une légende","rg.kindL.foto":"photo","rg.e.posizione":"La position de la couverture n’est pas valable : réessaie de la déplacer.","rg.e.troppe_foto":"L’album est plein : 300 photos au maximum.","notif.followRealmPub":"a publié une BD dans le royaume « {realm} » : « {title} »","notif.followLandPub":"a publié une BD dans la terre « {realm} » : « {title} »","notif.followRealmPost":"a écrit une annonce dans le royaume « {realm} » : « {title} »","notif.followLandPost":"a écrit une annonce dans la terre « {realm} » : « {title} »","notif.followRealmChar":"a ajouté un personnage dans le royaume « {realm} » : « {title} »","notif.followLandChar":"a ajouté un personnage dans la terre « {realm} » : « {title} »","notif.realmFollowed":"suit désormais ton royaume « {realm} »","notif.landFollowed":"suit désormais ta terre « {realm} »"});
+Object.assign(STR.de, {"fb.cancel":"Abbrechen","fb.close":"Schließen","fb.save":"Speichern","fb.saving":"Wird gespeichert…","fb.uploading":"Foto wird hochgeladen…","fb.err":"Das wurde nicht gespeichert. Versuche es noch einmal.","fb.notImage":"Diese Datei ist kein Bild.","fb.cover":"Titelbild","fb.cover.edit":"Titelbild bearbeiten","fb.cover.add":"Titelbild hinzufügen","fb.cover.upload":"Foto hochladen","fb.cover.move":"Titelbild verschieben","fb.cover.view":"Titelbild ansehen","fb.cover.remove":"Titelbild entfernen","fb.cover.saved":"Titelbild gespeichert","fb.cover.moved":"Position gespeichert","fb.cover.removed":"Titelbild entfernt","fb.drag":"Ziehen, um das Foto zu verschieben","fb.dragRole":"Ziehbereich","fb.dragAria":"ziehen oder mit den Pfeiltasten verschieben; Eingabe zum Speichern, Esc zum Abbrechen","fb.onPhone":"Auf dem Handy","fb.onComputer":"Am Computer","fb.ava":"Profilbild","fb.ava.edit":"Profilbild ändern","fb.ava.upload":"Foto hochladen","fb.ava.view":"Profilbild ansehen","fb.ava.remove":"Profilbild entfernen","fb.ava.saved":"Profilbild gespeichert","fb.ava.removed":"Profilbild entfernt","fb.crop.title":"Foto anpassen","fb.crop.hint":"Zum Verschieben ziehen, mit dem Regler vergrößern","fb.crop.zoom":"Vergrößerung","fb.crop.zoomIn":"Vergrößern","fb.crop.zoomOut":"Verkleinern","fb.crest":"Wappen","fb.crest.edit":"Wappen ändern","fb.crest.upload":"Bild hochladen","fb.crest.view":"Wappen ansehen","fb.crest.remove":"Wappen entfernen","fb.crest.title":"Wappen anpassen","fb.crest.saved":"Wappen gespeichert","fb.crest.removed":"Wappen entfernt","fb.color":"Farbe","fb.color.title":"Die Farbe deiner Seite","fb.color.default":"Wie die Seite","fb.color.saved":"Farbe gespeichert","fb.info":"Info","fb.info.lives":"Wohnt in {city}","fb.info.joined":"In der Community seit {date}","fb.info.follower1":"1 Person folgt diesem Profil","fb.info.followersN":"{n} Personen folgen diesem Profil","fb.info.edit":"Details bearbeiten","fb.info.empty":"Erzähl etwas über dich: eine Bio, deine Stadt, deine Links.","fb.feat":"Highlights","fb.feat.edit":"Bearbeiten","fb.feat.add":"Fotos hervorheben","fb.feat.title":"Hervorgehobene Fotos","fb.feat.hint":"Wähle bis zu 9 Fotos aus deinem Album: Sie erscheinen oben im Profil, in der Reihenfolge, in der du sie antippst.","fb.feat.count":"{n} von 9","fb.feat.max":"Höchstens 9 Fotos","fb.feat.upload":"Foto zum Album hinzufügen","fb.feat.none":"In deinem Album sind noch keine Fotos: Füge unten eins hinzu.","fb.feat.saved":"Hervorgehobene Fotos gespeichert","fb.feat.n":"Hervorgehobenes Foto {i}","fb.feat.photo":"Foto","fb.view.title":"Foto","fb.view.close":"Schließen","fb.view.prev":"Vorheriges Foto","fb.view.next":"Nächstes Foto","fb.view.count":"{i} von {n}","fb.editNote":"Titelbild und Profilbild änderst du oben auf der Seite: Tippe auf 📷.","profile.city":"Wo du wohnst (optional)","profile.cityPh":"Deine Stadt","profile.cityHint":"Alle, die dein Profil öffnen, sehen sie.","rg.follow":"Folgen","rg.following":"Gefolgt","rg.followers1":"1 Person folgt","rg.followersN":"{n} Personen folgen","rg.followed":"Du folgst jetzt „{name}“: Wir sagen dir Bescheid, wenn etwas Neues erscheint.","rg.unfollowed":"Du folgst „{name}“ nicht mehr.","rg.info":"Info","rg.info.more":"Weiterlesen","rg.info.less":"Weniger","rg.info.emptyK":"Beschreibe dein Reich mit „Bearbeiten“: eine Vorstellung, das Motto.","tnr.info.emptyK":"Beschreibe dein Land mit „Bearbeiten“: eine Vorstellung, das Motto.","rg.info.photos":"Fotos: {n}","rg.info.since":"Auf der Karte seit {date}","rg.f.lookNote":"Titelbild und Wappen änderst du direkt auf der Seite: Tippe auf 📷.","rg.welcome.h":"Willkommen","rg.welcome.add":"Willkommenstext schreiben","rg.welcome.edit":"Willkommenstext bearbeiten","rg.welcome.remove":"Willkommenstext entfernen","rg.welcome.ph":"Ein paar Zeilen für Neue: was sie hier finden, wann du veröffentlichst…","rg.welcome.hint":"Er bleibt oben unter dem Titelbild angeheftet. Bis zu 600 Zeichen.","rg.welcome.saved":"Willkommenstext gespeichert","rg.welcome.removed":"Willkommenstext entfernt","rg.chars":"{n} von {max}","rg.tab.foto":"Fotos","rg.addPhotos":"Fotos hinzufügen","rg.photo.room":"{n} von 300 Fotos","rg.photo.seeAll":"Alle ansehen","rg.photo.caption":"Bildunterschrift","rg.photo.captionPh":"Bildunterschrift schreiben (optional)","rg.photo.first":"Nach vorn","rg.photo.later":"Nach hinten","rg.photo.del":"Foto entfernen","rg.photo.delSure":"Zum Entfernen noch einmal tippen","rg.photo.removed":"Foto entfernt","rg.photo.uploading":"Foto {i} von {n} wird hochgeladen…","rg.photo.added1":"Foto zum Album hinzugefügt","rg.photo.addedN":"{n} Fotos zum Album hinzugefügt","rg.empty.foto":"Das Album des Reichs ist noch leer.","tnr.empty.foto":"Das Album des Landes ist noch leer.","rg.emptyK.foto":"Füge die ersten Fotos hinzu: Orte, Zeichnungen, Momente deines Reichs.","tnr.emptyK.foto":"Füge die ersten Fotos hinzu: Orte, Zeichnungen, Momente deines Landes.","rg.stats":"Statistiken","rg.stats.title":"Statistiken · {name}","rg.stats.today":"Besuche heute","rg.stats.d7":"Letzte 7 Tage","rg.stats.d30":"Letzte 30 Tage","rg.stats.followers":"Personen, die folgen","rg.stats.new7":"+{n} diese Woche","rg.stats.chart":"Besuche der letzten 30 Tage","rg.stats.max":"bester Tag: {n}","rg.stats.none":"Noch keine Besuche gezählt: Ab heute wird gezählt.","rg.stats.todayShort":"heute","rg.stats.visit1":"1 Besuch","rg.stats.visitN":"{n} Besuche","rg.stats.reads0":"Comic-Aufrufe","rg.stats.likes":"Gefällt mir","rg.stats.comments":"Kommentare","rg.stats.total":"Besuche insgesamt","rg.stats.top":"Die meistgelesenen Comics","rg.stats.read1":"1 Aufruf","rg.stats.reads":"{n} Aufrufe","rg.stats.recent":"Wer neu folgt","rg.stats.note":"Besuche sind nur Zahlen: Niemand sieht, wer vorbeigeschaut hat. Hüter und die Person, der die Seite gehört, werden nicht gezählt.","rg.stats.since":"Gezählt seit {date}.","rg.log.aspetto":"hat Titelbild oder Wappen geändert","rg.log.benvenuto":"hat den Willkommenstext geändert","rg.log.foto+":"hat ein Foto hinzugefügt","rg.log.foto-":"hat ein Foto entfernt","rg.log.foto":"hat eine Bildunterschrift geändert","rg.kindL.foto":"Foto","rg.e.posizione":"Die Position des Titelbilds ist ungültig: Verschiebe es noch einmal.","rg.e.troppe_foto":"Das Album ist voll: höchstens 300 Fotos.","notif.followRealmPub":"hat im Reich „{realm}“ einen Comic veröffentlicht: „{title}“","notif.followLandPub":"hat im Land „{realm}“ einen Comic veröffentlicht: „{title}“","notif.followRealmPost":"hat im Reich „{realm}“ eine Mitteilung geschrieben: „{title}“","notif.followLandPost":"hat im Land „{realm}“ eine Mitteilung geschrieben: „{title}“","notif.followRealmChar":"hat im Reich „{realm}“ eine Figur hinzugefügt: „{title}“","notif.followLandChar":"hat im Land „{realm}“ eine Figur hinzugefügt: „{title}“","notif.realmFollowed":"folgt jetzt deinem Reich „{realm}“","notif.landFollowed":"folgt jetzt deinem Land „{realm}“"});
+Object.assign(STR.pt, {"fb.cancel":"Cancelar","fb.close":"Fechar","fb.save":"Salvar","fb.saving":"Salvando…","fb.uploading":"Enviando a foto…","fb.err":"Não foi salvo. Tente de novo.","fb.notImage":"Este arquivo não é uma imagem.","fb.cover":"Foto de capa","fb.cover.edit":"Editar capa","fb.cover.add":"Adicionar capa","fb.cover.upload":"Enviar uma foto","fb.cover.move":"Reposicionar a capa","fb.cover.view":"Ver a capa","fb.cover.remove":"Remover a capa","fb.cover.saved":"Capa salva","fb.cover.moved":"Posição salva","fb.cover.removed":"Capa removida","fb.drag":"Arraste para reposicionar a foto","fb.dragRole":"área para arrastar","fb.dragAria":"arraste ou use as setas para mover; Enter para salvar, Esc para cancelar","fb.onPhone":"No celular","fb.onComputer":"No computador","fb.ava":"Foto de perfil","fb.ava.edit":"Trocar a foto de perfil","fb.ava.upload":"Enviar uma foto","fb.ava.view":"Ver a foto de perfil","fb.ava.remove":"Remover a foto de perfil","fb.ava.saved":"Foto de perfil salva","fb.ava.removed":"Foto de perfil removida","fb.crop.title":"Ajuste a foto","fb.crop.hint":"Arraste para mover, use o controle para ampliar","fb.crop.zoom":"Zoom","fb.crop.zoomIn":"Ampliar","fb.crop.zoomOut":"Reduzir","fb.crest":"Brasão","fb.crest.edit":"Trocar o brasão","fb.crest.upload":"Enviar uma imagem","fb.crest.view":"Ver o brasão","fb.crest.remove":"Remover o brasão","fb.crest.title":"Ajuste o brasão","fb.crest.saved":"Brasão salvo","fb.crest.removed":"Brasão removido","fb.color":"Cor","fb.color.title":"A cor da sua página","fb.color.default":"Como o site","fb.color.saved":"Cor salva","fb.info":"Sobre","fb.info.lives":"Mora em {city}","fb.info.joined":"Na comunidade desde {date}","fb.info.follower1":"1 pessoa segue este perfil","fb.info.followersN":"{n} pessoas seguem este perfil","fb.info.edit":"Editar detalhes","fb.info.empty":"Conte algo sobre você: uma bio, sua cidade, seus links.","fb.feat":"Destaques","fb.feat.edit":"Editar","fb.feat.add":"Adicionar fotos em destaque","fb.feat.title":"Fotos em destaque","fb.feat.hint":"Escolha até 9 fotos do seu álbum: elas aparecem no topo do perfil, na ordem em que você as toca.","fb.feat.count":"{n} de 9","fb.feat.max":"No máximo 9 fotos","fb.feat.upload":"Adicionar uma foto ao álbum","fb.feat.none":"Ainda não há fotos no seu álbum: adicione uma aqui embaixo.","fb.feat.saved":"Fotos em destaque salvas","fb.feat.n":"Foto em destaque {i}","fb.feat.photo":"Foto","fb.view.title":"Foto","fb.view.close":"Fechar","fb.view.prev":"Foto anterior","fb.view.next":"Próxima foto","fb.view.count":"{i} de {n}","fb.editNote":"A capa e a foto de perfil se trocam no topo da página: toque em 📷.","profile.city":"Onde você mora (opcional)","profile.cityPh":"Sua cidade","profile.cityHint":"Qualquer pessoa que abrir seu perfil pode ver.","rg.follow":"Seguir","rg.following":"Seguindo","rg.followers1":"1 pessoa segue","rg.followersN":"{n} pessoas seguem","rg.followed":"Agora você segue «{name}»: avisamos quando sair algo novo.","rg.unfollowed":"Você não segue mais «{name}».","rg.info":"Sobre","rg.info.more":"Ler tudo","rg.info.less":"Menos","rg.info.emptyK":"Conte sobre o seu reino em «Editar»: uma apresentação, o lema.","tnr.info.emptyK":"Conte sobre a sua terra em «Editar»: uma apresentação, o lema.","rg.info.photos":"Fotos: {n}","rg.info.since":"No mapa desde {date}","rg.f.lookNote":"A capa e o brasão se trocam na própria página: toque em 📷.","rg.welcome.h":"Boas-vindas","rg.welcome.add":"Escreva as boas-vindas","rg.welcome.edit":"Editar as boas-vindas","rg.welcome.remove":"Remover as boas-vindas","rg.welcome.ph":"Algumas linhas para quem chega: o que encontra aqui, quando você publica…","rg.welcome.hint":"Fica fixada no topo, abaixo da capa. Até 600 caracteres.","rg.welcome.saved":"Boas-vindas salvas","rg.welcome.removed":"Boas-vindas removidas","rg.chars":"{n} de {max}","rg.tab.foto":"Fotos","rg.addPhotos":"Adicionar fotos","rg.photo.room":"{n} de 300 fotos","rg.photo.seeAll":"Ver todas","rg.photo.caption":"Legenda","rg.photo.captionPh":"Escreva uma legenda (opcional)","rg.photo.first":"Mover para antes","rg.photo.later":"Mover para depois","rg.photo.del":"Remover a foto","rg.photo.delSure":"Toque de novo para remover a foto","rg.photo.removed":"Foto removida","rg.photo.uploading":"Enviando a foto {i} de {n}…","rg.photo.added1":"Foto adicionada ao álbum","rg.photo.addedN":"{n} fotos adicionadas ao álbum","rg.empty.foto":"O álbum do reino ainda está vazio.","tnr.empty.foto":"O álbum da terra ainda está vazio.","rg.emptyK.foto":"Adicione as primeiras fotos: lugares, desenhos, momentos do seu reino.","tnr.emptyK.foto":"Adicione as primeiras fotos: lugares, desenhos, momentos da sua terra.","rg.stats":"Estatísticas","rg.stats.title":"Estatísticas · {name}","rg.stats.today":"Visitas hoje","rg.stats.d7":"Últimos 7 dias","rg.stats.d30":"Últimos 30 dias","rg.stats.followers":"Pessoas que seguem","rg.stats.new7":"+{n} nesta semana","rg.stats.chart":"Visitas dos últimos 30 dias","rg.stats.max":"melhor dia: {n}","rg.stats.none":"Ainda nenhuma visita contada: a contagem começa hoje.","rg.stats.todayShort":"hoje","rg.stats.visit1":"1 visita","rg.stats.visitN":"{n} visitas","rg.stats.reads0":"Leituras dos quadrinhos","rg.stats.likes":"Curtidas","rg.stats.comments":"Comentários","rg.stats.total":"Visitas no total","rg.stats.top":"Os quadrinhos mais lidos","rg.stats.read1":"1 leitura","rg.stats.reads":"{n} leituras","rg.stats.recent":"Quem começou a seguir","rg.stats.note":"As visitas são só números: ninguém vê quem passou. Quem guarda e quem é dono do site não são contados.","rg.stats.since":"Contagem desde {date}.","rg.log.aspetto":"trocou a capa ou o brasão","rg.log.benvenuto":"trocou as boas-vindas","rg.log.foto+":"adicionou uma foto","rg.log.foto-":"removeu uma foto","rg.log.foto":"trocou uma legenda","rg.kindL.foto":"foto","rg.e.posizione":"A posição da capa não é válida: tente movê-la de novo.","rg.e.troppe_foto":"O álbum está cheio: no máximo 300 fotos.","notif.followRealmPub":"publicou um quadrinho no reino «{realm}»: «{title}»","notif.followLandPub":"publicou um quadrinho na terra «{realm}»: «{title}»","notif.followRealmPost":"escreveu um aviso no reino «{realm}»: «{title}»","notif.followLandPost":"escreveu um aviso na terra «{realm}»: «{title}»","notif.followRealmChar":"adicionou um personagem no reino «{realm}»: «{title}»","notif.followLandChar":"adicionou um personagem na terra «{realm}»: «{title}»","notif.realmFollowed":"começou a seguir o seu reino «{realm}»","notif.landFollowed":"começou a seguir a sua terra «{realm}»"});
+Object.assign(STR.ro, {"fb.cancel":"Anulează","fb.close":"Închide","fb.save":"Salvează","fb.saving":"Se salvează…","fb.uploading":"Se încarcă fotografia…","fb.err":"Nu s-a salvat. Încearcă din nou.","fb.notImage":"Acest fișier nu este o imagine.","fb.cover":"Fotografie de copertă","fb.cover.edit":"Editează coperta","fb.cover.add":"Adaugă o copertă","fb.cover.upload":"Încarcă o fotografie","fb.cover.move":"Repoziționează coperta","fb.cover.view":"Vezi coperta","fb.cover.remove":"Elimină coperta","fb.cover.saved":"Coperta a fost salvată","fb.cover.moved":"Poziția a fost salvată","fb.cover.removed":"Coperta a fost eliminată","fb.drag":"Trage pentru a muta fotografia","fb.dragRole":"zonă de tras","fb.dragAria":"trage sau folosește săgețile pentru a o muta; Enter pentru a salva, Esc pentru a anula","fb.onPhone":"Pe telefon","fb.onComputer":"Pe calculator","fb.ava":"Fotografie de profil","fb.ava.edit":"Schimbă fotografia de profil","fb.ava.upload":"Încarcă o fotografie","fb.ava.view":"Vezi fotografia de profil","fb.ava.remove":"Elimină fotografia de profil","fb.ava.saved":"Fotografia de profil a fost salvată","fb.ava.removed":"Fotografia de profil a fost eliminată","fb.crop.title":"Potrivește fotografia","fb.crop.hint":"Trage pentru a o muta, folosește glisorul pentru a o mări","fb.crop.zoom":"Mărire","fb.crop.zoomIn":"Mărește","fb.crop.zoomOut":"Micșorează","fb.crest":"Blazon","fb.crest.edit":"Schimbă blazonul","fb.crest.upload":"Încarcă o imagine","fb.crest.view":"Vezi blazonul","fb.crest.remove":"Elimină blazonul","fb.crest.title":"Potrivește blazonul","fb.crest.saved":"Blazonul a fost salvat","fb.crest.removed":"Blazonul a fost eliminat","fb.color":"Culoare","fb.color.title":"Culoarea paginii tale","fb.color.default":"Ca site-ul","fb.color.saved":"Culoarea a fost salvată","fb.info":"Despre","fb.info.lives":"Locuiește în {city}","fb.info.joined":"În comunitate din {date}","fb.info.follower1":"O persoană urmărește acest profil","fb.info.followersN":"{n} persoane urmăresc acest profil","fb.info.edit":"Editează detaliile","fb.info.empty":"Spune ceva despre tine: o descriere, orașul tău, linkurile tale.","fb.feat":"Evidențiate","fb.feat.edit":"Editează","fb.feat.add":"Adaugă fotografii evidențiate","fb.feat.title":"Fotografii evidențiate","fb.feat.hint":"Alege până la 9 fotografii din album: apar sus în profil, în ordinea în care le atingi.","fb.feat.count":"{n} din 9","fb.feat.max":"Cel mult 9 fotografii","fb.feat.upload":"Adaugă o fotografie în album","fb.feat.none":"Încă nu ai fotografii în album: adaugă una mai jos.","fb.feat.saved":"Fotografiile evidențiate au fost salvate","fb.feat.n":"Fotografia evidențiată {i}","fb.feat.photo":"Fotografie","fb.view.title":"Fotografie","fb.view.close":"Închide","fb.view.prev":"Fotografia anterioară","fb.view.next":"Fotografia următoare","fb.view.count":"{i} din {n}","fb.editNote":"Coperta și fotografia de profil se schimbă sus, pe pagină: atinge 📷.","profile.city":"Unde locuiești (opțional)","profile.cityPh":"Orașul tău","profile.cityHint":"O vede oricine îți deschide profilul.","rg.follow":"Urmărește","rg.following":"Urmărești","rg.followers1":"O persoană urmărește","rg.followersN":"{n} persoane urmăresc","rg.followed":"Acum urmărești „{name}”: te anunțăm când apare ceva nou.","rg.unfollowed":"Nu mai urmărești „{name}”.","rg.info":"Despre","rg.info.more":"Citește tot","rg.info.less":"Mai puțin","rg.info.emptyK":"Prezintă-ți regatul cu „Editează”: o prezentare, deviza.","tnr.info.emptyK":"Prezintă-ți ținutul cu „Editează”: o prezentare, deviza.","rg.info.photos":"Fotografii: {n}","rg.info.since":"Pe hartă din {date}","rg.f.lookNote":"Coperta și blazonul se schimbă direct pe pagină: atinge 📷.","rg.welcome.h":"Bun venit","rg.welcome.add":"Scrie un mesaj de bun venit","rg.welcome.edit":"Editează mesajul de bun venit","rg.welcome.remove":"Elimină mesajul de bun venit","rg.welcome.ph":"Câteva rânduri pentru cine sosește: ce găsește aici, când publici…","rg.welcome.hint":"Rămâne fixat sus, sub copertă. Până la 600 de caractere.","rg.welcome.saved":"Mesajul de bun venit a fost salvat","rg.welcome.removed":"Mesajul de bun venit a fost eliminat","rg.chars":"{n} din {max}","rg.tab.foto":"Fotografii","rg.addPhotos":"Adaugă fotografii","rg.photo.room":"{n} din 300 de fotografii","rg.photo.seeAll":"Vezi toate","rg.photo.caption":"Descriere","rg.photo.captionPh":"Scrie o descriere (opțional)","rg.photo.first":"Mută mai devreme","rg.photo.later":"Mută mai târziu","rg.photo.del":"Elimină fotografia","rg.photo.delSure":"Atinge din nou pentru a elimina fotografia","rg.photo.removed":"Fotografia a fost eliminată","rg.photo.uploading":"Se încarcă fotografia {i} din {n}…","rg.photo.added1":"Fotografie adăugată în album","rg.photo.addedN":"{n} fotografii adăugate în album","rg.empty.foto":"Albumul regatului este încă gol.","tnr.empty.foto":"Albumul ținutului este încă gol.","rg.emptyK.foto":"Adaugă primele fotografii: locuri, desene, momente din regatul tău.","tnr.emptyK.foto":"Adaugă primele fotografii: locuri, desene, momente din ținutul tău.","rg.stats":"Statistici","rg.stats.title":"Statistici · {name}","rg.stats.today":"Vizite azi","rg.stats.d7":"Ultimele 7 zile","rg.stats.d30":"Ultimele 30 de zile","rg.stats.followers":"Persoane care urmăresc","rg.stats.new7":"+{n} săptămâna aceasta","rg.stats.chart":"Vizitele din ultimele 30 de zile","rg.stats.max":"cea mai bună zi: {n}","rg.stats.none":"Încă nicio vizită numărată: se numără de azi.","rg.stats.todayShort":"azi","rg.stats.visit1":"1 vizită","rg.stats.visitN":"{n} vizite","rg.stats.reads0":"Lecturi ale benzilor desenate","rg.stats.likes":"Aprecieri","rg.stats.comments":"Comentarii","rg.stats.total":"Vizite în total","rg.stats.top":"Cele mai citite benzi desenate","rg.stats.read1":"1 lectură","rg.stats.reads":"{n} lecturi","rg.stats.recent":"Cine a început să urmărească","rg.stats.note":"Vizitele sunt doar numere: nimeni nu vede cine a trecut. Paznicii și persoana care deține site-ul nu sunt numărați.","rg.stats.since":"Se numără din {date}.","rg.log.aspetto":"a schimbat coperta sau blazonul","rg.log.benvenuto":"a schimbat mesajul de bun venit","rg.log.foto+":"a adăugat o fotografie","rg.log.foto-":"a eliminat o fotografie","rg.log.foto":"a schimbat o descriere","rg.kindL.foto":"fotografie","rg.e.posizione":"Poziția copertei nu este bună: încearcă din nou s-o muți.","rg.e.troppe_foto":"Albumul este plin: cel mult 300 de fotografii.","notif.followRealmPub":"a publicat o bandă desenată în regatul „{realm}”: „{title}”","notif.followLandPub":"a publicat o bandă desenată în ținutul „{realm}”: „{title}”","notif.followRealmPost":"a scris un anunț în regatul „{realm}”: „{title}”","notif.followLandPost":"a scris un anunț în ținutul „{realm}”: „{title}”","notif.followRealmChar":"a adăugat un personaj în regatul „{realm}”: „{title}”","notif.followLandChar":"a adăugat un personaj în ținutul „{realm}”: „{title}”","notif.realmFollowed":"a început să-ți urmărească regatul „{realm}”","notif.landFollowed":"a început să-ți urmărească ținutul „{realm}”"});
+Object.assign(STR.ru, {"fb.cancel":"Отмена","fb.close":"Закрыть","fb.save":"Сохранить","fb.saving":"Сохраняю…","fb.uploading":"Загружаю фото…","fb.err":"Не сохранилось. Попробуйте ещё раз.","fb.notImage":"Этот файл — не изображение.","fb.cover":"Обложка","fb.cover.edit":"Изменить обложку","fb.cover.add":"Добавить обложку","fb.cover.upload":"Загрузить фото","fb.cover.move":"Сдвинуть обложку","fb.cover.view":"Посмотреть обложку","fb.cover.remove":"Убрать обложку","fb.cover.saved":"Обложка сохранена","fb.cover.moved":"Положение сохранено","fb.cover.removed":"Обложка убрана","fb.drag":"Перетащите, чтобы сдвинуть фото","fb.dragRole":"область перетаскивания","fb.dragAria":"перетащите или используйте стрелки; Enter — сохранить, Esc — отменить","fb.onPhone":"На телефоне","fb.onComputer":"На компьютере","fb.ava":"Фото профиля","fb.ava.edit":"Сменить фото профиля","fb.ava.upload":"Загрузить фото","fb.ava.view":"Посмотреть фото профиля","fb.ava.remove":"Убрать фото профиля","fb.ava.saved":"Фото профиля сохранено","fb.ava.removed":"Фото профиля убрано","fb.crop.title":"Настройте фото","fb.crop.hint":"Перетащите, чтобы сдвинуть; ползунком — увеличить","fb.crop.zoom":"Масштаб","fb.crop.zoomIn":"Увеличить","fb.crop.zoomOut":"Уменьшить","fb.crest":"Герб","fb.crest.edit":"Сменить герб","fb.crest.upload":"Загрузить изображение","fb.crest.view":"Посмотреть герб","fb.crest.remove":"Убрать герб","fb.crest.title":"Настройте герб","fb.crest.saved":"Герб сохранён","fb.crest.removed":"Герб убран","fb.color":"Цвет","fb.color.title":"Цвет вашей страницы","fb.color.default":"Как у сайта","fb.color.saved":"Цвет сохранён","fb.info":"Информация","fb.info.lives":"Живёт в: {city}","fb.info.joined":"В сообществе с {date}","fb.info.follower1":"На профиль подписан 1 человек","fb.info.followersN":"Подписчиков профиля: {n}","fb.info.edit":"Изменить данные","fb.info.empty":"Расскажите о себе: пара слов, ваш город, ваши ссылки.","fb.feat":"Избранное","fb.feat.edit":"Изменить","fb.feat.add":"Добавить фото в избранное","fb.feat.title":"Избранные фото","fb.feat.hint":"Выберите до 9 фото из альбома: они появятся вверху профиля в том порядке, в каком вы их нажмёте.","fb.feat.count":"{n} из 9","fb.feat.max":"Не больше 9 фото","fb.feat.upload":"Добавить фото в альбом","fb.feat.none":"В альбоме пока нет фото: добавьте одно ниже.","fb.feat.saved":"Избранные фото сохранены","fb.feat.n":"Избранное фото {i}","fb.feat.photo":"Фото","fb.view.title":"Фото","fb.view.close":"Закрыть","fb.view.prev":"Предыдущее фото","fb.view.next":"Следующее фото","fb.view.count":"{i} из {n}","fb.editNote":"Обложку и фото профиля можно сменить вверху страницы: нажмите 📷.","profile.city":"Где вы живёте (необязательно)","profile.cityPh":"Ваш город","profile.cityHint":"Её увидит любой, кто откроет ваш профиль.","rg.follow":"Подписаться","rg.following":"Вы подписаны","rg.followers1":"1 подписчик","rg.followersN":"Подписчиков: {n}","rg.followed":"Вы подписались на «{name}»: сообщим, когда появится что-то новое.","rg.unfollowed":"Вы отписались от «{name}».","rg.info":"Информация","rg.info.more":"Читать полностью","rg.info.less":"Свернуть","rg.info.emptyK":"Расскажите о королевстве через «Изменить»: описание, девиз.","tnr.info.emptyK":"Расскажите о своей земле через «Изменить»: описание, девиз.","rg.info.photos":"Фото: {n}","rg.info.since":"На карте с {date}","rg.f.lookNote":"Обложку и герб можно сменить прямо на странице: нажмите 📷.","rg.welcome.h":"Приветствие","rg.welcome.add":"Написать приветствие","rg.welcome.edit":"Изменить приветствие","rg.welcome.remove":"Убрать приветствие","rg.welcome.ph":"Пара строк для новых гостей: что здесь есть, когда вы публикуете…","rg.welcome.hint":"Закрепляется вверху, под обложкой. До 600 символов.","rg.welcome.saved":"Приветствие сохранено","rg.welcome.removed":"Приветствие убрано","rg.chars":"{n} из {max}","rg.tab.foto":"Фото","rg.addPhotos":"Добавить фото","rg.photo.room":"{n} из 300 фото","rg.photo.seeAll":"Смотреть все","rg.photo.caption":"Подпись","rg.photo.captionPh":"Напишите подпись (необязательно)","rg.photo.first":"Переместить раньше","rg.photo.later":"Переместить позже","rg.photo.del":"Убрать фото","rg.photo.delSure":"Нажмите ещё раз, чтобы убрать фото","rg.photo.removed":"Фото убрано","rg.photo.uploading":"Загружаю фото {i} из {n}…","rg.photo.added1":"Фото добавлено в альбом","rg.photo.addedN":"Добавлено фото в альбом: {n}","rg.empty.foto":"Альбом королевства пока пуст.","tnr.empty.foto":"Альбом земли пока пуст.","rg.emptyK.foto":"Добавьте первые фото: места, рисунки, моменты вашего королевства.","tnr.emptyK.foto":"Добавьте первые фото: места, рисунки, моменты вашей земли.","rg.stats":"Статистика","rg.stats.title":"Статистика · {name}","rg.stats.today":"Визиты сегодня","rg.stats.d7":"За 7 дней","rg.stats.d30":"За 30 дней","rg.stats.followers":"Подписчики","rg.stats.new7":"+{n} за неделю","rg.stats.chart":"Визиты за последние 30 дней","rg.stats.max":"лучший день: {n}","rg.stats.none":"Визитов пока нет: счёт начинается с сегодняшнего дня.","rg.stats.todayShort":"сегодня","rg.stats.visit1":"1 визит","rg.stats.visitN":"Визитов: {n}","rg.stats.reads0":"Прочтения комиксов","rg.stats.likes":"Отметки «Нравится»","rg.stats.comments":"Комментарии","rg.stats.total":"Всего визитов","rg.stats.top":"Самые читаемые комиксы","rg.stats.read1":"1 прочтение","rg.stats.reads":"Прочтений: {n}","rg.stats.recent":"Новые подписчики","rg.stats.note":"Визиты — только числа: никто не видит, кто заходил. Хранители и владелец сайта не учитываются.","rg.stats.since":"Счёт ведётся с {date}.","rg.log.aspetto":"сменил(а) обложку или герб","rg.log.benvenuto":"изменил(а) приветствие","rg.log.foto+":"добавил(а) фото","rg.log.foto-":"убрал(а) фото","rg.log.foto":"изменил(а) подпись","rg.kindL.foto":"фото","rg.e.posizione":"Неверное положение обложки: попробуйте сдвинуть ещё раз.","rg.e.troppe_foto":"Альбом заполнен: не больше 300 фото.","notif.followRealmPub":"опубликовал(а) комикс в королевстве «{realm}»: «{title}»","notif.followLandPub":"опубликовал(а) комикс в земле «{realm}»: «{title}»","notif.followRealmPost":"написал(а) объявление в королевстве «{realm}»: «{title}»","notif.followLandPost":"написал(а) объявление в земле «{realm}»: «{title}»","notif.followRealmChar":"добавил(а) персонажа в королевстве «{realm}»: «{title}»","notif.followLandChar":"добавил(а) персонажа в земле «{realm}»: «{title}»","notif.realmFollowed":"подписался(-ась) на ваше королевство «{realm}»","notif.landFollowed":"подписался(-ась) на вашу землю «{realm}»"});
+Object.assign(STR.zh, {"fb.cancel":"取消","fb.close":"关闭","fb.save":"保存","fb.saving":"正在保存…","fb.uploading":"正在上传照片…","fb.err":"没有保存成功，请再试一次。","fb.notImage":"这个文件不是图片。","fb.cover":"封面","fb.cover.edit":"编辑封面","fb.cover.add":"添加封面","fb.cover.upload":"上传照片","fb.cover.move":"调整封面位置","fb.cover.view":"查看封面","fb.cover.remove":"移除封面","fb.cover.saved":"封面已保存","fb.cover.moved":"位置已保存","fb.cover.removed":"封面已移除","fb.drag":"拖动以调整照片位置","fb.dragRole":"可拖动区域","fb.dragAria":"拖动或用方向键移动；按 Enter 保存，按 Esc 取消","fb.onPhone":"手机上","fb.onComputer":"电脑上","fb.ava":"头像","fb.ava.edit":"更换头像","fb.ava.upload":"上传照片","fb.ava.view":"查看头像","fb.ava.remove":"移除头像","fb.ava.saved":"头像已保存","fb.ava.removed":"头像已移除","fb.crop.title":"调整照片","fb.crop.hint":"拖动来移动，用滑块放大","fb.crop.zoom":"缩放","fb.crop.zoomIn":"放大","fb.crop.zoomOut":"缩小","fb.crest":"徽章","fb.crest.edit":"更换徽章","fb.crest.upload":"上传图片","fb.crest.view":"查看徽章","fb.crest.remove":"移除徽章","fb.crest.title":"调整徽章","fb.crest.saved":"徽章已保存","fb.crest.removed":"徽章已移除","fb.color":"颜色","fb.color.title":"你页面的颜色","fb.color.default":"跟网站一样","fb.color.saved":"颜色已保存","fb.info":"简介","fb.info.lives":"住在{city}","fb.info.joined":"{date}加入社区","fb.info.follower1":"1 人关注了这个主页","fb.info.followersN":"{n} 人关注了这个主页","fb.info.edit":"编辑资料","fb.info.empty":"介绍一下自己：简介、你的城市、你的链接。","fb.feat":"精选","fb.feat.edit":"编辑","fb.feat.add":"添加精选照片","fb.feat.title":"精选照片","fb.feat.hint":"从相册中最多选择 9 张照片：它们会按你点选的顺序显示在主页顶部。","fb.feat.count":"{n} / 9","fb.feat.max":"最多 9 张照片","fb.feat.upload":"向相册添加照片","fb.feat.none":"你的相册里还没有照片：在下面添加一张吧。","fb.feat.saved":"精选照片已保存","fb.feat.n":"精选照片 {i}","fb.feat.photo":"照片","fb.view.title":"照片","fb.view.close":"关闭","fb.view.prev":"上一张","fb.view.next":"下一张","fb.view.count":"{i} / {n}","fb.editNote":"封面和头像在页面顶部更换：点 📷。","profile.city":"你住在哪里（选填）","profile.cityPh":"你的城市","profile.cityHint":"打开你主页的人都能看到。","rg.follow":"关注","rg.following":"已关注","rg.followers1":"1 人关注","rg.followersN":"{n} 人关注","rg.followed":"你已关注「{name}」：有新内容时会通知你。","rg.unfollowed":"你已不再关注「{name}」。","rg.info":"简介","rg.info.more":"展开全文","rg.info.less":"收起","rg.info.emptyK":"用「编辑」介绍你的王国：简介和格言。","tnr.info.emptyK":"用「编辑」介绍你的领地：简介和格言。","rg.info.photos":"照片：{n}","rg.info.since":"{date}起出现在地图上","rg.f.lookNote":"封面和徽章直接在页面上更换：点 📷。","rg.welcome.h":"欢迎词","rg.welcome.add":"写一段欢迎词","rg.welcome.edit":"编辑欢迎词","rg.welcome.remove":"移除欢迎词","rg.welcome.ph":"写几句给新来的人：这里有什么、你什么时候发布……","rg.welcome.hint":"会固定在顶部、封面下方。最多 600 字。","rg.welcome.saved":"欢迎词已保存","rg.welcome.removed":"欢迎词已移除","rg.chars":"{n} / {max}","rg.tab.foto":"照片","rg.addPhotos":"添加照片","rg.photo.room":"{n} / 300 张照片","rg.photo.seeAll":"查看全部","rg.photo.caption":"说明","rg.photo.captionPh":"写一句说明（选填）","rg.photo.first":"往前移","rg.photo.later":"往后移","rg.photo.del":"移除照片","rg.photo.delSure":"再点一次以移除照片","rg.photo.removed":"照片已移除","rg.photo.uploading":"正在上传第 {i} 张，共 {n} 张…","rg.photo.added1":"照片已加入相册","rg.photo.addedN":"{n} 张照片已加入相册","rg.empty.foto":"王国的相册还是空的。","tnr.empty.foto":"领地的相册还是空的。","rg.emptyK.foto":"添加第一批照片：你王国的地点、画作和瞬间。","tnr.emptyK.foto":"添加第一批照片：你领地的地点、画作和瞬间。","rg.stats":"数据","rg.stats.title":"数据 · {name}","rg.stats.today":"今日访问","rg.stats.d7":"最近 7 天","rg.stats.d30":"最近 30 天","rg.stats.followers":"关注的人","rg.stats.new7":"本周 +{n}","rg.stats.chart":"最近 30 天的访问","rg.stats.max":"最高一天：{n}","rg.stats.none":"还没有统计到访问：从今天开始计数。","rg.stats.todayShort":"今天","rg.stats.visit1":"1 次访问","rg.stats.visitN":"{n} 次访问","rg.stats.reads0":"漫画阅读次数","rg.stats.likes":"赞","rg.stats.comments":"评论","rg.stats.total":"总访问","rg.stats.top":"阅读最多的漫画","rg.stats.read1":"1 次阅读","rg.stats.reads":"{n} 次阅读","rg.stats.recent":"新关注的人","rg.stats.note":"访问只是数字：没人能看到谁来过。守护者和网站所有者不计入。","rg.stats.since":"自 {date} 起计数。","rg.log.aspetto":"更换了封面或徽章","rg.log.benvenuto":"修改了欢迎词","rg.log.foto+":"添加了照片","rg.log.foto-":"移除了照片","rg.log.foto":"修改了照片说明","rg.kindL.foto":"照片","rg.e.posizione":"封面位置无效：请重新调整。","rg.e.troppe_foto":"相册已满：最多 300 张照片。","notif.followRealmPub":"在王国「{realm}」发布了漫画：「{title}」","notif.followLandPub":"在领地「{realm}」发布了漫画：「{title}」","notif.followRealmPost":"在王国「{realm}」发布了公告：「{title}」","notif.followLandPost":"在领地「{realm}」发布了公告：「{title}」","notif.followRealmChar":"在王国「{realm}」添加了角色：「{title}」","notif.followLandChar":"在领地「{realm}」添加了角色：「{title}」","notif.realmFollowed":"开始关注你的王国「{realm}」","notif.landFollowed":"开始关注你的领地「{realm}」"});
+Object.assign(STR.ja, {"fb.cancel":"キャンセル","fb.close":"閉じる","fb.save":"保存","fb.saving":"保存中…","fb.uploading":"写真をアップロード中…","fb.err":"保存できませんでした。もう一度お試しください。","fb.notImage":"このファイルは画像ではありません。","fb.cover":"カバー写真","fb.cover.edit":"カバーを編集","fb.cover.add":"カバーを追加","fb.cover.upload":"写真をアップロード","fb.cover.move":"カバーの位置を調整","fb.cover.view":"カバーを見る","fb.cover.remove":"カバーを削除","fb.cover.saved":"カバーを保存しました","fb.cover.moved":"位置を保存しました","fb.cover.removed":"カバーを削除しました","fb.drag":"ドラッグして写真の位置を調整","fb.dragRole":"ドラッグできる場所","fb.dragAria":"ドラッグまたは矢印キーで移動。Enterで保存、Escでキャンセル","fb.onPhone":"スマホでは","fb.onComputer":"パソコンでは","fb.ava":"プロフィール写真","fb.ava.edit":"プロフィール写真を変更","fb.ava.upload":"写真をアップロード","fb.ava.view":"プロフィール写真を見る","fb.ava.remove":"プロフィール写真を削除","fb.ava.saved":"プロフィール写真を保存しました","fb.ava.removed":"プロフィール写真を削除しました","fb.crop.title":"写真を調整","fb.crop.hint":"ドラッグで移動、スライダーで拡大","fb.crop.zoom":"ズーム","fb.crop.zoomIn":"拡大","fb.crop.zoomOut":"縮小","fb.crest":"紋章","fb.crest.edit":"紋章を変更","fb.crest.upload":"画像をアップロード","fb.crest.view":"紋章を見る","fb.crest.remove":"紋章を削除","fb.crest.title":"紋章を調整","fb.crest.saved":"紋章を保存しました","fb.crest.removed":"紋章を削除しました","fb.color":"カラー","fb.color.title":"ページの色","fb.color.default":"サイトと同じ","fb.color.saved":"色を保存しました","fb.info":"基本データ","fb.info.lives":"{city}在住","fb.info.joined":"{date}からコミュニティに参加","fb.info.follower1":"1人がこのプロフィールをフォロー","fb.info.followersN":"{n}人がこのプロフィールをフォロー","fb.info.edit":"詳細を編集","fb.info.empty":"自己紹介、住んでいる町、リンクなどを書いてみましょう。","fb.feat":"ピックアップ","fb.feat.edit":"編集","fb.feat.add":"ピックアップ写真を追加","fb.feat.title":"ピックアップ写真","fb.feat.hint":"アルバムから写真を9枚まで選べます。タップした順にプロフィールの上部に表示されます。","fb.feat.count":"{n} / 9","fb.feat.max":"写真は9枚まで","fb.feat.upload":"アルバムに写真を追加","fb.feat.none":"アルバムにはまだ写真がありません。下から追加してください。","fb.feat.saved":"ピックアップ写真を保存しました","fb.feat.n":"ピックアップ写真 {i}","fb.feat.photo":"写真","fb.view.title":"写真","fb.view.close":"閉じる","fb.view.prev":"前の写真","fb.view.next":"次の写真","fb.view.count":"{i} / {n}","fb.editNote":"カバー写真とプロフィール写真はページ上部で変更できます。📷 をタップ。","profile.city":"住んでいる町（任意）","profile.cityPh":"あなたの町","profile.cityHint":"プロフィールを開いた人なら誰でも見られます。","rg.follow":"フォロー","rg.following":"フォロー中","rg.followers1":"フォロワー1人","rg.followersN":"フォロワー{n}人","rg.followed":"「{name}」をフォローしました。新しいものが出たらお知らせします。","rg.unfollowed":"「{name}」のフォローを外しました。","rg.info":"基本データ","rg.info.more":"すべて読む","rg.info.less":"閉じる","rg.info.emptyK":"「編集」で王国を紹介しましょう：紹介文やモットー。","tnr.info.emptyK":"「編集」で領地を紹介しましょう：紹介文やモットー。","rg.info.photos":"写真：{n}","rg.info.since":"{date}から地図に","rg.f.lookNote":"カバー写真と紋章はページ上で変更できます。📷 をタップ。","rg.welcome.h":"ようこそ","rg.welcome.add":"ようこそメッセージを書く","rg.welcome.edit":"ようこそメッセージを編集","rg.welcome.remove":"ようこそメッセージを削除","rg.welcome.ph":"来てくれた人へ一言：ここにあるもの、公開のタイミングなど…","rg.welcome.hint":"カバー写真の下に固定表示されます。600文字まで。","rg.welcome.saved":"ようこそメッセージを保存しました","rg.welcome.removed":"ようこそメッセージを削除しました","rg.chars":"{n} / {max}","rg.tab.foto":"写真","rg.addPhotos":"写真を追加","rg.photo.room":"写真 {n} / 300","rg.photo.seeAll":"すべて見る","rg.photo.caption":"キャプション","rg.photo.captionPh":"キャプションを書く（任意）","rg.photo.first":"前へ移動","rg.photo.later":"後ろへ移動","rg.photo.del":"写真を削除","rg.photo.delSure":"もう一度タップすると削除します","rg.photo.removed":"写真を削除しました","rg.photo.uploading":"写真 {i}/{n} をアップロード中…","rg.photo.added1":"写真をアルバムに追加しました","rg.photo.addedN":"{n}枚の写真をアルバムに追加しました","rg.empty.foto":"王国のアルバムはまだ空です。","tnr.empty.foto":"領地のアルバムはまだ空です。","rg.emptyK.foto":"最初の写真を追加しましょう：王国の場所、絵、思い出。","tnr.emptyK.foto":"最初の写真を追加しましょう：領地の場所、絵、思い出。","rg.stats":"統計","rg.stats.title":"統計 · {name}","rg.stats.today":"今日の訪問","rg.stats.d7":"過去7日間","rg.stats.d30":"過去30日間","rg.stats.followers":"フォロワー","rg.stats.new7":"今週 +{n}","rg.stats.chart":"過去30日間の訪問","rg.stats.max":"最多の日：{n}","rg.stats.none":"まだ訪問は数えられていません。今日から数えます。","rg.stats.todayShort":"今日","rg.stats.visit1":"1回の訪問","rg.stats.visitN":"{n}回の訪問","rg.stats.reads0":"漫画の閲覧数","rg.stats.likes":"いいね","rg.stats.comments":"コメント","rg.stats.total":"訪問の合計","rg.stats.top":"よく読まれている漫画","rg.stats.read1":"閲覧1回","rg.stats.reads":"閲覧{n}回","rg.stats.recent":"新しいフォロワー","rg.stats.note":"訪問は数だけです。誰が来たかは誰にも見えません。守り手とサイトの所有者は数えません。","rg.stats.since":"{date}から集計。","rg.log.aspetto":"がカバーか紋章を変更","rg.log.benvenuto":"がようこそメッセージを変更","rg.log.foto+":"が写真を追加","rg.log.foto-":"が写真を削除","rg.log.foto":"がキャプションを変更","rg.kindL.foto":"写真","rg.e.posizione":"カバーの位置が正しくありません。もう一度動かしてください。","rg.e.troppe_foto":"アルバムがいっぱいです。写真は300枚まで。","notif.followRealmPub":"が王国「{realm}」で漫画を公開しました：「{title}」","notif.followLandPub":"が領地「{realm}」で漫画を公開しました：「{title}」","notif.followRealmPost":"が王国「{realm}」にお知らせを書きました：「{title}」","notif.followLandPost":"が領地「{realm}」にお知らせを書きました：「{title}」","notif.followRealmChar":"が王国「{realm}」にキャラクターを追加しました：「{title}」","notif.followLandChar":"が領地「{realm}」にキャラクターを追加しました：「{title}」","notif.realmFollowed":"があなたの王国「{realm}」をフォローしました","notif.landFollowed":"があなたの領地「{realm}」をフォローしました"});
+Object.assign(STR.hi, {"fb.cancel":"रद्द करें","fb.close":"बंद करें","fb.save":"सहेजें","fb.saving":"सहेजा जा रहा है…","fb.uploading":"फ़ोटो अपलोड हो रही है…","fb.err":"सहेजा नहीं गया। फिर से कोशिश करें।","fb.notImage":"यह फ़ाइल कोई तस्वीर नहीं है।","fb.cover":"कवर फ़ोटो","fb.cover.edit":"कवर बदलें","fb.cover.add":"कवर जोड़ें","fb.cover.upload":"फ़ोटो अपलोड करें","fb.cover.move":"कवर खिसकाएँ","fb.cover.view":"कवर देखें","fb.cover.remove":"कवर हटाएँ","fb.cover.saved":"कवर सहेज लिया गया","fb.cover.moved":"जगह सहेज ली गई","fb.cover.removed":"कवर हटा दिया गया","fb.drag":"फ़ोटो खिसकाने के लिए खींचें","fb.dragRole":"खींचने की जगह","fb.dragAria":"खींचें या तीर वाली कुंजियों से खिसकाएँ; सहेजने के लिए Enter, रद्द करने के लिए Esc","fb.onPhone":"फ़ोन पर","fb.onComputer":"कंप्यूटर पर","fb.ava":"प्रोफ़ाइल फ़ोटो","fb.ava.edit":"प्रोफ़ाइल फ़ोटो बदलें","fb.ava.upload":"फ़ोटो अपलोड करें","fb.ava.view":"प्रोफ़ाइल फ़ोटो देखें","fb.ava.remove":"प्रोफ़ाइल फ़ोटो हटाएँ","fb.ava.saved":"प्रोफ़ाइल फ़ोटो सहेज ली गई","fb.ava.removed":"प्रोफ़ाइल फ़ोटो हटा दी गई","fb.crop.title":"फ़ोटो ठीक करें","fb.crop.hint":"खिसकाने के लिए खींचें, बड़ा करने के लिए स्लाइडर चलाएँ","fb.crop.zoom":"ज़ूम","fb.crop.zoomIn":"बड़ा करें","fb.crop.zoomOut":"छोटा करें","fb.crest":"कुलचिह्न","fb.crest.edit":"कुलचिह्न बदलें","fb.crest.upload":"तस्वीर अपलोड करें","fb.crest.view":"कुलचिह्न देखें","fb.crest.remove":"कुलचिह्न हटाएँ","fb.crest.title":"कुलचिह्न ठीक करें","fb.crest.saved":"कुलचिह्न सहेज लिया गया","fb.crest.removed":"कुलचिह्न हटा दिया गया","fb.color":"रंग","fb.color.title":"आपके पेज का रंग","fb.color.default":"साइट जैसा","fb.color.saved":"रंग सहेज लिया गया","fb.info":"परिचय","fb.info.lives":"{city} में रहते हैं","fb.info.joined":"{date} से कम्युनिटी में","fb.info.follower1":"1 व्यक्ति इस प्रोफ़ाइल को फ़ॉलो करता है","fb.info.followersN":"{n} लोग इस प्रोफ़ाइल को फ़ॉलो करते हैं","fb.info.edit":"विवरण बदलें","fb.info.empty":"अपने बारे में कुछ बताएँ: बायो, आपका शहर, आपके लिंक।","fb.feat":"चुनिंदा","fb.feat.edit":"बदलें","fb.feat.add":"चुनिंदा फ़ोटो जोड़ें","fb.feat.title":"चुनिंदा फ़ोटो","fb.feat.hint":"अपने एल्बम से 9 तक फ़ोटो चुनें: वे प्रोफ़ाइल में ऊपर उसी क्रम में दिखेंगी जिसमें आप उन्हें छूते हैं।","fb.feat.count":"9 में से {n}","fb.feat.max":"ज़्यादा से ज़्यादा 9 फ़ोटो","fb.feat.upload":"एल्बम में फ़ोटो जोड़ें","fb.feat.none":"आपके एल्बम में अभी कोई फ़ोटो नहीं है: नीचे से एक जोड़ें।","fb.feat.saved":"चुनिंदा फ़ोटो सहेज ली गईं","fb.feat.n":"चुनिंदा फ़ोटो {i}","fb.feat.photo":"फ़ोटो","fb.view.title":"फ़ोटो","fb.view.close":"बंद करें","fb.view.prev":"पिछली फ़ोटो","fb.view.next":"अगली फ़ोटो","fb.view.count":"{n} में से {i}","fb.editNote":"कवर और प्रोफ़ाइल फ़ोटो पेज के ऊपर बदलते हैं: 📷 छुएँ।","profile.city":"आप कहाँ रहते हैं (वैकल्पिक)","profile.cityPh":"आपका शहर","profile.cityHint":"आपकी प्रोफ़ाइल खोलने वाला हर कोई इसे देख सकता है।","rg.follow":"फ़ॉलो करें","rg.following":"फ़ॉलो कर रहे हैं","rg.followers1":"1 फ़ॉलोअर","rg.followersN":"{n} फ़ॉलोअर","rg.followed":"अब आप «{name}» को फ़ॉलो कर रहे हैं: कुछ नया आने पर हम बताएँगे।","rg.unfollowed":"अब आप «{name}» को फ़ॉलो नहीं करते।","rg.info":"परिचय","rg.info.more":"पूरा पढ़ें","rg.info.less":"कम दिखाएँ","rg.info.emptyK":"«बदलें» से अपने राज्य के बारे में बताएँ: परिचय, आदर्श वाक्य।","tnr.info.emptyK":"«बदलें» से अपनी जागीर के बारे में बताएँ: परिचय, आदर्श वाक्य।","rg.info.photos":"फ़ोटो: {n}","rg.info.since":"{date} से नक्शे पर","rg.f.lookNote":"कवर और कुलचिह्न पेज पर ही बदलते हैं: 📷 छुएँ।","rg.welcome.h":"स्वागत","rg.welcome.add":"स्वागत संदेश लिखें","rg.welcome.edit":"स्वागत संदेश बदलें","rg.welcome.remove":"स्वागत संदेश हटाएँ","rg.welcome.ph":"आने वालों के लिए दो पंक्तियाँ: यहाँ क्या मिलेगा, आप कब प्रकाशित करते हैं…","rg.welcome.hint":"यह कवर के नीचे ऊपर पिन रहता है। 600 अक्षरों तक।","rg.welcome.saved":"स्वागत संदेश सहेज लिया गया","rg.welcome.removed":"स्वागत संदेश हटा दिया गया","rg.chars":"{max} में से {n}","rg.tab.foto":"फ़ोटो","rg.addPhotos":"फ़ोटो जोड़ें","rg.photo.room":"300 में से {n} फ़ोटो","rg.photo.seeAll":"सब देखें","rg.photo.caption":"कैप्शन","rg.photo.captionPh":"कैप्शन लिखें (वैकल्पिक)","rg.photo.first":"पहले ले जाएँ","rg.photo.later":"बाद में ले जाएँ","rg.photo.del":"फ़ोटो हटाएँ","rg.photo.delSure":"फ़ोटो हटाने के लिए फिर से छुएँ","rg.photo.removed":"फ़ोटो हटा दी गई","rg.photo.uploading":"{n} में से फ़ोटो {i} अपलोड हो रही है…","rg.photo.added1":"फ़ोटो एल्बम में जुड़ गई","rg.photo.addedN":"{n} फ़ोटो एल्बम में जुड़ गईं","rg.empty.foto":"राज्य का एल्बम अभी खाली है।","tnr.empty.foto":"जागीर का एल्बम अभी खाली है।","rg.emptyK.foto":"पहली फ़ोटो जोड़ें: आपके राज्य की जगहें, चित्र, पल।","tnr.emptyK.foto":"पहली फ़ोटो जोड़ें: आपकी जागीर की जगहें, चित्र, पल।","rg.stats":"आँकड़े","rg.stats.title":"आँकड़े · {name}","rg.stats.today":"आज की विज़िट","rg.stats.d7":"पिछले 7 दिन","rg.stats.d30":"पिछले 30 दिन","rg.stats.followers":"फ़ॉलो करने वाले","rg.stats.new7":"इस हफ़्ते +{n}","rg.stats.chart":"पिछले 30 दिनों की विज़िट","rg.stats.max":"सबसे अच्छा दिन: {n}","rg.stats.none":"अभी कोई विज़िट नहीं गिनी गई: आज से गिनती शुरू।","rg.stats.todayShort":"आज","rg.stats.visit1":"1 विज़िट","rg.stats.visitN":"{n} विज़िट","rg.stats.reads0":"कॉमिक्स पढ़े गए","rg.stats.likes":"पसंद","rg.stats.comments":"टिप्पणियाँ","rg.stats.total":"कुल विज़िट","rg.stats.top":"सबसे ज़्यादा पढ़े गए कॉमिक्स","rg.stats.read1":"1 बार पढ़ा गया","rg.stats.reads":"{n} बार पढ़ा गया","rg.stats.recent":"जिन्होंने फ़ॉलो करना शुरू किया","rg.stats.note":"विज़िट सिर्फ़ गिनती हैं: कोई नहीं देखता कि कौन आया। संरक्षक और साइट के मालिक नहीं गिने जाते।","rg.stats.since":"{date} से गिनती।","rg.log.aspetto":"ने कवर या कुलचिह्न बदला","rg.log.benvenuto":"ने स्वागत संदेश बदला","rg.log.foto+":"ने फ़ोटो जोड़ी","rg.log.foto-":"ने फ़ोटो हटाई","rg.log.foto":"ने कैप्शन बदला","rg.kindL.foto":"फ़ोटो","rg.e.posizione":"कवर की जगह ठीक नहीं है: फिर से खिसकाएँ।","rg.e.troppe_foto":"एल्बम भर गया है: ज़्यादा से ज़्यादा 300 फ़ोटो।","notif.followRealmPub":"ने राज्य «{realm}» में कॉमिक प्रकाशित किया: «{title}»","notif.followLandPub":"ने जागीर «{realm}» में कॉमिक प्रकाशित किया: «{title}»","notif.followRealmPost":"ने राज्य «{realm}» में सूचना लिखी: «{title}»","notif.followLandPost":"ने जागीर «{realm}» में सूचना लिखी: «{title}»","notif.followRealmChar":"ने राज्य «{realm}» में पात्र जोड़ा: «{title}»","notif.followLandChar":"ने जागीर «{realm}» में पात्र जोड़ा: «{title}»","notif.realmFollowed":"ने आपके राज्य «{realm}» को फ़ॉलो करना शुरू किया","notif.landFollowed":"ने आपकी जागीर «{realm}» को फ़ॉलो करना शुरू किया"});
+Object.assign(STR.bn, {"fb.cancel":"বাতিল","fb.close":"বন্ধ করুন","fb.save":"সংরক্ষণ করুন","fb.saving":"সংরক্ষণ হচ্ছে…","fb.uploading":"ছবি আপলোড হচ্ছে…","fb.err":"সংরক্ষণ হয়নি। আবার চেষ্টা করুন।","fb.notImage":"এই ফাইলটি ছবি নয়।","fb.cover":"কভার ছবি","fb.cover.edit":"কভার বদলান","fb.cover.add":"কভার যোগ করুন","fb.cover.upload":"ছবি আপলোড করুন","fb.cover.move":"কভার সরান","fb.cover.view":"কভার দেখুন","fb.cover.remove":"কভার সরিয়ে দিন","fb.cover.saved":"কভার সংরক্ষিত হয়েছে","fb.cover.moved":"অবস্থান সংরক্ষিত হয়েছে","fb.cover.removed":"কভার সরানো হয়েছে","fb.drag":"ছবি সরাতে টেনে আনুন","fb.dragRole":"টেনে আনার জায়গা","fb.dragAria":"টেনে বা তীর চিহ্ন দিয়ে সরান; সংরক্ষণে Enter, বাতিলে Esc","fb.onPhone":"ফোনে","fb.onComputer":"কম্পিউটারে","fb.ava":"প্রোফাইল ছবি","fb.ava.edit":"প্রোফাইল ছবি বদলান","fb.ava.upload":"ছবি আপলোড করুন","fb.ava.view":"প্রোফাইল ছবি দেখুন","fb.ava.remove":"প্রোফাইল ছবি সরিয়ে দিন","fb.ava.saved":"প্রোফাইল ছবি সংরক্ষিত হয়েছে","fb.ava.removed":"প্রোফাইল ছবি সরানো হয়েছে","fb.crop.title":"ছবি ঠিক করুন","fb.crop.hint":"সরাতে টেনে আনুন, বড় করতে স্লাইডার ব্যবহার করুন","fb.crop.zoom":"জুম","fb.crop.zoomIn":"বড় করুন","fb.crop.zoomOut":"ছোট করুন","fb.crest":"প্রতীক","fb.crest.edit":"প্রতীক বদলান","fb.crest.upload":"ছবি আপলোড করুন","fb.crest.view":"প্রতীক দেখুন","fb.crest.remove":"প্রতীক সরিয়ে দিন","fb.crest.title":"প্রতীক ঠিক করুন","fb.crest.saved":"প্রতীক সংরক্ষিত হয়েছে","fb.crest.removed":"প্রতীক সরানো হয়েছে","fb.color":"রং","fb.color.title":"আপনার পেজের রং","fb.color.default":"সাইটের মতো","fb.color.saved":"রং সংরক্ষিত হয়েছে","fb.info":"পরিচিতি","fb.info.lives":"{city}-এ থাকেন","fb.info.joined":"{date} থেকে কমিউনিটিতে","fb.info.follower1":"১ জন এই প্রোফাইল অনুসরণ করেন","fb.info.followersN":"{n} জন এই প্রোফাইল অনুসরণ করেন","fb.info.edit":"বিবরণ বদলান","fb.info.empty":"নিজের কথা বলুন: একটি পরিচিতি, আপনার শহর, আপনার লিংক।","fb.feat":"বাছাই করা","fb.feat.edit":"বদলান","fb.feat.add":"বাছাই করা ছবি যোগ করুন","fb.feat.title":"বাছাই করা ছবি","fb.feat.hint":"অ্যালবাম থেকে ৯টি পর্যন্ত ছবি বেছে নিন: যে ক্রমে ছোঁবেন সেভাবেই প্রোফাইলের ওপরে দেখা যাবে।","fb.feat.count":"৯টির মধ্যে {n}","fb.feat.max":"সর্বোচ্চ ৯টি ছবি","fb.feat.upload":"অ্যালবামে ছবি যোগ করুন","fb.feat.none":"আপনার অ্যালবামে এখনো কোনো ছবি নেই: নিচে একটি যোগ করুন।","fb.feat.saved":"বাছাই করা ছবি সংরক্ষিত হয়েছে","fb.feat.n":"বাছাই করা ছবি {i}","fb.feat.photo":"ছবি","fb.view.title":"ছবি","fb.view.close":"বন্ধ করুন","fb.view.prev":"আগের ছবি","fb.view.next":"পরের ছবি","fb.view.count":"{n}টির মধ্যে {i}","fb.editNote":"কভার ও প্রোফাইল ছবি পেজের ওপরে বদলানো যায়: 📷 ছুঁয়ে দিন।","profile.city":"আপনি কোথায় থাকেন (ঐচ্ছিক)","profile.cityPh":"আপনার শহর","profile.cityHint":"আপনার প্রোফাইল যে-ই খুলুক, দেখতে পাবে।","rg.follow":"অনুসরণ করুন","rg.following":"অনুসরণ করছেন","rg.followers1":"১ জন অনুসরণ করেন","rg.followersN":"{n} জন অনুসরণ করেন","rg.followed":"এখন আপনি «{name}» অনুসরণ করছেন: নতুন কিছু এলে জানাব।","rg.unfollowed":"আপনি আর «{name}» অনুসরণ করছেন না।","rg.info":"পরিচিতি","rg.info.more":"সবটা পড়ুন","rg.info.less":"কম দেখান","rg.info.emptyK":"«সম্পাদনা» দিয়ে আপনার রাজ্যের কথা বলুন: পরিচিতি, মূলমন্ত্র।","tnr.info.emptyK":"«সম্পাদনা» দিয়ে আপনার ভূমির কথা বলুন: পরিচিতি, মূলমন্ত্র।","rg.info.photos":"ছবি: {n}","rg.info.since":"{date} থেকে মানচিত্রে","rg.f.lookNote":"কভার আর প্রতীক পেজেই বদলানো যায়: 📷 ছুঁয়ে দিন।","rg.welcome.h":"স্বাগত","rg.welcome.add":"স্বাগত বার্তা লিখুন","rg.welcome.edit":"স্বাগত বার্তা বদলান","rg.welcome.remove":"স্বাগত বার্তা সরিয়ে দিন","rg.welcome.ph":"যারা আসে তাদের জন্য দু-লাইন: এখানে কী পাবে, কবে প্রকাশ করেন…","rg.welcome.hint":"কভারের নিচে ওপরে পিন করা থাকে। ৬০০ অক্ষর পর্যন্ত।","rg.welcome.saved":"স্বাগত বার্তা সংরক্ষিত হয়েছে","rg.welcome.removed":"স্বাগত বার্তা সরানো হয়েছে","rg.chars":"{max}-এর মধ্যে {n}","rg.tab.foto":"ছবি","rg.addPhotos":"ছবি যোগ করুন","rg.photo.room":"৩০০টির মধ্যে {n}টি ছবি","rg.photo.seeAll":"সব দেখুন","rg.photo.caption":"ক্যাপশন","rg.photo.captionPh":"ক্যাপশন লিখুন (ঐচ্ছিক)","rg.photo.first":"আগে নিন","rg.photo.later":"পরে নিন","rg.photo.del":"ছবি সরিয়ে দিন","rg.photo.delSure":"ছবি সরাতে আবার ছুঁয়ে দিন","rg.photo.removed":"ছবি সরানো হয়েছে","rg.photo.uploading":"{n}টির মধ্যে {i} নম্বর ছবি আপলোড হচ্ছে…","rg.photo.added1":"ছবি অ্যালবামে যোগ হয়েছে","rg.photo.addedN":"{n}টি ছবি অ্যালবামে যোগ হয়েছে","rg.empty.foto":"রাজ্যের অ্যালবাম এখনো খালি।","tnr.empty.foto":"ভূমির অ্যালবাম এখনো খালি।","rg.emptyK.foto":"প্রথম ছবিগুলো যোগ করুন: আপনার রাজ্যের জায়গা, আঁকা, মুহূর্ত।","tnr.emptyK.foto":"প্রথম ছবিগুলো যোগ করুন: আপনার ভূমির জায়গা, আঁকা, মুহূর্ত।","rg.stats":"পরিসংখ্যান","rg.stats.title":"পরিসংখ্যান · {name}","rg.stats.today":"আজকের ভিজিট","rg.stats.d7":"গত ৭ দিন","rg.stats.d30":"গত ৩০ দিন","rg.stats.followers":"অনুসরণকারী","rg.stats.new7":"এই সপ্তাহে +{n}","rg.stats.chart":"গত ৩০ দিনের ভিজিট","rg.stats.max":"সেরা দিন: {n}","rg.stats.none":"এখনো কোনো ভিজিট গোনা হয়নি: আজ থেকে গোনা শুরু।","rg.stats.todayShort":"আজ","rg.stats.visit1":"১টি ভিজিট","rg.stats.visitN":"{n}টি ভিজিট","rg.stats.reads0":"কমিক পড়া হয়েছে","rg.stats.likes":"পছন্দ","rg.stats.comments":"মন্তব্য","rg.stats.total":"মোট ভিজিট","rg.stats.top":"সবচেয়ে বেশি পড়া কমিক","rg.stats.read1":"১ বার পড়া হয়েছে","rg.stats.reads":"{n} বার পড়া হয়েছে","rg.stats.recent":"যাঁরা অনুসরণ শুরু করেছেন","rg.stats.note":"ভিজিট শুধু সংখ্যা: কে এসেছিল কেউ দেখে না। রক্ষক আর সাইটের মালিককে গোনা হয় না।","rg.stats.since":"{date} থেকে গোনা হচ্ছে।","rg.log.aspetto":"কভার বা প্রতীক বদলেছেন","rg.log.benvenuto":"স্বাগত বার্তা বদলেছেন","rg.log.foto+":"ছবি যোগ করেছেন","rg.log.foto-":"ছবি সরিয়েছেন","rg.log.foto":"ক্যাপশন বদলেছেন","rg.kindL.foto":"ছবি","rg.e.posizione":"কভারের অবস্থান ঠিক নেই: আবার সরিয়ে দেখুন।","rg.e.troppe_foto":"অ্যালবাম পূর্ণ: সর্বোচ্চ ৩০০টি ছবি।","notif.followRealmPub":"রাজ্য «{realm}»-এ একটি কমিক প্রকাশ করেছেন: «{title}»","notif.followLandPub":"ভূমি «{realm}»-এ একটি কমিক প্রকাশ করেছেন: «{title}»","notif.followRealmPost":"রাজ্য «{realm}»-এ একটি নোটিশ লিখেছেন: «{title}»","notif.followLandPost":"ভূমি «{realm}»-এ একটি নোটিশ লিখেছেন: «{title}»","notif.followRealmChar":"রাজ্য «{realm}»-এ একটি চরিত্র যোগ করেছেন: «{title}»","notif.followLandChar":"ভূমি «{realm}»-এ একটি চরিত্র যোগ করেছেন: «{title}»","notif.realmFollowed":"আপনার রাজ্য «{realm}» অনুসরণ শুরু করেছেন","notif.landFollowed":"আপনার ভূমি «{realm}» অনুসরণ শুরু করেছেন"});
+Object.assign(STR.ar, {"fb.cancel":"إلغاء","fb.close":"إغلاق","fb.save":"حفظ","fb.saving":"جارٍ الحفظ…","fb.uploading":"جارٍ رفع الصورة…","fb.err":"لم يُحفظ. حاول مرة أخرى.","fb.notImage":"هذا الملف ليس صورة.","fb.cover":"صورة الغلاف","fb.cover.edit":"تعديل الغلاف","fb.cover.add":"إضافة غلاف","fb.cover.upload":"رفع صورة","fb.cover.move":"تحريك الغلاف","fb.cover.view":"عرض الغلاف","fb.cover.remove":"إزالة الغلاف","fb.cover.saved":"تم حفظ الغلاف","fb.cover.moved":"تم حفظ الموضع","fb.cover.removed":"أُزيل الغلاف","fb.drag":"اسحب لتحريك الصورة","fb.dragRole":"منطقة قابلة للسحب","fb.dragAria":"اسحب أو استخدم الأسهم لتحريكها؛ Enter للحفظ وEsc للإلغاء","fb.onPhone":"على الهاتف","fb.onComputer":"على الكمبيوتر","fb.ava":"صورة الملف الشخصي","fb.ava.edit":"تغيير صورة الملف الشخصي","fb.ava.upload":"رفع صورة","fb.ava.view":"عرض صورة الملف الشخصي","fb.ava.remove":"إزالة صورة الملف الشخصي","fb.ava.saved":"تم حفظ صورة الملف الشخصي","fb.ava.removed":"أُزيلت صورة الملف الشخصي","fb.crop.title":"اضبط الصورة","fb.crop.hint":"اسحب لتحريكها واستخدم المنزلق للتكبير","fb.crop.zoom":"التكبير","fb.crop.zoomIn":"تكبير","fb.crop.zoomOut":"تصغير","fb.crest":"الشعار","fb.crest.edit":"تغيير الشعار","fb.crest.upload":"رفع صورة","fb.crest.view":"عرض الشعار","fb.crest.remove":"إزالة الشعار","fb.crest.title":"اضبط الشعار","fb.crest.saved":"تم حفظ الشعار","fb.crest.removed":"أُزيل الشعار","fb.color":"اللون","fb.color.title":"لون صفحتك","fb.color.default":"مثل الموقع","fb.color.saved":"تم حفظ اللون","fb.info":"نبذة","fb.info.lives":"يعيش في {city}","fb.info.joined":"في المجتمع منذ {date}","fb.info.follower1":"شخص واحد يتابع هذا الملف","fb.info.followersN":"{n} شخصًا يتابعون هذا الملف","fb.info.edit":"تعديل التفاصيل","fb.info.empty":"احكِ شيئًا عن نفسك: نبذة ومدينتك وروابطك.","fb.feat":"المميَّزة","fb.feat.edit":"تعديل","fb.feat.add":"إضافة صور مميَّزة","fb.feat.title":"الصور المميَّزة","fb.feat.hint":"اختر حتى 9 صور من ألبومك: تظهر أعلى ملفك بالترتيب الذي تلمسها به.","fb.feat.count":"{n} من 9","fb.feat.max":"9 صور كحد أقصى","fb.feat.upload":"أضف صورة إلى الألبوم","fb.feat.none":"لا توجد صور في ألبومك بعد: أضف واحدة في الأسفل.","fb.feat.saved":"تم حفظ الصور المميَّزة","fb.feat.n":"الصورة المميَّزة {i}","fb.feat.photo":"صورة","fb.view.title":"صورة","fb.view.close":"إغلاق","fb.view.prev":"الصورة السابقة","fb.view.next":"الصورة التالية","fb.view.count":"{i} من {n}","fb.editNote":"تُغيَّر صورة الغلاف وصورة الملف الشخصي أعلى الصفحة: المس 📷.","profile.city":"أين تعيش (اختياري)","profile.cityPh":"مدينتك","profile.cityHint":"يراها كل من يفتح ملفك الشخصي.","rg.follow":"متابعة","rg.following":"تتابعها","rg.followers1":"متابع واحد","rg.followersN":"{n} متابعين","rg.followed":"أنت تتابع الآن «{name}»: سنخبرك عندما يصدر شيء جديد.","rg.unfollowed":"لم تعد تتابع «{name}».","rg.info":"نبذة","rg.info.more":"اقرأ المزيد","rg.info.less":"عرض أقل","rg.info.emptyK":"عرّف بمملكتك عبر «تعديل»: نبذة وشعار.","tnr.info.emptyK":"عرّف بأرضك عبر «تعديل»: نبذة وشعار.","rg.info.photos":"الصور: {n}","rg.info.since":"على الخريطة منذ {date}","rg.f.lookNote":"تُغيَّر صورة الغلاف والشعار في الصفحة نفسها: المس 📷.","rg.welcome.h":"الترحيب","rg.welcome.add":"اكتب رسالة ترحيب","rg.welcome.edit":"تعديل رسالة الترحيب","rg.welcome.remove":"إزالة رسالة الترحيب","rg.welcome.ph":"سطران لمن يصل: ماذا يجد هنا ومتى تنشر…","rg.welcome.hint":"يبقى مثبتًا في الأعلى تحت الغلاف. حتى 600 حرف.","rg.welcome.saved":"تم حفظ رسالة الترحيب","rg.welcome.removed":"أُزيلت رسالة الترحيب","rg.chars":"{n} من {max}","rg.tab.foto":"الصور","rg.addPhotos":"إضافة صور","rg.photo.room":"{n} من 300 صورة","rg.photo.seeAll":"عرض الكل","rg.photo.caption":"تعليق الصورة","rg.photo.captionPh":"اكتب تعليقًا (اختياري)","rg.photo.first":"نقل إلى الأمام","rg.photo.later":"نقل إلى الخلف","rg.photo.del":"إزالة الصورة","rg.photo.delSure":"المس مرة أخرى لإزالة الصورة","rg.photo.removed":"أُزيلت الصورة","rg.photo.uploading":"جارٍ رفع الصورة {i} من {n}…","rg.photo.added1":"أُضيفت الصورة إلى الألبوم","rg.photo.addedN":"أُضيفت {n} صور إلى الألبوم","rg.empty.foto":"ألبوم المملكة ما زال فارغًا.","tnr.empty.foto":"ألبوم الأرض ما زال فارغًا.","rg.emptyK.foto":"أضف الصور الأولى: أماكن ورسومات ولحظات من مملكتك.","tnr.emptyK.foto":"أضف الصور الأولى: أماكن ورسومات ولحظات من أرضك.","rg.stats":"الإحصاءات","rg.stats.title":"الإحصاءات · {name}","rg.stats.today":"زيارات اليوم","rg.stats.d7":"آخر 7 أيام","rg.stats.d30":"آخر 30 يومًا","rg.stats.followers":"المتابِعون","rg.stats.new7":"+{n} هذا الأسبوع","rg.stats.chart":"زيارات آخر 30 يومًا","rg.stats.max":"أفضل يوم: {n}","rg.stats.none":"لم تُحتسب أي زيارة بعد: يبدأ العدّ من اليوم.","rg.stats.todayShort":"اليوم","rg.stats.visit1":"زيارة واحدة","rg.stats.visitN":"{n} زيارات","rg.stats.reads0":"قراءات القصص المصوّرة","rg.stats.likes":"الإعجابات","rg.stats.comments":"التعليقات","rg.stats.total":"إجمالي الزيارات","rg.stats.top":"القصص المصوّرة الأكثر قراءة","rg.stats.read1":"قراءة واحدة","rg.stats.reads":"{n} قراءات","rg.stats.recent":"من بدأ المتابعة","rg.stats.note":"الزيارات مجرد أرقام: لا يرى أحد من مرّ. لا يُحتسب الحرّاس ولا صاحب الموقع.","rg.stats.since":"العدّ منذ {date}.","rg.log.aspetto":"غيّر الغلاف أو الشعار","rg.log.benvenuto":"غيّر رسالة الترحيب","rg.log.foto+":"أضاف صورة","rg.log.foto-":"أزال صورة","rg.log.foto":"غيّر تعليق صورة","rg.kindL.foto":"صورة","rg.e.posizione":"موضع الغلاف غير صالح: حاول تحريكه مجددًا.","rg.e.troppe_foto":"الألبوم ممتلئ: 300 صورة كحد أقصى.","notif.followRealmPub":"نشر قصة مصوّرة في المملكة «{realm}»: «{title}»","notif.followLandPub":"نشر قصة مصوّرة في الأرض «{realm}»: «{title}»","notif.followRealmPost":"كتب إعلانًا في المملكة «{realm}»: «{title}»","notif.followLandPost":"كتب إعلانًا في الأرض «{realm}»: «{title}»","notif.followRealmChar":"أضاف شخصية في المملكة «{realm}»: «{title}»","notif.followLandChar":"أضاف شخصية في الأرض «{realm}»: «{title}»","notif.realmFollowed":"بدأ متابعة مملكتك «{realm}»","notif.landFollowed":"بدأ متابعة أرضك «{realm}»"});
+Object.assign(STR.pnb, {"fb.cancel":"منسوخ کرو","fb.close":"بند کرو","fb.save":"محفوظ کرو","fb.saving":"محفوظ ہو رہیا اے…","fb.uploading":"فوٹو چڑھ رہی اے…","fb.err":"محفوظ نہیں ہویا۔ فیر کوشش کرو۔","fb.notImage":"ایہ فائل تصویر نہیں اے۔","fb.cover":"کور فوٹو","fb.cover.edit":"کور بدلو","fb.cover.add":"کور جوڑو","fb.cover.upload":"فوٹو چڑھاؤ","fb.cover.move":"کور ہلاؤ","fb.cover.view":"کور ویکھو","fb.cover.remove":"کور ہٹاؤ","fb.cover.saved":"کور محفوظ ہو گیا","fb.cover.moved":"جگہ محفوظ ہو گئی","fb.cover.removed":"کور ہٹا دتا گیا","fb.drag":"فوٹو ہلان لئی کھچو","fb.dragRole":"کھچن والی جگہ","fb.dragAria":"کھچو یا تیراں نال ہلاؤ؛ محفوظ کرن لئی Enter، منسوخ لئی Esc","fb.onPhone":"فون تے","fb.onComputer":"کمپیوٹر تے","fb.ava":"پروفائل فوٹو","fb.ava.edit":"پروفائل فوٹو بدلو","fb.ava.upload":"فوٹو چڑھاؤ","fb.ava.view":"پروفائل فوٹو ویکھو","fb.ava.remove":"پروفائل فوٹو ہٹاؤ","fb.ava.saved":"پروفائل فوٹو محفوظ ہو گئی","fb.ava.removed":"پروفائل فوٹو ہٹا دتی گئی","fb.crop.title":"فوٹو ٹھیک کرو","fb.crop.hint":"ہلان لئی کھچو، وڈا کرن لئی سلائیڈر ورتو","fb.crop.zoom":"زوم","fb.crop.zoomIn":"وڈا کرو","fb.crop.zoomOut":"چھوٹا کرو","fb.crest":"نشان","fb.crest.edit":"نشان بدلو","fb.crest.upload":"تصویر چڑھاؤ","fb.crest.view":"نشان ویکھو","fb.crest.remove":"نشان ہٹاؤ","fb.crest.title":"نشان ٹھیک کرو","fb.crest.saved":"نشان محفوظ ہو گیا","fb.crest.removed":"نشان ہٹا دتا گیا","fb.color":"رنگ","fb.color.title":"تہاڈے صفحے دا رنگ","fb.color.default":"سائٹ ورگا","fb.color.saved":"رنگ محفوظ ہو گیا","fb.info":"تعارف","fb.info.lives":"{city} وچ رہندے نیں","fb.info.joined":"{date} توں کمیونٹی وچ","fb.info.follower1":"1 بندہ ایس پروفائل نوں فالو کردا اے","fb.info.followersN":"{n} بندے ایس پروفائل نوں فالو کردے نیں","fb.info.edit":"تفصیل بدلو","fb.info.empty":"اپنے بارے کجھ دسو: بائیو، تہاڈا شہر، تہاڈے لنک۔","fb.feat":"چنیاں ہوئیاں","fb.feat.edit":"بدلو","fb.feat.add":"چنیاں فوٹواں جوڑو","fb.feat.title":"چنیاں فوٹواں","fb.feat.hint":"اپنی البم وچوں 9 تیکر فوٹواں چنو: ایہ پروفائل دے اتے اوسے ترتیب وچ دسن گیاں جیہدے وچ تسیں چھوہو گے۔","fb.feat.count":"9 وچوں {n}","fb.feat.max":"ودھ توں ودھ 9 فوٹواں","fb.feat.upload":"البم وچ فوٹو جوڑو","fb.feat.none":"تہاڈی البم وچ اجے کوئی فوٹو نہیں: تھلے اک جوڑو۔","fb.feat.saved":"چنیاں فوٹواں محفوظ ہو گئیاں","fb.feat.n":"چنی ہوئی فوٹو {i}","fb.feat.photo":"فوٹو","fb.view.title":"فوٹو","fb.view.close":"بند کرو","fb.view.prev":"پچھلی فوٹو","fb.view.next":"اگلی فوٹو","fb.view.count":"{n} وچوں {i}","fb.editNote":"کور تے پروفائل فوٹو صفحے دے اتے بدلدے نیں: 📷 چھوہو۔","profile.city":"تسیں کتھے رہندے او (مرضی نال)","profile.cityPh":"تہاڈا شہر","profile.cityHint":"جیہڑا وی تہاڈی پروفائل کھولے، ویکھ سکدا اے۔","rg.follow":"فالو کرو","rg.following":"فالو کر رہے او","rg.followers1":"1 فالوور","rg.followersN":"{n} فالوور","rg.followed":"ہن تسیں «{name}» نوں فالو کردے او: کجھ نواں آیا تے دساں گے۔","rg.unfollowed":"ہن تسیں «{name}» نوں فالو نہیں کردے۔","rg.info":"تعارف","rg.info.more":"سارا پڑھو","rg.info.less":"گھٹ وکھاؤ","rg.info.emptyK":"«بدلو» نال اپنی بادشاہی دا تعارف لکھو: تعارف، نعرہ۔","tnr.info.emptyK":"«بدلو» نال اپنی جاگیر دا تعارف لکھو: تعارف، نعرہ۔","rg.info.photos":"فوٹواں: {n}","rg.info.since":"{date} توں نقشے تے","rg.f.lookNote":"کور تے نشان صفحے تے ای بدلدے نیں: 📷 چھوہو۔","rg.welcome.h":"جی آیاں نوں","rg.welcome.add":"جی آیاں نوں دا سنیہا لکھو","rg.welcome.edit":"جی آیاں نوں دا سنیہا بدلو","rg.welcome.remove":"جی آیاں نوں دا سنیہا ہٹاؤ","rg.welcome.ph":"آن والیاں لئی دو سطراں: ایتھے کی لبھے گا، تسیں کدوں چھاپدے او…","rg.welcome.hint":"ایہ کور دے تھلے اتے ٹکیا رہندا اے۔ 600 حرفاں تیکر۔","rg.welcome.saved":"جی آیاں نوں دا سنیہا محفوظ ہو گیا","rg.welcome.removed":"جی آیاں نوں دا سنیہا ہٹا دتا گیا","rg.chars":"{max} وچوں {n}","rg.tab.foto":"فوٹواں","rg.addPhotos":"فوٹواں جوڑو","rg.photo.room":"300 وچوں {n} فوٹواں","rg.photo.seeAll":"ساریاں ویکھو","rg.photo.caption":"کیپشن","rg.photo.captionPh":"کیپشن لکھو (مرضی نال)","rg.photo.first":"پہلاں لے جاؤ","rg.photo.later":"بعد وچ لے جاؤ","rg.photo.del":"فوٹو ہٹاؤ","rg.photo.delSure":"فوٹو ہٹان لئی فیر چھوہو","rg.photo.removed":"فوٹو ہٹا دتی گئی","rg.photo.uploading":"{n} وچوں فوٹو {i} چڑھ رہی اے…","rg.photo.added1":"فوٹو البم وچ جڑ گئی","rg.photo.addedN":"{n} فوٹواں البم وچ جڑ گئیاں","rg.empty.foto":"بادشاہی دی البم اجے خالی اے۔","tnr.empty.foto":"جاگیر دی البم اجے خالی اے۔","rg.emptyK.foto":"پہلیاں فوٹواں جوڑو: اپنی بادشاہی دیاں تھاواں، تصویراں، پل۔","tnr.emptyK.foto":"پہلیاں فوٹواں جوڑو: اپنی جاگیر دیاں تھاواں، تصویراں، پل۔","rg.stats":"انکڑے","rg.stats.title":"انکڑے · {name}","rg.stats.today":"اج دیاں فیریاں","rg.stats.d7":"پچھلے 7 دن","rg.stats.d30":"پچھلے 30 دن","rg.stats.followers":"فالو کرن والے","rg.stats.new7":"ایس ہفتے +{n}","rg.stats.chart":"پچھلے 30 دناں دیاں فیریاں","rg.stats.max":"سب توں چنگا دن: {n}","rg.stats.none":"اجے کوئی فیری نہیں گنی گئی: اج توں گنتی شروع۔","rg.stats.todayShort":"اج","rg.stats.visit1":"1 فیری","rg.stats.visitN":"{n} فیریاں","rg.stats.reads0":"کامکس پڑھے گئے","rg.stats.likes":"پسند","rg.stats.comments":"تبصرے","rg.stats.total":"کُل فیریاں","rg.stats.top":"سب توں ودھ پڑھے گئے کامکس","rg.stats.read1":"1 واری پڑھیا گیا","rg.stats.reads":"{n} واری پڑھیا گیا","rg.stats.recent":"جنہاں نے فالو کرنا شروع کیتا","rg.stats.note":"فیریاں صرف گنتی نیں: کوئی نہیں ویکھدا کون آیا۔ رکھوالے تے سائٹ دا مالک نہیں گنے جاندے۔","rg.stats.since":"{date} توں گنتی۔","rg.log.aspetto":"نے کور یا نشان بدلیا","rg.log.benvenuto":"نے جی آیاں نوں دا سنیہا بدلیا","rg.log.foto+":"نے فوٹو جوڑی","rg.log.foto-":"نے فوٹو ہٹائی","rg.log.foto":"نے کیپشن بدلیا","rg.kindL.foto":"فوٹو","rg.e.posizione":"کور دی جگہ ٹھیک نہیں: فیر ہلا کے ویکھو۔","rg.e.troppe_foto":"البم بھری ہوئی اے: ودھ توں ودھ 300 فوٹواں۔","notif.followRealmPub":"نے بادشاہی «{realm}» وچ کامک چھاپیا: «{title}»","notif.followLandPub":"نے جاگیر «{realm}» وچ کامک چھاپیا: «{title}»","notif.followRealmPost":"نے بادشاہی «{realm}» وچ اعلان لکھیا: «{title}»","notif.followLandPost":"نے جاگیر «{realm}» وچ اعلان لکھیا: «{title}»","notif.followRealmChar":"نے بادشاہی «{realm}» وچ کردار جوڑیا: «{title}»","notif.followLandChar":"نے جاگیر «{realm}» وچ کردار جوڑیا: «{title}»","notif.realmFollowed":"نے تہاڈی بادشاہی «{realm}» نوں فالو کرنا شروع کیتا","notif.landFollowed":"نے تہاڈی جاگیر «{realm}» نوں فالو کرنا شروع کیتا"});
 // v318: i regni della Casa Reale
 Object.assign(STR.it, {"rg.def.naery":"Il Regno di NaeRy e Nagi","rg.def.edimburgo":"Il Regno di Samantha","rg.house":"Casa Reale Morningstar","rg.keepers":"Custodito da {names}","rg.noKeepers":"Aspetta chi lo custodirà","rg.edit":"Modifica il regno","rg.back":"Torna alla mappa","rg.loading":"Si aprono le porte del regno…","rg.loadErr":"Il regno non si è aperto.","rg.retry":"Riprova","rg.notready":"I regni stanno per aprire: torna fra poco.","rg.offline":"Sei senza rete: il regno si aprirà appena torna.","rg.tab.biblioteca":"Biblioteca","rg.tab.schedario":"Schedario","rg.tab.bacheca":"Bacheca","rg.tab.galleria":"Galleria","rg.empty.biblioteca":"La biblioteca è ancora vuota: presto arriveranno i fumetti del regno.","rg.emptyK.biblioteca":"Gli scaffali aspettano il primo fumetto del regno.","rg.empty.schedario":"Lo schedario è vuoto: qui ogni fumetto pubblicato trova il suo posto, in ordine.","rg.empty.bacheca":"La bacheca è vuota: qui compariranno gli avvisi del regno.","rg.emptyK.bacheca":"La bacheca aspetta il primo avviso del regno.","rg.empty.galleria":"La galleria aspetta i suoi personaggi.","rg.emptyK.galleria":"Le cornici aspettano il primo personaggio.","rg.addWork":"Pubblica un fumetto","rg.addPost":"Scrivi un avviso","rg.addChar":"Aggiungi un personaggio","rg.editItem":"Modifica","rg.draft":"Bozza","rg.pinned":"In evidenza","rg.pages":"{n} pagine","rg.page1":"1 pagina","rg.chapter":"Capitolo {n}","rg.views":"{n} letture","rg.by":"di {name}","rg.read":"Leggi","rg.col.title":"Titolo","rg.col.series":"Serie","rg.col.pages":"Pagine","rg.col.date":"Uscita","rg.col.views":"Letture","rg.col.state":"Stato","rg.state.pub":"Pubblicato","rg.state.draft":"Bozza","rg.w.new":"Un fumetto nuovo","rg.w.edit":"Modifica il fumetto","rg.p.new":"Un avviso nuovo","rg.p.edit":"Modifica l'avviso","rg.c.new":"Un personaggio nuovo","rg.c.edit":"Modifica il personaggio","rg.r.edit":"Modifica il regno","rg.f.title":"Titolo","rg.f.series":"Serie (facoltativa)","rg.f.chapter":"Capitolo","rg.f.synopsis":"Trama","rg.f.genres":"Generi (separati da virgole, al massimo 6)","rg.f.mature":"Contenuto per persone adulte (18+)","rg.f.cover":"Copertina","rg.f.pages":"Pagine","rg.f.pagesHelp":"Scegli le immagini delle pagine: si mettono in ordine di nome e puoi spostarle.","rg.f.addPages":"Aggiungi pagine","rg.f.choose":"Scegli un'immagine","rg.f.change":"Cambia immagine","rg.f.remove":"Togli","rg.f.up":"Sposta prima","rg.f.down":"Sposta dopo","rg.f.pageN":"Pagina {n}","rg.f.body":"Testo","rg.f.image":"Immagine (facoltativa)","rg.f.pinned":"Tienilo in evidenza, in cima alla bacheca","rg.f.name":"Nome","rg.f.epithet":"Titolo o soprannome","rg.f.about":"La sua storia","rg.f.portrait":"Ritratto","rg.f.sort":"Posto nella galleria (i numeri più bassi vengono prima)","rg.f.realmName":"Nome del regno","rg.f.motto":"Motto","rg.f.aboutRealm":"Chi siamo","rg.f.banner":"Stendardo (l'immagine in alto)","rg.saveDraft":"Salva come bozza","rg.publish":"Pubblica","rg.update":"Aggiorna","rg.unpublish":"Ritira (torna bozza)","rg.save":"Salva","rg.cancel":"Annulla","rg.del":"Elimina","rg.delSure":"Sì, elimina per sempre","rg.close":"Chiudi","rg.uploading":"Carico le immagini: {i} di {n}…","rg.saving":"Salvo…","rg.saved":"Bozza salvata","rg.published":"Pubblicato!","rg.savedRealm":"Il regno è aggiornato","rg.deleted":"Eliminato","rg.reader.page":"Pagina {i} di {n}","rg.reader.end":"Fine","rg.reader.backLib":"Torna alla biblioteca","rg.mature.h":"Contenuto per persone adulte","rg.mature.p":"Questo fumetto è segnato 18+. Per vederlo conferma la tua età, come nel resto del sito.","rg.mature.btn":"Mostra i contenuti 18+","rg.pausedK":"Il regno è in pausa: chi visita non lo vede. Lo ha fermato chi possiede il sito.","rg.pausedWhy":"Motivo: {note}","rg.pausedWork":"Puoi continuare a lavorare: i lavori restano come sono.","rg.pausedH":"Il regno è chiuso, per ora","rg.pausedP":"Le porte riapriranno presto.","rg.logK":"Il registro del regno","rg.logEmpty":"Ancora nessuna azione.","rg.log.pubblica":"ha pubblicato","rg.log.salva":"ha salvato","rg.log.ritira":"ha ritirato","rg.log.elimina":"ha eliminato","rg.log.regno":"ha cambiato il regno","rg.log.pausa":"ha messo in pausa il regno","rg.log.riapre":"ha riaperto il regno","rg.log.custodeAdd":"ha affidato il regno a","rg.log.custodeRem":"ha tolto dal regno","rg.kindL.fumetto":"Fumetto","rg.kindL.avviso":"Avviso","rg.kindL.personaggio":"Personaggio","rg.e.solo_custodi":"Solo chi custodisce il regno può farlo.","rg.e.solo_admin":"Solo chi possiede il sito può farlo.","rg.e.regno":"Questo regno non c'è.","rg.e.lavoro":"Non si trova più: forse è stato tolto.","rg.e.titolo":"Scrivi un titolo.","rg.e.nome":"Scrivi un nome.","rg.e.senza_pagine":"Per pubblicare un fumetto serve almeno una pagina.","rg.e.troppe_pagine":"Al massimo 300 pagine per fumetto.","rg.e.troppo_lungo":"Un testo è troppo lungo: accorcialo un po'.","rg.e.immagine":"Un'immagine non va bene: riprova a sceglierla.","rg.e.pagine":"Le pagine non vanno bene: riprova a sceglierle.","rg.e.capitolo":"Il capitolo dev'essere un numero da 0 a 9999.","rg.e.utente":"Non trovo nessuna persona con questo nome utente.","rg.e.admin_custode":"Chi possiede il sito non può custodire un regno: così i lavori restano solo di chi lo custodisce.","rg.e.upload":"Un'immagine non si è caricata: controlla la rete e riprova.","rg.e.big":"Un'immagine è troppo grande (al massimo 12 MB).","rg.e.offline":"Sei senza rete: riprova fra poco.","rg.e.notready":"I regni non sono ancora pronti.","rg.e.login":"Accedi di nuovo per farlo.","rg.e.generic":"Qualcosa non è andato: riprova.","map.domRealm":"Entra nel regno","notif.realmPub":"ha pubblicato nel regno: «{title}»","notif.realmPost":"ha scritto nella bacheca del regno: «{title}»","notif.realmPause":"ha messo in pausa il regno","notif.realmOpen":"ha riaperto il regno","notif.realmKeeper":"ti ha affidato un regno della Casa Reale","rg.ctl.h":"Il controllo di chi possiede il sito","rg.ctl.note":"Vedi tutto, anche le bozze e il registro. Non puoi modificare né cancellare i loro lavori: il regno è di chi lo custodisce. Puoi scegliere chi lo custodisce e metterlo in pausa.","rg.ctl.state":"Stato","rg.ctl.open":"Aperto a chi visita","rg.ctl.paused":"In pausa dal {date}","rg.ctl.pause":"Metti in pausa il regno","rg.ctl.unpause":"Riapri il regno","rg.ctl.pauseH":"Mettere in pausa il regno?","rg.ctl.pauseP":"Chi visita non vedrà più niente del regno finché non lo riapri. Chi lo custodisce vede tutto e il motivo, e riceve un avviso. I lavori restano come sono.","rg.ctl.reason":"Motivo (lo leggono solo i custodi)","rg.ctl.pauseGo":"Metti in pausa","rg.ctl.pausedDone":"Il regno è in pausa","rg.ctl.openDone":"Il regno è di nuovo aperto","rg.ctl.keepers":"Chi lo custodisce","rg.ctl.addKeeper":"Aggiungi","rg.ctl.username":"Nome utente","rg.ctl.removeKeeper":"Togli","rg.ctl.noKeepers":"Ancora nessuna persona custode: aggiungila col suo nome utente.","rg.ctl.added":"{name} adesso custodisce il regno","rg.ctl.removed":"{name} non custodisce più il regno","rg.ctl.log":"Il registro","rg.adm.h":"I regni della Casa Reale","rg.adm.open":"Apri il regno","rg.adm.works":"{n} fumetti","rg.adm.drafts":"{n} bozze","rg.adm.posts":"{n} avvisi","rg.adm.chars":"{n} personaggi","rg.adm.views":"{n} letture","rg.adm.last":"Ultima attività: {date}","rg.adm.never":"Ancora nessuna attività","rg.q":"«{t}»"});
 Object.assign(STR.en, {"rg.def.naery":"The Realm of NaeRy and Nagi","rg.def.edimburgo":"Samantha's Realm","rg.house":"Royal House Morningstar","rg.keepers":"Kept by {names}","rg.noKeepers":"Waiting for its keepers","rg.edit":"Edit the realm","rg.back":"Back to the map","rg.loading":"The gates of the realm are opening…","rg.loadErr":"The realm didn't open.","rg.retry":"Try again","rg.notready":"The realms are about to open: come back soon.","rg.offline":"You're offline: the realm will open as soon as you're back.","rg.tab.biblioteca":"Library","rg.tab.schedario":"Catalogue","rg.tab.bacheca":"Notice board","rg.tab.galleria":"Gallery","rg.empty.biblioteca":"The library is still empty: the realm's comics will arrive soon.","rg.emptyK.biblioteca":"The shelves are waiting for the realm's first comic.","rg.empty.schedario":"The catalogue is empty: every published comic finds its place here, in order.","rg.empty.bacheca":"The notice board is empty: the realm's news will appear here.","rg.emptyK.bacheca":"The notice board is waiting for the realm's first notice.","rg.empty.galleria":"The gallery is waiting for its characters.","rg.emptyK.galleria":"The frames are waiting for the first character.","rg.addWork":"Publish a comic","rg.addPost":"Write a notice","rg.addChar":"Add a character","rg.editItem":"Edit","rg.draft":"Draft","rg.pinned":"Pinned","rg.pages":"{n} pages","rg.page1":"1 page","rg.chapter":"Chapter {n}","rg.views":"{n} reads","rg.by":"by {name}","rg.read":"Read","rg.col.title":"Title","rg.col.series":"Series","rg.col.pages":"Pages","rg.col.date":"Released","rg.col.views":"Reads","rg.col.state":"Status","rg.state.pub":"Published","rg.state.draft":"Draft","rg.w.new":"A new comic","rg.w.edit":"Edit the comic","rg.p.new":"A new notice","rg.p.edit":"Edit the notice","rg.c.new":"A new character","rg.c.edit":"Edit the character","rg.r.edit":"Edit the realm","rg.f.title":"Title","rg.f.series":"Series (optional)","rg.f.chapter":"Chapter","rg.f.synopsis":"Synopsis","rg.f.genres":"Genres (separated by commas, up to 6)","rg.f.mature":"Adult content (18+)","rg.f.cover":"Cover","rg.f.pages":"Pages","rg.f.pagesHelp":"Choose the page images: they are sorted by file name and you can move them.","rg.f.addPages":"Add pages","rg.f.choose":"Choose an image","rg.f.change":"Change image","rg.f.remove":"Remove","rg.f.up":"Move up","rg.f.down":"Move down","rg.f.pageN":"Page {n}","rg.f.body":"Text","rg.f.image":"Image (optional)","rg.f.pinned":"Keep it pinned at the top of the board","rg.f.name":"Name","rg.f.epithet":"Title or nickname","rg.f.about":"Their story","rg.f.portrait":"Portrait","rg.f.sort":"Place in the gallery (lower numbers come first)","rg.f.realmName":"Name of the realm","rg.f.motto":"Motto","rg.f.aboutRealm":"About us","rg.f.banner":"Banner (the image at the top)","rg.saveDraft":"Save as draft","rg.publish":"Publish","rg.update":"Update","rg.unpublish":"Withdraw (back to draft)","rg.save":"Save","rg.cancel":"Cancel","rg.del":"Delete","rg.delSure":"Yes, delete for good","rg.close":"Close","rg.uploading":"Uploading images: {i} of {n}…","rg.saving":"Saving…","rg.saved":"Draft saved","rg.published":"Published!","rg.savedRealm":"The realm is updated","rg.deleted":"Deleted","rg.reader.page":"Page {i} of {n}","rg.reader.end":"The end","rg.reader.backLib":"Back to the library","rg.mature.h":"Adult content","rg.mature.p":"This comic is marked 18+. To see it, confirm your age, as everywhere else on the site.","rg.mature.btn":"Show 18+ content","rg.pausedK":"The realm is paused: visitors can't see it. The site owner has stopped it.","rg.pausedWhy":"Reason: {note}","rg.pausedWork":"You can keep working: your works stay as they are.","rg.pausedH":"The realm is closed, for now","rg.pausedP":"The gates will open again soon.","rg.logK":"The realm's log","rg.logEmpty":"No actions yet.","rg.log.pubblica":"published","rg.log.salva":"saved","rg.log.ritira":"withdrew","rg.log.elimina":"deleted","rg.log.regno":"changed the realm","rg.log.pausa":"paused the realm","rg.log.riapre":"reopened the realm","rg.log.custodeAdd":"gave the realm to","rg.log.custodeRem":"removed from the realm","rg.kindL.fumetto":"Comic","rg.kindL.avviso":"Notice","rg.kindL.personaggio":"Character","rg.e.solo_custodi":"Only the keepers of the realm can do this.","rg.e.solo_admin":"Only the site owner can do this.","rg.e.regno":"This realm doesn't exist.","rg.e.lavoro":"It can't be found any more: maybe it was removed.","rg.e.titolo":"Write a title.","rg.e.nome":"Write a name.","rg.e.senza_pagine":"To publish a comic you need at least one page.","rg.e.troppe_pagine":"At most 300 pages per comic.","rg.e.troppo_lungo":"A text is too long: shorten it a little.","rg.e.immagine":"An image doesn't work: try choosing it again.","rg.e.pagine":"The pages don't work: try choosing them again.","rg.e.capitolo":"The chapter must be a number from 0 to 9999.","rg.e.utente":"I can't find anyone with this username.","rg.e.admin_custode":"The site owner can't keep a realm: this way the works belong only to its keepers.","rg.e.upload":"An image didn't upload: check your connection and try again.","rg.e.big":"An image is too large (12 MB at most).","rg.e.offline":"You're offline: try again soon.","rg.e.notready":"The realms aren't ready yet.","rg.e.login":"Sign in again to do this.","rg.e.generic":"Something went wrong: try again.","map.domRealm":"Enter the realm","notif.realmPub":"published in the realm: “{title}”","notif.realmPost":"wrote on the realm’s notice board: “{title}”","notif.realmPause":"paused the realm","notif.realmOpen":"reopened the realm","notif.realmKeeper":"gave you a realm of the Royal House","rg.q":"“{t}”"});
@@ -1988,6 +2003,7 @@ function setLang(lang){
   try { luxMapRelang(); } catch(e){} // v312: la mappa
   try { luxRpRelang(); } catch(e){} // v314: le Maschere
   try { luxRealmRelang(); } catch(e){} // v318: i regni
+  try { luxFbRelang(); } catch(e){} // v336
   try { luxTerreRelang(); } catch(e){} // v330: le terre nobili
   try { luxStoryRelang(); } catch(e){} // v324: la storia di Nox
   try { luxTripRelang(); } catch(e){} // v325: in viaggio
@@ -18068,6 +18084,7 @@ function luxRealmItemUrl(it){ return LUX_SITE + '/regno.html?r=' + encodeURIComp
 function luxRealmNameOf(key, name, info){ if(luxIsTerra(key)) return name || luxTerraName(info || LUX_TERRE.by[key]); return name || t('rg.def.' + key); } // v330
 function luxRealmCrestFor(key, cls, info){
   if(luxIsTerra(key)) return luxTerraCrestHtml(key, info || LUX_TERRE.by[key] || null, cls); // v330: il logo di una terra
+  if(info && info.crest) return '<span class="' + (cls || 'rg-crest') + ' rg-crest-img" aria-hidden="true"><img src="' + escapeHtml(luxRealmFile(info.crest)) + '" alt="" loading="lazy" decoding="async"></span>'; // v336
   var look = LUX_REALM_LOOK[key] || LUX_REALM_LOOK.naery;
   return '<svg class="' + (cls || 'rg-crest') + '" viewBox="0 0 120 120" aria-hidden="true">' + LUX_REALM_CREST[look.crest] + '</svg>';
 }
@@ -19728,7 +19745,7 @@ var LUX_REALM_KEYS = ['naery', 'edimburgo', 'nottingham', 'sussex']; // v328: an
 var LUX_REALM_LOOK = { naery: { a: '#cfa3e6', b: '#251230', c: '#7a3f8f', crest: 'luna' }, edimburgo: { a: '#86c9b3', b: '#0f2629', c: '#2f6f66', crest: 'cardo' },
   nottingham: { a: '#e0b768', b: '#211709', c: '#7a5320', crest: 'quercia' }, // v328: oro antico e bronzo di quercia
   sussex: { a: '#f2b7c9', b: '#2a1320', c: '#a4506f', crest: 'rondine' } }; // v331: rosa di fioritura su prugna scura
-var LUX_REALM_TABS = ['biblioteca', 'schedario', 'bacheca', 'galleria'];
+var LUX_REALM_TABS = ['biblioteca', 'schedario', 'bacheca', 'galleria', 'foto']; // v336: «Foto», l'album
 var LUX_REALM_BUCKET = 'realm-files';
 var LUX_REALM = { root: null, key: '', d: null, tab: 'biblioteca', busy: false, edit: null, reader: null, lastFocus: null, delArm: 0, errT: 0 };
 var LUX_REALM_ICON = {
@@ -19828,6 +19845,7 @@ function luxRealmLoad(quiet){
     var d = rr[0];
     LUX_REALM.d = d;
     try { luxRealmApplyLook(d); } catch(e){} // v330: il colore e il logo di una terra
+    if(!quiet) try { luxFbRealmVisit(d); } catch(e){} // v336: le visite (solo un numero)
     try { document.title = 'LUX COMICS — ' + luxRealmName(d); } catch(e){}
     luxRealmRender();
     try { luxAtRealmWant(); } catch(e){} // v326: dall'avviso di una menzione, il lavoro con i commenti aperti
@@ -19845,6 +19863,7 @@ function luxRealmLoad(quiet){
 }
 function luxRealmCrest(cls){
   if(luxRealmIsTerra()) return luxTerraCrestHtml(LUX_REALM.key, LUX_REALM.d || {}, cls); // v330: il logo della terra (o lo stemma nobile)
+  if(LUX_REALM.d && LUX_REALM.d.crest) return luxFbRealmCrestImg(cls); // v336: anche un regno può avere il suo stemma (un'immagine)
   var look = LUX_REALM_LOOK[LUX_REALM.key] || LUX_REALM_LOOK.naery;
   return '<svg class="' + (cls || 'rg-crest') + '" viewBox="0 0 120 120" aria-hidden="true">' + LUX_REALM_CREST[look.crest] + '</svg>';
 }
@@ -19858,30 +19877,17 @@ function luxRealmRender(){
   if(role === 'admin') html += luxRealmCtlHtml(d);
   if(d.paused && role === 'custode') html += '<div class="rg-pausebar" role="status">' + luxRealmIc('lock') + '<div><b>' + luxRealmEsc(t('rg.pausedK')) + '</b>' +
     (d.pause_note ? '<p>' + luxRealmEsc(t('rg.pausedWhy').replace('{note}', d.pause_note)) + '</p>' : '') + '<p>' + luxRealmEsc(t('rg.pausedWork')) + '</p></div></div>';
-  html += luxRealmTabsHtml(d) + '<div class="rg-panel" id="rgPanel" role="tabpanel" aria-labelledby="rgTab-' + LUX_REALM.tab + '">' + luxRealmPanel(LUX_REALM.tab) + '</div>';
+  html += luxFbRealmWelcome(d) + '<div class="rg-cols"><aside class="rg-side">' + luxFbRealmSide(d) + '</aside><div class="rg-main">' + // v336: il benvenuto; a sinistra Informazioni e foto
+    luxRealmTabsHtml(d) + '<div class="rg-panel" id="rgPanel" role="tabpanel" aria-labelledby="rgTab-' + LUX_REALM.tab + '">' + luxRealmPanel(LUX_REALM.tab) + '</div></div></div>';
   if(role === 'custode') html += luxRealmLogHtml(d, t('rg.logK'));
   html += '<p class="rg-foot">' + luxRealmBackLink('rg-link') + luxRealmFootExtra(d) + '</p>'; // v330: una terra: «Torna alle terre nobili» e «Sulla mappa»
   w.innerHTML = html;
   luxFitAll(w); // v323
 }
-function luxRealmHero(d){
-  var role = d.role, ks = (d.keepers || []).filter(Boolean);
-  var who = ks.length ? luxRealmList(ks.map(function(k){ return '\u0001' + k.id + '\u0002' + luxRealmWho(k) + '\u0003'; })) : '';
-  // (i nomi diventano collegamenti al profilo dopo l'unione, così l'ordine delle parole resta quello della lingua)
-  who = luxRealmEsc(who).replace(/\u0001([0-9a-f-]{36})\u0002([^\u0003]*)\u0003/g, function(_, id, nm){ return '<a href="profile.html?user=' + id + '">' + nm + '</a>'; });
-  var keepTxt = ks.length ? luxRealmEsc(t('rg.keepers')).replace('{names}', who) : luxRealmEsc(t('rg.noKeepers'));
-  var cover = d.cover ? ' style="--rg-cover:url(\'' + luxRealmFile(d.cover).replace(/'/g, '%27') + '\')"' : '';
-  return '<header class="rg-hero' + (d.cover ? ' rg-hero-img' : '') + '"' + cover + '><div class="rg-hero-in">' + luxRealmCrest() +
-    '<p class="rg-house">' + luxRealmEsc(luxRealmIsTerra() ? t('tn.house') : t('rg.house')) + '</p>' + // v330
-    '<h1 class="rg-h1">' + luxRealmEsc(luxRealmName(d)) + '</h1>' +
-    (d.motto ? '<p class="rg-motto">' + luxRealmEsc(d.motto) + '</p>' : '') +
-    (d.about ? '<p class="rg-about">' + luxRealmBody(d.about) + '</p>' : '') +
-    '<p class="rg-keepers">' + keepTxt + '</p>' +
-    (role === 'custode' ? '<div class="rg-row"><button type="button" class="rg-btn" data-rg="editrealm">' + luxRealmIc('pen') + luxRealmEsc(t('rg.edit')) + '</button></div>' : '') +
-    '</div></header>';
+function luxRealmHero(d){ return luxFbRealmHero(d); // v336: come una pagina di Facebook (copertina, stemma, Segui, Statistiche)
 }
 function luxRealmTabsHtml(d){
-  var n = { biblioteca: d.works.length, schedario: d.works.length, bacheca: d.posts.length, galleria: d.chars.length };
+  var n = { biblioteca: d.works.length, schedario: d.works.length, bacheca: d.posts.length, galleria: d.chars.length, foto: (d.photos || []).length }; // v336
   return '<nav class="rg-tabs" role="tablist" aria-label="' + luxRealmEsc(luxRealmName(d)) + '">' + LUX_REALM_TABS.map(function(k){
     var on = k === LUX_REALM.tab;
     return '<a class="rg-tab' + (on ? ' on' : '') + '" role="tab" id="rgTab-' + k + '" href="#' + k + '" aria-selected="' + on + '" aria-controls="rgPanel">' +
@@ -19896,6 +19902,7 @@ function luxRealmPanel(k){
   if(k === 'schedario') html += d.works.length ? luxRealmIndex() : luxRealmEmpty(k);
   if(k === 'bacheca') html += d.posts.length ? '<div class="rg-posts">' + d.posts.map(luxRealmPost).join('') + '</div>' : luxRealmEmpty(k);
   if(k === 'galleria') html += d.chars.length ? '<div class="rg-frames">' + d.chars.map(luxRealmCharCard).join('') + '</div>' : luxRealmEmpty(k);
+  if(k === 'foto') html += luxFbRealmPhotos(d, keeper); // v336: l'album
   return html;
 }
 // vuote ma pronte: gli scaffali, il cassetto, la bacheca e le cornici che aspettano
@@ -20199,12 +20206,12 @@ function luxRealmEditChar(id){
 }
 function luxRealmEditRealm(){
   var d = LUX_REALM.d;
-  LUX_REALM.edit = { kind: 'realm', img: {}, urls: [], old: [d.cover, d.crest].filter(Boolean) }; // v330: anche il logo di una terra
+  LUX_REALM.edit = { kind: 'realm', img: {}, urls: [], old: [] }; // v336: copertina e stemma si cambiano sulla pagina (qui restano come sono)
   luxRealmDialog(t('rg.r.edit'), '<form class="rg-form" data-rgf="realm" novalidate>' +
     luxRealmField('rgFRName', t('rg.f.realmName'), '<input id="rgFRName" name="name" maxlength="80" value="' + luxRealmEsc(d.name || '') + '" placeholder="' + luxRealmEsc(luxRealmIsTerra() ? luxTerraName({ keepers: d.keepers }) : t('rg.def.' + d.key)) + '">') +
     luxRealmField('rgFMotto', t('rg.f.motto'), '<input id="rgFMotto" name="motto" maxlength="160" value="' + luxRealmEsc(d.motto || '') + '">') +
     luxRealmField('rgFRAbout', t('rg.f.aboutRealm'), '<textarea id="rgFRAbout" name="about" rows="4" maxlength="2000">' + luxRealmEsc(d.about || '') + '</textarea>') +
-    luxRealmImgPick('cover', t('rg.f.banner'), d.cover) + (luxRealmIsTerra() ? luxRealmTerraFields(d) : '') + luxRealmActs('realm', null, false) + '</form>'); // v330: logo e colore
+    '<p class="rg-small rg-looknote">' + luxRealmEsc(t('rg.f.lookNote')) + '</p>' + (luxRealmIsTerra() ? luxRealmTerraFields(d) : '') + luxRealmActs('realm', null, false) + '</form>'); // v330: il colore (v336: copertina e stemma sulla pagina)
 }
 function luxRealmShowChar(id){
   var c = luxRealmFind(LUX_REALM.d.chars, id);
@@ -20319,7 +20326,7 @@ function luxRealmSave(form, mode){
   var up = luxRealmUploadAll(imgs, kind === 'realm' ? 2000 : 1400).then(function(){ return kind === 'work' ? luxRealmUploadAll(E.pages, 2400) : null; });
   up.then(function(){
     luxRealmBusy(t('rg.saving'));
-    var K = LUX_REALM.key, I = function(s){ return E.img[s] ? E.img[s].path : null; };
+    var K = LUX_REALM.key, I = function(s){ return E.img[s] ? E.img[s].path : (kind === 'realm' && LUX_REALM.d ? LUX_REALM.d[s] || null : null); }; // v336: copertina e stemma restano
     if(kind === 'work') return luxRealmCall('realm_work_save', { p_key: K, p_id: E.id, p_title: title, p_synopsis: f.synopsis.value, p_cover: I('cover'),
       p_pages: E.pages.map(function(p){ return p.path; }), p_mature: f.mature.checked, p_genres: String(f.genres.value || '').split(/[,;]/).map(function(s){ return s.trim(); }).filter(Boolean).slice(0, 6),
       p_series: f.series.value, p_chapter: chap, p_publish: publish });
@@ -20377,6 +20384,7 @@ function luxRealmClick(ev){
   }
   var a = b.getAttribute('data-rg'), id = b.getAttribute('data-id');
   if(luxRealmSocClick(a, b, id)) return; // v323
+  if(luxFbRealmClick(a, b, id)) return; // v336
   if(a === 'reload') luxRealmLoad(false);
   else if(a === 'addwork') luxRealmEditWork(null);
   else if(a === 'editwork') luxRealmEditWork(id);
@@ -21224,6 +21232,7 @@ function initAppShell(){
     var chip = byId('acctChip');
     var who = byId('appTuWho');
     if(who) who.innerHTML = (signed && chip) ? chip.innerHTML : '';
+    try { luxFbTuSync(); } catch(e){} // v336: la copertina in «Tu»
     if(byId('appTuGuest')) byId('appTuGuest').hidden = signed;
     if(byId('appTuLogin')) byId('appTuLogin').hidden = signed;
     if(byId('appTuProfile')) byId('appTuProfile').hidden = !signed;
@@ -23185,8 +23194,7 @@ function luxRealmFootExtra(d){
 // la finestra «Modifica la terra»: in più il logo (o una foto) e il colore
 function luxRealmTerraFields(d){
   var cur = LUX_TERRA_TINT_KEYS.indexOf(d.tint) >= 0 ? d.tint : 'oro';
-  return luxRealmImgPick('crest', t('tn.f.crest'), d.crest) + '<p class="rg-small tn-help">' + luxRealmEsc(t('tn.f.crestHelp')) + '</p>' +
-    '<fieldset class="rg-field tn-tints"><legend>' + luxRealmEsc(t('tn.f.tint')) + '</legend><div class="tn-tint-row">' +
+  return '<fieldset class="rg-field tn-tints"><legend>' + luxRealmEsc(t('tn.f.tint')) + '</legend><div class="tn-tint-row">' +
     LUX_TERRA_TINT_KEYS.map(function(k){
       var c = LUX_TERRA_TINTS[k];
       return '<label class="tn-tint" style="--tn-a:' + c.a + ';--tn-b:' + c.b + '"><input type="radio" name="tint" value="' + k + '"' + (k === cur ? ' checked' : '') + '>' +
@@ -23196,7 +23204,7 @@ function luxRealmTerraFields(d){
 // il controllo di chi possiede il sito, per una terra: «Togli la terra» (solo se è vuota, anche di bozze)
 function luxRealmTerraCtl(d){
   if(!luxRealmIsTerra()) return '';
-  var empty = !(d.works || []).length && !(d.posts || []).length && !(d.chars || []).length;
+  var empty = !(d.works || []).length && !(d.posts || []).length && !(d.chars || []).length && !(d.photos || []).length; // v336: anche le foto
   return '<div class="tn-ctl-del"><h3>' + luxRealmEsc(t('tn.ctl.delH')) + '</h3><p class="rg-small">' + luxRealmEsc(t(empty ? 'tn.ctl.delP' : 'tn.ctl.delNo')) + '</p>' +
     (empty ? '<button type="button" class="rg-btn rg-btn-s rg-btn-del" data-rg="tndel">' + luxRealmEsc(t('tn.ctl.del')) + '</button>' : '') + '</div>';
 }
@@ -23387,7 +23395,7 @@ function luxTerreAssignHtml(){
 }
 function luxTerreCard(x){
   var who = luxTerraKeepers(x).map(function(k){ return k.name || k.username || ''; }).filter(Boolean);
-  var cover = x.cover ? ' style="background-image:url(\'' + luxRealmFile(x.cover).replace(/'/g, '%27') + '\')"' : '';
+  var cover = x.cover ? ' style="background-image:url(\'' + luxRealmFile(x.cover).replace(/'/g, '%27') + '\');background-position:' + luxFbPosCss(x.cover_pos) + '"' : ''; // v336: la parte scelta
   return '<article class="tn-card' + (x.paused ? ' tn-card-paused' : '') + '" style="' + luxTerraLookCss(x.key, x) + '">' +
     '<a class="tn-card-link" href="regno.html?r=' + encodeURIComponent(x.key) + '">' +
     '<span class="tn-card-cover' + (x.cover ? ' tn-has-cover' : '') + '"' + cover + '></span>' + luxTerraCrestHtml(x.key, x, 'tn-card-crest') +
@@ -23597,6 +23605,7 @@ function populateProfileForm(){
   var p = currentProfile || {};
   document.getElementById('fDisplayName').value = p.display_name || '';
   document.getElementById('fBio').value = p.bio || '';
+  var fc336 = document.getElementById('fCity'); if(fc336) fc336.value = p.city || ''; // v336
   document.getElementById('profileAvatarImg').src = p.avatar_url || avatarInitialsDataUri(p.display_name || '?', p.id || currentUserId()); // v260: l'iniziale
   document.getElementById('profileAvatarImg').style.opacity = '1';
   document.getElementById('fBirthDate').value = p.birth_date || '';
@@ -23789,6 +23798,8 @@ function saveProfile(){
     // "profilo privato" si manda solo se questa schermata ha davvero l'interruttore: sulla pagina profilo non c'è, e così non si tocca una colonna che potrebbe non esistere
     if(isPrivateCb) fields.is_private = isPrivate;
     Object.keys(luxExtra).forEach(function(k){ fields[k] = luxExtra[k]; }); // v255
+    var fc336 = document.getElementById('fCity'); if(fc336) fields.city = fc336.value.trim().slice(0, 60) || null; // v336: «Vive a»
+    if(bannerFile) fields.banner_pos = null; // v336: una copertina nuova da qui parte dal centro
     var writeHeaders = {
       'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token,
       'Content-Type':'application/json', 'Prefer':'return=representation'
@@ -24056,7 +24067,7 @@ function luxRenderNotifPanel328(){
 function openNotification(n){
   deleteNotification(n.id);
   document.getElementById('notifPanel').classList.add('hidden');
-  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like|pdf_permesso|rp_join|realm_pub|realm_pausa|realm_custode|nox_viaggio)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // (v325: il viaggio di Nox, in Home) // v255: il gruppo, il post, il canale
+  if(n.link && /^(mention|mention_collab|group_message|group_added|blog_comment|radio_reply|radio_like|pdf_permesso|rp_join|realm_pub|realm_pausa|realm_custode|realm_comment|realm_follow|realm_follow_new|nox_viaggio)$/.test(n.type || '') && luxNotifOpenLink(n)) return; // (v325: il viaggio di Nox, in Home) // v255: il gruppo, il post, il canale
   if(n.type === 'dm_message' && n.source_id){
     if(document.getElementById('chatSection')){
       openChatWithUser(n.source_id, true);
@@ -25858,6 +25869,7 @@ function renderPublicProfilePage(){
       avatarImg.style.opacity = '1';
       avatarImg.classList.add('avatar-clickable');
       avatarImg.addEventListener('click', function(){ openAvatarInfo(userId); });
+      try { luxFbProfile(p, isOwnPage); } catch(e){ console.warn('[v336]', e); } // v336: copertina, 📷, colore, Informazioni, In evidenza
       if(p.bio) document.getElementById('pubProfileBio').textContent = p.bio;
 
       var socialDefs = [
@@ -25875,7 +25887,7 @@ function renderPublicProfilePage(){
 
       var metaParts = [];
       document.getElementById('pubProfileName').insertAdjacentHTML('beforeend', verifiedBadge('verified.commenter', !!p.verified)); // v260: accanto al nome, come nel resto del sito
-      if(p.created_at){
+      if(p.created_at && !document.getElementById('pfFacts')){ // (v336: la data sta in «Informazioni»)
         var joined = new Date(p.created_at);
         if(!isNaN(joined)) metaParts.push('<span class="pub-profile-joined">' + t('pubProfile.memberSince').replace('{date}', joined.toLocaleDateString()) + '</span>');
       }
@@ -34251,7 +34263,7 @@ function luxPfLoad(){
   if(LPF.busy || !SUPABASE_URL) return;
   LPF.busy = true;
   var me = isSignedIn() ? currentUserId() : null;
-  var owner = fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(LUX_OWNER_ID) + '&select=id,display_name,username,verified', { headers: luxPfAnon() })
+  var owner = fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(LUX_OWNER_ID) + '&select=id,display_name,username,verified,banner_url,banner_pos', { headers: luxPfAnon() }) // v336: anche la copertina
     .then(function(r){ return r.ok ? r.json() : null; }).then(function(a){ return Array.isArray(a) && a[0] ? a[0] : null; }).catch(function(){ return null; });
   var fol = luxPfCount('follows?followed_id=eq.' + encodeURIComponent(LUX_OWNER_ID) + '&select=follower_id');
   var mem = luxPfCount('profiles?select=id');
@@ -34301,7 +34313,8 @@ function luxPfHtml(){
     : '<button type="button" class="ig-btn ig-btn-main' + (LPF.following ? ' is-on' : '') + '" data-ig-act="follow" aria-pressed="' + (LPF.following ? 'true' : 'false') + '">' +
         escapeHtml(LPF.following ? t('pubProfile.unfollow') : t('pubProfile.follow')) + '</button>' +
       '<button type="button" class="ig-btn" data-ig-act="msg">' + escapeHtml(t('ig.message')) + '</button>';
-  return '<div class="ig-card">' +
+  var cov336 = luxFbHomeCoverHtml(o); // v336: la copertina di LUX COMICS
+  return '<div class="ig-card' + (cov336 ? ' has-cover' : '') + '">' + cov336 +
     '<div class="ig-top">' +
       '<a class="ig-ava" href="profile.html?user=' + encodeURIComponent(LUX_OWNER_ID) + '" aria-label="' + escapeHtml(t('ig.openProfile').replace('{name}', name)) + '">' +
         luxPfBurst('ig-burst') + '<img src="logo-sm.webp" alt="" width="192" height="192" decoding="async"></a>' +
@@ -34325,7 +34338,7 @@ function luxPfHtml(){
 function luxPfPaint(){
   var sec = document.getElementById('luxPfBand');
   if(!sec) return;
-  var key = [currentLang, LPF.me || '', LPF.following, LPF.followers, LPF.members, luxCoverIssueN(), LPF.owner ? LPF.owner.display_name + '|' + LPF.owner.username : ''].join('#');
+  var key = [currentLang, LPF.me || '', LPF.following, LPF.followers, LPF.members, luxCoverIssueN(), LPF.owner ? LPF.owner.display_name + '|' + LPF.owner.username + '|' + (LPF.owner.banner_url || '') + '|' + (LPF.owner.banner_pos || '') : ''].join('#');
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
   if(sec.getAttribute('data-k') === key) return;
   sec.setAttribute('data-k', key);
@@ -46909,6 +46922,7 @@ function luxNotifText(n){
     var rpRoom = (/[?&]stanza=([a-z0-9-]+)/.exec(String(n.link || '')) || [])[1];
     return t('notif.rpJoin').replace('{room}', rpRoom ? luxRpRoomName({ id: rpRoom, name: m[1] }) : m[1]) + (m[2] ? ' (' + (m[2] === 'senza account' ? t('notif.rpGuest') : m[2]) + ')' : '');
   }
+  var fb336 = luxFbNotifText(n, msg); if(fb336) return fb336; // v336: chi segue un regno o una terra
   var land330 = /[?&]r=t-/.test(String(n.link || '')); // v330: le terre nobili
   if(n.type === 'realm_pub' && (m = /^ha pubblicato nel(?:la)? (?:regno|terra): «([\s\S]*)»$/.exec(msg))) return t(land330 ? 'notif.landPub' : 'notif.realmPub').replace('{title}', m[1]); // v318: i regni
   if(n.type === 'realm_pub' && (m = /^ha scritto nella bacheca (?:del regno|della terra): «([\s\S]*)»$/.exec(msg))) return t(land330 ? 'notif.landPost' : 'notif.realmPost').replace('{title}', m[1]);
@@ -52990,6 +53004,1196 @@ function initSnoOverlay(){
   closeBtn.dataset.ready = '1';
   closeBtn.addEventListener('click', snoClose);
   retryBtn.addEventListener('click', function(){ if(snoRetryFn) snoRetryFn(); });
+}
+
+/* ============ v336: COPERTINE IN STILE FACEBOOK ============
+   Il profilo di ogni persona e le pagine dei regni e delle terre nobili hanno una copertina grande e una «foto del profilo»
+   (lo stemma, nei regni e nelle terre) che si cambiano direttamente sulla pagina: 📷 → «Carica una foto», «Sposta», «Vedi»,
+   «Togli». La copertina si sposta col dito (o col mouse, o con le frecce) finché si vede la parte giusta: la posizione si salva
+   (x y in percento) e vale su telefono, tablet e computer; mentre la si sposta, sotto si vedono le due anteprime. La foto del
+   profilo e lo stemma si sistemano in un riquadro (spostare e ingrandire, anche con due dita). Nel profilo anche il riquadro
+   «Informazioni» (bio, città, da quando, chi segue, link, personaggi preferiti), le «Foto in evidenza» (fino a 9 dell'album),
+   il colore della pagina; al computer due colonne. La copertina compare anche nel profilo di LUX COMICS in Home e nel menu «Tu».
+   (I regni e le terre: più sotto, «v336: REGNI E TERRE».) */
+var LUX_FB = { menu: null, move: null, crop: null, view: null, pick: null, p: null, own: false, feat: null, followers: null, busy: false };
+var LUX_FB_TINT_KEYS = ['oro', 'rubino', 'smeraldo', 'zaffiro', 'ametista', 'argento', 'rame', 'notte'];
+var LUX_FB_IC = {
+  cam: '<path d="M4 8.5h3.2l1.8-2.7h6l1.8 2.7H20v10.2H4z"/><circle cx="12" cy="13.3" r="3.4"/>',
+  up: '<path d="M12 16V5M7.5 9.5 12 5l4.5 4.5M5 19h14"/>',
+  move: '<path d="M12 3v18M3 12h18M9.6 5.4 12 3l2.4 2.4M9.6 18.6 12 21l2.4-2.4M5.4 9.6 3 12l2.4 2.4M18.6 9.6 21 12l-2.4 2.4"/>',
+  eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/>',
+  trash: '<path d="M5 7h14M10 7V5h4v2M7 7l1 13h8l1-13M10.5 11v5.5M13.5 11v5.5"/>',
+  x: '<path d="M6 6l12 12M18 6L6 18"/>', left: '<path d="M15 5l-7 7 7 7"/>', right: '<path d="M9 5l7 7-7 7"/>',
+  palette: '<path d="M12 3a9 9 0 1 0 0 18c1.3 0 2-.8 2-1.8 0-1.2-1-1.6-1-2.7 0-1 .8-1.6 1.9-1.6H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7.3" r="1.2"/><circle cx="14.5" cy="7.3" r="1.2"/>',
+  pin: '<path d="M9 4h6l-1 5 3 3H7l3-3z"/><path d="M12 12v8"/>',
+  chart: '<path d="M5 20V11M10.5 20V5M16 20v-6.5M21 20H3"/>',
+  photo: '<rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.7"/><path d="M20.5 16l-5-5-8.5 8"/>',
+  check: '<path d="M5 12.5l4.2 4.2L19 7"/>', plus: '<path d="M12 5v14M5 12h14"/>',
+  home: '<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>', cal: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>',
+  people: '<circle cx="9" cy="9" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.5" cy="8" r="2.5"/><path d="M16 13c2.4 0 4 1.5 4.6 4.2"/>',
+  share: '<path d="M12 15V3M8 7l4-4 4 4M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/>',
+  edit: '<path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z"/><path d="M14.5 6.5l3 3"/>',
+  zoomin: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/>', zoomout: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8 10.5h5"/>',
+  star: '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>'
+};
+function luxFbIc(k, cls){ return '<svg class="' + (cls || 'fb-ic') + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (LUX_FB_IC[k] || '') + '</svg>'; }
+function luxFbClamp(v){ v = +v; return isFinite(v) ? Math.max(0, Math.min(100, v)) : 50; }
+// la posizione «x y» (in percento, come la salva il database) → { x, y }; vuota o sbagliata = al centro
+function luxFbPos(s){
+  var m = /^(\d{1,3}(?:\.\d+)?) (\d{1,3}(?:\.\d+)?)$/.exec(String(s == null ? '' : s).trim());
+  return m ? { x: luxFbClamp(m[1]), y: luxFbClamp(m[2]) } : { x: 50, y: 50 };
+}
+function luxFbPosStr(p){ var r = function(v){ return String(Math.round(luxFbClamp(v) * 10) / 10); }; return r(p.x) + ' ' + r(p.y); }
+function luxFbPosCss(s){ var p = luxFbPos(s); return p.x + '% ' + p.y + '%'; }
+function luxFbReduce(){ try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch(e){ return false; } }
+function luxFbDate(s, long){
+  var d = new Date(s);
+  if(isNaN(d.getTime())) return '';
+  try { return d.toLocaleDateString(currentLang || 'it', long ? { day: 'numeric', month: 'long', year: 'numeric' } : { month: 'long', year: 'numeric' }); } catch(e){ return d.toISOString().slice(0, 10); }
+}
+function luxFbNum(n){ try { return Number(n || 0).toLocaleString(currentLang || 'it'); } catch(e){ return String(n || 0); } }
+function luxFbScroll(lock){ document.documentElement.classList.toggle('fb-noscroll', !!lock); }
+
+// ---------------------------------------------------------------- il menu di 📷 (sul telefono sale dal basso)
+// Le voci girano subito nel tocco: così «Carica una foto» apre la scelta dei file anche su iPhone.
+function luxFbMenu(anchor, items, label){
+  luxFbMenuClose(false);
+  var wrap = document.createElement('div');
+  wrap.className = 'fb-menu-wrap';
+  if(luxIsRtl()) wrap.setAttribute('dir', 'rtl');
+  wrap.innerHTML = '<div class="fb-menu" role="menu" aria-label="' + escapeHtml(label || '') + '">' + items.map(function(it, i){
+      return '<button type="button" role="menuitem" class="fb-menu-i' + (it.danger ? ' is-danger' : '') + '" data-i="' + i + '">' + luxFbIc(it.icon || 'up') +
+        '<span>' + escapeHtml(it.label) + '</span></button>';
+    }).join('') + '<button type="button" role="menuitem" class="fb-menu-i fb-menu-cancel" data-i="-1"><span>' + escapeHtml(t('fb.cancel')) + '</span></button></div>';
+  document.body.appendChild(wrap);
+  var menu = wrap.firstChild, sheet = window.innerWidth < 600 || !anchor;
+  wrap.classList.toggle('is-sheet', sheet);
+  if(!sheet){
+    var r = anchor.getBoundingClientRect(), mw = Math.min(300, window.innerWidth - 24), mh = menu.offsetHeight;
+    var left = Math.max(12, Math.min(window.innerWidth - mw - 12, (luxIsRtl() ? r.right - mw : r.left)));
+    var top = r.bottom + 8 + mh > window.innerHeight - 8 ? Math.max(8, r.top - mh - 8) : r.bottom + 8;
+    menu.style.width = mw + 'px'; menu.style.left = left + 'px'; menu.style.top = top + 'px';
+  }
+  LUX_FB.menu = { wrap: wrap, anchor: anchor };
+  wrap.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-i]') : null;
+    if(!b){ if(e.target === wrap) luxFbMenuClose(true); return; }
+    var i = +b.getAttribute('data-i');
+    luxFbMenuClose(true); // (prima sul pulsante: chi si apre dopo, una foto a tutto schermo o lo spostamento, poi torna lì)
+    if(i >= 0 && items[i] && items[i].run) items[i].run();
+  });
+  wrap.addEventListener('keydown', function(e){
+    var bs = Array.prototype.slice.call(menu.querySelectorAll('button')), k = bs.indexOf(document.activeElement);
+    if(e.key === 'Escape'){ e.preventDefault(); luxFbMenuClose(true); }
+    else if(e.key === 'ArrowDown' || e.key === 'ArrowUp'){ e.preventDefault(); var n = bs[(k + (e.key === 'ArrowDown' ? 1 : bs.length - 1)) % bs.length]; if(n) n.focus(); }
+    else if(e.key === 'Tab'){ e.preventDefault(); var m = bs[(k + (e.shiftKey ? bs.length - 1 : 1)) % bs.length]; if(m) m.focus(); }
+  });
+  var f = menu.querySelector('button'); if(f) try { f.focus({ preventScroll: true }); } catch(x){}
+}
+function luxFbMenuClose(refocus){
+  var M = LUX_FB.menu;
+  if(!M) return;
+  LUX_FB.menu = null;
+  if(M.wrap.parentNode) M.wrap.parentNode.removeChild(M.wrap);
+  if(refocus && M.anchor && M.anchor.focus && document.body.contains(M.anchor)) try { M.anchor.focus({ preventScroll: true }); } catch(e){}
+}
+// scegliere un'immagine (o più): un campo nascosto che si apre subito, dentro il tocco
+function luxFbPick(cb, many){
+  if(LUX_FB.pick && LUX_FB.pick.parentNode) LUX_FB.pick.parentNode.removeChild(LUX_FB.pick);
+  var inp = document.createElement('input');
+  inp.type = 'file'; inp.accept = 'image/*'; if(many) inp.multiple = true;
+  inp.setAttribute('aria-hidden', 'true'); inp.tabIndex = -1;
+  inp.style.cssText = 'position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0;';
+  document.body.appendChild(inp);
+  LUX_FB.pick = inp;
+  inp.addEventListener('change', function(){
+    var fs = Array.prototype.slice.call(inp.files || []).filter(function(f){ return /^image\//.test(f.type || '') || /\.(jpe?g|png|webp|gif|heic|heif|avif)$/i.test(f.name || ''); });
+    if(inp.parentNode) inp.parentNode.removeChild(inp);
+    LUX_FB.pick = null;
+    if(fs.length) cb(many ? fs : fs[0]);
+    else if((inp.files || []).length) luxToast(t('fb.notImage'));
+  });
+  inp.click();
+}
+// un'immagine scelta → un'immagine pronta (img caricata, misure), oppure un errore «immagine»
+function luxFbLoadImg(file){
+  return new Promise(function(res, rej){
+    var u = URL.createObjectURL(file), im = new Image();
+    im.onload = function(){ res({ img: im, url: u, w: im.naturalWidth, h: im.naturalHeight }); };
+    im.onerror = function(){ URL.revokeObjectURL(u); rej(Object.assign(new Error('img'), { code: 'immagine' })); };
+    im.decoding = 'async'; im.src = u;
+  });
+}
+// la copertina da caricare: al massimo 2400 px, in JPEG (resta PNG solo se ha delle trasparenze)
+function luxFbCoverFile(file){ return luxShrinkImage(file, 2400, 0.86, 700000); }
+
+// ---------------------------------------------------------------- spostare la copertina
+// opt: { frame (la cornice), img, pos («x y»), src (un'immagine nuova, facoltativa), label, save(posStr) → Promise, done(saved) }
+function luxFbMoveStart(opt){
+  luxFbMoveEnd(false);
+  var frame = opt.frame, img = opt.img;
+  if(!frame || !img) return;
+  var st = { opt: opt, pos: luxFbPos(opt.pos), drag: null, busy: false,
+    old: { src: img.getAttribute('src'), pos: img.style.objectPosition, hidden: img.hidden, cls: frame.className } };
+  LUX_FB.move = st;
+  if(opt.src) img.setAttribute('src', opt.src);
+  img.hidden = false; img.style.opacity = '1';
+  frame.classList.add('fb-moving', 'has-cover');
+  var ui = document.createElement('div');
+  ui.className = 'fb-move-ui';
+  ui.innerHTML = '<p class="fb-move-hint">' + luxFbIc('move') + '<span>' + escapeHtml(t('fb.drag')) + '</span></p>' +
+    '<div class="fb-move-prev" aria-hidden="true"><figure><span class="fb-mp fb-mp-tel"><img alt=""></span><figcaption>' + escapeHtml(t('fb.onPhone')) + '</figcaption></figure>' +
+      '<figure><span class="fb-mp fb-mp-pc"><img alt=""></span><figcaption>' + escapeHtml(t('fb.onComputer')) + '</figcaption></figure></div>' +
+    '<div class="fb-move-acts"><button type="button" class="fb-btn" data-fbmv="cancel">' + escapeHtml(t('fb.cancel')) + '</button>' +
+      '<button type="button" class="fb-btn fb-btn-main" data-fbmv="save">' + luxFbIc('check') + '<span>' + escapeHtml(t('fb.save')) + '</span></button></div>' +
+    '<p class="fb-move-busy" role="status" aria-live="polite"></p>';
+  frame.appendChild(ui);
+  st.ui = ui;
+  Array.prototype.forEach.call(ui.querySelectorAll('.fb-mp img'), function(m){ m.src = img.currentSrc || img.src; });
+  var surf = document.createElement('div');
+  surf.className = 'fb-move-surf';
+  surf.setAttribute('tabindex', '0');
+  surf.setAttribute('role', 'application');
+  surf.setAttribute('aria-roledescription', t('fb.dragRole'));
+  surf.setAttribute('aria-label', (opt.label || t('fb.cover')) + ': ' + t('fb.dragAria'));
+  frame.insertBefore(surf, ui);
+  st.surf = surf;
+  var metrics = function(){
+    var fw = frame.clientWidth, fh = frame.clientHeight, iw = img.naturalWidth || fw, ih = img.naturalHeight || fh, k = Math.max(fw / iw, fh / ih);
+    return { ox: iw * k - fw, oy: ih * k - fh };
+  };
+  var apply = function(){
+    var css = st.pos.x + '% ' + st.pos.y + '%';
+    img.style.objectPosition = css;
+    Array.prototype.forEach.call(ui.querySelectorAll('.fb-mp img'), function(m){ m.style.objectPosition = css; });
+  };
+  st.apply = apply;
+  apply();
+  surf.addEventListener('pointerdown', function(e){
+    if(st.busy || (e.button && e.button > 0)) return;
+    e.preventDefault();
+    st.drag = { id: e.pointerId, x: e.clientX, y: e.clientY, p: { x: st.pos.x, y: st.pos.y }, m: metrics() };
+    try { surf.setPointerCapture(e.pointerId); } catch(x){}
+    frame.classList.add('fb-dragging');
+  });
+  surf.addEventListener('pointermove', function(e){
+    var d = st.drag;
+    if(!d || e.pointerId !== d.id) return;
+    if(d.m.ox > 1) st.pos.x = luxFbClamp(d.p.x - (e.clientX - d.x) / d.m.ox * 100);
+    if(d.m.oy > 1) st.pos.y = luxFbClamp(d.p.y - (e.clientY - d.y) / d.m.oy * 100);
+    apply();
+  });
+  var up = function(e){ if(st.drag && (!e || e.pointerId === st.drag.id)){ st.drag = null; frame.classList.remove('fb-dragging'); } };
+  surf.addEventListener('pointerup', up); surf.addEventListener('pointercancel', up); surf.addEventListener('lostpointercapture', up);
+  surf.addEventListener('keydown', function(e){
+    var step = e.shiftKey ? 10 : 2, k = e.key;
+    if(k === 'ArrowLeft' || k === 'ArrowRight' || k === 'ArrowUp' || k === 'ArrowDown'){
+      e.preventDefault();
+      if(k === 'ArrowLeft') st.pos.x = luxFbClamp(st.pos.x - step); if(k === 'ArrowRight') st.pos.x = luxFbClamp(st.pos.x + step);
+      if(k === 'ArrowUp') st.pos.y = luxFbClamp(st.pos.y - step); if(k === 'ArrowDown') st.pos.y = luxFbClamp(st.pos.y + step);
+      apply();
+    } else if(k === 'Enter'){ e.preventDefault(); luxFbMoveSave(); }
+    else if(k === 'Escape'){ e.preventDefault(); luxFbMoveEnd(false); }
+  });
+  ui.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-fbmv]') : null;
+    if(!b || st.busy) return;
+    if(b.getAttribute('data-fbmv') === 'save') luxFbMoveSave(); else luxFbMoveEnd(false);
+  });
+  var onImg = function(){ apply(); Array.prototype.forEach.call(ui.querySelectorAll('.fb-mp img'), function(m){ m.src = img.currentSrc || img.src; }); };
+  if(!img.complete) img.addEventListener('load', onImg, { once: true });
+  try { frame.scrollIntoView({ block: 'nearest', behavior: luxFbReduce() ? 'auto' : 'smooth' }); } catch(e){}
+  try { surf.focus({ preventScroll: true }); } catch(e){}
+}
+function luxFbMoveSave(){
+  var st = LUX_FB.move;
+  if(!st || st.busy) return;
+  st.busy = true;
+  st.opt.frame.classList.add('fb-move-busy-on');
+  var busy = st.ui.querySelector('.fb-move-busy'); if(busy) busy.textContent = t('fb.saving');
+  Array.prototype.forEach.call(st.ui.querySelectorAll('button'), function(b){ b.disabled = true; });
+  Promise.resolve().then(function(){ return st.opt.save(luxFbPosStr(st.pos)); }).then(function(){
+    if(LUX_FB.move === st) luxFbMoveEnd(true);
+  }, function(e){
+    console.warn('[copertina]', e);
+    st.busy = false;
+    st.opt.frame.classList.remove('fb-move-busy-on');
+    if(busy) busy.textContent = '';
+    Array.prototype.forEach.call(st.ui.querySelectorAll('button'), function(b){ b.disabled = false; });
+    luxToast(e && e.msg ? e.msg : t('fb.err'));
+  });
+}
+// finisce lo spostamento: saved = tenere quello che si vede; altrimenti tutto torna com'era
+function luxFbMoveEnd(saved){
+  var st = LUX_FB.move;
+  if(!st) return;
+  LUX_FB.move = null;
+  var frame = st.opt.frame, img = st.opt.img;
+  if(st.ui && st.ui.parentNode) st.ui.parentNode.removeChild(st.ui);
+  if(st.surf && st.surf.parentNode) st.surf.parentNode.removeChild(st.surf);
+  frame.classList.remove('fb-moving', 'fb-dragging', 'fb-move-busy-on');
+  if(!saved){
+    if(st.old.src == null) img.removeAttribute('src'); else img.setAttribute('src', st.old.src);
+    img.style.objectPosition = st.old.pos; img.hidden = st.old.hidden;
+    frame.className = st.old.cls;
+  }
+  if(st.opt.done) try { st.opt.done(!!saved); } catch(e){}
+}
+
+// ---------------------------------------------------------------- sistemare la foto del profilo (o lo stemma)
+// Un riquadro quadrato (tondo per la foto): si sposta trascinando, si ingrandisce col cursore, la rotellina o due dita.
+// Risponde con le immagini quadrate nelle misure chieste (opt.sizes), in JPEG (in PNG se opt.png e c'è trasparenza).
+function luxFbCrop(file, opt){
+  opt = opt || {};
+  return luxFbLoadImg(file).then(function(L){
+    return new Promise(function(res, rej){
+      luxFbCropClose();
+      var wrap = document.createElement('div');
+      wrap.className = 'fb-dlg-wrap';
+      wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-modal', 'true'); wrap.setAttribute('aria-labelledby', 'fbCropH');
+      if(luxIsRtl()) wrap.setAttribute('dir', 'rtl');
+      wrap.innerHTML = '<div class="fb-dlg fb-crop' + (opt.round ? ' is-round' : '') + '">' +
+        '<div class="fb-dlg-top"><h2 id="fbCropH">' + escapeHtml(opt.title || t('fb.crop.title')) + '</h2>' +
+          '<button type="button" class="fb-x" data-fbc="cancel" aria-label="' + escapeHtml(t('fb.cancel')) + '">' + luxFbIc('x') + '</button></div>' +
+        '<div class="fb-crop-stage" tabindex="0" role="application" aria-roledescription="' + escapeHtml(t('fb.dragRole')) + '" aria-label="' + escapeHtml(t('fb.crop.hint')) + '">' +
+          '<img class="fb-crop-img" alt="" draggable="false"><span class="fb-crop-mask" aria-hidden="true"></span></div>' +
+        '<p class="fb-crop-hint">' + escapeHtml(t('fb.crop.hint')) + '</p>' +
+        '<div class="fb-crop-zoom"><button type="button" class="fb-iconbtn" data-fbc="out" aria-label="' + escapeHtml(t('fb.crop.zoomOut')) + '">' + luxFbIc('zoomout') + '</button>' +
+          '<input type="range" min="1" max="4" step="0.01" value="1" aria-label="' + escapeHtml(t('fb.crop.zoom')) + '">' +
+          '<button type="button" class="fb-iconbtn" data-fbc="in" aria-label="' + escapeHtml(t('fb.crop.zoomIn')) + '">' + luxFbIc('zoomin') + '</button></div>' +
+        '<p class="fb-crop-busy" role="status" aria-live="polite"></p>' +
+        '<div class="fb-dlg-acts"><button type="button" class="fb-btn" data-fbc="cancel">' + escapeHtml(t('fb.cancel')) + '</button>' +
+          '<button type="button" class="fb-btn fb-btn-main" data-fbc="save">' + luxFbIc('check') + '<span>' + escapeHtml(t('fb.save')) + '</span></button></div></div>';
+      document.body.appendChild(wrap);
+      luxFbScroll(true);
+      var stage = wrap.querySelector('.fb-crop-stage'), im = wrap.querySelector('.fb-crop-img'), range = wrap.querySelector('input[type=range]');
+      im.src = L.url;
+      var C = { wrap: wrap, L: L, z: 1, tx: 0, ty: 0, S: 0, ptrs: {}, pinch: null, last: document.activeElement, res: res, rej: rej, done: false };
+      LUX_FB.crop = C;
+      var size = function(){ return stage.clientWidth || 300; };
+      var base = function(){ return size() / Math.min(L.w, L.h); };
+      var clampT = function(){
+        var S = size(), k = base() * C.z, dw = L.w * k, dh = L.h * k;
+        C.tx = Math.min(0, Math.max(S - dw, C.tx)); C.ty = Math.min(0, Math.max(S - dh, C.ty));
+      };
+      var draw = function(){
+        clampT();
+        var k = base() * C.z;
+        im.style.width = (L.w * k) + 'px'; im.style.height = (L.h * k) + 'px';
+        im.style.transform = 'translate(' + C.tx + 'px,' + C.ty + 'px)';
+        range.value = String(C.z);
+      };
+      var zoomTo = function(z, cx, cy){ // (intorno al punto cx, cy del riquadro; di solito il centro)
+        var S = size(); cx = cx == null ? S / 2 : cx; cy = cy == null ? S / 2 : cy;
+        var k0 = base() * C.z; z = Math.max(1, Math.min(4, z)); var k1 = base() * z;
+        var fx = (cx - C.tx) / k0, fy = (cy - C.ty) / k0;
+        C.z = z; C.tx = cx - fx * k1; C.ty = cy - fy * k1; draw();
+      };
+      var center = function(){ var S = size(), k = base() * C.z; C.tx = (S - L.w * k) / 2; C.ty = (S - L.h * k) / 2; draw(); };
+      C.draw = draw; C.center = center;
+      center();
+      var ro = null;
+      try { ro = new ResizeObserver(function(){ if(C.S && C.S !== size()){ var f = size() / C.S; C.tx *= f; C.ty *= f; } C.S = size(); draw(); }); ro.observe(stage); } catch(e){}
+      C.ro = ro; C.S = size();
+      stage.addEventListener('pointerdown', function(e){
+        e.preventDefault();
+        C.ptrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+        try { stage.setPointerCapture(e.pointerId); } catch(x){}
+        var ids = Object.keys(C.ptrs);
+        if(ids.length === 2){ var a = C.ptrs[ids[0]], b = C.ptrs[ids[1]]; C.pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) || 1, z: C.z }; }
+      });
+      stage.addEventListener('pointermove', function(e){
+        var p = C.ptrs[e.pointerId];
+        if(!p) return;
+        var ids = Object.keys(C.ptrs);
+        if(ids.length >= 2 && C.pinch){
+          C.ptrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+          var a = C.ptrs[ids[0]], b = C.ptrs[ids[1]], r = stage.getBoundingClientRect();
+          zoomTo(C.pinch.z * (Math.hypot(a.x - b.x, a.y - b.y) / C.pinch.d), (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top);
+          return;
+        }
+        C.tx += e.clientX - p.x; C.ty += e.clientY - p.y;
+        C.ptrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+        draw();
+      });
+      var up = function(e){ delete C.ptrs[e.pointerId]; if(Object.keys(C.ptrs).length < 2) C.pinch = null; };
+      stage.addEventListener('pointerup', up); stage.addEventListener('pointercancel', up);
+      stage.addEventListener('wheel', function(e){ e.preventDefault(); var r = stage.getBoundingClientRect(); zoomTo(C.z * (e.deltaY < 0 ? 1.08 : 1 / 1.08), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
+      stage.addEventListener('keydown', function(e){
+        var k = e.key, s = e.shiftKey ? 24 : 6;
+        if(k === 'ArrowLeft'){ C.tx += s; draw(); } else if(k === 'ArrowRight'){ C.tx -= s; draw(); }
+        else if(k === 'ArrowUp'){ C.ty += s; draw(); } else if(k === 'ArrowDown'){ C.ty -= s; draw(); }
+        else if(k === '+' || k === '='){ zoomTo(C.z * 1.1); } else if(k === '-'){ zoomTo(C.z / 1.1); }
+        else return;
+        e.preventDefault();
+      });
+      range.addEventListener('input', function(){ zoomTo(parseFloat(range.value) || 1); });
+      wrap.addEventListener('click', function(e){
+        var b = e.target.closest ? e.target.closest('[data-fbc]') : null;
+        if(!b){ if(e.target === wrap) luxFbCropClose(); return; }
+        var a = b.getAttribute('data-fbc');
+        if(a === 'cancel') luxFbCropClose();
+        else if(a === 'in') zoomTo(C.z * 1.2);
+        else if(a === 'out') zoomTo(C.z / 1.2);
+        else if(a === 'save') luxFbCropSave(opt);
+      });
+      wrap.addEventListener('keydown', function(e){
+        if(e.key === 'Escape'){ e.preventDefault(); luxFbCropClose(); }
+        else if(e.key === 'Tab'){ // (il fuoco resta nella finestra)
+          var fs = Array.prototype.slice.call(wrap.querySelectorAll('button, input, [tabindex="0"]')).filter(function(x){ return !x.disabled; });
+          var i = fs.indexOf(document.activeElement);
+          if(e.shiftKey && i <= 0){ e.preventDefault(); fs[fs.length - 1].focus(); } else if(!e.shiftKey && i === fs.length - 1){ e.preventDefault(); fs[0].focus(); }
+        }
+      });
+      try { stage.focus({ preventScroll: true }); } catch(e){}
+    });
+  });
+}
+function luxFbCropSave(opt){
+  var C = LUX_FB.crop;
+  if(!C || C.busy) return;
+  C.busy = true;
+  var busy = C.wrap.querySelector('.fb-crop-busy'); if(busy) busy.textContent = t('fb.saving');
+  Array.prototype.forEach.call(C.wrap.querySelectorAll('button, input'), function(b){ b.disabled = true; });
+  var S = C.wrap.querySelector('.fb-crop-stage').clientWidth || 300, k = (S / Math.min(C.L.w, C.L.h)) * C.z;
+  var sx = -C.tx / k, sy = -C.ty / k, sw = S / k;
+  var png = !!opt.png && /png|webp|gif/i.test((C.L && opt.type) || '');
+  var sizes = opt.sizes && opt.sizes.length ? opt.sizes : [512];
+  var make = function(n){
+    return new Promise(function(res, rej){
+      var c = document.createElement('canvas'); c.width = n; c.height = n;
+      var g = c.getContext('2d');
+      if(!png){ g.fillStyle = '#120a0c'; g.fillRect(0, 0, n, n); }
+      g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
+      g.drawImage(C.L.img, sx, sy, sw, sw, 0, 0, n, n);
+      c.toBlob(function(b){ c.width = 0; c.height = 0; if(b && b.size) res(b); else rej(new Error('crop')); }, png ? 'image/png' : 'image/jpeg', .9);
+    });
+  };
+  Promise.all(sizes.map(make)).then(function(blobs){
+    var res = C.res; C.done = true; luxFbCropClose(); res(blobs);
+  }, function(e){
+    C.busy = false; if(busy) busy.textContent = '';
+    Array.prototype.forEach.call(C.wrap.querySelectorAll('button, input'), function(b){ b.disabled = false; });
+    luxToast(t('fb.err'));
+  });
+}
+function luxFbCropClose(){
+  var C = LUX_FB.crop;
+  if(!C) return;
+  LUX_FB.crop = null;
+  if(C.ro) try { C.ro.disconnect(); } catch(e){}
+  if(C.wrap.parentNode) C.wrap.parentNode.removeChild(C.wrap);
+  try { URL.revokeObjectURL(C.L.url); } catch(e){}
+  luxFbScroll(false);
+  if(!C.done) C.rej(Object.assign(new Error('annullato'), { code: 'annullato' }));
+  if(C.last && C.last.focus && document.body.contains(C.last)) try { C.last.focus({ preventScroll: true }); } catch(e){}
+}
+
+// ---------------------------------------------------------------- vedere le foto (a tutto schermo; frecce, scorrere col dito, Esc)
+// list: [{ src, alt, caption }]
+function luxFbView(list, i, label){
+  list = (list || []).filter(function(x){ return x && x.src; });
+  if(!list.length) return;
+  luxFbViewClose();
+  var wrap = document.createElement('div');
+  wrap.className = 'fb-view';
+  wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-modal', 'true'); wrap.setAttribute('aria-label', label || t('fb.view.title'));
+  if(luxIsRtl()) wrap.setAttribute('dir', 'rtl');
+  var many = list.length > 1;
+  wrap.innerHTML = '<button type="button" class="fb-view-x" data-fbv="close" aria-label="' + escapeHtml(t('fb.view.close')) + '">' + luxFbIc('x') + '</button>' +
+    (many ? '<button type="button" class="fb-view-nav is-prev" data-fbv="prev" aria-label="' + escapeHtml(t('fb.view.prev')) + '">' + luxFbIc('left') + '</button>' +
+      '<button type="button" class="fb-view-nav is-next" data-fbv="next" aria-label="' + escapeHtml(t('fb.view.next')) + '">' + luxFbIc('right') + '</button>' : '') +
+    '<figure class="fb-view-fig"><img alt="" decoding="async"><figcaption></figcaption></figure>' +
+    (many ? '<p class="fb-view-n" aria-live="polite"></p>' : '');
+  document.body.appendChild(wrap);
+  luxFbScroll(true);
+  var V = { wrap: wrap, list: list, i: Math.max(0, Math.min(list.length - 1, i || 0)), last: document.activeElement, sw: null };
+  LUX_FB.view = V;
+  var show = function(){
+    var it = V.list[V.i], im = wrap.querySelector('.fb-view-fig img'), cap = wrap.querySelector('figcaption');
+    im.src = it.src; im.alt = it.alt || it.caption || '';
+    cap.textContent = it.caption || ''; cap.hidden = !it.caption;
+    var n = wrap.querySelector('.fb-view-n'); if(n) n.textContent = t('fb.view.count').replace('{i}', V.i + 1).replace('{n}', V.list.length);
+  };
+  V.go = function(d){ V.i = (V.i + d + V.list.length) % V.list.length; show(); };
+  show();
+  wrap.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-fbv]') : null;
+    if(!b){ if(e.target === wrap || e.target.classList.contains('fb-view-fig')) luxFbViewClose(); return; }
+    var a = b.getAttribute('data-fbv');
+    if(a === 'close') luxFbViewClose(); else if(a === 'prev') V.go(luxIsRtl() ? 1 : -1); else if(a === 'next') V.go(luxIsRtl() ? -1 : 1);
+  });
+  wrap.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ e.preventDefault(); luxFbViewClose(); }
+    else if(many && e.key === 'ArrowLeft'){ e.preventDefault(); V.go(luxIsRtl() ? 1 : -1); }
+    else if(many && e.key === 'ArrowRight'){ e.preventDefault(); V.go(luxIsRtl() ? -1 : 1); }
+    else if(e.key === 'Tab'){ var fs = Array.prototype.slice.call(wrap.querySelectorAll('button')); var k = fs.indexOf(document.activeElement);
+      if(e.shiftKey && k <= 0){ e.preventDefault(); fs[fs.length - 1].focus(); } else if(!e.shiftKey && k === fs.length - 1){ e.preventDefault(); fs[0].focus(); } }
+  });
+  var fig = wrap.querySelector('.fb-view-fig');
+  fig.addEventListener('pointerdown', function(e){ V.sw = { x: e.clientX, y: e.clientY }; });
+  fig.addEventListener('pointerup', function(e){
+    if(!V.sw || !many) return;
+    var dx = e.clientX - V.sw.x, dy = e.clientY - V.sw.y; V.sw = null;
+    if(Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3){ var d = dx < 0 ? 1 : -1; V.go(luxIsRtl() ? -d : d); }
+  });
+  var x = wrap.querySelector('.fb-view-x'); try { x.focus({ preventScroll: true }); } catch(e){}
+}
+function luxFbViewClose(){
+  var V = LUX_FB.view;
+  if(!V) return;
+  LUX_FB.view = null;
+  if(V.wrap.parentNode) V.wrap.parentNode.removeChild(V.wrap);
+  luxFbScroll(false);
+  if(V.last && V.last.focus && document.body.contains(V.last)) try { V.last.focus({ preventScroll: true }); } catch(e){}
+}
+
+// ---------------------------------------------------------------- il proprio profilo: caricare e salvare
+function luxFbSession(){
+  return Promise.resolve(typeof refreshSessionIfNeeded === 'function' ? refreshSessionIfNeeded() : null).then(function(){
+    var s = getSession();
+    if(!s || !s.access_token) throw Object.assign(new Error('login'), { code: 'login' });
+    return s;
+  });
+}
+// una foto nella cartella del profilo (spazio «avatars»): banner / avatar / avatar-hd; risponde con l'indirizzo pubblico
+function luxFbAvaUpload(blob, base){
+  var uid = currentUserId(), type = blob.type || 'image/jpeg', ext = /png/.test(type) ? 'png' : (/webp/.test(type) ? 'webp' : (/gif/.test(type) ? 'gif' : 'jpg'));
+  var path = uid + '/' + base + '.' + ext;
+  return luxFbSession().then(function(s){
+    return fetch(SUPABASE_URL + '/storage/v1/object/avatars/' + path, { method: 'POST',
+      headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'x-upsert': 'true', 'Content-Type': type, 'cache-control': 'max-age=3600' }, body: blob });
+  }).then(function(r){
+    if(!r.ok) throw Object.assign(new Error('upload ' + r.status), { code: r.status === 413 ? 'big' : 'upload' });
+    return SUPABASE_URL + '/storage/v1/object/public/avatars/' + path + '?t=' + Date.now();
+  });
+}
+// cambia delle colonne del proprio profilo; poi il profilo in memoria (currentProfile) resta uguale a quello salvato
+function luxFbPatch(fields){
+  var uid = currentUserId();
+  return luxFbSession().then(function(s){
+    return fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(uid), { method: 'PATCH',
+      headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json', 'Prefer': 'return=representation' }, body: JSON.stringify(fields) });
+  }).then(function(r){
+    if(!r.ok) return r.text().then(function(tx){ throw Object.assign(new Error('patch ' + r.status + ' ' + tx.slice(0, 160)), { code: 'save', status: r.status }); });
+    return r.json().catch(function(){ return []; });
+  }).then(function(rows){
+    var row = Array.isArray(rows) && rows[0] ? rows[0] : null, got = {};
+    Object.keys(fields).forEach(function(k){ got[k] = row && Object.prototype.hasOwnProperty.call(row, k) ? row[k] : fields[k]; });
+    try { if(typeof currentProfile !== 'undefined' && currentProfile && currentProfile.id === uid) Object.assign(currentProfile, got); } catch(e){}
+    if(LUX_FB.p && LUX_FB.p.id === uid) Object.assign(LUX_FB.p, got);
+    try { luxFbTuCover(); } catch(e){}
+    return got;
+  });
+}
+
+// ---------------------------------------------------------------- il profilo (profile.html)
+function luxFbTintApply(el, tint){
+  if(!el) return;
+  var c = tint && LUX_TERRA_TINTS[tint];
+  if(c){ el.style.setProperty('--pf-a', c.a); el.style.setProperty('--pf-b', c.b); el.style.setProperty('--pf-c', c.c); el.setAttribute('data-tint', tint); }
+  else { el.style.removeProperty('--pf-a'); el.style.removeProperty('--pf-b'); el.style.removeProperty('--pf-c'); el.removeAttribute('data-tint'); }
+}
+// arriva il profilo: copertina al posto giusto, i 📷 (se è il proprio), il colore, Informazioni, In evidenza
+function luxFbProfile(p, isOwn){
+  var sec = document.getElementById('profileSection');
+  if(!sec || !p) return;
+  LUX_FB.p = Object.assign({}, p); LUX_FB.own = !!isOwn; LUX_FB.feat = null; LUX_FB.followers = null;
+  sec.classList.add('pf336');
+  sec.classList.toggle('pf-own', !!isOwn);
+  // @nickname e nazionalità: sotto il nome (non più in una riga a parte sotto la foto)
+  var idl = document.getElementById('luxPubIdentity'), info = sec.querySelector('.profile-fb-headrow-info'), meta = document.getElementById('pubProfileMeta');
+  if(idl && info && idl.parentNode !== info) info.insertBefore(idl, meta && meta.parentNode === info ? meta : null);
+  luxFbTintApply(sec, p.tint);
+  luxFbCoverPaint();
+  var cam = document.getElementById('pfCoverCam'), acam = document.getElementById('pfAvaCam'), col = document.getElementById('pfColorBtn'), ied = document.getElementById('pfInfoEdit');
+  if(cam) cam.hidden = !isOwn;
+  if(acam) acam.hidden = !isOwn;
+  if(col) col.classList.toggle('hidden', !isOwn);
+  if(ied) ied.classList.toggle('hidden', !isOwn);
+  if(!sec.getAttribute('data-fb-wired')){
+    sec.setAttribute('data-fb-wired', '1');
+    if(cam) cam.addEventListener('click', function(){ luxFbCoverMenu(cam); });
+    if(acam) acam.addEventListener('click', function(e){ e.stopPropagation(); luxFbAvaMenu(acam); });
+    if(col) col.addEventListener('click', function(){ luxFbColorMenu(col); });
+    if(ied) ied.addEventListener('click', function(){ luxFbInfoEdit(); });
+    var wrap = document.querySelector('#profileLayout .profile-fb-banner-wrap');
+    if(wrap) wrap.addEventListener('click', function(e){
+      if(LUX_FB.move || (e.target.closest && e.target.closest('button'))) return;
+      var P = LUX_FB.p; if(P && P.banner_url) luxFbView([{ src: P.banner_url, alt: t('fb.cover') }], 0, t('fb.cover'));
+    });
+    var fe = document.getElementById('pfFeatEdit'); if(fe) fe.addEventListener('click', function(){ luxFbFeatEdit(); });
+    var fg = document.getElementById('pfFeatGrid'); if(fg) fg.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('[data-feat]') : null;
+      if(b) luxFbView((LUX_FB.feat || []).map(function(x){ return { src: x.image_url, caption: x.caption || '' }; }), +b.getAttribute('data-feat'), t('fb.feat'));
+      else if(e.target.closest && e.target.closest('[data-feat-add]')) luxFbFeatEdit();
+    });
+  }
+  luxFbInfoPaint();
+  luxFbFeatLoad();
+  if(typeof loadFollowerCount === 'function') loadFollowerCount(p.id).then(function(n){ if(LUX_FB.p && LUX_FB.p.id === p.id){ LUX_FB.followers = +n || 0; luxFbInfoPaint(); } }, function(){});
+}
+function luxFbCoverPaint(){
+  var P = LUX_FB.p, wrap = document.querySelector('#profileLayout .profile-fb-banner-wrap'), img = document.getElementById('pubProfileBanner');
+  if(!P || !wrap || !img) return;
+  if(LUX_FB.move && LUX_FB.move.opt.img === img) return;
+  var has = !!P.banner_url;
+  if(has){ if(img.getAttribute('src') !== P.banner_url) img.src = P.banner_url; img.style.opacity = '1'; img.hidden = false; }
+  else { img.removeAttribute('src'); img.style.opacity = '0'; }
+  img.style.objectPosition = luxFbPosCss(P.banner_pos);
+  wrap.classList.toggle('has-cover', has);
+  wrap.classList.toggle('is-viewable', has && !LUX_FB.own);
+  var lab = document.querySelector('#pfCoverCam span');
+  if(lab){ lab.setAttribute('data-i18n', has ? 'fb.cover.edit' : 'fb.cover.add'); lab.textContent = t(has ? 'fb.cover.edit' : 'fb.cover.add'); }
+}
+function luxFbCoverMenu(anchor){
+  var P = LUX_FB.p, has = P && !!P.banner_url, items = [{ icon: 'up', label: t('fb.cover.upload'), run: function(){ luxFbPick(luxFbCoverNew); } }];
+  if(has){
+    items.push({ icon: 'move', label: t('fb.cover.move'), run: luxFbCoverMove });
+    items.push({ icon: 'eye', label: t('fb.cover.view'), run: function(){ luxFbView([{ src: P.banner_url, alt: t('fb.cover') }], 0, t('fb.cover')); } });
+    items.push({ icon: 'trash', label: t('fb.cover.remove'), danger: true, run: luxFbCoverRemove });
+  }
+  luxFbMenu(anchor, items, t('fb.cover.edit'));
+}
+function luxFbCoverFrame(){ return { frame: document.querySelector('#profileLayout .profile-fb-banner-wrap'), img: document.getElementById('pubProfileBanner') }; }
+// una copertina nuova: si vede subito, si sposta, e solo con «Salva» parte
+function luxFbCoverNew(file){
+  var F = luxFbCoverFrame(), u = URL.createObjectURL(file);
+  luxFbMoveStart({ frame: F.frame, img: F.img, pos: '50 50', src: u, label: t('fb.cover'),
+    save: function(pos){
+      return luxFbCoverFile(file).then(function(f){ return luxFbAvaUpload(f, 'banner'); }).then(function(url){
+        return luxFbPatch({ banner_url: url, banner_pos: pos });
+      }).then(function(){ luxToast(t('fb.cover.saved')); });
+    },
+    done: function(saved){ setTimeout(function(){ try { URL.revokeObjectURL(u); } catch(e){} }, saved ? 60000 : 0); luxFbCoverPaint(); } });
+}
+function luxFbCoverMove(){
+  var F = luxFbCoverFrame(), P = LUX_FB.p;
+  if(!P || !P.banner_url) return;
+  luxFbMoveStart({ frame: F.frame, img: F.img, pos: P.banner_pos, label: t('fb.cover'),
+    save: function(pos){ return luxFbPatch({ banner_pos: pos }).then(function(){ luxToast(t('fb.cover.moved')); }); },
+    done: function(){ luxFbCoverPaint(); } });
+}
+function luxFbCoverRemove(){
+  luxFbPatch({ banner_url: null, banner_pos: null }).then(function(){ luxFbCoverPaint(); luxToast(t('fb.cover.removed')); }, function(){ luxToast(t('fb.err')); });
+}
+// la foto del profilo: si sceglie, si sistema nel riquadro tondo, partono due misure (512 e 1200)
+function luxFbAvaMenu(anchor){
+  var P = LUX_FB.p, has = P && !!P.avatar_url, items = [{ icon: 'up', label: t('fb.ava.upload'), run: function(){ luxFbPick(luxFbAvaNew); } }];
+  if(has){
+    items.push({ icon: 'eye', label: t('fb.ava.view'), run: function(){ luxFbView([{ src: P.avatar_hd_url || P.avatar_url, alt: t('fb.ava') }], 0, t('fb.ava')); } });
+    items.push({ icon: 'trash', label: t('fb.ava.remove'), danger: true, run: luxFbAvaRemove });
+  }
+  luxFbMenu(anchor, items, t('fb.ava.edit'));
+}
+function luxFbAvaNew(file){
+  luxFbCrop(file, { round: true, sizes: [512, 1200], title: t('fb.crop.title') }).then(function(blobs){
+    var img = document.getElementById('pubProfileAvatar'), u = URL.createObjectURL(blobs[0]), was = img ? img.src : '';
+    if(img){ img.src = u; img.classList.add('fb-uploading'); }
+    return Promise.all([luxFbAvaUpload(blobs[0], 'avatar'), luxFbAvaUpload(blobs[1], 'avatar-hd')]).then(function(urls){
+      return luxFbPatch({ avatar_url: urls[0], avatar_hd_url: urls[1] });
+    }).then(function(){
+      if(img) img.classList.remove('fb-uploading');
+      luxToast(t('fb.ava.saved'));
+      try { refreshAuthUI(); } catch(e){}
+    }, function(e){
+      if(img){ img.src = was; img.classList.remove('fb-uploading'); }
+      throw e;
+    });
+  }).then(null, function(e){ if(!e || e.code !== 'annullato'){ console.warn('[foto del profilo]', e); luxToast(t('fb.err')); } });
+}
+function luxFbAvaRemove(){
+  var P = LUX_FB.p;
+  luxFbPatch({ avatar_url: null, avatar_hd_url: null }).then(function(){
+    var img = document.getElementById('pubProfileAvatar');
+    if(img && P) img.src = avatarInitialsDataUri(P.display_name || P.username || '?', P.id);
+    luxToast(t('fb.ava.removed'));
+    try { refreshAuthUI(); } catch(e){}
+  }, function(){ luxToast(t('fb.err')); });
+}
+// il colore della pagina: «Come il sito» e gli otto colori delle terre
+function luxFbColorMenu(anchor){
+  var P = LUX_FB.p || {}, cur = P.tint || '';
+  luxFbMenuClose(false);
+  var wrap = document.createElement('div');
+  wrap.className = 'fb-menu-wrap fb-color-wrap';
+  if(luxIsRtl()) wrap.setAttribute('dir', 'rtl');
+  var sw = function(k){
+    var c = k ? LUX_TERRA_TINTS[k] : null, on = k === cur;
+    return '<button type="button" role="radio" aria-checked="' + on + '" class="fb-sw' + (on ? ' is-on' : '') + '" data-tint="' + k + '"' +
+      (c ? ' style="--sw-a:' + c.a + ';--sw-b:' + c.b + '"' : '') + '><span class="fb-sw-dot" aria-hidden="true"></span><span>' + escapeHtml(k ? t('tn.tint.' + k) : t('fb.color.default')) + '</span></button>';
+  };
+  wrap.innerHTML = '<div class="fb-menu fb-color" role="radiogroup" aria-label="' + escapeHtml(t('fb.color.title')) + '"><p class="fb-menu-h">' + escapeHtml(t('fb.color.title')) + '</p>' +
+    '<div class="fb-sw-grid">' + [''].concat(LUX_FB_TINT_KEYS).map(sw).join('') + '</div>' +
+    '<button type="button" class="fb-menu-i fb-menu-cancel" data-close="1"><span>' + escapeHtml(t('fb.close')) + '</span></button></div>';
+  document.body.appendChild(wrap);
+  var menu = wrap.firstChild, sheet = window.innerWidth < 600;
+  wrap.classList.toggle('is-sheet', sheet);
+  if(!sheet && anchor){
+    var r = anchor.getBoundingClientRect(), mw = Math.min(330, window.innerWidth - 24), mh = menu.offsetHeight;
+    menu.style.width = mw + 'px';
+    menu.style.left = Math.max(12, Math.min(window.innerWidth - mw - 12, r.left)) + 'px';
+    menu.style.top = (r.bottom + 8 + mh > window.innerHeight - 8 ? Math.max(8, r.top - mh - 8) : r.bottom + 8) + 'px';
+  }
+  LUX_FB.menu = { wrap: wrap, anchor: anchor };
+  wrap.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-tint], [data-close]') : null;
+    if(!b){ if(e.target === wrap) luxFbMenuClose(true); return; }
+    if(b.hasAttribute('data-close')){ luxFbMenuClose(true); return; }
+    var k = b.getAttribute('data-tint') || null, sec = document.getElementById('profileSection'), was = (LUX_FB.p || {}).tint || null;
+    luxFbMenuClose(true);
+    if(k === was) return;
+    luxFbTintApply(sec, k);
+    luxFbPatch({ tint: k }).then(function(){ luxToast(t('fb.color.saved')); }, function(){ luxFbTintApply(sec, was); luxToast(t('fb.err')); });
+  });
+  wrap.addEventListener('keydown', function(e){
+    var bs = Array.prototype.slice.call(menu.querySelectorAll('button')), k = bs.indexOf(document.activeElement);
+    if(e.key === 'Escape'){ e.preventDefault(); luxFbMenuClose(true); }
+    else if(/^Arrow/.test(e.key)){ e.preventDefault(); var d = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : -1; var n = bs[(k + d + bs.length) % bs.length]; if(n) n.focus(); }
+  });
+  var f = menu.querySelector('.fb-sw.is-on') || menu.querySelector('.fb-sw'); if(f) try { f.focus({ preventScroll: true }); } catch(x){}
+}
+// il riquadro «Informazioni»
+function luxFbInfoPaint(){
+  var P = LUX_FB.p, box = document.getElementById('pfFacts'), card = document.getElementById('pfInfo');
+  if(!P || !box) return;
+  var li = [];
+  if(P.city) li.push(['home', t('fb.info.lives').replace('{city}', P.city)]);
+  if(P.created_at){ var dd = luxFbDate(P.created_at); if(dd) li.push(['cal', t('fb.info.joined').replace('{date}', dd)]); }
+  if(LUX_FB.followers) li.push(['people', t(LUX_FB.followers === 1 ? 'fb.info.follower1' : 'fb.info.followersN').replace('{n}', luxFbNum(LUX_FB.followers))]);
+  box.innerHTML = li.map(function(x){ return '<li>' + luxFbIc(x[0]) + '<span>' + escapeHtml(x[1]) + '</span></li>'; }).join('');
+  box.hidden = !li.length;
+  var empty = !P.bio && !P.city && !P.social_instagram && !P.social_twitter && !P.social_tiktok && !P.social_website && !(P.favorite_characters || []).length;
+  var hint = document.getElementById('pfInfoHint');
+  if(hint){ hint.hidden = !(LUX_FB.own && empty); hint.textContent = t('fb.info.empty'); }
+  if(card) card.classList.toggle('is-empty', empty);
+}
+function luxFbInfoEdit(){
+  if(typeof setProfileEditOpen === 'function') setProfileEditOpen(true);
+  setTimeout(function(){ var f = document.getElementById('fBio'); if(f) try { f.focus({ preventScroll: true }); } catch(e){} }, 450);
+}
+// «In evidenza»: le foto scelte, nell'ordine scelto (le foto tolte dall'album escono da sole)
+function luxFbFeatLoad(){
+  var P = LUX_FB.p, card = document.getElementById('pfFeat');
+  if(!P || !card) return;
+  var ids = (P.featured || []).filter(function(x){ return /^[0-9a-f-]{36}$/i.test(String(x || '')); });
+  if(!ids.length){ LUX_FB.feat = []; luxFbFeatPaint(); return; }
+  fetch(SUPABASE_URL + '/rest/v1/profile_photos?id=in.(' + ids.join(',') + ')&user_id=eq.' + encodeURIComponent(P.id) + '&select=id,image_url,caption', { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; })
+    .then(function(rows){
+      if(!LUX_FB.p || LUX_FB.p.id !== P.id) return;
+      var by = {}; (rows || []).forEach(function(x){ by[x.id] = x; });
+      LUX_FB.feat = ids.map(function(id){ return by[id]; }).filter(Boolean);
+      luxFbFeatPaint();
+    });
+}
+function luxFbFeatPaint(){
+  var card = document.getElementById('pfFeat'), grid = document.getElementById('pfFeatGrid'), ed = document.getElementById('pfFeatEdit'), L = LUX_FB.feat || [];
+  if(!card || !grid) return;
+  card.classList.toggle('hidden', !L.length && !LUX_FB.own);
+  if(ed) ed.classList.toggle('hidden', !LUX_FB.own || !L.length);
+  grid.setAttribute('data-n', String(Math.min(9, L.length)));
+  if(!L.length){
+    grid.innerHTML = LUX_FB.own ? '<button type="button" class="pf-feat-add" data-feat-add="1">' + luxFbIc('star') + '<span>' + escapeHtml(t('fb.feat.add')) + '</span></button>' : '';
+    return;
+  }
+  grid.innerHTML = L.slice(0, 9).map(function(x, i){
+    var src = typeof coverThumbUrl === 'function' ? coverThumbUrl(x.image_url, 400) : x.image_url;
+    return '<button type="button" class="pf-feat-i" data-feat="' + i + '" aria-label="' + escapeHtml(x.caption || t('fb.feat.n').replace('{i}', i + 1)) + '">' +
+      '<img src="' + escapeHtml(src) + '" alt="" loading="lazy" decoding="async"></button>';
+  }).join('');
+}
+// scegliere le foto in evidenza (fino a 9) dall'album; si può anche aggiungere una foto all'album da qui
+function luxFbFeatEdit(){
+  var P = LUX_FB.p;
+  if(!P || !LUX_FB.own) return;
+  var sel = (LUX_FB.feat || []).map(function(x){ return x.id; }), photos = null;
+  var wrap = document.createElement('div');
+  wrap.className = 'fb-dlg-wrap';
+  wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-modal', 'true'); wrap.setAttribute('aria-labelledby', 'fbFeatH');
+  if(luxIsRtl()) wrap.setAttribute('dir', 'rtl');
+  wrap.innerHTML = '<div class="fb-dlg fb-featdlg"><div class="fb-dlg-top"><h2 id="fbFeatH">' + escapeHtml(t('fb.feat.title')) + '</h2>' +
+    '<button type="button" class="fb-x" data-fbf="close" aria-label="' + escapeHtml(t('fb.close')) + '">' + luxFbIc('x') + '</button></div>' +
+    '<p class="fb-dlg-p">' + escapeHtml(t('fb.feat.hint')) + '</p><p class="fb-feat-count" aria-live="polite"></p>' +
+    '<div class="fb-feat-pick" role="group" aria-labelledby="fbFeatH"><p class="fb-dlg-p">…</p></div>' +
+    '<p class="fb-crop-busy" role="status" aria-live="polite"></p>' +
+    '<div class="fb-dlg-acts"><button type="button" class="fb-btn" data-fbf="add">' + luxFbIc('plus') + '<span>' + escapeHtml(t('fb.feat.upload')) + '</span></button>' +
+      '<span class="fb-grow"></span><button type="button" class="fb-btn" data-fbf="close">' + escapeHtml(t('fb.cancel')) + '</button>' +
+      '<button type="button" class="fb-btn fb-btn-main" data-fbf="save">' + luxFbIc('check') + '<span>' + escapeHtml(t('fb.save')) + '</span></button></div></div>';
+  document.body.appendChild(wrap);
+  luxFbScroll(true);
+  var last = document.activeElement, box = wrap.querySelector('.fb-feat-pick'), cnt = wrap.querySelector('.fb-feat-count'), busy = wrap.querySelector('.fb-crop-busy');
+  var close = function(){ if(wrap.parentNode) wrap.parentNode.removeChild(wrap); luxFbScroll(false); if(last && last.focus && document.body.contains(last)) try { last.focus({ preventScroll: true }); } catch(e){} };
+  var paint = function(){
+    cnt.textContent = t('fb.feat.count').replace('{n}', sel.length);
+    if(!photos) return;
+    if(!photos.length){ box.innerHTML = '<p class="fb-dlg-p">' + escapeHtml(t('fb.feat.none')) + '</p>'; return; }
+    box.innerHTML = photos.map(function(x){
+      var k = sel.indexOf(x.id), src = typeof coverThumbUrl === 'function' ? coverThumbUrl(x.image_url, 300) : x.image_url;
+      return '<button type="button" class="fb-pick-i' + (k >= 0 ? ' is-on' : '') + '" role="checkbox" aria-checked="' + (k >= 0) + '" data-id="' + x.id + '"' +
+        ' aria-label="' + escapeHtml(x.caption || t('fb.feat.photo')) + '"><img src="' + escapeHtml(src) + '" alt="" loading="lazy" decoding="async">' +
+        '<span class="fb-pick-n" aria-hidden="true">' + (k >= 0 ? (k + 1) : '') + '</span></button>';
+    }).join('');
+  };
+  var load = function(){
+    return fetch(SUPABASE_URL + '/rest/v1/profile_photos?user_id=eq.' + encodeURIComponent(P.id) + '&select=id,image_url,caption,created_at&order=created_at.desc', { headers: communityHeaders() })
+      .then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; })
+      .then(function(rows){ photos = Array.isArray(rows) ? rows : []; sel = sel.filter(function(id){ return photos.some(function(x){ return x.id === id; }); }); paint(); });
+  };
+  paint(); load();
+  wrap.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-fbf], [data-id]') : null;
+    if(!b){ if(e.target === wrap) close(); return; }
+    if(b.hasAttribute('data-id')){
+      var id = b.getAttribute('data-id'), k = sel.indexOf(id);
+      if(k >= 0) sel.splice(k, 1); else if(sel.length < 9) sel.push(id); else { luxToast(t('fb.feat.max')); return; }
+      paint();
+      var again = box.querySelector('[data-id="' + id + '"]'); if(again) try { again.focus({ preventScroll: true }); } catch(x){}
+      return;
+    }
+    var a = b.getAttribute('data-fbf');
+    if(a === 'close') close();
+    else if(a === 'add') luxFbPick(function(file){
+      busy.textContent = t('fb.uploading');
+      luxFbAlbumAdd(file).then(function(row){
+        busy.textContent = '';
+        if(row && row.id && sel.length < 9) sel.unshift(row.id);
+        return load();
+      }, function(){ busy.textContent = ''; luxToast(t('fb.err')); });
+    });
+    else if(a === 'save'){
+      Array.prototype.forEach.call(wrap.querySelectorAll('button'), function(x){ x.disabled = true; });
+      busy.textContent = t('fb.saving');
+      luxFbPatch({ featured: sel.slice(0, 9) }).then(function(got){
+        close();
+        LUX_FB.p.featured = got.featured || sel.slice(0, 9);
+        luxFbFeatLoad();
+        luxToast(t('fb.feat.saved'));
+      }, function(){
+        Array.prototype.forEach.call(wrap.querySelectorAll('button'), function(x){ x.disabled = false; });
+        busy.textContent = ''; luxToast(t('fb.err'));
+      });
+    }
+  });
+  wrap.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ e.preventDefault(); close(); } });
+  var f = wrap.querySelector('.fb-x'); try { f.focus({ preventScroll: true }); } catch(e){}
+}
+// una foto nell'album del profilo (come «+ Aggiungi foto» della scheda Foto)
+function luxFbAlbumAdd(file){
+  var uid = currentUserId();
+  return (typeof compressImageFile === 'function' ? compressImageFile(file, 1600, 0.88) : Promise.resolve(file)).then(function(f){
+    var ext = (f.type && f.type.split('/')[1]) || 'jpg';
+    var path = uid + '/' + Date.now() + '_' + Math.random().toString(36).slice(2, 8) + '.' + ext;
+    return luxFbSession().then(function(s){
+      return fetch(SUPABASE_URL + '/storage/v1/object/profile-gallery/' + path, { method: 'POST',
+        headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': f.type || 'image/jpeg' }, body: f })
+        .then(function(r){
+          if(!r.ok) throw new Error('upload ' + r.status);
+          return fetch(SUPABASE_URL + '/rest/v1/profile_photos', { method: 'POST',
+            headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json', 'Prefer': 'return=representation' },
+            body: JSON.stringify({ user_id: uid, image_url: SUPABASE_URL + '/storage/v1/object/public/profile-gallery/' + path, caption: null }) });
+        });
+    });
+  }).then(function(r){
+    if(!r.ok) throw new Error('photo ' + r.status);
+    return r.json().then(function(a){ try { renderProfilePhotos(uid); } catch(e){} return Array.isArray(a) ? a[0] : a; });
+  });
+}
+
+// ---------------------------------------------------------------- la copertina nel menu «Tu» e nel profilo di LUX COMICS in Home
+function luxFbTuCover(){
+  var acc = document.querySelector('#appTuSheet .app-tu-account');
+  if(!acc) return;
+  var p = (typeof isSignedIn === 'function' && isSignedIn() && typeof currentProfile !== 'undefined') ? currentProfile : null;
+  var cov = acc.querySelector('.app-tu-cover');
+  if(!p || !p.banner_url){ if(cov) cov.parentNode.removeChild(cov); acc.classList.remove('has-cover'); luxFbTintApply(acc, p && p.tint); return; }
+  if(!cov){ cov = document.createElement('div'); cov.className = 'app-tu-cover'; cov.setAttribute('aria-hidden', 'true'); cov.innerHTML = '<img alt="" decoding="async">'; acc.insertBefore(cov, acc.firstChild); }
+  var im = cov.firstChild;
+  if(im.getAttribute('src') !== p.banner_url) im.src = p.banner_url;
+  im.style.objectPosition = luxFbPosCss(p.banner_pos);
+  acc.classList.add('has-cover');
+  luxFbTintApply(acc, p.tint);
+}
+function luxFbTuSync(){
+  try {
+    if(typeof isSignedIn === 'function' && isSignedIn() && typeof currentProfile !== 'undefined' && !currentProfile && !LUX_FB.tuLoad && typeof loadOwnProfile === 'function'){
+      LUX_FB.tuLoad = true;
+      loadOwnProfile().then(function(){ LUX_FB.tuLoad = false; luxFbTuCover(); }, function(){ LUX_FB.tuLoad = false; });
+    }
+  } catch(e){}
+  luxFbTuCover();
+}
+function luxFbHomeCoverHtml(o){
+  if(!o || !o.banner_url) return '';
+  return '<div class="ig-cover" aria-hidden="true"><img src="' + escapeHtml(o.banner_url) + '" alt="" decoding="async" style="object-position:' + luxFbPosCss(o.banner_pos) + '"></div>';
+}
+// cambia la lingua: i testi scritti da qui
+function luxFbRelang(){
+  if(LUX_FB.p){ luxFbInfoPaint(); luxFbFeatPaint(); luxFbCoverPaint(); }
+  try { luxFbTuCover(); } catch(e){}
+}
+
+/* ============ v336: REGNI E TERRE IN STILE FACEBOOK ============
+   L'intestazione di regni e terre nobili come una pagina di Facebook: la copertina grande (spostata dove si vuole) e lo
+   stemma come «foto del profilo», che chi custodisce cambia sulla pagina (📷); il nome, il motto, chi custodisce, quante
+   persone seguono e i pulsanti «Segui», «Condividi», «Modifica», «Statistiche». Sotto: il benvenuto fissato in alto, a
+   sinistra (al computer) «Informazioni» e le prime foto dell'album, a destra le schede (con la nuova «Foto»). */
+LUX_REALM_ICON.foto = '<rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.7"/><path d="M20.5 16l-5-5-8.5 8"/>';
+LUX_REALM_ICON.left = '<path d="M15 5l-7 7 7 7"/>';
+LUX_REALM_ICON.right = '<path d="M9 5l7 7-7 7"/>';
+LUX_REALM_ICON.trash = '<path d="M5 7h14M10 7V5h4v2M7 7l1 13h8l1-13"/>';
+function luxFbRealmCrestImg(cls){
+  var d = LUX_REALM.d;
+  if(!d || !d.crest) return '';
+  return '<span class="' + (cls || 'rg-crest') + ' rg-crest-img" aria-hidden="true"><img src="' + luxRealmEsc(luxRealmFile(d.crest)) + '" alt="" decoding="async"></span>';
+}
+function luxFbRealmHero(d){
+  var role = d.role, keeper = role === 'custode', admin = role === 'admin', ks = (d.keepers || []).filter(Boolean);
+  var who = ks.length ? luxRealmList(ks.map(function(k){ return '\u0001' + k.id + '\u0002' + luxRealmWho(k) + '\u0003'; })) : '';
+  // (i nomi diventano collegamenti al profilo dopo l'unione, così l'ordine delle parole resta quello della lingua)
+  who = luxRealmEsc(who).replace(/\u0001([0-9a-f-]{36})\u0002([^\u0003]*)\u0003/g, function(_, id, nm){ return '<a href="profile.html?user=' + id + '">' + nm + '</a>'; });
+  var keepTxt = ks.length ? luxRealmEsc(t('rg.keepers')).replace('{names}', who) : luxRealmEsc(t('rg.noKeepers'));
+  var faces = ks.slice(0, 3).map(function(k){
+    var src = k.avatar || (typeof avatarInitialsDataUri === 'function' ? avatarInitialsDataUri(luxRealmWho(k) || '?', k.id) : '');
+    return src ? '<img class="rg-face" src="' + luxRealmEsc(src) + '" alt="" loading="lazy" decoding="async">' : '';
+  }).join('');
+  var cover = d.cover ? luxRealmFile(d.cover) : '', fol = +d.followers || 0;
+  var folTxt = t(fol === 1 ? 'rg.followers1' : 'rg.followersN').replace('{n}', luxFbNum(fol));
+  var acts = '';
+  if(!keeper) acts += '<button type="button" class="rg-btn ' + (d.following ? 'rg-btn-on' : 'rg-btn-main') + '" data-rg="follow" aria-pressed="' + (d.following ? 'true' : 'false') + '">' +
+    luxFbIc(d.following ? 'check' : 'plus') + '<span>' + luxRealmEsc(t(d.following ? 'rg.following' : 'rg.follow')) + '</span></button>';
+  acts += '<button type="button" class="rg-btn" data-rg="sharerealm">' + luxFbIc('share') + '<span>' + luxRealmEsc(t('share.button')) + '</span></button>';
+  if(keeper) acts += '<button type="button" class="rg-btn" data-rg="editrealm">' + luxRealmIc('pen') + '<span>' + luxRealmEsc(t('rg.edit')) + '</span></button>';
+  if(keeper || admin) acts += '<button type="button" class="rg-btn" data-rg="stats">' + luxFbIc('chart') + '<span>' + luxRealmEsc(t('rg.stats')) + '</span></button>';
+  return '<header class="rg-hero rg-fb' + (cover ? ' rg-has-cover' : '') + '">' +
+    '<div class="rg-cover' + (cover ? ' has-cover' : '') + '" id="rgCover">' +
+      '<img class="rg-cover-img" id="rgCoverImg"' + (cover ? ' src="' + luxRealmEsc(cover) + '"' : ' hidden') + ' alt="" decoding="async" style="object-position:' + luxFbPosCss(d.cover_pos) + '">' +
+      '<span class="rg-cover-art" aria-hidden="true"></span>' +
+      (cover && !keeper ? '<button type="button" class="rg-cover-hit" data-rg="coverview" aria-label="' + luxRealmEsc(t('fb.cover.view')) + '"></button>' : '') +
+      (keeper ? '<button type="button" class="fb-cam" data-rg="covermenu">' + luxFbIc('cam') + '<span>' + luxRealmEsc(t(cover ? 'fb.cover.edit' : 'fb.cover.add')) + '</span></button>' : '') +
+    '</div>' +
+    '<div class="rg-head">' +
+      '<div class="rg-crest-box">' + luxRealmCrest() +
+        (d.crest && !keeper ? '<button type="button" class="rg-crest-hit" data-rg="crestview" aria-label="' + luxRealmEsc(t('fb.crest.view')) + '"></button>' : '') +
+        (keeper ? '<button type="button" class="fb-cam fb-cam-round" data-rg="crestmenu" aria-label="' + luxRealmEsc(t('fb.crest.edit')) + '">' + luxFbIc('cam') + '</button>' : '') + '</div>' +
+      '<div class="rg-head-txt"><p class="rg-house">' + luxRealmEsc(luxRealmIsTerra() ? t('tn.house') : t('rg.house')) + '</p>' +
+        '<h1 class="rg-h1">' + luxRealmEsc(luxRealmName(d)) + '</h1>' +
+        (d.motto ? '<p class="rg-motto">' + luxRealmEsc(d.motto) + '</p>' : '') +
+        '<p class="rg-keepers">' + (faces ? '<span class="rg-faces" aria-hidden="true">' + faces + '</span>' : '') + '<span>' + keepTxt + '</span></p>' +
+        (fol ? '<p class="rg-folk">' + luxFbIc('people') + '<span>' + luxRealmEsc(folTxt) + '</span></p>' : '') + '</div>' + // (con 0 la riga non c'è)
+      '<div class="rg-head-acts">' + acts + '</div>' +
+    '</div></header>';
+}
+// il benvenuto fissato in alto (chi custodisce lo scrive; se non c'è, a chi custodisce un invito a scriverlo)
+function luxFbRealmWelcome(d){
+  var keeper = d.role === 'custode', w = String(d.welcome || '').trim();
+  if(!w && !keeper) return '';
+  if(!w) return '<div class="rg-welcome rg-welcome-empty"><button type="button" class="rg-btn" data-rg="welcome">' + luxFbIc('pin') + '<span>' + luxRealmEsc(t('rg.welcome.add')) + '</span></button>' +
+    '<p class="rg-small">' + luxRealmEsc(t('rg.welcome.hint')) + '</p></div>';
+  return '<section class="rg-welcome" aria-labelledby="rgWelH"><span class="rg-welcome-pin" aria-hidden="true">' + luxFbIc('pin') + '</span>' +
+    '<div class="rg-welcome-b"><h2 id="rgWelH">' + luxRealmEsc(t('rg.welcome.h')) + '</h2><p>' + luxRealmBody(w) + '</p></div>' +
+    (keeper ? '<button type="button" class="rg-mini" data-rg="welcome" aria-label="' + luxRealmEsc(t('rg.welcome.edit')) + '">' + luxRealmIc('pen') + '</button>' : '') + '</section>';
+}
+// a sinistra (al computer): «Informazioni» e le prime foto dell'album
+function luxFbRealmSide(d){
+  var keeper = d.role === 'custode', all = d.role !== '', h = '', ph = d.photos || [];
+  var pub = function(L){ return (L || []).filter(function(x){ return all ? x.status === 'pubblicato' : true; }).length; };
+  h += '<section class="rg-side-card rg-info" aria-labelledby="rgInfoH"><h2 class="rg-side-h" id="rgInfoH">' + luxRealmEsc(t('rg.info')) + '</h2>';
+  if(d.about){
+    var long = String(d.about).length > 280;
+    h += '<div class="rg-about-box' + (long ? ' is-long' : '') + '" id="rgAbout"><p class="rg-about">' + luxRealmBody(d.about) + '</p></div>' +
+      (long ? '<button type="button" class="rg-link rg-more" data-rg="aboutmore" aria-expanded="false" aria-controls="rgAbout">' + luxRealmEsc(t('rg.info.more')) + '</button>' : '');
+  } else if(keeper) h += '<p class="rg-small">' + luxRealmEsc(t('rg.info.emptyK')) + '</p>';
+  var facts = [['biblioteca', t('tn.n.works').replace('{n}', pub(d.works))], ['bacheca', t('tn.n.posts').replace('{n}', pub(d.posts))],
+    ['galleria', t('tn.n.chars').replace('{n}', pub(d.chars))], ['foto', t('rg.info.photos').replace('{n}', ph.length)]];
+  h += '<ul class="rg-facts">' + facts.map(function(f){ return '<li>' + luxRealmIc(f[0], 'rg-ic rg-ic-s') + '<span>' + luxRealmEsc(f[1]) + '</span></li>'; }).join('') +
+    (d.created_at ? '<li>' + luxFbIc('cal', 'rg-ic rg-ic-s') + '<span>' + luxRealmEsc(t('rg.info.since').replace('{date}', luxFbDate(d.created_at))) + '</span></li>' : '') + '</ul></section>';
+  if(ph.length) h += '<section class="rg-side-card rg-side-photos" aria-labelledby="rgSidePhH"><div class="rg-side-top"><h2 class="rg-side-h" id="rgSidePhH">' + luxRealmEsc(t('rg.tab.foto')) + '</h2>' +
+    '<a class="rg-link" href="#foto">' + luxRealmEsc(t('rg.photo.seeAll')) + '</a></div><div class="rg-side-grid">' +
+    ph.slice(0, 9).map(function(x){ return '<button type="button" class="rg-side-ph" data-rg="phview" data-id="' + x.id + '" aria-label="' + luxRealmEsc(x.caption || t('fb.feat.photo')) + '">' +
+      '<img src="' + luxRealmEsc(luxRealmFile(x.image)) + '" alt="" loading="lazy" decoding="async"></button>'; }).join('') + '</div></section>';
+  return h;
+}
+// la scheda «Foto» (l'album)
+function luxFbRealmPhotos(d, keeper){
+  var ph = d.photos || [], h = '';
+  if(keeper) h += '<div class="rg-tools"><button type="button" class="rg-btn rg-btn-main" data-rg="addphotos">' + luxRealmIc('plus') + luxRealmEsc(t('rg.addPhotos')) + '</button>' +
+    '<span class="rg-small">' + luxRealmEsc(t('rg.photo.room').replace('{n}', ph.length)) + '</span></div>';
+  if(!ph.length) return h + '<div class="rg-empty"><svg class="rg-empty-art" viewBox="0 0 240 120" aria-hidden="true"><rect x="62" y="18" width="116" height="84" rx="6"/>' +
+    '<circle cx="96" cy="48" r="10"/><path d="M70 96l38-32 24 20 16-12 24 24"/><path d="M14 104h212"/></svg><p>' + luxRealmEsc(t(keeper ? 'rg.emptyK.foto' : 'rg.empty.foto')) + '</p></div>';
+  return h + '<div class="rg-album">' + ph.map(function(x, i){
+    return '<figure class="rg-ph" id="ph-' + x.id + '"><button type="button" class="rg-ph-pic" data-rg="phview" data-id="' + x.id + '" aria-label="' +
+      luxRealmEsc(x.caption || t('fb.view.count').replace('{i}', i + 1).replace('{n}', ph.length)) + '"><img src="' + luxRealmEsc(luxRealmFile(x.image)) + '" alt="" loading="lazy" decoding="async"></button>' +
+      (x.caption ? '<figcaption>' + luxRealmEsc(x.caption) + '</figcaption>' : '') +
+      (keeper ? '<div class="rg-ph-acts">' +
+        '<button type="button" class="rg-mini" data-rg="phcap" data-id="' + x.id + '" aria-label="' + luxRealmEsc(t('rg.photo.caption')) + '">' + luxRealmIc('pen') + '</button>' +
+        '<button type="button" class="rg-mini" data-rg="phup" data-id="' + x.id + '"' + (i === 0 ? ' disabled' : '') + ' aria-label="' + luxRealmEsc(t('rg.photo.first')) + '">' + luxRealmIc(luxIsRtl() ? 'right' : 'left') + '</button>' +
+        '<button type="button" class="rg-mini" data-rg="phdown" data-id="' + x.id + '"' + (i === ph.length - 1 ? ' disabled' : '') + ' aria-label="' + luxRealmEsc(t('rg.photo.later')) + '">' + luxRealmIc(luxIsRtl() ? 'left' : 'right') + '</button>' +
+        '<button type="button" class="rg-mini rg-btn-del" data-rg="phdel" data-id="' + x.id + '" aria-label="' + luxRealmEsc(t('rg.photo.del')) + '">' + luxRealmIc('trash') + '</button></div>' : '') +
+      '</figure>';
+  }).join('') + '</div>';
+}
+// i tocchi nuovi della pagina del regno (true = fatto qui)
+function luxFbRealmClick(a, b, id){
+  var d = LUX_REALM.d;
+  if(!d) return false;
+  if(a === 'covermenu') luxFbRealmCoverMenu(b);
+  else if(a === 'crestmenu') luxFbRealmCrestMenu(b);
+  else if(a === 'coverview'){ if(d.cover) luxFbView([{ src: luxRealmFile(d.cover), alt: t('fb.cover') }], 0, t('fb.cover')); }
+  else if(a === 'crestview'){ if(d.crest) luxFbView([{ src: luxRealmFile(d.crest), alt: t('fb.crest') }], 0, t('fb.crest')); }
+  else if(a === 'follow') luxFbRealmFollow(b);
+  else if(a === 'sharerealm') luxFbRealmShare();
+  else if(a === 'stats') luxFbRealmStats();
+  else if(a === 'welcome') luxFbRealmWelcomeDlg();
+  else if(a === 'welsave' || a === 'weldel') luxFbRealmWelcomeSave(a === 'weldel', b);
+  else if(a === 'aboutmore'){ var ab = document.getElementById('rgAbout'), op = !(ab && ab.classList.contains('is-open')); if(ab) ab.classList.toggle('is-open', op); b.setAttribute('aria-expanded', String(op)); b.textContent = t(op ? 'rg.info.less' : 'rg.info.more'); }
+  else if(a === 'addphotos') luxFbPick(luxFbRealmAddPhotos, true);
+  else if(a === 'phview'){ var ph = d.photos || [], k = 0; ph.forEach(function(x, i){ if(x.id === id) k = i; });
+    luxFbView(ph.map(function(x){ return { src: luxRealmFile(x.image), caption: x.caption || '' }; }), k, t('rg.tab.foto')); }
+  else if(a === 'phcap') luxFbRealmCaptionDlg(id);
+  else if(a === 'phcapsave') luxFbRealmCaptionSave(id, b);
+  else if(a === 'phup' || a === 'phdown') luxFbRealmPhotoMove(id, a === 'phup' ? -1 : 1);
+  else if(a === 'phdel') luxFbRealmPhotoDel(id, b);
+  else return false;
+  return true;
+}
+function luxFbRealmAfter(focusSel){
+  try { luxRealmApplyLook(LUX_REALM.d); } catch(e){}
+  luxRealmRender();
+  if(focusSel){ var f = document.querySelector('#rgWrap ' + focusSel); if(f) try { f.focus({ preventScroll: true }); } catch(e){} }
+}
+// la copertina: carica, sposta, vedi, togli
+function luxFbRealmCoverMenu(anchor){
+  var d = LUX_REALM.d, has = !!d.cover, items = [{ icon: 'up', label: t('fb.cover.upload'), run: function(){ luxFbPick(luxFbRealmCoverNew); } }];
+  if(has){
+    items.push({ icon: 'move', label: t('fb.cover.move'), run: luxFbRealmCoverMove });
+    items.push({ icon: 'eye', label: t('fb.cover.view'), run: function(){ luxFbView([{ src: luxRealmFile(d.cover), alt: t('fb.cover') }], 0, t('fb.cover')); } });
+    items.push({ icon: 'trash', label: t('fb.cover.remove'), danger: true, run: luxFbRealmCoverRemove });
+  }
+  luxFbMenu(anchor, items, t('fb.cover.edit'));
+}
+function luxFbRealmLook(cover, pos, crest){
+  return luxRealmCall('realm_look_save', { p_key: LUX_REALM.key, p_cover: cover || null, p_cover_pos: cover ? (pos || null) : null, p_crest: crest || null }).then(function(r){
+    var d = LUX_REALM.d;
+    d.cover = r && r.cover !== undefined ? r.cover : (cover || null); d.cover_pos = r && r.cover_pos !== undefined ? r.cover_pos : (cover ? pos || null : null);
+    d.crest = r && r.crest !== undefined ? r.crest : (crest || null);
+    return r;
+  }, function(e){ throw Object.assign(e || new Error('look'), { msg: luxRealmErr(e && e.code) }); });
+}
+function luxFbRealmCoverNew(file){
+  var d = LUX_REALM.d, u = URL.createObjectURL(file), old = d.cover;
+  luxFbMoveStart({ frame: document.getElementById('rgCover'), img: document.getElementById('rgCoverImg'), pos: '50 50', src: u, label: t('fb.cover'),
+    save: function(pos){
+      return luxRealmUpload(file, 2400).then(function(path){
+        return luxFbRealmLook(path, pos, d.crest).then(function(){ if(old && old !== path) luxRealmRemoveFiles([old]); luxToast(t('fb.cover.saved')); });
+      }, function(e){ throw Object.assign(e || new Error('upload'), { msg: luxRealmErr(e && e.code) }); });
+    },
+    done: function(saved){ setTimeout(function(){ try { URL.revokeObjectURL(u); } catch(e){} }, saved ? 60000 : 0); luxFbRealmAfter(saved ? '[data-rg="covermenu"]' : ''); } });
+}
+function luxFbRealmCoverMove(){
+  var d = LUX_REALM.d;
+  if(!d.cover) return;
+  luxFbMoveStart({ frame: document.getElementById('rgCover'), img: document.getElementById('rgCoverImg'), pos: d.cover_pos, label: t('fb.cover'),
+    save: function(pos){ return luxFbRealmLook(d.cover, pos, d.crest).then(function(){ luxToast(t('fb.cover.moved')); }); },
+    done: function(saved){ luxFbRealmAfter(saved ? '[data-rg="covermenu"]' : ''); } });
+}
+function luxFbRealmCoverRemove(){
+  var d = LUX_REALM.d, old = d.cover;
+  luxFbRealmLook(null, null, d.crest).then(function(){ if(old) luxRealmRemoveFiles([old]); luxFbRealmAfter('[data-rg="covermenu"]'); luxToast(t('fb.cover.removed')); },
+    function(e){ luxToast(e.msg || t('fb.err')); });
+}
+// lo stemma (la «foto del profilo» del regno o della terra)
+function luxFbRealmCrestMenu(anchor){
+  var d = LUX_REALM.d, has = !!d.crest, items = [{ icon: 'up', label: t('fb.crest.upload'), run: function(){ luxFbPick(luxFbRealmCrestNew); } }];
+  if(has){
+    items.push({ icon: 'eye', label: t('fb.crest.view'), run: function(){ luxFbView([{ src: luxRealmFile(d.crest), alt: t('fb.crest') }], 0, t('fb.crest')); } });
+    items.push({ icon: 'trash', label: t('fb.crest.remove'), danger: true, run: luxFbRealmCrestRemove });
+  }
+  luxFbMenu(anchor, items, t('fb.crest.edit'));
+}
+function luxFbRealmCrestNew(file){
+  var d = LUX_REALM.d, old = d.crest;
+  luxFbCrop(file, { round: true, sizes: [800], png: true, type: file.type, title: t('fb.crest.title') }).then(function(blobs){
+    var b = blobs[0], f = new File([b], 'stemma.' + (/png/.test(b.type) ? 'png' : 'jpg'), { type: b.type });
+    luxToast(t('fb.saving'));
+    return luxRealmUpload(f, 1024).then(function(path){ return luxFbRealmLook(d.cover, d.cover_pos, path).then(function(){ if(old && old !== path) luxRealmRemoveFiles([old]); }); });
+  }).then(function(){ luxFbRealmAfter('[data-rg="crestmenu"]'); luxToast(t('fb.crest.saved')); },
+    function(e){ if(!e || e.code !== 'annullato'){ console.warn('[stemma]', e); luxToast((e && e.msg) || luxRealmErr(e && e.code)); } });
+}
+function luxFbRealmCrestRemove(){
+  var d = LUX_REALM.d, old = d.crest;
+  luxFbRealmLook(d.cover, d.cover_pos, null).then(function(){ if(old) luxRealmRemoveFiles([old]); luxFbRealmAfter('[data-rg="crestmenu"]'); luxToast(t('fb.crest.removed')); },
+    function(e){ luxToast(e.msg || t('fb.err')); });
+}
+// «Segui»
+function luxFbRealmFollow(btn){
+  if(!isSignedIn()){ openAuth('login'); return; }
+  var d = LUX_REALM.d, on = !d.following;
+  btn.disabled = true;
+  luxRealmCall('realm_follow', { p_key: LUX_REALM.key, p_on: on }).then(function(r){
+    d.following = !!(r && r.following); if(r && r.followers != null) d.followers = r.followers;
+    luxFbRealmAfter('[data-rg="follow"]');
+    luxToast(t(on ? 'rg.followed' : 'rg.unfollowed').replace('{name}', luxRealmName(d)));
+  }, function(e){ btn.disabled = false; luxToast(luxRealmErr(e.code)); });
+}
+function luxFbRealmShare(){
+  var d = LUX_REALM.d, url = LUX_SITE + '/regno.html?r=' + encodeURIComponent(LUX_REALM.key), title = 'LUX COMICS — ' + luxRealmName(d);
+  if(navigator.share){ navigator.share({ title: title, url: url }).catch(function(){}); return; }
+  luxCopyText(url).then(function(ok){ luxToast(ok === false ? t('share.manual') + ' ' + url : t('share.copied')); });
+}
+// le visite: una per pagina aperta (non chi custodisce né chi possiede il sito); se la funzione non c'è ancora, niente
+function luxFbRealmVisit(d){
+  if(!d || d.role || !LUX_REALM.key) return;
+  var k = 'lux_rv_' + LUX_REALM.key;
+  try { if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k, '1'); } catch(e){}
+  luxRpc('realm_visit', { p_key: LUX_REALM.key }).then(null, function(){});
+}
+// il benvenuto: scrivere, cambiare, togliere
+function luxFbRealmWelcomeDlg(){
+  var d = LUX_REALM.d, w = String(d.welcome || '');
+  luxRealmDialog(t(w ? 'rg.welcome.edit' : 'rg.welcome.add'), '<div class="rg-form">' +
+    luxRealmField('rgWelTx', t('rg.welcome.h'), '<textarea id="rgWelTx" rows="5" maxlength="600" placeholder="' + luxRealmEsc(t('rg.welcome.ph')) + '">' + luxRealmEsc(w) + '</textarea>', t('rg.welcome.hint')) +
+    '<p class="rg-small rg-count" id="rgWelN" aria-live="polite"></p><p class="rg-err" id="rgDlgErr" role="alert" hidden></p>' +
+    '<div class="rg-dlg-acts">' + (w ? '<button type="button" class="rg-btn rg-btn-s rg-btn-del" data-rg="weldel">' + luxRealmEsc(t('rg.welcome.remove')) + '</button>' : '') +
+      '<span class="rg-grow"></span><button type="button" class="rg-btn rg-btn-main" data-rg="welsave">' + luxRealmEsc(t('fb.save')) + '</button></div></div>');
+  var ta = document.getElementById('rgWelTx'), n = document.getElementById('rgWelN');
+  var cnt = function(){ n.textContent = t('rg.chars').replace('{n}', ta.value.length).replace('{max}', 600); };
+  ta.addEventListener('input', cnt); cnt();
+  try { ta.focus({ preventScroll: true }); } catch(e){}
+}
+function luxFbRealmWelcomeSave(del, btn){
+  var ta = document.getElementById('rgWelTx'), v = del ? '' : String(ta ? ta.value : '');
+  if(LUX_REALM.busy) return;
+  LUX_REALM.busy = true; btn.disabled = true;
+  luxRealmCall('realm_welcome_save', { p_key: LUX_REALM.key, p_text: v }).then(function(r){
+    LUX_REALM.busy = false;
+    LUX_REALM.d.welcome = r && r.welcome != null ? r.welcome : v.trim();
+    luxRealmDialogClose();
+    luxFbRealmAfter('');
+    luxToast(t(LUX_REALM.d.welcome ? 'rg.welcome.saved' : 'rg.welcome.removed'));
+  }, function(e){ LUX_REALM.busy = false; btn.disabled = false; luxRealmDlgErr(e.code); });
+}
+// l'album: aggiungere (anche tante foto insieme), la didascalia, l'ordine, togliere
+function luxFbRealmAddPhotos(files){
+  var d = LUX_REALM.d, room = 300 - (d.photos || []).length;
+  if(room <= 0){ luxToast(luxRealmErr('troppe_foto')); return; }
+  if(files.length > room) luxToast(luxRealmErr('troppe_foto'));
+  files = files.slice(0, room);
+  var i = 0, done = 0, fail = null;
+  var next = function(){
+    if(i >= files.length) return Promise.resolve();
+    var f = files[i++];
+    luxToast(t('rg.photo.uploading').replace('{i}', i).replace('{n}', files.length));
+    return luxRealmUpload(f, 2000).then(function(path){ return luxRealmCall('realm_photo_add', { p_key: LUX_REALM.key, p_image: path, p_caption: '' }); })
+      .then(function(){ done++; return next(); });
+  };
+  next().then(null, function(e){ fail = e; }).then(function(){
+    LUX_REALM.tab = 'foto';
+    try { history.replaceState(null, '', window.location.pathname + window.location.search + '#foto'); } catch(e){}
+    return luxRealmLoad(true);
+  }).then(function(){
+    if(fail) luxToast(luxRealmErr(fail.code));
+    else luxToast(done === 1 ? t('rg.photo.added1') : t('rg.photo.addedN').replace('{n}', done));
+  });
+}
+function luxFbRealmPhoto(id){ var p = null; (LUX_REALM.d.photos || []).forEach(function(x){ if(x.id === id) p = x; }); return p; }
+function luxFbRealmCaptionDlg(id){
+  var p = luxFbRealmPhoto(id);
+  if(!p) return;
+  luxRealmDialog(t('rg.photo.caption'), '<div class="rg-form"><div class="rg-ph-prev"><img src="' + luxRealmEsc(luxRealmFile(p.image)) + '" alt=""></div>' +
+    luxRealmField('rgPhCap', t('rg.photo.caption'), '<textarea id="rgPhCap" rows="3" maxlength="300" placeholder="' + luxRealmEsc(t('rg.photo.captionPh')) + '">' + luxRealmEsc(p.caption || '') + '</textarea>') +
+    '<p class="rg-err" id="rgDlgErr" role="alert" hidden></p><div class="rg-dlg-acts"><span class="rg-grow"></span>' +
+    '<button type="button" class="rg-btn rg-btn-main" data-rg="phcapsave" data-id="' + id + '">' + luxRealmEsc(t('fb.save')) + '</button></div></div>');
+}
+function luxFbRealmCaptionSave(id, btn){
+  var ta = document.getElementById('rgPhCap'), p = luxFbRealmPhoto(id);
+  if(!ta || !p || LUX_REALM.busy) return;
+  LUX_REALM.busy = true; btn.disabled = true;
+  luxRealmCall('realm_photo_save', { p_key: LUX_REALM.key, p_id: id, p_caption: ta.value }).then(function(r){
+    LUX_REALM.busy = false; p.caption = r && r.caption != null ? r.caption : ta.value.trim();
+    luxRealmDialogClose(); luxFbRealmAfter('[data-rg="phcap"][data-id="' + id + '"]'); luxToast(t('rg.saved'));
+  }, function(e){ LUX_REALM.busy = false; btn.disabled = false; luxRealmDlgErr(e.code); });
+}
+function luxFbRealmPhotoMove(id, dir){
+  var L = LUX_REALM.d.photos || [], i = -1;
+  L.forEach(function(x, k){ if(x.id === id) i = k; });
+  var j = i + dir;
+  if(i < 0 || j < 0 || j >= L.length) return;
+  var x = L[i]; L[i] = L[j]; L[j] = x;
+  luxFbRealmAfter('[data-rg="' + (dir < 0 ? 'phup' : 'phdown') + '"][data-id="' + id + '"]');
+  luxRealmCall('realm_photo_order', { p_key: LUX_REALM.key, p_ids: L.map(function(y){ return y.id; }) }).then(null, function(e){ luxToast(luxRealmErr(e.code)); luxRealmLoad(true); });
+}
+function luxFbRealmPhotoDel(id, btn){
+  var A = LUX_FB.delArm;
+  if(!A || A.id !== id || Date.now() - A.at > 5000){
+    LUX_FB.delArm = { id: id, at: Date.now() };
+    btn.classList.add('rg-armed'); btn.setAttribute('aria-label', t('rg.photo.delSure')); btn.title = t('rg.photo.delSure');
+    luxToast(t('rg.photo.delSure'));
+    setTimeout(function(){ if(LUX_FB.delArm && LUX_FB.delArm.id === id && Date.now() - LUX_FB.delArm.at >= 5000){ btn.classList.remove('rg-armed'); btn.setAttribute('aria-label', t('rg.photo.del')); btn.title = ''; } }, 5100);
+    return;
+  }
+  LUX_FB.delArm = null; btn.disabled = true;
+  luxRealmCall('realm_photo_del', { p_key: LUX_REALM.key, p_id: id }).then(function(r){
+    if(r && r.image) luxRealmRemoveFiles([r.image]);
+    LUX_REALM.d.photos = (LUX_REALM.d.photos || []).filter(function(x){ return x.id !== id; });
+    luxFbRealmAfter('[data-rg="addphotos"]'); luxToast(t('rg.photo.removed'));
+  }, function(e){ btn.disabled = false; luxToast(luxRealmErr(e.code)); });
+}
+// le statistiche (chi custodisce e chi possiede il sito): visite, chi segue, i fumetti più letti, «Mi piace» e commenti
+function luxFbRealmStats(){
+  var d = LUX_REALM.d;
+  luxRealmDialog(t('rg.stats.title').replace('{name}', luxRealmName(d)), '<div class="rg-stats" id="rgStats"><p class="rg-small" role="status">' + luxRealmEsc(t('rg.loading')) + '</p></div>');
+  var dlg = document.getElementById('rgDlg'); if(dlg) dlg.classList.add('rg-dlg-wide');
+  luxRealmCall('realm_stats', { p_key: LUX_REALM.key }).then(function(s){
+    var box = document.getElementById('rgStats'); if(box) box.innerHTML = luxFbRealmStatsHtml(s || {});
+  }, function(e){ var box = document.getElementById('rgStats'); if(box) box.innerHTML = '<p class="rg-err" role="alert">' + luxRealmEsc(luxRealmErr(e.code)) + '</p>'; });
+}
+function luxFbRealmStatsHtml(s){
+  var E = luxRealmEsc, N = luxFbNum;
+  var tile = function(n, lab, sub, cls){ return '<div class="rg-st-tile' + (cls ? ' ' + cls : '') + '"><b>' + E(N(n)) + '</b><span>' + E(lab) + '</span>' + (sub ? '<small>' + E(sub) + '</small>' : '') + '</div>'; };
+  var h = '<div class="rg-st-tiles">' + tile(s.today, t('rg.stats.today')) + tile(s.d7, t('rg.stats.d7')) + tile(s.d30, t('rg.stats.d30')) +
+    tile(s.followers, t('rg.stats.followers'), s.followers7 ? t('rg.stats.new7').replace('{n}', N(s.followers7)) : '', 'is-folk') + '</div>';
+  var days = Array.isArray(s.days) ? s.days : [], max = 0, sum = 0;
+  days.forEach(function(x){ max = Math.max(max, +x.n || 0); sum += +x.n || 0; });
+  var fmt = function(day){ var dd = new Date(day + 'T12:00:00'); try { return dd.toLocaleDateString(currentLang || 'it', { day: 'numeric', month: 'short' }); } catch(e){ return day; } };
+  h += '<figure class="rg-st-chart"><figcaption><span>' + E(t('rg.stats.chart')) + '</span>' + (sum ? '<span class="rg-st-max">' + E(t('rg.stats.max').replace('{n}', N(max))) + '</span>' : '') + '</figcaption>';
+  if(!sum) h += '<p class="rg-small">' + E(t('rg.stats.none')) + '</p>';
+  else {
+    var W = 300, H = 96, n = days.length || 30, bw = W / n, svg = '<svg viewBox="0 0 ' + W + ' ' + (H + 2) + '" preserveAspectRatio="none" role="img" aria-label="' + E(t('rg.stats.chart')) + '">' +
+      '<line class="rg-st-base" x1="0" y1="' + H + '" x2="' + W + '" y2="' + H + '"/>';
+    days.forEach(function(x, i){
+      var v = +x.n || 0, bh = v ? Math.max(2, Math.round(v / max * (H - 8))) : 0;
+      svg += '<g class="rg-st-bar' + (i === n - 1 ? ' is-today' : '') + '"><rect class="rg-st-hit" x="' + (i * bw) + '" y="0" width="' + bw + '" height="' + H + '"/>' +
+        (bh ? '<rect class="rg-st-fill" x="' + (i * bw + bw * .18).toFixed(2) + '" y="' + (H - bh) + '" width="' + (bw * .64).toFixed(2) + '" height="' + bh + '" rx="1.6"/>' : '') +
+        '<title>' + E(fmt(x.day) + ': ' + t(v === 1 ? 'rg.stats.visit1' : 'rg.stats.visitN').replace('{n}', N(v))) + '</title></g>';
+    });
+    svg += '</svg>';
+    h += svg + '<div class="rg-st-axis" aria-hidden="true"><span>' + E(fmt(days[0].day)) + '</span><span>' + E(t('rg.stats.todayShort')) + '</span></div>' +
+      '<table class="rg-sr"><caption>' + E(t('rg.stats.chart')) + '</caption><tbody>' + days.map(function(x){ return '<tr><th scope="row">' + E(fmt(x.day)) + '</th><td>' + E(N(x.n)) + '</td></tr>'; }).join('') + '</tbody></table>';
+  }
+  h += '</figure>';
+  h += '<ul class="rg-st-row"><li><b>' + E(N(s.views)) + '</b><span>' + E(t('rg.stats.reads0')) + '</span></li><li><b>' + E(N(s.likes)) + '</b><span>' + E(t('rg.stats.likes')) + '</span></li>' +
+    '<li><b>' + E(N(s.comments)) + '</b><span>' + E(t('rg.stats.comments')) + '</span></li><li><b>' + E(N(s.total)) + '</b><span>' + E(t('rg.stats.total')) + '</span></li></ul>';
+  if(Array.isArray(s.top) && s.top.length) h += '<h3 class="rg-st-h">' + E(t('rg.stats.top')) + '</h3><ol class="rg-st-top">' + s.top.map(function(w){
+    return '<li><span>' + E(w.title) + '</span><b>' + E(t(+w.views === 1 ? 'rg.stats.read1' : 'rg.stats.reads').replace('{n}', N(w.views))) + '</b></li>'; }).join('') + '</ol>';
+  if(Array.isArray(s.recent) && s.recent.length) h += '<h3 class="rg-st-h">' + E(t('rg.stats.recent')) + '</h3><ul class="rg-st-folk">' + s.recent.map(function(r){
+    var w = r.who || {}, nm = luxRealmWho(w) || t('notif.someone'), src = w.avatar || (typeof avatarInitialsDataUri === 'function' ? avatarInitialsDataUri(nm, w.id || nm) : '');
+    return '<li><a href="profile.html?user=' + encodeURIComponent(w.id || '') + '">' + (src ? '<img src="' + E(src) + '" alt="" loading="lazy">' : '') + '<span>' + E(nm) + '</span></a><time datetime="' + E(r.at) + '">' + E(luxFbDate(r.at, true)) + '</time></li>';
+  }).join('') + '</ul>';
+  h += '<p class="rg-small rg-st-note">' + E(t('rg.stats.note')) + (s.since ? ' ' + E(t('rg.stats.since').replace('{date}', luxFbDate(s.since, true))) : '') + '</p>';
+  return h;
+}
+// un avviso di chi segue (realm_follow) o a chi custodisce (realm_follow_new), nella lingua di chi legge
+function luxFbNotifText(n, msg){
+  var m, key = (/[?&]r=([a-z0-9-]{2,32})/.exec(String(n.link || '')) || [])[1] || '', land = luxIsTerra(key);
+  var nm = function(x){ return x || luxRealmNameOf(key, '', null); };
+  if(n.type === 'realm_follow' && (m = /^ha (pubblicato|scritto nella bacheca|aggiunto un personaggio) (?:nel|nella|del|della) (regno|terra)(?: «(.*?)»)?: «([\s\S]*)»$/.exec(msg))){
+    var k = m[1] === 'pubblicato' ? 'Pub' : (m[1] === 'aggiunto un personaggio' ? 'Char' : 'Post');
+    return t('notif.follow' + (land || m[2] === 'terra' ? 'Land' : 'Realm') + k).replace('{realm}', nm(m[3])).replace('{title}', m[4]);
+  }
+  if(n.type === 'realm_follow_new' && (m = /^ha iniziato a seguire (il regno|la terra)(?: «([\s\S]*)»)?$/.exec(msg)))
+    return t(land || m[1] === 'la terra' ? 'notif.landFollowed' : 'notif.realmFollowed').replace('{realm}', nm(m[2]));
+  return null;
 }
 
 // Il loader.js inietta questo file DOPO che DOMContentLoaded è già passato
