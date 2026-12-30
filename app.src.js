@@ -37907,7 +37907,7 @@ function luxMxSend(opts){
   if(!g && !tid) return;
   var uid = currentUserId();
   var body = luxMxWithReply(text);
-  var tmp = { id: 'tmp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6), sender_id: uid, body: body || null, created_at: new Date().toISOString(), _pending: true };
+  var tmp = { id: 'tmp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6), sender_id: uid, body: body || '', created_at: new Date().toISOString(), _pending: true };
   if(g) tmp.group_id = g.id; else tmp.thread_id = tid;
   if(file){
     var isImg = !!(file.type && file.type.indexOf('image/') === 0);
@@ -37934,7 +37934,7 @@ function luxMxPost(el, tmp, body, file, opts){
       })
     : Promise.resolve({});
   attachStep.then(function(attach){
-    var payload = Object.assign(g ? { group_id: g.id } : { thread_id: tid }, { sender_id: currentUserId(), body: body || null }, attach);
+    var payload = Object.assign(g ? { group_id: g.id } : { thread_id: tid }, { sender_id: currentUserId(), body: body || '' }, attach);
     var s = getSession();
     return fetch(SUPABASE_URL + '/rest/v1/' + (g ? 'chat_group_messages' : 'dm_messages'), {
       method: 'POST',
