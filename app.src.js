@@ -16618,6 +16618,7 @@ function luxMapActivate(a){
 }
 function luxMapGo(href, from){ luxMapLeave(href, luxMapPt(from)); }
 function luxMapRegion(rk, from){
+  if(rk && rk.indexOf('m18:') === 0){ luxMapM18Card(rk.slice(4), from); return; } // v338
   if(rk && rk.indexOf('dom:') === 0){ luxMapDomain(rk.slice(4), from); return; } // v316
   if(rk === LUX_MAP_NOBLE.isle){ luxMapNoble(from); return; } // v330: le Terre Nobili
   if(rk && rk.indexOf('tn:') === 0){ luxMapTerra(rk.slice(3), from); return; }
@@ -16716,6 +16717,7 @@ function luxMapHover(e){
   luxMapModelHot(a); // v316
   if(k) h = '<b>' + luxMapEsc(t('map.p.' + k)) + '</b><span>' + luxMapEsc(t('map.d.' + k)) + '</span>';
   else if(rk && (rk === LUX_MAP_NOBLE.isle || /^tn(free)?:/.test(rk))) h = luxMapNobleTip(rk); // v330
+  else if(rk && rk.indexOf('m18:') === 0) h = '<b>' + luxMapEsc(t('rg.mature.h')) + '</b><span>' + luxMapEsc(luxMapM18Name(rk.slice(4))) + '</span>'; // v338
   else if(rk && rk.indexOf('dom:') === 0) h = '<b>' + luxMapEsc(t('map.dom.' + rk.slice(4))) + '</b><span>' + luxMapEsc(t('map.domrul.' + rk.slice(4))) + '</span>';
   else if(rk){
     if(rk === 'isola') h = '<b>' + luxMapEsc(t('map.isola')) + '</b><span>' + luxMapEsc(t('map.d.isola')) + '</span>';
@@ -17325,9 +17327,59 @@ function luxMapKeeperSeal(g, x, url, emblem, crown){
   return seal;
 }
 
+/* ---------- v338: il portone proibito di una terra ----------
+   Chi custodisce apre la sezione 18+ dalla pagina della terra; allora qui compare il
+   modellino dell'Archivio Proibito (lo stesso del foglio, rimpicciolito) sotto una
+   chiazza di nebbia, che si dirada per chi ha acceso il 18+ del sito. */
+var LUX_M18_SPR = { s: [1341, 330, 86, 66], o: [-18.3, -26.5] }; // (p:archivio18)
+function luxMapM18Clear(){
+  var W = LUXMAP.world; if(!W) return;
+  W.querySelectorAll('[data-m18]').forEach(function(n){ if(n.parentNode) n.parentNode.removeChild(n); });
+}
+function luxMapM18Name(key){
+  if(luxIsTerra(key)) return luxTerraName(luxTerraInfo(key));
+  return t('map.dom.' + key);
+}
+function luxMapM18Gate(bwrap, key, px, py){
+  var W = LUXMAP.world; if(!W || !bwrap) return;
+  var S = LUX_M18_SPR.s, gx = px + 30, gy = py + 6;
+  var mb = W.querySelector('.lm-models');
+  if(mb && LUXMAP.models){
+    var d = document.createElement('div');
+    d.className = 'lm-m lm-m-m18';
+    d.setAttribute('data-m18', key);
+    d.style.cssText = 'left:' + (gx + LUX_M18_SPR.o[0]).toFixed(1) + 'px;top:' + (gy + LUX_M18_SPR.o[1]).toFixed(1) +
+      'px;width:' + (S[2] / 2) + 'px;height:' + (S[3] / 2) + 'px;--bp:-' + (S[0] / 2) + 'px -' + (S[1] / 2) + 'px;--fd:-1.4s;--fp:5.1s';
+    d.innerHTML = '<i class="lm-m-sh"></i><i class="lm-m-f"><b class="lm-m-d"></b><b class="lm-m-n"></b></i>';
+    mb.appendChild(d);
+  }
+  var fg = W.querySelector('.lm-fogs');
+  if(fg){
+    var sp = document.createElement('span');
+    sp.className = 'lm-fog lm-fog-m18 lm-fog-v3';
+    sp.setAttribute('data-m18', key);
+    sp.style.cssText = 'left:' + ((gx - 58) / 24).toFixed(3) + '%;top:' + ((gy - 42) / 12).toFixed(3) + '%;width:' + (116 / 24).toFixed(3) + '%';
+    fg.appendChild(sp);
+  }
+  var a = luxMapEl('a', { 'class': 'lm-banner lm-m18', 'data-region': 'm18:' + key, 'data-m18': key, role: 'button', tabindex: '0' }, bwrap);
+  luxMapEl('rect', { 'class': 'lm-mhit', x: (gx - 17).toFixed(1), y: (gy - 25).toFixed(1), width: 34, height: 31, rx: 3 }, a);
+  a.setAttribute('aria-label', luxMapM18Name(key) + ' — ' + t('rg.mature.h'));
+}
+// la scheda che si apre toccando il portone
+function luxMapM18Card(key, from){
+  var ok = false;
+  try { ok = typeof matureOnThisVisit === 'function' && matureOnThisVisit(); } catch(e){}
+  luxMapCard(from, '<h3 id="lmCardH">' + luxMapEsc(t('rg.mature.h')) + '</h3>' +
+    '<p class="lm-card-who">' + luxMapEsc(luxMapM18Name(key)) + '</p><p>' + luxMapEsc(t('map.m18p')) + '</p>' +
+    '<div class="lm-card-acts">' + (ok
+      ? '<button type="button" class="lm-card-btn lm-card-main" data-act="go" data-href="regno.html?r=' + luxMapEsc(key) + '">' + luxMapEsc(t('tn.enter')) + '</button>'
+      : '<button type="button" class="lm-card-btn lm-card-main" data-act="unlock">' + luxMapEsc(t('rg.mature.btn')) + '</button>') + '</div>');
+}
+
 // ---------- le terre della Casa Reale ----------
 function luxMapDomBanners(bwrap){
   luxMapKeepDefs(bwrap); // v337
+  luxMapM18Clear(); // v338 (i portoni si ridisegnano a ogni passata)
   var D = LUX_MAP_DATA.doms || {};
   LUX_MAP_DOMS.forEach(function(k){
     var d = D[k]; if(!d) return;
@@ -17354,6 +17406,7 @@ function luxMapDomBanners(bwrap){
       'M' + (7 + 8) + ' 8h' + (Math.min(30, half - 14) - 8).toFixed(1) + 'M7 5.2l2.2 2.8-2.2 2.8-2.2-2.8z' }, g);
     var st = luxMapEl('text', { 'class': 'lm-bsub', x: 7, y: 25, 'text-anchor': 'middle' }, g); st.textContent = sub;
     luxMapKeeperSeal(g, -half + (url ? 2 : 4), url, LUX_MAP_DATA.emblems.morningstar, true); // v337
+    if(info && info.mature_open && d.s) luxMapM18Gate(bwrap, k, d.s[0], d.s[1]); // v338
     a.setAttribute('aria-label', name + ' — ' + t('map.domrul.' + k) + (who ? ' — ' + t('rp.keeper') + ' ' + who : ''));
   });
 }
@@ -19828,6 +19881,21 @@ function luxTripRelang(){
 // Chi possiede il sito sceglie i custodi, vede tutto (anche le bozze e il registro) e può solo mettere in pausa il regno:
 // le funzioni del database (realm_*) non gli permettono di modificare né di cancellare i lavori.
 // Le immagini vanno nello spazio «realm-files», in cartelle per regno e per persona (regno/persona/nome.jpg).
+// v338: la sezione 18+ di un regno o di una terra
+Object.assign(STR.it, {"rg.ctl.m18": "Sezione 18+", "rg.ctl.m18on": "Aperta: sulla mappa compare il portone proibito.", "rg.ctl.m18off": "Chiusa: sulla mappa non compare nulla.", "rg.ctl.m18open": "Apri la sezione 18+", "rg.ctl.m18close": "Chiudi la sezione 18+", "rg.m18mark": "Segna 18+", "rg.m18unmark": "Togli il 18+", "map.m18p": "Questa terra custodisce opere per persone adulte."});
+Object.assign(STR.en, {"rg.ctl.m18": "18+ section", "rg.ctl.m18on": "Open: the forbidden gate shows on the map.", "rg.ctl.m18off": "Closed: nothing shows on the map.", "rg.ctl.m18open": "Open the 18+ section", "rg.ctl.m18close": "Close the 18+ section", "rg.m18mark": "Mark 18+", "rg.m18unmark": "Remove the 18+", "map.m18p": "This land keeps works for adults."});
+Object.assign(STR.es, {"rg.ctl.m18": "Sección 18+", "rg.ctl.m18on": "Abierta: en el mapa aparece el portón prohibido.", "rg.ctl.m18off": "Cerrada: en el mapa no aparece nada.", "rg.ctl.m18open": "Abrir la sección 18+", "rg.ctl.m18close": "Cerrar la sección 18+", "rg.m18mark": "Marcar 18+", "rg.m18unmark": "Quitar el 18+", "map.m18p": "Esta tierra custodia obras para personas adultas."});
+Object.assign(STR.fr, {"rg.ctl.m18": "Section 18+", "rg.ctl.m18on": "Ouverte : la porte interdite apparaît sur la carte.", "rg.ctl.m18off": "Fermée : rien n’apparaît sur la carte.", "rg.ctl.m18open": "Ouvrir la section 18+", "rg.ctl.m18close": "Fermer la section 18+", "rg.m18mark": "Marquer 18+", "rg.m18unmark": "Retirer le 18+", "map.m18p": "Cette terre garde des œuvres pour adultes."});
+Object.assign(STR.de, {"rg.ctl.m18": "Bereich 18+", "rg.ctl.m18on": "Offen: das verbotene Tor erscheint auf der Karte.", "rg.ctl.m18off": "Geschlossen: auf der Karte erscheint nichts.", "rg.ctl.m18open": "Den 18+-Bereich öffnen", "rg.ctl.m18close": "Den 18+-Bereich schließen", "rg.m18mark": "Als 18+ markieren", "rg.m18unmark": "18+ entfernen", "map.m18p": "Dieses Land hütet Werke für Erwachsene."});
+Object.assign(STR.pt, {"rg.ctl.m18": "Seção 18+", "rg.ctl.m18on": "Aberta: o portão proibido aparece no mapa.", "rg.ctl.m18off": "Fechada: no mapa não aparece nada.", "rg.ctl.m18open": "Abrir a seção 18+", "rg.ctl.m18close": "Fechar a seção 18+", "rg.m18mark": "Marcar 18+", "rg.m18unmark": "Tirar o 18+", "map.m18p": "Esta terra guarda obras para adultos."});
+Object.assign(STR.ro, {"rg.ctl.m18": "Secțiunea 18+", "rg.ctl.m18on": "Deschisă: pe hartă apare poarta interzisă.", "rg.ctl.m18off": "Închisă: pe hartă nu apare nimic.", "rg.ctl.m18open": "Deschide secțiunea 18+", "rg.ctl.m18close": "Închide secțiunea 18+", "rg.m18mark": "Marchează 18+", "rg.m18unmark": "Scoate 18+", "map.m18p": "Această țară păstrează opere pentru adulți."});
+Object.assign(STR.ru, {"rg.ctl.m18": "Раздел 18+", "rg.ctl.m18on": "Открыт: на карте появляются запретные врата.", "rg.ctl.m18off": "Закрыт: на карте ничего не появляется.", "rg.ctl.m18open": "Открыть раздел 18+", "rg.ctl.m18close": "Закрыть раздел 18+", "rg.m18mark": "Отметить 18+", "rg.m18unmark": "Убрать 18+", "map.m18p": "Эта земля хранит произведения для взрослых."});
+Object.assign(STR.zh, {"rg.ctl.m18": "18+ 区域", "rg.ctl.m18on": "已开放：地图上会出现禁忌之门。", "rg.ctl.m18off": "已关闭：地图上什么都不会出现。", "rg.ctl.m18open": "开放 18+ 区域", "rg.ctl.m18close": "关闭 18+ 区域", "rg.m18mark": "标记为 18+", "rg.m18unmark": "取消 18+", "map.m18p": "这片土地守护着成人作品。"});
+Object.assign(STR.ja, {"rg.ctl.m18": "18+ の区画", "rg.ctl.m18on": "開いています：地図に禁じられた門が現れます。", "rg.ctl.m18off": "閉じています：地図には何も現れません。", "rg.ctl.m18open": "18+ の区画を開く", "rg.ctl.m18close": "18+ の区画を閉じる", "rg.m18mark": "18+ を付ける", "rg.m18unmark": "18+ を外す", "map.m18p": "この地には大人向けの作品があります。"});
+Object.assign(STR.hi, {"rg.ctl.m18": "18+ भाग", "rg.ctl.m18on": "खुला: नक्शे पर निषिद्ध द्वार दिखता है।", "rg.ctl.m18off": "बंद: नक्शे पर कुछ नहीं दिखता।", "rg.ctl.m18open": "18+ भाग खोलें", "rg.ctl.m18close": "18+ भाग बंद करें", "rg.m18mark": "18+ लगाएँ", "rg.m18unmark": "18+ हटाएँ", "map.m18p": "यह भूमि वयस्कों के लिए कृतियाँ रखती है।"});
+Object.assign(STR.bn, {"rg.ctl.m18": "18+ অংশ", "rg.ctl.m18on": "খোলা: মানচিত্রে নিষিদ্ধ দরজা দেখা যায়।", "rg.ctl.m18off": "বন্ধ: মানচিত্রে কিছুই দেখা যায় না।", "rg.ctl.m18open": "18+ অংশ খুলুন", "rg.ctl.m18close": "18+ অংশ বন্ধ করুন", "rg.m18mark": "18+ চিহ্ন দিন", "rg.m18unmark": "18+ সরান", "map.m18p": "এই ভূমি প্রাপ্তবয়স্কদের জন্য কাজ রাখে।"});
+Object.assign(STR.ar, {"rg.ctl.m18": "قسم 18+", "rg.ctl.m18on": "مفتوح: تظهر البوابة المحرّمة على الخريطة.", "rg.ctl.m18off": "مغلق: لا يظهر شيء على الخريطة.", "rg.ctl.m18open": "افتح قسم 18+", "rg.ctl.m18close": "أغلق قسم 18+", "rg.m18mark": "ضع علامة 18+", "rg.m18unmark": "أزل 18+", "map.m18p": "تحفظ هذه الأرض أعمالًا للبالغين."});
+Object.assign(STR.pnb, {"rg.ctl.m18": "18+ حصہ", "rg.ctl.m18on": "کھلا: نقشے تے منع کیتا دروازہ وکھائی دیندا اے۔", "rg.ctl.m18off": "بند: نقشے تے کجھ وی نئیں وکھائی دیندا۔", "rg.ctl.m18open": "18+ حصہ کھولو", "rg.ctl.m18close": "18+ حصہ بند کرو", "rg.m18mark": "18+ لاؤ", "rg.m18unmark": "18+ ہٹاؤ", "map.m18p": "ایہہ دھرتی وڈیاں لئی کم رکھدی اے۔"});
 var LUX_REALM_KEYS = ['naery', 'edimburgo', 'nottingham', 'sussex']; // v328: anche la Contea di Nottingham (Jack, il Duca di Hel); v331: la Contea di Sussex (Romy Bloom)
 var LUX_REALM_LOOK = { naery: { a: '#cfa3e6', b: '#251230', c: '#7a3f8f', crest: 'luna' }, edimburgo: { a: '#86c9b3', b: '#0f2629', c: '#2f6f66', crest: 'cardo' },
   nottingham: { a: '#e0b768', b: '#211709', c: '#7a5320', crest: 'quercia' }, // v328: oro antico e bronzo di quercia
@@ -19879,6 +19947,27 @@ function luxRealmWho(p){ return p ? (p.name || p.username || '') : ''; }
 function luxRealmRole(){ return (LUX_REALM.d && LUX_REALM.d.role) || ''; }
 function luxRealmSeeAll(){ return luxRealmRole() !== ''; }
 function luxRealmMature(){ try { return typeof matureOnThisVisit === 'function' && matureOnThisVisit(); } catch(e){ return false; } }
+// v338: accende l'interruttore 18+ del sito, come fa già il lettore
+function luxRealmUnlockAsk(){
+  var sw = document.getElementById('matureSwitch');
+  if(sw){ sw.checked = true; sw.dispatchEvent(new Event('change', { bubbles: true })); }
+  else if(typeof openMatureModal === 'function') openMatureModal();
+}
+// v338: un elemento segnato 18+ che chi guarda non ha sbloccato
+function luxRealmVeiled(x){ return !!(x && x.mature) && !luxRealmMature(); }
+// il velo sopra un avviso, un personaggio o una foto
+function luxRealmVeilHtml(){
+  return '<div class="rg-veil">' + luxRealmIc('lock', 'rg-ic rg-ic-l') +
+    '<p>' + luxRealmEsc(t('rg.mature.h')) + '</p>' +
+    '<button type="button" class="rg-btn rg-btn-s" data-rg="unlock">' + luxRealmEsc(t('rg.mature.btn')) + '</button></div>';
+}
+// il pulsantino di chi custodisce, per segnare o togliere il 18+
+function luxRealmM18Btn(kind, x){
+  if(!LUX_REALM.d || LUX_REALM.d.role !== 'custode') return '';
+  var on = !!x.mature, lab = t(on ? 'rg.m18unmark' : 'rg.m18mark');
+  return '<button type="button" class="rg-mini rg-m18' + (on ? ' rg-m18-on' : '') + '" data-rg="m18item" data-kind="' + kind +
+    '" data-id="' + x.id + '" data-on="' + (on ? '1' : '0') + '" aria-label="' + luxRealmEsc(lab) + '" title="' + luxRealmEsc(lab) + '">18+</button>';
+}
 function luxRealmBody(s){ return luxRealmEsc(s).replace(/\n/g, '<br>'); }
 // una funzione del database; gli errori diventano codici (realm:…, offline, notready)
 function luxRealmCall(name, args){
@@ -20047,7 +20136,8 @@ function luxRealmIndex(){
     }).join('') + '</tbody></table></div>';
 }
 function luxRealmPost(p){
-  return '<article class="rg-post' + (p.pinned ? ' rg-pinned' : '') + (p.status === 'bozza' ? ' rg-is-draft' : '') + '" id="p-' + p.id + '">' +
+  return '<article class="rg-post' + (p.pinned ? ' rg-pinned' : '') + (p.status === 'bozza' ? ' rg-is-draft' : '') +
+    (luxRealmVeiled(p) ? ' rg-veiled' : '') + '" id="p-' + p.id + '">' + (luxRealmVeiled(p) ? luxRealmVeilHtml() : '') + luxRealmM18Btn('post', p) +
     (p.image ? '<button type="button" class="rg-post-media" data-rg="view" data-src="' + luxRealmEsc(luxRealmFile(p.image)) + '" data-alt="' + luxRealmEsc(p.title) + '" aria-label="' + luxRealmEsc(t('rg.openImg')) + '">' +
       '<img class="lux-fit" src="' + luxRealmEsc(luxRealmFile(p.image)) + '" alt="" loading="lazy" decoding="async"></button>' : '') + // v323
     '<div class="rg-post-tx"><p class="rg-small">' + (p.pinned ? luxRealmIc('pin', 'rg-ic rg-ic-s') + luxRealmEsc(t('rg.pinned')) + ' · ' : '') +
@@ -20058,7 +20148,8 @@ function luxRealmPost(p){
     '</article>';
 }
 function luxRealmCharCard(c){
-  return '<article class="rg-frame' + (c.status === 'bozza' ? ' rg-is-draft' : '') + '" id="c-' + c.id + '">' +
+  return '<article class="rg-frame' + (c.status === 'bozza' ? ' rg-is-draft' : '') +
+    (luxRealmVeiled(c) ? ' rg-veiled' : '') + '" id="c-' + c.id + '">' + (luxRealmVeiled(c) ? luxRealmVeilHtml() : '') + luxRealmM18Btn('pers', c) +
     '<button type="button" class="rg-frame-pic" data-rg="showchar" data-id="' + c.id + '" aria-label="' + luxRealmEsc(c.name) + '">' +
     (c.image ? '<img src="' + luxRealmEsc(luxRealmFile(c.image)) + '" alt="" loading="lazy" decoding="async">' : '<span class="rg-init">' + luxRealmEsc(String(c.name || '?').charAt(0)) + '</span>') + luxRealmDraft(c) + '</button>' +
     '<h3>' + luxRealmEsc(c.name) + '</h3>' + (c.epithet ? '<p class="rg-small">' + luxRealmEsc(c.epithet) + '</p>' : '') + luxRealmSocBar('pers', c, true) + // v323
@@ -20098,6 +20189,12 @@ function luxRealmCtlHtml(d){
         (d.pause_note ? '<p class="rg-small">' + luxRealmEsc(t('rg.pausedWhy').replace('{note}', d.pause_note)) + '</p>' : '') +
         '<button type="button" class="rg-btn rg-btn-main" data-rg="unpause">' + luxRealmEsc(t('rg.ctl.unpause')) + '</button>'
       : '<p class="rg-state-on">' + luxRealmEsc(t('rg.ctl.open')) + '</p><button type="button" class="rg-btn rg-btn-warn" data-rg="pause">' + luxRealmIc('lock') + luxRealmEsc(t('rg.ctl.pause')) + '</button>') +
+    '</div><div><h3>' + luxRealmEsc(t('rg.ctl.m18')) + '</h3>' +
+    '<p class="' + (d.mature_open ? 'rg-state-on' : 'rg-state-off') + '">' +
+      (d.mature_open ? '' : luxRealmIc('lock', 'rg-ic rg-ic-s')) +
+      luxRealmEsc(t(d.mature_open ? 'rg.ctl.m18on' : 'rg.ctl.m18off')) + '</p>' +
+    '<button type="button" class="rg-btn ' + (d.mature_open ? 'rg-btn-warn' : 'rg-btn-main') + '" data-rg="m18" data-on="' + (d.mature_open ? '1' : '0') + '">' +
+      luxRealmEsc(t(d.mature_open ? 'rg.ctl.m18close' : 'rg.ctl.m18open')) + '</button>' +
     '</div><div><h3>' + luxRealmEsc(t('rg.ctl.keepers')) + '</h3>' +
     (ks.length ? '<ul class="rg-keep">' + ks.map(function(k){
         return '<li><a href="profile.html?user=' + k.id + '">' + luxRealmEsc(luxRealmWho(k)) + '</a>' + (k.username ? ' <span class="rg-small">@' + luxRealmEsc(k.username) + '</span>' : '') +
@@ -20479,20 +20576,35 @@ function luxRealmClick(ev){
   else if(a === 'editpost') luxRealmEditPost(id);
   else if(a === 'addchar') luxRealmEditChar(null);
   else if(a === 'editchar') luxRealmEditChar(id);
-  else if(a === 'showchar') luxRealmShowChar(id);
+  else if(a === 'showchar'){
+    var cx = luxRealmFind((LUX_REALM.d && LUX_REALM.d.chars) || [], id);
+    if(luxRealmVeiled(cx)) luxRealmUnlockAsk(); else luxRealmShowChar(id);
+  }
   else if(a === 'editrealm') luxRealmEditRealm();
   else if(a === 'tndel') luxRealmTerraDelete(b); // v330: togliere una terra vuota
   else if(a === 'dlgclose') luxRealmDialogClose();
   else if(a === 'closereader') luxRealmCloseReader(false);
   else if(a === 'delitem') luxRealmDelete(b.getAttribute('data-kind'));
+  else if(a === 'm18'){
+    var want18 = b.getAttribute('data-on') !== '1';
+    b.disabled = true;
+    luxRealmCall('realm_mature_open', { p_key: LUX_REALM.key, p_open: want18 }).then(function(){
+      luxDomiLoad(true).catch(function(){}); luxTerreLoad(true).catch(function(){}); // la mappa si aggiorna da sola
+      luxRealmLoad(true);
+    }, function(e){ b.disabled = false; luxToast(luxRealmErr(e.code)); });
+  }
+  else if(a === 'm18item'){
+    var w18 = b.getAttribute('data-on') !== '1';
+    b.disabled = true;
+    luxRealmCall('realm_item_mature', { p_kind: b.getAttribute('data-kind'), p_id: id, p_mature: w18 }).then(function(){
+      luxRealmLoad(true);
+    }, function(e){ b.disabled = false; luxToast(luxRealmErr(e.code)); });
+  }
   else if(a === 'pause') luxRealmPauseDlg();
   else if(a === 'unpause') luxRealmCall('realm_pause', { p_key: LUX_REALM.key, p_pause: false, p_note: '' }).then(function(){ luxToast(t('rg.ctl.openDone')); luxRealmLoad(true); }, function(e){ luxToast(luxRealmErr(e.code)); });
   else if(a === 'rmkeeper') luxRealmCall('realm_keeper_remove', { p_key: LUX_REALM.key, p_user: id }).then(function(){
     luxToast(t('rg.ctl.removed').replace('{name}', b.getAttribute('data-name') || '')); luxRealmLoad(true); }, function(e){ luxToast(luxRealmErr(e.code)); });
-  else if(a === 'unlock'){
-    var sw = document.getElementById('matureSwitch');
-    if(sw){ sw.checked = true; sw.dispatchEvent(new Event('change', { bubbles: true })); } else if(typeof openMatureModal === 'function') openMatureModal();
-  }
+  else if(a === 'unlock') luxRealmUnlockAsk();
   else if(a === 'clearimg'){
     var E = LUX_REALM.edit, s = b.getAttribute('data-slot');
     if(E && E.img[s]){ E.img[s] = { path: null, file: null, url: '' }; var pv = document.getElementById('rgPrev-' + s); if(pv) pv.innerHTML = luxRealmIc('plus'); b.hidden = true; }
@@ -23376,6 +23488,7 @@ function luxMapNobleDraw(bwrap){
         luxMapEl('image', { href: kurl, x: -5.2, y: -5.2, width: 10.4, height: 10.4,
           preserveAspectRatio: 'xMidYMid slice', 'clip-path': 'url(#lmAvClipS)' }, md);
       }
+      if(x.mature_open) luxMapM18Gate(bwrap, x.key, p[0], p[1]); // v338: il portone proibito
       var who = luxTerraHolder(x);
       a.setAttribute('aria-label', luxTerraName(x) + (who ? ' — ' + t('tn.keptBy').replace('{names}', who) : ''));
     } else {
@@ -54017,7 +54130,9 @@ function luxFbRealmPhotos(d, keeper){
   if(!ph.length) return h + '<div class="rg-empty"><svg class="rg-empty-art" viewBox="0 0 240 120" aria-hidden="true"><rect x="62" y="18" width="116" height="84" rx="6"/>' +
     '<circle cx="96" cy="48" r="10"/><path d="M70 96l38-32 24 20 16-12 24 24"/><path d="M14 104h212"/></svg><p>' + luxRealmEsc(t(keeper ? 'rg.emptyK.foto' : 'rg.empty.foto')) + '</p></div>';
   return h + '<div class="rg-album">' + ph.map(function(x, i){
-    return '<figure class="rg-ph" id="ph-' + x.id + '"><button type="button" class="rg-ph-pic" data-rg="phview" data-id="' + x.id + '" aria-label="' +
+    return '<figure class="rg-ph' + (luxRealmVeiled(x) ? ' rg-veiled' : '') + '" id="ph-' + x.id + '">' +
+      (luxRealmVeiled(x) ? luxRealmVeilHtml() : '') + (keeper ? luxRealmM18Btn('foto', x) : '') +
+      '<button type="button" class="rg-ph-pic" data-rg="phview" data-id="' + x.id + '" aria-label="' +
       luxRealmEsc(x.caption || t('fb.view.count').replace('{i}', i + 1).replace('{n}', ph.length)) + '"><img src="' + luxRealmEsc(luxRealmFile(x.image)) + '" alt="" loading="lazy" decoding="async"></button>' +
       (x.caption ? '<figcaption>' + luxRealmEsc(x.caption) + '</figcaption>' : '') +
       (keeper ? '<div class="rg-ph-acts">' +

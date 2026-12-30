@@ -11299,3 +11299,21 @@ body.theme-light .rg-st-tile small{color:#1f6e4a;}
 .lm-banner:hover .lm-keep-bk,.lm-banner:focus-visible .lm-keep-bk{stroke:#d6a943}
 .lm-tn-keep-c{fill:#1a1109;stroke-width:1.1}
 .lm-tn-paused .lm-tn-keep,.lm-banner-off .lm-seal-keep{opacity:.45}
+
+/* ===== v338: la sezione 18+ di un regno o di una terra ===== */
+.lm-fog-m18{opacity:.92}
+.lm-mature .lm-fog-m18{opacity:.15}
+.lm-m-m18{z-index:3}
+.lm-m18{cursor:pointer}
+.lm-m18 .lm-mhit{fill:transparent;stroke:none}
+.lm-m18:hover .lm-mhit,.lm-m18:focus-visible .lm-mhit{fill:rgba(122,26,43,.22);stroke:#d6a943;stroke-width:1.2}
+.rg-veiled{position:relative;overflow:hidden}
+.rg-veiled>:not(.rg-veil):not(.rg-m18){filter:blur(13px) saturate(.5) brightness(.78);pointer-events:none;user-select:none}
+.rg-veil{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:9px;padding:14px;text-align:center;background:rgba(18,11,12,.62);
+  backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
+.rg-veil p{margin:0;font-size:13.5px;line-height:1.45;color:#f0e2c2;max-width:22ch}
+.rg-veil .rg-ic-l{width:26px;height:26px;color:#d6a943}
+.rg-m18{position:absolute;top:8px;left:8px;z-index:5;font-weight:800;font-size:11px;letter-spacing:.04em;
+  min-width:34px;padding:3px 6px}
+.rg-m18-on{background:#7a1a2b;border-color:#d6a943;color:#f7e7bd}
