@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Una sala di lettura: due poltrone, scaffali di libri e un apparecchio radio del 1915">
+<!-- v364: la sala della Radio. Disegnata a mano: nessuna immagine da scaricare,
+     poche decine di KB, e si ingrandisce senza sgranare. -->
+<defs>
+  <linearGradient id="muro" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1b0f0c"/>
+    <stop offset=".55" stop-color="#2a1711"/>
+    <stop offset="1" stop-color="#140b09"/>
+  </linearGradient>
+  <radialGradient id="aloneLampada" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#ffcf86" stop-opacity=".55"/>
+    <stop offset=".45" stop-color="#ff9f4a" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="aloneQuadrante" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#ffd79a" stop-opacity=".95"/>
+    <stop offset=".5" stop-color="#ffab52" stop-opacity=".35"/>
+    <stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="legno" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6b3f22"/>
+    <stop offset=".5" stop-color="#4a2915"/>
+    <stop offset="1" stop-color="#32190d"/>
+  </linearGradient>
+  <linearGradient id="ottone" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f0c069"/>
+    <stop offset=".45" stop-color="#c08a33"/>
+    <stop offset="1" stop-color="#8a5c1d"/>
+  </linearGradient>
+  <linearGradient id="tromba" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8a5c1d"/>
+    <stop offset=".35" stop-color="#e3b263"/>
+    <stop offset=".7" stop-color="#a97529"/>
+    <stop offset="1" stop-color="#6d4615"/>
+  </linearGradient>
+  <linearGradient id="sfuma" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0d0707" stop-opacity="0"/>
+    <stop offset=".72" stop-color="#0d0707" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#0d0707"/>
+  </linearGradient>
+</defs>
+
+<rect width="1200" height="420" fill="url(#muro)"/>
+
+<!-- scaffali di libri sul fondo, appena accennati -->
+<g opacity=".4">
+  <rect x="60" y="40" width="330" height="250" rx="4" fill="#120a07"/>
+  <rect x="810" y="40" width="330" height="250" rx="4" fill="#120a07"/>
+  <g fill="#7a4526">
+    <rect x="74" y="56" width="13" height="66" rx="2"/><rect x="92" y="62" width="10" height="60" rx="2" fill="#8f5a2c"/>
+    <rect x="107" y="52" width="16" height="70" rx="2" fill="#5e3119"/><rect x="128" y="60" width="11" height="62" rx="2"/>
+    <rect x="144" y="56" width="14" height="66" rx="2" fill="#9a6433"/><rect x="163" y="64" width="9" height="58" rx="2"/>
+    <rect x="178" y="54" width="15" height="68" rx="2" fill="#6b3a1e"/><rect x="198" y="60" width="12" height="62" rx="2"/>
+    <rect x="74" y="146" width="12" height="64" rx="2" fill="#8f5a2c"/><rect x="91" y="140" width="15" height="70" rx="2"/>
+    <rect x="111" y="150" width="10" height="60" rx="2" fill="#5e3119"/><rect x="126" y="144" width="14" height="66" rx="2" fill="#9a6433"/>
+    <rect x="145" y="152" width="11" height="58" rx="2"/><rect x="161" y="142" width="16" height="68" rx="2" fill="#6b3a1e"/>
+    <rect x="182" y="150" width="12" height="60" rx="2"/><rect x="199" y="146" width="13" height="64" rx="2" fill="#8f5a2c"/>
+    <rect x="248" y="58" width="14" height="64" rx="2"/><rect x="267" y="52" width="11" height="70" rx="2" fill="#5e3119"/>
+    <rect x="283" y="62" width="15" height="60" rx="2" fill="#9a6433"/><rect x="303" y="56" width="10" height="66" rx="2"/>
+    <rect x="318" y="60" width="14" height="62" rx="2" fill="#6b3a1e"/><rect x="337" y="54" width="12" height="68" rx="2"/>
+    <rect x="248" y="148" width="12" height="62" rx="2" fill="#9a6433"/><rect x="265" y="142" width="15" height="68" rx="2"/>
+    <rect x="285" y="152" width="10" height="58" rx="2" fill="#6b3a1e"/><rect x="300" y="146" width="14" height="64" rx="2" fill="#5e3119"/>
+    <rect x="319" y="150" width="12" height="60" rx="2"/><rect x="336" y="144" width="13" height="66" rx="2" fill="#8f5a2c"/>
+    <rect x="828" y="56" width="13" height="66" rx="2"/><rect x="846" y="62" width="10" height="60" rx="2" fill="#8f5a2c"/>
+    <rect x="861" y="52" width="16" height="70" rx="2" fill="#5e3119"/><rect x="882" y="60" width="11" height="62" rx="2"/>
+    <rect x="898" y="56" width="14" height="66" rx="2" fill="#9a6433"/><rect x="917" y="64" width="9" height="58" rx="2"/>
+    <rect x="932" y="54" width="15" height="68" rx="2" fill="#6b3a1e"/><rect x="952" y="60" width="12" height="62" rx="2"/>
+    <rect x="828" y="146" width="12" height="64" rx="2" fill="#8f5a2c"/><rect x="845" y="140" width="15" height="70" rx="2"/>
+    <rect x="865" y="150" width="10" height="60" rx="2" fill="#5e3119"/><rect x="880" y="144" width="14" height="66" rx="2" fill="#9a6433"/>
+    <rect x="899" y="152" width="11" height="58" rx="2"/><rect x="915" y="142" width="16" height="68" rx="2" fill="#6b3a1e"/>
+    <rect x="936" y="150" width="12" height="60" rx="2"/><rect x="953" y="146" width="13" height="64" rx="2" fill="#8f5a2c"/>
+    <rect x="1002" y="58" width="14" height="64" rx="2"/><rect x="1021" y="52" width="11" height="70" rx="2" fill="#5e3119"/>
+    <rect x="1037" y="62" width="15" height="60" rx="2" fill="#9a6433"/><rect x="1057" y="56" width="10" height="66" rx="2"/>
+    <rect x="1072" y="60" width="14" height="62" rx="2" fill="#6b3a1e"/><rect x="1091" y="54" width="12" height="68" rx="2"/>
+    <rect x="1002" y="148" width="12" height="62" rx="2" fill="#9a6433"/><rect x="1019" y="142" width="15" height="68" rx="2"/>
+    <rect x="1039" y="152" width="10" height="58" rx="2" fill="#6b3a1e"/><rect x="1054" y="146" width="14" height="64" rx="2" fill="#5e3119"/>
+    <rect x="1073" y="150" width="12" height="60" rx="2"/><rect x="1090" y="144" width="13" height="66" rx="2" fill="#8f5a2c"/>
+  </g>
+  <g fill="#2a160d">
+    <rect x="60" y="126" width="330" height="10"/><rect x="60" y="214" width="330" height="10"/>
+    <rect x="810" y="126" width="330" height="10"/><rect x="810" y="214" width="330" height="10"/>
+  </g>
+</g>
+
+<!-- la luce della lampada da terra, a sinistra -->
+<ellipse cx="300" cy="250" rx="300" ry="190" fill="url(#aloneLampada)"/>
+<g opacity=".85">
+  <rect x="292" y="196" width="7" height="150" fill="#3a2414"/>
+  <path d="M258 196h78l-14-46h-50z" fill="#c28a3e" opacity=".85"/>
+  <ellipse cx="295" cy="348" rx="40" ry="9" fill="#2a1a0f"/>
+</g>
+
+<!-- poltrona di sinistra, di tre quarti -->
+<g opacity=".97">
+  <!-- schienale con le orecchie -->
+  <path d="M362 420V300c0-42 22-66 60-70 38-4 62 18 64 60l4 130z" fill="#2a120a"/>
+  <path d="M362 318c-4-28 2-44 14-50 10-5 16 2 14 14-3 16-5 28-4 40z" fill="#351709"/>
+  <path d="M486 322c6-26 2-42-10-48-10-5-17 2-15 14 3 16 6 26 5 38z" fill="#351709"/>
+  <!-- seduta e braccioli -->
+  <path d="M344 420v-56c0-16 10-26 26-26h118c16 0 26 10 26 26v56z" fill="#331609"/>
+  <ellipse cx="424" cy="352" rx="62" ry="15" fill="#3d1c0c"/>
+  <path d="M344 376c-12 2-18 12-18 26v18h20z" fill="#2a120a"/>
+  <path d="M514 376c12 2 18 12 18 26v18h-20z" fill="#2a120a"/>
+</g>
+<path d="M366 318c3-34 20-52 52-56" fill="none" stroke="#9a5c2e" stroke-width="2.5" opacity=".5"/>
+
+<!-- poltrona di destra -->
+<g opacity=".97" transform="translate(1200 0) scale(-1 1)">
+  <path d="M362 420V300c0-42 22-66 60-70 38-4 62 18 64 60l4 130z" fill="#2a120a"/>
+  <path d="M362 318c-4-28 2-44 14-50 10-5 16 2 14 14-3 16-5 28-4 40z" fill="#351709"/>
+  <path d="M486 322c6-26 2-42-10-48-10-5-17 2-15 14 3 16 6 26 5 38z" fill="#351709"/>
+  <path d="M344 420v-56c0-16 10-26 26-26h118c16 0 26 10 26 26v56z" fill="#331609"/>
+  <ellipse cx="424" cy="352" rx="62" ry="15" fill="#3d1c0c"/>
+  <path d="M344 376c-12 2-18 12-18 26v18h20z" fill="#2a120a"/>
+  <path d="M514 376c12 2 18 12 18 26v18h-20z" fill="#2a120a"/>
+  <path d="M366 318c3-34 20-52 52-56" fill="none" stroke="#9a5c2e" stroke-width="2.5" opacity=".5"/>
+</g>
+
+<!-- il tavolino -->
+<g>
+  <ellipse cx="600" cy="366" rx="118" ry="22" fill="#3a2013"/>
+  <ellipse cx="600" cy="360" rx="118" ry="22" fill="url(#legno)"/>
+  <path d="M588 380h24v40h-24z" fill="#2c1710"/>
+  <ellipse cx="600" cy="418" rx="54" ry="10" fill="#1d0f0a"/>
+</g>
+
+<!-- l'apparecchio del 1915: cassa di legno, due manopole d'ottone, tromba -->
+<g>
+  <!-- la tromba: collo curvo che sale e campana svasata -->
+  <path d="M612 230c-14-28-12-56 8-78 12-13 28-22 46-27l10 18c-16 5-29 13-37 24-13 17-13 38-3 59z" fill="url(#tromba)"/>
+  <path d="M668 141c13-20 36-30 56-24 14 4 20 17 15 31-6 18-26 31-48 31-16 0-28-7-30-18-1-8 2-15 7-20z" fill="url(#ottone)"/>
+  <ellipse cx="690" cy="153" rx="27" ry="24" transform="rotate(-24 690 153)" fill="#150c06" opacity=".6"/>
+  <ellipse cx="690" cy="153" rx="27" ry="24" transform="rotate(-24 690 153)" fill="none" stroke="#f0c069" stroke-width="2.5" opacity=".75"/>
+  <path d="M612 230c-9-5-13-13-11-21l15-5z" fill="#8a5c1d"/>
+  <!-- la cassa -->
+  <rect x="520" y="228" width="160" height="108" rx="9" fill="url(#legno)"/>
+  <rect x="528" y="236" width="144" height="92" rx="6" fill="none" stroke="#8a5423" stroke-width="2" opacity=".7"/>
+  <!-- la griglia dell'altoparlante -->
+  <g opacity=".75">
+    <rect x="543" y="250" width="54" height="64" rx="4" fill="#20120a"/>
+    <g stroke="#6d4116" stroke-width="2" opacity=".8">
+      <path d="M549 256h42M549 266h42M549 276h42M549 286h42M549 296h42M549 306h42"/>
+    </g>
+  </g>
+  <!-- il quadrante illuminato -->
+  <circle cx="634" cy="268" r="26" fill="#2a1a0c"/>
+  <circle cx="634" cy="268" r="21" fill="#f3c173" opacity=".9"/>
+  <circle cx="634" cy="268" r="21" fill="url(#aloneQuadrante)"/>
+  <g stroke="#5a3410" stroke-width="2" opacity=".8">
+    <path d="M634 250v6M634 280v6M616 268h6M646 268h6M622 256l4 4M646 280l-4-4"/>
+  </g>
+  <path d="M634 268l12-9" stroke="#3a1f0a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- le manopole -->
+  <circle cx="614" cy="314" r="10" fill="url(#ottone)"/><circle cx="614" cy="314" r="4" fill="#4a2c0c"/>
+  <circle cx="654" cy="314" r="10" fill="url(#ottone)"/><circle cx="654" cy="314" r="4" fill="#4a2c0c"/>
+  <!-- il riflesso caldo sul legno -->
+  <path d="M520 232h160v10H520z" fill="#a9712f" opacity=".35"/>
+</g>
+
+<!-- l'alone del quadrante sulla stanza -->
+<ellipse cx="634" cy="272" rx="180" ry="120" fill="url(#aloneQuadrante)" opacity=".28"/>
+
+<!-- pulviscolo nella luce -->
+<g fill="#ffd9a1" opacity=".5">
+  <circle cx="372" cy="150" r="2"/><circle cx="455" cy="104" r="1.6"/><circle cx="520" cy="178" r="1.4"/>
+  <circle cx="712" cy="126" r="1.8"/><circle cx="760" cy="196" r="1.5"/><circle cx="286" cy="214" r="1.6"/>
+  <circle cx="835" cy="150" r="1.4"/><circle cx="398" cy="252" r="1.3"/>
+</g>
+
+<!-- il basso sfuma nel fondo della pagina -->
+<rect y="250" width="1200" height="170" fill="url(#sfuma)"/>
+</svg>
