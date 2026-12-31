@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Prova — sfondo di vetro e luccichio</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css?v=358">
+<style>
+/* ============ PAGINA DI PROVA — non è il sito, si cancella dopo la scelta ============
+   Serve a guardare sulle facce vere due effetti sullo sfondo dell'eroe:
+   il vetro smerigliato e il luccichio che passa sui personaggi.
+   I due strati sono figli di .hero come lo sono i titoli, quindi il CSS del
+   sito (.hero > *:not(.hero-bg)) li raggiunge: per questo ogni regola qui
+   sotto parte da «.hero >», se no il sito li rimetterebbe in colonna. */
+
+body{ margin:0; padding-bottom:138px; }
+
+/* ---- 1. VETRO ---- */
+.hero > .lx-vetro{
+  position:absolute; inset:0; z-index:1; pointer-events:none;
+  opacity:0; transition:opacity .35s ease;
+}
+.hero.v-vetro > .lx-vetro,
+.hero.v-due > .lx-vetro{
+  opacity:1;
+  -webkit-backdrop-filter: blur(var(--vetro,14px)) saturate(1.15);
+  backdrop-filter: blur(var(--vetro,14px)) saturate(1.15);
+  background:linear-gradient(160deg, rgba(255,255,255,.07) 0%, rgba(255,255,255,.02) 42%, rgba(0,0,0,.10) 100%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.16), inset 0 -1px 0 rgba(255,255,255,.07);
+}
+
+/* ---- 2. LUCCICHIO ---- */
+.hero > .lx-luce{
+  position:absolute; inset:0; z-index:1; overflow:hidden; pointer-events:none;
+  opacity:0; transition:opacity .35s ease;
+}
+.hero.v-luce > .lx-luce,
+.hero.v-due > .lx-luce{ opacity:1; }
+
+/* la lama di luce che attraversa lentamente le facce */
+.hero > .lx-luce::before{
+  content:''; position:absolute; top:-60%; bottom:-60%; width:38%; left:-45%;
+  background:linear-gradient(100deg, transparent 0%, rgba(255,240,205,0) 18%, rgba(255,240,205,.30) 48%, rgba(255,240,205,0) 82%, transparent 100%);
+  transform:rotate(8deg);
+  mix-blend-mode:screen;
+  animation:lx-lama 7s linear infinite;
+}
+@keyframes lx-lama{
+  0%   { left:-45%; }
+  70%  { left:118%; }
+  100% { left:118%; }   /* la pausa finale: passa ogni tanto, non lampeggia di continuo */
+}
+
+/* le scintille: poche, lente, sfalsate */
+.hero > .lx-luce .lx-scintilla{
+  position:absolute; width:3px; height:3px; border-radius:50%;
+  background:rgba(255,246,222,.95);
+  box-shadow:0 0 6px 2px rgba(255,236,190,.55);
+  opacity:0; animation:lx-brilla 5.5s ease-in-out infinite;
+}
+@keyframes lx-brilla{
+  0%,100%{ opacity:0; transform:scale(.4); }
+  8%     { opacity:.95; transform:scale(1); }
+  16%    { opacity:0; transform:scale(.4); }
+}
+
+/* chi tiene acceso «riduci il movimento» non vede né lama né scintille */
+@media (prefers-reduced-motion: reduce){
+  .hero > .lx-luce::before, .hero > .lx-luce .lx-scintilla{ animation:none; }
+  .hero > .lx-luce .lx-scintilla{ opacity:.45; }
+}
+
+/* ---- barra dei comandi, solo in questa prova ---- */
+.prova{
+  position:fixed; left:0; right:0; bottom:0; z-index:99;
+  padding:12px calc(14px + env(safe-area-inset-left)) calc(12px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-right));
+  background:rgba(14,9,10,.93);
+  -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
+  border-top:1px solid rgba(255,255,255,.12);
+  font-family:system-ui,-apple-system,sans-serif;
+}
+.prova-righe{ display:flex; gap:8px; flex-wrap:wrap; justify-content:center; }
+.prova button{
+  flex:1 1 auto; min-width:134px;
+  padding:11px 10px; border-radius:11px; cursor:pointer;
+  border:1px solid rgba(255,255,255,.18);
+  background:transparent; color:#efe6d8; font-size:15px; font-family:inherit;
+}
+.prova button[aria-pressed="true"]{ background:#7d2437; border-color:#a8405a; color:#fff; font-weight:600; }
+.prova-sotto{ display:flex; align-items:center; gap:10px; justify-content:center; margin-top:10px; color:#c9b9a6; font-size:13px; }
+.prova-sotto input{ width:min(250px,48vw); accent-color:#a8405a; }
+</style>
+</head>
+<body>
+
+<section class="hero v-due" id="hero" style="--vetro:14px">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="lx-vetro" aria-hidden="true"></div>
+  <div class="lx-luce" id="luce" aria-hidden="true"></div>
+  <h1>LA GRANDE BIBLIOTECA DI LUX COMICS</h1>
+  <div class="tagline">Una società letteraria internazionale per chi legge, chi colleziona e chi ama la cultura geek.</div>
+  <p class="lede">Scopri fumetti originali, manga, graphic novel, storie illustrate e artbook esclusivi. Un luogo dove immaginazione, creatività e culture si incontrano.</p>
+  <p class="hero-motto" lang="en">READ · DISCOVER · COLLECT · BELONG</p>
+  <div class="hero-cta">
+    <a href="schedario.html#library" class="btn btn-primary">Esplora la biblioteca</a>
+    <a href="dossier.html#characters" class="btn btn-ghost">Incontra i personaggi</a>
+  </div>
+</section>
+
+<nav class="prova" aria-label="Prova degli effetti">
+  <div class="prova-righe">
+    <button type="button" data-v="">Com'è adesso</button>
+    <button type="button" data-v="v-vetro">Solo vetro</button>
+    <button type="button" data-v="v-luce">Solo luccichio</button>
+    <button type="button" data-v="v-due" aria-pressed="true">Vetro + luccichio</button>
+  </div>
+  <div class="prova-sotto">
+    <label for="sl">Quanto vetro</label>
+    <input id="sl" type="range" min="0" max="26" value="14" step="1">
+    <span id="val">14px</span>
+  </div>
+</nav>
+
+<script>
+(function(){
+  var BASE = 'https://ukafvwyxdjsfzzoewujq.supabase.co/storage/v1/object/public/comic-pages/';
+  var RITRATTI = [
+    'characters/lucifer.jpeg',
+    'characters/lilith.png',
+    'characters/lucio.png',
+    'characters/lucifero.png',
+    'characters/nox-1791644434449.jpg',
+    'characters/syrvrl-1791644452994.jpg'
+  ];
+  var box = document.getElementById('heroBg');
+  RITRATTI.forEach(function(p){
+    var s = document.createElement('div');
+    s.className = 'char-slice';
+    var img = document.createElement('img');
+    img.alt = ''; img.decoding = 'async';
+    img.addEventListener('load', function(){ img.style.opacity = 1; });
+    img.src = BASE + p;
+    s.appendChild(img);
+    box.appendChild(s);
+  });
+
+  var luce = document.getElementById('luce');
+  [[14,28],[31,61],[47,22],[62,54],[78,35],[88,68],[22,74],[55,16]].forEach(function(p, i){
+    var d = document.createElement('span');
+    d.className = 'lx-scintilla';
+    d.style.left = p[0] + '%';
+    d.style.top = p[1] + '%';
+    d.style.animationDelay = (i * 0.78).toFixed(2) + 's';
+    luce.appendChild(d);
+  });
+
+  var hero = document.getElementById('hero');
+  var bottoni = document.querySelectorAll('.prova button');
+  Array.prototype.forEach.call(bottoni, function(b){
+    b.addEventListener('click', function(){
+      Array.prototype.forEach.call(bottoni, function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      hero.className = 'hero' + (b.dataset.v ? ' ' + b.dataset.v : '');
+    });
+  });
+
+  var sl = document.getElementById('sl'), val = document.getElementById('val');
+  sl.addEventListener('input', function(){
+    hero.style.setProperty('--vetro', sl.value + 'px');
+    val.textContent = sl.value + 'px';
+  });
+})();
+</script>
+</body>
+</html>
