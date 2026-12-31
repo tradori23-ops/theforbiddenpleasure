@@ -52407,24 +52407,35 @@ function luxNavMarkTab(file){
 // quello che va rifatto partire per la pagina appena entrata, e solo quello:
 // niente timer, niente ascoltatori globali, che restano quelli di partenza
 function luxNavPageInit(file){
-  /* v344: il sito ha già una famiglia di funzioni che si spengono da sole fuori
-     dalla loro pagina (renderLuxtifyHome è "no-op sulle pagine diverse da
-     luxtify.html", e così le altre). Le richiamo tutte: ognuna lavora solo se
-     trova il suo pezzo di pagina, quindi non serve un elenco per pagina da
-     tenere aggiornato a mano — e quando converto una pagina nuova funziona già. */
-  var jobs = ['applyI18n', 'luxFxInit', 'refreshAuthUI', 'renderGenreChecks', 'renderCatalog', 'renderDossiers',
-              'fetchCharacterImages', 'renderPublicProfilePage', 'renderLuxtifyHome',
-              'initLuxtifyAdult', 'renderStatusPage', 'renderFaqPage', 'renderNovitaArchive',
-              'renderGuidePage', 'luxBlogPageInit', 'luxTerreInit', 'luxStatsRender',
-              'renderMyComics', 'renderCommunityModeration', 'initChatPage'];
-  jobs.forEach(function(name){
-    try { if(typeof window[name] === 'function') window[name](); }
-    catch(e){ console.warn('[nav ' + name + ']', e); }
-  });
-  // il catalogo fresco serve allo Schedario; le altre pagine lo ignorano
-  if(file === 'schedario.html'){ try { fetchCatalogFromSupabase(); } catch(e){} }
+  /* v347: ATTENZIONE, chiamarle SEMPRE per nome diretto. Il file compresso
+     racchiude tutto dentro una capsula e rinomina ogni funzione: dal nome
+     scritto a mano (window['renderCatalog']) non si trova piu' niente, e da
+     v344 a v346 non ne partiva nessuna — le pagine arrivavano con l'HTML
+     fisso e il contenuto vuoto. Per nome diretto il compressore rinomina
+     anche la chiamata, e tutto torna a tornare.
+     Ognuna si spegne da sola fuori dalla sua pagina, quindi le chiamo tutte. */
+  var go = function(label, fn){ try { fn(); } catch(e){ console.warn('[nav ' + label + ']', e); } };
+  go('i18n', function(){ applyI18n(); });
+  go('fx', function(){ luxFxInit(); });
+  go('auth', function(){ refreshAuthUI(); });
+  go('schedario', function(){ renderGenreChecks(); renderCatalog(); });
+  go('dossier', function(){ renderDossiers(); fetchCharacterImages(); });
+  go('profilo', function(){ renderPublicProfilePage(); });
+  go('luxtify', function(){ renderLuxtifyHome(); initLuxtifyAdult(); });
+  go('stato', function(){ renderStatusPage(); });
+  go('faq', function(){ renderFaqPage(); });
+  go('novita', function(){ renderNovitaArchive(); });
+  go('guida', function(){ renderGuidePage(); });
+  go('blog', function(){ luxBlogPageInit(); });
+  go('terre', function(){ luxTerreInit(); });
+  go('statistiche', function(){ luxStatsRender(); });
+  go('fumetti', function(){ renderMyComics(); });
+  go('community', function(){ renderCommunityModeration(); });
+  go('chat', function(){ initChatPage(); });
+  if(file === 'schedario.html') go('catalogo', function(){ fetchCatalogFromSupabase(); });
   try { document.dispatchEvent(new CustomEvent('lux:page', { detail: { file: file } })); } catch(e){}
 }
+
 
 
 function __appInit(){
