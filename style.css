@@ -11325,3 +11325,8 @@ body.theme-light .rg-st-tile small{color:#1f6e4a;}
   background:#7a1a2b;color:#f7e7bd;font-family:inherit;font-size:9.5px;font-weight:800;
   letter-spacing:.1em;line-height:1.5;vertical-align:1px;white-space:nowrap}
 .chat-header-name .lux-mx-bot{font-size:10px}
+
+/* v344 — navigazione senza ricaricare: il chrome che la pagina entrata non vuole
+   (Luxtify non ha intestazione né piè di pagina) si nasconde invece di sparire,
+   così non va riscaricato né ricollegato quando si torna su una pagina che lo ha. */
+.lux-nav-hide{display:none !important}

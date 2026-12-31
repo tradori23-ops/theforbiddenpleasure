@@ -148,7 +148,7 @@
   // hai visto live sul sito prima di caricare — questo file parte da una
   // copia salvata in sessione e potrebbe non riflettere bump fatti nel
   // frattempo direttamente su GitHub.
-  var V = "343";
+  var V = "344";
 
   // style.css iniettato qui (non più con un <link> scritto a mano in ogni
   // pagina) così la sua versione segue sempre la stessa V di app.js,
@@ -357,7 +357,18 @@
   function replaceSlot(id, html) {
     var slot = document.getElementById(id);
     if (!slot) return; // (v285: una pagina senza questo pezzo, come Luxtify: va bene così; prima un errore rosso)
-    slot.outerHTML = html;
+    // v344: stesso risultato di slot.outerHTML = html (stessi nodi, stesso posto),
+    // ma ogni pezzo iniettato resta marchiato con data-chrome. Serve alla
+    // navigazione senza ricaricare: lo slot qui sparisce, e senza un segno
+    // addosso l'intestazione non si distinguerebbe dal contenuto della pagina
+    // e verrebbe portata via al primo cambio di pagina.
+    var parent = slot.parentNode;
+    var tpl = document.createElement("template");
+    tpl.innerHTML = html;
+    var nodes = Array.prototype.slice.call(tpl.content.childNodes);
+    parent.insertBefore(tpl.content, slot);
+    parent.removeChild(slot);
+    nodes.forEach(function (n) { if (n.nodeType === 1) n.setAttribute("data-chrome", id); });
   }
   // Etichetta visibile con la versione caricata — angolo in basso a
   // sinistra, piccola e discreta — così sappiamo sempre con certezza se

@@ -52209,7 +52209,12 @@ function ensureSectionHeadingStyle(){
    Si converte una pagina alla volta: tutte le altre continuano a caricarsi
    alla vecchia maniera, e se qualcosa va storto si torna a quella per tutte
    scrivendo lux_nav_off a 1 nella memoria del browser. */
-var LUX_NAV = { pages: ['schedario.html', 'dossier.html'], busy: false, wired: false };
+var LUX_NAV = {
+  pages: ['index.html', 'schedario.html', 'dossier.html', 'luxtify.html', 'profile.html',
+          'novita.html', 'blog.html', 'terre.html', 'faq.html', 'guida.html', 'status.html',
+          'termini.html', 'privacy.html', 'accessibilita.html'],
+  busy: false, wired: false
+};
 
 function luxNavOff(){
   try { return localStorage.getItem('lux_nav_off') === '1'; } catch(e){ return false; }
@@ -52250,13 +52255,16 @@ function luxNavGo(url, push){
   LUX_NAV.busy = true;
   var app = document.getElementById('app');
   if(app) app.setAttribute('aria-busy', 'true');
-  fetch(url, { credentials: 'same-origin' })
+  return fetch(url, { credentials: 'same-origin' })
     .then(function(r){ if(!r.ok) throw new Error('pagina ' + r.status); return r.text(); })
     .then(function(html){
       var doc = new DOMParser().parseFromString(html, 'text/html');
       var fresh = doc.getElementById('app');
       if(!fresh || !app) throw new Error('struttura inattesa');
       luxNavSwap(app, fresh);
+      luxNavChrome(doc);
+      luxNavBody(doc);
+      luxNavScripts(doc);
       var ttl = doc.querySelector('title');
       if(ttl) document.title = ttl.textContent;
       if(push) history.pushState({ lux: 1 }, '', url);
@@ -52274,15 +52282,85 @@ function luxNavGo(url, push){
     });
 }
 
-// sostituisce il contenuto della pagina lasciando in piedi l'intestazione condivisa
+/* v344: lo scambio del contenuto. ATTENZIONE: loader.js inietta intestazione,
+   piè di pagina e finestrelle con slot.outerHTML = html, quindi a pagina viva
+   i segnaposto #chrome-top-slot & c. NON esistono più: al loro posto ci sono i
+   nodi veri, marchiati con data-chrome. Sono quelli da lasciare in piedi —
+   cercare il segnaposto voleva dire portarsi via l'intestazione (era il difetto
+   di v343). Il contenuto nuovo entra prima del piè di pagina, al suo posto. */
 function luxNavSwap(app, fresh){
-  var keep = app.querySelector('#chrome-top-slot');
-  var after = keep ? keep.nextSibling : app.firstChild;
-  while(after){ var next = after.nextSibling; app.removeChild(after); after = next; }
-  var kids = Array.prototype.slice.call(fresh.childNodes), on = !keep;
+  try { document.querySelectorAll('script[data-nav-script]').forEach(function(sc){ sc.parentNode.removeChild(sc); }); } catch(e){}
+  var keep = [], kids = Array.prototype.slice.call(app.childNodes);
   kids.forEach(function(node){
-    if(node.id === 'chrome-top-slot'){ on = true; return; }
-    if(on) app.appendChild(document.importNode(node, true));
+    if(node.nodeType === 1 && node.hasAttribute('data-chrome')) keep.push(node);
+    else app.removeChild(node);
+  });
+  var foot = app.querySelector('[data-chrome="chrome-footer-slot"]');
+  var mod = app.querySelector('[data-chrome="chrome-modals-slot"]');
+  var anchor = foot || mod || null;
+  var added = [];
+  Array.prototype.slice.call(fresh.childNodes).forEach(function(node){
+    if(node.nodeType === 1 && /^chrome-(top|footer|modals)-slot$/.test(node.id || '')) return; // il chrome ce l'abbiamo già
+    var copy = document.importNode(node, true);
+    if(anchor) app.insertBefore(copy, anchor); else app.appendChild(copy);
+    added.push(copy);
+  });
+  /* Uno script scritto dentro la pagina non riparte da solo quando il contenuto
+     entra per via del DOM (il browser li esegue solo in lettura del documento):
+     resterebbero morti, per esempio, i due bottoni della finestrella dei brani
+     su Luxtify e il cambio lingua delle pagine legali. Li ricreo, così fanno
+     quello che farebbero a pagina caricata. Sono file nostri, dal nostro sito. */
+  added.forEach(function(root){
+    if(root.nodeType !== 1) return;
+    var list = root.tagName === 'SCRIPT' ? [root] : Array.prototype.slice.call(root.querySelectorAll('script'));
+    list.forEach(function(old){
+      if(old.src) return; // gli esterni (app.js, loader.js) sono già in piedi
+      var sc = document.createElement('script');
+      if(old.type) sc.type = old.type;
+      sc.textContent = old.textContent;
+      try { old.parentNode.replaceChild(sc, old); } catch(e){ console.warn('[nav script]', e); }
+    });
+  });
+  return keep;
+}
+
+/* Non tutte le pagine vestono lo stesso chrome: Luxtify non ha intestazione né
+   piè di pagina (ha la sua testata dentro la pagina). Invece di buttarli via e
+   doverli riscaricare e ricollegare — con il rischio di bottoni morti — li
+   nascondo e li riporto, secondo quello che la pagina appena entrata dichiara. */
+function luxNavChrome(doc){
+  ['chrome-top-slot', 'chrome-footer-slot', 'chrome-modals-slot'].forEach(function(id){
+    var wants = !!doc.getElementById(id);
+    document.querySelectorAll('[data-chrome="' + id + '"]').forEach(function(el){
+      el.classList.toggle('lux-nav-hide', !wants);
+    });
+  });
+}
+
+// anche il vestito della pagina: body class="lx-page" su Luxtify, niente altrove
+function luxNavBody(doc){
+  try {
+    var b = doc.body ? (doc.body.getAttribute('class') || '') : '';
+    if(b) document.body.setAttribute('class', b); else document.body.removeAttribute('class');
+    document.documentElement.classList.toggle('lux-map-full', !!doc.getElementById('mapSection'));
+  } catch(e){}
+}
+
+/* Alcune pagine tengono il loro script in fondo al body, FUORI da #app: Luxtify
+   collega i due bottoni della finestrella dei brani, le pagine legali il cambio
+   lingua. Scambiando solo #app non ripartirebbero e quei bottoni sarebbero
+   morti. Li rieseguo qui, a contenuto nuovo già in piedi: sono file nostri, e a
+   ogni cambio il contenuto vecchio se ne va, quindi niente doppioni. */
+function luxNavScripts(doc){
+  var app = doc.getElementById('app');
+  Array.prototype.slice.call(doc.body ? doc.body.querySelectorAll('script') : []).forEach(function(old){
+    if(old.src) return;                                   // gli esterni sono già in piedi
+    if(app && app.contains(old)) return;                  // quelli dentro #app li fa luxNavSwap
+    var sc = document.createElement('script');
+    if(old.type) sc.type = old.type;
+    sc.textContent = old.textContent;
+    sc.setAttribute('data-nav-script', '1');
+    try { document.body.appendChild(sc); } catch(e){ console.warn('[nav script]', e); }
   });
 }
 
@@ -52299,18 +52377,24 @@ function luxNavMarkTab(file){
 // quello che va rifatto partire per la pagina appena entrata, e solo quello:
 // niente timer, niente ascoltatori globali, che restano quelli di partenza
 function luxNavPageInit(file){
-  try { applyI18n(); } catch(e){ console.warn('[nav i18n]', e); }
-  try { luxFxInit(); } catch(e){}
-  if(file === 'schedario.html'){
-    try { renderGenreChecks(); } catch(e){}
-    try { renderCatalog(); } catch(e){ console.warn('[nav schedario]', e); }
-    try { fetchCatalogFromSupabase(); } catch(e){ console.warn('[nav schedario]', e); }
-  } else if(file === 'dossier.html'){
-    try { renderDossiers(); } catch(e){ console.warn('[nav dossier]', e); }
-    try { fetchCharacterImages(); } catch(e){}
-  }
+  /* v344: il sito ha già una famiglia di funzioni che si spengono da sole fuori
+     dalla loro pagina (renderLuxtifyHome è "no-op sulle pagine diverse da
+     luxtify.html", e così le altre). Le richiamo tutte: ognuna lavora solo se
+     trova il suo pezzo di pagina, quindi non serve un elenco per pagina da
+     tenere aggiornato a mano — e quando converto una pagina nuova funziona già. */
+  var jobs = ['applyI18n', 'luxFxInit', 'renderGenreChecks', 'renderCatalog', 'renderDossiers',
+              'fetchCharacterImages', 'renderPublicProfilePage', 'renderLuxtifyHome',
+              'initLuxtifyAdult', 'renderStatusPage', 'renderFaqPage', 'renderNovitaArchive',
+              'renderGuidePage', 'luxBlogPageInit', 'luxTerreInit', 'luxStatsRender'];
+  jobs.forEach(function(name){
+    try { if(typeof window[name] === 'function') window[name](); }
+    catch(e){ console.warn('[nav ' + name + ']', e); }
+  });
+  // il catalogo fresco serve allo Schedario; le altre pagine lo ignorano
+  if(file === 'schedario.html'){ try { fetchCatalogFromSupabase(); } catch(e){} }
   try { document.dispatchEvent(new CustomEvent('lux:page', { detail: { file: file } })); } catch(e){}
 }
+
 
 function __appInit(){
   try { luxFxInit(); } catch(e){} // v300: dove si tocca, le animazioni fuori dallo schermo
