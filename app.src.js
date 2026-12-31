@@ -38725,12 +38725,16 @@ function renderLuxtifyHome(){
   Promise.all([fetchAllSongsWithAlbum(), fetchPlaylists(), fetchPodcasts()]).then(function(results){
     var songs = results[0], playlists = results[1], podcasts = results[2];
     if(!Array.isArray(songs) || !songs.length) return; // la rete non ha risposto: resta quello che si vede
+    /* v354: la copia si salva PRIMA di disegnare. Nella v352 era l'ultima
+       istruzione, dopo quattro disegni: se uno solo di quelli inciampava —
+       e sul sito pubblicato succedeva — non si arrivava mai a salvare, e la
+       pagina restava lenta a ogni visita senza che si vedesse perche'. */
+    luxMusMemSave(songs, playlists, podcasts);
     luxtifySongsCache = songs;
-    renderLuxtifyAll();
-    renderLuxtifyMixes(songs);
-    renderLuxtifyTopArtists(songs);
-    renderLuxtifyStats(songs, playlists, podcasts);
-    luxMusMemSave(songs, playlists, podcasts); // per la prossima volta
+    try { renderLuxtifyAll(); } catch(e){ console.warn('[luxtify album]', e); }
+    try { renderLuxtifyMixes(songs); } catch(e){ console.warn('[luxtify mix]', e); }
+    try { renderLuxtifyTopArtists(songs); } catch(e){ console.warn('[luxtify artisti]', e); }
+    try { renderLuxtifyStats(songs, playlists, podcasts); } catch(e){ console.warn('[luxtify conti]', e); }
   });
 
   var btnHome = document.getElementById('luxtifyNavHome');
