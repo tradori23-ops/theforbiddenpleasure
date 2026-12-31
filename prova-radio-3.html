@@ -13,8 +13,9 @@
 
 html, body{ margin:0; background:#0d0707; overflow-x:hidden; }
 .rd-genres{ overflow-x:auto; -webkit-overflow-scrolling:touch; }
-.rd-overlay{ position:static; height:auto; min-height:0; }
-body{ padding-bottom:150px; }
+/* come sul sito: fissa a tutto schermo, con la barra della prova sopra */
+.rd-overlay{ position:fixed; inset:0; overflow:auto; padding-bottom:150px; }
+.prova{ z-index:999; }
 
 /* la scena: un nastro dietro la testata, che sfuma nel fondo */
 .sala .rd-head{ position:relative; }
