@@ -29418,13 +29418,30 @@ function luxMusMemLoad(){
     return { songs: d.songs, playlists: Array.isArray(d.playlists) ? d.playlists : [], podcasts: Array.isArray(d.podcasts) ? d.podcasts : [] };
   } catch(e){ return null; }
 }
+/* v355: la copia va alleggerita. I testi delle canzoni sono 76 KB dei 101 KB
+   totali e la pagina iniziale non li mostra MAI (servono solo al karaoke, che
+   li ha dal brano fresco). Senza testi la copia scende a ~25 KB: entra anche
+   quando la memoria del browser e' gia' occupata dal catalogo dei fumetti. */
+function luxMusLight(songs){
+  return songs.map(function(s){
+    var c = {};
+    for(var k in s){ if(Object.prototype.hasOwnProperty.call(s, k) && k !== 'lyrics') c[k] = s[k]; }
+    return c;
+  });
+}
 function luxMusMemSave(songs, playlists, podcasts){
+  if(!Array.isArray(songs) || !songs.length) return;
+  var payload = { t: Date.now(), songs: luxMusLight(songs), playlists: playlists || [], podcasts: podcasts || [] };
   try {
-    if(!Array.isArray(songs) || !songs.length) return;
-    var txt = JSON.stringify({ t: Date.now(), songs: songs, playlists: playlists || [], podcasts: podcasts || [] });
+    var txt = JSON.stringify(payload);
     if(txt.length > 600000) return; // se un giorno i brani diventano tantissimi non intaso la memoria del browser
     localStorage.setItem(LUX_MUS_KEY, txt);
-  } catch(e){} // memoria piena o negata: si continua come prima, aspettando la rete
+  } catch(e){
+    // memoria piena: si riprova con i soli brani, senza playlist ne' podcast
+    try {
+      localStorage.setItem(LUX_MUS_KEY, JSON.stringify({ t: payload.t, songs: payload.songs, playlists: [], podcasts: [] }));
+    } catch(e2){} // non c'e' posto nemmeno per quello: si continua come prima, aspettando la rete
+  }
 }
 
 function fetchAllSongsWithAlbum(){
