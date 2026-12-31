@@ -52234,6 +52234,10 @@ function luxNavHere(){ return luxNavFile(location.href); }
 function luxNavKnows(file){ return !!file && LUX_NAV.pages.indexOf(file) >= 0; }
 
 function luxNavInit(){
+  // lo stile della pagina da cui si parte va marchiato subito: senza marchio
+  // resterebbe nella testa e si porterebbe dietro l'impaginazione di Luxtify
+  // su tutte le altre pagine
+  try { document.head.querySelectorAll('style').forEach(function(st){ st.setAttribute('data-nav-head', '1'); }); } catch(e){}
   if(LUX_NAV.wired || luxNavOff() || !window.history || !window.DOMParser) return;
   LUX_NAV.wired = true;
   document.addEventListener('click', function(ev){
@@ -52262,6 +52266,7 @@ function luxNavGo(url, push){
       var doc = new DOMParser().parseFromString(html, 'text/html');
       var fresh = luxNavHost(doc);
       if(!fresh || !app) throw new Error('struttura inattesa');
+      luxNavHead(doc);
       luxNavSwap(app, fresh);
       luxNavChrome(doc);
       luxNavBody(doc);
@@ -52375,6 +52380,37 @@ function luxNavBody(doc){
   } catch(e){ console.warn('[nav body]', e); }
 }
 
+
+/* v348: lo stile della pagina. Luxtify tiene 16 KB di impaginazione sua nella
+   TESTA del documento (e ogni pagina ha i suoi blocchi): scambiando solo il
+   corpo, quello non arrivava e Luxtify compariva nuda, col contenuto contro il
+   bordo. Qui porto i blocchi <style> della pagina entrata e tolgo quelli della
+   pagina lasciata. In fondo alla testa, cosi' vincono su style.css come in un
+   caricamento vero. I fogli gia' presenti (fonts.css, style.css) non si
+   ripetono. */
+function luxNavHead(doc){
+  try {
+    document.querySelectorAll('[data-nav-head]').forEach(function(el){ if(el.parentNode) el.parentNode.removeChild(el); });
+    var have = {};
+    document.querySelectorAll('link[rel="stylesheet"]').forEach(function(l){ have[(l.getAttribute('href') || '').split('?')[0]] = 1; });
+    var head = doc.head; if(!head) return;
+    Array.prototype.slice.call(head.children).forEach(function(el){
+      if(el.tagName === 'STYLE'){
+        var st = document.createElement('style');
+        st.textContent = el.textContent;
+        st.setAttribute('data-nav-head', '1');
+        document.head.appendChild(st);
+      } else if(el.tagName === 'LINK' && (el.getAttribute('rel') || '') === 'stylesheet'){
+        var href = el.getAttribute('href') || '';
+        if(!href || have[href.split('?')[0]]) return;
+        var lk = document.createElement('link');
+        lk.rel = 'stylesheet'; lk.href = href;
+        lk.setAttribute('data-nav-head', '1');
+        document.head.appendChild(lk);
+      }
+    });
+  } catch(e){ console.warn('[nav head]', e); }
+}
 
 /* Alcune pagine tengono il loro script in fondo al body, FUORI da #app: Luxtify
    collega i due bottoni della finestrella dei brani, le pagine legali il cambio
