@@ -749,6 +749,20 @@ Object.assign(STR.fr, {"apptab.notifications": "Notifications", "apptab.cart": "
 Object.assign(STR.de, {"apptab.notifications": "Benachrichtigungen", "apptab.cart": "Warenkorb"});
 
 Object.assign(STR.it, {"apptab.share": "Condividi l’app", "apptab.youSub": "Profilo e impostazioni"});
+Object.assign(STR.it, {"apptab.shareHide": "Chiudi questo pulsante per sempre"});
+Object.assign(STR.en, {"apptab.shareHide": "Hide this button for good"});
+Object.assign(STR.es, {"apptab.shareHide": "Ocultar este botón para siempre"});
+Object.assign(STR.fr, {"apptab.shareHide": "Masquer ce bouton définitivement"});
+Object.assign(STR.de, {"apptab.shareHide": "Diese Schaltfläche dauerhaft ausblenden"});
+Object.assign(STR.pt, {"apptab.shareHide": "Ocultar este botão para sempre"});
+Object.assign(STR.ro, {"apptab.shareHide": "Ascunde acest buton definitiv"});
+Object.assign(STR.ru, {"apptab.shareHide": "Скрыть эту кнопку навсегда"});
+Object.assign(STR.zh, {"apptab.shareHide": "永久隐藏此按钮"});
+Object.assign(STR.ja, {"apptab.shareHide": "このボタンを今後は表示しない"});
+Object.assign(STR.hi, {"apptab.shareHide": "इस बटन को हमेशा के लिए छिपाएँ"});
+Object.assign(STR.bn, {"apptab.shareHide": "এই বোতামটি চিরতরে লুকান"});
+Object.assign(STR.ar, {"apptab.shareHide": "إخفاء هذا الزر نهائيًا"});
+Object.assign(STR.pnb, {"apptab.shareHide": "ایہہ بٹن ہمیشہ لئی لکاؤ"});
 Object.assign(STR.en, {"apptab.share": "Share the app", "apptab.youSub": "Profile and settings"});
 Object.assign(STR.es, {"apptab.share": "Compartir la app", "apptab.youSub": "Perfil y ajustes"});
 Object.assign(STR.fr, {"apptab.share": "Partager l’app", "apptab.youSub": "Profil et réglages"});
@@ -2008,6 +2022,10 @@ function applyI18n(){
   document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
     var key = el.getAttribute('data-i18n-aria');
     el.setAttribute('aria-label', t(key));
+  });
+  // v361: il suggerimento che esce passandoci sopra col mouse
+  document.querySelectorAll('[data-i18n-title]').forEach(function(el){
+    el.setAttribute('title', t(el.getAttribute('data-i18n-title')));
   });
   document.documentElement.lang = currentLang;
   document.documentElement.classList.toggle('lux-rtl', luxIsRtl()); // v226: testo da destra a sinistra (vedi style.css)
@@ -10184,14 +10202,16 @@ function shareApp(){
     btn.type = 'button';
     btn.id = 'btnShareApp';
     btn.className = 'share-app-fab';
-    btn.setAttribute('aria-label', "Condividi l'app");
+    btn.setAttribute('data-i18n-aria', 'apptab.share'); // v361: cosi' segue la lingua anche se la cambi dopo
+    btn.setAttribute('aria-label', t('apptab.share'));
     btn.innerHTML = '⇪';
     btn.addEventListener('click', shareApp);
 
     var closeBtn = document.createElement('button');
     closeBtn.type = 'button';
     closeBtn.className = 'share-app-fab-close';
-    closeBtn.setAttribute('aria-label', 'Chiudi questo pulsante per sempre');
+    closeBtn.setAttribute('data-i18n-aria', 'apptab.shareHide');
+    closeBtn.setAttribute('aria-label', t('apptab.shareHide'));
     closeBtn.innerHTML = '✕';
     closeBtn.addEventListener('click', function(e){
       e.stopPropagation();
