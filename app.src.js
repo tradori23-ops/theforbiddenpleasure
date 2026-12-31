@@ -32136,6 +32136,8 @@ function openLuxRadio(){
   ov.setAttribute('aria-label', t('radio.title'));
   if(luxIsRtl()) ov.setAttribute('dir', 'rtl');
   ov.innerHTML =
+    // v364: la sala di lettura con le poltrone e l'apparecchio del 1915
+    '<div class="rd-sala" aria-hidden="true"><img class="rd-sala-img" src="radio-sala.svg" alt="" decoding="async"></div>' +
     '<header class="rd-head">' +
       '<button type="button" class="rd-x" data-rd-close aria-label="' + escapeHtml(t('radio.close')) + '">' + lrIco('x') + '</button>' +
       '<div class="rd-head-tx"><h2 class="rd-title">' + lrIco('radio') + '<span>' + escapeHtml(t('radio.title')) + '</span></h2><p class="rd-where" id="rdWhere"></p></div>' +
