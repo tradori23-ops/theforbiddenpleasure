@@ -1931,6 +1931,51 @@ var CHAR_META = {
          de:"Die Unterschrift hinter jeder Reihe des Hauses: jetzt tritt seine eigene Stimme auf die Seite."}}
 };
 
+/* ============ v360: LE TRADUZIONI ARRIVANO DAVVERO ============
+   Dalla v209 le lingue diverse dall'italiano stanno in file a parte
+   (lang-en.js, lang-fr.js...), che mettono i testi in window.LUX_LANG.
+   Nessuno pero' li passava mai a STR: il file veniva scaricato e buttato.
+   Risultato, per chi sceglieva un'altra lingua: contenuti del database
+   tradotti, ma tutta l'interfaccia (menu, bottoni, avvisi) in italiano.
+   E la scelta della lingua nelle anteprime social e nelle ricevute tornava
+   sempre su «Italiano», perche' luxLoadLang — la funzione che avrebbe
+   dovuto scaricarla al volo — non era mai stata scritta. Eccola. */
+function luxLangMerge(){
+  var src = window.LUX_LANG;
+  if(!src) return;
+  for(var k in src){
+    if(!Object.prototype.hasOwnProperty.call(src, k)) continue;
+    var d = src[k];
+    if(!d || typeof d !== 'object') continue;
+    if(!STR[k]) STR[k] = {};
+    for(var key in d){
+      // quello che c'e' gia' in STR vince: una traduzione scritta a mano
+      // dentro app.js non viene sovrascritta dal pacchetto
+      if(Object.prototype.hasOwnProperty.call(d, key) && STR[k][key] === undefined) STR[k][key] = d[key];
+    }
+  }
+}
+luxLangMerge(); // il pacchetto della lingua scelta arriva prima di app.js
+
+var LUX_LANG_WAIT = {};
+function luxLoadLang(lang){
+  if(!lang || lang === 'it') return Promise.resolve('it');
+  luxLangMerge(); // magari e' gia' qui
+  if(STR[lang]) return Promise.resolve(lang);
+  if(LUX_LANG_WAIT[lang]) return LUX_LANG_WAIT[lang];
+  var p = new Promise(function(ok, no){
+    var sc = document.createElement('script');
+    sc.src = 'lang-' + lang + '.js' + (window.LUX_VERSION ? '?v=' + window.LUX_VERSION : '');
+    sc.async = true;
+    sc.onload = function(){ luxLangMerge(); if(STR[lang]) ok(lang); else no(new Error('lingua vuota: ' + lang)); };
+    sc.onerror = function(){ no(new Error('lingua non arrivata: ' + lang)); };
+    document.head.appendChild(sc);
+  });
+  p.catch(function(){ delete LUX_LANG_WAIT[lang]; }); // cosi' si puo' riprovare
+  LUX_LANG_WAIT[lang] = p;
+  return p;
+}
+
 var currentLang = localStorage.getItem('lux_lang') || 'it';
 /* v226: le lingue del sito. Date e numeri nel formato del paese; arabo e
    panjabi (Pakistan) si scrivono da destra a sinistra. */
