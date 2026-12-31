@@ -13,6 +13,10 @@
 
 html, body{ margin:0; background:#0d0707; overflow-x:hidden; }
 .rd-genres{ overflow-x:auto; -webkit-overflow-scrolling:touch; }
+/* solo nella prova: la riga di ricerca sta dentro lo schermo */
+.rd-tools{ flex-wrap:wrap; }
+.rd-search{ flex:1 1 200px; min-width:0; }
+.rd-search input{ width:100%; min-width:0; }
 /* come sul sito: fissa a tutto schermo, con la barra della prova sopra */
 .rd-overlay{ position:fixed; inset:0; overflow:auto; padding-bottom:150px; }
 .prova{ z-index:999; }
@@ -20,8 +24,10 @@ html, body{ margin:0; background:#0d0707; overflow-x:hidden; }
 /* la scena: un nastro dietro la testata, che sfuma nel fondo */
 .sala .rd-head{ position:relative; }
 .sala .rd-head::before{
-  content:''; position:absolute; left:0; right:0; top:0;
-  height:var(--h,210px); z-index:-1;
+  /* la scena si aggancia alla larghezza dello schermo, non a quella della
+     testata: cosi' resta centrata qualunque cosa ci sia dentro */
+  content:''; position:absolute; left:50%; transform:translateX(-50%); top:0;
+  width:100vw; height:var(--h,210px); z-index:-1;
   background:url('radio-sala.svg') no-repeat;
   background-size:var(--size,cover);
   background-position:var(--pos,center top);
