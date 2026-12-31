@@ -6266,6 +6266,25 @@ function closeMatureModal(){ document.getElementById('matureModal').classList.ad
    Sta sull'account, non nel browser, e contiene solo l'esito: niente data di
    nascita, niente identità (il «doppio anonimato» che chiede AGCOM). Finché non
    c'è un certificatore collegato resta vuota e vale la dichiarazione di sempre. */
+/* v341: registra sul profilo la lingua scelta, cosi SmallNox saluta ciascuno
+   nella sua. Si scrive una volta sola per lingua, non a ogni pagina. */
+function luxSaveLang(){
+  try {
+    if(typeof isSignedIn !== 'function' || !isSignedIn()) return;
+    var uid = currentUserId(), s = getSession();
+    if(!uid || !s || !s.access_token) return;
+    var want = String(currentLang || 'it').slice(0, 5);
+    if(localStorage.getItem('lux_lang_saved') === want) return;
+    fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(uid), {
+      method: 'PATCH',
+      headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + s.access_token,
+                 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+      body: JSON.stringify({ lang: want })
+    }).then(function(r){ if(r.ok){ try { localStorage.setItem('lux_lang_saved', want); } catch(e){} } })
+      .catch(function(){});
+  } catch(e){}
+}
+
 var LUX_AGE = { adult: false, until: null, at: 0, p: null };
 function luxAgeProofOk(){ return !!LUX_AGE.adult; }
 function luxAgeProofLoad(force){
@@ -19908,6 +19927,21 @@ function luxTripRelang(){
 // Chi possiede il sito sceglie i custodi, vede tutto (anche le bozze e il registro) e può solo mettere in pausa il regno:
 // le funzioni del database (realm_*) non gli permettono di modificare né di cancellare i lavori.
 // Le immagini vanno nello spazio «realm-files», in cartelle per regno e per persona (regno/persona/nome.jpg).
+// v341: i saluti di SmallNox
+Object.assign(STR.it, {"profile.botTitle": "I saluti di SmallNox", "profile.botSwitch": "Ricevi i saluti di SmallNox", "profile.botHint": "Buongiorno, buon pranzo, buonanotte e gli auguri nelle feste. Arrivano in chat, senza notifiche sul telefono."});
+Object.assign(STR.en, {"profile.botTitle": "SmallNox's greetings", "profile.botSwitch": "Receive SmallNox's greetings", "profile.botHint": "Good morning, good lunch, good night and holiday wishes. They arrive in chat, with no phone notifications."});
+Object.assign(STR.es, {"profile.botTitle": "Los saludos de SmallNox", "profile.botSwitch": "Recibir los saludos de SmallNox", "profile.botHint": "Buenos días, buen almuerzo, buenas noches y felicitaciones en las fiestas. Llegan al chat, sin notificaciones en el teléfono."});
+Object.assign(STR.fr, {"profile.botTitle": "Les salutations de SmallNox", "profile.botSwitch": "Recevoir les salutations de SmallNox", "profile.botHint": "Bonjour, bon déjeuner, bonne nuit et les vœux des jours de fête. Elles arrivent dans la messagerie, sans notification sur le téléphone."});
+Object.assign(STR.de, {"profile.botTitle": "Die Grüße von SmallNox", "profile.botSwitch": "Grüße von SmallNox erhalten", "profile.botHint": "Guten Morgen, guten Appetit, gute Nacht und Glückwünsche an Feiertagen. Sie kommen im Chat an, ohne Benachrichtigung auf dem Telefon."});
+Object.assign(STR.pt, {"profile.botTitle": "As saudações do SmallNox", "profile.botSwitch": "Receber as saudações do SmallNox", "profile.botHint": "Bom dia, bom almoço, boa noite e felicitações nas festas. Chegam no chat, sem notificações no telemóvel."});
+Object.assign(STR.ro, {"profile.botTitle": "Salutările lui SmallNox", "profile.botSwitch": "Primește salutările lui SmallNox", "profile.botHint": "Bună dimineața, poftă bună, noapte bună și urări de sărbători. Ajung în chat, fără notificări pe telefon."});
+Object.assign(STR.ru, {"profile.botTitle": "Приветствия SmallNox", "profile.botSwitch": "Получать приветствия SmallNox", "profile.botHint": "Доброе утро, приятного обеда, спокойной ночи и поздравления с праздниками. Приходят в чат, без уведомлений на телефон."});
+Object.assign(STR.zh, {"profile.botTitle": "SmallNox 的问候", "profile.botSwitch": "接收 SmallNox 的问候", "profile.botHint": "早安、午安、晚安，以及节日的祝福。只会出现在聊天里，不会推送到手机。"});
+Object.assign(STR.ja, {"profile.botTitle": "SmallNox のあいさつ", "profile.botSwitch": "SmallNox のあいさつを受け取る", "profile.botHint": "おはよう、いってらっしゃい、おやすみ、そして祝日のお祝い。チャットに届くだけで、スマホの通知は鳴りません。"});
+Object.assign(STR.hi, {"profile.botTitle": "SmallNox का अभिवादन", "profile.botSwitch": "SmallNox का अभिवादन पाएँ", "profile.botHint": "सुप्रभात, दोपहर के भोजन की शुभकामनाएँ, शुभ रात्रि और त्योहारों की बधाई। ये चैट में आते हैं, फ़ोन पर सूचना नहीं।"});
+Object.assign(STR.bn, {"profile.botTitle": "SmallNox-এর শুভেচ্ছা", "profile.botSwitch": "SmallNox-এর শুভেচ্ছা পান", "profile.botHint": "সুপ্রভাত, দুপুরের খাবারের শুভেচ্ছা, শুভরাত্রি আর উৎসবের শুভেচ্ছা। চ্যাটে আসে, ফোনে কোনো বিজ্ঞপ্তি নয়।"});
+Object.assign(STR.ar, {"profile.botTitle": "تحيات SmallNox", "profile.botSwitch": "استقبال تحيات SmallNox", "profile.botHint": "صباح الخير، وهنيئًا بالغداء، وتصبح على خير، وتهاني الأعياد. تصل في المحادثة، دون إشعارات على الهاتف."});
+Object.assign(STR.pnb, {"profile.botTitle": "SmallNox دیاں سلاماں", "profile.botSwitch": "SmallNox دیاں سلاماں لوو", "profile.botHint": "صبح بخیر، روٹی دا مزہ، شب بخیر تے تہواراں دیاں مبارکاں۔ ایہہ گل بات وچ آؤندیاں نیں، فون تے کوئی اطلاع نئیں۔"});
 // v338: la sezione 18+ di un regno o di una terra
 Object.assign(STR.it, {"rg.ctl.m18": "Sezione 18+", "rg.ctl.m18on": "Aperta: sulla mappa compare il portone proibito.", "rg.ctl.m18off": "Chiusa: sulla mappa non compare nulla.", "rg.ctl.m18open": "Apri la sezione 18+", "rg.ctl.m18close": "Chiudi la sezione 18+", "rg.m18mark": "Segna 18+", "rg.m18unmark": "Togli il 18+", "map.m18p": "Questa terra custodisce opere per persone adulte."});
 Object.assign(STR.en, {"rg.ctl.m18": "18+ section", "rg.ctl.m18on": "Open: the forbidden gate shows on the map.", "rg.ctl.m18off": "Closed: nothing shows on the map.", "rg.ctl.m18open": "Open the 18+ section", "rg.ctl.m18close": "Close the 18+ section", "rg.m18mark": "Mark 18+", "rg.m18unmark": "Remove the 18+", "map.m18p": "This land keeps works for adults."});
@@ -23841,6 +23875,7 @@ function populateProfileForm(){
   document.getElementById('fDisplayName').value = p.display_name || '';
   document.getElementById('fBio').value = p.bio || '';
   var fc336 = document.getElementById('fCity'); if(fc336) fc336.value = p.city || ''; // v336
+  var bg341 = document.getElementById('fBotGreetings'); if(bg341) bg341.checked = p.bot_greetings !== false; // v341: acceso salvo diversa scelta
   document.getElementById('profileAvatarImg').src = p.avatar_url || avatarInitialsDataUri(p.display_name || '?', p.id || currentUserId()); // v260: l'iniziale
   document.getElementById('profileAvatarImg').style.opacity = '1';
   document.getElementById('fBirthDate').value = p.birth_date || '';
@@ -24034,6 +24069,7 @@ function saveProfile(){
     if(isPrivateCb) fields.is_private = isPrivate;
     Object.keys(luxExtra).forEach(function(k){ fields[k] = luxExtra[k]; }); // v255
     var fc336 = document.getElementById('fCity'); if(fc336) fields.city = fc336.value.trim().slice(0, 60) || null; // v336: «Vive a»
+    var bgCb341 = document.getElementById('fBotGreetings'); if(bgCb341) fields.bot_greetings = !!bgCb341.checked; // v341
     if(bannerFile) fields.banner_pos = null; // v336: una copertina nuova da qui parte dal centro
     var writeHeaders = {
       'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + session.access_token,
@@ -52149,6 +52185,7 @@ function __appInit(){
   makeHeaderLogoClickable();
   initMatureToggle();
   try { luxAgeProofLoad().catch(function(){}); } catch(e){} // v339
+  try { luxSaveLang(); } catch(e){} // v341
   initTheme();
   applyI18n();
   ensureSectionHeadingStyle();
