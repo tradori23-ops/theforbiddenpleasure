@@ -34,7 +34,7 @@
 
 /* v254: le pagine arrivano prima (navigation preload: la rete parte mentre il service worker si sveglia) e
    le notifiche hanno l'icona nuova dell'app e, su Android, il distintivo del sigillo (sagoma bianca). */
-var CACHE_NAME = 'lux-comics-v6'; // v303: prima «lux-comics-v5» (poteva avere dentro file vuoti)
+var CACHE_NAME = 'lux-comics-v7'; // v353: la v6 poteva restare incollata a un loader.js vecchio (vedi sotto) // v303: prima «lux-comics-v5» (poteva avere dentro file vuoti)
 var CORE_ASSETS = [
   './',
   './index.html'
@@ -77,7 +77,16 @@ function saveLoaderCoherently(cache, key, resp){
         if(hit) return;
         return fetch(abs).then(function(r){ return saveIfFull(cache, abs, r).then(function(ok){ if(!ok) throw new Error('manca ' + f); }); }); // (v303: mai vuoto)
       });
-    })).then(function(){ return cache.put(key, resp); });
+    })).then(function(){
+      return cache.put(key, resp).then(function(){
+        // v353: le versioni precedenti degli stessi file se ne vanno subito. Ogni
+        // versione pesa più di 3 MB: tenendole tutte la memoria si riempie, cache.put
+        // comincia a fallire e il sito resta incollato alla versione vecchia.
+        VERSIONED_FILES.forEach(function(f){
+          dropOlderVersions(cache, new URL('./' + f + '?v=' + m[1], self.location));
+        });
+      });
+    });
   }).catch(function(){ /* manca qualcosa: resta la copia di prima, che è coerente */ });
 }
 
@@ -250,9 +259,14 @@ self.addEventListener('fetch', function(event){
       var copy = response.clone();
       return caches.open(CACHE_NAME).then(function(cache){
         if(isNav) return saveIfFull(cache, key, copy); // (v303: mai una pagina vuota)
-        // loader.js: qualche secondo perché la pagina scarichi da sé i file della
-        // versione nuova, poi si salva solo se sono tutti al loro posto
-        return new Promise(function(res){ setTimeout(res, 5000); }).then(function(){ return saveLoaderCoherently(cache, key, copy); });
+        /* loader.js. Fino alla v352 qui si aspettavano 5 secondi, sperando che
+           intanto fosse la pagina a scaricare i file della versione nuova. Ma
+           se il browser spegne il service worker, o se si cambia pagina prima,
+           quell'attesa non finisce mai: il loader salvato resta quello vecchio
+           e il sito non si aggiorna PIÙ, per sempre. È successo davvero: il
+           31 dicembre 2026 un browser era fermo alla v351 con la v352 online.
+           Ora i file se li scarica saveLoaderCoherently, subito. */
+        return saveLoaderCoherently(cache, key, copy);
       }).catch(function(){});
     }).catch(function(){}));
     event.respondWith(networkOrSavedCopy(net, key, isNav ? 3000 : 2500, isNav));
