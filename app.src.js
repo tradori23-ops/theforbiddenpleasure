@@ -52199,6 +52199,119 @@ function ensureSectionHeadingStyle(){
   document.head.appendChild(styleEl);
 }
 
+
+/* ---------- v343: navigazione senza ricaricare la pagina ----------
+   Le pagine elencate qui sotto non fanno piu' ricaricare tutto il sito: si
+   scambia solo il contenuto dentro #app. Cosi' app.js e style.css si leggono
+   una volta sola per visita (sono 2,2 MB e 971 KB: era quello il ritardo di
+   un secondo) e la radio non si ferma piu', perche' il suo elemento audio
+   vive su document.body e non nel pezzo che viene sostituito.
+   Si converte una pagina alla volta: tutte le altre continuano a caricarsi
+   alla vecchia maniera, e se qualcosa va storto si torna a quella per tutte
+   scrivendo lux_nav_off a 1 nella memoria del browser. */
+var LUX_NAV = { pages: ['schedario.html', 'dossier.html'], busy: false, wired: false };
+
+function luxNavOff(){
+  try { return localStorage.getItem('lux_nav_off') === '1'; } catch(e){ return false; }
+}
+// il nome del file di un indirizzo, se e' una pagina di questo sito
+function luxNavFile(href){
+  try {
+    var u = new URL(href, location.href);
+    if(u.origin !== location.origin) return null;
+    var last = u.pathname.split('/').pop() || 'index.html';
+    if(u.pathname.replace(/[^/]*$/, '') !== location.pathname.replace(/[^/]*$/, '')) return null; // solo la stessa cartella
+    return /\.html$/.test(last) ? last : null;
+  } catch(e){ return null; }
+}
+function luxNavHere(){ return luxNavFile(location.href); }
+function luxNavKnows(file){ return !!file && LUX_NAV.pages.indexOf(file) >= 0; }
+
+function luxNavInit(){
+  if(LUX_NAV.wired || luxNavOff() || !window.history || !window.DOMParser) return;
+  LUX_NAV.wired = true;
+  document.addEventListener('click', function(ev){
+    if(ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if(!a || a.target === '_blank' || a.hasAttribute('download') || a.getAttribute('rel') === 'external') return;
+    var to = luxNavFile(a.getAttribute('href'));
+    if(!luxNavKnows(to) || !luxNavKnows(luxNavHere())) return; // una delle due non e' convertita: si carica come prima
+    ev.preventDefault();
+    luxNavGo(new URL(a.getAttribute('href'), location.href).href, true);
+  });
+  window.addEventListener('popstate', function(){
+    var f = luxNavHere();
+    if(luxNavKnows(f)) luxNavGo(location.href, false);
+  });
+}
+
+function luxNavGo(url, push){
+  if(LUX_NAV.busy){ location.href = url; return; }
+  LUX_NAV.busy = true;
+  var app = document.getElementById('app');
+  if(app) app.setAttribute('aria-busy', 'true');
+  fetch(url, { credentials: 'same-origin' })
+    .then(function(r){ if(!r.ok) throw new Error('pagina ' + r.status); return r.text(); })
+    .then(function(html){
+      var doc = new DOMParser().parseFromString(html, 'text/html');
+      var fresh = doc.getElementById('app');
+      if(!fresh || !app) throw new Error('struttura inattesa');
+      luxNavSwap(app, fresh);
+      var ttl = doc.querySelector('title');
+      if(ttl) document.title = ttl.textContent;
+      if(push) history.pushState({ lux: 1 }, '', url);
+      var u = new URL(url, location.href);
+      if(u.hash){ var tgt = document.getElementById(u.hash.slice(1)); if(tgt) tgt.scrollIntoView(); }
+      else window.scrollTo(0, 0);
+      luxNavMarkTab(luxNavFile(url));
+      luxNavPageInit(luxNavFile(url));
+      LUX_NAV.busy = false;
+      if(app) app.removeAttribute('aria-busy');
+    })
+    .catch(function(err){
+      console.warn('[navigazione]', err);
+      location.href = url; // non si resta impiccati: si carica alla vecchia maniera
+    });
+}
+
+// sostituisce il contenuto della pagina lasciando in piedi l'intestazione condivisa
+function luxNavSwap(app, fresh){
+  var keep = app.querySelector('#chrome-top-slot');
+  var after = keep ? keep.nextSibling : app.firstChild;
+  while(after){ var next = after.nextSibling; app.removeChild(after); after = next; }
+  var kids = Array.prototype.slice.call(fresh.childNodes), on = !keep;
+  kids.forEach(function(node){
+    if(node.id === 'chrome-top-slot'){ on = true; return; }
+    if(on) app.appendChild(document.importNode(node, true));
+  });
+}
+
+// la barra in basso deve segnare la pagina giusta
+function luxNavMarkTab(file){
+  try {
+    document.querySelectorAll('.appshell a[href], #appShell a[href], .app-tabbar a[href]').forEach(function(a){
+      var f = luxNavFile(a.getAttribute('href'));
+      if(f === file) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+  } catch(e){}
+}
+
+// quello che va rifatto partire per la pagina appena entrata, e solo quello:
+// niente timer, niente ascoltatori globali, che restano quelli di partenza
+function luxNavPageInit(file){
+  try { applyI18n(); } catch(e){ console.warn('[nav i18n]', e); }
+  try { luxFxInit(); } catch(e){}
+  if(file === 'schedario.html'){
+    try { renderGenreChecks(); } catch(e){}
+    try { renderCatalog(); } catch(e){ console.warn('[nav schedario]', e); }
+    try { fetchCatalogFromSupabase(); } catch(e){ console.warn('[nav schedario]', e); }
+  } else if(file === 'dossier.html'){
+    try { renderDossiers(); } catch(e){ console.warn('[nav dossier]', e); }
+    try { fetchCharacterImages(); } catch(e){}
+  }
+  try { document.dispatchEvent(new CustomEvent('lux:page', { detail: { file: file } })); } catch(e){}
+}
+
 function __appInit(){
   try { luxFxInit(); } catch(e){} // v300: dove si tocca, le animazioni fuori dallo schermo
   try { luxAuthFromHash(); } catch(e){ console.warn('[accesso]', e); } // v242: dal link «nuova password» dell'email si entra già nell'account
@@ -52212,6 +52325,7 @@ function __appInit(){
   initMatureToggle();
   try { luxAgeProofLoad().catch(function(){}); } catch(e){} // v339
   try { luxSaveLang(); } catch(e){} // v341
+  try { luxNavInit(); } catch(e){ console.warn('[navigazione]', e); } // v343
   initTheme();
   applyI18n();
   ensureSectionHeadingStyle();
