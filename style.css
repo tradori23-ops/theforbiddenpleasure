@@ -11379,19 +11379,22 @@ body.theme-light .rg-st-tile small{color:#1f6e4a;}
 }
 
 /* ---- v364: la Radio dentro una sala di lettura ----
-   L'immagine e' alta quanto il 35% della larghezza (le stesse proporzioni
-   del disegno), quindi sugli schermi stretti si vede tutta la scena senza
-   tagli; oltre i 190px si ferma e taglia sopra e sotto restando centrata
-   sull'apparecchio. La testata scende sotto il disegno. */
+   Fino a 543px la fascia e' alta il 35% della larghezza, cioe' le stesse
+   proporzioni del disegno: si vede tutta la scena senza tagli.
+   Oltre, la fascia si ferma a 190px e il disegno resta alla sua altezza
+   naturale al centro, con i bordi che sfumano nel buio della finestra. */
 .rd-sala{position:absolute;left:0;top:0;width:100%;z-index:0;pointer-events:none;overflow:hidden;
-  height:min(35vw,190px);
+  height:35vw;
   -webkit-mask-image:linear-gradient(to bottom,#000 56%,transparent 100%);
   mask-image:linear-gradient(to bottom,#000 56%,transparent 100%);}
 .rd-sala-img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 50%;}
 body.theme-light .rd-sala{opacity:.92;}
 .rd-overlay .rd-head{position:relative;z-index:1;
-  padding-top:calc(min(35vw,190px) - 56px + env(safe-area-inset-top,0px));}
-@media (min-width:980px){
-  .rd-sala{height:170px;}
-  .rd-overlay .rd-head{padding-top:calc(114px + env(safe-area-inset-top,0px));}
+  padding-top:calc(35vw - 56px + env(safe-area-inset-top,0px));}
+@media (min-width:544px){
+  .rd-sala{height:190px;}
+  .rd-sala-img{width:auto;margin:0 auto;object-fit:contain;
+    -webkit-mask-image:linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%);
+    mask-image:linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%);}
+  .rd-overlay .rd-head{padding-top:calc(134px + env(safe-area-inset-top,0px));}
 }
