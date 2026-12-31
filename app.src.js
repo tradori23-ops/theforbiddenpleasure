@@ -52337,14 +52337,25 @@ function luxNavChrome(doc){
   });
 }
 
-// anche il vestito della pagina: body class="lx-page" su Luxtify, niente altrove
+/* v345: il vestito della pagina. ATTENZIONE: il body porta DUE cose insieme —
+   le classi della pagina (lx-page su Luxtify) e quelle dello stato del sito,
+   messe a sito vivo da loader.js e da app.js: has-app-tabbar, lux-wide,
+   theme-light, home-ready... In v344 riscrivevo tutta la riga e portavo via
+   anche quelle: Luxtify restava senza impaginazione, col contenuto contro il
+   bordo e i pezzi sovrapposti. Qui tocco SOLO le classi che appartengono alla
+   pagina — quelle scritte nel suo HTML più quelle che le sue funzioni di
+   avvio si mettono addosso — e lascio stare tutto il resto. */
+var LUX_NAV_BODY = ['lx-page', 'lux-terre-page', 'lux-story-page', 'home-ready', 'has-home-rail', 'home-loading'];
 function luxNavBody(doc){
   try {
-    var b = doc.body ? (doc.body.getAttribute('class') || '') : '';
-    if(b) document.body.setAttribute('class', b); else document.body.removeAttribute('class');
-    document.documentElement.classList.toggle('lux-map-full', !!doc.getElementById('mapSection'));
-  } catch(e){}
+    var want = ((doc.body && doc.body.getAttribute('class')) || '').split(/\s+/).filter(Boolean);
+    var mine = LUX_NAV_BODY.concat(LUX_NAV.bodyClasses || []);
+    mine.forEach(function(c){ if(want.indexOf(c) < 0) document.body.classList.remove(c); });
+    want.forEach(function(c){ document.body.classList.add(c); });
+    LUX_NAV.bodyClasses = want; // le rimetto via alla prossima pagina
+  } catch(e){ console.warn('[nav body]', e); }
 }
+
 
 /* Alcune pagine tengono il loro script in fondo al body, FUORI da #app: Luxtify
    collega i due bottoni della finestrella dei brani, le pagine legali il cambio
