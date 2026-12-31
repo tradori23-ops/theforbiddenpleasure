@@ -29402,6 +29402,31 @@ function fetchPodcastEpisodes(podcastId){
     headers:{ 'apikey':SUPABASE_ANON_KEY }
   }).then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; });
 }
+/* v352: una copia locale dei brani, come quella che il catalogo dei fumetti ha
+   gia' (lux_catalog). Senza, Luxtify aspettava TRE richieste di rete — brani,
+   playlist, podcast — prima di disegnare qualunque cosa: misurato sul sito
+   pubblicato, 4,4 secondi di pagina vuota a ogni caricamento vero. Ora disegna
+   subito l'ultima copia e la sostituisce quando arriva quella fresca.
+   Il filtro 18+ resta dov'era, al disegno (songIsLocked), quindi la copia non
+   fa vedere niente che non si vedrebbe comunque. */
+var LUX_MUS_KEY = 'lux_luxtify';
+function luxMusMemLoad(){
+  try {
+    var raw = localStorage.getItem(LUX_MUS_KEY); if(!raw) return null;
+    var d = JSON.parse(raw);
+    if(!d || !Array.isArray(d.songs) || !d.songs.length) return null;
+    return { songs: d.songs, playlists: Array.isArray(d.playlists) ? d.playlists : [], podcasts: Array.isArray(d.podcasts) ? d.podcasts : [] };
+  } catch(e){ return null; }
+}
+function luxMusMemSave(songs, playlists, podcasts){
+  try {
+    if(!Array.isArray(songs) || !songs.length) return;
+    var txt = JSON.stringify({ t: Date.now(), songs: songs, playlists: playlists || [], podcasts: podcasts || [] });
+    if(txt.length > 600000) return; // se un giorno i brani diventano tantissimi non intaso la memoria del browser
+    localStorage.setItem(LUX_MUS_KEY, txt);
+  } catch(e){} // memoria piena o negata: si continua come prima, aspettando la rete
+}
+
 function fetchAllSongsWithAlbum(){
   return fetch(SUPABASE_URL + '/rest/v1/songs?select=*,catalog(title,cover_url,mature,character)&order=created_at.desc', {
     headers:{ 'apikey':SUPABASE_ANON_KEY }
@@ -38686,13 +38711,26 @@ function renderLuxtifyHome(){
   initLuxtifyMiniBar();
   initLuxtifyNotifToggle();
 
+  // v352: prima l'ultima copia salvata, cosi' la pagina e' piena da subito
+  var mem = luxMusMemLoad();
+  if(mem){
+    try {
+      luxtifySongsCache = mem.songs;
+      renderLuxtifyAll();
+      renderLuxtifyMixes(mem.songs);
+      renderLuxtifyTopArtists(mem.songs);
+      renderLuxtifyStats(mem.songs, mem.playlists, mem.podcasts);
+    } catch(e){ console.warn('[luxtify copia]', e); }
+  }
   Promise.all([fetchAllSongsWithAlbum(), fetchPlaylists(), fetchPodcasts()]).then(function(results){
     var songs = results[0], playlists = results[1], podcasts = results[2];
+    if(!Array.isArray(songs) || !songs.length) return; // la rete non ha risposto: resta quello che si vede
     luxtifySongsCache = songs;
     renderLuxtifyAll();
     renderLuxtifyMixes(songs);
     renderLuxtifyTopArtists(songs);
     renderLuxtifyStats(songs, playlists, podcasts);
+    luxMusMemSave(songs, playlists, podcasts); // per la prossima volta
   });
 
   var btnHome = document.getElementById('luxtifyNavHome');
