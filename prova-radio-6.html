@@ -16,17 +16,19 @@ html,body{ margin:0; background:#0d0707; color:#efe3d2; overflow-x:hidden;
   font-family:'Cormorant Garamond', Georgia, serif; }
 
 .testata{ position:relative; padding:0 18px 14px; }
-.scena{
-  position:absolute; left:0; top:0; width:100%; z-index:0;
-  height:var(--h,200px);
-  background:url('radio-sala.svg') no-repeat;
-  background-size:var(--size, auto 100%);
-  background-position:var(--pos, 50% 0%);
+/* il disegno e' un'immagine vera: si allinea alla larghezza dello schermo
+   senza sorprese, invece di dipendere dai calcoli dello sfondo */
+.scenabox{
+  position:absolute; left:0; top:0; width:100%; height:var(--h,200px);
+  overflow:hidden; z-index:0;
   -webkit-mask-image:linear-gradient(to bottom, #000 56%, transparent 100%);
   mask-image:linear-gradient(to bottom, #000 56%, transparent 100%);
 }
+.scena{ display:block; width:var(--zoom,100%); height:auto; margin-left:var(--mx,0); margin-top:var(--my,0); }
 .riga{ position:relative; z-index:1; display:flex; align-items:center; gap:14px;
-  padding-top:calc(var(--h,200px) - 64px); }
+  padding-top:var(--sopra, 24vw); }
+.v-radio .riga{ --sopra:86px; }
+.v-niente .riga{ --sopra:18px; }
 .x{ width:46px; height:46px; border-radius:50%; flex:none; cursor:pointer;
   border:1px solid #c9a23f; background:rgba(14,9,7,.55); color:#f1e2c6; font-size:20px; }
 h1{ margin:0; font-family:'Bricolage Grotesque', system-ui, sans-serif;
@@ -53,19 +55,20 @@ h2{ font-family:'Bricolage Grotesque', system-ui, sans-serif; font-style:italic;
 .prova button[aria-pressed="true"]{ background:#7d2437; border-color:#a8405a; color:#fff; font-weight:600; }
 .prova p{ margin:10px 0 0; text-align:center; color:#c9b9a6; font-size:13px; }
 
-/* A — la sala intera */
-.v-sala{ --h:200px; --size:auto 100%; --pos:50% 0%; }
-/* B — inquadratura stretta sull'apparecchio */
-.v-radio{ --h:150px; --size:auto 240%; --pos:50% 32%; }
+/* A — la sala intera: il disegno largo quanto lo schermo */
+.v-sala{ --h:auto; --zoom:100%; --mx:0; --my:0; }
+.v-sala .scenabox{ height:auto; }
+/* B — inquadratura stretta sull'apparecchio: stesso disegno, ingrandito e centrato */
+.v-radio{ --h:150px; --zoom:260%; --mx:-80%; --my:-18%; }
 /* C — niente disegno */
-.v-niente .scena{ display:none; }
+.v-niente .scenabox{ display:none; }
 .v-niente .riga{ padding-top:18px; }
 </style>
 </head>
 <body class="v-sala" id="b">
 
 <div class="testata">
-  <div class="scena" aria-hidden="true"></div>
+  <div class="scenabox" aria-hidden="true"><img class="scena" src="radio-sala.svg" alt=""></div>
   <div class="riga">
     <button type="button" class="x" aria-label="Chiudi">✕</button>
     <h1>RADIO</h1>
