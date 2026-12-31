@@ -29429,26 +29429,19 @@ function luxMusLight(songs){
     return c;
   });
 }
-var LUX_MUS_DIAG = 'mai chiamata'; // v356: diagnostica temporanea, si toglie appena capito
-function luxMusDiagShow(){
-  try { if(document.title.indexOf(' [') < 0) document.title = document.title + ' [' + LUX_MUS_DIAG + ']'; } catch(e){}
-}
 function luxMusMemSave(songs, playlists, podcasts){
   if(!Array.isArray(songs) || !songs.length) return;
   var payload = { t: Date.now(), songs: luxMusLight(songs), playlists: playlists || [], podcasts: podcasts || [] };
   try {
     var txt = JSON.stringify(payload);
-    if(txt.length > 600000){ LUX_MUS_DIAG = 'troppo grande'; luxMusDiagShow(); return; }
+    if(txt.length > 600000) return; // se un giorno i brani diventano tantissimi non intaso la memoria del browser
     localStorage.setItem(LUX_MUS_KEY, txt);
-    LUX_MUS_DIAG = 'salvata ' + Math.round(txt.length / 1024) + 'k';
   } catch(e){
     // memoria piena: si riprova con i soli brani, senza playlist ne' podcast
     try {
       localStorage.setItem(LUX_MUS_KEY, JSON.stringify({ t: payload.t, songs: payload.songs, playlists: [], podcasts: [] }));
-      LUX_MUS_DIAG = 'salvata ridotta';
-    } catch(e2){ LUX_MUS_DIAG = 'rifiutata ' + (e2 && e2.name ? e2.name : '?'); } // non c'e' posto: si continua aspettando la rete
+    } catch(e2){} // non c'e' posto nemmeno per quello: si continua come prima, aspettando la rete
   }
-  luxMusDiagShow();
 }
 
 function fetchAllSongsWithAlbum(){
@@ -38737,8 +38730,6 @@ function renderLuxtifyHome(){
 
   // v352: prima l'ultima copia salvata, cosi' la pagina e' piena da subito
   var mem = luxMusMemLoad();
-  LUX_MUS_DIAG = mem ? ('copia a ' + Math.round(performance.now()) + 'ms') : 'nessuna copia';
-  luxMusDiagShow();
   if(mem){
     try {
       luxtifySongsCache = mem.songs;
@@ -38746,17 +38737,15 @@ function renderLuxtifyHome(){
       renderLuxtifyMixes(mem.songs);
       renderLuxtifyTopArtists(mem.songs);
       renderLuxtifyStats(mem.songs, mem.playlists, mem.podcasts);
-    } catch(e){ LUX_MUS_DIAG = 'disegno fallito: ' + (e && e.message ? e.message : e); console.warn('[luxtify copia]', e); }
+    } catch(e){ console.warn('[luxtify copia]', e); }
   }
   Promise.all([fetchAllSongsWithAlbum(), fetchPlaylists(), fetchPodcasts()]).then(function(results){
     var songs = results[0], playlists = results[1], podcasts = results[2];
     if(!Array.isArray(songs) || !songs.length) return; // la rete non ha risposto: resta quello che si vede
     /* v354: la copia si salva PRIMA di disegnare. Nella v352 era l'ultima
-       istruzione, dopo quattro disegni: se uno solo di quelli inciampava —
-       e sul sito pubblicato succedeva — non si arrivava mai a salvare, e la
-       pagina restava lenta a ogni visita senza che si vedesse perche'. */
+       istruzione, dopo quattro disegni: se uno solo di quelli fosse
+       inciampato, il salvataggio non sarebbe mai stato raggiunto. */
     luxMusMemSave(songs, playlists, podcasts);
-    try { document.title = document.title.replace(/\]$/, '') + ' · rete a ' + Math.round(performance.now()) + 'ms]'; } catch(eD){}
     luxtifySongsCache = songs;
     try { renderLuxtifyAll(); } catch(e){ console.warn('[luxtify album]', e); }
     try { renderLuxtifyMixes(songs); } catch(e){ console.warn('[luxtify mix]', e); }
