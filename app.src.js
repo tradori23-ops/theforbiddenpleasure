@@ -16146,6 +16146,9 @@ function luxMapCountText(n){ return n === 0 ? t('map.count0') : (n === 1 ? t('ma
 function luxMapCatName(c){ try { return typeof catDisplayName === 'function' ? catDisplayName(c.id) : c.name; } catch(e){ return c.name || c.id; } }
 
 // ---------- la pagina ----------
+/* v351: gli ascoltatori globali della mappa, con un nome (vedi luxRpOnResize). */
+function luxMapOnShow(e){ if(e && e.persisted) luxMapReset(); }
+function luxMapOnResize(){ clearTimeout(LUXMAP._rz); LUXMAP._rz = setTimeout(luxMapRefit, 120); }
 function luxMapInit(){
   var sec = document.getElementById('mapSection');
   if(!sec || LUXMAP.root) return;
@@ -16214,7 +16217,7 @@ function luxMapInit(){
   });
   document.getElementById('lmExit').addEventListener('click', luxMapExit);
   if(/^#studio$/.test(window.location.hash || '')) setTimeout(function(){ luxStudioOpen(null); }, 0); // v321: mappa.html#studio
-  window.addEventListener('pageshow', function(e){ if(e.persisted) luxMapReset(); }); // (tornando indietro alla mappa: di nuovo vuota)
+  window.addEventListener('pageshow', luxMapOnShow); // v351: con nome, non si raddoppia
   sec.querySelector('.lm-ctl').addEventListener('click', function(e){
     var b = e.target.closest ? e.target.closest('[data-lm]') : null;
     if(!b) return;
@@ -16226,9 +16229,13 @@ function luxMapInit(){
     else if(k === 'list') luxMapListOpen(b);
     else if(k === 'snd') luxMapSndToggle(); // v317
   });
-  window.addEventListener('resize', function(){ clearTimeout(LUXMAP._rz); LUXMAP._rz = setTimeout(luxMapRefit, 120); });
+  window.addEventListener('resize', luxMapOnResize); // v351
   try {
-    if(window.ResizeObserver) new ResizeObserver(function(){ clearTimeout(LUXMAP._ro); LUXMAP._ro = setTimeout(luxMapRefit, 80); }).observe(LUXMAP.stage);
+    if(window.ResizeObserver){ // v351: il vecchio si stacca, se no rientrando se ne accumula uno per visita
+      try { if(LUXMAP._obs) LUXMAP._obs.disconnect(); } catch(e2){}
+      LUXMAP._obs = new ResizeObserver(function(){ clearTimeout(LUXMAP._ro); LUXMAP._ro = setTimeout(luxMapRefit, 80); });
+      LUXMAP._obs.observe(LUXMAP.stage);
+    }
   } catch(e){}
   // il tema cambia: la mappa passa dal giorno alla notte (e si accende)
   try {
@@ -20867,16 +20874,24 @@ function luxRpInit(){
   document.body.classList.add('lux-rp-page');
   sec.innerHTML = '<div class="rp-wrap" id="rpWrap"></div><div class="rp-dlg" id="rpDlg" hidden role="dialog" aria-modal="true" aria-labelledby="rpDlgH"></div>';
   luxRpSize();
-  window.addEventListener('resize', function(){ clearTimeout(LUX_RP._rz); LUX_RP._rz = setTimeout(luxRpSize, 120); });
-  try { if(window.visualViewport) window.visualViewport.addEventListener('resize', function(){ clearTimeout(LUX_RP._vv); LUX_RP._vv = setTimeout(luxRpSize, 60); }); } catch(e){}
+  window.addEventListener('resize', luxRpOnResize); // v351: con nome: ri-registrarlo non lo raddoppia
+  try { if(window.visualViewport) window.visualViewport.addEventListener('resize', luxRpOnVV); } catch(e){} // v351
   setTimeout(luxRpSize, 400); setTimeout(luxRpSize, 1500);
-  document.addEventListener('visibilitychange', function(){ if(LUX_RP.view === 'room') luxRpSchedule(document.hidden ? 12000 : 300); });
-  window.addEventListener('pagehide', function(){ if(LUX_RP.view === 'room') luxRpLeaveQuiet(); });
+  document.addEventListener('visibilitychange', luxRpOnVis); // v351
+  window.addEventListener('pagehide', luxRpOnHide); // v351
   sec.addEventListener('click', luxRpClick);
   sec.addEventListener('keydown', luxRpKey);
   sec.addEventListener('input', luxRpInput);
   luxRpStart();
 }
+/* v351: gli ascoltatori globali del RolePlay, con un nome. Il browser ignora
+   la ri-registrazione di una coppia tipo+funzione gia' presente, quindi
+   rientrando nella pagina senza ricaricare non si sommano. */
+function luxRpOnResize(){ clearTimeout(LUX_RP._rz); LUX_RP._rz = setTimeout(luxRpSize, 120); }
+function luxRpOnVV(){ clearTimeout(LUX_RP._vv); LUX_RP._vv = setTimeout(luxRpSize, 60); }
+function luxRpOnVis(){ if(LUX_RP.view === 'room') luxRpSchedule(document.hidden ? 12000 : 300); }
+function luxRpOnHide(){ if(LUX_RP.view === 'room') luxRpLeaveQuiet(); }
+
 // la pagina riempie lo spazio fra l'intestazione e la barra in basso (e si accorcia con la tastiera del telefono)
 function luxRpSize(){
   var sec = LUX_RP.root; if(!sec) return;
@@ -52216,7 +52231,7 @@ var LUX_NAV = {
           'novita.html', 'blog.html', 'terre.html', 'faq.html', 'guida.html', 'status.html',
           'termini.html', 'privacy.html', 'accessibilita.html',
           'community.html', 'chat.html', 'mycomics.html', 'contatti.html',
-          'founder.html', 'regno.html'],
+          'founder.html', 'regno.html', 'roleplay.html', 'mappa.html'],
   busy: false, wired: false
 };
 
@@ -52261,6 +52276,7 @@ function luxNavInit(){
 function luxNavGo(url, push){
   if(LUX_NAV.busy){ location.href = url; return; }
   LUX_NAV.busy = true;
+  luxNavPageLeave(luxNavHere()); // prima che l'indirizzo cambi
   var app = luxNavHost(document);
   if(app) app.setAttribute('aria-busy', 'true');
   return fetch(url, { credentials: 'same-origin' })
@@ -52372,7 +52388,8 @@ function luxNavChrome(doc){
    pagina — quelle scritte nel suo HTML più quelle che le sue funzioni di
    avvio si mettono addosso — e lascio stare tutto il resto. */
 var LUX_NAV_BODY = ['lx-page', 'lux-terre-page', 'lux-story-page', 'lux-realm-page',
-                    'home-ready', 'has-home-rail', 'home-loading', 'chat-fullscreen'];
+                    'lux-map-page', 'lux-rp-page', 'home-ready', 'has-home-rail',
+                    'home-loading', 'chat-fullscreen'];
 function luxNavBody(doc){
   try {
     var want = ((doc.body && doc.body.getAttribute('class')) || '').split(/\s+/).filter(Boolean);
@@ -52380,6 +52397,12 @@ function luxNavBody(doc){
     mine.forEach(function(c){ if(want.indexOf(c) < 0) document.body.classList.remove(c); });
     want.forEach(function(c){ document.body.classList.add(c); });
     LUX_NAV.bodyClasses = want; // le rimetto via alla prossima pagina
+    /* v351: la mappa sta fuori dal sito — niente intestazione, niente barre —
+       e lo decide questa classe sull'elemento html, che di solito mette
+       loader.js prima ancora dello stile. Senza ricaricare, loader.js non
+       gira: la metto e la tolgo io, se no uscendo dalla mappa il sito
+       resterebbe senza intestazione. */
+    document.documentElement.classList.toggle('lux-map-full', !!doc.getElementById('mapSection'));
   } catch(e){ console.warn('[nav body]', e); }
 }
 
@@ -52413,6 +52436,24 @@ function luxNavHead(doc){
       }
     });
   } catch(e){ console.warn('[nav head]', e); }
+}
+
+/* v351: quello che va fatto USCENDO da una pagina. Serve al RolePlay: la
+   stanza si lascia su pagehide, che pero' scatta solo quando la pagina muore
+   davvero. Senza ricaricare la pagina non muore, e si resterebbe segnati
+   dentro la stanza anche stando altrove — con il rischio di risultare in due
+   stanze insieme. Qui si esce come farebbe chiudendo la pagina. */
+function luxNavPageLeave(file){
+  try {
+    if(file === 'roleplay.html'){
+      luxRpLeaveQuiet();
+      LUX_RP.view = ''; // se no l'ascoltatore della visibilita' continuerebbe a sondare la stanza da un'altra pagina
+    }
+    if(file === 'mappa.html'){
+      // la tenda serve a coprire il lampo bianco di un caricamento vero: qui non c'e'
+      try { sessionStorage.removeItem('lux_curtain'); } catch(e2){}
+    }
+  } catch(e){ console.warn('[nav uscita]', e); }
 }
 
 /* Alcune pagine tengono il loro script in fondo al body, FUORI da #app: Luxtify
@@ -52495,6 +52536,8 @@ function luxNavPageInit(file){
      I loro ascoltatori globali ora hanno un nome, quindi ri-registrarli non li
      raddoppia; quelli sulla sezione se ne vanno col contenuto vecchio. */
   if(file === 'founder.html') go('fondatore', function(){ LUXSTORY.root = null; luxStoryInit(); });
+  if(file === 'roleplay.html') go('roleplay', function(){ LUX_RP.root = null; luxRpInit(); });
+  if(file === 'mappa.html') go('mappa', function(){ LUXMAP.root = null; luxMapInit(); });
   if(file === 'regno.html') go('regno', function(){ LUX_REALM.root = null; luxRealmInit(); });
   if(file === 'schedario.html') go('catalogo', function(){ fetchCatalogFromSupabase(); });
   try { document.dispatchEvent(new CustomEvent('lux:page', { detail: { file: file } })); } catch(e){}
