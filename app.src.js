@@ -18776,12 +18776,13 @@ function luxStoryInit(){
   sec.addEventListener('keydown', luxStoryKey);
   sec.addEventListener('touchstart', luxStoryTouch, { passive: true });
   sec.addEventListener('touchend', luxStoryTouch, { passive: true });
-  document.addEventListener('visibilitychange', function(){ if(document.visibilityState !== 'visible') luxStorySpeakStop(true); });
+  document.addEventListener('visibilitychange', luxStoryVis); // v350: con nome: ri-registrarlo non lo raddoppia
   luxStoryRender();
   if(mm || window.location.hash === '#storia'){
     setTimeout(function(){ var el = document.getElementById(mm ? 'nx-journey' : 'storia'); if(el) el.scrollIntoView({ block: 'start' }); }, 350);
   }
 }
+function luxStoryVis(){ if(document.visibilityState !== 'visible') luxStorySpeakStop(true); }
 function luxStoryRelang(){ if(LUXSTORY.root) luxStoryRender(); }
 
 // ---------------------------------------------------------------- la pagina
@@ -20080,12 +20081,13 @@ function luxRealmInit(){
   sec.addEventListener('change', luxRealmChange);
   sec.addEventListener('submit', luxRealmSubmit);
   document.addEventListener('keydown', luxRealmKey);
-  window.addEventListener('hashchange', function(){ luxRealmHash(false); });
+  window.addEventListener('hashchange', luxRealmHashEv); // v350: con nome: ri-registrarlo non lo raddoppia
   var h = String(window.location.hash || '').slice(1);
   if(LUX_REALM_TABS.indexOf(h) >= 0) LUX_REALM.tab = h;
   if(!LUX_REALM.key){ luxRealmMissing(); return; }
   luxRealmLoad(false);
 }
+function luxRealmHashEv(){ luxRealmHash(false); }
 function luxRealmWrap(){ return document.getElementById('rgWrap'); }
 function luxRealmMissing(){
   luxRealmWrap().innerHTML = '<div class="rg-state"><h1 class="rg-h1">' + luxRealmEsc(t('rg.e.regno')) + '</h1>' +
@@ -52213,7 +52215,8 @@ var LUX_NAV = {
   pages: ['index.html', 'schedario.html', 'dossier.html', 'luxtify.html', 'profile.html',
           'novita.html', 'blog.html', 'terre.html', 'faq.html', 'guida.html', 'status.html',
           'termini.html', 'privacy.html', 'accessibilita.html',
-          'community.html', 'chat.html', 'mycomics.html', 'contatti.html'],
+          'community.html', 'chat.html', 'mycomics.html', 'contatti.html',
+          'founder.html', 'regno.html'],
   busy: false, wired: false
 };
 
@@ -52368,8 +52371,8 @@ function luxNavChrome(doc){
    bordo e i pezzi sovrapposti. Qui tocco SOLO le classi che appartengono alla
    pagina — quelle scritte nel suo HTML più quelle che le sue funzioni di
    avvio si mettono addosso — e lascio stare tutto il resto. */
-var LUX_NAV_BODY = ['lx-page', 'lux-terre-page', 'lux-story-page', 'home-ready',
-                    'has-home-rail', 'home-loading', 'chat-fullscreen'];
+var LUX_NAV_BODY = ['lx-page', 'lux-terre-page', 'lux-story-page', 'lux-realm-page',
+                    'home-ready', 'has-home-rail', 'home-loading', 'chat-fullscreen'];
 function luxNavBody(doc){
   try {
     var want = ((doc.body && doc.body.getAttribute('class')) || '').split(/\s+/).filter(Boolean);
@@ -52476,8 +52479,23 @@ function luxNavPageInit(file){
      (LTRIP.inited), percio' per il nastro del viaggio serve il disegno. */
   if(file === 'index.html'){
     go('home', function(){ setupHomeRail(); luxHomeReveal([]); });
-    go('viaggio', function(){ luxTripPaint(); luxTripHash(); });
+    /* il nastro del viaggio: all'avvio disegna, poi ricarica le righe e ridisegna.
+       Con il solo disegno restava vuoto, perche' le righe arrivano dopo. */
+    go('viaggio', function(){
+      if(luxRadioHomeHero()){
+        luxTripPaint();
+        if(SUPABASE_URL) luxTripRowsLoad().then(function(){ luxTripPaint(); luxTripHash(); });
+      }
+      luxTripHash();
+    });
   }
+  /* v350: queste due si fermano da sole su un elemento che tengono in memoria
+     (LUXSTORY.root, LUX_REALM.root). Dopo lo scambio quell'elemento e' vecchio e
+     staccato dalla pagina: senza azzerarlo la pagina entrata resterebbe vuota.
+     I loro ascoltatori globali ora hanno un nome, quindi ri-registrarli non li
+     raddoppia; quelli sulla sezione se ne vanno col contenuto vecchio. */
+  if(file === 'founder.html') go('fondatore', function(){ LUXSTORY.root = null; luxStoryInit(); });
+  if(file === 'regno.html') go('regno', function(){ LUX_REALM.root = null; luxRealmInit(); });
   if(file === 'schedario.html') go('catalogo', function(){ fetchCatalogFromSupabase(); });
   try { document.dispatchEvent(new CustomEvent('lux:page', { detail: { file: file } })); } catch(e){}
 }
