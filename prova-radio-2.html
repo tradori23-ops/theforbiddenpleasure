@@ -11,7 +11,8 @@
 /* ============ PROVA: LA SALA DELLA RADIO (si cancella dopo la scelta) ============
    Tre modi di usare il disegno della sala dietro la testata della Radio. */
 
-html, body{ margin:0; background:#0d0707; }
+html, body{ margin:0; background:#0d0707; overflow-x:hidden; }
+.rd-genres{ overflow-x:auto; -webkit-overflow-scrolling:touch; }
 .rd-overlay{ position:static; height:auto; min-height:0; }
 body{ padding-bottom:150px; }
 
@@ -29,9 +30,9 @@ body{ padding-bottom:150px; }
 .sala .rd-head{ padding-top:calc(var(--h,210px) - 58px); }
 
 /* A — la sala intera: poltrone, scaffali, lampada e apparecchio */
-.v-sala{ --h:210px; --size:cover; --pos:center top; }
+.v-sala{ --h:200px; --size:auto 100%; --pos:50% 0%; }
 /* B — solo l'apparecchio: la stessa scena, inquadrata stretta sulla radio */
-.v-radio{ --h:150px; --size:230%; --pos:52% 36%; }
+.v-radio{ --h:150px; --size:auto 230%; --pos:50% 34%; }
 /* C — com'è adesso: nessuna scena */
 .v-niente .rd-head::before{ display:none; }
 .v-niente .rd-head{ padding-top:14px; }
