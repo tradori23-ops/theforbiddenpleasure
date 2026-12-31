@@ -52468,6 +52468,16 @@ function luxNavPageInit(file){
   go('fumetti', function(){ renderMyComics(); });
   go('community', function(){ renderCommunityModeration(); });
   go('chat', function(){ initChatPage(); });
+  /* v349: la Home non e' solo HTML. Tre blocchi li disegna il codice — la
+     scheda del profilo, «Adesso nell'archivio», il Taccuino — e senza questa
+     chiamata, tornando alla Home dopo un cambio pagina, sparivano.
+     setupHomeRail ha gia' il suo blocco interno (if(!homeRailMq)), quindi
+     richiamarla non raddoppia nulla; luxTripInit invece si ferma da sola
+     (LTRIP.inited), percio' per il nastro del viaggio serve il disegno. */
+  if(file === 'index.html'){
+    go('home', function(){ setupHomeRail(); luxHomeReveal([]); });
+    go('viaggio', function(){ luxTripPaint(); luxTripHash(); });
+  }
   if(file === 'schedario.html') go('catalogo', function(){ fetchCatalogFromSupabase(); });
   try { document.dispatchEvent(new CustomEvent('lux:page', { detail: { file: file } })); } catch(e){}
 }
