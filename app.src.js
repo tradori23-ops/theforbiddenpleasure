@@ -38737,7 +38737,7 @@ function renderLuxtifyHome(){
 
   // v352: prima l'ultima copia salvata, cosi' la pagina e' piena da subito
   var mem = luxMusMemLoad();
-  LUX_MUS_DIAG = mem ? ('letta ' + mem.songs.length + ' brani') : 'nessuna copia';
+  LUX_MUS_DIAG = mem ? ('copia a ' + Math.round(performance.now()) + 'ms') : 'nessuna copia';
   luxMusDiagShow();
   if(mem){
     try {
@@ -38756,6 +38756,7 @@ function renderLuxtifyHome(){
        e sul sito pubblicato succedeva — non si arrivava mai a salvare, e la
        pagina restava lenta a ogni visita senza che si vedesse perche'. */
     luxMusMemSave(songs, playlists, podcasts);
+    try { document.title = document.title.replace(/\]$/, '') + ' · rete a ' + Math.round(performance.now()) + 'ms]'; } catch(eD){}
     luxtifySongsCache = songs;
     try { renderLuxtifyAll(); } catch(e){ console.warn('[luxtify album]', e); }
     try { renderLuxtifyMixes(songs); } catch(e){ console.warn('[luxtify mix]', e); }
