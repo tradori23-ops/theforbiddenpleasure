@@ -52212,7 +52212,8 @@ function ensureSectionHeadingStyle(){
 var LUX_NAV = {
   pages: ['index.html', 'schedario.html', 'dossier.html', 'luxtify.html', 'profile.html',
           'novita.html', 'blog.html', 'terre.html', 'faq.html', 'guida.html', 'status.html',
-          'termini.html', 'privacy.html', 'accessibilita.html'],
+          'termini.html', 'privacy.html', 'accessibilita.html',
+          'community.html', 'chat.html', 'mycomics.html', 'contatti.html'],
   busy: false, wired: false
 };
 
@@ -52253,13 +52254,13 @@ function luxNavInit(){
 function luxNavGo(url, push){
   if(LUX_NAV.busy){ location.href = url; return; }
   LUX_NAV.busy = true;
-  var app = document.getElementById('app');
+  var app = luxNavHost(document);
   if(app) app.setAttribute('aria-busy', 'true');
   return fetch(url, { credentials: 'same-origin' })
     .then(function(r){ if(!r.ok) throw new Error('pagina ' + r.status); return r.text(); })
     .then(function(html){
       var doc = new DOMParser().parseFromString(html, 'text/html');
-      var fresh = doc.getElementById('app');
+      var fresh = luxNavHost(doc);
       if(!fresh || !app) throw new Error('struttura inattesa');
       luxNavSwap(app, fresh);
       luxNavChrome(doc);
@@ -52288,8 +52289,25 @@ function luxNavGo(url, push){
    nodi veri, marchiati con data-chrome. Sono quelli da lasciare in piedi —
    cercare il segnaposto voleva dire portarsi via l'intestazione (era il difetto
    di v343). Il contenuto nuovo entra prima del piè di pagina, al suo posto. */
+/* Non tutte le pagine chiamano il contenitore allo stesso modo: quasi tutte
+   hanno #app, «I miei fumetti» e «Contatti» hanno .page-wrap. Lo cerco cosi'
+   invece di riscrivere l'HTML di quelle due. */
+function luxNavHost(doc){ return doc.querySelector('#app, .page-wrap'); }
+
 function luxNavSwap(app, fresh){
   try { document.querySelectorAll('script[data-nav-script]').forEach(function(sc){ sc.parentNode.removeChild(sc); }); } catch(e){}
+  /* Il contenitore porta addosso il suo vestito: id="app" in quasi tutte le
+     pagine, class="page-wrap" in «I miei fumetti» e «Contatti». Sono 18 regole
+     di stile contro 5: senza portarlo dietro, quelle due pagine arriverebbero
+     senza impaginazione. Nessuna riga di codice cerca il contenitore per id —
+     solo lo stile — quindi scambiarlo e' sicuro. */
+  try {
+    if((fresh.id || '') !== (app.id || '')) app.id = fresh.id || '';
+    var wantC = ((fresh.getAttribute('class')) || '').split(/\s+/).filter(Boolean);
+    (LUX_NAV.hostClasses || []).forEach(function(c){ if(wantC.indexOf(c) < 0) app.classList.remove(c); });
+    wantC.forEach(function(c){ app.classList.add(c); });
+    LUX_NAV.hostClasses = wantC;
+  } catch(e){ console.warn('[nav host]', e); }
   var keep = [], kids = Array.prototype.slice.call(app.childNodes);
   kids.forEach(function(node){
     if(node.nodeType === 1 && node.hasAttribute('data-chrome')) keep.push(node);
@@ -52345,7 +52363,8 @@ function luxNavChrome(doc){
    bordo e i pezzi sovrapposti. Qui tocco SOLO le classi che appartengono alla
    pagina — quelle scritte nel suo HTML più quelle che le sue funzioni di
    avvio si mettono addosso — e lascio stare tutto il resto. */
-var LUX_NAV_BODY = ['lx-page', 'lux-terre-page', 'lux-story-page', 'home-ready', 'has-home-rail', 'home-loading'];
+var LUX_NAV_BODY = ['lx-page', 'lux-terre-page', 'lux-story-page', 'home-ready',
+                    'has-home-rail', 'home-loading', 'chat-fullscreen'];
 function luxNavBody(doc){
   try {
     var want = ((doc.body && doc.body.getAttribute('class')) || '').split(/\s+/).filter(Boolean);
@@ -52363,7 +52382,7 @@ function luxNavBody(doc){
    morti. Li rieseguo qui, a contenuto nuovo già in piedi: sono file nostri, e a
    ogni cambio il contenuto vecchio se ne va, quindi niente doppioni. */
 function luxNavScripts(doc){
-  var app = doc.getElementById('app');
+  var app = luxNavHost(doc);
   Array.prototype.slice.call(doc.body ? doc.body.querySelectorAll('script') : []).forEach(function(old){
     if(old.src) return;                                   // gli esterni sono già in piedi
     if(app && app.contains(old)) return;                  // quelli dentro #app li fa luxNavSwap
@@ -52393,10 +52412,11 @@ function luxNavPageInit(file){
      luxtify.html", e così le altre). Le richiamo tutte: ognuna lavora solo se
      trova il suo pezzo di pagina, quindi non serve un elenco per pagina da
      tenere aggiornato a mano — e quando converto una pagina nuova funziona già. */
-  var jobs = ['applyI18n', 'luxFxInit', 'renderGenreChecks', 'renderCatalog', 'renderDossiers',
+  var jobs = ['applyI18n', 'luxFxInit', 'refreshAuthUI', 'renderGenreChecks', 'renderCatalog', 'renderDossiers',
               'fetchCharacterImages', 'renderPublicProfilePage', 'renderLuxtifyHome',
               'initLuxtifyAdult', 'renderStatusPage', 'renderFaqPage', 'renderNovitaArchive',
-              'renderGuidePage', 'luxBlogPageInit', 'luxTerreInit', 'luxStatsRender'];
+              'renderGuidePage', 'luxBlogPageInit', 'luxTerreInit', 'luxStatsRender',
+              'renderMyComics', 'renderCommunityModeration', 'initChatPage'];
   jobs.forEach(function(name){
     try { if(typeof window[name] === 'function') window[name](); }
     catch(e){ console.warn('[nav ' + name + ']', e); }
