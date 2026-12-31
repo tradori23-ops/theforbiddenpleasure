@@ -52386,6 +52386,13 @@ function luxNavInit(){
     if(ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
     if(!a || a.target === '_blank' || a.hasAttribute('download') || a.getAttribute('rel') === 'external') return;
+    /* v363: alcuni link non portano da nessuna parte: aprono una finestra sopra
+       la pagina dove sei. La Radio (data-rd-link) e le fumetterie vicine
+       (data-trip-shops) hanno un indirizzo solo per chi apre in una scheda
+       nuova. Il motore li prendeva per cambi pagina e ti spostava davvero:
+       la Radio si apriva sopra Luxtify, e chiudendola restavi li' invece di
+       tornare dove eri. data-nav-skip e' per i prossimi casi come questi. */
+    if(a.closest('[data-rd-link], [data-trip-shops], [data-nav-skip]')) return;
     var to = luxNavFile(a.getAttribute('href'));
     if(!luxNavKnows(to) || !luxNavKnows(luxNavHere())) return; // una delle due non e' convertita: si carica come prima
     ev.preventDefault();
