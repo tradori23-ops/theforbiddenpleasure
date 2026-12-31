@@ -19927,6 +19927,21 @@ function luxTripRelang(){
 // Chi possiede il sito sceglie i custodi, vede tutto (anche le bozze e il registro) e può solo mettere in pausa il regno:
 // le funzioni del database (realm_*) non gli permettono di modificare né di cancellare i lavori.
 // Le immagini vanno nello spazio «realm-files», in cartelle per regno e per persona (regno/persona/nome.jpg).
+// v342: l'etichetta dei profili automatici
+Object.assign(STR.it, {"msg.botNote": "Profilo automatico: non legge le risposte."});
+Object.assign(STR.en, {"msg.botNote": "Automated profile: it does not read replies."});
+Object.assign(STR.es, {"msg.botNote": "Perfil automático: no lee las respuestas."});
+Object.assign(STR.fr, {"msg.botNote": "Profil automatique : il ne lit pas les réponses."});
+Object.assign(STR.de, {"msg.botNote": "Automatisches Profil: es liest keine Antworten."});
+Object.assign(STR.pt, {"msg.botNote": "Perfil automático: não lê as respostas."});
+Object.assign(STR.ro, {"msg.botNote": "Profil automat: nu citește răspunsurile."});
+Object.assign(STR.ru, {"msg.botNote": "Автоматический профиль: ответы не читает."});
+Object.assign(STR.zh, {"msg.botNote": "自动账号：不会读取回复。"});
+Object.assign(STR.ja, {"msg.botNote": "自動アカウントです。返信は読みません。"});
+Object.assign(STR.hi, {"msg.botNote": "स्वचालित प्रोफ़ाइल: यह उत्तर नहीं पढ़ता।"});
+Object.assign(STR.bn, {"msg.botNote": "স্বয়ংক্রিয় প্রোফাইল: এটি উত্তর পড়ে না।"});
+Object.assign(STR.ar, {"msg.botNote": "حساب آلي: لا يقرأ الردود."});
+Object.assign(STR.pnb, {"msg.botNote": "خودکار پروفائل: ایہہ جواب نئیں پڑھدا۔"});
 // v341: i saluti di SmallNox
 Object.assign(STR.it, {"profile.botTitle": "I saluti di SmallNox", "profile.botSwitch": "Ricevi i saluti di SmallNox", "profile.botHint": "Buongiorno, buon pranzo, buonanotte e gli auguri nelle feste. Arrivano in chat, senza notifiche sul telefono."});
 Object.assign(STR.en, {"profile.botTitle": "SmallNox's greetings", "profile.botSwitch": "Receive SmallNox's greetings", "profile.botHint": "Good morning, good lunch, good night and holiday wishes. They arrive in chat, with no phone notifications."});
@@ -21878,7 +21893,7 @@ function lxnLoad(full){
   // chi si è fatto vivo negli ultimi 10 minuti (poi «online ora» lo decide isOnlineSince, come nel resto del sito)
   var since = new Date(Date.now() - 10 * 60000).toISOString();
   var people = signed
-    ? fetch(SUPABASE_URL + '/rest/v1/profiles?select=id,display_name,avatar_url,last_seen&last_seen=gte.' + encodeURIComponent(since) +
+    ? fetch(SUPABASE_URL + '/rest/v1/profiles?select=id,display_name,avatar_url,last_seen,verified,is_bot&last_seen=gte.' + encodeURIComponent(since) +
         '&order=last_seen.desc.nullslast&limit=60', { headers: communityHeaders() })
         .then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
     : Promise.resolve([]);
@@ -37175,7 +37190,7 @@ function luxMxProfiles(ids){
   var chunks = [];
   for(var i = 0; i < ids.length; i += 80) chunks.push(ids.slice(i, i + 80));
   return Promise.all(chunks.map(function(c){
-    return fetch(SUPABASE_URL + '/rest/v1/profiles?id=in.(' + c.map(encodeURIComponent).join(',') + ')&select=id,display_name,avatar_url,last_seen', { headers: communityHeaders() })
+    return fetch(SUPABASE_URL + '/rest/v1/profiles?id=in.(' + c.map(encodeURIComponent).join(',') + ')&select=id,display_name,avatar_url,last_seen,verified,is_bot', { headers: communityHeaders() })
       .then(function(r){ return r.ok ? r.json() : []; })
       .then(function(rows){ rows.forEach(function(p){ luxMx.prof[p.id] = p; if(p.display_name) displayNameCache[p.id] = p.display_name; }); })
       .catch(function(){});
@@ -37310,6 +37325,15 @@ function luxMxPreviewHtml(it){
   }
   return h + luxMxEsc(luxMxSnippet(m, 120));
 }
+/* v342: accanto al nome, nelle chat: la spunta di chi e' verificato e
+   l'etichetta BOT per i profili automatici, cosi' si sa che non rispondono. */
+function luxMxBadges(p){
+  var h = '';
+  if(p && p.verified) h += verifiedBadge('verified.label', true);
+  if(p && p.is_bot) h += '<span class="lux-mx-bot" title="' + luxMxEsc(t('msg.botNote')) + '">BOT</span>';
+  return h;
+}
+
 function luxMxRowHtml(it){
   var active = luxMx.cur && luxMx.cur.kind === it.kind && (it.kind === 'dm' ? luxMx.cur.tid === it.id : luxMx.cur.gid === it.id);
   var av, attrs;
@@ -37330,7 +37354,7 @@ function luxMxRowHtml(it){
     '<div class="chat-sidebar-row-main" role="button" tabindex="0" aria-label="' + luxMxEsc(label) + '"' + (active ? ' aria-current="true"' : '') + '>' +
       '<span class="chat-sidebar-avatar-wrap">' + av + '</span>' +
       '<span class="chat-sidebar-info">' +
-        '<span class="lux-mx-l1"><span class="chat-sidebar-name">' + luxMxEsc(it.name) + '</span><span class="chat-sidebar-time">' + luxMxEsc(luxMxListTime(it.at)) + '</span></span>' +
+        '<span class="lux-mx-l1"><span class="chat-sidebar-name">' + luxMxEsc(it.name) + (it.kind === 'dm' ? luxMxBadges(it.p) : '') + '</span><span class="chat-sidebar-time">' + luxMxEsc(luxMxListTime(it.at)) + '</span></span>' +
         '<span class="lux-mx-l2"><span class="chat-sidebar-preview">' + luxMxPreviewHtml(it) + '</span>' + (flags ? '<span class="lux-mx-flags">' + flags + '</span>' : '') + '</span>' +
       '</span>' +
     '</div>' +
@@ -38336,12 +38360,14 @@ function openChatWithUser(otherUserId, updateHistory){
       });
       avatarEl.classList.add('avatar-clickable');
       avatarEl.onclick = function(){ openAvatarInfo(otherUserId); };
-      fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(otherUserId) + '&select=id,display_name,avatar_url,last_seen', { headers: communityHeaders() })
+      fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(otherUserId) + '&select=id,display_name,avatar_url,last_seen,verified,is_bot', { headers: communityHeaders() })
         .then(function(r){ return r.ok ? r.json() : []; })
         .then(function(rows){
           var p = rows[0];
           if(!p || currentChatOtherId !== otherUserId) return;
           luxMx.prof[p.id] = Object.assign(luxMx.prof[p.id] || {}, p);
+          var nmEl342 = document.getElementById('chatOtherName'); // v342
+          if(nmEl342) nmEl342.innerHTML = luxMxEsc(p.display_name || nmEl342.textContent || '') + luxMxBadges(p);
           if(p.avatar_url) avatarEl.src = p.avatar_url;
           else avatarEl.src = avatarInitialsDataUri(p.display_name || '?', otherUserId);
           var online = isOnlineSince(p.last_seen);
@@ -38413,7 +38439,7 @@ function openBookmarkChat(otherUserId){
       if(local){ luxMxSyncThreads([th]); th = local; } else if(luxMx.threads) luxMx.threads.push(th);
       luxMx.cur = { kind: 'dm', tid: th.id, other: otherUserId, th: th, prevRead: luxDmMaybeUnread(th, uid) ? (luxDmMyRead(th, uid) || '') : null };
       getDisplayName(otherUserId).then(function(name){ if(currentChatOtherId === otherUserId) nameEl.textContent = name; });
-      fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(otherUserId) + '&select=id,display_name,avatar_url,last_seen', { headers: communityHeaders() })
+      fetch(SUPABASE_URL + '/rest/v1/profiles?id=eq.' + encodeURIComponent(otherUserId) + '&select=id,display_name,avatar_url,last_seen,verified,is_bot', { headers: communityHeaders() })
         .then(function(r){ return r.ok ? r.json() : []; })
         .then(function(rows){
           var p = rows[0];
