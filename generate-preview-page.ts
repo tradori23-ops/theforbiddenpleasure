@@ -25,6 +25,7 @@ const TABLES = ['catalog', 'announcements', 'songs', 'realm_works', 'realm_posts
 const PK: Record<string, string> = { realms: 'key' };
 const BUCKET = 'comic-pages'; // v289: dove stanno le copertine (pubblico)
 const OG18 = 'og18'; // v289: la cartella delle immagini 18+
+const REALM_BUCKET = 'realm-files'; // v373: dove stanno copertine e immagini dei regni
 const OG18_TEXT = 'Fumetto 18+ (adults only) di LUX COMICS & MEDUSA COMICS: apri il link e conferma di avere almeno 18 anni.';
 
 Deno.serve(async (req: Request) => {
@@ -94,7 +95,7 @@ Deno.serve(async (req: Request) => {
       filePath = `${opera ? 'w' : 'p'}/${safeId}.html`;
       ogTitle = record.title || 'LUX COMICS & MEDUSA COMICS';
       ogDescription = String((opera ? record.synopsis : record.body) ?? '').slice(0, 200);
-      ogImage = String((opera ? record.cover : record.image) ?? '') || `${SITE_URL}/og-image.jpg`;
+      ogImage = realmFile(String((opera ? record.cover : record.image) ?? ''), SUPABASE_URL) || `${SITE_URL}/og-image.jpg`;
       redirectUrl = `${SITE_URL}/regno.html?r=${encodeURIComponent(String(record.realm_key ?? ''))}#${opera ? 'w' : 'p'}-${safeId}`;
       if (record.mature) {
         ogDescription = OG18_TEXT;
@@ -106,7 +107,7 @@ Deno.serve(async (req: Request) => {
       filePath = `rg/${safeId}.html`;
       ogTitle = record.name || 'LUX COMICS & MEDUSA COMICS';
       ogDescription = String(record.motto || record.about || '').slice(0, 200);
-      ogImage = String(record.cover || record.crest || '') || `${SITE_URL}/og-image.jpg`;
+      ogImage = realmFile(String(record.cover || record.crest || ''), SUPABASE_URL) || `${SITE_URL}/og-image.jpg`;
       redirectUrl = `${SITE_URL}/regno.html?r=${encodeURIComponent(safeId)}`;
     } else {
       filePath = `s/${safeId}.html`;
@@ -129,6 +130,15 @@ Deno.serve(async (req: Request) => {
   }
 });
 
+/* v373: nei regni le copertine sono salvate come percorso dentro il secchio
+   «realm-files», non come indirizzo intero: qui diventa un indirizzo vero,
+   che è quello che serve alle anteprime (e al bollino 18+). */
+function realmFile(path: string, supabaseUrl: string): string {
+  if (!path) return '';
+  if (/^https?:\/\//i.test(path)) return path;
+  const safe = path.split('/').map(encodeURIComponent).join('/');
+  return `${supabaseUrl}/storage/v1/object/public/${REALM_BUCKET}/${safe}`;
+}
 function esc(s: string): string {
   return String(s).replace(/[&<>"']/g, (c) => (
     { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' } as Record<string, string>
