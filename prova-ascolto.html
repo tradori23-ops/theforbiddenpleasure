@@ -17,8 +17,8 @@
   .finta .tondi{display:flex;gap:10px;margin-top:14px;}
   .finta .tondi i{width:46px;height:46px;border-radius:50%;border:1px solid rgba(201,162,77,.4);display:block;}
   /* ---- le tre misure ---- */
-  .m-grande .rd-home-art{width:148px;height:148px;margin-inline-end:30px;}
-  .m-grande .rd-home-song{font-size:24px;}
+  .m-grande .rd-home-art{width:140px;height:140px;margin-inline-end:20px;}
+  .m-grande .rd-home-song{font-size:23px;}
   .m-grande .rd-home-artist{font-size:18px;}
   .m-grande .rd-home-station{font-size:15px;}
   .m-grande .rd-home{padding:18px;gap:18px;}
@@ -26,12 +26,12 @@
   .m-grande .rd-home .rd-bbtn .rd-ico{width:22px;height:22px;}
   .m-grande .rd-home .rd-bbtn.ghost{width:44px;height:44px;}
   .m-molto .rd-home{flex-direction:column;align-items:stretch;padding:18px;gap:14px;}
-  .m-molto .rd-home-art{width:100%;height:auto;aspect-ratio:1/1;max-width:340px;margin:0 auto;}
+  .m-molto .rd-home-art{width:100%;height:auto;aspect-ratio:1/1;max-width:230px;margin:0 auto;}
   .m-molto .rd-home-disc{display:none;}
   .m-molto .rd-home-sleeve{border-radius:16px;}
-  .m-molto .rd-home-song{font-size:27px;-webkit-line-clamp:3;}
-  .m-molto .rd-home-artist{font-size:19px;white-space:normal;}
-  .m-molto .rd-home-station{font-size:15px;}
+  .m-molto .rd-home-song{font-size:25px;-webkit-line-clamp:3;text-align:center;}
+  .m-molto .rd-home-artist{font-size:18px;white-space:normal;text-align:center;}
+  .m-molto .rd-home-station{font-size:15px;justify-content:center;}
   .m-molto .rd-home-ctl{justify-content:center;gap:14px;margin-top:4px;}
   .m-molto .rd-home .rd-bbtn{width:60px;height:60px;}
   .m-molto .rd-home .rd-bbtn .rd-ico{width:24px;height:24px;}
@@ -112,7 +112,7 @@
   var dice = document.getElementById('dice');
   var testi = {
     ora: "Le misure di adesso: copertina 116 px.",
-    grande: "Copertina 148 px, testi e tasti più grandi.",
+    grande: "Copertina 140 px, testi e tasti più grandi.",
     molto: "Copertina grande in alto, tutta la larghezza; testo e tasti sotto."
   };
   function scegli(gruppo, attr, classe, val){
