@@ -1385,6 +1385,20 @@ Object.assign(STR.hi, {"apptab.shareHide": "इस बटन को हमेश
 Object.assign(STR.bn, {"apptab.shareHide": "এই বোতামটি চিরতরে লুকান"});
 Object.assign(STR.ar, {"apptab.shareHide": "إخفاء هذا الزر نهائيًا"});
 Object.assign(STR.pnb, {"apptab.shareHide": "ایہہ بٹن ہمیشہ لئی لکاؤ"});
+Object.assign(STR.it, {"fr.earsTitle": "Ascoltano ora"});
+Object.assign(STR.en, {"fr.earsTitle": "Listening now"});
+Object.assign(STR.es, {"fr.earsTitle": "Escuchan ahora"});
+Object.assign(STR.fr, {"fr.earsTitle": "À l’écoute"});
+Object.assign(STR.de, {"fr.earsTitle": "Hören gerade"});
+Object.assign(STR.pt, {"fr.earsTitle": "Ouvindo agora"});
+Object.assign(STR.ro, {"fr.earsTitle": "Ascultă acum"});
+Object.assign(STR.ru, {"fr.earsTitle": "Слушают сейчас"});
+Object.assign(STR.zh, {"fr.earsTitle": "正在收听"});
+Object.assign(STR.ja, {"fr.earsTitle": "いま聴いている人"});
+Object.assign(STR.hi, {"fr.earsTitle": "अभी सुन रहे हैं"});
+Object.assign(STR.bn, {"fr.earsTitle": "এখন শুনছেন"});
+Object.assign(STR.ar, {"fr.earsTitle": "يستمعون الآن"});
+Object.assign(STR.pnb, {"fr.earsTitle": "ہُن سُن رہے نیں"});
 // v284: il bollino del meteo, accanto al logo
 Object.assign(STR.it, {"meteo.open": "Apri il meteo"});
 Object.assign(STR.en, {"meteo.open": "Open the weather"});
@@ -32610,6 +32624,47 @@ function luxRadioHomePlace(sec, hero){
   var ah = luxRadioHomeAfter(hero);
   if(sec.previousElementSibling !== ah || sec.parentNode !== ah.parentNode) ah.parentNode.insertBefore(sec, ah.nextSibling);
 }
+/* ---- v372: le candele di chi ascolta, accanto al riquadro (schermi larghi) ----
+   Una candela per ogni persona che sta ascoltando. Chi ha acceso «mostra cosa
+   ascolto» ha il suo volto e il suo nome; per tutti gli altri la candela e'
+   accesa lo stesso ma senza volto, perche' il numero arriva da un conteggio
+   che non dice chi sono. La tua candela e' sempre la prima. */
+var RD_EARS_MAX = 4;
+function luxRadioEarsMe(){
+  var me = typeof LXN !== 'undefined' && LXN && LXN.me ? LXN.me : null;
+  return me && me.id ? me : null;
+}
+function luxRadioEarsAnon(i){
+  return '<span class="lx-cdl is-anon"><span class="lx-halo" aria-hidden="true"></span>' + lxnFlame(i) +
+    '<span class="lx-face" aria-hidden="true"></span></span>';
+}
+function luxRadioEarsHtml(){
+  var rows = (LF.rows || []).filter(function(r){ return r && r.kind === 'radio' && LF.prof[r.user_id]; });
+  var prof = rows.map(function(r){ return LF.prof[r.user_id]; });
+  var altri = Math.max(LF.n || 0, prof.length); // il conteggio comprende chi non si mostra
+  var me = luxRadioEarsMe(), tot = altri + (me ? 1 : 0);
+  if(!tot) return '';
+  var out = '', i = 0, posti = RD_EARS_MAX;
+  if(me){ out += lxnCandle(me, true, 0, false, false); posti--; i++; }
+  var conNome = prof.slice(0, posti);
+  conNome.forEach(function(pr){ out += lxnCandle(pr, false, i++, false, false); posti--; });
+  var senzaNome = altri - conNome.length, mostra = Math.min(senzaNome, posti);
+  for(var k = 0; k < mostra; k++){ out += luxRadioEarsAnon(i++); senzaNome--; }
+  if(senzaNome > 0) out += lxnMore(senzaNome, false);
+  var sotto = conNome.length ? lxnNames(conNome) : altri ? t('now.more').replace('{n}', altri) : '';
+  return '<p class="rd-ears-t">' + escapeHtml(t('fr.earsTitle')) + '</p>' +
+    '<span class="lx-niche" aria-hidden="true">' + out + '</span>' +
+    (sotto ? '<p class="rd-ears-n">' + escapeHtml(sotto) + '</p>' : '');
+}
+function luxRadioEarsPaint(){
+  var box = document.querySelector('#luxRadioHome .rd-ears');
+  if(!box) return;
+  var h = LR.st ? luxRadioEarsHtml() : '';
+  if(box.getAttribute('data-k') === h) return;
+  box.setAttribute('data-k', h);
+  luxRadioSetHtml(box, h);
+  box.hidden = !h;
+}
 function luxRadioText(root, sel, txt){
   var el = root.querySelector(sel);
   if(!el) return;
@@ -32662,6 +32717,7 @@ function luxRadioHomeCard0(){
             '<button type="button" class="rd-bbtn ghost" data-rd-stop aria-label="' + escapeHtml(t('radio.stop')) + '">' + lrIco('x') + '</button>' +
           '</div>' +
         '</div>' +
+        '<div class="rd-ears" hidden></div>' + // v372: le candele di chi ascolta
         '<p class="rd-admin" hidden></p>' +
       '</div>';
   }
@@ -32695,6 +32751,7 @@ function luxRadioHomePaint(sec){
     b.classList.toggle('is-tap', !!LR.needTap);
   }
   luxRadioText(box, '.rd-admin', luxRadioAdminText());
+  luxRadioEarsPaint(); // v372
 }
 function luxRadioHomeWatch(sec){
   if(LRV.homeObsEl === (sec || null)) return;
@@ -33914,7 +33971,7 @@ function luxRadioInit(){
    gli amici, e solo se l'hanno acceso. Mentre si ascolta la riga si aggiorna quando cambia qualcosa e ogni 2 minuti:
    chi non la aggiorna da più di 6 minuti non sta più ascoltando (per esempio ha chiuso il sito). Gli amici si guardano
    ogni 30 secondi, solo mentre si vedono (pagina visibile, con la Radio aperta o nella Home). */
-var LF = { uid: '', share: null, shareAt: 0, off: false, mine: '', pushT: null, hb: null, rows: [], prof: {}, loadAt: 0, loading: false, song: null, songEl: null };
+var LF = { uid: '', share: null, shareAt: 0, off: false, mine: '', pushT: null, hb: null, rows: [], prof: {}, loadAt: 0, loading: false, song: null, songEl: null, n: 0, nAt: 0, nLoading: false };
 var LF_ACTIVE = 6 * 60e3; // da quanto tempo al massimo l'ultima notizia di chi sta ascoltando
 function luxFrUid(){ try { var s = typeof getSession === 'function' ? getSession() : null; return s && s.access_token && s.user && s.user.id ? String(s.user.id) : ''; } catch(e){ return ''; } }
 function luxFrReady(){ return Promise.resolve(typeof refreshSessionIfNeeded === 'function' ? refreshSessionIfNeeded() : true).catch(function(){}); }
@@ -33991,17 +34048,23 @@ function luxFrSetShare(on){
 function luxFrPushSoon(){ clearTimeout(LF.pushT); LF.pushT = setTimeout(function(){ LF.pushT = null; luxFrPush(false); }, 1500); }
 function luxFrPush(beat){
   var uid = luxFrUid();
-  if(!uid || LF.off || LF.share !== true || uid !== LF.uid){ luxFrBeat(); return; }
-  var now = luxFrNow(), key = JSON.stringify(now);
+  if(!uid || LF.off || uid !== LF.uid){ luxFrBeat(); return; }
+  /* v372: anche chi non condivide manda la presenza, ma senza titolo, artista,
+     radio ne' copertina. Le regole della tabella tengono quella riga visibile
+     solo a lui: serve a contare le candele, che per lui restano senza volto. */
+  var full = luxFrNow(), share = LF.share === true;
+  var now = share ? full
+    : { playing: full.playing, kind: full.kind, item_id: null, title: '', artist: '', station: '', cover: '', mature: false };
+  var key = (share ? 'S' : 'A') + JSON.stringify(now);
   if(!beat && key === LF.mine) return; // niente di nuovo
   if(!beat && !LF.mine && !now.playing) return; // (non stavo ascoltando neanche prima)
   LF.mine = key;
-  luxFrSend(Object.assign({ user_id: uid, share: true }, now)).then(function(ok){ if(!ok && LF.mine === key) LF.mine = ''; });
+  luxFrSend(Object.assign({ user_id: uid, share: share }, now)).then(function(ok){ if(!ok && LF.mine === key) LF.mine = ''; });
   luxFrBeat();
 }
 // mentre si ascolta: ogni 2 minuti la riga si rinnova
 function luxFrBeat(){
-  var on = LF.share === true && !LF.off && luxFrNow().playing;
+  var on = !LF.off && luxFrNow().playing; // (v372: il battito vale anche per chi non condivide)
   if(on && !LF.hb) LF.hb = setInterval(function(){ luxFrPush(true); }, 120000);
   if(!on && LF.hb){ clearInterval(LF.hb); LF.hb = null; }
 }
@@ -34026,6 +34089,18 @@ function luxFrLoad(force){
     return luxFrProfiles(LF.rows.map(function(x){ return x.user_id; }));
   }).catch(function(){}).then(function(){ LF.loading = false; luxFrPaintAll(); });
 }
+/* v372: quante persone stanno ascoltando in tutto. La risposta e' un numero
+   solo: chi non condivide non viene nominato da nessuna parte. */
+function luxFrCountLoad(force){
+  if(LF.off || !SUPABASE_URL) return Promise.resolve();
+  if(LF.nLoading || (!force && Date.now() - LF.nAt < 25000)) return Promise.resolve();
+  LF.nLoading = true; LF.nAt = Date.now();
+  return fetch(SUPABASE_URL + '/rest/v1/rpc/lux_radio_listeners', { method: 'POST', headers: luxFrHeaders(true), body: '{}' })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(n){ if(typeof n === 'number' && n !== LF.n){ LF.n = n; luxRadioEarsPaint(); } })
+    .catch(function(){})
+    .then(function(){ LF.nLoading = false; });
+}
 function luxFrProfiles(ids){
   ids = ids.filter(function(id, i){ return ids.indexOf(id) === i && !LF.prof[id]; });
   if(!ids.length) return Promise.resolve();
@@ -34036,7 +34111,7 @@ function luxFrProfiles(ids){
 }
 // si guardano gli amici solo quando si possono vedere: pagina visibile, con la Radio aperta o nella Home
 function luxFrWanted(){ return !!luxFrUid() && !LF.off && document.visibilityState === 'visible' && !!(document.getElementById('luxRadio') || LRN.el || luxRadioHomeHero() || document.getElementById('luxtifyRadioSection')); } // (v300: anche in Luxtify)
-function luxFrTick(){ if(luxFrWanted()) luxFrLoad(false); }
+function luxFrTick(){ if(luxFrWanted()){ luxFrLoad(false); luxFrCountLoad(false); } }
 
 /* ---- come si vedono ---- */
 function luxFrName(id){ var p = LF.prof[id]; return (p && p.display_name) || t('fr.someone'); }
@@ -34110,7 +34185,7 @@ function luxFrPaintHome(){
   luxRadioSetHtml(sec, '<div class="section-head"><div><h2>' + escapeHtml(t('fr.homeTitle')) + '</h2></div></div>' +
     '<div class="fr-card"><div class="fr-list">' + rows.map(luxFrRowHtml).join('') + '</div>' + (LF.share !== true ? luxFrSwitchHtml(t('fr.shareMe')) : '') + '</div>');
 }
-function luxFrPaintAll(){ luxFrPaintRadio(); luxFrPaintNp(); luxFrPaintHome(); luxFrPaintLx(); } // (v300: anche in Luxtify)
+function luxFrPaintAll(){ luxFrPaintRadio(); luxFrPaintNp(); luxFrPaintHome(); luxFrPaintLx(); luxRadioEarsPaint(); } // (v300: anche in Luxtify)
 // la radio è cambiata (luxRadioUi): si dice agli amici (se è acceso) e si ridisegna
 function luxFrSync(){ luxFrPushSoon(); luxFrPaintHome(); luxFrPaintRadio(); luxFrPaintLx(); }
 function luxFrClick(e){

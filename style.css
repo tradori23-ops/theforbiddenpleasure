@@ -11424,3 +11424,36 @@ body.theme-light .rd-sala{opacity:.92;}
   .rd-home-sec .rd-home .rd-bbtn .rd-ico{width:24px;height:24px;}
   .rd-home-sec .rd-home .rd-bbtn.ghost{width:48px;height:48px;}
 }
+
+/* ---- v372: su schermi larghi il riquadro «In ascolto» piu' grande, con le
+   candele di chi ascolta a fianco. La candela senza volto e' di chi non ha
+   acceso «mostra cosa ascolto»: e' accesa come le altre, ma resta anonima. */
+/* sul telefono le candele non ci stanno: il riquadro resta com'e' */
+.rd-home-sec .rd-ears{display:none;}
+@media (min-width:700px){
+  .rd-home-sec .rd-home{padding:22px 24px;gap:22px;}
+  .rd-home-sec .rd-home-art{width:168px;height:168px;margin-inline-end:42px;}
+  .rd-home-sec .rd-home-song{font-size:26px;}
+  .rd-home-sec .rd-home-artist{font-size:19px;}
+  .rd-home-sec .rd-home-station{font-size:15px;margin-top:7px;}
+  .rd-home-sec .rd-home-state{font-size:16px;}
+  .rd-home-sec .rd-home .rd-bbtn{width:56px;height:56px;}
+  .rd-home-sec .rd-home .rd-bbtn .rd-ico{width:22px;height:22px;}
+  .rd-home-sec .rd-home .rd-bbtn.ghost{width:46px;height:46px;}
+  .rd-home-sec .rd-ears{display:flex;flex:none;flex-direction:column;align-items:center;gap:2px;
+    max-width:330px;padding:0 6px 0 22px;margin-inline-start:auto;
+    border-inline-start:1px solid rgba(201,162,77,.22);}
+  .rd-home-sec .rd-ears[hidden]{display:none!important;}
+  .rd-home-sec .rd-ears-t{margin:0;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--rd-dim);}
+  .rd-home-sec .rd-ears .lx-niche{height:92px;padding:0 10px 14px;gap:10px;}
+  .rd-home-sec .rd-ears-n{margin:0;font-size:15px;line-height:1.25;color:var(--rd-dim);text-align:center;}
+  .rd-home-sec .rd-home-ctl{margin-inline-start:22px;}
+}
+.lx-cdl.is-anon .lx-face{position:relative;display:block;width:40px;height:40px;border-radius:50%;
+  background:radial-gradient(circle at 50% 36%,rgba(240,211,138,.22),rgba(42,26,29,.95) 62%);
+  box-shadow:0 0 0 2px rgba(201,162,77,.45),0 0 14px 3px rgba(255,170,70,.18);}
+.lx-cdl.is-anon .lx-face::before{content:'';position:absolute;left:50%;top:26%;width:13px;height:13px;
+  margin-inline-start:-6.5px;border-radius:50%;background:rgba(240,211,138,.42);}
+.lx-cdl.is-anon .lx-face::after{content:'';position:absolute;left:50%;bottom:16%;width:24px;height:12px;
+  margin-inline-start:-12px;border-radius:12px 12px 0 0;background:rgba(240,211,138,.42);}
