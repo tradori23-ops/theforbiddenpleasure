@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prova — «In ascolto» su desktop</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+  body{margin:0;background:#0b0607;color:#f0e4cd;font-family:'Cormorant Garamond',Georgia,serif;
+    padding:18px 18px calc(130px + env(safe-area-inset-bottom,0px));}
+  .avviso{max-width:1180px;margin:0 auto 18px;border:1px dashed rgba(201,162,77,.4);border-radius:14px;
+    padding:12px 16px;font-size:16px;color:#a89a7c;}
+  .avviso b{color:#e3c273;}
+  /* ---- B: riquadro più grande ---- */
+  @media (min-width:700px){
+    .v-grande .rd-home{padding:22px 24px;gap:22px;}
+    .v-grande .rd-home-art{width:168px;height:168px;margin-inline-end:42px;}
+    .v-grande .rd-home-song{font-size:26px;}
+    .v-grande .rd-home-artist{font-size:19px;}
+    .v-grande .rd-home-station{font-size:15px;margin-top:7px;}
+    .v-grande .rd-home-state{font-size:16px;}
+    .v-grande .rd-home .rd-bbtn{width:56px;height:56px;}
+    .v-grande .rd-home .rd-bbtn .rd-ico{width:22px;height:22px;}
+    .v-grande .rd-home .rd-bbtn.ghost{width:46px;height:46px;}
+  }
+  /* ---- la colonna di chi ascolta ---- */
+  .rd-ears{display:none;}
+  @media (min-width:700px){
+    .v-candele .rd-ears{display:flex;flex:none;flex-direction:column;align-items:center;gap:2px;
+      max-width:320px;padding:0 6px 0 22px;margin-inline-start:auto;
+      border-inline-start:1px solid rgba(201,162,77,.22);}
+    .v-candele .rd-ears-t{margin:0;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.12em;
+      text-transform:uppercase;color:#a89a7c;}
+    .v-candele .rd-ears .lx-niche{height:92px;padding:0 10px 14px;gap:10px;}
+    .v-candele .rd-ears-n{margin:0;font-size:15px;line-height:1.25;color:#a89a7c;text-align:center;}
+    .v-candele .rd-home-ctl{margin-inline-start:22px;}
+  }
+  .v-nessuna .rd-ears{display:none!important;}
+  /* ---- pulsantiera ---- */
+  .barra{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));
+    background:rgba(11,6,7,.96);border-top:1px solid rgba(201,162,77,.3);}
+  .barra h3{margin:0 0 7px;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.12em;
+    text-transform:uppercase;color:#a89a7c;}
+  .barra .fila{display:flex;gap:8px;max-width:760px;margin:0 auto 9px;}
+  .barra button{flex:1;padding:11px 8px;border-radius:12px;border:1px solid rgba(201,162,77,.38);
+    background:#160d0e;color:#e3c273;font-family:'Space Mono',monospace;font-size:12px;cursor:pointer;}
+  .barra button[aria-pressed="true"]{background:#6e1423;color:#fff;border-color:#c9a24d;}
+  .barra p{margin:0;font-size:14px;color:#a89a7c;text-align:center;}
+</style>
+</head>
+<body class="v-ora v-nessuna">
+
+<p class="avviso">Questa prova si guarda <b>da computer</b>, con la finestra larga. Sul telefono resta la copertina grande con il testo sotto, che hai già.</p>
+
+<section class="section rd-home-sec" id="riquadro">
+  <div class="section-head"><div><h2>In ascolto</h2></div>
+    <button type="button" class="rd-home-change"><svg class="rd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 7h-2.6l2.3-2.3-1.4-1.4L14.6 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2m-9 11H4v-9h7zm7.5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0-5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/></svg><span>Cambia radio</span></button>
+  </div>
+  <div class="rd-home has-art is-playing" style="--rd-h:8">
+    <div class="rd-home-bg" aria-hidden="true"><img src="personaggi/lucifera.jpg" alt="" decoding="async"></div>
+    <button type="button" class="rd-home-art" aria-label="Apri">
+      <span class="rd-home-disc" aria-hidden="true"><span class="rd-home-vinyl"><img src="personaggi/lucifera.jpg" alt="" decoding="async"></span></span>
+      <span class="rd-home-sleeve"><img src="personaggi/lucifera.jpg" alt="" decoding="async"></span>
+    </button>
+    <div class="rd-home-tx">
+      <button type="button" class="rd-home-open">
+        <span class="rd-home-state"><span class="rd-home-ind" data-k="eq" aria-hidden="true"><span class="rd-eq"><i></i><i></i><i></i></span></span><span class="rd-home-st" dir="auto">In onda</span></span>
+        <span class="rd-home-song" dir="auto">This Is Me</span>
+        <span class="rd-home-artist" dir="auto">Keala Settle &amp; The Greatest Showman Ensemble</span>
+        <span class="rd-home-station"><span class="rd-home-mini" aria-hidden="true"><span class="rd-logo xs"><b>HL</b></span></span><span dir="auto">Heart London 106.2</span></span>
+      </button>
+      <div class="rd-home-ctl">
+        <button type="button" class="rd-bbtn rd-home-play" data-k="pause" aria-label="Metti in pausa"><svg class="rd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5h3v14H8zm5 0h3v14h-3z"/></svg></button>
+        <button type="button" class="rd-bbtn ghost" aria-label="Chiudi"><svg class="rd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 10.6 5-5 1.4 1.4-5 5 5 5-1.4 1.4-5-5-5 5L5.6 17l5-5-5-5L7 5.6z"/></svg></button>
+      </div>
+    </div>
+    <div class="rd-ears">
+      <p class="rd-ears-t">Ascoltano ora</p>
+      <span class="lx-niche">
+        <span class="lx-cdl is-me"><span class="lx-halo" aria-hidden="true"></span><span class="lx-flame" style="--fd:1.70s;--fdl:-0.00s" aria-hidden="true"></span><img src="personaggi/nox.jpg" alt=""><span class="lx-tu" aria-hidden="true">tu</span></span>
+        <span class="lx-cdl"><span class="lx-halo" aria-hidden="true"></span><span class="lx-flame" style="--fd:1.93s;--fdl:-0.37s" aria-hidden="true"></span><img src="personaggi/lucio.jpg" alt=""></span>
+        <span class="lx-cdl"><span class="lx-halo" aria-hidden="true"></span><span class="lx-flame" style="--fd:2.16s;--fdl:-0.74s" aria-hidden="true"></span><img src="personaggi/lilith.jpg" alt=""></span>
+        <span class="lx-cdl lx-cdl-more"><span class="lx-more">+2</span></span>
+      </span>
+      <p class="rd-ears-n">Lucio, Lilith e altre 2 persone</p>
+    </div>
+  </div>
+</section>
+
+<nav class="barra" aria-label="Prova">
+  <h3>Misura del riquadro</h3>
+  <div class="fila" id="misure">
+    <button type="button" data-v="ora" aria-pressed="true">Com'è adesso</button>
+    <button type="button" data-v="grande" aria-pressed="false">Più grande</button>
+  </div>
+  <h3>Chi ascolta, a fianco</h3>
+  <div class="fila" id="cand">
+    <button type="button" data-c="nessuna" aria-pressed="true">Senza</button>
+    <button type="button" data-c="candele" aria-pressed="false">Con le candele</button>
+  </div>
+  <p id="dice">Copertina 116 px, come adesso.</p>
+</nav>
+
+<script>
+(function(){
+  var b = document.body, dice = document.getElementById('dice');
+  var testi = { ora:"Copertina 116 px, come adesso.", grande:"Copertina 168 px, testi e tasti più grandi." };
+  function scegli(gruppo, attr, pref, val){
+    Array.prototype.forEach.call(gruppo.querySelectorAll('button'), function(x){
+      x.setAttribute('aria-pressed', String(x.getAttribute(attr) === val));
+    });
+    b.className = b.className.split(' ').filter(function(c){ return c && c.indexOf(pref) !== 0; }).join(' ') + ' ' + pref + val;
+  }
+  document.getElementById('misure').addEventListener('click', function(e){
+    var t = e.target.closest('button'); if(!t) return;
+    var v = t.getAttribute('data-v');
+    var c = b.className.indexOf('v-candele') >= 0 ? 'candele' : 'nessuna';
+    scegli(this, 'data-v', 'v-', v);
+    b.classList.add('v-' + c);
+    dice.textContent = testi[v];
+  });
+  document.getElementById('cand').addEventListener('click', function(e){
+    var t = e.target.closest('button'); if(!t) return;
+    var c = t.getAttribute('data-c');
+    var v = b.className.indexOf('v-grande') >= 0 ? 'grande' : 'ora';
+    Array.prototype.forEach.call(this.querySelectorAll('button'), function(x){
+      x.setAttribute('aria-pressed', String(x.getAttribute('data-c') === c));
+    });
+    b.className = 'v-' + v + ' v-' + c;
+  });
+})();
+</script>
+</body>
+</html>
