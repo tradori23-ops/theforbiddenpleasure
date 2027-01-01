@@ -1455,6 +1455,20 @@ Object.assign(STR.hi, {"rgnew.eyebrow": "राज्यों और कुल�
 Object.assign(STR.bn, {"rgnew.eyebrow": "রাজ্য ও অভিজাত ভূমি থেকে", "rgnew.title": "রক্ষকদের সাম্প্রতিক কাজ", "rgnew.all": "সব ভূমি →"});
 Object.assign(STR.ar, {"rgnew.eyebrow": "من الممالك والأراضي النبيلة", "rgnew.title": "أحدث أعمال الرعاة", "rgnew.all": "كل الأراضي ←"});
 Object.assign(STR.pnb, {"rgnew.eyebrow": "راجاں تے شریف دھرتیاں توں", "rgnew.title": "رکھوالیاں دے نویں کم", "rgnew.all": "ساریاں دھرتیاں →"});
+Object.assign(STR.it, {"rgnew.by": "di {name}"});
+Object.assign(STR.en, {"rgnew.by": "by {name}"});
+Object.assign(STR.es, {"rgnew.by": "de {name}"});
+Object.assign(STR.fr, {"rgnew.by": "par {name}"});
+Object.assign(STR.de, {"rgnew.by": "von {name}"});
+Object.assign(STR.pt, {"rgnew.by": "de {name}"});
+Object.assign(STR.ro, {"rgnew.by": "de {name}"});
+Object.assign(STR.ru, {"rgnew.by": "автор: {name}"});
+Object.assign(STR.zh, {"rgnew.by": "作者：{name}"});
+Object.assign(STR.ja, {"rgnew.by": "{name} 作"});
+Object.assign(STR.hi, {"rgnew.by": "{name} द्वारा"});
+Object.assign(STR.bn, {"rgnew.by": "{name}-এর"});
+Object.assign(STR.ar, {"rgnew.by": "بقلم {name}"});
+Object.assign(STR.pnb, {"rgnew.by": "{name} دا"});
 // v284: il bollino del meteo, accanto al logo
 Object.assign(STR.it, {"meteo.open": "Apri il meteo"});
 Object.assign(STR.en, {"meteo.open": "Open the weather"});
@@ -54894,13 +54908,18 @@ function luxHomeRealmWorkCard(w){
   var meta = [];
   if(w.series) meta.push(escapeHtml(w.series));
   if(w.chapter != null) meta.push(escapeHtml(t('rg.chapter').replace('{n}', w.chapter)));
+  /* v384: sotto il titolo il nome di chi l'ha fatto, e sotto ancora la terra
+     e il capitolo: tre righe corte invece di una lunga che finiva tagliata. */
+  var chi = String(w.author_name || '').trim();
+  var sotto = [escapeHtml(w._nome || r.name || w.realm_key)].concat(meta).join(' · ');
   return '<a class="cw-card" href="regno.html?r=' + encodeURIComponent(w.realm_key) + '#w-' + w.id + '">' +
     '<span class="cw-cov rg-card-cover' + (veil ? ' rg-cveil' : '') + '">' +
       (w.cover ? '<img src="' + escapeHtml(luxRealmFile(w.cover)) + '" alt="" loading="lazy" decoding="async">'
                : '<span class="rg-init">' + escapeHtml(String(w.title || '?').charAt(0)) + '</span>') +
       (w.mature ? '<span class="mature">18+</span>' : '') + '</span>' +
     '<span class="cw-tx"><b>' + escapeHtml(w.title || '') + '</b>' +
-      '<i>' + escapeHtml(w._nome || r.name || w.realm_key) + (meta.length ? ' · ' + meta.join(' · ') : '') + '</i></span></a>';
+      (chi ? '<em class="cw-by">' + escapeHtml(t('rgnew.by').replace('{name}', chi)) + '</em>' : '') +
+      '<i>' + sotto + '</i></span></a>';
 }
 function luxHomeRealmWorks(){
   var hero = luxRadioHomeHero();
