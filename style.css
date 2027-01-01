@@ -11399,16 +11399,20 @@ body.theme-light .rd-sala{opacity:.92;}
   .rd-overlay .rd-head{padding-top:calc(134px + env(safe-area-inset-top,0px));}
 }
 
-/* ---- v369: nella Home il riquadro «In ascolto» con la copertina grande ----
-   Sul telefono il disco di vinile finiva sotto il testo e lo rendeva
-   faticoso da leggere. Qui la copertina sta sopra, grande e quadrata, il
-   disco sparisce e testo e tasti vanno sotto, al centro, con tutta la
-   larghezza a disposizione. Sugli schermi larghi resta com'era: lo spazio
-   in orizzontale non manca e il testo si legge già bene. */
+/* ---- v369/v370: nella Home il riquadro «In ascolto» con la copertina grande ----
+   Sul telefono il disco di vinile finiva sotto il testo e lo rendeva faticoso
+   da leggere. Qui la copertina sta sopra, grande e quadrata, con il disco che
+   esce di lato ben visibile; testo e tasti vanno sotto, al centro, con tutta
+   la larghezza a disposizione. Mentre suona, copertina e disco insieme si
+   spostano a sinistra della meta' di quanto sporge il disco, cosi' il gruppo
+   resta centrato; da fermo il disco rientra e la copertina torna al centro.
+   Sugli schermi larghi resta com'era: lo spazio in orizzontale non manca. */
 @media (max-width:699px){
   .rd-home-sec .rd-home{flex-direction:column;align-items:stretch;padding:18px;gap:14px;}
-  .rd-home-sec .rd-home-art{width:100%;height:auto;aspect-ratio:1/1;max-width:230px;margin:0 auto;}
-  .rd-home-sec .rd-home-disc{display:none;}
+  .rd-home-sec .rd-home-art{width:200px;height:200px;margin:0 auto;
+    transition:inset-inline-start .7s cubic-bezier(.2,.8,.2,1);}
+  .rd-home-sec .rd-home.is-playing .rd-home-art,
+  .rd-home-sec .rd-home.is-loading .rd-home-art{inset-inline-start:-36px;}
   .rd-home-sec .rd-home-sleeve{border-radius:16px;}
   .rd-home-sec .rd-home-tx{align-items:center;text-align:center;}
   .rd-home-sec .rd-home-open{align-items:center;text-align:center;width:100%;}
