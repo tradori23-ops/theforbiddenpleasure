@@ -1,4 +1,4 @@
-// Edge Function: generate-preview-page  (versione v219; v289: i fumetti 18+)
+// Edge Function: generate-preview-page  (versione v219; v289: i fumetti 18+; v373: regni e terre nobili)
 // Quando nasce un titolo, un annuncio o una canzone, crea la paginetta con
 // l'anteprima social (t/<id>.html, a/<id>.html, s/<id>.html) e la carica su
 // GitHub, così GitHub Pages la serve subito.
@@ -20,7 +20,9 @@
 const SITE_URL = 'https://noxmorningstar.com';
 const GITHUB_OWNER = 'tradori23-ops';
 const GITHUB_REPO = 'theforbiddenpleasure';
-const TABLES = ['catalog', 'announcements', 'songs'];
+const TABLES = ['catalog', 'announcements', 'songs', 'realm_works', 'realm_posts', 'realms'];
+// dove sta la chiave della riga: i regni e le terre nobili usano «key», non «id»
+const PK: Record<string, string> = { realms: 'key' };
 const BUCKET = 'comic-pages'; // v289: dove stanno le copertine (pubblico)
 const OG18 = 'og18'; // v289: la cartella delle immagini 18+
 const OG18_TEXT = 'Fumetto 18+ (adults only) di LUX COMICS & MEDUSA COMICS: apri il link e conferma di avere almeno 18 anni.';
@@ -29,7 +31,8 @@ Deno.serve(async (req: Request) => {
   try {
     const payload = await req.json().catch(() => ({}));
     const table = String(payload?.table ?? '');
-    const id = payload?.record?.id;
+    const pk = PK[table] ?? 'id';
+    const id = payload?.record?.[pk];
     // v310: controllo del bollino 18+ senza scrivere niente: { "table": "og18-selftest" } → «bollino <byte> <somma>»
     if (table === 'og18-selftest') {
       const z = Uint8Array.from(atob(MASKS18_Z), (c) => c.charCodeAt(0));
@@ -51,14 +54,14 @@ Deno.serve(async (req: Request) => {
     }
 
     // i dati veri, dal database — mai quelli del messaggio
-    const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?id=eq.${encodeURIComponent(String(id))}&select=*&limit=1`, {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?${pk}=eq.${encodeURIComponent(String(id))}&select=*&limit=1`, {
       headers: { apikey: SERVICE_KEY, Authorization: `Bearer ${SERVICE_KEY}` },
     });
     const rows = res.ok ? await res.json() : [];
     const record = rows[0];
     if (!record) return new Response('Riga inesistente: niente da pubblicare', { status: 200 });
 
-    const safeId = String(record.id).replace(/[^a-zA-Z0-9_-]/g, '');
+    const safeId = String(record[pk]).replace(/[^a-zA-Z0-9_-]/g, '');
     if (!safeId) return new Response('Id non valido', { status: 200 });
     let filePath: string, ogTitle: string, ogDescription: string, ogImage: string, redirectUrl: string;
     let size: [number, number] | null = null; // v289: le misure dell'immagine, quando le sappiamo
@@ -81,6 +84,30 @@ Deno.serve(async (req: Request) => {
       ogDescription = String(record.body || '').slice(0, 200);
       ogImage = record.image_url || `${SITE_URL}/og-image.jpg`;
       redirectUrl = `${SITE_URL}/?announcement=${encodeURIComponent(record.id)}`;
+    } else if (table === 'realm_works' || table === 'realm_posts') {
+      // v373: le opere e gli avvisi dentro un regno o una terra nobile, cosi' anche
+      // chi tiene un regno ha l'anteprima vera quando condivide il proprio lavoro.
+      if (String(record.status ?? '') !== 'pubblicato') {
+        return new Response('Non ancora pubblicato: niente anteprima', { status: 200 });
+      }
+      const opera = table === 'realm_works';
+      filePath = `${opera ? 'w' : 'p'}/${safeId}.html`;
+      ogTitle = record.title || 'LUX COMICS & MEDUSA COMICS';
+      ogDescription = String((opera ? record.synopsis : record.body) ?? '').slice(0, 200);
+      ogImage = String((opera ? record.cover : record.image) ?? '') || `${SITE_URL}/og-image.jpg`;
+      redirectUrl = `${SITE_URL}/regno.html?r=${encodeURIComponent(String(record.realm_key ?? ''))}#${opera ? 'w' : 'p'}-${safeId}`;
+      if (record.mature) {
+        ogDescription = OG18_TEXT;
+        ogImage = await image18({ ...record, cover_url: ogImage }, safeId, SUPABASE_URL, SERVICE_KEY);
+        if (ogImage.indexOf(`/${OG18}/`) !== -1) size = [1200, 630];
+      }
+    } else if (table === 'realms') {
+      // v373: la pagina del regno o della terra nobile
+      filePath = `rg/${safeId}.html`;
+      ogTitle = record.name || 'LUX COMICS & MEDUSA COMICS';
+      ogDescription = String(record.motto || record.about || '').slice(0, 200);
+      ogImage = String(record.cover || record.crest || '') || `${SITE_URL}/og-image.jpg`;
+      redirectUrl = `${SITE_URL}/regno.html?r=${encodeURIComponent(safeId)}`;
     } else {
       filePath = `s/${safeId}.html`;
       ogTitle = record.title || 'LUX COMICS & MEDUSA COMICS';

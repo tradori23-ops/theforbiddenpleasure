@@ -18354,6 +18354,28 @@ function luxRealmShareItem(kind, x){
 }
 function luxRealmItemHash(kind, id){ return (kind === 'opera' ? 'w-' : kind === 'post' ? 'p-' : 'c-') + id; }
 function luxRealmItemUrl(it){ return LUX_SITE + '/regno.html?r=' + encodeURIComponent(it.key) + '#' + luxRealmItemHash(it.kind, it.id); }
+/* ---- v373: il link da condividere porta con se' copertina e titolo ----
+   Chi tiene un regno o una terra nobile ha ora le stesse anteprime dei titoli
+   dello Schedario: la funzione generate-preview-page scrive w/<id>.html per
+   le opere, p/<id>.html per gli avvisi e rg/<chiave>.html per il regno, e
+   WhatsApp, Facebook e Telegram leggono li' l'immagine giusta. Finche' la
+   paginetta non c'e' (lavori pubblicati prima di oggi, o appena creati) si
+   condivide il link diretto, esattamente come prima: non si rompe niente. */
+function luxRealmPvKind(kind){ return kind === 'opera' ? 'w' : kind === 'post' ? 'p' : ''; }
+// c'e' la paginetta? una domanda sola per cosa, poi la risposta resta in mente
+function luxRealmPvFetch(k, id){
+  if(!k || !id || typeof previewPagePath !== 'function') return Promise.resolve(false);
+  if(!LUX_REALM.pv) LUX_REALM.pv = {};
+  var key = k + ':' + id;
+  if(LUX_REALM.pv[key] !== undefined) return Promise.resolve(LUX_REALM.pv[key]);
+  return fetch(previewPagePath(k, id), { method: 'HEAD', cache: 'no-store' })
+    .then(function(r){ return (LUX_REALM.pv[key] = r.ok); }, function(){ return (LUX_REALM.pv[key] = false); });
+}
+function luxRealmPvAsk(kind, id){ return luxRealmPvFetch(luxRealmPvKind(kind), id); }
+function luxRealmShareUrl(it){
+  var k = luxRealmPvKind(it.kind);
+  return k && LUX_REALM.pv && LUX_REALM.pv[k + ':' + it.id] === true ? previewPagePath(k, it.id) : luxRealmItemUrl(it);
+}
 function luxRealmNameOf(key, name, info){ if(luxIsTerra(key)) return name || luxTerraName(info || LUX_TERRE.by[key]); return name || t('rg.def.' + key); } // v330
 function luxRealmCrestFor(key, cls, info){
   if(luxIsTerra(key)) return luxTerraCrestHtml(key, info || LUX_TERRE.by[key] || null, cls); // v330: il logo di una terra
@@ -18513,8 +18535,11 @@ document.addEventListener('load', function(e){ var im = e.target; if(im && im.ta
 // ---- Condividi: le app, e l'immagine per i social in tre formati
 function luxRealmMatureOk(){ try { return typeof matureOnThisVisit === 'function' && matureOnThisVisit(); } catch(e){ return false; } }
 function luxRealmShareOpen(it){
+  luxRealmPvAsk(it.kind, it.id).then(function(){ luxRealmShareNow(it); }, function(){ luxRealmShareNow(it); });
+}
+function luxRealmShareNow(it){
   var nm = luxRealmNameOf(it.key, it.name), hide = it.mature, img = it.img ? luxRealmFile(it.img) : '';
-  openSharePanel({ title: it.title, sub: nm, text: t(luxIsTerra(it.key) ? 'tnr.shareText' : 'rg.shareText').replace('{title}', it.title).replace('{realm}', nm), url: luxRealmItemUrl(it),
+  openSharePanel({ title: it.title, sub: nm, text: t(luxIsTerra(it.key) ? 'tnr.shareText' : 'rg.shareText').replace('{title}', it.title).replace('{realm}', nm), url: luxRealmShareUrl(it),
     image: hide ? '' : img, cover: hide ? '' : img, extra: function(box){ luxRealmShareExtra(box, it); } });
 }
 var LUX_RG_FMT = { post: [1080, 1350], square: [1080, 1080], story: [1080, 1920] };
@@ -18552,7 +18577,7 @@ function luxRealmShareExtra(box, it){
         if(!blob){ msg(t('rg.simgFail')); return; }
         if(a.getAttribute('data-rgs') === 'share'){
           var file = new File([blob], name, { type: 'image/png' });
-          if(navigator.canShare && navigator.canShare({ files: [file] })) navigator.share({ files: [file], title: it.title, text: t(luxIsTerra(it.key) ? 'tnr.shareText' : 'rg.shareText').replace('{title}', it.title).replace('{realm}', luxRealmNameOf(it.key, it.name)) + ' ' + luxRealmItemUrl(it) }).catch(function(){});
+          if(navigator.canShare && navigator.canShare({ files: [file] })) navigator.share({ files: [file], title: it.title, text: t(luxIsTerra(it.key) ? 'tnr.shareText' : 'rg.shareText').replace('{title}', it.title).replace('{realm}', luxRealmNameOf(it.key, it.name)) + ' ' + luxRealmShareUrl(it) }).catch(function(){});
           else msg(t('rg.simgFail'));
           return;
         }
@@ -18608,7 +18633,7 @@ function luxRealmSocialDraw(cv, it, fmt){
     lines.forEach(function(l, i){ x.fillText(l, 64, ty + i * 60); });
     x.fillStyle = look.a; x.font = '600 34px "Crimson Pro", Georgia, serif';
     x.fillText('noxmorningstar.com', 64, textBot - 8);
-    if(typeof qrcode !== 'undefined') try { var q = luxQrCanvas(luxRealmItemUrl(it), qrS); x.fillStyle = '#fff'; luxRgRound(x, W - 64 - qrS - 10, textBot - qrS - 10, qrS + 20, qrS + 20, 18); x.fill(); x.drawImage(q, W - 64 - qrS, textBot - qrS, qrS, qrS); } catch(e){}
+    if(typeof qrcode !== 'undefined') try { var q = luxQrCanvas(luxRealmShareUrl(it), qrS); x.fillStyle = '#fff'; luxRgRound(x, W - 64 - qrS - 10, textBot - qrS - 10, qrS + 20, qrS + 20, 18); x.fill(); x.drawImage(q, W - 64 - qrS, textBot - qrS, qrS, qrS); } catch(e){}
     // la foto: intera, nella cornice, fra l'alto e il basso
     var areaT = y + 128, areaB = textBot - Math.max(qrS + 40, tH + 110), aw = W - 128, ah = Math.max(200, areaB - areaT);
     if(im){
@@ -54920,8 +54945,18 @@ function luxFbRealmFollow(btn){
     luxToast(t(on ? 'rg.followed' : 'rg.unfollowed').replace('{name}', luxRealmName(d)));
   }, function(e){ btn.disabled = false; luxToast(luxRealmErr(e.code)); });
 }
+/* v373: anche il regno (o la terra nobile) ha la sua paginetta d'anteprima,
+   rg/<chiave>.html; se non c'e' ancora si condivide il link diretto. */
+function luxRealmHomeShareUrl(){
+  var dir = LUX_SITE + '/regno.html?r=' + encodeURIComponent(LUX_REALM.key);
+  if(!LUX_REALM.pv || typeof previewPagePath !== 'function') return dir;
+  return LUX_REALM.pv['rg:' + LUX_REALM.key] === true ? previewPagePath('rg', LUX_REALM.key) : dir;
+}
 function luxFbRealmShare(){
-  var d = LUX_REALM.d, url = LUX_SITE + '/regno.html?r=' + encodeURIComponent(LUX_REALM.key), title = 'LUX COMICS — ' + luxRealmName(d);
+  luxRealmPvFetch('rg', LUX_REALM.key).then(function(){ luxFbRealmShareNow(); }, function(){ luxFbRealmShareNow(); });
+}
+function luxFbRealmShareNow(){
+  var d = LUX_REALM.d, url = luxRealmHomeShareUrl(), title = 'LUX COMICS — ' + luxRealmName(d);
   if(navigator.share){ navigator.share({ title: title, url: url }).catch(function(){}); return; }
   luxCopyText(url).then(function(ok){ luxToast(ok === false ? t('share.manual') + ' ' + url : t('share.copied')); });
 }
