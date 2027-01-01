@@ -18446,7 +18446,14 @@ function luxRealmShareUrl(it){
   var k = luxRealmPvKind(it.kind);
   return k && LUX_REALM.pv && LUX_REALM.pv[k + ':' + it.id] === true ? previewPagePath(k, it.id) : luxRealmItemUrl(it);
 }
-function luxRealmNameOf(key, name, info){ if(luxIsTerra(key)) return name || luxTerraName(info || LUX_TERRE.by[key]); return name || t('rg.def.' + key); } // v330
+/* v385: i regni disegnati sulla mappa (Nottingham, Sussex) non hanno un nome
+   scritto nel database, e prendevano un nome di ripiego («Il Regno di Jack»).
+   Ora vale quello della mappa — «Contea di Nottingham» — già in 14 lingue. */
+function luxRealmDefName(key){
+  var k = 'map.dom.' + key, v = t(k);
+  return (v && v !== k) ? v : t('rg.def.' + key);
+}
+function luxRealmNameOf(key, name, info){ if(luxIsTerra(key)) return name || luxTerraName(info || LUX_TERRE.by[key]); return name || luxRealmDefName(key); } // v330, v385
 function luxRealmCrestFor(key, cls, info){
   if(luxIsTerra(key)) return luxTerraCrestHtml(key, info || LUX_TERRE.by[key] || null, cls); // v330: il logo di una terra
   if(info && info.crest) return '<span class="' + (cls || 'rg-crest') + ' rg-crest-img" aria-hidden="true"><img src="' + escapeHtml(luxRealmFile(info.crest)) + '" alt="" loading="lazy" decoding="async"></span>'; // v336
