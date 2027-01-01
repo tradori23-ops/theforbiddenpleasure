@@ -1441,6 +1441,20 @@ Object.assign(STR.hi, {"cw.tab": "कृतियाँ", "cw.hint": "बिन�
 Object.assign(STR.bn, {"cw.tab": "কাজ", "cw.hint": "যাঁরা রাজ্য বা অভিজাত ভূমি ছাড়াই প্রকাশ করেন, তাঁদের সাম্প্রতিক কাজ। যাঁদের আছে, তাঁরা সেগুলো নিজের পাতার উপরে পান।", "cw.empty": "এখনো কেউ নয়। রাজ্যহীন কেউ কাজ প্রকাশ করলে এখানে দেখা যাবে।", "cw.feed": "একটি নতুন কাজ"});
 Object.assign(STR.ar, {"cw.tab": "الأعمال", "cw.hint": "أحدث إصدارات من ينشرون دون أن يرعوا مملكة أو أرضًا نبيلة. من يرعى واحدة تظهر له في أعلى صفحته.", "cw.empty": "لا أحد بعد. حين ينشر أحدهم عملًا دون مملكة، سيظهر هنا.", "cw.feed": "عمل جديد"});
 Object.assign(STR.pnb, {"cw.tab": "کم", "cw.hint": "اوہناں دیاں نویاں چیزاں جیہڑے راج یا شریف دھرتی توں بغیر چھاپدے نیں۔ جیہڑے کول اے، اوہناں نوں اپنے ورقے دے اُتے ملدیاں نیں۔", "cw.empty": "ہالے کوئی نئیں۔ جدوں راج توں بغیر کوئی کم چھاپے گا، ایتھے وکھے گا۔", "cw.feed": "اک نواں کم"});
+Object.assign(STR.it, {"rgnew.eyebrow": "Dai regni e dalle terre nobili", "rgnew.title": "Ultimi lavori dei custodi", "rgnew.all": "Tutte le terre →"});
+Object.assign(STR.en, {"rgnew.eyebrow": "From realms and noble lands", "rgnew.title": "Latest works by the keepers", "rgnew.all": "All the lands →"});
+Object.assign(STR.es, {"rgnew.eyebrow": "De los reinos y las tierras nobles", "rgnew.title": "Últimos trabajos de los guardianes", "rgnew.all": "Todas las tierras →"});
+Object.assign(STR.fr, {"rgnew.eyebrow": "Des royaumes et des terres nobles", "rgnew.title": "Derniers travaux des gardiens", "rgnew.all": "Toutes les terres →"});
+Object.assign(STR.de, {"rgnew.eyebrow": "Aus Reichen und Adelsländern", "rgnew.title": "Neueste Werke der Hüter", "rgnew.all": "Alle Länder →"});
+Object.assign(STR.pt, {"rgnew.eyebrow": "Dos reinos e das terras nobres", "rgnew.title": "Últimos trabalhos dos guardiões", "rgnew.all": "Todas as terras →"});
+Object.assign(STR.ro, {"rgnew.eyebrow": "Din regate și ținuturi nobile", "rgnew.title": "Ultimele lucrări ale păstrătorilor", "rgnew.all": "Toate ținuturile →"});
+Object.assign(STR.ru, {"rgnew.eyebrow": "Из королевств и благородных земель", "rgnew.title": "Последние работы хранителей", "rgnew.all": "Все земли →"});
+Object.assign(STR.zh, {"rgnew.eyebrow": "来自领地与贵族之地", "rgnew.title": "守护者的最新作品", "rgnew.all": "所有领地 →"});
+Object.assign(STR.ja, {"rgnew.eyebrow": "王国と貴族領から", "rgnew.title": "守り手たちの最新作", "rgnew.all": "すべての領地 →"});
+Object.assign(STR.hi, {"rgnew.eyebrow": "राज्यों और कुलीन भूमियों से", "rgnew.title": "संरक्षकों की नवीनतम कृतियाँ", "rgnew.all": "सभी भूमियाँ →"});
+Object.assign(STR.bn, {"rgnew.eyebrow": "রাজ্য ও অভিজাত ভূমি থেকে", "rgnew.title": "রক্ষকদের সাম্প্রতিক কাজ", "rgnew.all": "সব ভূমি →"});
+Object.assign(STR.ar, {"rgnew.eyebrow": "من الممالك والأراضي النبيلة", "rgnew.title": "أحدث أعمال الرعاة", "rgnew.all": "كل الأراضي ←"});
+Object.assign(STR.pnb, {"rgnew.eyebrow": "راجاں تے شریف دھرتیاں توں", "rgnew.title": "رکھوالیاں دے نویں کم", "rgnew.all": "ساریاں دھرتیاں →"});
 // v284: il bollino del meteo, accanto al logo
 Object.assign(STR.it, {"meteo.open": "Apri il meteo"});
 Object.assign(STR.en, {"meteo.open": "Open the weather"});
@@ -52966,6 +52980,7 @@ function luxNavPageInit(file){
        ridisegnava dopo un cambio pagina e restava solo la barretta in basso.
        Si spengono da sole fuori dalla Home e quando non c'e' niente in onda. */
     go('radio', function(){ luxRadioHomeCard(); luxFrPaintHome(); });
+    go('lavoriRegni', function(){ luxHomeRealmWorks(); }); // v380
     go('viaggio', function(){
       if(luxRadioHomeHero()){
         luxTripPaint();
@@ -53051,6 +53066,7 @@ function __appInit(){
     loadMyCreationSession().then(function(){ refreshAdminUI(); refreshSupportSectionVisibility(); });
     initChatPage(); // deve aspettare che la sessione sia confermata, non solo che il catalogo sia caricato
     setupHomeRail(); // v220: il Taccuino della home, solo sugli schermi larghi
+    try { luxHomeRealmWorks(); } catch(e){ console.warn('[lavori regni]', e); } // v380
     scheduleSiteViewCount(); // v220: una visualizzazione per pagina aperta
     try { luxPeopleAfterSession(); } catch(e){ console.warn('[persone]', e); } // v255: «Completa il tuo profilo», il canale dall'avviso
   });
@@ -54809,6 +54825,78 @@ function luxDonPaint(){
         return '<a class="btn btn-ghost btn-sm" href="' + escapeHtml(String(P[d[0]])) + '" target="_blank" rel="noopener nofollow">' + escapeHtml(d[1]) + '</a>';
       }).join('') + '<p class="pf-donate-n">' + escapeHtml(t('pubProfile.supportNote')) + '</p>';
     box.hidden = false;
+  });
+}
+/* ---- v380: nella Home, gli ultimi lavori dei regni e delle terre nobili ----
+   In ordine alfabetico di regno — cosi' nessuno sta sempre davanti — e dentro
+   ogni regno dal piu' recente. Due per regno, al massimo dodici in tutto.
+   Le opere 18+ restano sotto il vetro opaco finche' non si apre la sezione. */
+var LUX_HRW = { rows: null, ask: null, at: 0, max: 12, perRealm: 2 };
+function luxHomeRealmWorksLoad(){
+  if(LUX_HRW.rows && Date.now() - LUX_HRW.at < 300000) return Promise.resolve(LUX_HRW.rows);
+  if(LUX_HRW.ask) return LUX_HRW.ask;
+  var u1 = SUPABASE_URL + '/rest/v1/realm_works?select=id,title,cover,mature,series,chapter,realm_key,published_at&status=eq.pubblicato&order=published_at.desc&limit=80';
+  var u2 = SUPABASE_URL + '/rest/v1/realms?select=key,name,kind';
+  LUX_HRW.ask = Promise.all([
+    fetch(u1, { headers: communityHeaders() }).then(function(r){ return r.ok ? r.json() : []; }),
+    fetch(u2, { headers: communityHeaders() }).then(function(r){ return r.ok ? r.json() : []; })
+  ]).then(function(res){
+    var by = {}; (res[1] || []).forEach(function(r){ if(r && r.key) by[r.key] = r; });
+    var out = (res[0] || []).filter(function(w){ return w && by[w.realm_key]; });
+    out.forEach(function(w){ w._realm = by[w.realm_key]; });
+    out.sort(function(a, b){
+      var na = String(a._realm.name || a.realm_key), nb = String(b._realm.name || b.realm_key);
+      var c = na.localeCompare(nb, luxLocale(), { sensitivity: 'base' });
+      return c || ((Date.parse(b.published_at || '') || 0) - (Date.parse(a.published_at || '') || 0));
+    });
+    var quanti = {}, keep = [];
+    out.forEach(function(w){
+      var k = w.realm_key, n = (quanti[k] = (quanti[k] || 0) + 1);
+      if(n <= LUX_HRW.perRealm && keep.length < LUX_HRW.max) keep.push(w);
+    });
+    LUX_HRW.at = Date.now();
+    return (LUX_HRW.rows = keep);
+  }).catch(function(){ LUX_HRW.at = Date.now(); return (LUX_HRW.rows = []); });
+  return LUX_HRW.ask;
+}
+function luxHomeRealmWorkCard(w){
+  var veil = w.mature && !matureVisible, r = w._realm || {};
+  var meta = [];
+  if(w.series) meta.push(escapeHtml(w.series));
+  if(w.chapter != null) meta.push(escapeHtml(t('rg.chapter').replace('{n}', w.chapter)));
+  return '<a class="cw-card" href="regno.html?r=' + encodeURIComponent(w.realm_key) + '#w-' + w.id + '">' +
+    '<span class="cw-cov rg-card-cover' + (veil ? ' rg-cveil' : '') + '">' +
+      (w.cover ? '<img src="' + escapeHtml(luxRealmFile(w.cover)) + '" alt="" loading="lazy" decoding="async">'
+               : '<span class="rg-init">' + escapeHtml(String(w.title || '?').charAt(0)) + '</span>') +
+      (w.mature ? '<span class="mature">18+</span>' : '') + '</span>' +
+    '<span class="cw-tx"><b>' + escapeHtml(w.title || '') + '</b>' +
+      '<i>' + escapeHtml(r.name || w.realm_key) + (meta.length ? ' · ' + meta.join(' · ') : '') + '</i></span></a>';
+}
+function luxHomeRealmWorks(){
+  var hero = luxRadioHomeHero();
+  if(!hero) return; // solo nella Home
+  luxHomeRealmWorksLoad().then(function(L){
+    var hero2 = luxRadioHomeHero();
+    if(!hero2) return;
+    var sec = document.getElementById('luxRealmNew');
+    if(!L || !L.length){ if(sec && sec.parentNode) sec.parentNode.removeChild(sec); return; }
+    if(!sec){
+      sec = document.createElement('section');
+      sec.id = 'luxRealmNew';
+      sec.className = 'section rg-new-sec';
+    }
+    var k = L.map(function(w){ return w.id; }).join(',') + '|' + (matureVisible ? '1' : '0');
+    if(sec.getAttribute('data-k') !== k){
+      sec.setAttribute('data-k', k);
+      sec.innerHTML = '<div class="section-head"><div>' +
+        '<div class="section-eyebrow">' + escapeHtml(t('rgnew.eyebrow')) + '</div>' +
+        '<h2>' + escapeHtml(t('rgnew.title')) + '</h2></div>' +
+        '<a class="rg-top-all" href="terre.html">' + escapeHtml(t('rgnew.all')) + '</a></div>' +
+        '<div class="rg-new-grid">' + L.map(luxHomeRealmWorkCard).join('') + '</div>';
+    }
+    luxRadioHomePlace(sec, hero2); // stesso posto del riquadro della radio: sotto la scheda del profilo
+    var card = document.getElementById('luxRadioHome');
+    if(card && card.parentNode === sec.parentNode && card.nextElementSibling !== sec) card.parentNode.insertBefore(sec, card.nextSibling);
   });
 }
 function luxFbInfoEdit(){

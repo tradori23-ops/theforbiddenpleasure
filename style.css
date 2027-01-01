@@ -11561,3 +11561,14 @@ body.theme-light .rd-sala{opacity:.92;}
   /* Canali: schede un po' piu' larghe, cosi' i nomi lunghi non vanno a capo */
   .channels-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));}
 }
+
+/* ---- v380: nella Home, gli ultimi lavori dei regni e delle terre nobili ---- */
+.rg-new-sec{padding-top:0;padding-bottom:0;margin-bottom:26px;}
+.rg-new-sec .section-head{margin-bottom:18px;align-items:flex-end;}
+.rg-new-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;}
+.rg-new-sec .rg-top-all{color:var(--gold-bright,#e3c273);white-space:nowrap;}
+@media (max-width:560px){
+  .rg-new-grid{grid-auto-flow:column;grid-auto-columns:minmax(132px,1fr);grid-template-columns:none;
+    overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px;}
+  .rg-new-grid .cw-card{scroll-snap-align:start;}
+}
