@@ -11542,3 +11542,22 @@ body.theme-light .rd-sala{opacity:.92;}
   text-transform:uppercase;color:var(--muted,#a89a7c);}
 /* v378: la Community usa tutta la larghezza, come i regni */
 @media (min-width:1200px){ #communitySection{max-width:1400px;} }
+
+/* ---- v379: la Community sugli schermi grandi usa lo spazio che ha ----
+   Prima ogni pannello era una colonna sola al centro: su iPad e su computer
+   restavano fasce vuote ai lati e si scorreva molto per poco. */
+.channel-messages{max-height:min(62vh,760px);}
+@media (min-width:1000px){
+  /* Amici: le cassette affiancate a due a due, non una sotto l'altra */
+  .community-panel[data-cpanel="friends"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:18px;align-items:start;}
+  .community-panel[data-cpanel="friends"].hidden{display:none!important;}
+  .community-panel[data-cpanel="friends"] > .dms-link{grid-column:1 / -1;}
+  .community-panel[data-cpanel="friends"] > .notice{margin:0;}
+  /* Eventi: due o tre per riga invece di uno sotto l'altro */
+  #eventsUpcomingList,#eventsPastList{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));
+    gap:16px;align-items:start;}
+  #eventsUpcomingList .event-card,#eventsPastList .event-card{margin-bottom:0;}
+  /* Canali: schede un po' piu' larghe, cosi' i nomi lunghi non vanno a capo */
+  .channels-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));}
+}
