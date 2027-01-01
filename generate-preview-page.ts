@@ -162,26 +162,36 @@ function toBase64(content: string): string {
 }
 
 // true se ha scritto, false se la pagina era già identica
+// v373: se due anteprime nascono nello stesso istante, GitHub rifiuta la seconda
+// con un 409 («il ramo è andato avanti»). Prima quella pagina andava persa in
+// silenzio; ora si rilegge lo stato e si riprova, con una pausa che cresce.
 async function commitToGitHub(path: string, content: string, token: string): Promise<boolean> {
   const apiUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}`;
   const encoded = toBase64(content);
-  let sha: string | undefined;
-  const existing = await fetch(apiUrl, { headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' } });
-  if (existing.ok) {
-    const data = await existing.json();
-    sha = data.sha;
-    if (typeof data.content === 'string' && data.content.replace(/\s/g, '') === encoded) return false;
-  }
-  const res = await fetch(apiUrl, {
-    method: 'PUT',
-    headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
-    body: JSON.stringify({ message: `Anteprima automatica: ${path}`, content: encoded, sha }),
-  });
-  if (!res.ok) {
+  const TRY = 5;
+  for (let attempt = 1; attempt <= TRY; attempt++) {
+    let sha: string | undefined;
+    const existing = await fetch(apiUrl, { headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' } });
+    if (existing.ok) {
+      const data = await existing.json();
+      sha = data.sha;
+      if (typeof data.content === 'string' && data.content.replace(/\s/g, '') === encoded) return false;
+    }
+    const res = await fetch(apiUrl, {
+      method: 'PUT',
+      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message: `Anteprima automatica: ${path}`, content: encoded, sha }),
+    });
+    if (res.ok) return true;
     const errText = await res.text();
-    throw new Error(`GitHub ha rifiutato la scrittura (HTTP ${res.status}): ${errText}`);
+    const busy = res.status === 409 || res.status === 422 || res.status === 429 || res.status >= 500;
+    if (!busy || attempt === TRY) {
+      throw new Error(`GitHub ha rifiutato la scrittura (HTTP ${res.status}): ${errText}`);
+    }
+    // aspetta un po' (sempre di più, con un pizzico di casualità) e riprova
+    await new Promise((ok) => setTimeout(ok, attempt * 900 + Math.floor(Math.random() * 700)));
   }
-  return true;
+  return false;
 }
 
 // ===================== v289: l'immagine delle anteprime 18+ =====================
