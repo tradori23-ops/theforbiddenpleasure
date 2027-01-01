@@ -20171,7 +20171,26 @@ function luxRealmM18Btn(kind, x){
   return '<button type="button" class="rg-mini rg-m18' + (on ? ' rg-m18-on' : '') + '" data-rg="m18item" data-kind="' + kind +
     '" data-id="' + x.id + '" data-on="' + (on ? '1' : '0') + '" aria-label="' + luxRealmEsc(lab) + '" title="' + luxRealmEsc(lab) + '">18+</button>';
 }
-function luxRealmBody(s){ return luxRealmEsc(s).replace(/\n/g, '<br>'); }
+/* ---- v376: gli indirizzi scritti nei testi diventano link veri ----
+   Vale per la bacheca, la trama delle opere, le schede dei personaggi, il
+   benvenuto e la presentazione del regno: passano tutti di qui.
+   Prima si mette al sicuro l'HTML, poi si cercano gli indirizzi dentro il
+   testo gia' messo in sicurezza: cosi' non puo' entrare niente di eseguibile.
+   Solo http e https. Si mostra l'indirizzo accorciato, ma si apre quello
+   intero; la punteggiatura finale resta fuori dal link. */
+function luxRealmLinkLabel(u){
+  var s = u.replace(/^https?:\/\//i, '').replace(/^www\./i, '');
+  var q = s.indexOf('?'); if(q > 18) s = s.slice(0, q); // via le code tipo ?utm_…
+  return s.length > 42 ? s.slice(0, 41) + '…' : s;
+}
+function luxRealmBody(s){
+  return luxRealmEsc(s).replace(/\n/g, '<br>').replace(/https?:\/\/[^\s<]+/g, function(m){
+    var coda = '', mm = /[)\].,:!?'"]+$/.exec(m);
+    if(mm){ coda = mm[0]; m = m.slice(0, m.length - coda.length); }
+    if(!m) return coda;
+    return '<a class="rg-link" href="' + m + '" target="_blank" rel="noopener nofollow ugc">' + luxRealmLinkLabel(m) + '</a>' + coda;
+  });
+}
 // una funzione del database; gli errori diventano codici (realm:…, offline, notready)
 function luxRealmCall(name, args){
   var p = (typeof isSignedIn === 'function' && isSignedIn() && typeof refreshSessionIfNeeded === 'function') ? refreshSessionIfNeeded() : Promise.resolve();

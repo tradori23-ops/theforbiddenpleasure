@@ -11492,3 +11492,8 @@ body.theme-light .rd-sala{opacity:.92;}
   text-transform:uppercase;color:var(--rg-dim,#a89a7c);}
 .pf-donate-n{flex:0 0 100%;margin:2px 0 0;font-size:13px;line-height:1.4;color:var(--rg-dim,#a89a7c);}
 #fDonateBox .form-hint{margin:0 0 8px;font-size:13px;line-height:1.4;color:var(--rg-dim,#a89a7c);}
+
+/* ---- v376: i link scritti dentro i testi di un regno ---- */
+.rg-link{color:var(--rg-a,#e3c273);text-decoration:underline;text-underline-offset:2px;
+  text-decoration-thickness:1px;overflow-wrap:anywhere;}
+.rg-link:hover,.rg-link:focus-visible{color:#f5e2ae;}
