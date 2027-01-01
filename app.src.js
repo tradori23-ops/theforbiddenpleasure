@@ -20730,26 +20730,51 @@ function luxRealmPauseDlg(){
 }
 
 // ---------------------------------------------------------------- le immagini: leggere, poi su nello spazio del regno
+/* v386: la preparazione di un'immagine prima di caricarla nei regni.
+   Prima: i PNG venivano ri-salvati in PNG, che non ha una manopola di qualità, e
+   qualunque file sotto i 3 MB passava intatto. Risultato misurato: 89 PNG pesavano
+   176 MB dei 194 del secchio. Ora gli stessi disegni vanno in WebP, trasparenza
+   compresa, e pesano circa l'89% in meno; chi non sa fare WebP (browser vecchi)
+   torna a JPEG/PNG come prima. Si rimpicciolisce con luxDrawScaled, che dimezza un
+   passo per volta: i tratti sottili dei disegni non si sgranano. */
+var LUX_WEBP_OK = null;
+function luxWebpOk(){
+  if(LUX_WEBP_OK !== null) return LUX_WEBP_OK;
+  try {
+    var c = document.createElement('canvas'); c.width = 1; c.height = 1;
+    LUX_WEBP_OK = c.toDataURL('image/webp').indexOf('data:image/webp') === 0;
+  } catch(e){ LUX_WEBP_OK = false; }
+  return LUX_WEBP_OK;
+}
+var LUX_RG_Q = 0.82;       // qualità del WebP
+var LUX_RG_QJ = 0.86;      // qualità del JPEG di riserva
+var LUX_RG_TIENI = 700 * 1024; // sotto questo, e già piccolo e compatto, si tiene com'è
 function luxRealmPrep(file, maxDim){
   var okType = /^image\/(jpeg|png|webp|gif)$/.test(file.type || '');
   if(file.size > 40 * 1024 * 1024) return Promise.reject(Object.assign(new Error('big'), { code: 'big' }));
   if(file.type === 'image/gif' && file.size <= 8 * 1024 * 1024) return Promise.resolve(file); // (le gif animate restano com'erano)
-  return new Promise(function(res, rej){
-    var img = new Image(), url = URL.createObjectURL(file);
-    img.onload = function(){
-      URL.revokeObjectURL(url);
-      var w = img.naturalWidth, h = img.naturalHeight;
-      if(okType && w <= maxDim && h <= maxDim && file.size <= 3 * 1024 * 1024){ res(file); return; }
-      var k = Math.min(1, maxDim / Math.max(w, h)), c = document.createElement('canvas');
-      c.width = Math.max(1, Math.round(w * k)); c.height = Math.max(1, Math.round(h * k));
-      var g = c.getContext('2d'), png = file.type === 'image/png';
-      if(!png){ g.fillStyle = '#000'; g.fillRect(0, 0, c.width, c.height); }
-      g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
-      g.drawImage(img, 0, 0, c.width, c.height);
-      c.toBlob(function(b){ c.width = 0; c.height = 0; if(b && b.size) res(b); else rej(Object.assign(new Error('img'), { code: 'immagine' })); }, png ? 'image/png' : 'image/jpeg', .86);
-    };
-    img.onerror = function(){ URL.revokeObjectURL(url); rej(Object.assign(new Error('img'), { code: 'immagine' })); };
-    img.src = url;
+  return luxLoadImg(file).then(function(src){
+    var grande = Math.max(src.w, src.h) > maxDim;
+    // già piccola, già in un formato compatto: non si tocca (un PNG invece si riscrive sempre)
+    if(okType && file.type !== 'image/png' && !grande && file.size <= LUX_RG_TIENI){ src.done(); return file; }
+    var alpha = file.type !== 'image/jpeg' && luxHasAlpha(src);
+    var webp = luxWebpOk();
+    var tieni = alpha && (webp || file.type === 'image/png'); // la trasparenza si può salvare solo qui
+    var k = Math.min(1, maxDim / Math.max(src.w, src.h));
+    var c;
+    try {
+      c = luxDrawScaled(src, Math.max(1, Math.round(src.w * k)), Math.max(1, Math.round(src.h * k)), tieni ? null : '#000');
+    } catch(e){ src.done(); throw Object.assign(new Error('img'), { code: 'immagine' }); }
+    var tipo = webp ? 'image/webp' : (tieni ? 'image/png' : 'image/jpeg');
+    return luxEncode(c, tipo, webp ? LUX_RG_Q : LUX_RG_QJ).then(function(b){
+      src.done();
+      // se il giro non ha guadagnato niente e l'originale non era fuori misura, tienilo
+      if(!b || !b.size || (b.size >= file.size && !grande && okType)) return file;
+      return b;
+    }, function(e){ src.done(); throw e; });
+  }).catch(function(e){
+    if(e && e.code) throw e;
+    throw Object.assign(new Error('img'), { code: 'immagine' });
   });
 }
 function luxRealmUpload(file, maxDim){
