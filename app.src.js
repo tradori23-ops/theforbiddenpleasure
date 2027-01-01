@@ -1399,6 +1399,20 @@ Object.assign(STR.hi, {"fr.earsTitle": "अभी सुन रहे हैं"
 Object.assign(STR.bn, {"fr.earsTitle": "এখন শুনছেন"});
 Object.assign(STR.ar, {"fr.earsTitle": "يستمعون الآن"});
 Object.assign(STR.pnb, {"fr.earsTitle": "ہُن سُن رہے نیں"});
+Object.assign(STR.it, {"profile.donate": "Le tue donazioni (opzionali)", "profile.donateHint": "Compaiono sul tuo profilo, sotto le informazioni. Solo link di PayPal, Satispay o Revolut.", "profile.donateBad": "Questi link non sono stati accettati: {list}. Usa un indirizzo di PayPal, Satispay o Revolut.", "pubProfile.supportTitle": "Sostieni", "pubProfile.supportNote": "Donazione libera, a tua discrezione: non è un acquisto e non sblocca contenuti."});
+Object.assign(STR.en, {"profile.donate": "Your donation links (optional)", "profile.donateHint": "They appear on your profile, under the details. Only PayPal, Satispay or Revolut links.", "profile.donateBad": "These links weren't accepted: {list}. Use a PayPal, Satispay or Revolut address.", "pubProfile.supportTitle": "Support", "pubProfile.supportNote": "A free donation, at your discretion: it isn't a purchase and unlocks nothing."});
+Object.assign(STR.es, {"profile.donate": "Tus donaciones (opcional)", "profile.donateHint": "Aparecen en tu perfil, bajo los detalles. Solo enlaces de PayPal, Satispay o Revolut.", "profile.donateBad": "Estos enlaces no se aceptaron: {list}. Usa una dirección de PayPal, Satispay o Revolut.", "pubProfile.supportTitle": "Apoya", "pubProfile.supportNote": "Donación libre, a tu criterio: no es una compra y no desbloquea nada."});
+Object.assign(STR.fr, {"profile.donate": "Vos dons (facultatif)", "profile.donateHint": "Ils apparaissent sur votre profil, sous les informations. Uniquement des liens PayPal, Satispay ou Revolut.", "profile.donateBad": "Ces liens n'ont pas été acceptés : {list}. Utilisez une adresse PayPal, Satispay ou Revolut.", "pubProfile.supportTitle": "Soutenir", "pubProfile.supportNote": "Don libre, à votre gré : ce n'est pas un achat et cela ne débloque rien."});
+Object.assign(STR.de, {"profile.donate": "Deine Spendenlinks (optional)", "profile.donateHint": "Sie erscheinen in deinem Profil unter den Angaben. Nur Links von PayPal, Satispay oder Revolut.", "profile.donateBad": "Diese Links wurden nicht angenommen: {list}. Nimm eine Adresse von PayPal, Satispay oder Revolut.", "pubProfile.supportTitle": "Unterstützen", "pubProfile.supportNote": "Freie Spende, ganz nach Ermessen: kein Kauf, und sie schaltet nichts frei."});
+Object.assign(STR.pt, {"profile.donate": "Suas doações (opcional)", "profile.donateHint": "Aparecem no seu perfil, abaixo das informações. Só links do PayPal, Satispay ou Revolut.", "profile.donateBad": "Estes links não foram aceitos: {list}. Use um endereço do PayPal, Satispay ou Revolut.", "pubProfile.supportTitle": "Apoiar", "pubProfile.supportNote": "Doação livre, a seu critério: não é uma compra e não libera nada."});
+Object.assign(STR.ro, {"profile.donate": "Donațiile tale (opțional)", "profile.donateHint": "Apar pe profilul tău, sub informații. Doar linkuri PayPal, Satispay sau Revolut.", "profile.donateBad": "Aceste linkuri nu au fost acceptate: {list}. Folosește o adresă PayPal, Satispay sau Revolut.", "pubProfile.supportTitle": "Susține", "pubProfile.supportNote": "Donație liberă, după cum vrei: nu e o cumpărare și nu deblochează nimic."});
+Object.assign(STR.ru, {"profile.donate": "Ваши ссылки для пожертвований (необязательно)", "profile.donateHint": "Они появятся в вашем профиле под сведениями. Только ссылки PayPal, Satispay или Revolut.", "profile.donateBad": "Эти ссылки не приняты: {list}. Используйте адрес PayPal, Satispay или Revolut.", "pubProfile.supportTitle": "Поддержать", "pubProfile.supportNote": "Свободное пожертвование, на ваше усмотрение: это не покупка и ничего не открывает."});
+Object.assign(STR.zh, {"profile.donate": "你的捐赠链接（可选）", "profile.donateHint": "它们会显示在你的个人资料信息下方。仅限 PayPal、Satispay 或 Revolut 链接。", "profile.donateBad": "这些链接未被接受：{list}。请使用 PayPal、Satispay 或 Revolut 的地址。", "pubProfile.supportTitle": "支持", "pubProfile.supportNote": "自愿捐赠，随你心意：这不是购买，也不会解锁任何内容。"});
+Object.assign(STR.ja, {"profile.donate": "寄付のリンク（任意）", "profile.donateHint": "プロフィールの情報の下に表示されます。PayPal、Satispay、Revolut のリンクのみ。", "profile.donateBad": "次のリンクは受け付けられませんでした: {list}。PayPal、Satispay、Revolut のアドレスを使ってください。", "pubProfile.supportTitle": "支援する", "pubProfile.supportNote": "気持ち次第の自由な寄付です。購入ではなく、何かが解放されることもありません。"});
+Object.assign(STR.hi, {"profile.donate": "आपके दान लिंक (वैकल्पिक)", "profile.donateHint": "ये आपकी प्रोफ़ाइल में जानकारी के नीचे दिखते हैं। केवल PayPal, Satispay या Revolut के लिंक।", "profile.donateBad": "ये लिंक स्वीकार नहीं हुए: {list}। PayPal, Satispay या Revolut का पता इस्तेमाल करें।", "pubProfile.supportTitle": "सहयोग करें", "pubProfile.supportNote": "स्वैच्छिक दान, आपकी मर्ज़ी से: यह ख़रीद नहीं है और इससे कुछ अनलॉक नहीं होता।"});
+Object.assign(STR.bn, {"profile.donate": "আপনার দানের লিংক (ঐচ্ছিক)", "profile.donateHint": "এগুলো আপনার প্রোফাইলে তথ্যের নিচে দেখা যায়। শুধু PayPal, Satispay বা Revolut-এর লিংক।", "profile.donateBad": "এই লিংকগুলো নেওয়া যায়নি: {list}। PayPal, Satispay বা Revolut-এর ঠিকানা দিন।", "pubProfile.supportTitle": "সহযোগিতা", "pubProfile.supportNote": "স্বেচ্ছায় দান, আপনার ইচ্ছেমতো: এটি কেনা নয় এবং কিছু খুলে দেয় না।"});
+Object.assign(STR.ar, {"profile.donate": "روابط تبرّعاتك (اختياري)", "profile.donateHint": "تظهر في ملفك الشخصي تحت المعلومات. روابط PayPal أو Satispay أو Revolut فقط.", "profile.donateBad": "لم تُقبل هذه الروابط: {list}. استخدم عنوانًا من PayPal أو Satispay أو Revolut.", "pubProfile.supportTitle": "ادعم", "pubProfile.supportNote": "تبرّع حر، كما تشاء: ليس شراءً ولا يفتح أي محتوى."});
+Object.assign(STR.pnb, {"profile.donate": "تہاڈے عطیے دے لنک (مرضی نال)", "profile.donateHint": "ایہ تہاڈے پروفائل وچ معلومات تھلے وکھدے نیں۔ صرف PayPal، Satispay یا Revolut دے لنک۔", "profile.donateBad": "ایہ لنک قبول نئیں ہوئے: {list}۔ PayPal، Satispay یا Revolut دا پتہ ورتو۔", "pubProfile.supportTitle": "ساتھ دیو", "pubProfile.supportNote": "اپنی مرضی دا کھلا عطیہ: ایہ خریداری نئیں تے کُج کھولدا وی نئیں۔"});
 // v284: il bollino del meteo, accanto al logo
 Object.assign(STR.it, {"meteo.open": "Apri il meteo"});
 Object.assign(STR.en, {"meteo.open": "Open the weather"});
@@ -24022,6 +24036,13 @@ function populateProfileForm(){
   document.getElementById('fSocialTwitter').value = p.social_twitter || '';
   document.getElementById('fSocialTiktok').value = p.social_tiktok || '';
   document.getElementById('fSocialWebsite').value = p.social_website || '';
+  // v375: le donazioni, solo per chi tiene un regno o una terra nobile
+  var dbox = document.getElementById('fDonateBox');
+  if(dbox){
+    var dIds = { donate_paypal: 'fDonatePaypal', donate_satispay: 'fDonateSatispay', donate_revolut: 'fDonateRevolut' };
+    LUX_DON_DEFS.forEach(function(d){ var el = document.getElementById(dIds[d[0]]); if(el) el.value = p[d[0]] || ''; });
+    luxDonKeeper(p.id || currentUserId()).then(function(ok){ dbox.hidden = !ok; });
+  }
   var privateCb = document.getElementById('fPrivateProfile');
   if(privateCb){
     privateCb.checked = !!p.is_private;
@@ -24206,6 +24227,18 @@ function saveProfile(){
     if(isPrivateCb) fields.is_private = isPrivate;
     Object.keys(luxExtra).forEach(function(k){ fields[k] = luxExtra[k]; }); // v255
     var fc336 = document.getElementById('fCity'); if(fc336) fields.city = fc336.value.trim().slice(0, 60) || null; // v336: «Vive a»
+    // v375: i link delle donazioni, solo se il modulo li ha davvero (e solo se sono di quei tre servizi)
+    var dbox375 = document.getElementById('fDonateBox');
+    if(dbox375 && !dbox375.hidden){
+      var ids375 = { donate_paypal: 'fDonatePaypal', donate_satispay: 'fDonateSatispay', donate_revolut: 'fDonateRevolut' }, scartati = [];
+      LUX_DON_DEFS.forEach(function(d){
+        var el = document.getElementById(ids375[d[0]]); if(!el) return;
+        var raw = el.value.trim(), ok = luxDonClean(d[0], raw);
+        if(raw && !ok) scartati.push(d[1]); else el.value = ok;
+        fields[d[0]] = ok || null;
+      });
+      if(scartati.length) luxToast(t('profile.donateBad').replace('{list}', scartati.join(', ')));
+    }
     var bgCb341 = document.getElementById('fBotGreetings'); if(bgCb341) fields.bot_greetings = !!bgCb341.checked; // v341
     if(bannerFile) fields.banner_pos = null; // v336: una copertina nuova da qui parte dal centro
     var writeHeaders = {
@@ -54574,6 +54607,59 @@ function luxFbInfoPaint(){
   var hint = document.getElementById('pfInfoHint');
   if(hint){ hint.hidden = !(LUX_FB.own && empty); hint.textContent = t('fb.info.empty'); }
   if(card) card.classList.toggle('is-empty', empty);
+  luxDonPaint(); // v375
+}
+/* ---- v375: le donazioni di chi tiene un regno o una terra nobile ----
+   I campi compaiono nel profilo solo a chi custodisce almeno un regno o una
+   terra: per tutti gli altri non esistono. I link accettati sono solo di
+   PayPal, Satispay e Revolut, in https — la stessa regola vale nel database,
+   cosi' non entrano indirizzi di altro genere nemmeno passando di la'. */
+var LUX_DON = { keeper: {}, asked: {} };
+var LUX_DON_DEFS = [
+  ['donate_paypal', 'PayPal', /^https:\/\/([a-z0-9-]+\.)*paypal\.(me|com)\/\S{1,120}$/i],
+  ['donate_satispay', 'Satispay', /^https:\/\/([a-z0-9-]+\.)*satispay\.com\/\S{1,200}$/i],
+  ['donate_revolut', 'Revolut', /^https:\/\/([a-z0-9-]+\.)*revolut\.(me|com)\/\S{1,120}$/i]
+];
+// «nox» o «paypal.me/nox» diventano un indirizzo intero; quello che non torna resta vuoto
+function luxDonClean(key, raw){
+  var v = String(raw || '').trim();
+  if(!v) return '';
+  if(!/^https?:\/\//i.test(v)){
+    var h = v.replace(/^@+/, '');
+    if(key === 'donate_paypal') v = /^paypal\./i.test(h) ? 'https://' + h : (/^[A-Za-z0-9._-]{2,40}$/.test(h) ? 'https://www.paypal.me/' + h : v);
+    else if(key === 'donate_revolut') v = /^revolut\./i.test(h) ? 'https://' + h : (/^[A-Za-z0-9._-]{2,40}$/.test(h) ? 'https://revolut.me/' + h : v);
+    else if(/^web\.satispay\./i.test(h)) v = 'https://' + h;
+  }
+  v = v.replace(/^http:\/\//i, 'https://');
+  var def = LUX_DON_DEFS.filter(function(d){ return d[0] === key; })[0];
+  return def && def[2].test(v) ? v : '';
+}
+// tiene almeno un regno o una terra nobile? una domanda sola per persona
+function luxDonKeeper(uid){
+  if(!uid) return Promise.resolve(false);
+  if(LUX_DON.keeper[uid] !== undefined) return Promise.resolve(LUX_DON.keeper[uid]);
+  if(LUX_DON.asked[uid]) return LUX_DON.asked[uid];
+  var q = fetch(SUPABASE_URL + '/rest/v1/realm_keepers?user_id=eq.' + encodeURIComponent(uid) + '&select=realm_key&limit=1', { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(rows){ return (LUX_DON.keeper[uid] = Array.isArray(rows) && rows.length > 0); })
+    .catch(function(){ return (LUX_DON.keeper[uid] = false); });
+  LUX_DON.asked[uid] = q;
+  return q;
+}
+function luxDonPaint(){
+  var box = document.getElementById('pfDonate'), P = LUX_FB ? LUX_FB.p : null;
+  if(!box || !P) return;
+  var links = LUX_DON_DEFS.filter(function(d){ return P[d[0]]; });
+  if(!links.length){ box.hidden = true; box.innerHTML = ''; return; }
+  luxDonKeeper(P.id).then(function(ok){
+    if(!LUX_FB.p || LUX_FB.p.id !== P.id) return;
+    if(!ok){ box.hidden = true; box.innerHTML = ''; return; }
+    box.innerHTML = '<p class="pf-donate-t">' + escapeHtml(t('pubProfile.supportTitle')) + '</p>' +
+      links.map(function(d){
+        return '<a class="btn btn-ghost btn-sm" href="' + escapeHtml(String(P[d[0]])) + '" target="_blank" rel="noopener nofollow">' + escapeHtml(d[1]) + '</a>';
+      }).join('') + '<p class="pf-donate-n">' + escapeHtml(t('pubProfile.supportNote')) + '</p>';
+    box.hidden = false;
+  });
 }
 function luxFbInfoEdit(){
   if(typeof setProfileEditOpen === 'function') setProfileEditOpen(true);

@@ -67,6 +67,8 @@
             <p id="pubProfileBio" class="pub-profile-bio"></p>
             <ul class="pf-facts" id="pfFacts" hidden></ul>
             <div id="pubProfileSocials" class="pub-profile-socials"></div>
+            <!-- v375: i link donazioni di chi tiene un regno o una terra nobile -->
+            <div id="pfDonate" class="pf-donate" hidden></div>
             <div id="pubProfileFavs" class="pub-profile-favs"></div>
             <p class="pf-hint" id="pfInfoHint" hidden></p>
             <button type="button" class="pf-card-btn hidden" id="pfInfoEdit" data-i18n="fb.info.edit">Modifica i dettagli</button>
@@ -217,6 +219,14 @@
           <input type="text" id="fSocialTwitter" placeholder="Twitter/X — link o @nome" style="margin-bottom:8px;">
           <input type="text" id="fSocialTiktok" placeholder="TikTok — link o @nome" style="margin-bottom:8px;">
           <input type="text" id="fSocialWebsite" placeholder="Sito web — link">
+          <!-- v375: visibile solo a chi tiene un regno o una terra nobile -->
+          <div id="fDonateBox" hidden>
+            <label for="fDonatePaypal" data-i18n="profile.donate">Le tue donazioni (opzionali)</label>
+            <p class="form-hint" id="fDonateHint" data-i18n="profile.donateHint">Compaiono sul tuo profilo, sotto le informazioni. Solo link di PayPal, Satispay o Revolut.</p>
+            <input type="url" id="fDonatePaypal" placeholder="PayPal — https://paypal.me/…" style="margin-bottom:8px;" inputmode="url" autocomplete="off">
+            <input type="url" id="fDonateSatispay" placeholder="Satispay — https://web.satispay.com/…" style="margin-bottom:8px;" inputmode="url" autocomplete="off">
+            <input type="url" id="fDonateRevolut" placeholder="Revolut — https://revolut.me/…" inputmode="url" autocomplete="off">
+          </div>
         </div>
         <div class="field hidden">
           <label data-i18n="profile.instagramEmbed">I tuoi post/reel Instagram (opzionali, quanti vuoi)</label>

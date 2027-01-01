@@ -11483,3 +11483,12 @@ body.theme-light .rd-sala{opacity:.92;}
   margin-inline-start:-6.5px;border-radius:50%;background:rgba(240,211,138,.42);}
 .lx-cdl.is-anon .lx-face::after{content:'';position:absolute;left:50%;bottom:16%;width:24px;height:12px;
   margin-inline-start:-12px;border-radius:12px 12px 0 0;background:rgba(240,211,138,.42);}
+
+/* ---- v375: le donazioni di chi tiene un regno o una terra nobile ---- */
+.pf-donate{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px;
+  border-top:1px solid rgba(201,162,77,.22);}
+.pf-donate[hidden]{display:none!important;}
+.pf-donate-t{flex:0 0 100%;margin:0;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--rg-dim,#a89a7c);}
+.pf-donate-n{flex:0 0 100%;margin:2px 0 0;font-size:13px;line-height:1.4;color:var(--rg-dim,#a89a7c);}
+#fDonateBox .form-hint{margin:0 0 8px;font-size:13px;line-height:1.4;color:var(--rg-dim,#a89a7c);}
