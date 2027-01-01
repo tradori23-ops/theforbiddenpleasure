@@ -54867,9 +54867,15 @@ function luxHomeRealmWorksLoad(){
   }).then(function(r){ return r.ok ? r.json() : []; })
   .then(function(rows){
     var out = (Array.isArray(rows) ? rows : []).filter(Boolean);
-    out.forEach(function(w){ w._realm = { name: w.realm_name, kind: w.realm_kind, key: w.realm_key }; });
+    /* v383: il nome che si vede. Nel database i quattro regni storici hanno il
+       nome vuoto — il loro nome vero sta nel sito — e usciva la chiave tecnica
+       («nottingham»). Si risolve qui, una volta, e vale anche per l'ordine. */
+    out.forEach(function(w){
+      w._nome = luxRealmNameOf(w.realm_key, w.realm_name);
+      w._realm = { name: w._nome, kind: w.realm_kind, key: w.realm_key };
+    });
     out.sort(function(a, b){
-      var na = String(a.realm_name || a.realm_key), nb = String(b.realm_name || b.realm_key);
+      var na = String(a._nome || a.realm_key), nb = String(b._nome || b.realm_key);
       var c = na.localeCompare(nb, luxLocale(), { sensitivity: 'base' });
       return c || ((Date.parse(b.published_at || '') || 0) - (Date.parse(a.published_at || '') || 0));
     });
@@ -54894,7 +54900,7 @@ function luxHomeRealmWorkCard(w){
                : '<span class="rg-init">' + escapeHtml(String(w.title || '?').charAt(0)) + '</span>') +
       (w.mature ? '<span class="mature">18+</span>' : '') + '</span>' +
     '<span class="cw-tx"><b>' + escapeHtml(w.title || '') + '</b>' +
-      '<i>' + escapeHtml(r.name || w.realm_key) + (meta.length ? ' · ' + meta.join(' · ') : '') + '</i></span></a>';
+      '<i>' + escapeHtml(w._nome || r.name || w.realm_key) + (meta.length ? ' · ' + meta.join(' · ') : '') + '</i></span></a>';
 }
 function luxHomeRealmWorks(){
   var hero = luxRadioHomeHero();
