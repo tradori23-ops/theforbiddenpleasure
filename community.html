@@ -52,6 +52,7 @@
       <button type="button" class="community-tab community-tab-highlight" data-ctab="servers"><span data-i18n="servers.tab">Server</span><span class="tab-new-badge" data-i18n="servers.newBadge">Nuovo</span></button>
       <button type="button" class="community-tab" data-ctab="events" data-i18n="events.tab">Eventi</button>
       <button type="button" class="community-tab" data-ctab="friends" data-i18n="community.tabFriends">Amici</button>
+      <button type="button" class="community-tab" data-ctab="works" data-i18n="cw.tab">Lavori</button>
       <button type="button" class="community-tab" data-ctab="collab" data-i18n="community.tabCollab">Collaboratori</button>
       <button type="button" class="community-tab" data-ctab="diary" data-i18n="diary.tab">Diario</button>
     </div>
@@ -133,6 +134,12 @@
     </div>
 
     <!-- COLLABORATORI: richieste di collaborazione + lavori/novità pubblicati insieme -->
+    <!-- v378: i lavori di chi non ha un regno ne' una terra nobile -->
+    <div class="community-panel hidden" data-cpanel="works">
+      <p class="form-note" data-i18n="cw.hint">Le ultime uscite di chi pubblica senza avere un regno o una terra nobile. Chi ne tiene uno le ha in cima alla propria pagina.</p>
+      <div id="cmWorksGrid" class="catalog-grid"></div>
+    </div>
+
     <div class="community-panel hidden" data-cpanel="collab">
       <p class="form-note" data-i18n="community.collabHint">Le opere pubblicate insieme ai collaboratori invitati, tutte in un unico posto.</p>
       <div class="notice">

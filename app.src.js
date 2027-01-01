@@ -1427,6 +1427,20 @@ Object.assign(STR.hi, {"rg.latest": "नवीनतम कृतियाँ", 
 Object.assign(STR.bn, {"rg.latest": "সাম্প্রতিক কাজ", "rg.latestAll": "সব দেখুন →"});
 Object.assign(STR.ar, {"rg.latest": "أحدث الأعمال", "rg.latestAll": "عرض الكل ←"});
 Object.assign(STR.pnb, {"rg.latest": "نویں کم", "rg.latestAll": "سارے ویکھو →"});
+Object.assign(STR.it, {"cw.tab": "Lavori", "cw.hint": "Le ultime uscite di chi pubblica senza avere un regno o una terra nobile. Chi ne tiene uno le ha in cima alla propria pagina.", "cw.empty": "Ancora nessuno. Quando qualcuno senza regno pubblica un lavoro, comparirà qui.", "cw.feed": "Un lavoro nuovo"});
+Object.assign(STR.en, {"cw.tab": "Works", "cw.hint": "The latest releases by people who publish without keeping a realm or a noble land. Whoever keeps one has them at the top of their own page.", "cw.empty": "Nobody yet. When someone without a realm publishes a work, it will show up here.", "cw.feed": "A new work"});
+Object.assign(STR.es, {"cw.tab": "Trabajos", "cw.hint": "Las últimas publicaciones de quienes publican sin tener un reino o una tierra noble. Quien tiene uno las ve en lo alto de su página.", "cw.empty": "Todavía nadie. Cuando alguien sin reino publique un trabajo, aparecerá aquí.", "cw.feed": "Un trabajo nuevo"});
+Object.assign(STR.fr, {"cw.tab": "Travaux", "cw.hint": "Les dernières parutions de ceux qui publient sans tenir un royaume ou une terre noble. Qui en tient un les a en haut de sa page.", "cw.empty": "Personne pour l'instant. Dès que quelqu'un sans royaume publiera un travail, il apparaîtra ici.", "cw.feed": "Un nouveau travail"});
+Object.assign(STR.de, {"cw.tab": "Werke", "cw.hint": "Die neuesten Veröffentlichungen von allen, die ohne Reich oder Adelsland veröffentlichen. Wer eines hütet, hat sie oben auf der eigenen Seite.", "cw.empty": "Noch niemand. Sobald jemand ohne Reich ein Werk veröffentlicht, steht es hier.", "cw.feed": "Ein neues Werk"});
+Object.assign(STR.pt, {"cw.tab": "Trabalhos", "cw.hint": "Os últimos lançamentos de quem publica sem ter um reino ou uma terra nobre. Quem tem um, vê-os no topo da própria página.", "cw.empty": "Ainda ninguém. Quando alguém sem reino publicar um trabalho, aparecerá aqui.", "cw.feed": "Um trabalho novo"});
+Object.assign(STR.ro, {"cw.tab": "Lucrări", "cw.hint": "Ultimele apariții ale celor care publică fără a ține un regat sau o țară nobilă. Cine ține unul le are în capul propriei pagini.", "cw.empty": "Încă nimeni. Când cineva fără regat publică o lucrare, va apărea aici.", "cw.feed": "O lucrare nouă"});
+Object.assign(STR.ru, {"cw.tab": "Работы", "cw.hint": "Последние выпуски тех, кто публикует, не имея королевства или благородной земли. У хранителей они стоят в начале их страницы.", "cw.empty": "Пока никого. Как только кто-то без королевства опубликует работу, она появится здесь.", "cw.feed": "Новая работа"});
+Object.assign(STR.zh, {"cw.tab": "作品", "cw.hint": "没有领地或贵族之地的人最新发布的作品。有领地的人，作品在自己页面的最上方。", "cw.empty": "还没有人。当没有领地的人发布作品时，会出现在这里。", "cw.feed": "一件新作品"});
+Object.assign(STR.ja, {"cw.tab": "作品", "cw.hint": "王国も貴族領も持たない人の最新作です。持っている人は自分のページの一番上に出ます。", "cw.empty": "まだ誰もいません。王国を持たない人が作品を出すと、ここに並びます。", "cw.feed": "新しい作品"});
+Object.assign(STR.hi, {"cw.tab": "कृतियाँ", "cw.hint": "बिना राज्य या कुलीन भूमि के प्रकाशित करने वालों की नई कृतियाँ। जिनके पास है, उन्हें वे अपने पन्ने के ऊपर मिलती हैं।", "cw.empty": "अभी कोई नहीं। जब बिना राज्य वाला कोई कृति प्रकाशित करेगा, वह यहाँ दिखेगी।", "cw.feed": "एक नई कृति"});
+Object.assign(STR.bn, {"cw.tab": "কাজ", "cw.hint": "যাঁরা রাজ্য বা অভিজাত ভূমি ছাড়াই প্রকাশ করেন, তাঁদের সাম্প্রতিক কাজ। যাঁদের আছে, তাঁরা সেগুলো নিজের পাতার উপরে পান।", "cw.empty": "এখনো কেউ নয়। রাজ্যহীন কেউ কাজ প্রকাশ করলে এখানে দেখা যাবে।", "cw.feed": "একটি নতুন কাজ"});
+Object.assign(STR.ar, {"cw.tab": "الأعمال", "cw.hint": "أحدث إصدارات من ينشرون دون أن يرعوا مملكة أو أرضًا نبيلة. من يرعى واحدة تظهر له في أعلى صفحته.", "cw.empty": "لا أحد بعد. حين ينشر أحدهم عملًا دون مملكة، سيظهر هنا.", "cw.feed": "عمل جديد"});
+Object.assign(STR.pnb, {"cw.tab": "کم", "cw.hint": "اوہناں دیاں نویاں چیزاں جیہڑے راج یا شریف دھرتی توں بغیر چھاپدے نیں۔ جیہڑے کول اے، اوہناں نوں اپنے ورقے دے اُتے ملدیاں نیں۔", "cw.empty": "ہالے کوئی نئیں۔ جدوں راج توں بغیر کوئی کم چھاپے گا، ایتھے وکھے گا۔", "cw.feed": "اک نواں کم"});
 // v284: il bollino del meteo, accanto al logo
 Object.assign(STR.it, {"meteo.open": "Apri il meteo"});
 Object.assign(STR.en, {"meteo.open": "Open the weather"});
@@ -24738,6 +24752,7 @@ function switchCommunityTab(tab){
   });
   if(tab === 'dms') loadDmThreads();
   if(tab === 'friends') loadFriendsPanel();
+  if(tab === 'works') renderCommunityWorksTab(); // v378
   if(tab === 'collab') renderCollabWorksTab();
   if(tab === 'diary') loadDiaryFeed();
   if(tab === 'servers') renderServerRail();
@@ -25975,6 +25990,57 @@ function uploadEventPhoto(eventId, fileInput, galleryEl){
   });
 }
 
+/* ---- v378: i lavori di chi non ha un regno ne' una terra nobile ----
+   Chi ne tiene uno li ha gia' in cima alla propria pagina; per tutti gli altri
+   il posto e' la Community: la scheda «Lavori» e il flusso del Diario. */
+var LUX_CW = { keepers: null, ask: null };
+function luxKeeperSet(){
+  if(LUX_CW.keepers) return Promise.resolve(LUX_CW.keepers);
+  if(LUX_CW.ask) return LUX_CW.ask;
+  LUX_CW.ask = fetch(SUPABASE_URL + '/rest/v1/realm_keepers?select=user_id', { headers: communityHeaders() })
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(rows){ var m = {}; (rows || []).forEach(function(x){ if(x && x.user_id) m[x.user_id] = true; }); return (LUX_CW.keepers = m); })
+    .catch(function(){ return (LUX_CW.keepers = {}); });
+  return LUX_CW.ask;
+}
+function luxCommWorks(max){
+  var keep = LUX_CW.keepers || {};
+  return getCatalog().filter(function(i){ return i && i.created_by && !keep[i.created_by] && matureOk(i); })
+    .sort(function(a, b){ return (Date.parse(b.published_at || b.created_at || '') || 0) - (Date.parse(a.published_at || a.created_at || '') || 0); })
+    .slice(0, max || 24);
+}
+function luxCommWorkCard(item){
+  var card = document.createElement('a');
+  card.className = 'card-idx cw-card';
+  card.href = 'schedario.html?title=' + encodeURIComponent(item.id) + '#library';
+  var veil = item.mature && !matureOk(item);
+  card.innerHTML =
+    '<span class="cw-cov rg-card-cover' + (veil ? ' rg-cveil' : '') + '">' +
+      (item.cover_url ? '<img src="' + escapeHtml(coverThumbUrl(item.cover_url, 500)) + '" alt="" loading="lazy" decoding="async">'
+                      : '<span class="rg-init">' + escapeHtml(String(item.title || '?').charAt(0)) + '</span>') +
+      (item.mature ? '<span class="mature">18+</span>' : '') + '</span>' +
+    '<span class="cw-tx"><b>' + escapeHtml(item.title || '') + '</b>' +
+      '<i>' + escapeHtml(item.collaborator_name || item.character || '') + '</i></span>';
+  return card;
+}
+function renderCommunityWorksTab(){
+  var grid = document.getElementById('cmWorksGrid');
+  if(!grid) return;
+  grid.innerHTML = '<p class="form-note">…</p>';
+  luxKeeperSet().then(function(){
+    var L = luxCommWorks(24);
+    grid.innerHTML = '';
+    if(!L.length){
+      var e = document.createElement('p');
+      e.className = 'form-note lux-empty';
+      e.style.gridColumn = '1/-1';
+      e.textContent = t('cw.empty');
+      grid.appendChild(e);
+      return;
+    }
+    L.forEach(function(it){ grid.appendChild(luxCommWorkCard(it)); });
+  });
+}
 function renderCollabWorksTab(){
   var grid = document.getElementById('collabWorksGrid');
   if(!grid) return;
@@ -26144,7 +26210,19 @@ function loadDiaryFeed(containerId, forcedUserId){
   }
   fetch(url, { headers: communityHeaders() })
     .then(function(r){ if(!r.ok) throw new Error('diary feed read failed'); return r.json(); })
-    .then(function(rows){ renderDiaryFeed(rows, containerId); })
+    .then(function(rows){
+      // v378: nel flusso entrano anche i lavori di chi non ha un regno, in ordine di data
+      if(forcedUserId || diaryAuthorFilter || diaryActiveFilter !== 'all') return renderDiaryFeed(rows, containerId);
+      return luxKeeperSet().then(function(){
+        var extra = luxCommWorks(12).map(function(i){
+          return { kind: 'opera', created_at: i.published_at || i.created_at || '', user_id: i.created_by, author_id: i.created_by, work: i };
+        });
+        var all = (rows || []).concat(extra).sort(function(a, b){
+          return (Date.parse(b.created_at || '') || 0) - (Date.parse(a.created_at || '') || 0);
+        });
+        renderDiaryFeed(all, containerId);
+      }, function(){ renderDiaryFeed(rows, containerId); });
+    })
     .catch(function(e){ feed.innerHTML = '<p class="form-note">' + t('community.loadError') + '</p>'; console.warn('Diary feed load failed:', e); });
 }
 
@@ -26166,6 +26244,14 @@ function renderDiaryFeed(posts, containerId){
   }
   posts.forEach(function(p){
     if(p.kind === 'regno'){ var rc = p.realm ? luxDiaryRealmCard(p, feed) : null; if(rc) feed.appendChild(rc); return; } // v323: un lavoro di un regno
+    if(p.kind === 'opera' && p.work){ // v378: un lavoro di chi non ha un regno
+      var wc = document.createElement('div');
+      wc.className = 'diary-post diary-work';
+      wc.innerHTML = '<p class="diary-work-h">' + escapeHtml(t('cw.feed')) + '</p>';
+      wc.appendChild(luxCommWorkCard(p.work));
+      feed.appendChild(wc);
+      return;
+    }
     // author_id è chi ha scritto per davvero (può differire da user_id quando è
     // un post lasciato sulla bacheca di un altro); sui post più vecchi, da prima
     // che questa colonna esistesse, ripiega su user_id — post "di sé", come sempre
