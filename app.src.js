@@ -32593,6 +32593,17 @@ function luxRadioHomeHero(){
   var h = document.getElementById('testo');
   return h && h.classList.contains('hero') && h.parentNode ? h : null;
 }
+/* v367: dove mettere «In ascolto» nella Home: subito sotto la scheda del
+   profilo di LUX COMICS. Se la striscia del viaggio sta attaccata al profilo,
+   il riquadro va sotto di lei: luxTripBand rimette sempre la striscia subito
+   dopo il profilo, e senza questo i due si scambierebbero di posto a vicenda.
+   Senza la scheda del profilo si torna al posto di prima, sotto l'intestazione. */
+function luxRadioHomeAfter(hero){
+  var pf = document.getElementById('luxPfBand');
+  if(!pf || pf.parentNode !== hero.parentNode) return lxnAfterHero(hero);
+  var b = document.getElementById('nox-viaggio');
+  return b && b.parentNode === pf.parentNode && pf.nextElementSibling === b ? b : pf;
+}
 function luxRadioText(root, sel, txt){
   var el = root.querySelector(sel);
   if(!el) return;
@@ -32612,7 +32623,7 @@ function luxRadioHomeCard0(){
     sec.addEventListener('load', luxRadioExtFit, true); // (v280)
   }
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
-  var ah = lxnAfterHero(hero); // v290: sotto la striscia «Adesso nell’archivio», se c'è
+  var ah = luxRadioHomeAfter(hero); // v367: sotto la scheda del profilo
   if(sec.previousElementSibling !== ah || sec.parentNode !== ah.parentNode) ah.parentNode.insertBefore(sec, ah.nextSibling);
   var frh = document.getElementById('luxFriendsHome'); if(frh && sec.nextSibling !== frh) sec.parentNode.insertBefore(frh, sec.nextSibling); // v281: gli amici subito sotto
   var art = LR.nowArt, pic = art || luxRadioCard(s), c = LRV.cards[s.id], ext = art ? '' : luxRadioExtOf(s); // (v280: il logo dell'elenco)
@@ -34082,7 +34093,7 @@ function luxFrPaintHome(){
     sec.addEventListener('click', luxFrClick);
     sec.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true); // (resta l'iniziale)
   }
-  var after = document.getElementById('luxRadioHome') || lxnAfterHero(hero); // v290
+  var after = document.getElementById('luxRadioHome') || luxRadioHomeAfter(hero); // v367: sotto «In ascolto», o sotto il profilo
   if(sec.previousElementSibling !== after || sec.parentNode !== after.parentNode) after.parentNode.insertBefore(sec, after.nextSibling);
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
   luxRadioSetHtml(sec, '<div class="section-head"><div><h2>' + escapeHtml(t('fr.homeTitle')) + '</h2></div></div>' +
