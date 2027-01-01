@@ -24741,6 +24741,12 @@ function communityHeaders(){
   var session = getSession();
   return { 'apikey':SUPABASE_ANON_KEY, 'Authorization':'Bearer ' + (session ? session.access_token : SUPABASE_ANON_KEY) };
 }
+// v382: le stesse chiavi, piu' il tipo del contenuto: serve a chiamare una funzione sul server
+function communityPostHeaders(){
+  var h = communityHeaders();
+  h['Content-Type'] = 'application/json';
+  return h;
+}
 
 function switchCommunityTab(tab){
   if(tab !== 'servers'){ closeServerChannel(); stopServerLivePoll(); }
@@ -26011,7 +26017,8 @@ var LUX_CW = { keepers: null, ask: null };
 function luxKeeperSet(){
   if(LUX_CW.keepers) return Promise.resolve(LUX_CW.keepers);
   if(LUX_CW.ask) return LUX_CW.ask;
-  LUX_CW.ask = fetch(SUPABASE_URL + '/rest/v1/realm_keepers?select=user_id', { headers: communityHeaders() })
+  // v382: anche qui serve la funzione sul server: la tabella non si legge da fuori
+  LUX_CW.ask = fetch(SUPABASE_URL + '/rest/v1/rpc/lux_realm_keeper_ids', { method: 'POST', headers: communityPostHeaders(), body: '{}' })
     .then(function(r){ return r.ok ? r.json() : []; })
     .then(function(rows){ var m = {}; (rows || []).forEach(function(x){ if(x && x.user_id) m[x.user_id] = true; }); return (LUX_CW.keepers = m); })
     .catch(function(){ return (LUX_CW.keepers = {}); });
@@ -54851,17 +54858,18 @@ var LUX_HRW = { rows: null, ask: null, at: 0, max: 12, perRealm: 2 };
 function luxHomeRealmWorksLoad(){
   if(LUX_HRW.rows && Date.now() - LUX_HRW.at < 300000) return Promise.resolve(LUX_HRW.rows);
   if(LUX_HRW.ask) return LUX_HRW.ask;
-  var u1 = SUPABASE_URL + '/rest/v1/realm_works?select=id,title,cover,mature,series,chapter,realm_key,published_at&status=eq.pubblicato&order=published_at.desc&limit=80';
-  var u2 = SUPABASE_URL + '/rest/v1/realms?select=key,name,kind';
-  LUX_HRW.ask = Promise.all([
-    fetch(u1, { headers: communityHeaders() }).then(function(r){ return r.ok ? r.json() : []; }),
-    fetch(u2, { headers: communityHeaders() }).then(function(r){ return r.ok ? r.json() : []; })
-  ]).then(function(res){
-    var by = {}; (res[1] || []).forEach(function(r){ if(r && r.key) by[r.key] = r; });
-    var out = (res[0] || []).filter(function(w){ return w && by[w.realm_key]; });
-    out.forEach(function(w){ w._realm = by[w.realm_key]; });
+  /* v382: non si leggono le tabelle dei regni da qui — non hanno regole di
+     lettura e tornerebbero vuote, come succedeva. Si passa da una funzione sul
+     server, come fa la pagina del regno: torna gia' in ordine alfabetico di
+     terra e, dentro ogni terra, dal piu' recente. */
+  LUX_HRW.ask = fetch(SUPABASE_URL + '/rest/v1/rpc/lux_home_realm_works', {
+    method: 'POST', headers: communityPostHeaders(), body: JSON.stringify({ p_max: 60 })
+  }).then(function(r){ return r.ok ? r.json() : []; })
+  .then(function(rows){
+    var out = (Array.isArray(rows) ? rows : []).filter(Boolean);
+    out.forEach(function(w){ w._realm = { name: w.realm_name, kind: w.realm_kind, key: w.realm_key }; });
     out.sort(function(a, b){
-      var na = String(a._realm.name || a.realm_key), nb = String(b._realm.name || b.realm_key);
+      var na = String(a.realm_name || a.realm_key), nb = String(b.realm_name || b.realm_key);
       var c = na.localeCompare(nb, luxLocale(), { sensitivity: 'base' });
       return c || ((Date.parse(b.published_at || '') || 0) - (Date.parse(a.published_at || '') || 0));
     });
