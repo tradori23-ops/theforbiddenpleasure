@@ -52655,6 +52655,12 @@ function luxNavPageInit(file){
     go('home', function(){ setupHomeRail(); luxHomeReveal([]); });
     /* il nastro del viaggio: all'avvio disegna, poi ricarica le righe e ridisegna.
        Con il solo disegno restava vuoto, perche' le righe arrivano dopo. */
+    /* v366: il riquadro grande della radio («In ascolto») e quello degli amici
+       che ascoltano, con i loro nomi. Vivono accanto all'intestazione della
+       Home, quindi se ne vanno insieme al contenuto vecchio; nessuno li
+       ridisegnava dopo un cambio pagina e restava solo la barretta in basso.
+       Si spengono da sole fuori dalla Home e quando non c'e' niente in onda. */
+    go('radio', function(){ luxRadioHomeCard(); luxFrPaintHome(); });
     go('viaggio', function(){
       if(luxRadioHomeHero()){
         luxTripPaint();
