@@ -9722,7 +9722,33 @@ body.theme-light .rg-empty-art{stroke:var(--rg-c);}
   border:1px solid var(--rg-line);background:color-mix(in srgb, var(--rg-b) 70%, #000);box-shadow:0 10px 28px rgba(0,0,0,.35);}
 .rg-card-cover img{width:100%;height:100%;object-fit:cover;display:block;}
 .rg-card-cover .mature{position:absolute;top:8px;left:8px;}
-.rg-veil img{filter:blur(18px) saturate(.6);transform:scale(1.08);}
+/* ---- v374: le copertine 18+ sotto un vetro opaco ----
+   Prima la scheda usava «rg-veil», lo stesso nome del riquadro a tutta scheda
+   usato per avvisi e foto: quelle regole vincevano e la copertina si staccava,
+   finendo sopra al titolo e ai pulsanti. Ora la classe e' sua, «rg-cveil».
+   L'effetto: la copertina resta sotto, appena intravista, e sopra ci passa una
+   lastra di vetro smerigliato con un filo d'oro e il segno +18 al centro. */
+.rg-card-cover.rg-cveil{position:relative;}
+.rg-card-cover.rg-cveil img{filter:blur(16px) saturate(.85) brightness(.62);transform:scale(1.14);}
+.rg-card-cover.rg-cveil::before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;
+  -webkit-backdrop-filter:blur(7px) saturate(1.15);backdrop-filter:blur(7px) saturate(1.15);
+  background:
+    linear-gradient(150deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,.03) 34%,rgba(0,0,0,.10) 62%,rgba(255,255,255,.07) 100%),
+    linear-gradient(180deg,rgba(96,14,30,.44),rgba(24,9,12,.62));
+  box-shadow:inset 0 0 0 1px rgba(214,169,67,.34),inset 0 1px 0 rgba(255,255,255,.18),
+    inset 0 -14px 26px rgba(0,0,0,.30);}
+.rg-card-cover.rg-cveil::after{content:"+18";position:absolute;z-index:3;left:50%;top:50%;
+  transform:translate(-50%,-50%);display:grid;place-items:center;
+  width:44%;max-width:86px;aspect-ratio:1/1;border-radius:50%;
+  font:700 clamp(15px,4.6vw,23px)/1 Cinzel,'Cinzel Decorative',Georgia,serif;letter-spacing:.02em;
+  color:#f3dc9c;background:radial-gradient(circle at 50% 38%,rgba(255,255,255,.10),rgba(0,0,0,.18));
+  border:1.5px solid rgba(243,220,156,.85);
+  box-shadow:0 2px 14px rgba(0,0,0,.45),inset 0 0 12px rgba(243,220,156,.18);
+  text-shadow:0 1px 6px rgba(0,0,0,.5);}
+.rg-card-cover.rg-cveil .mature{display:none;} /* il segno grande basta */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .rg-card-cover.rg-cveil::before{background:linear-gradient(180deg,rgba(96,14,30,.72),rgba(24,9,12,.82));}
+}
 .rg-init{font:700 54px/1 'Cinzel Decorative',Cinzel,Georgia,serif;color:var(--rg-a);}
 .rg-draft{position:absolute;top:8px;right:8px;padding:4px 10px;border-radius:999px;background:#2a1a10;color:#f5d98f;border:1px dashed #e3c273;
   font:600 12px/1 Cinzel,Georgia,serif;letter-spacing:.04em;}

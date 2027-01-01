@@ -20297,7 +20297,7 @@ function luxRealmWorkCard(w){
   else if(w.chapter != null) meta.push(luxRealmEsc(t('rg.chapter').replace('{n}', w.chapter)));
   meta.push(luxRealmEsc(luxRealmPagesTxt(w.n)));
   return '<article class="rg-card' + (w.status === 'bozza' ? ' rg-is-draft' : '') + '" id="w-' + w.id + '">' +
-    '<a class="rg-card-cover' + (veil ? ' rg-veil' : '') + '" href="#w-' + w.id + '" aria-label="' + luxRealmEsc(t('rg.read') + ': ' + w.title) + '">' + cover +
+    '<a class="rg-card-cover' + (veil ? ' rg-cveil' : '') + '" href="#w-' + w.id + '" aria-label="' + luxRealmEsc(t('rg.read') + ': ' + w.title) + '">' + cover +
     (w.mature ? '<span class="mature">18+</span>' : '') + luxRealmDraft(w) + '</a>' +
     '<div class="rg-card-plaque"><h3>' + luxRealmEsc(w.title) + '</h3><p>' + meta.join(' · ') + '</p>' +
     (w.genres && w.genres.length ? '<p class="rg-genres">' + w.genres.map(function(g){ return '<span class="genre-tag">' + luxRealmEsc(g) + '</span>'; }).join('') + '</p>' : '') +
