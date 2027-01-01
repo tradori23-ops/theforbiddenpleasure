@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prova — il riquadro «In ascolto»</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+  body{margin:0;background:#0b0607;color:#f0e4cd;font-family:'Cormorant Garamond',Georgia,serif;
+    padding:14px 14px calc(150px + env(safe-area-inset-bottom,0px));}
+  .finta{border:1px solid rgba(201,162,77,.28);border-radius:18px;padding:18px 16px;margin:0 0 14px;
+    background:linear-gradient(160deg,#1a1011,#140c0d);}
+  .finta b{display:block;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.12em;
+    text-transform:uppercase;color:#c9a24d;margin-bottom:8px;}
+  .finta p{margin:0;font-size:17px;color:#a89a7c;}
+  .finta .tondi{display:flex;gap:10px;margin-top:14px;}
+  .finta .tondi i{width:46px;height:46px;border-radius:50%;border:1px solid rgba(201,162,77,.4);display:block;}
+  /* ---- le tre misure ---- */
+  .m-grande .rd-home-art{width:148px;height:148px;margin-inline-end:30px;}
+  .m-grande .rd-home-song{font-size:24px;}
+  .m-grande .rd-home-artist{font-size:18px;}
+  .m-grande .rd-home-station{font-size:15px;}
+  .m-grande .rd-home{padding:18px;gap:18px;}
+  .m-grande .rd-home .rd-bbtn{width:54px;height:54px;}
+  .m-grande .rd-home .rd-bbtn .rd-ico{width:22px;height:22px;}
+  .m-grande .rd-home .rd-bbtn.ghost{width:44px;height:44px;}
+  .m-molto .rd-home{flex-direction:column;align-items:stretch;padding:18px;gap:14px;}
+  .m-molto .rd-home-art{width:100%;height:auto;aspect-ratio:1/1;max-width:340px;margin:0 auto;}
+  .m-molto .rd-home-disc{display:none;}
+  .m-molto .rd-home-sleeve{border-radius:16px;}
+  .m-molto .rd-home-song{font-size:27px;-webkit-line-clamp:3;}
+  .m-molto .rd-home-artist{font-size:19px;white-space:normal;}
+  .m-molto .rd-home-station{font-size:15px;}
+  .m-molto .rd-home-ctl{justify-content:center;gap:14px;margin-top:4px;}
+  .m-molto .rd-home .rd-bbtn{width:60px;height:60px;}
+  .m-molto .rd-home .rd-bbtn .rd-ico{width:24px;height:24px;}
+  .m-molto .rd-home .rd-bbtn.ghost{width:48px;height:48px;}
+  /* ---- la pulsantiera ---- */
+  .barra{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));
+    background:rgba(11,6,7,.96);border-top:1px solid rgba(201,162,77,.3);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);}
+  .barra h3{margin:0 0 7px;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.12em;
+    text-transform:uppercase;color:#a89a7c;}
+  .barra .fila{display:flex;gap:8px;margin-bottom:9px;}
+  .barra button{flex:1;padding:11px 6px;border-radius:12px;border:1px solid rgba(201,162,77,.38);
+    background:#160d0e;color:#e3c273;font-family:'Space Mono',monospace;font-size:12px;cursor:pointer;}
+  .barra button[aria-pressed="true"]{background:#6e1423;color:#fff;border-color:#c9a24d;}
+  .barra p{margin:0;font-size:14px;color:#a89a7c;text-align:center;}
+</style>
+</head>
+<body class="m-ora p-sotto">
+
+<div id="sopra"></div>
+
+<div class="finta" id="profilo">
+  <b>Scheda del profilo</b>
+  <p>LUX COMICS · 131 opere · 5 follower · 33 membri</p>
+  <div class="tondi"><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+
+<div id="sotto"></div>
+
+<section class="section rd-home-sec" id="riquadro">
+  <div class="section-head"><div><h2>In ascolto</h2></div>
+    <button type="button" class="rd-home-change"><svg class="rd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 7h-2.6l2.3-2.3-1.4-1.4L14.6 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2m-9 11H4v-9h7zm7.5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0-5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/></svg><span>Cambia radio</span></button>
+  </div>
+  <div class="rd-home has-art is-playing" style="--rd-h:8">
+    <div class="rd-home-bg" aria-hidden="true"><img src="personaggi/lucifera.jpg" alt="" decoding="async"></div>
+    <button type="button" class="rd-home-art" aria-label="Apri">
+      <span class="rd-home-disc" aria-hidden="true"><span class="rd-home-vinyl"><img src="personaggi/lucifera.jpg" alt="" decoding="async"></span></span>
+      <span class="rd-home-sleeve"><img src="personaggi/lucifera.jpg" alt="" decoding="async"></span>
+    </button>
+    <div class="rd-home-tx">
+      <button type="button" class="rd-home-open">
+        <span class="rd-home-state"><span class="rd-home-ind" data-k="eq" aria-hidden="true"><span class="rd-eq"><i></i><i></i><i></i></span></span><span class="rd-home-st" dir="auto">In onda</span></span>
+        <span class="rd-home-song" dir="auto">This Is Me</span>
+        <span class="rd-home-artist" dir="auto">Keala Settle &amp; The Greatest Showman Ensemble</span>
+        <span class="rd-home-station"><span class="rd-home-mini" aria-hidden="true"><span class="rd-logo xs"><b>HL</b></span></span><span dir="auto">Heart London 106.2</span></span>
+      </button>
+      <div class="rd-home-ctl">
+        <button type="button" class="rd-bbtn rd-home-play" data-k="pause" aria-label="Metti in pausa"><svg class="rd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5h3v14H8zm5 0h3v14h-3z"/></svg></button>
+        <button type="button" class="rd-bbtn ghost" aria-label="Chiudi"><svg class="rd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 10.6 5-5 1.4 1.4-5 5 5 5-1.4 1.4-5-5-5 5L5.6 17l5-5-5-5L7 5.6z"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="finta">
+  <b>Intestazione</b>
+  <p>LA GRANDE BIBLIOTECA DI LUX COMICS</p>
+</div>
+
+<nav class="barra" aria-label="Prova">
+  <h3>Misura</h3>
+  <div class="fila" id="misure">
+    <button type="button" data-m="ora" aria-pressed="true">Com'è adesso</button>
+    <button type="button" data-m="grande" aria-pressed="false">Più grande</button>
+    <button type="button" data-m="molto" aria-pressed="false">Copertina grande</button>
+  </div>
+  <h3>Posto nella Home</h3>
+  <div class="fila" id="posti">
+    <button type="button" data-p="sotto" aria-pressed="true">Sotto il profilo</button>
+    <button type="button" data-p="sopra" aria-pressed="false">In cima, sopra il profilo</button>
+  </div>
+  <p id="dice">Le misure di adesso: copertina 116 px.</p>
+</nav>
+
+<script>
+(function(){
+  var b = document.body, riq = document.getElementById('riquadro');
+  var dice = document.getElementById('dice');
+  var testi = {
+    ora: "Le misure di adesso: copertina 116 px.",
+    grande: "Copertina 148 px, testi e tasti più grandi.",
+    molto: "Copertina grande in alto, tutta la larghezza; testo e tasti sotto."
+  };
+  function scegli(gruppo, attr, classe, val){
+    Array.prototype.forEach.call(gruppo.querySelectorAll('button'), function(x){
+      x.setAttribute('aria-pressed', String(x.getAttribute(attr) === val));
+    });
+    b.className = b.className.split(' ').filter(function(c){ return c && c.indexOf(classe) !== 0; }).join(' ') + ' ' + classe + val;
+  }
+  document.getElementById('misure').addEventListener('click', function(e){
+    var t = e.target.closest('button'); if(!t) return;
+    scegli(this, 'data-m', 'm-', t.getAttribute('data-m'));
+    dice.textContent = testi[t.getAttribute('data-m')];
+  });
+  document.getElementById('posti').addEventListener('click', function(e){
+    var t = e.target.closest('button'); if(!t) return;
+    var p = t.getAttribute('data-p');
+    scegli(this, 'data-p', 'p-', p);
+    document.getElementById(p === 'sopra' ? 'sopra' : 'sotto').appendChild(riq);
+  });
+})();
+</script>
+</body>
+</html>

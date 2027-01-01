@@ -32626,7 +32626,12 @@ function luxRadioHomeCard0(){
   var ah = luxRadioHomeAfter(hero); // v367: sotto la scheda del profilo
   if(sec.previousElementSibling !== ah || sec.parentNode !== ah.parentNode) ah.parentNode.insertBefore(sec, ah.nextSibling);
   var frh = document.getElementById('luxFriendsHome'); if(frh && sec.nextSibling !== frh) sec.parentNode.insertBefore(frh, sec.nextSibling); // v281: gli amici subito sotto
-  var art = LR.nowArt, pic = art || luxRadioCard(s), c = LRV.cards[s.id], ext = art ? '' : luxRadioExtOf(s); // (v280: il logo dell'elenco)
+  /* v368: la copertina al doppio della misura. Quella che arriva dalla radio
+     e' spesso di 100 px: ingrandita nel riquadro veniva sfocata. Apple e
+     Deezer la danno di qualunque misura cambiando l'indirizzo, ed e' quello
+     che fa luxRadioArtSized; se l'indirizzo non si sa cambiare resta com'e'. */
+  var art = LR.nowArt ? (luxRadioArtSized(LR.nowArt, 512) || LR.nowArt) : '';
+  var pic = art || luxRadioCard(s), c = LRV.cards[s.id], ext = art ? '' : luxRadioExtOf(s); // (v280: il logo dell'elenco)
   var key = [s.id, art || ('card' + (c && c.logo ? 'L' : '') + (pic ? pic.length : 0) + (ext ? 'X' : '')), currentLang, LR.remote ? LR.remote.id + luxRadioDevName(LR.remote.d) : ''].join('|');
   if(sec.getAttribute('data-k') !== key){
     sec.setAttribute('data-k', key);
