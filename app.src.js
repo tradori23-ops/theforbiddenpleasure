@@ -27043,7 +27043,7 @@ function loadChannels(){
       rows.forEach(function(ch){
         var card = document.createElement('button');
         card.type = 'button';
-        card.className = 'channel-card';
+        card.className = 'channel-card' + (currentChannelId === ch.id ? ' is-open' : ''); // v381
         card.innerHTML = '<div class="name">#' + escapeHtml(ch.name) + '</div>' +
           (ch.description ? '<div class="meta">' + escapeHtml(ch.description) + '</div>' : '');
         card.addEventListener('click', function(){ openChannel(ch.id, ch.name); });
@@ -27075,13 +27075,27 @@ function createChannel(){
   });
 }
 
+/* v381: su uno schermo largo l'elenco dei canali non sparisce quando se ne
+   apre uno: resta in una colonna a sinistra, come in una chat vera, e si passa
+   da un canale all'altro senza tornare indietro. Sotto i 1100px resta com'era,
+   una schermata per volta. */
+function luxChWide(){ try { return window.matchMedia('(min-width:1100px)').matches; } catch(e){ return false; } }
+function luxChLayout(){
+  var panel = document.querySelector('.community-panel[data-cpanel="channels"]');
+  var list = document.getElementById('channelListView');
+  if(!panel || !list) return;
+  var aperto = !!currentChannelId, largo = luxChWide();
+  panel.classList.toggle('ch-open', aperto);
+  list.classList.toggle('hidden', aperto && !largo);
+}
 function openChannel(id, name){
   if(channelDetailMounted) restoreChannelDetail(); // la chat era montata nel pannello Server: torna al suo posto
   currentChannelId = id;
   currentChannelName = name;
-  document.getElementById('channelListView').classList.add('hidden');
+  luxChLayout();
   document.getElementById('channelDetailView').classList.remove('hidden');
   document.getElementById('channelDetailName').textContent = '#' + name;
+  if(luxChWide()) loadChannels(); // l'elenco accanto segna quello aperto
   loadChannelMessages();
 }
 
@@ -27089,9 +27103,11 @@ function backToChannels(){
   if(channelDetailMounted){ closeServerChannel(); return; } // aperta da un server: si torna al pannello Server
   currentChannelId = null;
   document.getElementById('channelDetailView').classList.add('hidden');
-  document.getElementById('channelListView').classList.remove('hidden');
+  luxChLayout();
   loadChannels();
 }
+// se si gira il tablet mentre un canale e' aperto, la disposizione si adegua
+window.addEventListener('resize', function(){ if(currentChannelId) luxChLayout(); });
 
 function getDisplayName(userId){
   if(displayNameCache[userId]) return Promise.resolve(displayNameCache[userId]);

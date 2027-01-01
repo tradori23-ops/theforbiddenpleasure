@@ -11572,3 +11572,14 @@ body.theme-light .rd-sala{opacity:.92;}
     overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px;}
   .rg-new-grid .cw-card{scroll-snap-align:start;}
 }
+
+/* ---- v381: i canali su schermo largo, elenco e conversazione affiancati ---- */
+.channel-card.is-open{border-color:var(--gold-bright);background:color-mix(in srgb,var(--gold) 14%,var(--void-2));}
+@media (min-width:1100px){
+  .community-panel[data-cpanel="channels"].ch-open{display:grid;grid-template-columns:300px minmax(0,1fr);
+    gap:22px;align-items:start;}
+  .community-panel[data-cpanel="channels"].ch-open.hidden{display:none!important;}
+  .community-panel[data-cpanel="channels"].ch-open #channelListView .channels-grid{grid-template-columns:minmax(0,1fr);}
+  .community-panel[data-cpanel="channels"].ch-open #btnBackToChannels{display:none;}
+  .community-panel[data-cpanel="channels"].ch-open .channel-messages{max-height:min(68vh,820px);}
+}
