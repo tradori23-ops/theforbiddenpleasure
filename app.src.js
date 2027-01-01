@@ -1413,6 +1413,20 @@ Object.assign(STR.hi, {"profile.donate": "आपके दान लिंक (�
 Object.assign(STR.bn, {"profile.donate": "আপনার দানের লিংক (ঐচ্ছিক)", "profile.donateHint": "এগুলো আপনার প্রোফাইলে তথ্যের নিচে দেখা যায়। শুধু PayPal, Satispay বা Revolut-এর লিংক।", "profile.donateBad": "এই লিংকগুলো নেওয়া যায়নি: {list}। PayPal, Satispay বা Revolut-এর ঠিকানা দিন।", "pubProfile.supportTitle": "সহযোগিতা", "pubProfile.supportNote": "স্বেচ্ছায় দান, আপনার ইচ্ছেমতো: এটি কেনা নয় এবং কিছু খুলে দেয় না।"});
 Object.assign(STR.ar, {"profile.donate": "روابط تبرّعاتك (اختياري)", "profile.donateHint": "تظهر في ملفك الشخصي تحت المعلومات. روابط PayPal أو Satispay أو Revolut فقط.", "profile.donateBad": "لم تُقبل هذه الروابط: {list}. استخدم عنوانًا من PayPal أو Satispay أو Revolut.", "pubProfile.supportTitle": "ادعم", "pubProfile.supportNote": "تبرّع حر، كما تشاء: ليس شراءً ولا يفتح أي محتوى."});
 Object.assign(STR.pnb, {"profile.donate": "تہاڈے عطیے دے لنک (مرضی نال)", "profile.donateHint": "ایہ تہاڈے پروفائل وچ معلومات تھلے وکھدے نیں۔ صرف PayPal، Satispay یا Revolut دے لنک۔", "profile.donateBad": "ایہ لنک قبول نئیں ہوئے: {list}۔ PayPal، Satispay یا Revolut دا پتہ ورتو۔", "pubProfile.supportTitle": "ساتھ دیو", "pubProfile.supportNote": "اپنی مرضی دا کھلا عطیہ: ایہ خریداری نئیں تے کُج کھولدا وی نئیں۔"});
+Object.assign(STR.it, {"rg.latest": "Ultimi lavori", "rg.latestAll": "Vedi tutti →"});
+Object.assign(STR.en, {"rg.latest": "Latest works", "rg.latestAll": "See all →"});
+Object.assign(STR.es, {"rg.latest": "Últimos trabajos", "rg.latestAll": "Ver todo →"});
+Object.assign(STR.fr, {"rg.latest": "Derniers travaux", "rg.latestAll": "Tout voir →"});
+Object.assign(STR.de, {"rg.latest": "Neueste Werke", "rg.latestAll": "Alle ansehen →"});
+Object.assign(STR.pt, {"rg.latest": "Últimos trabalhos", "rg.latestAll": "Ver tudo →"});
+Object.assign(STR.ro, {"rg.latest": "Ultimele lucrări", "rg.latestAll": "Vezi tot →"});
+Object.assign(STR.ru, {"rg.latest": "Последние работы", "rg.latestAll": "Смотреть все →"});
+Object.assign(STR.zh, {"rg.latest": "最新作品", "rg.latestAll": "查看全部 →"});
+Object.assign(STR.ja, {"rg.latest": "最新の作品", "rg.latestAll": "すべて見る →"});
+Object.assign(STR.hi, {"rg.latest": "नवीनतम कृतियाँ", "rg.latestAll": "सब देखें →"});
+Object.assign(STR.bn, {"rg.latest": "সাম্প্রতিক কাজ", "rg.latestAll": "সব দেখুন →"});
+Object.assign(STR.ar, {"rg.latest": "أحدث الأعمال", "rg.latestAll": "عرض الكل ←"});
+Object.assign(STR.pnb, {"rg.latest": "نویں کم", "rg.latestAll": "سارے ویکھو →"});
 // v284: il bollino del meteo, accanto al logo
 Object.assign(STR.it, {"meteo.open": "Apri il meteo"});
 Object.assign(STR.en, {"meteo.open": "Open the weather"});
@@ -20272,7 +20286,7 @@ function luxRealmRender(){
   var d = LUX_REALM.d, role = d.role, w = luxRealmWrap();
   LUX_REALM.root.setAttribute('data-role', role || 'ospite');
   if(d.paused && !role){ luxRealmPausedView(); return; }
-  var html = luxRealmHero(d);
+  var html = luxRealmTopHtml(d) + luxRealmHero(d); // v377: i lavori per primi, sopra la copertina
   if(role === 'admin') html += luxRealmCtlHtml(d);
   if(d.paused && role === 'custode') html += '<div class="rg-pausebar" role="status">' + luxRealmIc('lock') + '<div><b>' + luxRealmEsc(t('rg.pausedK')) + '</b>' +
     (d.pause_note ? '<p>' + luxRealmEsc(t('rg.pausedWhy').replace('{note}', d.pause_note)) + '</p>' : '') + '<p>' + luxRealmEsc(t('rg.pausedWork')) + '</p></div></div>';
@@ -20284,6 +20298,37 @@ function luxRealmRender(){
   luxFitAll(w); // v323
 }
 function luxRealmHero(d){ return luxFbRealmHero(d); // v336: come una pagina di Facebook (copertina, stemma, Segui, Statistiche)
+}
+/* ---- v377: i lavori in cima, sopra la copertina ----
+   Chi arriva in un regno o in una terra nobile vede per prima cosa quello che
+   ci si fa dentro, non l'immagine di copertina: le ultime uscite, con la loro
+   copertina, il titolo e il capitolo. Le opere 18+ restano sotto il vetro
+   opaco come nella Biblioteca. Con zero opere pubblicate la fascia non c'e'. */
+var RG_TOP_MAX = 6;
+function luxRealmTopList(d){
+  return (d.works || []).filter(function(w){ return w && w.status === 'pubblicato'; })
+    .slice().sort(function(a, b){
+      return (Date.parse(b.published_at || b.updated_at || '') || 0) - (Date.parse(a.published_at || a.updated_at || '') || 0);
+    }).slice(0, RG_TOP_MAX);
+}
+function luxRealmTopHtml(d){
+  var L = luxRealmTopList(d);
+  if(!L.length) return '';
+  return '<section class="rg-top" aria-label="' + luxRealmEsc(t('rg.latest')) + '">' +
+    '<div class="rg-top-h"><h2>' + luxRealmEsc(t('rg.latest')) + '</h2>' +
+      '<a class="rg-top-all" href="#biblioteca">' + luxRealmEsc(t('rg.latestAll')) + '</a></div>' +
+    '<div class="rg-top-row">' + L.map(function(w){
+      var veil = w.mature && !luxRealmMature();
+      var meta = [];
+      if(w.series) meta.push(luxRealmEsc(w.series));
+      if(w.chapter != null) meta.push(luxRealmEsc(t('rg.chapter').replace('{n}', w.chapter)));
+      meta.push(luxRealmEsc(luxRealmPagesTxt(w.n)));
+      return '<a class="rg-top-it" href="#w-' + w.id + '" aria-label="' + luxRealmEsc(t('rg.read') + ': ' + w.title) + '">' +
+        '<span class="rg-top-cov rg-card-cover' + (veil ? ' rg-cveil' : '') + '">' +
+          (w.cover ? '<img src="' + luxRealmEsc(luxRealmFile(w.cover)) + '" alt="" loading="lazy" decoding="async">'
+                   : '<span class="rg-init">' + luxRealmEsc(String(w.title || '?').charAt(0)) + '</span>') + '</span>' +
+        '<span class="rg-top-tx"><b>' + luxRealmEsc(w.title) + '</b><i>' + meta.join(' · ') + '</i></span></a>';
+    }).join('') + '</div></section>';
 }
 function luxRealmTabsHtml(d){
   var n = { biblioteca: d.works.length, schedario: d.works.length, bacheca: d.posts.length, galleria: d.chars.length, foto: (d.photos || []).length }; // v336

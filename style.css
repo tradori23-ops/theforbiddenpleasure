@@ -9636,7 +9636,7 @@ body.rp-dlg-open{overflow:hidden}
   background:radial-gradient(130% 70% at 50% -8%, color-mix(in srgb, var(--rg-b) 85%, transparent), transparent 62%), var(--void,#0b0607);}
 body.theme-light #realmSection{--rg-ink:#2b1d14;--rg-dim:#6b5a48;--rg-card:rgba(80,50,20,.05);--rg-line:color-mix(in srgb, var(--rg-c) 30%, transparent);--rg-gold:#7a5512;
   background:radial-gradient(130% 70% at 50% -8%, color-mix(in srgb, var(--rg-a) 30%, transparent), transparent 62%), var(--void,#f4efe2);}
-.rg-wrap{max-width:1120px;margin:0 auto;padding-block:18px 32px;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));}
+.rg-wrap{max-width:1400px;margin:0 auto;padding-block:18px 32px;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));}
 .rg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
 .rg-ic{width:20px;height:20px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
 .rg-ic-s{width:15px;height:15px;vertical-align:-2px;margin-right:3px;}
@@ -11210,7 +11210,14 @@ body.theme-light .rg-hero .rg-btn-on{color:#2b1d14;}
   .rg-head-acts{justify-content:flex-end;align-self:end;}
 }
 @media (min-width:1000px){.rg-cover{aspect-ratio:2.7/1;max-height:440px;}.rg-crest-box{width:170px;height:170px;}.rg-head{margin-top:-68px;}.rg-head-txt{padding-top:72px;}}
-@media (min-width:760px){.rg-head-acts{max-width:360px;}}
+/* v377: fra i 760 e i 1200 i tasti vanno su una riga tutta loro, allineati a
+   destra: prima si infilavano accanto al testo e lasciavano al titolo una
+   colonna di 370px, che lo spezzava in due righe anche su iPad. */
+@media (min-width:760px) and (max-width:1199px){
+  .rg-head{grid-template-columns:auto minmax(0,1fr);}
+  .rg-head-acts{grid-column:1 / -1;justify-self:stretch;justify-content:flex-end;max-width:none;margin-top:2px;}
+}
+@media (min-width:1200px){.rg-head-acts{max-width:none;flex-wrap:nowrap;}}
 @media (max-width:759px){.rg-cover > .fb-cam:not(.fb-cam-round){top:12px;bottom:auto;}}
 @media (max-width:560px){
   .rg-head-acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));width:100%;gap:8px;}
@@ -11497,3 +11504,25 @@ body.theme-light .rd-sala{opacity:.92;}
 .rg-link{color:var(--rg-a,#e3c273);text-decoration:underline;text-underline-offset:2px;
   text-decoration-thickness:1px;overflow-wrap:anywhere;}
 .rg-link:hover,.rg-link:focus-visible{color:#f5e2ae;}
+
+/* ---- v377: la fascia dei lavori in cima al regno o alla terra nobile ---- */
+.rg-top{margin:0 0 18px;padding:16px 18px 18px;border-radius:22px;border:1px solid var(--rg-line);
+  background:linear-gradient(160deg,color-mix(in srgb,var(--rg-a) 10%,transparent),var(--rg-card));}
+.rg-top-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 12px;}
+.rg-top-h h2{margin:0;font:700 clamp(17px,2.4vw,21px)/1.2 Cinzel,Georgia,serif;color:var(--rg-gold);letter-spacing:.02em;}
+.rg-top-all{flex:none;font:600 14px/1 'Crimson Pro',Georgia,serif;color:var(--rg-a);text-decoration:none;}
+.rg-top-all:hover,.rg-top-all:focus-visible{text-decoration:underline;}
+.rg-top-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(132px,1fr);gap:14px;
+  overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding-bottom:4px;}
+.rg-top-it{display:grid;gap:8px;text-decoration:none;color:inherit;scroll-snap-align:start;min-width:0;}
+.rg-top-cov{aspect-ratio:1/1;border-radius:14px;}
+.rg-top-tx{display:grid;gap:2px;min-width:0;}
+.rg-top-tx b{font:600 15.5px/1.25 'Crimson Pro',Georgia,serif;color:var(--rg-ink);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.rg-top-tx i{font:italic 400 13px/1.3 'Crimson Pro',Georgia,serif;color:var(--rg-dim);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.rg-top-it:hover .rg-top-tx b,.rg-top-it:focus-visible .rg-top-tx b{color:var(--rg-gold);}
+@media (min-width:760px){
+  .rg-top{padding:18px 22px 20px;}
+  .rg-top-row{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));overflow:visible;}
+}
