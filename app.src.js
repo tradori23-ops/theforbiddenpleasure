@@ -32604,21 +32604,10 @@ function luxRadioHomeAfter(hero){
   var b = document.getElementById('nox-viaggio');
   return b && b.parentNode === pf.parentNode && pf.nextElementSibling === b ? b : pf;
 }
-/* v369: il riquadro va in cima alla Home, sopra la scheda del profilo, cosi'
-   sul telefono e' la prima cosa che si vede e non si deve scorrere.
-   Se la striscia del viaggio sta attaccata sopra al profilo il riquadro si
-   mette sopra di lei: luxTripBand la rimette sempre li', e senza questo i due
-   si scambierebbero di posto a vicenda. Senza scheda del profilo si torna
-   sotto l'intestazione, come prima. */
+/* v371: il riquadro sta sotto la scheda del profilo. In cima a tutto, provato
+   in v369, si metteva davanti a ogni apertura della Home: troppo invadente. */
 function luxRadioHomePlace(sec, hero){
-  var pf = document.getElementById('luxPfBand');
-  if(pf && pf.parentNode === hero.parentNode){
-    var b = document.getElementById('nox-viaggio');
-    var pri = b && b.parentNode === pf.parentNode && b.nextElementSibling === pf ? b : pf;
-    if(sec.nextElementSibling !== pri || sec.parentNode !== pri.parentNode) pri.parentNode.insertBefore(sec, pri);
-    return;
-  }
-  var ah = lxnAfterHero(hero);
+  var ah = luxRadioHomeAfter(hero);
   if(sec.previousElementSibling !== ah || sec.parentNode !== ah.parentNode) ah.parentNode.insertBefore(sec, ah.nextSibling);
 }
 function luxRadioText(root, sel, txt){
@@ -32640,7 +32629,7 @@ function luxRadioHomeCard0(){
     sec.addEventListener('load', luxRadioExtFit, true); // (v280)
   }
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
-  luxRadioHomePlace(sec, hero); // v369: in cima, sopra la scheda del profilo
+  luxRadioHomePlace(sec, hero); // v371: sotto la scheda del profilo
   var frh = document.getElementById('luxFriendsHome'); if(frh && sec.nextSibling !== frh) sec.parentNode.insertBefore(frh, sec.nextSibling); // v281: gli amici subito sotto
   /* v368: la copertina al doppio della misura. Quella che arriva dalla radio
      e' spesso di 100 px: ingrandita nel riquadro veniva sfocata. Apple e
