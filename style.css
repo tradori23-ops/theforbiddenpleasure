@@ -11398,3 +11398,25 @@ body.theme-light .rd-sala{opacity:.92;}
     mask-image:linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%);}
   .rd-overlay .rd-head{padding-top:calc(134px + env(safe-area-inset-top,0px));}
 }
+
+/* ---- v369: nella Home il riquadro «In ascolto» con la copertina grande ----
+   Sul telefono il disco di vinile finiva sotto il testo e lo rendeva
+   faticoso da leggere. Qui la copertina sta sopra, grande e quadrata, il
+   disco sparisce e testo e tasti vanno sotto, al centro, con tutta la
+   larghezza a disposizione. Sugli schermi larghi resta com'era: lo spazio
+   in orizzontale non manca e il testo si legge già bene. */
+@media (max-width:699px){
+  .rd-home-sec .rd-home{flex-direction:column;align-items:stretch;padding:18px;gap:14px;}
+  .rd-home-sec .rd-home-art{width:100%;height:auto;aspect-ratio:1/1;max-width:230px;margin:0 auto;}
+  .rd-home-sec .rd-home-disc{display:none;}
+  .rd-home-sec .rd-home-sleeve{border-radius:16px;}
+  .rd-home-sec .rd-home-tx{align-items:center;text-align:center;}
+  .rd-home-sec .rd-home-open{align-items:center;text-align:center;width:100%;}
+  .rd-home-sec .rd-home-song{font-size:25px;-webkit-line-clamp:3;}
+  .rd-home-sec .rd-home-artist{font-size:18px;white-space:normal;}
+  .rd-home-sec .rd-home-station{justify-content:center;font-size:15px;}
+  .rd-home-sec .rd-home-ctl{justify-content:center;gap:14px;margin-top:4px;}
+  .rd-home-sec .rd-home .rd-bbtn{width:60px;height:60px;}
+  .rd-home-sec .rd-home .rd-bbtn .rd-ico{width:24px;height:24px;}
+  .rd-home-sec .rd-home .rd-bbtn.ghost{width:48px;height:48px;}
+}

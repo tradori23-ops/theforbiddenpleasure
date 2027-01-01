@@ -32604,6 +32604,23 @@ function luxRadioHomeAfter(hero){
   var b = document.getElementById('nox-viaggio');
   return b && b.parentNode === pf.parentNode && pf.nextElementSibling === b ? b : pf;
 }
+/* v369: il riquadro va in cima alla Home, sopra la scheda del profilo, cosi'
+   sul telefono e' la prima cosa che si vede e non si deve scorrere.
+   Se la striscia del viaggio sta attaccata sopra al profilo il riquadro si
+   mette sopra di lei: luxTripBand la rimette sempre li', e senza questo i due
+   si scambierebbero di posto a vicenda. Senza scheda del profilo si torna
+   sotto l'intestazione, come prima. */
+function luxRadioHomePlace(sec, hero){
+  var pf = document.getElementById('luxPfBand');
+  if(pf && pf.parentNode === hero.parentNode){
+    var b = document.getElementById('nox-viaggio');
+    var pri = b && b.parentNode === pf.parentNode && b.nextElementSibling === pf ? b : pf;
+    if(sec.nextElementSibling !== pri || sec.parentNode !== pri.parentNode) pri.parentNode.insertBefore(sec, pri);
+    return;
+  }
+  var ah = lxnAfterHero(hero);
+  if(sec.previousElementSibling !== ah || sec.parentNode !== ah.parentNode) ah.parentNode.insertBefore(sec, ah.nextSibling);
+}
 function luxRadioText(root, sel, txt){
   var el = root.querySelector(sel);
   if(!el) return;
@@ -32623,8 +32640,7 @@ function luxRadioHomeCard0(){
     sec.addEventListener('load', luxRadioExtFit, true); // (v280)
   }
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
-  var ah = luxRadioHomeAfter(hero); // v367: sotto la scheda del profilo
-  if(sec.previousElementSibling !== ah || sec.parentNode !== ah.parentNode) ah.parentNode.insertBefore(sec, ah.nextSibling);
+  luxRadioHomePlace(sec, hero); // v369: in cima, sopra la scheda del profilo
   var frh = document.getElementById('luxFriendsHome'); if(frh && sec.nextSibling !== frh) sec.parentNode.insertBefore(frh, sec.nextSibling); // v281: gli amici subito sotto
   /* v368: la copertina al doppio della misura. Quella che arriva dalla radio
      e' spesso di 100 px: ingrandita nel riquadro veniva sfocata. Apple e
@@ -34098,8 +34114,9 @@ function luxFrPaintHome(){
     sec.addEventListener('click', luxFrClick);
     sec.addEventListener('error', function(e){ if(e.target && e.target.tagName === 'IMG') e.target.remove(); }, true); // (resta l'iniziale)
   }
-  var after = document.getElementById('luxRadioHome') || luxRadioHomeAfter(hero); // v367: sotto «In ascolto», o sotto il profilo
-  if(sec.previousElementSibling !== after || sec.parentNode !== after.parentNode) after.parentNode.insertBefore(sec, after.nextSibling);
+  var after = document.getElementById('luxRadioHome'); // v369: sotto «In ascolto»; senza, al posto suo
+  if(after){ if(sec.previousElementSibling !== after || sec.parentNode !== after.parentNode) after.parentNode.insertBefore(sec, after.nextSibling); }
+  else luxRadioHomePlace(sec, hero);
   if(luxIsRtl()) sec.setAttribute('dir', 'rtl'); else sec.removeAttribute('dir');
   luxRadioSetHtml(sec, '<div class="section-head"><div><h2>' + escapeHtml(t('fr.homeTitle')) + '</h2></div></div>' +
     '<div class="fr-card"><div class="fr-list">' + rows.map(luxFrRowHtml).join('') + '</div>' + (LF.share !== true ? luxFrSwitchHtml(t('fr.shareMe')) : '') + '</div>');
