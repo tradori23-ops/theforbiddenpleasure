@@ -1,8 +1,8 @@
 
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=391';
-import { VOCI } from './villaggio-lingue.js?v=391';
+import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=392';
+import { VOCI } from './villaggio-lingue.js?v=392';
 
 /* ——— le parole ——— */
 let LINGUA = 'it';
