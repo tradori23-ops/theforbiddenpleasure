@@ -11587,3 +11587,21 @@ body.theme-light .rd-sala{opacity:.92;}
   .community-panel[data-cpanel="channels"].ch-open #btnBackToChannels{display:none;}
   .community-panel[data-cpanel="channels"].ch-open .channel-messages{max-height:min(68vh,820px);}
 }
+
+/* v395: sugli schermi stretti le schede della Community uscivano oltre il bordo
+   destro — «Lavori», «Collaboratori» e «Diario» restavano irraggiungibili, e
+   siccome la barra di scorrimento è nascosta niente faceva capire che la fila
+   continuasse: sembravano comandi che non rispondono. Ora vanno a capo. */
+@media (max-width:760px){
+  .community-tabs,
+  body.has-app-tabbar .community-tabs,
+  .diary-kind-tabs, body.has-app-tabbar .diary-kind-tabs,
+  .diary-filters, body.has-app-tabbar .diary-filters,
+  #adminSection .admin-tabs, body.has-app-tabbar #adminTabs.admin-tabs,
+  .adm-chips, .acn-chips,
+  .profile-fb-tabs, body.has-app-tabbar #profileTabs.profile-fb-tabs{
+    flex-wrap:wrap; overflow-x:visible; overflow-y:visible; row-gap:2px; padding-bottom:4px;
+  }
+  .community-tab{ padding:8px 6px; }
+  .diary-filters{ row-gap:8px; }
+}
