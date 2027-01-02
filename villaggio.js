@@ -1,18 +1,36 @@
 
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { FUORI, DENTRO, C } from './villaggio-modelli.js';
+import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=389';
+import { VOCI } from './villaggio-lingue.js?v=389';
 
-const NOMI = { casetta:'Casetta', casona:'Casa grande', torre:'Torre', castello:'Castello', cappella:'Cappella',
-  mulino:'Mulino', albero:'Albero', pino:'Pino', cespuglio:'Cespuglio', roccia:'Roccia', pozzo:'Pozzo',
-  fontana:'Fontana', staccionata:'Staccionata', lampione:'Lampione', stendardo:'Stendardo',
-  letto:'Letto', tavolo:'Tavolo', sedia:'Sedia', divano:'Divano', tavolino:'Tavolino', camino:'Camino',
-  libreria:'Libreria', tappeto:'Tappeto', baule:'Baule', pianta:'Pianta', lampada:'Lampada', quadro:'Quadro',
-  fornello:'Fornello', lavello:'Lavello', credenza:'Credenza', vasca:'Vasca', lavabo:'Lavabo', specchiera:'Specchiera',
-  quadroOpera:'Quadro con opera', statua:'Statua tua', mensola:'Mensola', piedistallo:'Piedistallo',
-  lampadario:'Lampadario', faretto:'Faretto', candelabro:'Candelabro',
-  '@muro':'Alza un muro', '@porta':'Apri una porta', '@togli':'Butta giù',
-  '#legno':'Assi', '#pietra':'Pietra', '#cotto':'Cotto', '#cotto2':'Legno scuro', '#marmo':'Marmo', '#spazza':'Togli' };
+/* ——— le parole ——— */
+let LINGUA = 'it';
+function quale(){
+  let l = '';
+  try { l = (window.LUX_V && window.LUX_V.lingua && window.LUX_V.lingua()) || ''; } catch(e){}
+  l = String(l || document.documentElement.lang || 'it').toLowerCase();
+  if(l.indexOf('pnb') === 0 || l.indexOf('pa') === 0) return 'pnb';
+  const due = l.slice(0, 2);
+  return VOCI['v.titolo'][due] ? due : 'it';
+}
+function vt(k, sost){
+  const r = VOCI[k];
+  let v = r ? (r[LINGUA] || r.it) : k;
+  if(sost) Object.keys(sost).forEach(function(x){ v = v.split('{' + x + '}').join(sost[x]); });
+  return v;
+}
+/* le scritte fisse della pagina portano l'etichetta addosso: data-vi="chiave" */
+function traduciPagina(){
+  document.querySelectorAll('[data-vi]').forEach(function(el){
+    const k = el.getAttribute('data-vi');
+    if(el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') el.placeholder = vt(k);
+    else el.textContent = vt(k);
+  });
+  document.querySelectorAll('[data-vi-ph]').forEach(function(el){ el.placeholder = vt(el.getAttribute('data-vi-ph')); });
+}
+
+const NOMI = {};
 const GRUPPI = {
   case:   ['casetta','casona','torre','castello','cappella','mulino'],
   piazza: ['pozzo','fontana','staccionata','lampione','stendardo'],
@@ -25,8 +43,13 @@ const GRUPPI = {
   cucina: ['fornello','lavello','credenza'],
   bagno:  ['vasca','lavabo','specchiera']
 };
-const ETICH = { case:'Case', piazza:'Piazza', natura:'Natura',
-  muri:'Muri e porte', pavimenti:'Pavimenti', mobili:'Mobili', opere:'Opere e statue', luci:'Luci', cucina:'Cucina', bagno:'Bagno' };
+const ETICH = {};
+function rifaiParole(){
+  LINGUA = quale();
+  Object.keys(VOCI).forEach(function(k){ if(k.indexOf('.') < 0) NOMI[k] = vt(k); });
+  ['case','piazza','natura','muri','pavimenti','mobili','opere','luci','cucina','bagno']
+    .forEach(function(g){ ETICH[g] = vt('g.' + g); });
+}
 const DI_FUORI = ['case','piazza','natura'], DI_DENTRO = ['muri','pavimenti','mobili','opere','luci','cucina','bagno'];
 const PAV = { legno:0x7a5334, pietra:0xb9a98c, cotto:0xb5633f, cotto2:0x8a6b4a, marmo:0xe8e4da };
 const PRATO = 44;
@@ -208,26 +231,26 @@ function apriCasa(id){
   dentro.add(gMuri); dentro.add(gPav); rifaiStanza();
   dentro.visible = true; fuori.visible = false;
   vista.tx = 0; vista.ty = 0.8; vista.tz = 0; vista.dist = inquadra(L, P); vista.el = cam.aspect < 0.85 ? 1.06 : 0.8;
-  document.getElementById('titolo').textContent = 'Dentro: ' + NOMI[c.tipo];
+  document.getElementById('titolo').textContent = vt('v.dentro', { x: NOMI[c.tipo] || '' });
   document.getElementById('bEsci').hidden = false;
   document.getElementById('bMuri').hidden = false;
   document.getElementById('bEntra').hidden = true; fermaEntrata();
   document.getElementById('bPiantina').hidden = false;
-  document.getElementById('bMuri').textContent = muriBassi ? 'Muri bassi' : 'Muri alti';
+  document.getElementById('bMuri').textContent = muriBassi ? vt('v.muribassi') : vt('v.murialti');
   scelto = null; attrezzo = null; mostraTabs(DI_DENTRO); mostraGruppo('muri'); spentiBottoni();
-  aiuto.textContent = 'Traccia i muri col dito, poi apri le porte';
+  aiuto.textContent = vt('a.dentro');
   rifai(); piazzaCam();
 }
 function chiudiCasa(){
   modo = 'fuori'; casa = null; sel = null; dentro.visible = false; fuori.visible = true;
   vista.tx = 0; vista.ty = 0; vista.tz = 0; vista.dist = inquadra(26, 20); vista.el = 0.78;
-  document.getElementById('titolo').textContent = 'Il villaggio';
+  document.getElementById('titolo').textContent = vt('v.titolo');
   document.getElementById('bEsci').hidden = true;
   document.getElementById('bMuri').hidden = true;
   document.getElementById('bEntra').hidden = false;
   document.getElementById('bPiantina').hidden = true;
   scelto = null; attrezzo = null; stanza = null; mostraTabs(DI_FUORI); mostraGruppo('case'); spentiBottoni();
-  aiuto.textContent = 'Scegli un pezzo qui sotto, poi tocca il prato';
+  aiuto.textContent = vt('a.inizio');
   rifai(); piazzaCam();
 }
 /* le pareti davanti alla telecamera si abbassano, come nei Sims */
@@ -363,8 +386,8 @@ function capDaNome(n){
   return lettere + '-' + String(1000 + (h % 9000));
 }
 function dipingiCartello(){
-  document.getElementById('cartNome').textContent = borgo.nome || 'Villaggio senza nome';
-  document.getElementById('cartCap').textContent = 'CAP ' + (borgo.cap || '—');
+  document.getElementById('cartNome').textContent = borgo.nome || vt('v.sennome');
+  document.getElementById('cartCap').textContent = vt('v.cap') + ' ' + (borgo.cap || '—');
 }
 
 /* ——— memoria ——— */
@@ -397,7 +420,7 @@ function salva(){
   if(!posso || !villaggioId || !caricato) return;
   clearTimeout(attesa);
   attesa = setTimeout(mandaSu, 1100);
-  dici('da salvare…');
+  dici(vt('s.dasalvare'));
 }
 function mandaSu(){
   if(!posso || !villaggioId) return;
@@ -409,11 +432,11 @@ function mandaSu(){
     body: JSON.stringify({ nome: borgo.nome, cap: borgo.cap, dati: stato() })
   }).then(function(r){
     inSalvataggio = false;
-    if(!r.ok){ dici('non sono riuscito a salvare', 1); return; }
-    dici('salvato');
-    setTimeout(function(){ if(vStato && vStato.textContent === 'salvato') dici(''); }, 2200);
+    if(!r.ok){ dici(vt('s.nonsalvo'), 1); return; }
+    dici(vt('s.salvato'));
+    setTimeout(function(){ if(vStato && vStato.textContent === vt('s.salvato')) dici(''); }, 2200);
     if(daSalvare){ daSalvare = false; mandaSu(); }
-  }, function(){ inSalvataggio = false; dici('niente rete: non ho salvato', 1); });
+  }, function(){ inSalvataggio = false; dici(vt('s.norete'), 1); });
 }
 function rimetti(d){
   if(!d || !d.c) return false;
@@ -523,8 +546,8 @@ function su(e){
       if(entrando){
         const c = id && cose.find(x => x.id === id);
         if(c && DENTRABILI.has(c.tipo)){ fermaEntrata(); apriCasa(id); gira = null; premuto = null; return; }
-        aiuto.textContent = c ? 'Quello non si apre: prova una casa, una torre o il castello'
-                              : 'Tocca una casa, una torre, il castello, la cappella o il mulino';
+        aiuto.textContent = c ? vt('a.nonapre')
+                              : vt('a.entraquale');
         gira = null; premuto = null; return;
       }
       sel = id; segnaSel();
@@ -560,18 +583,18 @@ document.getElementById('bAnnulla').addEventListener('click', annulla);
 function fermaEntrata(){
   entrando = false;
   const b = document.getElementById('bEntra');
-  b.classList.remove('vivo'); b.textContent = 'Entra in una casa';
+  b.classList.remove('vivo'); b.textContent = vt('v.entra');
 }
 document.getElementById('bEntra').addEventListener('click', function(){
-  if(entrando){ fermaEntrata(); aiuto.textContent = 'Scegli un pezzo qui sotto, poi tocca il prato'; return; }
+  if(entrando){ fermaEntrata(); aiuto.textContent = vt('a.inizio'); return; }
   entrando = true; spentiBottoni(); sel = null; segnaSel();
-  this.classList.add('vivo'); this.textContent = 'Scegli la casa…';
-  aiuto.textContent = 'Tocca la casa in cui vuoi entrare';
+  this.classList.add('vivo'); this.textContent = vt('v.sceglicasa');
+  aiuto.textContent = vt('a.entraquale');
 });
 document.getElementById('bEsci').addEventListener('click', chiudiCasa);
 document.getElementById('bMuri').addEventListener('click', function(){
   muriBassi = !muriBassi;
-  this.textContent = muriBassi ? 'Muri bassi' : 'Muri alti';
+  this.textContent = muriBassi ? vt('v.muribassi') : vt('v.murialti');
   rifaiStanza();
 });
 
@@ -582,7 +605,7 @@ function apriScelta(id){
   const box = document.getElementById('listaOpere');
   box.innerHTML = OPERE.length
     ? OPERE.map(o => '<button data-o="' + esc(o.n) + '"><img src="' + esc(o.img) + '" alt=""><span>' + esc(o.t) + '</span></button>').join('')
-    : '<p style="color:var(--fioco);font-size:13.5px;margin:0">Questo regno non ha ancora opere pubblicate da appendere.</p>';
+    : '<p style="color:var(--fioco);font-size:13.5px;margin:0">' + esc(vt('o.vuoto')) + '</p>';
   document.getElementById('sceltaOpera').hidden = false;
 }
 document.getElementById('listaOpere').addEventListener('click', e => {
@@ -600,7 +623,7 @@ const gltf = new GLTFLoader();
 document.getElementById('fileStatua').addEventListener('change', e => {
   const f = e.target.files && e.target.files[0]; if(!f || !statuaPer) return;
   const url = URL.createObjectURL(f);
-  aiuto.textContent = 'sto aprendo la statua…';
+  aiuto.textContent = vt('st.apro');
   gltf.load(url, g => {
     URL.revokeObjectURL(url);
     const m = g.scene;
@@ -612,14 +635,14 @@ document.getElementById('fileStatua').addEventListener('change', e => {
     m.position.y -= c2.min.y;                                          // appoggiata, non infilata
     m.traverse(x => { if(x.isMesh){ x.castShadow = true; x.receiveShadow = true; } });
     statueCaricate[statuaPer] = m;
-    aiuto.textContent = 'Statua messa sul piedistallo';
+    aiuto.textContent = vt('st.messa');
     const dove = statuaPer;
     rifai();
     mandaStatua(f, dove);
     statuaPer = null;
   }, undefined, () => {
     URL.revokeObjectURL(url);
-    aiuto.textContent = 'Non sono riuscito ad aprire quel file: serve un .glb';
+    aiuto.textContent = vt('st.nonglb');
     statuaPer = null;
   });
   e.target.value = '';
@@ -628,17 +651,17 @@ document.getElementById('fileStatua').addEventListener('change', e => {
 function mandaStatua(file, cosaId){
   if(!posso || !villaggioId) return;
   const via = 'villaggi/' + villaggioId + '/statue/' + cosaId + '.glb';
-  dici('sto caricando la statua…');
+  dici(vt('st.carico'));
   fetch(V.url + '/storage/v1/object/' + via, {
     method: 'POST',
     headers: Object.assign(V.chiavi(), { 'x-upsert': 'true', 'Content-Type': 'model/gltf-binary' }),
     body: file
   }).then(function(r){
-    if(!r.ok){ dici('la statua non si è caricata', 1); return; }
+    if(!r.ok){ dici(vt('st.noncarica'), 1); return; }
     const c = cose.find(x => x.id === cosaId);
     if(c){ c.glb = via; salva(); }
-    dici('statua salvata');
-  }, function(){ dici('niente rete: la statua non si è caricata', 1); });
+    dici(vt('st.caricata'));
+  }, function(){ dici(vt('st.noncarica'), 1); });
 }
 /* le statue già caricate si riaprono da sole */
 function riapriStatue(){
@@ -748,9 +771,9 @@ function disegnaPianta(x0, y0, larg, alt){
   g += '<rect x="'+ox.toFixed(1)+'" y="'+oy.toFixed(1)+'" width="'+W.toFixed(1)+'" height="'+H.toFixed(1)+'" fill="none" stroke="'+INCHIOSTRO+'" stroke-width="4"/>';
   // misure e nord
   g += '<text x="'+(ox+W/2).toFixed(1)+'" y="'+(oy+H+17).toFixed(1)+'" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" fill="'+INCHIOSTRO+'" opacity=".8">'
-     + (nx*CELLA).toFixed(1).replace('.',',') + ' m</text>';
+     + (nx*CELLA).toFixed(1).replace('.',',') + ' ' + esc(vt('d.metri')) + '</text>';
   g += '<text x="'+(ox-10).toFixed(1)+'" y="'+(oy+H/2).toFixed(1)+'" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" fill="'+INCHIOSTRO+'" opacity=".8" transform="rotate(-90 '+(ox-10).toFixed(1)+' '+(oy+H/2).toFixed(1)+')">'
-     + (nz*CELLA).toFixed(1).replace('.',',') + ' m</text>';
+     + (nz*CELLA).toFixed(1).replace('.',',') + ' ' + esc(vt('d.metri')) + '</text>';
   g += '<g opacity=".7"><path d="M'+(ox+W-16)+' '+(oy+26)+' l6 14 l-6 -4 l-6 4 Z" fill="'+INCHIOSTRO+'"/>'
      + '<text x="'+(ox+W-16)+'" y="'+(oy+18)+'" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="'+INCHIOSTRO+'">N</text></g>';
   return g;
@@ -772,22 +795,22 @@ function piantina(dati){
    + '<rect x="22" y="22" width="'+(W-44)+'" height="'+(H-44)+'" fill="none" stroke="'+INCHIOSTRO+'" stroke-width="2.4" opacity=".75"/>'
    + '<rect x="30" y="30" width="'+(W-60)+'" height="'+(H-60)+'" fill="none" stroke="'+INCHIOSTRO+'" stroke-width=".8" opacity=".5"/>'
    + '<text x="'+(W/2)+'" y="78" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="'+INCHIOSTRO+'" opacity=".7" letter-spacing="5">THE MORNINGSTAR ROYAL HOUSE</text>'
-   + '<text x="'+(W/2)+'" y="112" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="26" fill="'+INCHIOSTRO+'" letter-spacing="2.5">REGISTRO DELLE RESIDENZE</text>'
+   + '<text x="'+(W/2)+'" y="112" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="26" fill="'+INCHIOSTRO+'" letter-spacing="2.5">' + esc(vt('d.registro')) + '</text>'
    + '<line x1="62" y1="130" x2="'+(W-62)+'" y2="130" stroke="'+INCHIOSTRO+'" stroke-width="1" opacity=".5"/>'
-   + riga('RESIDENTE', dati.res, 164) + riga2('CASATO O REGNO', dati.casato, 164)
-   + riga('VILLAGGIO', dati.borgo, 216) + riga2('CAP', dati.cap, 216)
-   + riga('DESTINAZIONE', dati.uso, 268) + riga2('ALLOGGIO', dati.alloggio, 268)
+   + riga(vt('d.residente'), dati.res, 164) + riga2(vt('d.casato'), dati.casato, 164)
+   + riga(vt('d.villaggio'), dati.borgo, 216) + riga2(vt('d.cap'), dati.cap, 216)
+   + riga(vt('d.destinazione'), dati.uso, 268) + riga2(vt('d.alloggio'), dati.alloggio, 268)
    + '<line x1="62" y1="296" x2="'+(W-62)+'" y2="296" stroke="'+INCHIOSTRO+'" stroke-width=".8" opacity=".4"/>'
-   + '<text x="62" y="322" font-family="Georgia,serif" font-size="10.5" fill="'+INCHIOSTRO+'" opacity=".62" letter-spacing="1.6">PIANTA DEL PIANO TERRA</text>'
+   + '<text x="62" y="322" font-family="Georgia,serif" font-size="10.5" fill="'+INCHIOSTRO+'" opacity=".62" letter-spacing="1.6">' + esc(vt('d.pianta')) + '</text>'
    + disegnaPianta(62, 338, W - 124, 406)
    + '<line x1="62" y1="784" x2="'+(W-62)+'" y2="784" stroke="'+INCHIOSTRO+'" stroke-width=".8" opacity=".4"/>'
-   + '<text x="62" y="814" font-family="Georgia,serif" font-size="10.5" fill="'+INCHIOSTRO+'" opacity=".62" letter-spacing="1.6">PROTOCOLLO</text>'
+   + '<text x="62" y="814" font-family="Georgia,serif" font-size="10.5" fill="'+INCHIOSTRO+'" opacity=".62" letter-spacing="1.6">' + esc(vt('d.protocollo')) + '</text>'
    + '<text x="62" y="836" font-family="Georgia,serif" font-size="17" fill="'+INCHIOSTRO+'">'+prot+'</text>'
-   + '<text x="62" y="872" font-family="Georgia,serif" font-size="10.5" fill="'+INCHIOSTRO+'" opacity=".62" letter-spacing="1.6">DEPOSITATA IL</text>'
+   + '<text x="62" y="872" font-family="Georgia,serif" font-size="10.5" fill="'+INCHIOSTRO+'" opacity=".62" letter-spacing="1.6">' + esc(vt('d.depositata')) + '</text>'
    + '<text x="62" y="894" font-family="Georgia,serif" font-size="17" fill="'+INCHIOSTRO+'">'+dati.data+'</text>'
-   + '<text x="62" y="948" font-family="Georgia,serif" font-style="italic" font-size="12.5" fill="'+INCHIOSTRO+'" opacity=".7">Vidimata e iscritta nel Registro delle Residenze</text>'
+   + '<text x="62" y="948" font-family="Georgia,serif" font-style="italic" font-size="12.5" fill="'+INCHIOSTRO+'" opacity=".7">' + esc(vt('d.vidimata')) + '</text>'
    + sigillo(W - 150, 880, 76)
-   + '<text x="'+(W-150)+'" y="976" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="'+INCHIOSTRO+'" opacity=".7" letter-spacing="2.4">SIGILLO DI LVX</text>'
+   + '<text x="'+(W-150)+'" y="976" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="'+INCHIOSTRO+'" opacity=".7" letter-spacing="2.4">' + esc(vt('d.sigillo')) + '</text>'
    + '</svg>';
 }
 function deposita(dati){
@@ -799,8 +822,8 @@ function deposita(dati){
       residente: dati.res, casato: dati.casato, uso: dati.uso,
       nome_borgo: dati.borgo, cap: dati.cap, alloggio: dati.alloggio, piantina: dati })
   }).then(function(r){
-    dici(r.ok ? 'piantina depositata nel Registro' : 'la piantina non si è depositata', r.ok ? 0 : 1);
-  }, function(){ dici('niente rete: piantina non depositata', 1); });
+    dici(r.ok ? vt('s.depok') : vt('s.depno'), r.ok ? 0 : 1);
+  }, function(){ dici(vt('s.depno'), 1); });
 }
 function esc(t){ return String(t||'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
@@ -824,15 +847,15 @@ document.getElementById('bResOk').addEventListener('click', () => {
   const res = document.getElementById('mRes').value.trim();
   const bg  = document.getElementById('mBorgo').value.trim();
   const err = document.getElementById('mErr');
-  if(!res || !bg){ err.textContent = 'Servono almeno chi ci abita e il nome del villaggio.'; err.hidden = false; return; }
+  if(!res || !bg){ err.textContent = vt('m.errore'); err.hidden = false; return; }
   borgo.nome = bg;
   borgo.cap = document.getElementById('mCap').value.trim() || capDaNome(bg);
   dipingiCartello(); salva();
   const c = cose.find(x => x.id === casa);
   const dati = { res:res, casato:document.getElementById('mCasato').value.trim() || '—',
-    borgo:bg, cap:borgo.cap, uso:document.getElementById('mUso').value,
+    borgo:bg, cap:borgo.cap, uso: vt(document.getElementById('mUso').value),
     alloggio: c ? NOMI[c.tipo] : 'Alloggio',
-    data: new Date().toLocaleDateString('it-IT', { day:'2-digit', month:'long', year:'numeric' }) };
+    data: new Date().toLocaleDateString(LINGUA === 'pnb' ? 'pa' : LINGUA, { day:'2-digit', month:'long', year:'numeric' }) };
   document.getElementById('moduloRes').hidden = true;
   document.getElementById('fogli').innerHTML = piantina(dati);
   document.getElementById('pannelloPiantina').hidden = false;
@@ -853,7 +876,7 @@ function mostraGruppo(g){
     b.setAttribute('aria-pressed', String(b.getAttribute('data-g') === g)));
   document.querySelectorAll('.grp').forEach(d => d.hidden = d.getAttribute('data-g') !== g);
 }
-(function tavolozza(){
+function costruisciTavolozza(){
   const tabs = document.getElementById('tabs'), tav = document.getElementById('tavolozza');
   Object.keys(GRUPPI).forEach(g => {
     const b = document.createElement('button'); b.textContent = ETICH[g];
@@ -880,16 +903,17 @@ function mostraGruppo(g){
       else scelto = k;
     }
     aiuto.textContent =
-      attrezzo === 'muro'   ? 'Trascina da un punto all\u2019altro: il muro viene dritto' :
-      attrezzo === 'porta'  ? 'Tocca un muro per aprirci una porta' :
-      attrezzo === 'togli'  ? 'Tocca un muro per buttarlo giù' :
-      attrezzo === 'spazza' ? 'Passa il dito per togliere il pavimento' :
-      attrezzo              ? 'Passa il dito per stendere il pavimento' :
-      scelto ? (modo === 'dentro' ? 'Tocca il pavimento dove vuoi metterlo' : 'Tocca il prato dove vuoi metterlo')
-             : 'Tocca una cosa per sceglierla, o prendi un pezzo qui sotto';
+      attrezzo === 'muro'   ? vt('a.muro') :
+      attrezzo === 'porta'  ? vt('a.porta') :
+      attrezzo === 'togli'  ? vt('a.togli') :
+      attrezzo === 'spazza' ? vt('a.spazza') :
+      attrezzo              ? vt('a.pav') :
+      scelto ? (modo === 'dentro' ? vt('a.posapav') : vt('a.posaprato'))
+             : vt('a.tocca');
   });
   mostraTabs(DI_FUORI);
-})();
+}
+
 
 /* ——— misura e giro ——— */
 function misura(){
@@ -917,7 +941,7 @@ function spegniLaMatita(){      // chi guarda e basta non vede gli attrezzi
   document.getElementById('barra').hidden = true;
   document.getElementById('azioni').style.display = 'none';
   ['bNome','bPiantina','bAnnulla'].forEach(function(k){ var b = document.getElementById(k); if(b) b.hidden = true; });
-  aiuto.textContent = 'Stai visitando: gira con un dito, entra nelle case';
+  aiuto.textContent = vt('a.visita');
 }
 function prepara(riga){
   villaggioId = riga.id;
@@ -946,6 +970,7 @@ function nonCeLa(t){
   if(c) c.innerHTML = '<div style="text-align:center;max-width:420px;padding:20px">' + t + '</div>';
 }
 function avvia(){
+  rifaiParole(); costruisciTavolozza(); traduciPagina();
   if(!V.url){ nonCeLa('Il motore del sito non si è caricato. Ricarica la pagina.'); return; }
   var sess = V.sessione && V.sessione();
   var mio = sess && sess.user && sess.user.id;
@@ -961,13 +986,13 @@ function avvia(){
     }).then(function(r){ return r.ok ? r.json().then(function(a){ return a[0]; }) : null; });
   }).then(function(riga){
     if(!riga){
-      nonCeLa('Qui non c\u2019\u00e8 ancora nessun villaggio. Entra con il tuo account per fondare il tuo.');
+      nonCeLa(vt('e.nessuno'));
       return;
     }
     return rest('rpc/lux_puo_villaggio', { method:'POST', body: JSON.stringify({ v_id: riga.id }) })
       .then(function(r){ return r.ok ? r.json() : false; })
       .then(function(ok){ posso = !!ok; prepara(riga); if(!posso) spegniLaMatita(); });
-  }).catch(function(){ nonCeLa('Non riesco a raggiungere il villaggio. Riprova fra poco.'); });
+  }).catch(function(){ nonCeLa(vt('e.raggiungere')); });
 }
 
 /* le opere vere del regno, da appendere ai quadri */
@@ -1004,7 +1029,7 @@ if(!quandoPronto()){
   const aspetta = setInterval(function(){
     if(quandoPronto() || ++tentativi > 60){
       clearInterval(aspetta);
-      if(!partito) nonCeLa('Il motore del sito non si \u00e8 caricato. Ricarica la pagina.');
+      if(!partito) nonCeLa(vt('e.motore'));
     }
   }, 250);
 }

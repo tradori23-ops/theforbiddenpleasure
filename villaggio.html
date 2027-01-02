@@ -118,69 +118,75 @@
 <div id="chrome-top-slot"></div>
 
   <div class="v-intro">
-    <div class="section-eyebrow">Dai regni e dalle terre nobili</div>
-    <h2>Il villaggio</h2>
-    <p>Posa case, torri e alberi sul prato, poi entra in una casa e arredala: muri, porte, pavimenti, mobili, luci e i tuoi quadri. Quando è pronta, il Registro rilascia la piantina col sigillo.</p>
+    <div class="section-eyebrow" data-vi="i.occhiello">Dai regni e dalle terre nobili</div>
+    <h2 data-vi="v.titolo">Il villaggio</h2>
+    <p data-vi="i.testo">Posa case, torri e alberi sul prato, poi entra in una casa e arredala.</p>
   </div>
 
   <section id="villaggioSection" aria-label="Il villaggio del regno">
 <div class="vhead">
-  <h1 id="titolo">Il villaggio</h1>
+  <h1 id="titolo" data-vi="v.titolo">Il villaggio</h1>
   <span id="vStato" class="vstato"></span>
-  <button class="bt" id="bNome" title="Nome e CAP del villaggio">Nome e CAP</button>
-  <button class="bt" id="bEntra">Entra in una casa</button>
-  <button class="bt" id="bPiantina" hidden>Piantina</button>
-  <button class="bt" id="bMuri" hidden>Muri bassi</button>
-  <button class="bt" id="bEsci" hidden>Esci dalla casa</button>
-  <button class="bt" id="bAnnulla" disabled>Annulla</button>
+  <button class="bt" id="bNome" data-vi="v.nomecap">Nome e CAP</button>
+  <button class="bt" id="bEntra" data-vi="v.entra">Entra in una casa</button>
+  <button class="bt" id="bPiantina" data-vi="v.piantina" hidden>Piantina</button>
+  <button class="bt" id="bMuri" data-vi="v.muribassi" hidden>Muri bassi</button>
+  <button class="bt" id="bEsci" data-vi="v.esci" hidden>Esci dalla casa</button>
+  <button class="bt" id="bAnnulla" data-vi="v.annulla" disabled>Annulla</button>
 </div>
 
 <div id="scena">
-  <div id="carico">sto preparando il villaggio…</div>
+  <div id="carico" data-vi="v.preparando">sto preparando il villaggio…</div>
   <div id="cartello">
-    <b id="cartNome">Villaggio senza nome</b>
+    <b id="cartNome" data-vi="v.sennome">Villaggio senza nome</b>
     <span id="cartCap">CAP —</span>
   </div>
   <div id="pannelloNome" class="sopra" hidden>
-    <h3>Il tuo villaggio</h3>
-    <label>Come si chiama<input id="inNome" type="text" maxlength="34" placeholder="Borgo delle Ombre"></label>
-    <label>CAP di residenza<input id="inCap" type="text" maxlength="9" placeholder="NX-4417"></label>
-    <div class="fila"><button class="bt" id="bCapAuto">Inventamelo</button><button class="bt vivo" id="bNomeOk">Va bene</button></div>
+    <h3 data-vi="p.tuo">Il tuo villaggio</h3>
+    <label><span data-vi="p.come">Come si chiama</span><input id="inNome" type="text" maxlength="34"></label>
+    <label><span data-vi="p.capres">CAP di residenza</span><input id="inCap" type="text" maxlength="9"></label>
+    <div class="fila"><button class="bt" id="bCapAuto" data-vi="p.inventa">Inventamelo</button><button class="bt vivo" id="bNomeOk" data-vi="p.vabene">Va bene</button></div>
+  </div>
   </div>
   <div id="moduloRes" class="sopra" hidden>
-    <h3>Domanda di residenza</h3>
-    <p class="sott">Compila e il Registro emette la piantina col sigillo.</p>
-    <label>Chi ci abita<input id="mRes" type="text" maxlength="40" placeholder="Nox Morningstar"></label>
-    <label>Casato o regno<input id="mCasato" type="text" maxlength="40" placeholder="The Eerie Realm"></label>
-    <label>A cosa serve
+    <h3 data-vi="m.titolo">Domanda di residenza</h3>
+    <p class="sott" data-vi="m.sott">Compila e il Registro emette la piantina col sigillo.</p>
+    <label><span data-vi="m.chi">Chi ci abita</span><input id="mRes" type="text" maxlength="40"></label>
+    <label><span data-vi="m.casato">Casato o regno</span><input id="mCasato" type="text" maxlength="40"></label>
+    <label><span data-vi="m.uso">A cosa serve</span>
       <select id="mUso">
-        <option>Abitazione</option><option>Bottega</option><option>Biblioteca</option>
-        <option>Tempio</option><option>Taverna</option><option>Atelier</option>
+        <option value="u.abitazione" data-vi="u.abitazione">Abitazione</option>
+        <option value="u.bottega" data-vi="u.bottega">Bottega</option>
+        <option value="u.biblioteca" data-vi="u.biblioteca">Biblioteca</option>
+        <option value="u.tempio" data-vi="u.tempio">Tempio</option>
+        <option value="u.taverna" data-vi="u.taverna">Taverna</option>
+        <option value="u.atelier" data-vi="u.atelier">Atelier</option>
       </select>
     </label>
-    <label>Villaggio<input id="mBorgo" type="text" maxlength="34" placeholder="Borgo delle Ombre"></label>
-    <label>CAP<input id="mCap" type="text" maxlength="9" placeholder="BO-2415"></label>
+    <label><span data-vi="m.villaggio">Villaggio</span><input id="mBorgo" type="text" maxlength="34"></label>
+    <label><span data-vi="p.capres">CAP</span><input id="mCap" type="text" maxlength="9"></label>
     <p id="mErr" class="err" hidden></p>
-    <div class="fila"><button class="bt" id="bResNo">Annulla</button><button class="bt vivo" id="bResOk">Deposita</button></div>
+    <div class="fila"><button class="bt" id="bResNo" data-vi="v.annulla">Annulla</button><button class="bt vivo" id="bResOk" data-vi="m.deposita">Deposita</button></div>
+  </div>
   </div>
   <div id="pannelloPiantina" class="sopra" hidden>
     <div id="fogli"></div>
-    <div class="fila"><button class="bt" id="bPiantNo">Chiudi</button></div>
+    <div class="fila"><button class="bt" id="bPiantNo" data-vi="pp.chiudi">Chiudi</button></div>
   </div>
   <div id="sceltaOpera" class="sopra" hidden>
-    <h3>Quale opera appendi?</h3>
+    <h3 data-vi="o.titolo">Quale opera appendi?</h3>
     <div class="opere" id="listaOpere"></div>
-    <button class="bt" id="bOperaNo">Lascia stare</button>
+    <button class="bt" id="bOperaNo" data-vi="o.lascia">Lascia stare</button>
   </div>
-  <div id="aiuto">Posa i pezzi sul prato, oppure entra in una casa</div>
+  <div id="aiuto" data-vi="a.inizio">Posa i pezzi sul prato, oppure entra in una casa</div>
   <div id="azioni" class="sopra">
-    <button data-a="entra" class="entra" hidden>Entra</button>
-    <button data-a="opera" hidden>Scegli l’opera</button>
-    <button data-a="statua" hidden>Carica la statua</button>
-    <button data-a="ruota">Gira</button>
-    <button data-a="su">Più grande</button>
-    <button data-a="giu">Più piccolo</button>
-    <button data-a="via" class="via">Togli</button>
+    <button data-a="entra" class="entra" data-vi="z.entra" hidden>Entra</button>
+    <button data-a="opera" data-vi="z.opera" hidden>Scegli l’opera</button>
+    <button data-a="statua" data-vi="z.statua" hidden>Carica la statua</button>
+    <button data-a="ruota" data-vi="z.gira">Gira</button>
+    <button data-a="su" data-vi="z.su">Più grande</button>
+    <button data-a="giu" data-vi="z.giu">Più piccolo</button>
+    <button data-a="via" class="via" data-vi="z.via">Togli</button>
   </div>
 </div>
 
@@ -202,6 +208,8 @@
   "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
 } }
 </script>
-<script type="module" src="villaggio.js"></script>
+<!-- la versione qui e negli import di villaggio.js va alzata a ogni uscita,
+     se no i browser continuano a servire il file vecchio -->
+<script type="module" src="villaggio.js?v=389"></script>
 </body>
 </html>
