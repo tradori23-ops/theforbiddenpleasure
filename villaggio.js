@@ -1,8 +1,8 @@
 
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=397';
-import { VOCI } from './villaggio-lingue.js?v=397';
+import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=398';
+import { VOCI } from './villaggio-lingue.js?v=398';
 
 /* ——— le parole ——— */
 let LINGUA = 'it';
@@ -38,11 +38,12 @@ const GRUPPI = {
   alberi: ['quercia','betulla','pinosilvestre','abete','faggio','ippocastano','acero','cipresso','olivo','salice','cedro','melo','ciliegio','palma','tasso','magnolia'],   // collezione 14 del catalogo
   muri:   ['@muro','@porta','@togli'],
   pavimenti: ['#legno','#pietra','#cotto','#cotto2','#marmo','#spazza'],
-  mobili: ['letto','tavolo','sedia','divano','tavolino','camino','libreria','tappeto','baule','pianta','quadro'],
+  mobili: ['letto','lettosingolo','lettocastello','divano','poltrona','tavolo','sedia','scrivania',
+            'armadio','cassettiera','libreria','tavolino','camino','tappeto','baule','pianta','quadro'],
   opere:  ['quadroOpera','statua','mensola','piedistallo'],
   luci:   ['lampadario','faretto','candelabro','lampada'],
   cucina: ['fornello','lavello','credenza'],
-  bagno:  ['vasca','lavabo','specchiera']
+  bagno:  ['vasca','lavabo','gabinetto','specchiera']
 };
 const ETICH = {};
 function rifaiParole(){
@@ -186,6 +187,7 @@ function piazzaCam(){
 const stampi = {};
 const OMBRA_GRANDE = new Set(['casetta','casona','torre','castello','cappella','mulino',
   'albero','pino','fontana','pozzo','stendardo','statua','piedistallo','letto','libreria','camino',
+  'lettosingolo','lettocastello','armadio','divano','credenza',
   'quercia','betulla','pinosilvestre','abete','faggio','ippocastano','acero','cipresso','olivo','salice','cedro','melo','ciliegio','palma','tasso','magnolia']);
 function crea(tipo){
   if(!stampi[tipo]){
@@ -897,10 +899,12 @@ document.getElementById('bNomeOk').addEventListener('click', () => {
 
 /* ——— il Registro delle Residenze: modulo e piantina col sigillo ——— */
 const IMPRONTE = {   // quanto occupa ogni cosa vista dall'alto, in metri circa
-  letto:[1.4,2.0], tavolo:[1.5,0.95], sedia:[0.5,0.5], divano:[2.0,0.85], tavolino:[0.95,0.62],
-  camino:[1.8,0.6], libreria:[1.5,0.42], tappeto:[2.2,1.5], baule:[1.0,0.6], pianta:[0.5,0.5],
-  lampada:[0.7,0.7], quadro:[0.9,0.1], fornello:[1.1,0.7], lavello:[1.2,0.66], credenza:[1.3,0.5],
-  vasca:[1.7,0.85], lavabo:[0.76,0.76], specchiera:[0.8,0.1], mensola:[1.6,0.34], piedistallo:[0.95,0.95],
+  letto:[1.65,2.1], tavolo:[1.65,0.85], sedia:[0.48,0.52], divano:[2.05,0.85], tavolino:[0.95,0.62],
+  camino:[1.8,0.6], libreria:[1.05,0.32], tappeto:[2.2,1.5], baule:[1.0,0.6], pianta:[0.5,0.5],
+  lampada:[0.7,0.7], quadro:[0.9,0.1], fornello:[0.75,0.55], lavello:[1.2,0.66], credenza:[1.8,0.6],
+  vasca:[1.65,0.75], lavabo:[0.85,0.5], specchiera:[0.8,0.1], mensola:[1.6,0.34], piedistallo:[0.95,0.95],
+  lettosingolo:[1.0,2.0], lettocastello:[1.1,2.1], poltrona:[0.85,0.85], scrivania:[1.3,0.65],
+  armadio:[1.2,0.55], cassettiera:[1.05,0.5], gabinetto:[0.52,0.7],
   statua:[0.95,0.95], quadroOpera:[1.25,0.12], faretto:[0.3,0.5], lampadario:[1.1,1.1], candelabro:[0.6,0.6]
 };
 const INCHIOSTRO = '#4a3520', CARTA = '#f0e3c4', CARTA2 = '#e3d2ac';

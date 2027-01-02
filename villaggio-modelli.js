@@ -210,31 +210,6 @@ export function stendardo(){
 }
 
 /* ————— MOBILI (dentro casa) ————— */
-export function letto(){
-  var g = new T.Group();
-  g.add(box(1.4,0.35,2.0,C.legno,0,0.2,0));
-  g.add(box(1.34,0.22,1.4,C.panno,0,0.46,0.25));
-  g.add(box(1.2,0.18,0.45,C.muro,0,0.48,-0.7));
-  g.add(box(1.4,0.7,0.12,C.legno2,0,0.5,-1.0));
-  return g;
-}
-export function tavolo(){
-  var g = new T.Group();
-  g.add(box(1.5,0.12,0.95,C.legno,0,0.78,0));
-  [[-0.65,-0.38],[0.65,-0.38],[-0.65,0.38],[0.65,0.38]].forEach(function(p){
-    g.add(box(0.12,0.76,0.12,C.legno2,p[0],0.38,p[1]));
-  });
-  return g;
-}
-export function sedia(){
-  var g = new T.Group();
-  g.add(box(0.5,0.09,0.5,C.legno,0,0.46,0));
-  g.add(box(0.5,0.7,0.09,C.legno2,0,0.8,-0.2));
-  [[-0.2,-0.2],[0.2,-0.2],[-0.2,0.2],[0.2,0.2]].forEach(function(p){
-    g.add(box(0.08,0.44,0.08,C.legno2,p[0],0.22,p[1]));
-  });
-  return g;
-}
 export function camino(){
   var g = new T.Group();
   g.add(box(1.8,2.4,0.6,C.pietra,0,1.2,0,'piatto'));
@@ -242,19 +217,6 @@ export function camino(){
   var f = new T.Mesh(new T.ConeGeometry(0.35,0.6,6), new T.MeshBasicMaterial({color:0xff9a3c}));
   f.position.set(0,0.4,0.08); g.add(f);
   g.add(box(2.0,0.14,0.8,C.legno,0,1.6,0.06));
-  return g;
-}
-export function libreria(){
-  var g = new T.Group();
-  g.add(box(1.5,2.1,0.42,C.legno2,0,1.05,0));
-  var col = [0x8c3f3a,0x4f6b8a,0x6f9455,0xc9a24d,0x7a5334];
-  for(var r=0;r<4;r++){
-    g.add(box(1.4,0.06,0.38,C.legno,0,0.4+r*0.5,0.01));
-    for(var i=0;i<7;i++){
-      var h = 0.26 + (i%3)*0.06;
-      g.add(box(0.12,h,0.28,col[(i+r)%5],-0.58+i*0.18,0.43+r*0.5+h/2,0.02));
-    }
-  }
   return g;
 }
 export function tappeto(){
@@ -291,16 +253,6 @@ export function quadro(){
 
 
 /* ————— CUCINA ————— */
-export function fornello(){
-  var g = new T.Group();
-  g.add(box(1.1,0.9,0.7,C.pietra,0,0.45,0,'piatto'));
-  g.add(box(1.14,0.08,0.74,C.buio,0,0.93,0));
-  [[-0.25,-0.16],[0.25,-0.16],[-0.25,0.16],[0.25,0.16]].forEach(function(p){
-    g.add(cil(0.14,0.14,0.04,10,0x2c1f18,p[0],0.99,p[1]));
-  });
-  g.add(box(0.5,0.5,0.06,C.buio,0,0.5,0.37));
-  return g;
-}
 export function lavello(){
   var g = new T.Group();
   g.add(box(1.2,0.88,0.66,C.legno,0,0.44,0));
@@ -308,16 +260,6 @@ export function lavello(){
   g.add(box(0.66,0.1,0.44,0x8fa3b3,0,0.93,0));
   g.add(cil(0.04,0.04,0.38,6,C.pietra,0,1.14,-0.22));
   g.add(box(0.28,0.05,0.05,C.pietra,0.0,1.32,-0.12));
-  return g;
-}
-export function credenza(){
-  var g = new T.Group();
-  g.add(box(1.3,1.9,0.5,C.legno,0,0.95,0));
-  g.add(box(1.2,0.06,0.46,C.legno2,0,1.0,0.03));
-  [0.5,1.45].forEach(function(y){
-    g.add(box(0.56,0.7,0.06,C.legno2,-0.31,y,0.26)); g.add(box(0.56,0.7,0.06,C.legno2,0.31,y,0.26));
-  });
-  for(var i=0;i<5;i++) g.add(box(0.1,0.22,0.22,[0x8c3f3a,0x6f9455,0xc9a24d,0x4f6b8a,0xe0849c][i],-0.45+i*0.22,1.14,0.05));
   return g;
 }
 export function tavolino(){
@@ -328,35 +270,7 @@ export function tavolino(){
   });
   return g;
 }
-export function divano(){
-  var g = new T.Group();
-  g.add(box(2.0,0.45,0.85,C.panno,0,0.3,0));
-  g.add(box(2.0,0.7,0.2,C.panno,0,0.62,-0.33));
-  g.add(box(0.2,0.55,0.85,C.panno,-0.9,0.55,0)); g.add(box(0.2,0.55,0.85,C.panno,0.9,0.55,0));
-  [-0.5,0.5].forEach(function(x){ g.add(box(0.5,0.12,0.5,C.panno2,x,0.56,0.05)); });
-  return g;
-}
-
 /* ————— BAGNO ————— */
-export function vasca(){
-  var g = new T.Group();
-  g.add(box(1.7,0.6,0.85,C.muro,0,0.3,0,'piatto'));
-  g.add(box(1.5,0.12,0.68,C.acqua,0,0.54,0));
-  [[-0.72,-0.34],[0.72,-0.34],[-0.72,0.34],[0.72,0.34]].forEach(function(p){
-    g.add(box(0.1,0.16,0.1,C.legno2,p[0],0.08,p[1]));
-  });
-  g.add(cil(0.04,0.04,0.3,6,C.oro,-0.78,0.72,0));
-  return g;
-}
-export function lavabo(){
-  var g = new T.Group();
-  g.add(cil(0.12,0.16,0.75,8,C.muro,0,0.38,0));
-  g.add(cil(0.38,0.3,0.24,12,C.muro,0,0.86,0,'piatto'));
-  g.add(cil(0.3,0.26,0.05,12,0x8fa3b3,0,0.94,0));
-  g.add(cil(0.035,0.035,0.26,6,C.oro,0,1.05,-0.2));
-  g.add(box(0.5,0.62,0.05,0xd7e4ec,0,1.6,-0.26));
-  return g;
-}
 export function specchiera(){
   var g = new T.Group();
   g.add(box(0.8,1.0,0.07,C.oro,0,1.5,0));
@@ -712,8 +626,308 @@ export function magnolia(){
   return g;
 }
 
+
+/* ————— COLLEZIONE 03 · ARREDO DI CASA —————
+   Dentro casa si sta in metri veri (i muri sono alti 2,60 m), quindi le misure
+   del catalogo entrano tali e quali, senza la riduzione che si usa fuori.
+   Ogni funzione porta il suo codice TV e segue la tavola illustrata. */
+
+function piedi(g, L, P, h, col, sp){                  // quattro piedi uguali
+  [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function(q){
+    g.add(box(sp, h, sp, col, q[0]*(L/2 - sp/2), h/2, q[1]*(P/2 - sp/2)));
+  });
+}
+function pomello(g, x, y, z){ g.add(box(0.075, 0.075, 0.045, MAT.gold, x, y, z)); }
+function lettoBase(g, L, P, hTesta, hPiedi, colLegno, colCoperta){
+  var sp = 0.105, hMat = 0.44;
+  [[-1,-1,hTesta],[1,-1,hTesta],[-1,1,hPiedi],[1,1,hPiedi]].forEach(function(q){
+    g.add(box(sp, q[2], sp, colLegno, q[0]*(L/2-sp/2), q[2]/2, q[1]*(P/2-sp/2)));
+    g.add(box(sp*1.35, 0.07, sp*1.35, colLegno, q[0]*(L/2-sp/2), q[2]+0.035, q[1]*(P/2-sp/2)));  // il cappello
+  });
+  g.add(box(L-0.2, hTesta*0.46, 0.07, colLegno, 0, hTesta*0.66, -(P/2-0.05)));    // testata
+  g.add(box(L-0.2, hPiedi*0.40, 0.07, colLegno, 0, hPiedi*0.60,  (P/2-0.05)));    // pediera
+  g.add(box(0.07, 0.12, P-0.2, colLegno, -(L/2-0.04), hMat-0.10, 0));             // sponde
+  g.add(box(0.07, 0.12, P-0.2, colLegno,  (L/2-0.04), hMat-0.10, 0));
+  g.add(box(L-0.16, 0.17, P-0.18, MAT.cream, 0, hMat+0.085, 0));                  // materasso
+  g.add(box(L-0.13, 0.13, P*0.46, colCoperta, 0, hMat+0.24, P*0.24));             // la coperta sulla metà bassa
+  return hMat;
+}
+
+/* TV-03-01 · Letto singolo · 1 × 2 × 0,95 m */
+export function lettosingolo(){
+  var g = new T.Group(), h = lettoBase(g, 1.0, 2.0, 0.86, 0.44, MAT.walnut, MAT.green);
+  g.add(box(0.52, 0.13, 0.30, MAT.cream, 0, h+0.25, -0.72));                      // il guanciale
+  return g;
+}
+
+/* TV-03-02 · Letto matrimoniale · 1,65 × 2,1 × 1,05 m */
+export function letto(){
+  var g = new T.Group(), h = lettoBase(g, 1.65, 2.1, 0.96, 0.48, MAT.walnut, MAT.ruby);
+  g.add(box(1.34, 0.11, 0.07, MAT.walnut, 0, 0.90, -1.0));                        // l'arco della testata
+  [-0.36, 0.36].forEach(function(x){ g.add(box(0.56, 0.14, 0.32, MAT.cream, x, h+0.26, -0.76)); });
+  return g;
+}
+
+/* TV-03-03 · Letto a castello · 1,1 × 2,1 × 1,85 m */
+export function lettocastello(){
+  var g = new T.Group(), L = 1.1, P = 2.1, sp = 0.12;
+  [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function(q){
+    g.add(box(sp, 1.85, sp, MAT.walnut, q[0]*(L/2-sp/2), 0.925, q[1]*(P/2-sp/2)));
+    g.add(box(sp*1.3, 0.08, sp*1.3, MAT.walnut, q[0]*(L/2-sp/2), 1.89, q[1]*(P/2-sp/2)));
+  });
+  [0.42, 1.18].forEach(function(y, i){                                            // i due piani
+    g.add(box(L-0.18, 0.10, P-0.16, MAT.walnut, 0, y, 0));
+    g.add(box(L-0.16, 0.15, P-0.18, MAT.blue, 0, y+0.12, 0));                     // materasso blu
+    g.add(box(0.5, 0.12, 0.28, MAT.cream, 0, y+0.24, -(P/2-0.32)));
+    g.add(box(0.06, 0.10, P-0.16, MAT.walnut, -(L/2-0.04), y+0.06, 0));
+    if(i) g.add(box(0.06, 0.34, P*0.52, MAT.walnut, (L/2-0.04), y+0.30, -P*0.16)); // parapetto in alto
+  });
+  for(var r=0;r<5;r++)                                                            // la scaletta
+    g.add(box(0.06, 0.05, 0.40, MAT.walnut, L/2+0.07, 0.34 + r*0.22, P/2-0.34));
+  [-0.18, 0.18].forEach(function(dz){ g.add(box(0.07, 1.42, 0.07, MAT.walnut, L/2+0.07, 0.71, P/2-0.34+dz)); });
+  return g;
+}
+
+/* TV-03-04 · Divano · 2,05 × 0,85 × 0,85 m */
+export function divano(){
+  var g = new T.Group(), L = 2.05, P = 0.85;
+  piedi(g, L-0.12, P-0.1, 0.16, MAT.walnut, 0.09);
+  g.add(box(L-0.34, 0.20, P-0.08, MAT.green, 0, 0.26, 0.02));                     // seduta
+  for(var i=-1;i<=1;i++) g.add(box(0.54, 0.14, P-0.16, MAT.green, i*0.56, 0.43, 0.03)); // tre cuscini
+  g.add(box(L-0.34, 0.46, 0.17, MAT.green, 0, 0.60, -(P/2-0.09)));                // schienale
+  [-1,1].forEach(function(s){ g.add(box(0.16, 0.42, P, MAT.walnut, s*(L/2-0.08), 0.37, 0)); }); // braccioli di legno
+  [-0.62, 0.66].forEach(function(x){ g.add(box(0.34, 0.12, 0.26, MAT.cream, x, 0.56, -0.16)); });
+  g.add(box(0.20, 0.26, 0.40, MAT.ruby, -(L/2-0.08), 0.52, 0.06));                // il plaid sul bracciolo
+  return g;
+}
+
+/* TV-03-05 · Poltrona · 0,85 × 0,85 × 0,95 m */
+export function poltrona(){
+  var g = new T.Group(), L = 0.85, P = 0.85;
+  piedi(g, L-0.12, P-0.1, 0.15, MAT.walnut, 0.085);
+  g.add(box(L-0.26, 0.22, P-0.12, MAT.leatherRuby, 0, 0.26, 0.02));
+  g.add(box(L-0.30, 0.13, P-0.20, MAT.leatherRuby, 0, 0.43, 0.03));
+  g.add(box(L-0.26, 0.56, 0.18, MAT.leatherRuby, 0, 0.66, -(P/2-0.09)));          // schienale alto
+  [-1,1].forEach(function(s){
+    g.add(box(0.15, 0.34, P-0.06, MAT.leatherRuby, s*(L/2-0.075), 0.38, 0.01));   // braccioli imbottiti
+    g.add(box(0.13, 0.30, 0.16, MAT.leatherRuby, s*(L/2-0.075), 0.70, -(P/2-0.10))); // le orecchie
+  });
+  g.add(box(0.30, 0.12, 0.22, MAT.cream, 0, 0.56, -0.12));
+  return g;
+}
+
+/* TV-03-06 · Tavolo da pranzo · 1,65 × 0,85 × 0,78 m */
+export function tavolo(){
+  var g = new T.Group(), L = 1.65, P = 0.85, h = 0.78;
+  g.add(box(L, 0.085, P, MAT.oak, 0, h-0.04, 0));                                 // piano spesso
+  [-1,1].forEach(function(s){
+    g.add(box(0.12, h-0.09, 0.12, MAT.oak, s*(L/2-0.17), (h-0.09)/2, -(P/2-0.14)));
+    g.add(box(0.12, h-0.09, 0.12, MAT.oak, s*(L/2-0.17), (h-0.09)/2,  (P/2-0.14)));
+    g.add(box(0.10, 0.09, P-0.2, MAT.oak, s*(L/2-0.17), 0.30, 0));                // traversa di testa
+  });
+  g.add(box(L-0.42, 0.08, 0.10, MAT.oak, 0, 0.26, 0));                            // traversa lunga
+  g.add(box(L-0.5, 0.012, 0.34, MAT.cream, 0, h+0.008, 0));                       // la tovaglietta
+  g.add(box(L-0.5, 0.014, 0.05, MAT.ruby, 0, 0.792, -0.13));
+  g.add(cil(0.09, 0.11, 0.17, 8, MAT.grey, 0, h+0.09, 0));                        // il vaso
+  g.add(blocco(0.12, MAT.cream, 0, h+0.22, 0, 1, 0.9, 1));
+  [-0.42, 0.42].forEach(function(x){                                              // le due candele
+    g.add(cil(0.022, 0.022, 0.20, 5, MAT.cream, x, h+0.11, 0));
+    g.add(cil(0.05, 0.06, 0.03, 6, MAT.brass, x, h+0.015, 0));
+  });
+  return g;
+}
+
+/* TV-03-07 · Sedia · 0,48 × 0,52 × 0,95 m */
+export function sedia(){
+  var g = new T.Group(), L = 0.48, P = 0.52;
+  [[-1,-1],[1,-1]].forEach(function(q){ g.add(box(0.055, 0.92, 0.055, MAT.walnut, q[0]*(L/2-0.03), 0.46, -(P/2-0.03))); });
+  [[-1,1],[1,1]].forEach(function(q){ g.add(box(0.055, 0.44, 0.055, MAT.walnut, q[0]*(L/2-0.03), 0.22, (P/2-0.03))); });
+  g.add(box(L, 0.06, P, MAT.walnut, 0, 0.47, 0));
+  g.add(box(L-0.05, 0.05, P-0.05, MAT.green, 0, 0.525, 0));                       // la seduta imbottita
+  g.add(box(L, 0.10, 0.06, MAT.walnut, 0, 0.88, -(P/2-0.03)));                    // traversa alta
+  g.add(box(L-0.12, 0.07, 0.05, MAT.walnut, 0, 0.66, -(P/2-0.03)));
+  [-0.10, 0.10].forEach(function(x){ g.add(box(0.06, 0.30, 0.04, MAT.walnut, x, 0.74, -(P/2-0.03))); });
+  return g;
+}
+
+/* TV-03-08 · Scrivania · 1,3 × 0,65 × 0,78 m */
+export function scrivania(){
+  var g = new T.Group(), L = 1.3, P = 0.65, h = 0.78;
+  g.add(box(L, 0.07, P, MAT.oak, 0, h-0.035, 0));
+  g.add(box(0.44, h-0.14, P-0.06, MAT.oak, L/2-0.24, (h-0.14)/2+0.07, 0));        // cassettiera a destra
+  [0.34, 0.56].forEach(function(y){
+    g.add(box(0.40, 0.17, 0.03, MAT.walnut, L/2-0.24, y, P/2-0.02));
+    pomello(g, L/2-0.24, y, P/2+0.01);
+  });
+  [[-1,-1],[-1,1]].forEach(function(q){ g.add(box(0.07, h-0.07, 0.07, MAT.oak, -(L/2-0.06), (h-0.07)/2, q[1]*(P/2-0.06))); });
+  g.add(box(0.07, 0.06, P-0.18, MAT.oak, -(L/2-0.06), 0.14, 0));
+  g.add(box(0.26, 0.004, 0.19, MAT.cream, -0.28, h+0.002, 0.06));                 // il foglio
+  g.add(box(0.19, 0.055, 0.14, MAT.ruby, -0.04, h+0.028, -0.14));                 // il libro rosso
+  g.add(box(0.09, 0.07, 0.09, MAT.iron, -0.40, h+0.035, -0.14));                  // il calamaio
+  g.add(cil(0.006, 0.010, 0.26, 4, MAT.cream, -0.40, h+0.19, -0.14));             // la penna d'oca
+  g.add(box(0.14, 0.22, 0.14, MAT.brass, 0.10, h+0.11, -0.16));                   // la lanterna
+  g.add(box(0.10, 0.12, 0.10, MAT.ember, 0.10, h+0.10, -0.16));
+  return g;
+}
+
+/* TV-03-09 · Armadio · 1,2 × 0,55 × 1,9 m */
+export function armadio(){
+  var g = new T.Group(), L = 1.2, P = 0.55, H = 1.9;
+  piedi(g, L-0.06, P-0.06, 0.12, MAT.walnut, 0.10);
+  g.add(box(L, H-0.30, P, MAT.walnut, 0, 0.12 + (H-0.30)/2, 0));
+  g.add(box(L+0.07, 0.11, P+0.06, MAT.walnut, 0, H-0.15, 0));                     // cornice
+  g.add(box(L-0.22, 0.16, P+0.02, MAT.walnut, 0, H-0.05, 0));                     // il colmo curvo
+  g.add(box(L-0.40, 0.09, P, MAT.walnut, 0, H+0.03, 0));
+  [-1,1].forEach(function(s){
+    g.add(box(L/2-0.07, H-0.44, 0.03, MAT.oak, s*(L/4-0.005), 0.12+(H-0.30)/2, P/2+0.005)); // le due ante
+    pomello(g, s*0.075, 0.95, P/2+0.03);
+    [0.52, 1.46].forEach(function(y){ g.add(box(0.04, 0.10, 0.03, MAT.iron, s*(L/2-0.045), y, P/2+0.01)); }); // cerniere
+  });
+  return g;
+}
+
+/* TV-03-10 · Cassettiera · 1,05 × 0,5 × 0,9 m */
+export function cassettiera(){
+  var g = new T.Group(), L = 1.05, P = 0.5, H = 0.9;
+  g.add(box(L-0.06, 0.12, P-0.04, MAT.walnut, 0, 0.06, 0));                       // zoccolo
+  g.add(box(L, H-0.22, P, MAT.walnut, 0, 0.12 + (H-0.22)/2, 0));
+  g.add(box(L+0.06, 0.06, P+0.05, MAT.walnut, 0, H-0.03, 0));                     // piano sporgente
+  [0.28, 0.50, 0.72].forEach(function(y){
+    g.add(box(L-0.12, 0.18, 0.025, MAT.oak, 0, y, P/2+0.005));
+    [-0.24, 0.24].forEach(function(x){ g.add(box(0.10, 0.045, 0.035, MAT.gold, x, y, P/2+0.02)); });
+  });
+  return g;
+}
+
+/* TV-03-11 · Libreria aperta · 1,05 × 0,32 × 1,6 m */
+export function libreria(){
+  var g = new T.Group(), L = 1.05, P = 0.32, H = 1.6;
+  [-1,1].forEach(function(s){ g.add(box(0.06, H, P, MAT.walnut, s*(L/2-0.03), H/2, 0)); });
+  g.add(box(L, 0.06, P, MAT.walnut, 0, H-0.03, 0));
+  g.add(box(L, 0.07, P, MAT.walnut, 0, 0.035, 0));
+  g.add(box(L-0.12, 0.03, 0.02, MAT.walnut, 0, 0.16, -(P/2-0.01)));               // fregio in basso
+  var piani = [0.42, 0.86, 1.28];
+  piani.forEach(function(y, i){
+    g.add(box(L-0.12, 0.05, P-0.03, MAT.walnut, 0, y, 0));
+    var toni = [MAT.ruby, MAT.blue, MAT.leafDark, MAT.book, MAT.gold, MAT.green, MAT.cream];
+    for(var k=0;k<7;k++){                                                          // i libri
+      var alt = 0.20 + ((k*7+i*3)%5)*0.022;
+      g.add(box(0.055, alt, P-0.09, toni[(k+i)%toni.length], -L/2+0.12 + k*0.075, y + 0.025 + alt/2, 0.01));
+    }
+  });
+  g.add(cil(0.07, 0.09, 0.10, 7, MAT.terracotta, 0.34, 1.38, 0));                  // la pianta in cima
+  g.add(blocco(0.12, MAT.leafGreen, 0.34, 1.52, 0, 1, 0.85, 1));
+  g.add(sfera(0.09, MAT.brass, -0.30, 0.52, 0.02));                                // il mappamondo in basso
+  return g;
+}
+
+/* TV-03-12 · Banco di cucina · 1,8 × 0,6 × 0,9 m */
+export function credenza(){
+  var g = new T.Group(), L = 1.8, P = 0.6, H = 0.9;
+  g.add(box(L-0.08, 0.10, P-0.04, MAT.walnut, 0, 0.05, 0));
+  g.add(box(L, H-0.20, P, MAT.walnut, 0, 0.10 + (H-0.20)/2, 0));
+  g.add(box(L+0.06, 0.09, P+0.05, MAT.limestone, 0, H-0.045, 0));                  // il piano di pietra
+  [-1,1].forEach(function(s){
+    g.add(box(L/2-0.10, H-0.34, 0.025, MAT.oak, s*(L/4-0.01), 0.46, P/2+0.005));    // sportelli
+    pomello(g, s*0.10, 0.46, P/2+0.02);
+    g.add(box(0.05, 0.14, 0.03, MAT.iron, s*(L/2-0.07), 0.62, P/2+0.012));
+    g.add(box(0.05, 0.14, 0.03, MAT.iron, s*(L/2-0.07), 0.30, P/2+0.012));
+  });
+  g.add(cil(0.012, 0.012, L-0.5, 6, MAT.iron, 0, H+0.42, -(P/2-0.06)).rotateZ(Math.PI/2)); // il tubo appendi-utensili
+  g.add(box(0.16, 0.14, 0.05, MAT.iron, -0.38, H+0.31, -(P/2-0.06)));               // padella
+  g.add(box(0.05, 0.16, 0.04, MAT.brass, -0.10, H+0.30, -(P/2-0.06)));              // mestolo
+  g.add(box(0.13, 0.22, 0.03, MAT.cream, 0.30, H+0.27, -(P/2-0.06)));               // canovaccio
+  g.add(cil(0.09, 0.11, 0.18, 8, MAT.terracotta, 0.62, H+0.09, 0.02));              // la brocca
+  g.add(box(0.20, 0.05, 0.15, MAT.ruby, -0.54, H+0.025, 0.04));                     // il libro
+  return g;
+}
+
+/* TV-03-13 · Stufa · 0,75 × 0,55 × 1,6 m */
+export function fornello(){
+  var g = new T.Group(), L = 0.75, P = 0.55;
+  [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function(q){
+    g.add(box(0.09, 0.16, 0.09, MAT.iron, q[0]*(L/2-0.06), 0.08, q[1]*(P/2-0.06)));
+  });
+  g.add(box(L, 0.58, P, MAT.iron, 0, 0.45, 0));                                     // il corpo
+  g.add(box(L+0.05, 0.06, P+0.04, MAT.iron, 0, 0.77, 0));                           // la piastra
+  g.add(box(L-0.22, 0.30, 0.03, MAT.marbleBlack, 0, 0.44, P/2+0.005));              // lo sportello
+  g.add(box(L-0.34, 0.18, 0.02, MAT.ember, 0, 0.44, P/2+0.02));                     // il fuoco che si vede
+  g.add(box(0.07, 0.04, 0.04, MAT.brass, 0.18, 0.44, P/2+0.035));
+  g.add(cil(0.055, 0.055, 0.78, 7, MAT.iron, 0, 1.19, -0.10));                      // il tubo
+  g.add(cil(0.075, 0.075, 0.06, 7, MAT.iron, 0, 1.58, -0.10));
+  g.add(cil(0.10, 0.12, 0.13, 8, MAT.steel, -0.17, 0.865, 0.02));                   // il bollitore
+  g.add(cil(0.04, 0.05, 0.05, 6, MAT.steel, -0.17, 0.955, 0.02));
+  g.add(box(0.02, 0.09, 0.14, MAT.steel, -0.17, 0.99, 0.02));
+  return g;
+}
+
+/* TV-03-14 · Lavabo · 0,85 × 0,5 × 0,85 m */
+export function lavabo(){
+  var g = new T.Group(), L = 0.85, P = 0.5, H = 0.85;
+  [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function(q){
+    g.add(box(0.075, H-0.06, 0.075, MAT.oak, q[0]*(L/2-0.05), (H-0.06)/2, q[1]*(P/2-0.05)));
+  });
+  g.add(box(L, 0.06, P, MAT.oak, 0, H-0.03, 0));                                    // piano
+  g.add(box(L-0.14, 0.05, P-0.1, MAT.oak, 0, 0.26, 0));                             // ripiano basso
+  [-1,1].forEach(function(s){ g.add(box(0.06, 0.05, P-0.12, MAT.oak, s*(L/2-0.05), 0.50, 0)); });
+  g.add(cil(0.20, 0.15, 0.14, 10, MAT.ceramic, -0.12, H+0.07, 0));                  // il catino
+  g.add(cil(0.17, 0.13, 0.03, 10, MAT.cream, -0.12, H+0.14, 0));
+  g.add(cil(0.07, 0.09, 0.19, 8, MAT.ceramic, 0.26, H+0.095, -0.02));               // la brocca
+  g.add(cil(0.045, 0.05, 0.04, 8, MAT.ceramic, 0.26, H+0.21, -0.02));
+  g.add(box(0.22, 0.06, 0.16, MAT.cream, 0.20, 0.31, 0.02));                        // la biancheria piegata
+  g.add(box(0.03, 0.24, 0.13, MAT.cream, L/2-0.03, 0.62, 0.06));                    // l'asciugamano
+  return g;
+}
+
+/* TV-03-15 · Vasca da bagno · 1,65 × 0,75 × 0,65 m */
+export function vasca(){
+  var g = new T.Group(), L = 1.65, P = 0.75, hC = 0.20, hV = 0.44;
+  [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function(q){                              // i piedini dorati
+    g.add(cil(0.045, 0.065, hC, 6, MAT.gold, q[0]*(L/2-0.22), hC/2, q[1]*(P/2-0.16)));
+  });
+  g.add(box(L-P, hV, P, MAT.ceramic, 0, hC + hV/2, 0));                            // il corpo
+  [-1,1].forEach(function(t){
+    g.add(cil(P/2, P/2-0.04, hV, 12, MAT.ceramic, t*(L/2 - P/2), hC + hV/2, 0, 'piatto'));
+  });
+  var rim = hC + hV;                                                               // il bordo arrotolato, tutt'attorno
+  [-1,1].forEach(function(t){
+    g.add(box(L-P, 0.075, 0.075, MAT.ceramic, 0, rim, t*(P/2 - 0.03)));
+    g.add(cil(P/2+0.025, P/2+0.025, 0.075, 12, MAT.ceramic, t*(L/2 - P/2), rim, 0, 'piatto'));
+  });
+  g.add(box(L-P-0.10, 0.05, P-0.16, MAT.cream, 0, rim-0.055, 0));                  // il fondo chiaro, incassato
+  [-1,1].forEach(function(t){ g.add(cil(P/2-0.09, P/2-0.09, 0.05, 10, MAT.cream, t*(L/2-P/2), rim-0.055, 0)); });
+  g.add(cil(0.028, 0.028, 0.17, 6, MAT.gold, L/2-0.12, rim+0.085, 0));             // i rubinetti
+  g.add(box(0.13, 0.03, 0.03, MAT.gold, L/2-0.18, rim+0.16, 0));
+  [-0.09, 0.09].forEach(function(dz){ g.add(cil(0.018, 0.018, 0.07, 5, MAT.gold, L/2-0.12, rim+0.04, dz)); });
+  g.add(box(0.035, 0.24, 0.30, MAT.cream, -(L/2-0.01), rim-0.09, 0.05));           // l'asciugamano sul bordo
+  g.add(box(0.04, 0.045, 0.30, MAT.ruby, -(L/2-0.01), rim-0.17, 0.05));
+  return g;
+}
+
+/* TV-03-16 · Gabinetto · 0,52 × 0,7 × 0,92 m */
+export function gabinetto(){
+  var g = new T.Group(), L = 0.52;
+  g.add(box(L-0.18, 0.40, 0.26, MAT.ceramic, 0, 0.20, 0.04));                      // la colonna
+  g.add(box(L-0.06, 0.06, 0.32, MAT.ceramic, 0, 0.03, 0.05));                      // la base a terra
+  g.add(cil(L/2-0.02, L/2-0.06, 0.20, 10, MAT.ceramic, 0, 0.50, 0.10, 'piatto'));  // la tazza
+  g.add(cil(L/2-0.05, L/2-0.05, 0.05, 10, MAT.cream, 0, 0.585, 0.10));             // l'interno chiaro
+  var sed = cil(L/2-0.005, L/2-0.005, 0.035, 10, MAT.oak, 0, 0.617, 0.10, 'piatto');
+  g.add(sed);                                                                       // l'assetto di legno, sottile
+  g.add(cil(L/2-0.07, L/2-0.07, 0.04, 10, MAT.cream, 0, 0.622, 0.10));             // il buco
+  g.add(box(L-0.08, 0.035, 0.20, MAT.oak, 0, 0.72, -0.12));                        // il coperchio alzato
+  g.add(box(L-0.05, 0.30, 0.17, MAT.ceramic, 0, 0.88, -0.255));                    // la cassetta alta
+  g.add(box(L+0.01, 0.045, 0.20, MAT.ceramic, 0, 1.045, -0.255));
+  g.add(cil(0.010, 0.010, 0.24, 4, MAT.gold, 0.17, 0.90, -0.17));                  // la catena
+  g.add(box(0.045, 0.085, 0.045, MAT.gold, 0.17, 0.765, -0.17));
+  return g;
+}
+
 /* I codici del catalogo, per ritrovare ogni pezzo dalla sua scheda. */
 export const TV = {
+  'TV-03-01':'lettosingolo', 'TV-03-02':'letto', 'TV-03-03':'lettocastello', 'TV-03-04':'divano',
+  'TV-03-05':'poltrona', 'TV-03-06':'tavolo', 'TV-03-07':'sedia', 'TV-03-08':'scrivania',
+  'TV-03-09':'armadio', 'TV-03-10':'cassettiera', 'TV-03-11':'libreria', 'TV-03-12':'credenza',
+  'TV-03-13':'fornello', 'TV-03-14':'lavabo', 'TV-03-15':'vasca', 'TV-03-16':'gabinetto',
   'TV-14-01':'quercia', 'TV-14-02':'betulla', 'TV-14-03':'pinosilvestre', 'TV-14-04':'abete',
   'TV-14-05':'faggio', 'TV-14-06':'ippocastano', 'TV-14-07':'acero', 'TV-14-08':'cipresso',
   'TV-14-09':'olivo', 'TV-14-10':'salice', 'TV-14-11':'cedro', 'TV-14-12':'melo',
@@ -726,6 +940,7 @@ export const FUORI = { casetta, casona, torre, castello, cappella, mulino,
   quercia, betulla, pinosilvestre, abete, faggio, ippocastano, acero, cipresso,
   olivo, salice, cedro, melo, ciliegio, palma, tasso, magnolia };
 export const DENTRO = { letto, tavolo, sedia, divano, tavolino, camino, libreria, tappeto,
+  /* collezione 03 */ lettosingolo, lettocastello, poltrona, scrivania, armadio, cassettiera, gabinetto,
   baule:bauleM, pianta, lampada:lampadaM, quadro,
   fornello, lavello, credenza, vasca, lavabo, specchiera,
   mensola, piedistallo, faretto, lampadario, candelabro, quadroOpera, statua };
