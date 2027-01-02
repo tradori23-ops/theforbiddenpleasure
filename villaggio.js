@@ -1,8 +1,8 @@
 
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=394';
-import { VOCI } from './villaggio-lingue.js?v=394';
+import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=397';
+import { VOCI } from './villaggio-lingue.js?v=397';
 
 /* ——— le parole ——— */
 let LINGUA = 'it';
@@ -35,6 +35,7 @@ const GRUPPI = {
   case:   ['casetta','casona','torre','castello','cappella','mulino'],
   piazza: ['pozzo','fontana','staccionata','lampione','stendardo'],
   natura: ['albero','pino','cespuglio','roccia'],
+  alberi: ['quercia','betulla','pinosilvestre','abete','faggio','ippocastano','acero','cipresso','olivo','salice','cedro','melo','ciliegio','palma','tasso','magnolia'],   // collezione 14 del catalogo
   muri:   ['@muro','@porta','@togli'],
   pavimenti: ['#legno','#pietra','#cotto','#cotto2','#marmo','#spazza'],
   mobili: ['letto','tavolo','sedia','divano','tavolino','camino','libreria','tappeto','baule','pianta','quadro'],
@@ -47,10 +48,10 @@ const ETICH = {};
 function rifaiParole(){
   LINGUA = quale();
   Object.keys(VOCI).forEach(function(k){ if(k.indexOf('.') < 0) NOMI[k] = vt(k); });
-  ['case','piazza','natura','muri','pavimenti','mobili','opere','luci','cucina','bagno']
+  ['case','piazza','natura','alberi','muri','pavimenti','mobili','opere','luci','cucina','bagno']
     .forEach(function(g){ ETICH[g] = vt('g.' + g); });
 }
-const DI_FUORI = ['case','piazza','natura'], DI_DENTRO = ['muri','pavimenti','mobili','opere','luci','cucina','bagno'];
+const DI_FUORI = ['case','piazza','natura','alberi'], DI_DENTRO = ['muri','pavimenti','mobili','opere','luci','cucina','bagno'];
 const PAV = { legno:0x7a5334, pietra:0xb9a98c, cotto:0xb5633f, cotto2:0x8a6b4a, marmo:0xe8e4da };
 const PRATO = 44;
 
@@ -184,7 +185,8 @@ function piazzaCam(){
    copia: la copia condivide geometrie e colori, quindi costa quasi niente. */
 const stampi = {};
 const OMBRA_GRANDE = new Set(['casetta','casona','torre','castello','cappella','mulino',
-  'albero','pino','fontana','pozzo','stendardo','statua','piedistallo','letto','libreria','camino']);
+  'albero','pino','fontana','pozzo','stendardo','statua','piedistallo','letto','libreria','camino',
+  'quercia','betulla','pinosilvestre','abete','faggio','ippocastano','acero','cipresso','olivo','salice','cedro','melo','ciliegio','palma','tasso','magnolia']);
 function crea(tipo){
   if(!stampi[tipo]){
     const f = FUORI[tipo] || DENTRO[tipo];

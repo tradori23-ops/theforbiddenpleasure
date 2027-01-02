@@ -438,8 +438,293 @@ export function statua(){
   return g;
 }
 
+
+/* ————— CATALOGO MATERIALI (Master Asset Catalogue, collezioni 01 e 13) —————
+   Le 60 tinte di base del catalogo, con i nomi del catalogo. Le tinte storiche
+   del villaggio restano in C: qui non si tocca nulla di quello che c'era. */
+export const MAT = {
+  ash:0xD4B17C, bark:0x72513B, beech:0xC79A71, birch:0xE6C59A, birchBark:0xE8DED0,
+  blue:0x536B91, book:0x796245, brass:0xB58C42, brick:0xA6543F, bronze:0x936B38,
+  canvas:0xD9C7A2, cedar:0xAC6A4D, ceramic:0xEDE2D0, cherry:0xA85D38, chestnut:0xA8723E,
+  cream:0xE7D9BA, ebony:0x302823, ember:0xFF9F37, fir:0xB77D50, glass:0xA9C6CA,
+  gold:0xC9A14E, granite:0x85827F, grass:0x779147, green:0x697A49, grey:0xA6A6A1,
+  iron:0x363B3E, larch:0xBC8346, leafAutumn:0xC85B32, leafDark:0x365442, leafGreen:0x6B903B,
+  leafLime:0xA4B853, leafOlive:0x87987A, leatherBlack:0x35332E, leatherGreen:0x43543B,
+  leatherRuby:0x6E292E, limestone:0xBFAE91, mahogany:0x79503B, maple:0xE3C399,
+  marbleBlack:0x393A3E, marbleWhite:0xEDE6DA, oak:0x9F7344, obsidian:0x262334,
+  pine:0xDBA962, pink:0xDFA1B8, plaster:0xE3D7C0, purple:0x7052A0, ruby:0x842C39,
+  sandstone:0xCA9D65, silver:0xB8BEC4, slate:0x515866, soil:0x98734D, spruce:0xE3BC83,
+  steel:0x777F85, straw:0xCBB16A, teak:0x9F6635, terracotta:0xA8513E, walnut:0x694633,
+  water:0x69A6B0, wool:0xB6A17B
+};
+
+/* ————— COLLEZIONE 14 · ALBERI E VEGETAZIONE —————
+   Le misure sono quelle del catalogo in metri, portate alla scala del villaggio:
+   qui fuori le case sono stilizzate a circa 0,72 del vero, e gli alberi seguono
+   la stessa scala perche' i rapporti restino giusti. Dentro casa invece si resta
+   in metri veri (muri 2,60 m). Ogni funzione porta il suo codice TV. */
+const S = 0.72;
+
+/* ————— strumenti per gli alberi del catalogo —————
+   Le tavole mostrano chiome fatte di tanti ciuffi a facce nette in due o tre toni,
+   non palle lisce, e tronchi che si aprono in rami ben visibili. Questi tre
+   attrezzi servono a tutti gli alberi e tengono bassi i triangoli: ogni ciuffo
+   e' un icosaedro senza suddivisioni, 20 triangoli. */
+function blocco(r, col, x, y, z, sx, sy, sz){
+  var m = new T.Mesh(new T.IcosahedronGeometry(r, 0), M(col, 'piatto'));
+  m.position.set(x, y, z);
+  m.scale.set(sx || 1, sy || 1, sz || 1);
+  m.rotation.set(x * 1.7 + 0.4, y * 1.3, z * 1.9);   // ogni ciuffo girato diverso
+  m.castShadow = true; m.receiveShadow = true;
+  return m;
+}
+/* n ciuffi sparsi dentro un ellissoide: la chioma gonfia delle tavole */
+function chioma(g, n, cx, cy, cz, rx, ry, rz, rag, toni, schiac){
+  for(var i = 0; i < n; i++){
+    var t = (i + 0.5) / n, yy = 1 - 2 * t;
+    var rr = Math.sqrt(Math.max(0, 1 - yy * yy));
+    var a = i * 2.39996;                              // angolo aureo: si distribuiscono da soli
+    var r = rag * (0.74 + ((i * 37) % 13) / 26);
+    g.add(blocco(r, toni[i % toni.length],
+      cx + Math.cos(a) * rr * rx, cy + yy * ry, cz + Math.sin(a) * rr * rz,
+      1, schiac === undefined ? 0.92 : schiac, 1));
+  }
+}
+/* tronco conico che si apre in rami visibili */
+function tronco(g, h, rb, rt, col, nr, apert, yr){
+  g.add(cil(rt, rb, h, 7, col, 0, h / 2, 0, 'piatto'));
+  for(var i = 0; i < nr; i++){
+    var a = (i / nr) * Math.PI * 2 + 0.6, lu = h * 0.62;
+    var b = cil(rt * 0.42, rt * 0.85, lu, 5, col,
+      Math.cos(a) * lu * 0.24, (yr === undefined ? h * 0.8 : yr) + lu * 0.34, Math.sin(a) * lu * 0.24);
+    b.rotation.z = -Math.cos(a) * apert; b.rotation.x = Math.sin(a) * apert;
+    g.add(b);
+  }
+}
+
+/* TV-14-01 · Quercia inglese · 8 × 8 × 9 m — chioma larga e gonfia, tronco grosso che si apre */
+export function quercia(){
+  var g = new T.Group(), H = 9*S;
+  tronco(g, H*0.46, 0.62*S, 0.34*S, MAT.bark, 3, 0.62, H*0.34);
+  chioma(g, 14, 0, H*0.72, 0, 2.55*S, 1.05*S, 2.55*S, 1.12*S,
+    [MAT.leafGreen, MAT.leafDark, MAT.leafLime, MAT.leafGreen]);
+  return g;
+}
+
+/* TV-14-02 · Betulla bianca · 4 × 4 × 8 m — fusto bianco coi segni, chioma rada e chiara */
+export function betulla(){
+  var g = new T.Group(), H = 8*S;
+  g.add(cil(0.09*S, 0.17*S, H*0.96, 7, MAT.birchBark, 0, H*0.48, 0, 'piatto'));
+  [0.20,0.33,0.46,0.58,0.70].forEach(function(f){
+    g.add(box(0.19*S, 0.05*S, 0.19*S, MAT.bark, 0, H*f, 0));
+  });
+  for(var i=0;i<4;i++){                                 // rametti sottili verso l'alto
+    var a = i*1.57 + 0.4, lu = 1.5*S;
+    var b = cil(0.03*S, 0.055*S, lu, 4, MAT.birchBark, Math.cos(a)*lu*0.22, H*(0.62+i*0.07), Math.sin(a)*lu*0.22);
+    b.rotation.z = -Math.cos(a)*0.5; b.rotation.x = Math.sin(a)*0.5; g.add(b);
+  }
+  chioma(g, 13, 0, H*0.76, 0, 1.12*S, 0.95*S, 1.12*S, 0.42*S,
+    [MAT.leafLime, MAT.leafLime, MAT.leafGreen], 0.85);
+  return g;
+}
+
+/* TV-14-03 · Pino silvestre · 5 × 5 × 10 m — fusto rossiccio nudo, ombrello piatto in cima */
+export function pinosilvestre(){
+  var g = new T.Group(), H = 10*S;
+  g.add(cil(0.17*S, 0.34*S, H*0.78, 7, MAT.cedar, 0, H*0.39, 0, 'piatto'));
+  for(var i=0;i<3;i++){                                 // rami corti, che restano sotto la chioma
+    var a = i*2.094 + 0.5, lu = 1.15*S;
+    var b = cil(0.07*S, 0.12*S, lu, 5, MAT.cedar, Math.cos(a)*lu*0.34, H*0.76, Math.sin(a)*lu*0.34);
+    b.rotation.z = -Math.cos(a)*1.02; b.rotation.x = Math.sin(a)*1.02; g.add(b);
+  }
+  chioma(g, 13, 0, H*0.86, 0, 1.70*S, 0.34*S, 1.70*S, 0.80*S,
+    [MAT.leafDark, MAT.leafGreen, MAT.leafDark], 0.50);
+  return g;
+}
+
+/* TV-14-04 · Abete rosso · 5 × 5 × 11 m — cono fitto a molti piani */
+export function abete(){
+  var g = new T.Group(), H = 11*S;
+  g.add(cil(0.13*S, 0.26*S, H*0.22, 6, MAT.bark, 0, H*0.11, 0, 'piatto'));
+  for(var i=0;i<7;i++){
+    var f = i/7;
+    g.add(piram((1.95 - f*1.55)*S, (1.85 - f*0.75)*S, 8, i%2 ? MAT.leafDark : MAT.leafGreen, 0, H*(0.20 + f*0.80), 0));
+  }
+  return g;
+}
+
+/* TV-14-05 · Faggio · 7 × 7 × 9 m — chioma tonda e densa, tronco liscio grigio */
+export function faggio(){
+  var g = new T.Group(), H = 9*S;
+  tronco(g, H*0.40, 0.44*S, 0.26*S, MAT.grey, 3, 0.45, H*0.30);
+  chioma(g, 15, 0, H*0.70, 0, 2.25*S, 1.45*S, 2.25*S, 1.05*S,
+    [MAT.leafGreen, MAT.leafDark, MAT.leafGreen, MAT.leafLime]);
+  return g;
+}
+
+/* TV-14-06 · Ippocastano · 8 × 8 × 9 m — chioma larga con le candele bianche */
+export function ippocastano(){
+  var g = new T.Group(), H = 9*S;
+  tronco(g, H*0.42, 0.52*S, 0.30*S, MAT.chestnut, 4, 0.66, H*0.32);
+  chioma(g, 14, 0, H*0.70, 0, 2.5*S, 1.2*S, 2.5*S, 1.08*S,
+    [MAT.leafGreen, MAT.leafDark, MAT.leafGreen]);
+  for(var i=0;i<8;i++){
+    var a = i*0.785, rr = (1.1 + (i%3)*0.6)*S;
+    g.add(cil(0.05*S, 0.17*S, 0.72*S, 5, MAT.cream, Math.cos(a)*rr, H*(0.80 + (i%2)*0.05), Math.sin(a)*rr));
+  }
+  return g;
+}
+
+/* TV-14-07 · Acero · 7 × 7 × 8 m — massa di foglie rosso-arancio */
+export function acero(){
+  var g = new T.Group(), H = 8*S;
+  tronco(g, H*0.40, 0.38*S, 0.22*S, MAT.bark, 3, 0.70, H*0.30);
+  chioma(g, 15, 0, H*0.70, 0, 2.3*S, 1.15*S, 2.3*S, 1.0*S,
+    [MAT.leafAutumn, MAT.ruby, MAT.leafAutumn, MAT.ember]);
+  return g;
+}
+
+/* TV-14-08 · Cipresso · 2,4 × 2,4 × 10 m — fiamma stretta e scura */
+export function cipresso(){
+  var g = new T.Group(), H = 10*S;
+  g.add(cil(0.12*S, 0.19*S, H*0.16, 6, MAT.bark, 0, H*0.08, 0, 'piatto'));
+  chioma(g, 16, 0, H*0.56, 0, 0.50*S, 2.75*S, 0.50*S, 0.60*S,
+    [MAT.leafDark, MAT.leafGreen, MAT.leafDark], 1.0);
+  g.add(blocco(0.38*S, MAT.leafDark, 0, H*0.93, 0, 1, 1.5, 1));
+  return g;
+}
+
+/* TV-14-09 · Olivo · 5 × 5 × 5 m — tronco contorto, chioma argentata bassa e larga */
+export function olivo(){
+  var g = new T.Group(), H = 5*S;
+  var t = cil(0.30*S, 0.50*S, H*0.34, 7, MAT.grey, 0, H*0.17, 0, 'piatto');
+  t.rotation.z = 0.14; g.add(t);
+  [[-1,0.50],[1,0.34],[0.25,-0.50]].forEach(function(d){
+    var b = cil(0.13*S, 0.22*S, H*0.34, 5, MAT.grey, d[0]*0.30*S, H*0.44, d[0]*0.15*S);
+    b.rotation.z = -d[0]*d[1]; g.add(b);
+  });
+  chioma(g, 13, 0, H*0.72, 0, 1.85*S, 0.62*S, 1.85*S, 0.72*S,
+    [MAT.leafOlive, MAT.leafOlive, MAT.leafDark, MAT.grey], 0.80);
+  return g;
+}
+
+/* TV-14-10 · Salice piangente · 8 × 8 × 7 m — cupola e tende di foglie che ricadono */
+export function salice(){
+  var g = new T.Group(), H = 7*S;
+  tronco(g, H*0.38, 0.46*S, 0.26*S, MAT.bark, 2, 0.40, H*0.28);
+  chioma(g, 8, 0, H*0.78, 0, 1.95*S, 0.62*S, 1.95*S, 1.02*S,
+    [MAT.leafLime, MAT.leafGreen, MAT.leafLime], 0.85);
+  for(var i=0;i<12;i++){                                // tende continue che scendono fin quasi a terra
+    var a = i*0.5236, rr = (1.35 + (i%3)*0.42)*S;
+    for(var k=0;k<4;k++){
+      g.add(blocco((0.46 - k*0.055)*S, k%2 ? MAT.leafLime : MAT.leafGreen,
+        Math.cos(a)*(rr + k*0.07*S), H*(0.72 - k*0.125), Math.sin(a)*(rr + k*0.07*S), 0.62, 1.35, 0.62));
+    }
+  }
+  return g;
+}
+
+/* TV-14-11 · Cedro del Libano · 9 × 9 × 10 m — ripiani orizzontali sovrapposti */
+export function cedro(){
+  var g = new T.Group(), H = 10*S;
+  tronco(g, H*0.46, 0.58*S, 0.34*S, MAT.bark, 3, 1.25, H*0.34);
+  [[0.50, 2.9, -0.30],[0.63, 2.7, 0.35],[0.75, 2.1, -0.25],[0.86, 1.4, 0.20]].forEach(function(pi, i){
+    chioma(g, 7, pi[2]*S, H*pi[0], -pi[2]*0.6*S, pi[1]*S, 0.16*S, pi[1]*0.8*S, 0.66*S,
+      i%2 ? [MAT.leafDark, MAT.leafGreen] : [MAT.leafGreen, MAT.leafDark], 0.45);
+  });
+  return g;
+}
+
+/* TV-14-12 · Melo · 4,8 × 4,8 × 4,8 m — chioma tonda e chiara con le mele rosse */
+export function melo(){
+  var g = new T.Group(), H = 4.8*S;
+  tronco(g, H*0.40, 0.30*S, 0.18*S, MAT.bark, 3, 0.75, H*0.30);
+  chioma(g, 13, 0, H*0.70, 0, 1.55*S, 0.95*S, 1.55*S, 0.74*S,
+    [MAT.leafGreen, MAT.leafLime, MAT.leafGreen]);
+  for(var i=0;i<7;i++){
+    var a = i*0.897;
+    g.add(blocco(0.14*S, MAT.ruby, Math.cos(a)*1.25*S, H*(0.62 + (i%3)*0.09), Math.sin(a)*1.25*S));
+  }
+  return g;
+}
+
+/* TV-14-13 · Ciliegio in fiore · 5,8 × 5,8 × 5,5 m — nuvola rosa sopra i rami scuri */
+export function ciliegio(){
+  var g = new T.Group(), H = 5.5*S;
+  tronco(g, H*0.38, 0.34*S, 0.20*S, MAT.bark, 4, 0.85, H*0.28);
+  chioma(g, 16, 0, H*0.74, 0, 1.95*S, 0.85*S, 1.95*S, 0.80*S,
+    [MAT.pink, MAT.pink, MAT.cream, MAT.pink]);
+  return g;
+}
+
+/* TV-14-14 · Palma · 5 × 5 × 8 m — fusto a scaglie e fronde lunghe che ricadono */
+export function palma(){
+  var g = new T.Group(), H = 8*S;
+  var t = cil(0.17*S, 0.28*S, H*0.84, 7, MAT.bark, 0, H*0.42, 0, 'piatto');
+  t.rotation.z = 0.06; g.add(t);
+  for(var i=0;i<7;i++) g.add(box(0.46*S, 0.07*S, 0.46*S, MAT.soil, 0, H*(0.14 + i*0.095), 0));
+  for(var j=0;j<9;j++){
+    var a = (j/9)*Math.PI*2, sn = new T.Group();
+    var f1 = box(1.45*S, 0.08*S, 0.80*S, j%2 ? MAT.leafGreen : MAT.leafDark, 0.72*S, 0, 0);
+    f1.rotation.z = -0.14; sn.add(f1);
+    var f2 = box(1.35*S, 0.07*S, 0.52*S, j%2 ? MAT.leafDark : MAT.leafGreen, 1.95*S, -0.46*S, 0);
+    f2.rotation.z = -0.70; sn.add(f2);
+    var f3 = box(0.75*S, 0.06*S, 0.30*S, j%2 ? MAT.leafGreen : MAT.leafDark, 2.75*S, -1.25*S, 0);
+    f3.rotation.z = -1.02; sn.add(f3);
+    sn.position.set(Math.cos(a)*0.22*S, H*0.85, Math.sin(a)*0.22*S);
+    sn.rotation.y = -a; g.add(sn);
+  }
+  g.add(blocco(0.30*S, MAT.leafDark, 0, H*0.87, 0));
+  for(var k=0;k<3;k++) g.add(blocco(0.16*S, MAT.straw, Math.cos(k*2.1)*0.42*S, H*0.79, Math.sin(k*2.1)*0.42*S));
+  return g;
+}
+
+/* TV-14-15 · Tasso · 5 × 5 × 5 m — massa scurissima e fitta con le bacche rosse */
+export function tasso(){
+  var g = new T.Group(), H = 5*S;
+  g.add(cil(0.20*S, 0.34*S, H*0.26, 7, MAT.bark, 0, H*0.13, 0, 'piatto'));
+  chioma(g, 17, 0, H*0.62, 0, 1.55*S, 1.35*S, 1.55*S, 0.80*S,
+    [MAT.leafDark, MAT.leafDark, MAT.leafGreen]);
+  for(var i=0;i<6;i++){
+    var a = i*1.047;
+    g.add(blocco(0.11*S, MAT.ruby, Math.cos(a)*1.30*S, H*(0.55 + (i%3)*0.10), Math.sin(a)*1.30*S));
+  }
+  return g;
+}
+
+/* TV-14-16 · Magnolia in fiore · 4,8 × 4,8 × 5,2 m — rami aperti, fiori grandi in punta */
+export function magnolia(){
+  var g = new T.Group(), H = 5.2*S;
+  g.add(cil(0.16*S, 0.29*S, H*0.42, 6, MAT.grey, 0, H*0.21, 0, 'piatto'));
+  for(var i=0;i<6;i++){
+    var a = (i/6)*Math.PI*2 + 0.25, lu = 1.9*S;
+    var b = cil(0.055*S, 0.10*S, lu, 5, MAT.grey, Math.cos(a)*lu*0.26, H*0.52 + lu*0.32, Math.sin(a)*lu*0.26);
+    b.rotation.z = -Math.cos(a)*0.72; b.rotation.x = Math.sin(a)*0.72; g.add(b);
+    var px = Math.cos(a)*1.35*S, pz = Math.sin(a)*1.35*S, py = H*0.86;
+    for(var k=0;k<3;k++){                                  // il fiore in punta, a petali
+      var aa = a + k*2.1;
+      g.add(blocco(0.30*S, k===1 ? MAT.cream : MAT.pink,
+        px + Math.cos(aa)*0.20*S, py + (k-1)*0.12*S, pz + Math.sin(aa)*0.20*S, 1.2, 0.7, 1.2));
+    }
+    if(i%2) g.add(blocco(0.34*S, MAT.leafGreen, Math.cos(a+0.5)*0.85*S, H*0.70, Math.sin(a+0.5)*0.85*S));
+  }
+  g.add(blocco(0.34*S, MAT.pink, 0, H*0.96, 0, 1.2, 0.8, 1.2));
+  return g;
+}
+
+/* I codici del catalogo, per ritrovare ogni pezzo dalla sua scheda. */
+export const TV = {
+  'TV-14-01':'quercia', 'TV-14-02':'betulla', 'TV-14-03':'pinosilvestre', 'TV-14-04':'abete',
+  'TV-14-05':'faggio', 'TV-14-06':'ippocastano', 'TV-14-07':'acero', 'TV-14-08':'cipresso',
+  'TV-14-09':'olivo', 'TV-14-10':'salice', 'TV-14-11':'cedro', 'TV-14-12':'melo',
+  'TV-14-13':'ciliegio', 'TV-14-14':'palma', 'TV-14-15':'tasso', 'TV-14-16':'magnolia'
+};
+
 export const FUORI = { casetta, casona, torre, castello, cappella, mulino,
-  albero, pino, cespuglio, roccia, pozzo, fontana, staccionata, lampione, stendardo };
+  albero, pino, cespuglio, roccia, pozzo, fontana, staccionata, lampione, stendardo,
+  /* collezione 14 del catalogo */
+  quercia, betulla, pinosilvestre, abete, faggio, ippocastano, acero, cipresso,
+  olivo, salice, cedro, melo, ciliegio, palma, tasso, magnolia };
 export const DENTRO = { letto, tavolo, sedia, divano, tavolino, camino, libreria, tappeto,
   baule:bauleM, pianta, lampada:lampadaM, quadro,
   fornello, lavello, credenza, vasca, lavabo, specchiera,
