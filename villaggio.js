@@ -987,7 +987,26 @@ function caricaOpere(){
     }).catch(function(){});
 }
 
-if(V.url) avvia();
-else document.addEventListener('lux-villaggio-pronto', function(){ Object.assign(V, window.LUX_V); avvia(); }, { once:true });
+/* Il motore del sito e questo file partono insieme e non si aspettano: se il ponte
+   è già acceso parto subito, se no resto in ascolto E guardo ogni tanto, perché il
+   segnale può essere passato un istante prima che fossi pronto ad ascoltarlo. */
+let partito = false;
+function quandoPronto(){
+  if(partito || !window.LUX_V || !window.LUX_V.url) return false;
+  partito = true;
+  Object.assign(V, window.LUX_V);
+  avvia();
+  return true;
+}
+if(!quandoPronto()){
+  document.addEventListener('lux-villaggio-pronto', quandoPronto, { once:true });
+  let tentativi = 0;
+  const aspetta = setInterval(function(){
+    if(quandoPronto() || ++tentativi > 60){
+      clearInterval(aspetta);
+      if(!partito) nonCeLa('Il motore del sito non si \u00e8 caricato. Ricarica la pagina.');
+    }
+  }, 250);
+}
 
 
