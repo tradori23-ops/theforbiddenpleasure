@@ -1469,6 +1469,20 @@ Object.assign(STR.hi, {"rgnew.by": "{name} द्वारा"});
 Object.assign(STR.bn, {"rgnew.by": "{name}-এর"});
 Object.assign(STR.ar, {"rgnew.by": "بقلم {name}"});
 Object.assign(STR.pnb, {"rgnew.by": "{name} دا"});
+Object.assign(STR.it, {"rg.village": "Il villaggio"});
+Object.assign(STR.en, {"rg.village": "The village"});
+Object.assign(STR.es, {"rg.village": "La aldea"});
+Object.assign(STR.fr, {"rg.village": "Le village"});
+Object.assign(STR.de, {"rg.village": "Das Dorf"});
+Object.assign(STR.pt, {"rg.village": "A aldeia"});
+Object.assign(STR.ro, {"rg.village": "Satul"});
+Object.assign(STR.ru, {"rg.village": "Деревня"});
+Object.assign(STR.zh, {"rg.village": "村庄"});
+Object.assign(STR.ja, {"rg.village": "村"});
+Object.assign(STR.hi, {"rg.village": "गाँव"});
+Object.assign(STR.bn, {"rg.village": "গ্রাম"});
+Object.assign(STR.ar, {"rg.village": "القرية"});
+Object.assign(STR.pnb, {"rg.village": "پنڈ"});
 // v284: il bollino del meteo, accanto al logo
 Object.assign(STR.it, {"meteo.open": "Apri il meteo"});
 Object.assign(STR.en, {"meteo.open": "Open the weather"});
@@ -20170,6 +20184,9 @@ var LUX_REALM_TABS = ['biblioteca', 'schedario', 'bacheca', 'galleria', 'foto'];
 var LUX_REALM_BUCKET = 'realm-files';
 var LUX_REALM = { root: null, key: '', d: null, tab: 'biblioteca', busy: false, edit: null, reader: null, lastFocus: null, delArm: 0, errT: 0 };
 var LUX_REALM_ICON = {
+  /* v387: la casetta del villaggio */
+  villaggio: '<path d="M3 11.2 12 4l9 7.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.6 10.2V19a1 1 0 0 0 1 1h10.8a1 1 0 0 0 1-1v-8.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 20v-4.4h4V20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
+
   biblioteca: '<path d="M4 5h4v14H4zM9 5h3v14H9zM13.5 6.2l3-.8 3.4 12.6-3 .8z"/><path d="M3 20h18"/>',
   schedario: '<rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 10h18M3 15h18M10 7h4M10 12.5h4M10 17.5h4"/>',
   bacheca: '<rect x="3.5" y="4" width="17" height="13" rx="1"/><path d="M8 20l2-3M16 20l-2-3"/><path d="M7 8h6M7 11h9M7 14h5"/><circle cx="17.5" cy="7.5" r="1"/>',
@@ -53007,6 +53024,22 @@ function luxNavMarkTab(file){
 
 // quello che va rifatto partire per la pagina appena entrata, e solo quello:
 // niente timer, niente ascoltatori globali, che restano quelli di partenza
+/* v387: il ponte per la pagina del villaggio. Il motore 3D vive in villaggio.js,
+   un file a parte: se lo mettessi qui dentro peserebbe su tutte le altre pagine,
+   che di tre dimensioni non sanno che farsene. Qui gli passo solo le chiavi, la
+   sessione e le traduzioni. */
+function luxVillaggioPonte(){
+  if(!document.getElementById('villaggioSection')) return;
+  window.LUX_V = {
+    url: SUPABASE_URL,
+    chiavi: communityHeaders,
+    chiaviPost: communityPostHeaders,
+    sessione: getSession,
+    t: t,
+    lingua: luxLocale
+  };
+  try { document.dispatchEvent(new CustomEvent('lux-villaggio-pronto')); } catch(e){}
+}
 function luxNavPageInit(file){
   /* v347: ATTENZIONE, chiamarle SEMPRE per nome diretto. Il file compresso
      racchiude tutto dentro una capsula e rinomina ogni funzione: dal nome
@@ -53017,6 +53050,7 @@ function luxNavPageInit(file){
      Ognuna si spegne da sola fuori dalla sua pagina, quindi le chiamo tutte. */
   var go = function(label, fn){ try { fn(); } catch(e){ console.warn('[nav ' + label + ']', e); } };
   go('i18n', function(){ applyI18n(); });
+  go('villaggio', function(){ luxVillaggioPonte(); });
   go('fx', function(){ luxFxInit(); });
   go('auth', function(){ refreshAuthUI(); });
   go('schedario', function(){ renderGenreChecks(); renderCatalog(); });
@@ -53136,6 +53170,7 @@ function __appInit(){
     initChatPage(); // deve aspettare che la sessione sia confermata, non solo che il catalogo sia caricato
     setupHomeRail(); // v220: il Taccuino della home, solo sugli schermi larghi
     try { luxHomeRealmWorks(); } catch(e){ console.warn('[lavori regni]', e); } // v380
+    try { luxVillaggioPonte(); } catch(e){ console.warn('[villaggio]', e); } // v387: il ponte, anche al primo caricamento
     scheduleSiteViewCount(); // v220: una visualizzazione per pagina aperta
     try { luxPeopleAfterSession(); } catch(e){ console.warn('[persone]', e); } // v255: «Completa il tuo profilo», il canale dall'avviso
   });
@@ -55175,6 +55210,8 @@ function luxFbRealmHero(d){
   if(!keeper) acts += '<button type="button" class="rg-btn ' + (d.following ? 'rg-btn-on' : 'rg-btn-main') + '" data-rg="follow" aria-pressed="' + (d.following ? 'true' : 'false') + '">' +
     luxFbIc(d.following ? 'check' : 'plus') + '<span>' + luxRealmEsc(t(d.following ? 'rg.following' : 'rg.follow')) + '</span></button>';
   acts += '<button type="button" class="rg-btn" data-rg="sharerealm">' + luxFbIc('share') + '<span>' + luxRealmEsc(t('share.button')) + '</span></button>';
+  /* v387: il villaggio del regno, una pagina a sé perché porta il motore 3D */
+  acts += '<a class="rg-btn" href="villaggio.html?r=' + encodeURIComponent(LUX_REALM.key) + '">' + luxRealmIc('villaggio') + '<span>' + luxRealmEsc(t('rg.village')) + '</span></a>';
   if(keeper) acts += '<button type="button" class="rg-btn" data-rg="editrealm">' + luxRealmIc('pen') + '<span>' + luxRealmEsc(t('rg.edit')) + '</span></button>';
   if(keeper || admin) acts += '<button type="button" class="rg-btn" data-rg="stats">' + luxFbIc('chart') + '<span>' + luxRealmEsc(t('rg.stats')) + '</span></button>';
   return '<header class="rg-hero rg-fb' + (cover ? ' rg-has-cover' : '') + '">' +

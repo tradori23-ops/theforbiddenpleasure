@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
+<title>LUX COMICS — Il villaggio</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Il villaggio — LUX COMICS">
+<meta property="og:description" content="Costruisci il villaggio del tuo regno: posa case, torri e alberi, entra dentro e arreda le stanze. Ogni villaggio ha il suo nome e il suo CAP.">
+<meta property="og:image" content="https://noxmorningstar.com/og-mappa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://noxmorningstar.com/villaggio.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Il villaggio — LUX COMICS">
+<meta name="twitter:image" content="https://noxmorningstar.com/og-mappa.jpg">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6e1423">
+<meta name="description" content="Il villaggio del regno su LUX COMICS: case, torri e castelli da posare, stanze da arredare e il Registro delle Residenze col sigillo di Lux.">
+<link rel="stylesheet" href="fonts.css?v=267" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="fonts.css?v=267"></noscript>
+<!-- style.css è iniettato da loader.js con la versione sempre aggiornata -->
+<style id="luxBoot">.hidden{display:none!important}html{background:#0b0607}html.lux-light{background:#f5f0e5}body{visibility:hidden}html.lux-ready body{visibility:visible}html:not(.lux-ready) *,html:not(.lux-ready) *::before,html:not(.lux-ready) *::after{transition:none!important}</style>
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('lux_theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')d.classList.add('lux-light');}catch(e){}setTimeout(function(){d.classList.add('lux-ready');},5000);})();</script>
+<noscript><style>body{visibility:visible}</style></noscript>
+<style>
+
+  :root{ --oro:#c9a24d; --oro-ch:#e3c273; --fondo:#120b0d; --carta:#1a1013; --bordo:rgba(201,162,77,.3);
+         --testo:#efe6d8; --fioco:#a89a7c; }
+  *{ box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  #villaggioSection{ background:var(--fondo); color:var(--testo);
+    font:15px/1.5 'Crimson Pro',Georgia,'Times New Roman',serif;
+    display:flex; flex-direction:column;
+    /* l'altezza lascia spazio alla barra in alto e alle schede in basso del sito:
+       se no la tavolozza finiva sotto la barra delle schede e non si vedeva */
+    height:clamp(440px, calc(100svh - 250px), 880px);
+    border-radius:18px; overflow:hidden; border:1px solid var(--bordo); margin:0 auto 26px;
+    max-width:1500px; }
+  body.has-app-tabbar #villaggioSection{ height:clamp(420px, calc(100svh - 310px), 880px); }
+  @media (max-width:760px){
+    #villaggioSection{ border-radius:0; border-left:0; border-right:0; height:clamp(420px, calc(100svh - 230px), 880px); }
+    body.has-app-tabbar #villaggioSection{ height:clamp(400px, calc(100svh - 290px), 880px); }
+  }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  #villaggioSection .vhead{ display:flex; align-items:center; gap:9px; padding:9px 13px; border-bottom:1px solid var(--bordo);
+    background:var(--carta); flex:0 0 auto; }
+  #villaggioSection .vhead h1{ font:700 16px/1.2 Cinzel,Georgia,serif; color:var(--oro-ch); margin:0; flex:1;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; letter-spacing:.03em; }
+  #villaggioSection .bt{ font:inherit; font-size:13px; background:transparent; color:var(--fioco); border:1px solid var(--bordo);
+    border-radius:999px; padding:6px 12px; cursor:pointer; white-space:nowrap; }
+  #villaggioSection .bt:hover{ color:var(--oro-ch); border-color:var(--oro); }
+  #villaggioSection .bt.vivo{ background:var(--oro); color:#1a1007; border-color:var(--oro); font-weight:600; }
+  #villaggioSection #scena{ flex:1; position:relative; overflow:hidden; touch-action:none; background:#0d0a08; }
+  #villaggioSection #scena canvas{ display:block; width:100%; height:100%; }
+  #villaggioSection #barra{ flex:0 0 auto; background:var(--carta); border-top:1px solid var(--bordo); }
+  #villaggioSection #tabs{ display:flex; gap:5px; padding:8px 11px 0; overflow-x:auto; }
+  #villaggioSection #tabs button{ font:inherit; font-size:13px; background:transparent; color:var(--fioco); border:1px solid var(--bordo);
+    border-radius:999px 999px 0 0; border-bottom:none; padding:6px 15px; cursor:pointer; white-space:nowrap; }
+  #villaggioSection #tabs button[aria-pressed=true]{ background:var(--oro); color:#1a1007; border-color:var(--oro); font-weight:600; }
+  #villaggioSection #tavolozza{ padding:9px 11px max(11px,env(safe-area-inset-bottom)); }
+  #villaggioSection .grp{ display:flex; gap:8px; overflow-x:auto; padding-bottom:3px; }
+  #villaggioSection .grp[hidden]{ display:none; }
+  #villaggioSection .pz{ flex:0 0 auto; min-width:78px; background:#22151a; border:1px solid var(--bordo); border-radius:13px;
+    padding:9px 9px 7px; cursor:pointer; color:var(--fioco); font:inherit; font-size:12.5px; text-align:center; }
+  #villaggioSection .pz[aria-pressed=true]{ border-color:var(--oro); background:#32202a; color:var(--oro-ch); }
+  #villaggioSection #azioni{ position:absolute; left:50%; transform:translateX(-50%); bottom:13px; display:none; gap:6px;
+    background:rgba(18,11,13,.93); border:1px solid var(--bordo); border-radius:999px; padding:6px 8px; }
+  #villaggioSection #azioni button{ font:inherit; font-size:12.5px; background:transparent; color:var(--oro-ch); border:none;
+    padding:5px 11px; cursor:pointer; border-radius:999px; white-space:nowrap; }
+  #villaggioSection #azioni button:hover{ background:rgba(201,162,77,.16); }
+  #villaggioSection #azioni .via{ color:#ff9b9b; }
+  #villaggioSection #azioni .entra{ background:var(--oro); color:#1a1007; font-weight:600; }
+  #villaggioSection #aiuto{ position:absolute; top:11px; left:50%; transform:translateX(-50%); background:rgba(18,11,13,.9);
+    border:1px solid var(--bordo); border-radius:999px; padding:7px 15px; font-size:13px; font-style:italic;
+    color:var(--oro-ch); pointer-events:none; max-width:92%; text-align:center; }
+  #villaggioSection #carico{ position:absolute; inset:0; display:grid; place-items:center; color:var(--oro); font-style:italic;
+    background:var(--fondo); z-index:5; }
+  #villaggioSection #cartello{ position:absolute; left:12px; bottom:13px; background:rgba(18,11,13,.88); border:1px solid var(--bordo);
+    border-radius:13px; padding:7px 13px; pointer-events:none; max-width:58%; }
+  #villaggioSection #cartello b{ display:block; font:700 14px/1.25 Cinzel,Georgia,serif; color:var(--oro-ch);
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #villaggioSection #cartello span{ font-size:12px; color:var(--fioco); letter-spacing:.06em; }
+  #villaggioSection #pannelloNome, #sceltaOpera{ position:absolute; inset:auto 50% auto auto; transform:translateX(50%); top:50%;
+    margin-top:-110px; width:min(330px,88%); background:var(--carta); border:1px solid var(--oro);
+    border-radius:18px; padding:17px; z-index:6; }
+  #villaggioSection #pannelloNome h3, #sceltaOpera h3{ font:700 16px/1.2 Cinzel,Georgia,serif; color:var(--oro-ch); margin:0 0 13px; }
+  #villaggioSection #pannelloNome label{ display:block; font-size:13px; color:var(--fioco); margin-bottom:11px; }
+  #villaggioSection #pannelloNome input{ display:block; width:100%; margin-top:5px; font:inherit; font-size:15px; color:var(--testo);
+    background:#22151a; border:1px solid var(--bordo); border-radius:10px; padding:9px 11px; }
+  #villaggioSection .fila{ display:flex; gap:8px; justify-content:flex-end; margin-top:4px; }
+  #villaggioSection .opere{ display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-bottom:13px; }
+  #villaggioSection .opere button{ background:#22151a; border:1px solid var(--bordo); border-radius:12px; padding:6px; cursor:pointer;
+    color:var(--fioco); font:inherit; font-size:12px; }
+  #villaggioSection .opere button:hover{ border-color:var(--oro); }
+  #villaggioSection .opere img{ display:block; width:100%; border-radius:8px; margin-bottom:4px; }
+  #villaggioSection #moduloRes{ max-height:86%; overflow:auto; margin-top:-190px; }
+  #villaggioSection #moduloRes .sott{ font-size:12.5px; color:var(--fioco); margin:-6px 0 13px; }
+  #villaggioSection #moduloRes label{ display:block; font-size:13px; color:var(--fioco); margin-bottom:10px; }
+  #villaggioSection #moduloRes input, #moduloRes select{ display:block; width:100%; margin-top:5px; font:inherit; font-size:15px;
+    color:var(--testo); background:#22151a; border:1px solid var(--bordo); border-radius:10px; padding:9px 11px; }
+  #villaggioSection #moduloRes .err{ color:#ff9b9b; font-size:13px; margin:0 0 10px; }
+  #villaggioSection #pannelloPiantina{ width:min(560px,94%); max-height:92%; overflow:auto; margin-top:-46%; padding:13px; }
+  #villaggioSection #fogli svg{ display:block; width:100%; height:auto; border-radius:10px; margin-bottom:11px; }
+  #villaggioSection .vstato{ font-size:12.5px; font-style:italic; color:var(--fioco); margin-left:2px;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:34vw; }
+  #villaggioSection .vstato.guaio{ color:#ff9b9b; font-style:normal; }
+  .v-intro{ max-width:1500px; margin:18px auto 12px; padding:0 16px; }
+  .v-intro .section-eyebrow{ font-style:italic; color:#c9a24d; font-size:14px; letter-spacing:.06em;
+    text-transform:uppercase; }
+  .v-intro h2{ font:700 26px/1.2 Cinzel,Georgia,serif; color:#e3c273; margin:4px 0 6px; }
+  .v-intro p{ color:#a89a7c; margin:0; font:15px/1.5 'Crimson Pro',Georgia,serif; max-width:70ch; }
+</style>
+</head>
+<body>
+<div id="app">
+<div id="chrome-top-slot"></div>
+
+  <div class="v-intro">
+    <div class="section-eyebrow">Dai regni e dalle terre nobili</div>
+    <h2>Il villaggio</h2>
+    <p>Posa case, torri e alberi sul prato, poi entra in una casa e arredala: muri, porte, pavimenti, mobili, luci e i tuoi quadri. Quando è pronta, il Registro rilascia la piantina col sigillo.</p>
+  </div>
+
+  <section id="villaggioSection" aria-label="Il villaggio del regno">
+<div class="vhead">
+  <h1 id="titolo">Il villaggio</h1>
+  <span id="vStato" class="vstato"></span>
+  <button class="bt" id="bNome" title="Nome e CAP del villaggio">Nome e CAP</button>
+  <button class="bt" id="bEntra">Entra in una casa</button>
+  <button class="bt" id="bPiantina" hidden>Piantina</button>
+  <button class="bt" id="bMuri" hidden>Muri bassi</button>
+  <button class="bt" id="bEsci" hidden>Esci dalla casa</button>
+  <button class="bt" id="bAnnulla" disabled>Annulla</button>
+</div>
+
+<div id="scena">
+  <div id="carico">sto preparando il villaggio…</div>
+  <div id="cartello">
+    <b id="cartNome">Villaggio senza nome</b>
+    <span id="cartCap">CAP —</span>
+  </div>
+  <div id="pannelloNome" class="sopra" hidden>
+    <h3>Il tuo villaggio</h3>
+    <label>Come si chiama<input id="inNome" type="text" maxlength="34" placeholder="Borgo delle Ombre"></label>
+    <label>CAP di residenza<input id="inCap" type="text" maxlength="9" placeholder="NX-4417"></label>
+    <div class="fila"><button class="bt" id="bCapAuto">Inventamelo</button><button class="bt vivo" id="bNomeOk">Va bene</button></div>
+  </div>
+  <div id="moduloRes" class="sopra" hidden>
+    <h3>Domanda di residenza</h3>
+    <p class="sott">Compila e il Registro emette la piantina col sigillo.</p>
+    <label>Chi ci abita<input id="mRes" type="text" maxlength="40" placeholder="Nox Morningstar"></label>
+    <label>Casato o regno<input id="mCasato" type="text" maxlength="40" placeholder="The Eerie Realm"></label>
+    <label>A cosa serve
+      <select id="mUso">
+        <option>Abitazione</option><option>Bottega</option><option>Biblioteca</option>
+        <option>Tempio</option><option>Taverna</option><option>Atelier</option>
+      </select>
+    </label>
+    <label>Villaggio<input id="mBorgo" type="text" maxlength="34" placeholder="Borgo delle Ombre"></label>
+    <label>CAP<input id="mCap" type="text" maxlength="9" placeholder="BO-2415"></label>
+    <p id="mErr" class="err" hidden></p>
+    <div class="fila"><button class="bt" id="bResNo">Annulla</button><button class="bt vivo" id="bResOk">Deposita</button></div>
+  </div>
+  <div id="pannelloPiantina" class="sopra" hidden>
+    <div id="fogli"></div>
+    <div class="fila"><button class="bt" id="bPiantNo">Chiudi</button></div>
+  </div>
+  <div id="sceltaOpera" class="sopra" hidden>
+    <h3>Quale opera appendi?</h3>
+    <div class="opere" id="listaOpere"></div>
+    <button class="bt" id="bOperaNo">Lascia stare</button>
+  </div>
+  <div id="aiuto">Posa i pezzi sul prato, oppure entra in una casa</div>
+  <div id="azioni" class="sopra">
+    <button data-a="entra" class="entra" hidden>Entra</button>
+    <button data-a="opera" hidden>Scegli l’opera</button>
+    <button data-a="statua" hidden>Carica la statua</button>
+    <button data-a="ruota">Gira</button>
+    <button data-a="su">Più grande</button>
+    <button data-a="giu">Più piccolo</button>
+    <button data-a="via" class="via">Togli</button>
+  </div>
+</div>
+
+<input type="file" id="fileStatua" accept=".glb,.gltf,model/gltf-binary" hidden>
+<div id="barra">
+  <div id="tabs"></div>
+  <div id="tavolozza"></div>
+</div>
+  </section>
+
+<div id="chrome-footer-slot"></div>
+</div>
+<div id="chrome-modals-slot"></div>
+<noscript><p style="padding:24px;color:#e9dcbb">Il villaggio ha bisogno di JavaScript. <a href="mappa.html" style="color:#e3c273">Torna alla mappa</a>.</p></noscript>
+<script src="loader.js" defer></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="villaggio.js"></script>
+</body>
+</html>
