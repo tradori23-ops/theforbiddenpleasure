@@ -1,8 +1,8 @@
 
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=389';
-import { VOCI } from './villaggio-lingue.js?v=389';
+import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=391';
+import { VOCI } from './villaggio-lingue.js?v=391';
 
 /* ——— le parole ——— */
 let LINGUA = 'it';
@@ -949,12 +949,14 @@ function prepara(riga){
   borgo.cap = riga.cap || capDaNome(borgo.nome);
   regnoKey = riga.regno_key || regnoKey;
   rimetti(riga.dati);
-  if(!cose.length) semina();
+  var nuovo = !cose.length;
+  if(nuovo) semina();
   dipingiCartello();
   misura();
   if(!vista.pronta){ vista.dist = inquadra(26, 20); vista.pronta = 1; }
   caricato = true;
   rifai(); piazzaCam(); riapriStatue();
+  if(nuovo && posso) mandaSu();   // un villaggio appena fondato va scritto subito
   var c = document.getElementById('carico'); if(c) c.remove();
   requestAnimationFrame(giro);
   caricaOpere();
@@ -969,10 +971,25 @@ function nonCeLa(t){
   var c = document.getElementById('carico');
   if(c) c.innerHTML = '<div style="text-align:center;max-width:420px;padding:20px">' + t + '</div>';
 }
+/* La sessione arriva con comodo. Se decidessi subito quale villaggio aprire,
+   chi è appena entrato finirebbe sul villaggio di un altro: quindi do alla
+   sessione qualche istante per farsi viva, poi scelgo. */
+function aspettaSessione(){
+  return new Promise(function(ris){
+    var giri = 0;
+    (function guarda(){
+      var sess = V.sessione && V.sessione();
+      if((sess && sess.user) || ++giri > 16) return ris(sess);
+      setTimeout(guarda, 250);
+    })();
+  });
+}
 function avvia(){
   rifaiParole(); costruisciTavolozza(); traduciPagina();
-  if(!V.url){ nonCeLa('Il motore del sito non si è caricato. Ricarica la pagina.'); return; }
-  var sess = V.sessione && V.sessione();
+  if(!V.url){ nonCeLa(vt('e.motore')); return; }
+  aspettaSessione().then(scegliVillaggio);
+}
+function scegliVillaggio(sess){
   var mio = sess && sess.user && sess.user.id;
   var dove = villaggioId ? 'villaggi?select=*&id=eq.' + encodeURIComponent(villaggioId)
            : regnoKey   ? 'villaggi?select=*&regno_key=eq.' + encodeURIComponent(regnoKey) + '&order=aggiornato.desc&limit=1'
