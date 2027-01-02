@@ -1,8 +1,8 @@
 
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=392';
-import { VOCI } from './villaggio-lingue.js?v=392';
+import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=393';
+import { VOCI } from './villaggio-lingue.js?v=393';
 
 /* ——— le parole ——— */
 let LINGUA = 'it';
@@ -98,7 +98,7 @@ fuori.add(prato);
 
 /* dentro casa */
 const dentro = new T.Group(); dentro.visible = false; scena.add(dentro);
-let mura4 = [], stanza = null;
+let mura4 = [], stanza = null, soffitto = null;
 let interni = {};        // per ogni casa: { muri:[{d,i,j,porta}], pav:[{i,j,m}] }
 let borgo = { nome:'', cap:'' };
 const OPERE = [];
@@ -127,6 +127,11 @@ const oggetti = new Map();   // id → Object3D
 
 /* ——— telecamera ——— */
 const vista = { az: 0.85, el: 0.78, dist: 38, tx:0, ty:0, tz:0 };
+/* Camminare dentro casa: in piedi, a occhi d'uomo. I muri stanno su una griglia,
+   quindi so già dove si passa e dove no — e dalle porte si passa solo mirandole. */
+let modoCam = 'orbita';
+const ALTO = 1.62, PASSO = 3.1, RAGGIO = 0.3;
+const uomo = { x:0, z:0, ang:0, su:0, avanti:0, lato:0 };
 /* quanto lontano serve stare per far entrare un'area L×P nello schermo di chi guarda:
    su un telefono stretto serve molto più spazio che su un iPad */
 function inquadra(L, P){
@@ -136,6 +141,13 @@ function inquadra(L, P){
   return Math.max(9, Math.min(62, d));   // né col naso attaccato né a un chilometro
 }
 function piazzaCam(){
+  if(modoCam === 'cammina'){
+    cam.position.set(uomo.x, ALTO, uomo.z);
+    cam.lookAt(uomo.x + Math.sin(uomo.ang) * Math.cos(uomo.su),
+               ALTO + Math.sin(uomo.su),
+               uomo.z + Math.cos(uomo.ang) * Math.cos(uomo.su));
+    return;
+  }
   const el = Math.max(0.16, Math.min(1.45, vista.el));
   cam.position.set(
     vista.tx + Math.cos(vista.az) * Math.cos(el) * vista.dist,
@@ -204,7 +216,7 @@ function apriCasa(id){
   const c = cose.find(x => x.id === id); if(!c) return;
   modo = 'dentro'; casa = id; sel = null;
   const mod = crea(c.tipo), dim = mod.userData.dentro || { L:4, P:4, H:2.4 };
-  dentro.clear(); mura4 = [];
+  dentro.clear(); mura4 = []; soffitto = null;
   let L = dim.L * c.s * 1.9, P = dim.P * c.s * 1.9; const H = HMURO;
   const nx = Math.max(2, Math.round(L / CELLA)), nz = Math.max(2, Math.round(P / CELLA));
   L = nx * CELLA; P = nz * CELLA;
@@ -223,6 +235,15 @@ function apriCasa(id){
     m.userData.n = new T.Vector3(...w.n); dentro.add(m); mura4.push(m);
   });
   stanza = { L:L, P:P, nx:nx, nz:nz };
+  /* Dentro non arriva il sole: senza una luce sua, i muri color crema prendono
+     il verde dell'erba riflessa e la stanza sembra una scatola buia. */
+  const amb = new T.AmbientLight(0xfff3e4, 0.52); dentro.add(amb);
+  const lampione2 = new T.PointLight(0xfff0d8, 0.85, Math.max(L, P) * 2.2, 2);
+  lampione2.position.set(0, H * 0.92, 0); dentro.add(lampione2);
+  /* il soffitto si vede solo camminando: dall'alto coprirebbe tutto */
+  soffitto = new T.Mesh(new T.BoxGeometry(L + 0.4, 0.18, P + 0.4),
+    new T.MeshLambertMaterial({ color: 0xd8c9ad }));
+  soffitto.position.y = H + 0.09; soffitto.visible = false; dentro.add(soffitto);
   // un po' di prato intorno, se no la stanza sembra sospesa nel cielo
   const orlo = new T.Mesh(new T.CircleGeometry(Math.max(L,P) * 2.6, 40),
     new T.MeshLambertMaterial({ color: C.erba }));
@@ -234,6 +255,7 @@ function apriCasa(id){
   document.getElementById('titolo').textContent = vt('v.dentro', { x: NOMI[c.tipo] || '' });
   document.getElementById('bEsci').hidden = false;
   document.getElementById('bMuri').hidden = false;
+  document.getElementById('bCammina').hidden = false;
   document.getElementById('bEntra').hidden = true; fermaEntrata();
   document.getElementById('bPiantina').hidden = false;
   document.getElementById('bMuri').textContent = muriBassi ? vt('v.muribassi') : vt('v.murialti');
@@ -247,6 +269,7 @@ function chiudiCasa(){
   document.getElementById('titolo').textContent = vt('v.titolo');
   document.getElementById('bEsci').hidden = true;
   document.getElementById('bMuri').hidden = true;
+  document.getElementById('bCammina').hidden = true;
   document.getElementById('bEntra').hidden = false;
   document.getElementById('bPiantina').hidden = true;
   scelto = null; attrezzo = null; stanza = null; mostraTabs(DI_FUORI); mostraGruppo('case'); spentiBottoni();
@@ -390,6 +413,78 @@ function dipingiCartello(){
   document.getElementById('cartCap').textContent = vt('v.cap') + ' ' + (borgo.cap || '—');
 }
 
+/* ——— camminare: cosa ferma e cosa lascia passare ——— */
+function muroFra(a, b){
+  const D = dentroDati();
+  let d, i, j;
+  if(a.i !== b.i){ d = 'v'; i = Math.max(a.i, b.i); j = a.j; }
+  else { d = 'h'; i = a.i; j = Math.max(a.j, b.j); }
+  return D.muri.filter(function(m){ return m.d === d && m.i === i && m.j === j; })[0] || null;
+}
+function passa(x0, z0, x1, z1){
+  if(!stanza) return true;
+  const { nx, nz, L, P } = stanza;
+  if(Math.abs(x1) > L/2 - RAGGIO || Math.abs(z1) > P/2 - RAGGIO) return false;  // i muri di fuori
+  const a = cella(x0, z0), b = cella(x1, z1);
+  if(!a || !b) return false;
+  if(a.i === b.i && a.j === b.j) return true;
+  const m = muroFra(a, b);
+  if(!m) return true;
+  if(!m.porta) return false;
+  // dalla porta si passa solo se ci si è messi davanti
+  const centro = m.d === 'v' ? (m.j - nz/2 + 0.5) * CELLA : (m.i - nx/2 + 0.5) * CELLA;
+  const dove = m.d === 'v' ? z1 : x1;
+  return Math.abs(dove - centro) < 0.42;
+}
+function ingombro(x, z){
+  const r = RAGGIO;
+  return cose.some(function(c){
+    if(c.dove !== casa) return false;
+    const f = IMPRONTE[c.tipo]; if(!f) return false;
+    const g = Math.max(f[0], f[1]) * c.s * 0.42;
+    if(g < 0.3) return false;
+    return Math.hypot(c.x - x, c.z - z) < g + r;
+  });
+}
+function spostaUomo(dx, dz){
+  let nx2 = uomo.x + dx;
+  if(passa(uomo.x, uomo.z, nx2, uomo.z) && !ingombro(nx2, uomo.z)) uomo.x = nx2;
+  let nz2 = uomo.z + dz;
+  if(passa(uomo.x, uomo.z, uomo.x, nz2) && !ingombro(uomo.x, nz2)) uomo.z = nz2;
+}
+function entraACamminare(){
+  if(modoCam === 'cammina' || !stanza) return;
+  modoCam = 'cammina';
+  uomo.x = 0; uomo.z = Math.max(-(stanza.P/2 - 0.9), -1.2); uomo.ang = 0; uomo.su = 0;
+  uomo.avanti = 0; uomo.lato = 0;
+  if(ingombro(uomo.x, uomo.z)){ uomo.z += 0.9; }
+  muriBassi = false; rifaiStanza();
+  mura4.forEach(function(m){ m.visible = true; });
+  if(soffitto) soffitto.visible = true;
+  document.getElementById('leva').hidden = false;
+  document.getElementById('bMuri').hidden = true;
+  document.getElementById('bCammina').textContent = vt('v.smetti');
+  document.getElementById('bCammina').classList.add('vivo');
+  document.getElementById('barra').hidden = true;
+  sel = null; segnaSel(); spentiBottoni();
+  aiuto.textContent = vt('a.cammina');
+  piazzaCam();
+}
+function smettiDiCamminare(){
+  if(modoCam !== 'cammina') return;
+  modoCam = 'orbita';
+  muriBassi = true; rifaiStanza();
+  if(soffitto) soffitto.visible = false;
+  document.getElementById('leva').hidden = true;
+  document.getElementById('bMuri').hidden = false;
+  document.getElementById('bCammina').textContent = vt('v.cammina');
+  document.getElementById('bCammina').classList.remove('vivo');
+  if(posso) document.getElementById('barra').hidden = false;
+  aiuto.textContent = vt('a.dentro');
+  vista.dist = inquadra(stanza.L, stanza.P); vista.el = cam.aspect < 0.85 ? 1.06 : 0.8;
+  piazzaCam();
+}
+
 /* ——— memoria ——— */
 function tappa(){ storia.push(JSON.stringify({ c:cose, d:interni })); if(storia.length > 30) storia.shift();
   document.getElementById('bAnnulla').disabled = false; }
@@ -475,6 +570,11 @@ let gira = null, pizzica = null, mosse = 0, premuto = null, pennello = false;
 let entrando = false;   // il modo «tocca la casa in cui vuoi entrare»
 scenaEl.addEventListener('pointerdown', e => {
   if(e.target.closest && e.target.closest('.sopra')) return;   // i pannelli si tengono il tocco
+  if(modoCam === 'cammina'){
+    guardo = { x:e.clientX, y:e.clientY, ang:uomo.ang, su:uomo.su };
+    scenaEl.setPointerCapture(e.pointerId);
+    return;
+  }
   dita.set(e.pointerId, { x:e.clientX, y:e.clientY });
   scenaEl.setPointerCapture(e.pointerId);
   mosse = 0;
@@ -496,7 +596,16 @@ scenaEl.addEventListener('pointerdown', e => {
   gira = { x:e.clientX, y:e.clientY, az:vista.az, el:vista.el };
   premuto = { x:e.clientX, y:e.clientY };
 });
+let guardo = null;
 scenaEl.addEventListener('pointermove', e => {
+  if(modoCam === 'cammina'){
+    if(guardo){
+      uomo.ang = guardo.ang - (e.clientX - guardo.x) * 0.0055;
+      uomo.su = Math.max(-0.9, Math.min(0.9, guardo.su - (e.clientY - guardo.y) * 0.0045));
+      piazzaCam();
+    }
+    return;
+  }
   if(dita.has(e.pointerId)) dita.set(e.pointerId, { x:e.clientX, y:e.clientY });
   if(pizzica && dita.size >= 2){
     const p = [...dita.values()];
@@ -524,6 +633,7 @@ scenaEl.addEventListener('pointermove', e => {
   }
 });
 function su(e){
+  if(modoCam === 'cammina'){ guardo = null; return; }
   dita.delete(e.pointerId);
   if(dita.size < 2) pizzica = null;
   if(pennello){ pennello = false; chiudiFilo(); gira = null; premuto = null; salva(); return; }
@@ -591,7 +701,51 @@ document.getElementById('bEntra').addEventListener('click', function(){
   this.classList.add('vivo'); this.textContent = vt('v.sceglicasa');
   aiuto.textContent = vt('a.entraquale');
 });
-document.getElementById('bEsci').addEventListener('click', chiudiCasa);
+document.getElementById('bEsci').addEventListener('click', function(){ smettiDiCamminare(); chiudiCasa(); });
+document.getElementById('bCammina').addEventListener('click', function(){
+  if(modoCam === 'cammina') smettiDiCamminare();
+  else if(stanza) entraACamminare();
+  else aiuto.textContent = vt('a.nonstanza');
+});
+
+/* la leva: il pollice sinistro per muoversi */
+(function leva(){
+  const el = document.getElementById('leva'), pal = document.getElementById('levaPallina');
+  let dito = null;
+  function metti(e){
+    const r = el.getBoundingClientRect(), rg = r.width / 2;
+    let dx = e.clientX - (r.left + rg), dy = e.clientY - (r.top + rg);
+    const d = Math.hypot(dx, dy), max = rg - 22;
+    if(d > max){ dx = dx / d * max; dy = dy / d * max; }
+    pal.style.transform = 'translate(' + dx.toFixed(0) + 'px,' + dy.toFixed(0) + 'px)';
+    uomo.lato = dx / max; uomo.avanti = -dy / max;
+  }
+  el.addEventListener('pointerdown', function(e){ e.stopPropagation(); dito = e.pointerId; el.setPointerCapture(e.pointerId); metti(e); });
+  el.addEventListener('pointermove', function(e){ if(dito === e.pointerId) metti(e); });
+  function mollo(e){ if(dito !== e.pointerId) return; dito = null;
+    pal.style.transform = 'translate(0,0)'; uomo.lato = 0; uomo.avanti = 0; }
+  el.addEventListener('pointerup', mollo);
+  el.addEventListener('pointercancel', mollo);
+})();
+
+/* con la tastiera, per chi è al computer */
+addEventListener('keydown', function(e){
+  if(modoCam !== 'cammina') return;
+  const k = e.key.toLowerCase();
+  if(k === 'w' || k === 'arrowup') uomo.avanti = 1;
+  else if(k === 's' || k === 'arrowdown') uomo.avanti = -1;
+  else if(k === 'a' || k === 'arrowleft') uomo.lato = -1;
+  else if(k === 'd' || k === 'arrowright') uomo.lato = 1;
+  else if(k === 'escape') smettiDiCamminare();
+  else return;
+  e.preventDefault();
+});
+addEventListener('keyup', function(e){
+  if(modoCam !== 'cammina') return;
+  const k = e.key.toLowerCase();
+  if(k === 'w' || k === 's' || k === 'arrowup' || k === 'arrowdown') uomo.avanti = 0;
+  if(k === 'a' || k === 'd' || k === 'arrowleft' || k === 'arrowright') uomo.lato = 0;
+});
 document.getElementById('bMuri').addEventListener('click', function(){
   muriBassi = !muriBassi;
   this.textContent = muriBassi ? vt('v.muribassi') : vt('v.murialti');
@@ -932,7 +1086,15 @@ function giro(t){
   const dt = (t - t0) / 1000; t0 = t;
   fuori.children.forEach(o => { if(o.userData && o.userData.tipo === 'mulino'){
     const p = o.children.find(x => x.name === 'pale'); if(p) p.rotation.z += dt * 0.6; } });
-  muraGiu();
+  if(modoCam === 'cammina'){
+    if(uomo.avanti || uomo.lato){
+      const p = PASSO * Math.min(0.05, dt);
+      const sa = Math.sin(uomo.ang), ca = Math.cos(uomo.ang);
+      spostaUomo((sa * uomo.avanti + ca * uomo.lato) * p,
+                 (ca * uomo.avanti - sa * uomo.lato) * p);
+      piazzaCam();
+    }
+  } else muraGiu();
   ren.render(scena, cam);
 }
 

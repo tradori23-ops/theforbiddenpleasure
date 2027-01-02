@@ -72,6 +72,10 @@
   #villaggioSection #azioni button:hover{ background:rgba(201,162,77,.16); }
   #villaggioSection #azioni .via{ color:#ff9b9b; }
   #villaggioSection #azioni .entra{ background:var(--oro); color:#1a1007; font-weight:600; }
+  #villaggioSection #leva{ position:absolute; left:18px; bottom:18px; width:116px; height:116px;
+    border-radius:50%; border:1.5px solid var(--bordo); background:rgba(18,11,13,.45); touch-action:none; }
+  #villaggioSection #leva span{ position:absolute; left:50%; top:50%; width:46px; height:46px; margin:-23px 0 0 -23px;
+    border-radius:50%; background:rgba(201,162,77,.85); border:1.5px solid #f0d9a0; pointer-events:none; }
   #villaggioSection #aiuto{ position:absolute; top:11px; left:50%; transform:translateX(-50%); background:rgba(18,11,13,.9);
     border:1px solid var(--bordo); border-radius:999px; padding:7px 15px; font-size:13px; font-style:italic;
     color:var(--oro-ch); pointer-events:none; max-width:92%; text-align:center; }
@@ -130,6 +134,7 @@
   <button class="bt" id="bNome" data-vi="v.nomecap">Nome e CAP</button>
   <button class="bt" id="bEntra" data-vi="v.entra">Entra in una casa</button>
   <button class="bt" id="bPiantina" data-vi="v.piantina" hidden>Piantina</button>
+  <button class="bt" id="bCammina" data-vi="v.cammina" hidden>Cammina</button>
   <button class="bt" id="bMuri" data-vi="v.muribassi" hidden>Muri bassi</button>
   <button class="bt" id="bEsci" data-vi="v.esci" hidden>Esci dalla casa</button>
   <button class="bt" id="bAnnulla" data-vi="v.annulla" disabled>Annulla</button>
@@ -177,6 +182,7 @@
     <button class="bt" id="bOperaNo" data-vi="o.lascia">Lascia stare</button>
   </div>
   <div id="aiuto" data-vi="a.inizio">Posa i pezzi sul prato, oppure entra in una casa</div>
+  <div id="leva" class="sopra" hidden><span id="levaPallina"></span></div>
   <div id="azioni" class="sopra">
     <button data-a="entra" class="entra" data-vi="z.entra" hidden>Entra</button>
     <button data-a="opera" data-vi="z.opera" hidden>Scegli l’opera</button>
@@ -208,6 +214,6 @@
 </script>
 <!-- la versione qui e negli import di villaggio.js va alzata a ogni uscita,
      se no i browser continuano a servire il file vecchio -->
-<script type="module" src="villaggio.js?v=392"></script>
+<script type="module" src="villaggio.js?v=393"></script>
 </body>
 </html>

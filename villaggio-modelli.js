@@ -393,17 +393,17 @@ export function faretto(){
   return g;
 }
 export function lampadario(){
+  /* appeso alto: in una stanza in cui si cammina, a 1,7 m ci si sbatteva la testa */
   var g = new T.Group();
-  g.add(cil(0.03,0.03,0.8,6,C.legno2,0,2.2,0));
-  g.add(cil(0.55,0.42,0.12,12,C.legno,0,1.78,0,'piatto'));
+  g.add(cil(0.03,0.03,0.5,6,C.legno2,0,2.45,0));
+  g.add(cil(0.55,0.42,0.12,12,C.legno,0,2.18,0,'piatto'));
   for(var i=0;i<4;i++){
     var a = i*Math.PI/2;
-    var c = cil(0.07,0.09,0.24,8,C.vetro,Math.cos(a)*0.42,1.64,Math.sin(a)*0.42);
-    g.add(c);
+    g.add(cil(0.07,0.09,0.24,8,C.vetro,Math.cos(a)*0.42,2.04,Math.sin(a)*0.42));
   }
   var b = new T.Mesh(new T.IcosahedronGeometry(0.16,0), new T.MeshBasicMaterial({color:0xffe6b0}));
-  b.position.y = 1.66; g.add(b);
-  g.userData.luce = { y:1.7, col:0xffdfa8, forza:1.3, raggio:9 };
+  b.position.y = 2.06; g.add(b);
+  g.userData.luce = { y:2.1, col:0xffdfa8, forza:1.3, raggio:9 };
   return g;
 }
 export function candelabro(){

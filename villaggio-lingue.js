@@ -146,6 +146,22 @@ export const VOCI = {
 "ru": "Снести",
 "zh": "拆掉"
 },
+"a.cammina": {
+"ar": "اسحب لتنظر حولك، واستخدم العصا للتحرك",
+"bn": "চারদিক দেখতে টানুন, চলতে স্টিক",
+"de": "Ziehen zum Umsehen, Stick zum Gehen",
+"en": "Drag to look around, use the stick to move",
+"es": "Arrastra para mirar alrededor, usa la palanca para moverte",
+"fr": "Glissez pour regarder autour, utilisez le manche pour avancer",
+"hi": "चारों ओर देखने को खींचें, चलने को लीवर",
+"it": "Trascina per guardarti attorno, usa la leva per muoverti",
+"ja": "ドラッグで見回し、スティックで移動",
+"pnb": "آلے دوآلے ویکھݨ لئی گھسیٹو، ٹُرݨ لئی لیور",
+"pt": "Arrasta para olhares em volta, usa a alavanca para te moveres",
+"ro": "Trage ca să privești în jur, folosește maneta ca să te miști",
+"ru": "Проведите, чтобы осмотреться, джойстик — чтобы идти",
+"zh": "拖动环顾，用摇杆移动"
+},
 "a.dentro": {
 "ar": "ارسم الجدران بإصبعك ثم افتح الأبواب",
 "bn": "আঙুল দিয়ে দেয়াল আঁকুন, তারপর দরজা খুলুন",
@@ -225,6 +241,22 @@ export const VOCI = {
 "ro": "Acela nu se deschide: încearcă o casă, un turn sau castelul",
 "ru": "Это не открывается: попробуйте дом, башню или замок",
 "zh": "那个打不开：试试房子、塔楼或城堡"
+},
+"a.nonstanza": {
+"ar": "ادخل بيتًا أولًا، ثم يمكنك التجوّل فيه",
+"bn": "আগে কোনো বাড়িতে ঢুকুন, তারপর ভিতরে হাঁটতে পারবেন",
+"de": "Geh erst in ein Haus, dann kannst du darin umhergehen",
+"en": "Go into a house first, then you can walk inside it",
+"es": "Entra primero en una casa, luego podrás caminar dentro",
+"fr": "Entrez d’abord dans une maison, vous pourrez ensuite y marcher",
+"hi": "पहले किसी घर में जाएँ, फिर अंदर टहल सकेंगे",
+"it": "Entra prima in una casa, poi potrai camminarci dentro",
+"ja": "先に家へ入ると、中を歩けます",
+"pnb": "پہلاں کسے گھر وڑو، فیر اندر ٹُر سکو گے",
+"pt": "Entra primeiro numa casa, depois podes caminhar lá dentro",
+"ro": "Intră întâi într-o casă, apoi poți să te plimbi prin ea",
+"ru": "Сначала войдите в дом — потом сможете по нему пройтись",
+"zh": "先进入一座房子，然后就能在里面走动"
 },
 "a.pav": {
 "ar": "مرّر إصبعك لفرش الأرضية",
@@ -2002,6 +2034,22 @@ export const VOCI = {
 "ru": "Отменить",
 "zh": "撤销"
 },
+"v.cammina": {
+"ar": "تجوّل",
+"bn": "হেঁটে দেখুন",
+"de": "Umhergehen",
+"en": "Walk inside",
+"es": "Camina",
+"fr": "Marcher",
+"hi": "टहलें",
+"it": "Cammina",
+"ja": "歩いてみる",
+"pnb": "تُرو پھرو",
+"pt": "Caminhar",
+"ro": "Plimbă-te",
+"ru": "Пройтись",
+"zh": "走进去"
+},
 "v.cap": {
 "ar": "الرمز البريدي",
 "bn": "পোস্ট কোড",
@@ -2177,6 +2225,22 @@ export const VOCI = {
 "ro": "Sat fără nume",
 "ru": "Деревня без имени",
 "zh": "无名村庄"
+},
+"v.smetti": {
+"ar": "عُد إلى الرؤية من أعلى",
+"bn": "উপর থেকে দেখায় ফিরুন",
+"de": "Zurück zur Draufsicht",
+"en": "Back to the top view",
+"es": "Volver a la vista de arriba",
+"fr": "Revenir à la vue du dessus",
+"hi": "ऊपर से देखने पर लौटें",
+"it": "Torna a vedere dall’alto",
+"ja": "上からの眺めに戻る",
+"pnb": "اُتوں ویکھݨ تے واپس",
+"pt": "Voltar à vista de cima",
+"ro": "Înapoi la vederea de sus",
+"ru": "Вернуться к виду сверху",
+"zh": "回到俯视"
 },
 "v.titolo": {
 "ar": "القرية",
