@@ -1,8 +1,8 @@
 
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=393';
-import { VOCI } from './villaggio-lingue.js?v=393';
+import { FUORI, DENTRO, C } from './villaggio-modelli.js?v=394';
+import { VOCI } from './villaggio-lingue.js?v=394';
 
 /* ——— le parole ——— */
 let LINGUA = 'it';
@@ -59,10 +59,29 @@ const azioni  = document.getElementById('azioni');
 const aiuto   = document.getElementById('aiuto');
 
 /* ——— tre.js ——— */
-const ren = new T.WebGLRenderer({ antialias:true, powerPreference:'high-performance' });
-ren.setPixelRatio(Math.min(devicePixelRatio, 2));
-ren.shadowMap.enabled = true; ren.shadowMap.type = T.PCFSoftShadowMap;
+/* Su un telefono la scheda grafica è quella che è: meno pixel, ombre più piccole
+   e solo le cose grandi che le proiettano. A occhio non cambia niente, ma il
+   telefono smette di scaldare e la batteria dura. */
+const TELEFONO = (matchMedia && matchMedia('(pointer:coarse)').matches) || innerWidth < 760;
+const ren = new T.WebGLRenderer({ antialias: !TELEFONO, powerPreference:'high-performance' });
+ren.setPixelRatio(Math.min(devicePixelRatio, TELEFONO ? 1.5 : 2));
+ren.shadowMap.enabled = true; ren.shadowMap.type = TELEFONO ? T.PCFShadowMap : T.PCFSoftShadowMap;
 scenaEl.appendChild(ren.domElement);
+/* Sui telefoni, cambiando applicazione il sistema può togliere la scheda grafica
+   sotto i piedi: senza questo, tornando indietro si trovava un riquadro nero. */
+ren.domElement.addEventListener('webglcontextlost', function(e){
+  e.preventDefault();
+  aiuto.hidden = false; aiuto.textContent = vt('v.preparando');
+});
+ren.domElement.addEventListener('webglcontextrestored', function(){
+  for(const k in stampi) delete stampi[k];
+  for(const k in texOpere) delete texOpere[k];
+  if(modo === 'dentro' && casa) apriCasa(casa); else rifai();
+  sporco = true; piazzaCam();
+  aiuto.textContent = modo === 'dentro' ? vt('a.dentro') : vt('a.inizio');
+});
+/* quando la pagina non si vede, non si disegna: batteria */
+document.addEventListener('visibilitychange', function(){ if(!document.hidden) sporco = true; });
 
 const scena = new T.Scene();
 scena.background = new T.Color(0x9fc4d8);
@@ -71,7 +90,7 @@ scena.fog = new T.Fog(0x9fc4d8, 62, 150);
 const cam = new T.PerspectiveCamera(42, 1, 0.5, 300);
 const sole = new T.DirectionalLight(0xfff2de, 1.55);
 sole.position.set(16, 26, 12); sole.castShadow = true;
-sole.shadow.mapSize.set(1536, 1536);
+sole.shadow.mapSize.set(TELEFONO ? 1024 : 1536, TELEFONO ? 1024 : 1536);
 const d = 26;
 sole.shadow.camera.left = -d; sole.shadow.camera.right = d;
 sole.shadow.camera.top = d; sole.shadow.camera.bottom = -d;
@@ -140,7 +159,10 @@ function inquadra(L, P){
   const d = Math.max((L / 2) / Math.tan(hfov / 2), (P / 2) / Math.tan(vfov / 2)) * 1.18 + 2.5;
   return Math.max(9, Math.min(62, d));   // né col naso attaccato né a un chilometro
 }
+let sporco = true;
+function tocca(){ sporco = true; }
 function piazzaCam(){
+  sporco = true;
   if(modoCam === 'cammina'){
     cam.position.set(uomo.x, ALTO, uomo.z);
     cam.lookAt(uomo.x + Math.sin(uomo.ang) * Math.cos(uomo.su),
@@ -157,9 +179,21 @@ function piazzaCam(){
 }
 
 /* ——— costruisci / ricostruisci ——— */
+/* Ogni pezzo si costruiva da capo a ogni ridisegno: con sessanta pezzi erano
+   centinaia di geometrie nuove ogni volta. Ora il modello si fa una volta e si
+   copia: la copia condivide geometrie e colori, quindi costa quasi niente. */
+const stampi = {};
+const OMBRA_GRANDE = new Set(['casetta','casona','torre','castello','cappella','mulino',
+  'albero','pino','fontana','pozzo','stendardo','statua','piedistallo','letto','libreria','camino']);
 function crea(tipo){
-  const f = FUORI[tipo] || DENTRO[tipo];
-  return f ? f() : null;
+  if(!stampi[tipo]){
+    const f = FUORI[tipo] || DENTRO[tipo];
+    if(!f) return null;
+    const m = f();
+    if(TELEFONO && !OMBRA_GRANDE.has(tipo)) m.traverse(function(x){ if(x.isMesh) x.castShadow = false; });
+    stampi[tipo] = m;
+  }
+  return stampi[tipo].clone(true);
 }
 function telaDi(o){ let t = null; o.traverse(x => { if(x.name === 'tela') t = x; }); return t; }
 function vestiQuadro(o, n){
@@ -169,7 +203,9 @@ function vestiQuadro(o, n){
   if(!texOpere[n]) texOpere[n] = texLoader.load(via, t => { t.colorSpace = T.SRGBColorSpace; });
   tela.material = new T.MeshLambertMaterial({ map: texOpere[n] });
 }
+let mulini = 0;
 function rifai(){
+  mulini = 0;
   oggetti.forEach(o => o.parent && o.parent.remove(o));
   oggetti.clear();
   luci.forEach(l => l.parent && l.parent.remove(l)); luci = [];
@@ -180,6 +216,7 @@ function rifai(){
     const o = crea(c.tipo); if(!o) return;
     o.position.set(c.x, 0, c.z); o.scale.setScalar(c.s); o.rotation.y = c.r;
     o.userData.id = c.id; o.userData.tipo = c.tipo;
+    if(c.tipo === 'mulino') mulini++;
     if(c.opera) vestiQuadro(o, c.opera);
     if(statueCaricate[c.id]){                      // la statua che ha portato l'utente
       const v = o.getObjectByName('vuoto'); if(v) o.remove(v);
@@ -195,6 +232,7 @@ function rifai(){
     dove.add(o); oggetti.set(c.id, o);
   });
   segnaSel();
+  sporco = true;
 }
 function segnaSel(){
   const c = cose.find(x => x.id === sel);
@@ -277,10 +315,16 @@ function chiudiCasa(){
   rifai(); piazzaCam();
 }
 /* le pareti davanti alla telecamera si abbassano, come nei Sims */
+const versoCam = new T.Vector3();
 function muraGiu(){
-  if(modo !== 'dentro') return;
-  const v = new T.Vector3(); cam.getWorldDirection(v);
-  mura4.forEach(m => { m.visible = m.userData.n.dot(v) < 0.12; });
+  if(modo !== 'dentro') return false;
+  cam.getWorldDirection(versoCam);
+  let cambiato = false;
+  mura4.forEach(m => {
+    const v = m.userData.n.dot(versoCam) < 0.12;
+    if(m.visible !== v){ m.visible = v; cambiato = true; }
+  });
+  return cambiato;
 }
 
 /* ——— la griglia della stanza ——— */
@@ -332,6 +376,7 @@ function dentroDati(){
 }
 const gMuri = new T.Group(), gPav = new T.Group();
 function rifaiStanza(){
+  sporco = true;
   if(!stanza) return;
   const { nx, nz, L, P } = stanza, D = dentroDati();
   gMuri.clear(); gPav.clear();
@@ -1086,6 +1131,7 @@ function giro(t){
   const dt = (t - t0) / 1000; t0 = t;
   fuori.children.forEach(o => { if(o.userData && o.userData.tipo === 'mulino'){
     const p = o.children.find(x => x.name === 'pale'); if(p) p.rotation.z += dt * 0.6; } });
+  if(mulini && modo === 'fuori') sporco = true;
   if(modoCam === 'cammina'){
     if(uomo.avanti || uomo.lato){
       const p = PASSO * Math.min(0.05, dt);
@@ -1094,7 +1140,9 @@ function giro(t){
                  (ca * uomo.avanti - sa * uomo.lato) * p);
       piazzaCam();
     }
-  } else muraGiu();
+  } else if(muraGiu()) sporco = true;
+  if(!sporco) return;
+  sporco = false;
   ren.render(scena, cam);
 }
 

@@ -55,11 +55,17 @@
   #villaggioSection #scena{ flex:1; position:relative; overflow:hidden; touch-action:none; background:#0d0a08; }
   #villaggioSection #scena canvas{ display:block; width:100%; height:100%; }
   #villaggioSection #barra{ flex:0 0 auto; background:var(--carta); border-top:1px solid var(--bordo); }
-  #villaggioSection #tabs{ display:flex; gap:5px; padding:8px 11px 0; overflow-x:auto; }
-  #villaggioSection #tabs button{ font:inherit; font-size:13px; background:transparent; color:var(--fioco); border:1px solid var(--bordo);
-    border-radius:999px 999px 0 0; border-bottom:none; padding:6px 15px; cursor:pointer; white-space:nowrap; }
+  /* Le schede vanno a capo invece di scorrere: su un telefono «Luci», «Cucina» e
+     «Bagno» finivano oltre il bordo dello schermo e sembravano non rispondere. */
+  #villaggioSection #tabs{ display:flex; flex-wrap:wrap; gap:5px 5px; padding:8px 11px 0; }
+  #villaggioSection #tabs button{ border-radius:999px; border-bottom:1px solid var(--bordo); }
+  #villaggioSection #tabs button[aria-pressed=true]{ border-bottom-color:var(--oro); }
+  #villaggioSection #tabs button{ font:inherit; font-size:13px; background:transparent; color:var(--fioco);
+    border:1px solid var(--bordo); padding:6px 14px; cursor:pointer; white-space:nowrap; }
   #villaggioSection #tabs button[aria-pressed=true]{ background:var(--oro); color:#1a1007; border-color:var(--oro); font-weight:600; }
-  #villaggioSection #tavolozza{ padding:9px 11px max(11px,env(safe-area-inset-bottom)); }
+  #villaggioSection #tavolozza{ padding:9px 11px max(11px,env(safe-area-inset-bottom)); position:relative; }
+  #villaggioSection #tavolozza::after{ content:''; position:absolute; right:0; top:9px; bottom:9px; width:26px;
+    pointer-events:none; background:linear-gradient(90deg, rgba(26,16,19,0), var(--carta)); }
   #villaggioSection .grp{ display:flex; gap:8px; overflow-x:auto; padding-bottom:3px; }
   #villaggioSection .grp[hidden]{ display:none; }
   #villaggioSection .pz{ flex:0 0 auto; min-width:78px; background:#22151a; border:1px solid var(--bordo); border-radius:13px;
@@ -214,6 +220,6 @@
 </script>
 <!-- la versione qui e negli import di villaggio.js va alzata a ogni uscita,
      se no i browser continuano a servire il file vecchio -->
-<script type="module" src="villaggio.js?v=393"></script>
+<script type="module" src="villaggio.js?v=394"></script>
 </body>
 </html>

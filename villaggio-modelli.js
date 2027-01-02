@@ -138,7 +138,6 @@ export function mulino(){
   pale.position.set(0,3.9,1.45); g.add(pale);
   g.add(box(0.9,1.6,0.1,C.legno,0,0.8,1.55));
   g.userData.dentro = { L:2.8, P:2.8, H:3.6, tondo:1 };
-  g.userData.gira = pale;
   return g;
 }
 
