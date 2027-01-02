@@ -53107,6 +53107,46 @@ function luxNavPageInit(file){
 
 
 
+/* v396: le schede del sito rispondono sempre.
+   Prima ogni bottone riceveva il suo ascoltatore dentro un tratto lungo e senza
+   protezione: bastava che UNA riga qualsiasi prima di loro fallisse (sul telefono,
+   con dati veri, a volte solo per l'amministratore) perche' tutti gli ascoltatori
+   successivi non nascessero. La pagina sembrava a posto e i comandi restavano muti:
+   si toccava e non rispondeva nulla. Qui l'ascolto e' uno solo, sul documento,
+   registrato appena app.js viene letto: non dipende da nessun'altra riga, sopravvive
+   a qualunque errore altrove e vale anche per i bottoni creati dopo. */
+document.addEventListener('click', function(e){
+  var el = e.target && e.target.closest ? e.target : (e.target && e.target.parentElement) || null;
+  if(!el || !el.closest) return;
+  try {
+    var b = el.closest('.community-tab');
+    if(b && b.dataset.ctab){ switchCommunityTab(b.dataset.ctab); return; }
+    if(el.closest('#serverTeaser')){ switchCommunityTab('servers'); return; }
+    b = el.closest('.admin-tab');
+    if(b && b.dataset.tab){ switchAdminTab(b.dataset.tab); return; }
+    b = el.closest('.diary-kind-tab');
+    if(b && b.dataset.dkind){ switchDiaryKind(b.dataset.dkind); return; }
+    b = el.closest('.diary-filter-btn');
+    if(b && b.dataset.dfilter){ switchDiaryFilter(b.dataset.dfilter); return; }
+    b = el.closest('.diary-mood-btn');
+    if(b){
+      document.querySelectorAll('.diary-mood-btn').forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active'); return;
+    }
+    b = el.closest('.profile-fb-tab');
+    if(b && b.dataset.ptab){
+      var nome = b.dataset.ptab;
+      document.querySelectorAll('.profile-fb-tab').forEach(function(x){ x.classList.toggle('active', x.dataset.ptab === nome); });
+      document.querySelectorAll('.profile-fb-panel').forEach(function(pan){
+        var suo = pan.dataset.ppanel === nome;
+        pan.classList.toggle('active', suo);
+        pan.classList.toggle('hidden', !suo); // "hidden" ha !important: va tolta davvero
+      });
+      return;
+    }
+  } catch(err){ console.warn('[schede]', err); }
+});
+
 function __appInit(){
   try { luxFxInit(); } catch(e){} // v300: dove si tocca, le animazioni fuori dallo schermo
   try { luxAuthFromHash(); } catch(e){ console.warn('[accesso]', e); } // v242: dal link «nuova password» dell'email si entra già nell'account
@@ -53244,12 +53284,10 @@ function __appInit(){
     if(e.target.files[0]) handleImport(e.target.files[0]);
   });
 
-  luxPromoTabInit(); // v251: Amministra › Link e QR
-  luxBlogTabInit(); // v263: Amministra › Blog
-  luxRealmTabInit(); // v318: Amministra › Regni
-  document.querySelectorAll('.admin-tab').forEach(function(btn){
-    btn.addEventListener('click', function(){ switchAdminTab(btn.dataset.tab); });
-  });
+  try { luxPromoTabInit(); } catch(e){ console.warn('[link e QR]', e); } // v251 — v396: una rete ciascuno, cosi' un errore qui non zittisce i comandi che vengono dopo
+  try { luxBlogTabInit(); } catch(e){ console.warn('[blog]', e); } // v263
+  try { luxRealmTabInit(); } catch(e){ console.warn('[regni]', e); } // v318
+  // v396: le schede di Amministra rispondono dall'ascoltatore unico
 
   document.getElementById('newsletterForm') && document.getElementById('newsletterForm').addEventListener('submit', handleNewsletterSubmit);
 
@@ -53304,28 +53342,11 @@ function __appInit(){
         p.classList.toggle('hidden', !isTarget); // "hidden" ha !important nel CSS: se resta lì, vince sempre su "active" — va tolta davvero, non solo ignorata
       });
     }
-    pTabs.forEach(function(btn){
-      btn.addEventListener('click', function(){ switchProfileFbTab(btn.dataset.ptab); });
-    });
+    // v396: le schede del profilo rispondono dall'ascoltatore unico
     switchProfileFbTab('diary'); // tab di default, coerente con la classe "active" già sul bottone Diario
   }
 
-  document.querySelectorAll('.community-tab').forEach(function(btn){
-    btn.addEventListener('click', function(){ switchCommunityTab(btn.dataset.ctab); });
-  });
-  document.getElementById('serverTeaser') && document.getElementById('serverTeaser').addEventListener('click', function(){ switchCommunityTab('servers'); });
-  document.querySelectorAll('.diary-kind-tab').forEach(function(btn){
-    btn.addEventListener('click', function(){ switchDiaryKind(btn.dataset.dkind); });
-  });
-  document.querySelectorAll('.diary-filter-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){ switchDiaryFilter(btn.dataset.dfilter); });
-  });
-  document.querySelectorAll('.diary-mood-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      document.querySelectorAll('.diary-mood-btn').forEach(function(b){ b.classList.remove('active'); });
-      btn.classList.add('active');
-    });
-  });
+  // v396: community, diario e umore rispondono dall'ascoltatore unico qui sopra
   document.getElementById('diaryFilterAuthorBtn') && document.getElementById('diaryFilterAuthorBtn').addEventListener('click', function(){
     switchDiaryFilter('all');
   });
